@@ -35,7 +35,7 @@ ul{margin:0;padding-left:20px;display:grid;gap:8px;max-width:68ch}
 </style>
 <div class="wrap">
 <header><div class="lang"><button id="it" aria-pressed="true">Italiano</button><button id="en" aria-pressed="false">English</button></div><h1 data-t="h1"></h1><p data-t="lead"></p><p class="soft" data-t="warn"></p></header>
-<section><h2 data-t="h2a"></h2><div id="groups"></div><div class="detail" id="detail" aria-live="polite"></div></section>
+<section><h2 data-t="h2a"></h2><div id="groups"></div><p class="soft" data-t="eea"></p><div class="detail" id="detail" aria-live="polite"></div></section>
 <section><h2 data-t="h2f"></h2><p data-t="fromlead"></p><div class="scroll"><table><tbody id="from"></tbody></table></div></section>
 <section><h2 data-t="h2b"></h2><p data-t="cmp"></p><div class="pick"><label for="test" data-t="lab"></label><select id="test"></select></div><p id="say" aria-live="polite"></p><div class="plot" id="plot"></div><div class="key"><span><i style="background:var(--teal)"></i><span data-t="k1"></span></span><span><i style="background:var(--hosp)"></i><span data-t="k2"></span></span><span><i style="background:var(--zone)"></i><span data-t="k3"></span></span></div></section>
 <section><h2 data-t="h2c"></h2><div class="scroll"><table><thead><tr><th data-t="c1"></th><th data-t="c2"></th><th data-t="c3"></th><th data-t="c4"></th></tr></thead><tbody id="all"></tbody></table></div></section>
@@ -44,11 +44,11 @@ ul{margin:0;padding-left:20px;display:grid;gap:8px;max-width:68ch}
 </div>
 <script>
 /*DATA*/
-const n=s=>DATA.countries.filter(c=>c.status===s).length;
+const n=s=>DATA.countries.filter(c=>c.status===s&&c.group==="EU").length;
 const T={it:{h1:"L'Unione Europea non ha valori di riferimento comuni",
 lead:`Un esame del sangue si legge confrontandolo con un intervallo. Nell'Unione quell'intervallo cambia da Paese a Paese. Su 27 Paesi, ${n("list")} hanno una lista nazionale per una parte degli esami e per ${n("none")} non abbiamo trovato niente.`,
 warn:"Prima versione del 31 dicembre 2026. Niente di trovato non vuol dire che non esista. Le letture sono di un programma e di un'AI: una persona deve ancora controllarle. Non serve a giudicare i propri esami: vale l'intervallo stampato sul referto.",
-h2a:"Chi li ha e chi no",list:"Lista nazionale",partial:"Lista parziale",study:"Studio nazionale, non una lista",local:"Solo studi locali",none:"Non trovato",
+eea:"* Spazio economico europeo, non Unione: mostrato e non contato.",h2a:"Chi li ha e chi no",list:"Lista nazionale",partial:"Lista parziale",study:"Studio nazionale, non una lista",local:"Solo studi locali",none:"Non trovato",
 who:"Chi",year:"Anno",tests:"Esami",origin:"Origine dei valori",read:"Che cosa abbiamo letto",src:"Apri la fonte",
 seen:{read:"il documento",summary:"solo il riassunto di una ricerca",abstract:"il riassunto dell'articolo",title:"solo il titolo",lead:"segnalato dalla ricerca con AI, da leggere"},
 h2f:"Chi li ha misurati e chi li ha copiati",fromlead:"Due valori uguali non sono due conferme, se uno ha copiato l'altro.",from:{own:"Misurati sulla propria popolazione",routine:"Calcolati dai risultati dei laboratori",shared:"Studio comune di più Paesi",compared:"Presi confrontandosi con altri Paesi",agreed:"Accordo fra esperti",literature:"Presi da libri e articoli",laboratories:"Raccolti dai laboratori",copied:"Copiati",not_stated:"Non lo dice"},h2b:"Lo stesso esame, Paese per Paese",cmp:"Per un adulto di 40 anni. Ogni barra va dal limite più basso al più alto.",lab:"Esame",k1:"documento nazionale",k2:"un solo ospedale tedesco",k3:"risultato giudicato in modo diverso secondo il Paese",
@@ -59,7 +59,7 @@ facts:["In Croazia la lista è obbligatoria per tutti i laboratori dal 2005 e na
 en:{h1:"The European Union has no common reference values",
 lead:`A blood test is read against an interval. In the Union that interval changes from country to country. Of 27 countries, ${n("list")} have a national list for a part of the tests, and for ${n("none")} we found nothing.`,
 warn:"First version, 31 December 2026. Nothing found does not mean that nothing exists. A program and an AI did the reading: a person has yet to check it. Do not use it to judge your own tests: the interval printed on your report is the one that counts.",
-h2a:"Who has them and who does not",list:"National list",partial:"Partial list",study:"National study, not a list",local:"Only local studies",none:"Not found",
+eea:"* European Economic Area, not the Union: shown and not counted.",h2a:"Who has them and who does not",list:"National list",partial:"Partial list",study:"National study, not a list",local:"Only local studies",none:"Not found",
 who:"Who",year:"Year",tests:"Tests",origin:"Where the values come from",read:"What we read",src:"Open the source",
 seen:{read:"the document",summary:"only the summary of a search",abstract:"the abstract of the article",title:"only the title",lead:"found by a search with an AI, still to be read"},
 h2f:"Who measured them and who copied them",fromlead:"Two equal values are not two confirmations, if one copied the other.",from:{own:"Measured on the own population",routine:"Computed from laboratory results",shared:"Study shared by several countries",compared:"Taken by comparing with other countries",agreed:"Agreement among experts",literature:"Taken from books and articles",laboratories:"Collected from laboratories",copied:"Copied",not_stated:"Not stated"},h2b:"The same test, country by country",cmp:"For an adult aged 40. Each bar goes from the lowest to the highest limit.",lab:"Test",k1:"national document",k2:"one German hospital",k3:"result judged differently depending on the country",
@@ -79,7 +79,7 @@ function plot(){const c=DATA.comparison[K],t=T[L],v=c.values,lo=Math.min(...v.ma
 const s=t.say(f(c.low_from),f(c.low_to),f(c.high_from),f(c.high_to),u).filter(Boolean).join(L==="it"?", e ":", and ");$("say").textContent=s?s[0].toUpperCase()+s.slice(1)+t.tail:t.eq;
 $("plot").innerHTML=v.map(x=>`<div class="r"><div class="n">${H[x.document]||x.countries.map(cn).join(", ")}</div><div class="track">${z(c.low_from,c.low_to)}${z(c.high_from,c.high_to)}<div class="bar${x.level==="hospital"?" h":""}" style="left:${p(x.low)}%;width:${(p(x.high)-p(x.low)).toFixed(2)}%"></div><span class="lab" style="right:calc(${(100-p(x.low)).toFixed(2)}% + 6px)">${f(x.low)}</span><span class="lab" style="left:calc(${p(x.high)}% + 6px)">${f(x.high)}</span></div></div>`).join("")}
 function draw(){const t=T[L];document.documentElement.lang=L;document.title=L==="it"?"Valori di riferimento UE":"EU reference values";document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t[e.dataset.t]);["it","en"].forEach(x=>$(x).setAttribute("aria-pressed",x===L));
-$("groups").innerHTML=["list","partial","study","local","none"].map(s=>`<div class="group"><h3>${t[s]} (${n(s)})</h3><div class="chips">${DATA.countries.filter(c=>c.status===s).map(c=>`<button data-c="${c.code}">${cn(c.code)}</button>`).join("")}</div></div>`).join("");
+$("groups").innerHTML=["list","partial","study","local","none"].map(s=>`<div class="group"><h3>${t[s]} (${n(s)})</h3><div class="chips">${DATA.countries.filter(c=>c.status===s).map(c=>`<button data-c="${c.code}">${cn(c.code)}${c.group==="EEA"?"*":""}</button>`).join("")}</div></div>`).join("");
 $("test").innerHTML=DATA.comparison.map((c,i)=>[name(c),i]).sort((a,b)=>a[0].localeCompare(b[0])).map(([x,i])=>`<option value="${i}">${x}</option>`).join("");$("test").value=K;
 const span=(a,b,u)=>a===b?`${f(a)}`:L==="it"?`da ${f(a)} a ${f(b)}`:`${f(a)} to ${f(b)}`;
 $("all").innerHTML=DATA.comparison.map(c=>`<tr><td>${name(c)}<br><span class="soft">${unit(c.unit)}</span></td><td>${span(c.low_from,c.low_to)}</td><td>${span(c.high_from,c.high_to)}</td><td>${f(c.widest_gap_percent)}%</td></tr>`).join("");

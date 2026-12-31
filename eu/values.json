@@ -848,7 +848,9 @@
   "high": "153",
   "countries": [
    "FI",
-   "SE"
+   "SE",
+   "NO",
+   "IS"
   ],
   "document": "nordic-blood",
   "level": "national",
@@ -863,7 +865,9 @@
   "high": "170",
   "countries": [
    "FI",
-   "SE"
+   "SE",
+   "NO",
+   "IS"
   ],
   "document": "nordic-blood",
   "level": "national",
@@ -878,7 +882,9 @@
   "high": "0.459",
   "countries": [
    "FI",
-   "SE"
+   "SE",
+   "NO",
+   "IS"
   ],
   "document": "nordic-blood",
   "level": "national",
@@ -893,7 +899,9 @@
   "high": "0.500",
   "countries": [
    "FI",
-   "SE"
+   "SE",
+   "NO",
+   "IS"
   ],
   "document": "nordic-blood",
   "level": "national",
@@ -908,7 +916,9 @@
   "high": "5.16",
   "countries": [
    "FI",
-   "SE"
+   "SE",
+   "NO",
+   "IS"
   ],
   "document": "nordic-blood",
   "level": "national",
@@ -923,7 +933,9 @@
   "high": "5.71",
   "countries": [
    "FI",
-   "SE"
+   "SE",
+   "NO",
+   "IS"
   ],
   "document": "nordic-blood",
   "level": "national",
@@ -938,7 +950,9 @@
   "high": "98",
   "countries": [
    "FI",
-   "SE"
+   "SE",
+   "NO",
+   "IS"
   ],
   "document": "nordic-blood",
   "level": "national",
@@ -953,7 +967,9 @@
   "high": "8.8",
   "countries": [
    "FI",
-   "SE"
+   "SE",
+   "NO",
+   "IS"
   ],
   "document": "nordic-blood",
   "level": "national",
@@ -968,7 +984,9 @@
   "high": "387",
   "countries": [
    "FI",
-   "SE"
+   "SE",
+   "NO",
+   "IS"
   ],
   "document": "nordic-blood",
   "level": "national",
@@ -983,7 +1001,9 @@
   "high": "348",
   "countries": [
    "FI",
-   "SE"
+   "SE",
+   "NO",
+   "IS"
   ],
   "document": "nordic-blood",
   "level": "national",
@@ -2524,7 +2544,9 @@
   "high": "45",
   "countries": [
    "FI",
-   "SE"
+   "SE",
+   "NO",
+   "IS"
   ],
   "document": "norip",
   "level": "national",
@@ -2539,7 +2561,9 @@
   "high": "25",
   "countries": [
    "FI",
-   "SE"
+   "SE",
+   "NO",
+   "IS"
   ],
   "document": "norip",
   "level": "national",
@@ -2554,7 +2578,9 @@
   "high": "6",
   "countries": [
    "FI",
-   "SE"
+   "SE",
+   "NO",
+   "IS"
   ],
   "document": "norip",
   "level": "national",
@@ -2569,7 +2595,9 @@
   "high": "34",
   "countries": [
    "FI",
-   "SE"
+   "SE",
+   "NO",
+   "IS"
   ],
   "document": "norip",
   "level": "national",
@@ -2584,7 +2612,9 @@
   "high": "4.6",
   "countries": [
    "FI",
-   "SE"
+   "SE",
+   "NO",
+   "IS"
   ],
   "document": "norip",
   "level": "national",
@@ -2599,7 +2629,9 @@
   "high": "2.51",
   "countries": [
    "FI",
-   "SE"
+   "SE",
+   "NO",
+   "IS"
   ],
   "document": "norip",
   "level": "national",
@@ -2614,7 +2646,9 @@
   "high": "90",
   "countries": [
    "FI",
-   "SE"
+   "SE",
+   "NO",
+   "IS"
   ],
   "document": "norip",
   "level": "national",
@@ -2629,7 +2663,9 @@
   "high": "100",
   "countries": [
    "FI",
-   "SE"
+   "SE",
+   "NO",
+   "IS"
   ],
   "document": "norip",
   "level": "national",
@@ -2644,7 +2680,9 @@
   "high": "0.94",
   "countries": [
    "FI",
-   "SE"
+   "SE",
+   "NO",
+   "IS"
   ],
   "document": "norip",
   "level": "national",
@@ -2659,7 +2697,9 @@
   "high": "145",
   "countries": [
    "FI",
-   "SE"
+   "SE",
+   "NO",
+   "IS"
   ],
   "document": "norip",
   "level": "national",
@@ -2674,7 +2714,9 @@
   "high": "6.4",
   "countries": [
    "FI",
-   "SE"
+   "SE",
+   "NO",
+   "IS"
   ],
   "document": "norip",
   "level": "national",
@@ -2689,7 +2731,9 @@
   "high": "8.1",
   "countries": [
    "FI",
-   "SE"
+   "SE",
+   "NO",
+   "IS"
   ],
   "document": "norip",
   "level": "national",
@@ -2704,7 +2748,9 @@
   "high": "350",
   "countries": [
    "FI",
-   "SE"
+   "SE",
+   "NO",
+   "IS"
   ],
   "document": "norip",
   "level": "national",
@@ -2719,7 +2765,9 @@
   "high": "480",
   "countries": [
    "FI",
-   "SE"
+   "SE",
+   "NO",
+   "IS"
   ],
   "document": "norip",
   "level": "national",

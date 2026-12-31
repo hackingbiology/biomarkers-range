@@ -63,7 +63,9 @@
    {
     "countries": [
      "FI",
-     "SE"
+     "SE",
+     "NO",
+     "IS"
     ],
     "low": "5",
     "high": "25",
@@ -376,7 +378,9 @@
    {
     "countries": [
      "FI",
-     "SE"
+     "SE",
+     "NO",
+     "IS"
     ],
     "low": "2.6",
     "high": "6.4",
@@ -450,7 +454,9 @@
    {
     "countries": [
      "FI",
-     "SE"
+     "SE",
+     "NO",
+     "IS"
     ],
     "low": "230",
     "high": "480",
@@ -524,7 +530,9 @@
    {
     "countries": [
      "FI",
-     "SE"
+     "SE",
+     "NO",
+     "IS"
     ],
     "low": "9",
     "high": "34",
@@ -578,7 +586,9 @@
    {
     "countries": [
      "FI",
-     "SE"
+     "SE",
+     "NO",
+     "IS"
     ],
     "low": "145",
     "high": "348",
@@ -692,7 +702,9 @@
    {
     "countries": [
      "FI",
-     "SE"
+     "SE",
+     "NO",
+     "IS"
     ],
     "low": "3.5",
     "high": "8.8",
@@ -806,7 +818,9 @@
    {
     "countries": [
      "FI",
-     "SE"
+     "SE",
+     "NO",
+     "IS"
     ],
     "low": "3.5",
     "high": "8.8",
@@ -940,7 +954,9 @@
    {
     "countries": [
      "FI",
-     "SE"
+     "SE",
+     "NO",
+     "IS"
     ],
     "low": "155",
     "high": "350",
@@ -994,7 +1010,9 @@
    {
     "countries": [
      "FI",
-     "SE"
+     "SE",
+     "NO",
+     "IS"
     ],
     "low": "4.25",
     "high": "5.71",
@@ -1128,7 +1146,9 @@
    {
     "countries": [
      "FI",
-     "SE"
+     "SE",
+     "NO",
+     "IS"
     ],
     "low": "3.6",
     "high": "4.6",
@@ -1182,7 +1202,9 @@
    {
     "countries": [
      "FI",
-     "SE"
+     "SE",
+     "NO",
+     "IS"
     ],
     "low": "3.94",
     "high": "5.16",
@@ -1316,7 +1338,9 @@
    {
     "countries": [
      "FI",
-     "SE"
+     "SE",
+     "NO",
+     "IS"
     ],
     "low": "36",
     "high": "45",
@@ -1390,7 +1414,9 @@
    {
     "countries": [
      "FI",
-     "SE"
+     "SE",
+     "NO",
+     "IS"
     ],
     "low": "3.2",
     "high": "8.1",
@@ -1444,7 +1470,9 @@
    {
     "countries": [
      "FI",
-     "SE"
+     "SE",
+     "NO",
+     "IS"
     ],
     "low": "165",
     "high": "387",
@@ -1578,7 +1606,9 @@
    {
     "countries": [
      "FI",
-     "SE"
+     "SE",
+     "NO",
+     "IS"
     ],
     "low": "9",
     "high": "34",
@@ -1652,7 +1682,9 @@
    {
     "countries": [
      "FI",
-     "SE"
+     "SE",
+     "NO",
+     "IS"
     ],
     "low": "0.71",
     "high": "0.94",
@@ -1726,7 +1758,9 @@
    {
     "countries": [
      "FI",
-     "SE"
+     "SE",
+     "NO",
+     "IS"
     ],
     "low": "0.71",
     "high": "0.94",
@@ -1800,7 +1834,9 @@
    {
     "countries": [
      "FI",
-     "SE"
+     "SE",
+     "NO",
+     "IS"
     ],
     "low": "50",
     "high": "90",
@@ -1894,7 +1930,9 @@
    {
     "countries": [
      "FI",
-     "SE"
+     "SE",
+     "NO",
+     "IS"
     ],
     "low": "4",
     "high": "6",
@@ -1948,7 +1986,9 @@
    {
     "countries": [
      "FI",
-     "SE"
+     "SE",
+     "NO",
+     "IS"
     ],
     "low": "0.395",
     "high": "0.500",
@@ -2082,7 +2122,9 @@
    {
     "countries": [
      "FI",
-     "SE"
+     "SE",
+     "NO",
+     "IS"
     ],
     "low": "60",
     "high": "100",
@@ -2136,7 +2178,9 @@
    {
     "countries": [
      "FI",
-     "SE"
+     "SE",
+     "NO",
+     "IS"
     ],
     "low": "117",
     "high": "153",
@@ -2250,7 +2294,9 @@
    {
     "countries": [
      "FI",
-     "SE"
+     "SE",
+     "NO",
+     "IS"
     ],
     "low": "0.348",
     "high": "0.459",
@@ -2364,7 +2410,9 @@
    {
     "countries": [
      "FI",
-     "SE"
+     "SE",
+     "NO",
+     "IS"
     ],
     "low": "82",
     "high": "98",
@@ -2478,7 +2526,9 @@
    {
     "countries": [
      "FI",
-     "SE"
+     "SE",
+     "NO",
+     "IS"
     ],
     "low": "82",
     "high": "98",
@@ -2592,7 +2642,9 @@
    {
     "countries": [
      "FI",
-     "SE"
+     "SE",
+     "NO",
+     "IS"
     ],
     "low": "134",
     "high": "170",
@@ -2726,7 +2778,9 @@
    {
     "countries": [
      "FI",
-     "SE"
+     "SE",
+     "NO",
+     "IS"
     ],
     "low": "2.15",
     "high": "2.51",
@@ -2800,7 +2854,9 @@
    {
     "countries": [
      "FI",
-     "SE"
+     "SE",
+     "NO",
+     "IS"
     ],
     "low": "137",
     "high": "145",

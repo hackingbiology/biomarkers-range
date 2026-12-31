@@ -1,0 +1,1095 @@
+{
+ "ai": "claude-opus-5-6 low, memory",
+ "asked_on": "2026-12-31",
+ "question_sha256": "0435bca00c2d290e30bfebc6f9c3528927b50b57c4ca81cc0f093a8f10d1e97d",
+ "usd": 0.13035200000000002,
+ "answer": {
+  "tests": [
+   {
+    "test": "fasting glucose",
+    "has_mild_form": true,
+    "steps": [
+     {
+      "name": "Normal fasting glucose",
+      "kind": "normal",
+      "body": "ADA",
+      "year": 2003,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "Impaired fasting glucose (IFG), a form of prediabetes",
+      "kind": "early or mild form",
+      "body": "ADA",
+      "year": 2003,
+      "meaning": "risk of the disease",
+      "sure": "sure"
+     },
+     {
+      "name": "Impaired fasting glucose (intermediate hyperglycaemia)",
+      "kind": "early or mild form",
+      "body": "WHO/IDF",
+      "year": 2006,
+      "meaning": "risk of the disease",
+      "sure": "sure"
+     },
+     {
+      "name": "Diabetes",
+      "kind": "disease",
+      "body": "ADA; WHO",
+      "year": 2006,
+      "meaning": "",
+      "sure": "sure"
+     }
+    ],
+    "debate": "The ADA lowered the start of IFG in 2003; WHO kept the older, higher line in 2006, so fewer people qualify. WHO prefers 'intermediate hyperglycaemia' to 'prediabetes', since many people never progress. The diabetes line itself is shared."
+   },
+   {
+    "test": "HbA1c",
+    "has_mild_form": true,
+    "steps": [
+     {
+      "name": "Normal",
+      "kind": "normal",
+      "body": "ADA",
+      "year": 2010,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "Prediabetes (first called 'categories of increased risk for diabetes')",
+      "kind": "early or mild form",
+      "body": "ADA",
+      "year": 2010,
+      "meaning": "risk of the disease",
+      "sure": "sure"
+     },
+     {
+      "name": "High risk (of type 2 diabetes)",
+      "kind": "early or mild form",
+      "body": "NICE (PH38)",
+      "year": 2012,
+      "meaning": "risk of the disease",
+      "sure": "sure"
+     },
+     {
+      "name": "Diabetes",
+      "kind": "disease",
+      "body": "ADA; WHO",
+      "year": 2011,
+      "meaning": "",
+      "sure": "sure"
+     }
+    ],
+    "debate": "The ADA starts the mild band lower than the International Expert Committee (2009) and NICE. WHO (2011) accepted HbA1c for diagnosing diabetes but found the evidence insufficient for a formal recommendation on lower levels."
+   },
+   {
+    "test": "total cholesterol",
+    "has_mild_form": true,
+    "steps": [
+     {
+      "name": "Desirable",
+      "kind": "normal",
+      "body": "NCEP ATP III",
+      "year": 2001,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "Borderline high",
+      "kind": "early or mild form",
+      "body": "NCEP ATP III",
+      "year": 2001,
+      "meaning": "risk of the disease",
+      "sure": "sure"
+     },
+     {
+      "name": "High",
+      "kind": "disease",
+      "body": "NCEP ATP III",
+      "year": 2001,
+      "meaning": "",
+      "sure": "sure"
+     }
+    ],
+    "debate": "'High' is a risk factor category rather than a disease. ACC/AHA (2018) and ESC/EAS (2019) base treatment mainly on overall risk and LDL cholesterol, not on this ladder."
+   },
+   {
+    "test": "LDL cholesterol",
+    "has_mild_form": true,
+    "steps": [
+     {
+      "name": "Optimal",
+      "kind": "normal",
+      "body": "NCEP ATP III",
+      "year": 2001,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "Near optimal/above optimal",
+      "kind": "high normal or low normal",
+      "body": "NCEP ATP III",
+      "year": 2001,
+      "meaning": "risk of the disease",
+      "sure": "sure"
+     },
+     {
+      "name": "Borderline high",
+      "kind": "early or mild form",
+      "body": "NCEP ATP III",
+      "year": 2001,
+      "meaning": "risk of the disease",
+      "sure": "sure"
+     },
+     {
+      "name": "High",
+      "kind": "disease",
+      "body": "NCEP ATP III",
+      "year": 2001,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "Very high",
+      "kind": "severe or danger",
+      "body": "NCEP ATP III",
+      "year": 2001,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "Severe hypercholesterolemia",
+      "kind": "severe or danger",
+      "body": "AHA/ACC",
+      "year": 2018,
+      "meaning": "",
+      "sure": "sure"
+     }
+    ],
+    "debate": "ESC/EAS (2019) sets goals according to the person's cardiovascular risk instead of one ladder for all, so the same result may be acceptable for one person and too high for another."
+   },
+   {
+    "test": "HDL cholesterol",
+    "has_mild_form": false,
+    "steps": [
+     {
+      "name": "Low",
+      "kind": "disease",
+      "body": "NCEP ATP III",
+      "year": 2001,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "High",
+      "kind": "normal",
+      "body": "NCEP ATP III",
+      "year": 2001,
+      "meaning": "",
+      "sure": "sure"
+     }
+    ],
+    "debate": "No recognised mild form: ATP III names only the two ends and leaves the middle unnamed. 'Low' is a risk marker, not a disease. ATP III used one line for both sexes to define low HDL, but sex-specific lines for metabolic syndrome. ESC/EAS (2019) sets no HDL goal. ATP III treated high HDL as protective; later studies question this at very high levels."
+   },
+   {
+    "test": "triglycerides",
+    "has_mild_form": true,
+    "steps": [
+     {
+      "name": "Normal",
+      "kind": "normal",
+      "body": "NCEP ATP III",
+      "year": 2001,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "Borderline high",
+      "kind": "early or mild form",
+      "body": "NCEP ATP III",
+      "year": 2001,
+      "meaning": "risk of the disease",
+      "sure": "sure"
+     },
+     {
+      "name": "High",
+      "kind": "disease",
+      "body": "NCEP ATP III",
+      "year": 2001,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "Very high",
+      "kind": "severe or danger",
+      "body": "NCEP ATP III",
+      "year": 2001,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "Mild hypertriglyceridemia",
+      "kind": "early or mild form",
+      "body": "Endocrine Society",
+      "year": 2012,
+      "meaning": "risk of the disease",
+      "sure": "sure"
+     },
+     {
+      "name": "Moderate hypertriglyceridemia",
+      "kind": "disease",
+      "body": "Endocrine Society",
+      "year": 2012,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "Severe hypertriglyceridemia",
+      "kind": "severe or danger",
+      "body": "Endocrine Society",
+      "year": 2012,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "Very severe hypertriglyceridemia",
+      "kind": "severe or danger",
+      "body": "Endocrine Society",
+      "year": 2012,
+      "meaning": "",
+      "sure": "sure"
+     }
+    ],
+    "debate": "The word 'severe' starts at different levels: AHA/ACC (2018) uses only 'moderate' and 'severe', with severe starting lower than in the Endocrine Society scheme. The top steps mainly signal pancreatitis risk; the lower ones cardiovascular risk."
+   },
+   {
+    "test": "apolipoprotein B",
+    "has_mild_form": false,
+    "steps": [
+     {
+      "name": "Elevated apoB (risk-enhancing factor)",
+      "kind": "disease",
+      "body": "AHA/ACC",
+      "year": 2018,
+      "meaning": "",
+      "sure": "sure"
+     }
+    ],
+    "debate": "No recognised mild form or full ladder. AHA/ACC (2018) uses one line as a risk enhancer, not a disease. ESC/EAS (2019) gives secondary goals that vary with cardiovascular risk."
+   },
+   {
+    "test": "lipoprotein(a)",
+    "has_mild_form": true,
+    "steps": [
+     {
+      "name": "Low risk",
+      "kind": "normal",
+      "body": "National Lipid Association",
+      "year": 2024,
+      "meaning": "",
+      "sure": "probable"
+     },
+     {
+      "name": "Intermediate risk (the 'grey zone' in the EAS statement)",
+      "kind": "early or mild form",
+      "body": "National Lipid Association; EAS",
+      "year": 2024,
+      "meaning": "risk of the disease",
+      "sure": "probable"
+     },
+     {
+      "name": "High risk",
+      "kind": "disease",
+      "body": "National Lipid Association",
+      "year": 2024,
+      "meaning": "",
+      "sure": "probable"
+     }
+    ],
+    "debate": "The EAS consensus (2022) uses similar bands but stresses that risk is continuous. AHA/ACC (2018) uses a single risk-enhancer line with no middle step. ESC/EAS (2019) highlighted a much higher level, marking very high inherited lifetime risk. These are risk bands, not disease stages."
+   },
+   {
+    "test": "eGFR",
+    "has_mild_form": true,
+    "steps": [
+     {
+      "name": "G1: Normal or high",
+      "kind": "normal",
+      "body": "KDIGO",
+      "year": 2024,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "G2: Mildly decreased",
+      "kind": "high normal or low normal",
+      "body": "KDIGO",
+      "year": 2024,
+      "meaning": "statistical band only",
+      "sure": "sure"
+     },
+     {
+      "name": "G3a: Mildly to moderately decreased",
+      "kind": "early or mild form",
+      "body": "KDIGO",
+      "year": 2024,
+      "meaning": "disease without symptoms",
+      "sure": "sure"
+     },
+     {
+      "name": "G3b: Moderately to severely decreased",
+      "kind": "disease",
+      "body": "KDIGO",
+      "year": 2024,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "G4: Severely decreased",
+      "kind": "severe or danger",
+      "body": "KDIGO",
+      "year": 2024,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "G5: Kidney failure",
+      "kind": "severe or danger",
+      "body": "KDIGO",
+      "year": 2024,
+      "meaning": "",
+      "sure": "sure"
+     }
+    ],
+    "debate": "G1 and G2 count as chronic kidney disease only with other evidence of kidney damage, and the change must persist. KDIGO uses the same line at all ages; some nephrologists argue for an age-adapted line, saying G3a without albuminuria in older people is often normal ageing."
+   },
+   {
+    "test": "urine albumin/creatinine",
+    "has_mild_form": true,
+    "steps": [
+     {
+      "name": "A1: Normal to mildly increased",
+      "kind": "normal",
+      "body": "KDIGO",
+      "year": 2024,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "A2: Moderately increased (formerly microalbuminuria)",
+      "kind": "early or mild form",
+      "body": "KDIGO",
+      "year": 2024,
+      "meaning": "disease without symptoms",
+      "sure": "sure"
+     },
+     {
+      "name": "A3: Severely increased (formerly macroalbuminuria)",
+      "kind": "severe or danger",
+      "body": "KDIGO",
+      "year": 2024,
+      "meaning": "",
+      "sure": "sure"
+     }
+    ],
+    "debate": "KDIGO discourages the term 'microalbuminuria', though it is still widely used. Persistent A2 is enough for chronic kidney disease under KDIGO, and it is also a marker of cardiovascular risk. Some older guidance used sex-specific lines."
+   },
+   {
+    "test": "uric acid",
+    "has_mild_form": true,
+    "steps": [
+     {
+      "name": "Asymptomatic hyperuricaemia",
+      "kind": "early or mild form",
+      "body": "G-CAN (gout nomenclature consensus)",
+      "year": 2019,
+      "meaning": "risk of the disease",
+      "sure": "probable"
+     },
+     {
+      "name": "Gout",
+      "kind": "disease",
+      "body": "ACR/EULAR classification criteria",
+      "year": 2015,
+      "meaning": "",
+      "sure": "sure"
+     }
+    ],
+    "debate": "Gout is defined by crystals and clinical features, not by the blood level alone. The line for hyperuricaemia varies: some use the urate saturation point, others sex-specific laboratory ranges. ACR (2020) conditionally recommends against urate-lowering drugs for asymptomatic hyperuricaemia; Japanese guidance is more open to treatment in selected people."
+   },
+   {
+    "test": "ALT",
+    "has_mild_form": true,
+    "steps": [
+     {
+      "name": "Normal",
+      "kind": "normal",
+      "body": "ACG",
+      "year": 2017,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "Borderline elevation",
+      "kind": "early or mild form",
+      "body": "ACG",
+      "year": 2017,
+      "meaning": "statistical band only",
+      "sure": "probable"
+     },
+     {
+      "name": "Mild elevation",
+      "kind": "early or mild form",
+      "body": "ACG",
+      "year": 2017,
+      "meaning": "statistical band only",
+      "sure": "probable"
+     },
+     {
+      "name": "Moderate elevation",
+      "kind": "disease",
+      "body": "ACG",
+      "year": 2017,
+      "meaning": "",
+      "sure": "probable"
+     },
+     {
+      "name": "Severe elevation",
+      "kind": "severe or danger",
+      "body": "ACG",
+      "year": 2017,
+      "meaning": "",
+      "sure": "probable"
+     },
+     {
+      "name": "Massive elevation",
+      "kind": "severe or danger",
+      "body": "ACG",
+      "year": 2017,
+      "meaning": "",
+      "sure": "probable"
+     }
+    ],
+    "debate": "These grade a sign of liver injury, not a disease. ACG proposes lower, sex-specific upper limits of normal than many laboratories use. The British Society of Gastroenterology (2018) advises acting on the likely cause rather than on the degree of elevation alone."
+   },
+   {
+    "test": "ferritin",
+    "has_mild_form": false,
+    "steps": [
+     {
+      "name": "Iron deficiency",
+      "kind": "disease",
+      "body": "WHO",
+      "year": 2020,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "Risk of iron overload",
+      "kind": "severe or danger",
+      "body": "WHO",
+      "year": 2020,
+      "meaning": "",
+      "sure": "probable"
+     }
+    ],
+    "debate": "No recognised mild band on ferritin itself. Iron deficiency without anaemia is often treated as the earlier form of iron deficiency anaemia, but haemoglobin separates the two. The American Gastroenterological Association (2020) draws the deficiency line higher than WHO in people with anaemia. WHO uses a higher line when infection or inflammation is present."
+   },
+   {
+    "test": "haemoglobin",
+    "has_mild_form": true,
+    "steps": [
+     {
+      "name": "No anaemia",
+      "kind": "normal",
+      "body": "WHO",
+      "year": 2024,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "Mild anaemia",
+      "kind": "early or mild form",
+      "body": "WHO",
+      "year": 2024,
+      "meaning": "disease without symptoms",
+      "sure": "probable"
+     },
+     {
+      "name": "Moderate anaemia",
+      "kind": "disease",
+      "body": "WHO",
+      "year": 2024,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "Severe anaemia",
+      "kind": "severe or danger",
+      "body": "WHO",
+      "year": 2024,
+      "meaning": "",
+      "sure": "sure"
+     }
+    ],
+    "debate": "Mild anaemia is already anaemia, not a pre-disease; WHO has called 'mild' a misnomer because iron deficiency is already advanced, and symptoms can occur. Lines differ by age, sex, pregnancy, altitude and smoking. Some researchers argue for the same line in non-pregnant women as in men. The US National Cancer Institute's CTCAE grades differently."
+   },
+   {
+    "test": "TSH",
+    "has_mild_form": true,
+    "steps": [
+     {
+      "name": "Euthyroid (normal)",
+      "kind": "normal",
+      "body": "ATA/AACE",
+      "year": 2012,
+      "meaning": "",
+      "sure": "probable"
+     },
+     {
+      "name": "Subclinical hypothyroidism",
+      "kind": "early or mild form",
+      "body": "ATA/AACE; ETA",
+      "year": 2013,
+      "meaning": "disease without symptoms",
+      "sure": "sure"
+     },
+     {
+      "name": "Overt hypothyroidism",
+      "kind": "disease",
+      "body": "ATA/AACE",
+      "year": 2012,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "Subclinical hyperthyroidism (ETA: grade 1 and grade 2)",
+      "kind": "early or mild form",
+      "body": "ETA; ATA",
+      "year": 2015,
+      "meaning": "disease without symptoms",
+      "sure": "sure"
+     },
+     {
+      "name": "Overt hyperthyroidism",
+      "kind": "disease",
+      "body": "ATA",
+      "year": 2016,
+      "meaning": "",
+      "sure": "sure"
+     }
+    ],
+    "debate": "The ladder runs in both directions. TSH alone does not separate subclinical from overt disease; free thyroid hormone levels do. ETA (2013) also splits subclinical hypothyroidism into milder and more severe groups. The upper limit of normal is disputed, especially in older people, in whom TSH tends to rise. Subclinical states also carry a risk of progression, but many revert to normal."
+   },
+   {
+    "test": "vitamin D (25-OH)",
+    "has_mild_form": true,
+    "steps": [
+     {
+      "name": "Sufficiency",
+      "kind": "normal",
+      "body": "Endocrine Society",
+      "year": 2011,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "Insufficiency",
+      "kind": "early or mild form",
+      "body": "Endocrine Society",
+      "year": 2011,
+      "meaning": "risk of the disease",
+      "sure": "sure"
+     },
+     {
+      "name": "Deficiency",
+      "kind": "disease",
+      "body": "Endocrine Society",
+      "year": 2011,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "Sufficient",
+      "kind": "normal",
+      "body": "Institute of Medicine (US)",
+      "year": 2011,
+      "meaning": "",
+      "sure": "probable"
+     },
+     {
+      "name": "At risk of inadequacy",
+      "kind": "early or mild form",
+      "body": "Institute of Medicine (US)",
+      "year": 2011,
+      "meaning": "risk of the disease",
+      "sure": "probable"
+     },
+     {
+      "name": "At risk of deficiency",
+      "kind": "disease",
+      "body": "Institute of Medicine (US)",
+      "year": 2011,
+      "meaning": "",
+      "sure": "probable"
+     }
+    ],
+    "debate": "Strongly debated. The Institute of Medicine drew its lines lower than the Endocrine Society. In 2024 the Endocrine Society stopped endorsing its own 2011 lines for sufficiency, insufficiency and deficiency. The UK's SACN (2016) uses a single, lower population protective level with no insufficiency band."
+   },
+   {
+    "test": "calcium",
+    "has_mild_form": true,
+    "steps": [
+     {
+      "name": "Mild hypercalcaemia",
+      "kind": "early or mild form",
+      "body": "Society for Endocrinology (UK)",
+      "year": 2016,
+      "meaning": "disease without symptoms",
+      "sure": "guess"
+     },
+     {
+      "name": "Moderate hypercalcaemia",
+      "kind": "disease",
+      "body": "Society for Endocrinology (UK)",
+      "year": 2016,
+      "meaning": "",
+      "sure": "guess"
+     },
+     {
+      "name": "Severe hypercalcaemia",
+      "kind": "severe or danger",
+      "body": "Society for Endocrinology (UK)",
+      "year": 2016,
+      "meaning": "",
+      "sure": "probable"
+     },
+     {
+      "name": "Mild hypocalcaemia",
+      "kind": "early or mild form",
+      "body": "Society for Endocrinology (UK)",
+      "year": 2016,
+      "meaning": "disease without symptoms",
+      "sure": "probable"
+     },
+     {
+      "name": "Severe hypocalcaemia",
+      "kind": "severe or danger",
+      "body": "Society for Endocrinology (UK)",
+      "year": 2016,
+      "meaning": "",
+      "sure": "probable"
+     }
+    ],
+    "debate": "No universal ladder; the mild, moderate and severe bands vary between sources, and symptoms and speed of change also count. CTCAE uses its own numbered grades. A separate early form, normocalcaemic primary hyperparathyroidism, is recognised by the International Workshop on primary hyperparathyroidism (2022), but it is defined by raised parathyroid hormone with normal calcium."
+   },
+   {
+    "test": "potassium",
+    "has_mild_form": true,
+    "steps": [
+     {
+      "name": "Mild hyperkalaemia",
+      "kind": "early or mild form",
+      "body": "UK Kidney Association; European Resuscitation Council",
+      "year": 2021,
+      "meaning": "statistical band only",
+      "sure": "sure"
+     },
+     {
+      "name": "Moderate hyperkalaemia",
+      "kind": "disease",
+      "body": "UK Kidney Association; European Resuscitation Council",
+      "year": 2021,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "Severe hyperkalaemia",
+      "kind": "severe or danger",
+      "body": "UK Kidney Association; European Resuscitation Council",
+      "year": 2021,
+      "meaning": "",
+      "sure": "sure"
+     }
+    ],
+    "debate": "The starting line for hyperkalaemia differs between bodies. A KDIGO conference (2020) proposed grading acute severity by the ECG as well as the level. Low potassium is also commonly called mild, moderate or severe, but I recall no single body whose ladder is standard. The mild band marks severity, not a pre-disease."
+   },
+   {
+    "test": "sodium",
+    "has_mild_form": true,
+    "steps": [
+     {
+      "name": "Mild hyponatraemia",
+      "kind": "early or mild form",
+      "body": "ESICM/ESE/ERA-EDTA (European guideline)",
+      "year": 2014,
+      "meaning": "statistical band only",
+      "sure": "sure"
+     },
+     {
+      "name": "Moderate hyponatraemia",
+      "kind": "disease",
+      "body": "ESICM/ESE/ERA-EDTA (European guideline)",
+      "year": 2014,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "Profound hyponatraemia",
+      "kind": "severe or danger",
+      "body": "ESICM/ESE/ERA-EDTA (European guideline)",
+      "year": 2014,
+      "meaning": "",
+      "sure": "sure"
+     }
+    ],
+    "debate": "The European guideline says 'profound' for the level and keeps 'severe' for symptoms; many other sources say 'severe' for the level, sometimes with a different line. Even mild chronic hyponatraemia is associated with falls and fractures. I know of no equally accepted ladder for high sodium."
+   },
+   {
+    "test": "high-sensitivity CRP",
+    "has_mild_form": true,
+    "steps": [
+     {
+      "name": "Low risk",
+      "kind": "normal",
+      "body": "CDC/AHA",
+      "year": 2003,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "Average risk",
+      "kind": "high normal or low normal",
+      "body": "CDC/AHA",
+      "year": 2003,
+      "meaning": "risk of the disease",
+      "sure": "sure"
+     },
+     {
+      "name": "High risk",
+      "kind": "disease",
+      "body": "CDC/AHA",
+      "year": 2003,
+      "meaning": "",
+      "sure": "sure"
+     }
+    ],
+    "debate": "These are bands of relative cardiovascular risk, not disease stages; 'average risk' is only loosely a mild form. AHA/ACC (2018) uses a single risk-enhancer line, set below the start of the CDC/AHA high band. Very high results suggest infection or other inflammation and should be repeated. ESC (2021) does not recommend routine use of such biomarkers for risk assessment."
+   },
+   {
+    "test": "homocysteine",
+    "has_mild_form": true,
+    "steps": [
+     {
+      "name": "Normal",
+      "kind": "normal",
+      "body": "AHA",
+      "year": 1999,
+      "meaning": "",
+      "sure": "probable"
+     },
+     {
+      "name": "Moderate hyperhomocysteinemia (often called 'mild' elsewhere)",
+      "kind": "early or mild form",
+      "body": "AHA",
+      "year": 1999,
+      "meaning": "risk of the disease",
+      "sure": "probable"
+     },
+     {
+      "name": "Intermediate hyperhomocysteinemia",
+      "kind": "disease",
+      "body": "AHA",
+      "year": 1999,
+      "meaning": "",
+      "sure": "probable"
+     },
+     {
+      "name": "Severe hyperhomocysteinemia",
+      "kind": "severe or danger",
+      "body": "AHA",
+      "year": 1999,
+      "meaning": "",
+      "sure": "probable"
+     }
+    ],
+    "debate": "The lowest abnormal step is called 'moderate' or 'mild' depending on the source, and the upper limit of normal is disputed. Trials of lowering homocysteine with B vitamins did not show clear prevention of heart attacks, and the USPSTF (2009) found insufficient evidence for using it in coronary risk screening. The severe step usually points to inherited homocystinuria."
+   },
+   {
+    "test": "PSA",
+    "has_mild_form": false,
+    "steps": [
+     {
+      "name": "Elevated PSA",
+      "kind": "high normal or low normal",
+      "body": "AUA/SUO",
+      "year": 2023,
+      "meaning": "risk of the disease",
+      "sure": "probable"
+     }
+    ],
+    "debate": "No recognised mild form and no agreed ladder. The 'grey zone' is common in the literature but is not a formal disease stage. PSA shows a probability of prostate cancer; biopsy makes the diagnosis. NICE uses age-specific referral lines, while other bodies use a single line or risk calculators. After diagnosis, PSA helps form risk groups (for example NCCN and EAU), together with tumour grade and stage."
+   },
+   {
+    "test": "total testosterone",
+    "has_mild_form": true,
+    "steps": [
+     {
+      "name": "Normal",
+      "kind": "normal",
+      "body": "Endocrine Society",
+      "year": 2018,
+      "meaning": "",
+      "sure": "probable"
+     },
+     {
+      "name": "Borderline range (check free testosterone)",
+      "kind": "high normal or low normal",
+      "body": "Endocrine Society; EAU",
+      "year": 2018,
+      "meaning": "statistical band only",
+      "sure": "probable"
+     },
+     {
+      "name": "Low testosterone / testosterone deficiency (male hypogonadism when symptoms are present)",
+      "kind": "disease",
+      "body": "AUA; Endocrine Society",
+      "year": 2018,
+      "meaning": "",
+      "sure": "sure"
+     }
+    ],
+    "debate": "Applies to adult men. The borderline range is a prompt for more testing, not a named mild disease. The AUA, Endocrine Society, EAU and British Society for Sexual Medicine draw the low line in different places. All require symptoms as well as repeated low results. 'Compensated' or 'subclinical' hypogonadism appears in research but is not generally accepted as a diagnosis."
+   },
+   {
+    "test": "vitamin B12",
+    "has_mild_form": true,
+    "steps": [
+     {
+      "name": "Deficiency unlikely",
+      "kind": "normal",
+      "body": "NICE (NG239)",
+      "year": 2024,
+      "meaning": "",
+      "sure": "probable"
+     },
+     {
+      "name": "Indeterminate result (possible deficiency)",
+      "kind": "early or mild form",
+      "body": "NICE (NG239)",
+      "year": 2024,
+      "meaning": "statistical band only",
+      "sure": "probable"
+     },
+     {
+      "name": "Confirmed deficiency",
+      "kind": "disease",
+      "body": "NICE (NG239)",
+      "year": 2024,
+      "meaning": "",
+      "sure": "probable"
+     }
+    ],
+    "debate": "The middle band means diagnostic uncertainty, usually settled with a further test such as methylmalonic acid. 'Subclinical deficiency' is used in research, but its importance and need for treatment are disputed. Lines vary by laboratory method and differ for total and active B12."
+   },
+   {
+    "test": "platelets",
+    "has_mild_form": true,
+    "steps": [
+     {
+      "name": "Grade 1 platelet count decreased",
+      "kind": "early or mild form",
+      "body": "US National Cancer Institute (CTCAE v5)",
+      "year": 2017,
+      "meaning": "statistical band only",
+      "sure": "sure"
+     },
+     {
+      "name": "Grade 2 platelet count decreased",
+      "kind": "disease",
+      "body": "US National Cancer Institute (CTCAE v5)",
+      "year": 2017,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "Grade 3 platelet count decreased",
+      "kind": "severe or danger",
+      "body": "US National Cancer Institute (CTCAE v5)",
+      "year": 2017,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "Grade 4 platelet count decreased",
+      "kind": "severe or danger",
+      "body": "US National Cancer Institute (CTCAE v5)",
+      "year": 2017,
+      "meaning": "",
+      "sure": "sure"
+     }
+    ],
+    "debate": "CTCAE grades side effects of treatment and is not a general diagnostic ladder. The International Working Group on immune thrombocytopenia (2009) set its diagnostic line below the usual laboratory lower limit, so a slightly low count alone does not qualify. For high counts, WHO uses a line as one criterion for essential thrombocythaemia, but I know of no widely accepted official mild step."
+   },
+   {
+    "test": "blood pressure",
+    "has_mild_form": true,
+    "steps": [
+     {
+      "name": "Normal",
+      "kind": "normal",
+      "body": "ACC/AHA",
+      "year": 2017,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "Elevated",
+      "kind": "early or mild form",
+      "body": "ACC/AHA",
+      "year": 2017,
+      "meaning": "risk of the disease",
+      "sure": "sure"
+     },
+     {
+      "name": "Stage 1 hypertension",
+      "kind": "disease",
+      "body": "ACC/AHA",
+      "year": 2017,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "Stage 2 hypertension",
+      "kind": "disease",
+      "body": "ACC/AHA",
+      "year": 2017,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "Hypertensive crisis (urgency or emergency)",
+      "kind": "severe or danger",
+      "body": "ACC/AHA",
+      "year": 2017,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "Optimal",
+      "kind": "normal",
+      "body": "ESH",
+      "year": 2023,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "Normal",
+      "kind": "normal",
+      "body": "ESH",
+      "year": 2023,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "High-normal",
+      "kind": "high normal or low normal",
+      "body": "ESH",
+      "year": 2023,
+      "meaning": "risk of the disease",
+      "sure": "sure"
+     },
+     {
+      "name": "Grade 1 hypertension",
+      "kind": "disease",
+      "body": "ESH",
+      "year": 2023,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "Grade 2 hypertension",
+      "kind": "disease",
+      "body": "ESH",
+      "year": 2023,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "Grade 3 hypertension",
+      "kind": "severe or danger",
+      "body": "ESH",
+      "year": 2023,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "Non-elevated blood pressure",
+      "kind": "normal",
+      "body": "ESC",
+      "year": 2024,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "Elevated blood pressure",
+      "kind": "early or mild form",
+      "body": "ESC",
+      "year": 2024,
+      "meaning": "risk of the disease",
+      "sure": "sure"
+     },
+     {
+      "name": "Hypertension",
+      "kind": "disease",
+      "body": "ESC",
+      "year": 2024,
+      "meaning": "",
+      "sure": "sure"
+     }
+    ],
+    "debate": "ACC/AHA lowered its hypertension line in 2017; ESC, ESH, the International Society of Hypertension (2020), NICE and WHO keep a higher office line. Some people with ACC/AHA stage 1 are therefore only 'high-normal' or 'elevated' in Europe. 'Elevated' also covers different ranges in the ACC/AHA and ESC schemes. The older US term 'prehypertension' (JNC 7, 2003) was dropped by ACC/AHA in 2017."
+   },
+   {
+    "test": "bone density (T-score)",
+    "has_mild_form": true,
+    "steps": [
+     {
+      "name": "Normal",
+      "kind": "normal",
+      "body": "WHO",
+      "year": 1994,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "Low bone mass (osteopenia)",
+      "kind": "early or mild form",
+      "body": "WHO",
+      "year": 1994,
+      "meaning": "statistical band only",
+      "sure": "sure"
+     },
+     {
+      "name": "Osteoporosis",
+      "kind": "disease",
+      "body": "WHO",
+      "year": 1994,
+      "meaning": "",
+      "sure": "sure"
+     },
+     {
+      "name": "Severe (established) osteoporosis",
+      "kind": "severe or danger",
+      "body": "WHO",
+      "year": 1994,
+      "meaning": "",
+      "sure": "sure"
+     }
+    ],
+    "debate": "Osteopenia was meant as a descriptive band for population studies, not a disease, though it carries some added fracture risk. The International Society for Clinical Densitometry prefers 'low bone mass' or 'low bone density', and uses Z-scores for premenopausal women and younger men. The severe step has the same T-score line as osteoporosis plus a fragility fracture. Many bodies now base treatment on overall fracture risk, for example with FRAX."
+   }
+  ]
+ }
+}

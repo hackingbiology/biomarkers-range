@@ -29,7 +29,7 @@ SLUGS = {"creatinine-serum": "creatinine", "uric-acid": "uric-acid", "sodium-ser
          "magnesium-serum": "magnesium", "albumin-serum": "albumin", "serum-iron": "iron", "urea": "urea", "total-bilirubin": "bilirubin", "glucose-fasting": "glucose",
          "hemoglobin": "hemoglobin", "hematocrit": "hematocrit", "rbc": "rbc", "wbc": "wbc", "platelet-count": "platelets", "mcv": "mcv",
          "neutrophils-absolute": "neutrophils", "lymphocytes-absolute": "lymphocytes"}
-PLACES = {"norip": ["FI", "SE"], "mhh": ["DE"], "ulm": ["DE"], "essen": ["DE"]}
+PLACES = {"norip": ["FI", "SE", "NO", "IS"], "mhh": ["DE"], "ulm": ["DE"], "essen": ["DE"]}
 STATUS = ["list", "partial", "study", "local", "none"]
 
 
@@ -110,21 +110,23 @@ def compare(values: list[dict]) -> list[dict]:
 
 
 def readme(countries: list[dict], comparison: list[dict], documents: dict) -> str:
-    count = {s: [c for c in countries if c["status"] == s] for s in STATUS}
+    union = [c for c in countries if c["group"] == "EU"]
+    count = {s: [c for c in union if c["status"] == s] for s in STATUS}
+    shown = {s: [c for c in countries if c["status"] == s] for s in STATUS}
     title = {"list": "A national list", "partial": "A partial list", "study": "A national study, not a list", "local": "Only local studies", "none": "Nothing found"}
     out = ["# Reference values in the European Union", "", "Written by `scripts/eu.py`. The page is `index.html`; the data are the `.json` files.", "",
-           "**There is no list of the European Union.** " + "; ".join(f"{title[s].lower()}: {len(count[s])}" for s in STATUS) + ", out of 27 countries.", "",
+           "**There is no list of the European Union.** " + "; ".join(f"{title[s].lower()}: {len(count[s])}" for s in STATUS) + ", out of 27 countries. Norway, Iceland and Liechtenstein, in the European Economic Area, are shown and not counted.", "",
            "\"Nothing found\" means that our searches found nothing. It does not prove that nothing exists: tell us in an issue.", "",
            "| Country | What there is | Who, year | Tests | Where the values come from | Notes | Link |", "|---|---|---|---|---|---|---|"]
     for s in STATUS:
-        out += [f"| {c['name']} | **{title[s]}** | {c['who'] or '—'}{', ' + str(c['year']) if c['year'] else ''} | {c['tests'] or '—'} | {c['origin'] or '—'} | {c['note']} | {f'[source]({c["url"]})' if c['url'] else '—'} |" for c in count[s]]
+        out += [f"| {c['name']}{' (EEA)' if c['group'] == 'EEA' else ''} | **{title[s]}** | {c['who'] or '—'}{', ' + str(c['year']) if c['year'] else ''} | {c['tests'] or '—'} | {c['origin'] or '—'} | {c['note']} | {f'[source]({c["url"]})' if c['url'] else '—'} |" for c in shown[s]]
     out += ["", "## The same test, compared", "", "For an adult aged 40. Only national documents. *Widest gap* is the larger of the two differences, between the lowest and highest lower limit or upper limit, as a share of the highest.", "",
             "| Test | Sex | Unit | Lower limit | Upper limit | Widest gap | By document |", "|---|---|---|---|---|---|---|"]
     for c in comparison:
         each = "; ".join(f"{'/'.join(v['countries'])} {v['low']}–{v['high']}" for v in c["values"] if v["level"] != "hospital")
         out.append(f"| {c['measure']} | {c['sex']} | {c['unit']} | {c['low_from']} to {c['low_to']} | {c['high_from']} to {c['high_to']} | {c['widest_gap_percent']}% | {each} |")
     out += ["", "## Documents", ""] + [f"- **{'/'.join(d['countries'])}** [{d['title']}]({d['url']}), {d['year']}. Origin of the values: {d['origin']}." for d in documents.values()]
-    out += [f"- **DE, FI/SE chemistry** {LABS['name']}, commit `{LABS['commit'][:7]}`, https://github.com/caraulani/lab-reference-ranges. The three German sources are single hospitals: shown, never counted as national.", ""]
+    out += [f"- **DE, Nordic chemistry** {LABS['name']}, commit `{LABS['commit'][:7]}`, https://github.com/caraulani/lab-reference-ranges. The three German sources are single hospitals: shown, never counted as national.", ""]
     return "\n".join(out)
 
 
@@ -132,8 +134,8 @@ def main() -> int:
     if "--fetch" in sys.argv and fetch():
         return 1
     countries, documents, values = load("countries.json"), load("documents.json"), load("values.json")
-    if len({c["code"] for c in countries}) != 27:
-        raise ValueError("the European Union has 27 countries")
+    if (len({c["code"] for c in countries if c["group"] == "EU"}), sum(c["group"] == "EEA" for c in countries)) != (27, 3):
+        raise ValueError("27 countries of the Union and 3 of the European Economic Area")
     comparison = compare(values)
     page = (EU / "page.template.html").read_text(encoding="utf-8").replace("/*DATA*/", "const DATA=" + json.dumps({"countries": countries, "comparison": comparison, "documents": documents}, ensure_ascii=False).replace("</", "<\\/") + ";")
     page = '<!doctype html>\n<html lang="it">\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n' + page

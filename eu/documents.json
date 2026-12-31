@@ -38,7 +38,9 @@
  "nordic-blood": {
   "countries": [
    "FI",
-   "SE"
+   "SE",
+   "NO",
+   "IS"
   ],
   "title": "NORIP, blood cells",
   "url": "http://nyenga.net/norip/SJCLI/final/hem.pdf",

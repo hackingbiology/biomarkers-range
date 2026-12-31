@@ -1,0 +1,14 @@
+{
+ "lipids": {
+  "name": "Cholesterol panel",
+  "always": [
+   "total-cholesterol",
+   "ldl-cholesterol",
+   "hdl-cholesterol",
+   "triglycerides",
+   "apob",
+   "lipoprotein-a"
+  ],
+  "rule": "Decided by Fabio on 2026-12-31: a table or page that shows cholesterol always shows ApoB and Lp(a) too, also when a source gives no value for them."
+ }
+}

@@ -16,7 +16,8 @@
   "tests_it": "biochimica generale ed ematologia",
   "origin_it": "popolazione propria, Zagabria e dintorni",
   "from": "own",
-  "from_whom": null
+  "from_whom": null,
+  "group": "EU"
  },
  {
   "code": "DK",
@@ -35,7 +36,8 @@
   "tests_it": "25 esami di chimica",
   "origin_it": "studio nordico NORIP, con modifiche",
   "from": "shared",
-  "from_whom": "NORIP"
+  "from_whom": "NORIP",
+  "group": "EU"
  },
  {
   "code": "FI",
@@ -54,7 +56,8 @@
   "tests_it": "25 esami di chimica e l'emocromo",
   "origin_it": "studio proprio in cinque Paesi nordici",
   "from": "shared",
-  "from_whom": "NORIP"
+  "from_whom": "NORIP",
+  "group": "EU"
  },
  {
   "code": "SE",
@@ -73,7 +76,8 @@
   "tests_it": "25 esami di chimica e l'emocromo",
   "origin_it": "studio proprio in cinque Paesi nordici",
   "from": "shared",
-  "from_whom": "NORIP"
+  "from_whom": "NORIP",
+  "group": "EU"
  },
  {
   "code": "IE",
@@ -92,7 +96,8 @@
   "tests_it": "circa 10 esami di chimica",
   "origin_it": "confronto con Regno Unito, Australia e Nuova Zelanda",
   "from": "compared",
-  "from_whom": "UK, AU, NZ"
+  "from_whom": "UK, AU, NZ",
+  "group": "EU"
  },
  {
   "code": "DE",
@@ -111,7 +116,8 @@
   "tests_it": "solo enzimi",
   "origin_it": "accordo fra società scientifica e industria",
   "from": "agreed",
-  "from_whom": null
+  "from_whom": null,
+  "group": "EU"
  },
  {
   "code": "ES",
@@ -130,7 +136,8 @@
   "tests_it": "emocromo",
   "origin_it": "copiati dal manuale britannico di Dacie e Lewis",
   "from": "copied",
-  "from_whom": "Dacie and Lewis, UK"
+  "from_whom": "Dacie and Lewis, UK",
+  "group": "EU"
  },
  {
   "code": "SI",
@@ -149,7 +156,8 @@
   "tests_it": "emocromo",
   "origin_it": "copiati da due manuali britannici",
   "from": "copied",
-  "from_whom": "Dacie and Lewis, and Bain, UK"
+  "from_whom": "Dacie and Lewis, and Bain, UK",
+  "group": "EU"
  },
  {
   "code": "EE",
@@ -168,7 +176,8 @@
   "tests_it": "emocromo, 22 misure",
   "origin_it": "studio proprio, 259 adulti",
   "from": "own",
-  "from_whom": null
+  "from_whom": null,
+  "group": "EU"
  },
  {
   "code": "FR",
@@ -187,7 +196,8 @@
   "tests_it": "emocromo",
   "origin_it": "studio proprio, 33.258 adulti",
   "from": "own",
-  "from_whom": null
+  "from_whom": null,
+  "group": "EU"
  },
  {
   "code": "BE",
@@ -206,7 +216,8 @@
   "tests_it": "emocromo",
   "origin_it": "studio proprio in più ospedali",
   "from": "own",
-  "from_whom": null
+  "from_whom": null,
+  "group": "EU"
  },
  {
   "code": "NL",
@@ -225,7 +236,8 @@
   "tests_it": "18 esami di chimica",
   "origin_it": "dati di routine: 7.574.327 risultati di 16 laboratori",
   "from": "routine",
-  "from_whom": null
+  "from_whom": null,
+  "group": "EU"
  },
  {
   "code": "IT",
@@ -244,7 +256,8 @@
   "tests_it": "piastrine, TSH, tipi di linfociti, troponina",
   "origin_it": "popolazione propria: 40.987 persone per le piastrine, 146.801 risultati per il TSH",
   "from": "own",
-  "from_whom": null
+  "from_whom": null,
+  "group": "EU"
  },
  {
   "code": "PT",
@@ -263,7 +276,8 @@
   "tests_it": "tabella ampia: chimica, ormoni, emocromo",
   "origin_it": "non dichiarata",
   "from": "not_stated",
-  "from_whom": null
+  "from_whom": null,
+  "group": "EU"
  },
  {
   "code": "LV",
@@ -282,7 +296,8 @@
   "tests_it": "vitamina B12",
   "origin_it": "dati di routine, 132.379 pazienti",
   "from": "routine",
-  "from_whom": null
+  "from_whom": null,
+  "group": "EU"
  },
  {
   "code": "CZ",
@@ -301,7 +316,8 @@
   "tests_it": "emocromo; un secondo documento per la coagulazione",
   "origin_it": "accordo della società scientifica",
   "from": "agreed",
-  "from_whom": null
+  "from_whom": null,
+  "group": "EU"
  },
  {
   "code": "PL",
@@ -320,7 +336,8 @@
   "tests_it": "emocromo",
   "origin_it": "letteratura; non misurati sulla popolazione polacca",
   "from": "literature",
-  "from_whom": null
+  "from_whom": null,
+  "group": "EU"
  },
  {
   "code": "AT",
@@ -339,7 +356,8 @@
   "tests_it": "una pagina per ogni esame",
   "origin_it": "manuali, senza dire quali",
   "from": "literature",
-  "from_whom": null
+  "from_whom": null,
+  "group": "EU"
  },
  {
   "code": "BG",
@@ -358,7 +376,8 @@
   "tests_it": "rame, zinco, selenio, magnesio; epcidina",
   "origin_it": "popolazione propria, 120 persone",
   "from": "own",
-  "from_whom": null
+  "from_whom": null,
+  "group": "EU"
  },
  {
   "code": "CY",
@@ -377,7 +396,8 @@
   "tests_it": null,
   "origin_it": null,
   "from": null,
-  "from_whom": null
+  "from_whom": null,
+  "group": "EU"
  },
  {
   "code": "GR",
@@ -396,7 +416,8 @@
   "tests_it": null,
   "origin_it": null,
   "from": null,
-  "from_whom": null
+  "from_whom": null,
+  "group": "EU"
  },
  {
   "code": "HU",
@@ -415,7 +436,8 @@
   "tests_it": "vitamina E",
   "origin_it": "popolazione propria",
   "from": "own",
-  "from_whom": null
+  "from_whom": null,
+  "group": "EU"
  },
  {
   "code": "LT",
@@ -434,7 +456,8 @@
   "tests_it": null,
   "origin_it": null,
   "from": null,
-  "from_whom": null
+  "from_whom": null,
+  "group": "EU"
  },
  {
   "code": "LU",
@@ -453,7 +476,8 @@
   "tests_it": "fegato, tiroide, anemia",
   "origin_it": "per il fegato, valori raccolti da sei laboratori",
   "from": "laboratories",
-  "from_whom": null
+  "from_whom": null,
+  "group": "EU"
  },
  {
   "code": "MT",
@@ -472,7 +496,8 @@
   "tests_it": null,
   "origin_it": null,
   "from": "copied",
-  "from_whom": "centres abroad, not named"
+  "from_whom": "centres abroad, not named",
+  "group": "EU"
  },
  {
   "code": "RO",
@@ -491,7 +516,8 @@
   "tests_it": "creatinina",
   "origin_it": "dati di routine",
   "from": "routine",
-  "from_whom": null
+  "from_whom": null,
+  "group": "EU"
  },
  {
   "code": "SK",
@@ -510,6 +536,67 @@
   "tests_it": null,
   "origin_it": null,
   "from": "copied",
-  "from_whom": "EAS and EFLM, for blood fats only"
+  "from_whom": "EAS and EFLM, for blood fats only",
+  "group": "EU"
+ },
+ {
+  "code": "NO",
+  "name": "Norway",
+  "name_it": "Norvegia",
+  "status": "list",
+  "who": "Nordic societies of clinical chemistry (NORIP)",
+  "year": 2004,
+  "tests": "25 chemistry tests and the blood count",
+  "origin": "own study in five Nordic countries",
+  "note": "Took part in the Nordic study. We did not yet look for the list in force today.",
+  "note_it": "Ha partecipato allo studio nordico. Non abbiamo ancora cercato la lista in vigore oggi.",
+  "url": "http://nyenga.net/norip/SJCLI/final/main.pdf",
+  "seen": "read",
+  "searched_on": "2026-12-31",
+  "tests_it": "25 esami di chimica e l'emocromo",
+  "origin_it": "studio proprio in cinque Paesi nordici",
+  "from": "shared",
+  "from_whom": "NORIP",
+  "group": "EEA"
+ },
+ {
+  "code": "IS",
+  "name": "Iceland",
+  "name_it": "Islanda",
+  "status": "list",
+  "who": "Nordic societies of clinical chemistry (NORIP)",
+  "year": 2004,
+  "tests": "25 chemistry tests and the blood count",
+  "origin": "own study in five Nordic countries",
+  "note": "Took part in the Nordic study. We did not yet look for the list in force today.",
+  "note_it": "Ha partecipato allo studio nordico. Non abbiamo ancora cercato la lista in vigore oggi.",
+  "url": "http://nyenga.net/norip/SJCLI/final/main.pdf",
+  "seen": "read",
+  "searched_on": "2026-12-31",
+  "tests_it": "25 esami di chimica e l'emocromo",
+  "origin_it": "studio proprio in cinque Paesi nordici",
+  "from": "shared",
+  "from_whom": "NORIP",
+  "group": "EEA"
+ },
+ {
+  "code": "LI",
+  "name": "Liechtenstein",
+  "name_it": "Liechtenstein",
+  "status": "none",
+  "who": null,
+  "year": null,
+  "tests": null,
+  "origin": null,
+  "note": "Not searched yet.",
+  "note_it": "Non ancora cercato.",
+  "url": null,
+  "seen": "summary",
+  "searched_on": "2026-12-31",
+  "tests_it": null,
+  "origin_it": null,
+  "from": null,
+  "from_whom": null,
+  "group": "EEA"
  }
 ]

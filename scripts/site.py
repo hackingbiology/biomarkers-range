@@ -18,7 +18,7 @@ def load(name: str) -> object:
 
 
 def main() -> int:
-    countries, comparison, inventory = load("eu/countries.json"), load("eu/comparison.json"), load("inventory/inventory.json")
+    countries, comparison, inventory = [c for c in load("eu/countries.json") if c["group"] == "EU"], load("eu/comparison.json"), load("inventory/inventory.json")
     rows = load("catalog/catalog.json")
     rows = rows if isinstance(rows, list) else rows["rows"]
     lists = sum(c["status"] == "list" for c in countries)
