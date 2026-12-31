@@ -15,7 +15,7 @@ Version 0.1, 2026-12-31. Read: AI4L 3.0.1 (`9f31728`, MIT, Forever Healthy): `ER
 
 **So:** the method exists and is theirs; optimal values with a quotation exist and are Biokub's. We do not do either again. What we did not find anywhere: official values of several regions beside optimal ones, each voice kept apart, checked by an audit, and joined to compounds and diseases. That is the value, and its first user is AI4L itself.
 
-**When to stop:** if Forever Healthy says that they are doing the same, we give them what we have and work on theirs.
+**Decided by Fabio on 2026-12-31:** we build it ourselves with their method, without asking first. If something like it comes out in the meantime, we compare and join what is useful.
 
 ## 1. How AI4L works, and what we keep
 | Part of AI4L | We |
@@ -114,6 +114,40 @@ The skill does not start from zero. For each marker a program builds a **dossier
 - two runs on the same marker give the same rows for official values
 - a person reads the first three reviews and signs what was checked
 
+## 6b. Several AIs, compared
+Decided by Fabio on 2026-12-31: beside the AIs that AI4L already supports, the medical ones, all the Chinese ones we can reach, and the one made with David Sinclair. The prototype starts with Claude; the others follow with the same prompt. List with facts and addresses: [`method/ais.json`](../method/ais.json), read on 2026-12-31. **None but Claude was tried yet.**
+
+| AI | By | Kind | Licence | Size | Way to use it | State |
+|---|---|---|---|---|---|---|
+| [Claude Opus 5.6](https://claude.com/claude-code) | Anthropic | general | service | not public | Claude Code | in use |
+| [GPT (Codex)](https://github.com/forever-healthy/AI4L) | OpenAI | general | service | not public | Codex, with an account | after the prototype |
+| [Gemini (Antigravity)](https://github.com/forever-healthy/AI4L) | Google | general | service | not public | Antigravity, with an account | after the prototype |
+| [Grok](https://github.com/forever-healthy/AI4L) | xAI | general | service | not public | Grok Build, with an account | after the prototype |
+| [DeepSeek, Kimi, Nemotron, Inkling](https://github.com/forever-healthy/AI4L) | several | general | to read for each | not public | OpenCode | after the prototype |
+| [LingSante 3.1 flash](https://huggingface.co/inclusionAI/LingSante-3.1-flash) | Ant Group (inclusionAI) | medical | MIT | 572 billion parameters | API of a provider named on its page, or rented machines | first of the medical ones |
+| [AntAngelMed](https://huggingface.co/MedAIBase/AntAngelMed) | Ant Group and Zhejiang health information centre (MedAIBase) | medical | Apache 2.0 | 103 billion parameters | public trial page, or rented machine | first of the medical ones |
+| [Baichuan M3](https://huggingface.co/baichuan-inc/Baichuan-M3-235B) | Baichuan | medical | Apache 2.0 | 235 billion parameters | public service ying.ai, or rented machine | to try |
+| [HuatuoGPT 3 (27B)](https://huggingface.co/FreedomIntelligence/HuatuoGPT-3-27B) | FreedomIntelligence | medical | Apache 2.0 | 27 billion, by its name | rented machine | to try |
+| [Hulu-Med](https://huggingface.co/ZJU-AI4H/Hulu-Med-32B) | Zhejiang University (ZJU-AI4H) | medical | Apache 2.0 | from 4 to 235 billion, by their names | rented machine | to try |
+| [Lingshu](https://huggingface.co/lingshu-medical-mllm/Lingshu-32B) | lingshu-medical-mllm | medical, also images | MIT | 7 and 32 billion, by their names | rented machine | later |
+| [MedGemma 2 (26B)](https://huggingface.co/google/medgemma-2-26B-A4B-it) | Google | medical | Google's own terms, to accept | 26 billion parameters | rented machine | to try |
+| [Longevity Grok (PLSI)](https://github.com/Insilico-org/plsi) | Insilico Medicine with David Sinclair | longevity, a set of agents on Grok | MIT for the code | not public | Grok Bot, with an xAI account | needs an account |
+
+**Three jobs, because they are not good at the same thing**
+| Job | Who |
+|---|---|
+| Search, open pages, write and audit the review | AIs with web search and tools |
+| **Second reader:** gets the passage of a source and the row taken from it. Same test? Right group? Usual value, limit or goal? Any condition forgotten? | the medical AIs, also without web |
+| **Leads:** which diseases, medicines and compounds change this test? | the medical AIs, in English and in Chinese |
+
+A model without web search quotes from memory: its numbers are never used, not even as leads for a value.
+
+**The comparison is made by a program**, on the same five markers, three times for each AI: how many of the values already checked it finds; how many quotations are not in the source; how many wrong rows, put there on purpose, the second reader catches; how many leads hold after reading; whether it says the same thing three times; cost and time. Agreement between AIs is shown and is never a proof. The published result has day and version, because models change.
+
+**Longevity Grok is not Sinclair.** What it says is the answer of a program. Sinclair's own opinion comes only from his words (#7).
+
+**Where they can run.** Not on our two servers: no graphics card. For the big ones: public trial pages by hand, then an API or a machine rented for a few hours. Each needs its terms read first, and a cost agreed. We send only questions on published values, never data of a person.
+
 ## 7. Steps
 | By | Step |
 |---|---|
@@ -123,6 +157,7 @@ The skill does not start from zero. For each marker a program builds a **dossier
 | 9 January | hematocrit: full run, cost and defects |
 | 12 January | creatinine and HbA1c; two runs compared; prompt corrected |
 | 14 January | ApoB and vitamin D; page on the site |
+| 15 January | first comparison with the medical AIs that can be used by hand |
 | 15 January | text of the proposal for AI4L, ready to be read by Fabio |
 
 The dates hold if the weekly limit allows them: the first run will tell.
@@ -134,4 +169,4 @@ AI4L asks to start from its GitHub Discussions. We would offer, in this order: (
 - **The AI remembers our own catalog or the usual web lists.** The creator works blind and every number needs an opened source.
 - **The audit passes because writer and auditor make the same mistake.** The program checks numbers; a person reads the first reviews.
 - **Cost.** AI4L uses 500 audit items and several rounds. `BR.md` starts with about 60.
-- **They are preparing something similar** (Health Plus). Better to ask early than to do it twice: Fabio decides when.
+- **They are preparing something similar** (Health Plus). We look at their releases every week.
