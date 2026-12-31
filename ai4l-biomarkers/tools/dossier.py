@@ -15,7 +15,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 OTHER_NAMES = {"lipoprotein-a": ["lipoprotein a", "lipoprotein(a)", "lp(a)"], "ldl-cholesterol": ["ldl cholesterol", "ldl-c"],"hba1c": ["hba1c", "hemoglobin a1c", "glycated hemoglobin"], "apob": ["apob", "apolipoprotein b"], "hematocrit": ["hematocrit"], "creatinine": ["creatinine", "serum creatinine", "creatinine with egfr"],
-               "vitamin-d": ["vitamin d (25-oh)", "25-hydroxyvitamin d", "vitamin d"]}
+               "vitamin-d": ["vitamin d (25-oh)", "25-hydroxyvitamin d", "vitamin d"],
+               "egfr": ["egfr", "creatinine with egfr", "estimated glomerular filtration rate"], "uacr": ["uacr", "urine albumin/creatinine", "albumin/creatinine ratio"],
+               "hemoglobin": ["hemoglobin", "haemoglobin"], "vitamin-b12": ["vitamin b12", "cobalamin"], "hs-crp": ["hs-crp", "high-sensitivity crp", "crp"]}
 
 
 def load(name: str, empty: object) -> object:

@@ -9,6 +9,8 @@ import json
 import sys
 from pathlib import Path
 
+from table import tests
+
 ROOT = Path(__file__).resolve().parent.parent
 REPO = "https://github.com/hackingbiology/biomarkers-range"
 
@@ -24,13 +26,15 @@ def main() -> int:
     lists = sum(c["status"] == "list" for c in countries)
     none = sum(c["status"] == "none" for c in countries)
     used = sum(i["use"] == "in use" for i in inventory)
+    reviews = tests()
     parts = [
         ("How it works", "how/", "Present state", "The method, from the search to the final value: kinds of value, mild steps before a disease, what each organisation says, differences within Europe, what is not solid yet. Also in Italian.", "Read the explanation"),
         ("European Union", "eu/", "First version", f"Who has reference values, where they come from, how much they differ. 27 countries: {lists} with a national list, {none} where we found nothing. {len(comparison)} comparisons.", "Open the page"),
+        ("Every value, every source", "table/", "First version", f"{sum(len(t['rows']) for t in reviews)} values for {len(reviews)} tests, side by side: who says it, for whom, what it rests on, with the quotation. World, Europe, United States, China, then single countries. Not read by a person yet.", "Open the table"),
         ("Catalog of values", f"{REPO}/blob/main/catalog/README.md", "Growing", f"{len(rows)} values for {len({r['measure'] for r in rows})} tests, each with who says it and for whom.", "Open the catalog"),
         ("Sources", f"{REPO}/blob/main/inventory/README.md", "Growing", f"{len(inventory)} sources and projects found, {used} in use, each with its limits.", "Open the inventory"),
         ("Optimal values for longevity", f"{REPO}/issues/7", "Being prepared", "What scientists, doctors and well-known voices call optimal, with their exact words, beside the official values.", "Follow the work"),
-        ("AI for Longevity Biomarkers", f"{REPO}/tree/main/ai4l-biomarkers/creation", "First trials", "A review of one test, written by an AI, checked by a program and audited by another AI, after the open method AI4L of Forever Healthy. First tests: HbA1c and ApoB. No person has read them yet. Our proposal, not their product.", "Read the reviews"),
+        ("AI for Longevity Biomarkers", f"{REPO}/tree/main/ai4l-biomarkers/creation", "First trials", f"A review of one test, written by an AI, checked by a program and audited by another AI, after the open method AI4L of Forever Healthy. {len(reviews)} tests so far. No person has read them yet. Our proposal, not their product.", "Read the reviews"),
         ("United States, Europe, China", f"{REPO}/issues/3", "Planned", "The same tests compared between the three regions.", "Follow the work"),
         ("How we search", f"{REPO}/tree/main/method", "In use", "The questions we give to search engines and AIs, kept so that anyone can repeat them.", "Open the method"),
     ]
