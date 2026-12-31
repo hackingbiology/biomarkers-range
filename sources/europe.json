@@ -17,7 +17,8 @@
    "SE"
   ],
   "file": "http://nyenga.net/norip/SJCLI/final/main.pdf",
-  "format": "pdf"
+  "format": "pdf",
+  "mirror": "https://web.archive.org/web/2020id_/http://nyenga.net/norip/SJCLI/final/main.pdf"
  },
  "norip-hem-2004": {
   "title": "A multicentre study of reference intervals for haemoglobin, basic blood cell counts and erythrocyte indices in the adult population of the Nordic countries",
@@ -37,6 +38,7 @@
    "SE"
   ],
   "file": "http://nyenga.net/norip/SJCLI/final/hem.pdf",
-  "format": "pdf"
+  "format": "pdf",
+  "mirror": "https://web.archive.org/web/2020id_/http://nyenga.net/norip/SJCLI/final/hem.pdf"
  }
 }

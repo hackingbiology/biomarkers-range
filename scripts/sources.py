@@ -54,7 +54,13 @@ def main() -> int:
         path = CACHE / f"{name}.{s['format']}"
         try:
             if "--cached" not in sys.argv or not path.exists():
-                download(s["file"], path)
+                try:
+                    download(s["file"], path)
+                except OSError:
+                    if "mirror" not in s:
+                        raise
+                    download(s["mirror"], path)
+                    print(f"source  {name}: taken from the archive, the site did not answer")
         except OSError as error:
             print(f"SOURCE  {name}: not reachable ({error})")
             bad += 1

@@ -23,6 +23,7 @@ They hold from the first commit. A change that breaks one is not merged.
 GitHub runs steps 1, 3 and 4 at each change, and all of them every week.
 
 ## Known limits, 2026-12-31
+- The site of the Nordic project answers from our server and not from GitHub: a copy in the Internet Archive is the second way, accepted only if the fingerprint is the same.
 - Two rows come from a scanned page.
 - The rows of Longevity Ranges are repeated from their file, not yet from their sources: in 52 of them the bound is derived from the quotation. [We asked the authors](https://github.com/Biokub/longevity-ranges/issues/43).
 - The voice (official, research…) of an imported row is read from the words of its source, so it is approximate.
