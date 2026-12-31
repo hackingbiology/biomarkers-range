@@ -124,13 +124,13 @@ Decided by Fabio on 2026-12-31: beside the AIs that AI4L already supports, the m
 | [Gemini (Antigravity)](https://github.com/forever-healthy/AI4L) | Google | general | service | not public | Antigravity, with an account | after the prototype |
 | [Grok](https://github.com/forever-healthy/AI4L) | xAI | general | service | not public | Grok Build, with an account | after the prototype |
 | [DeepSeek, Kimi, Nemotron, Inkling](https://github.com/forever-healthy/AI4L) | several | general | to read for each | not public | OpenCode | after the prototype |
-| [LingSante 3.1 flash](https://huggingface.co/inclusionAI/LingSante-3.1-flash) | Ant Group (inclusionAI) | medical | MIT | 572 billion parameters | API of a provider named on its page, or rented machines | first of the medical ones |
-| [AntAngelMed](https://huggingface.co/MedAIBase/AntAngelMed) | Ant Group and Zhejiang health information centre (MedAIBase) | medical | Apache 2.0 | 103 billion parameters | public trial page, or rented machine | first of the medical ones |
-| [Baichuan M3](https://huggingface.co/baichuan-inc/Baichuan-M3-235B) | Baichuan | medical | Apache 2.0 | 235 billion parameters | public service ying.ai, or rented machine | to try |
-| [HuatuoGPT 3 (27B)](https://huggingface.co/FreedomIntelligence/HuatuoGPT-3-27B) | FreedomIntelligence | medical | Apache 2.0 | 27 billion, by its name | rented machine | to try |
-| [Hulu-Med](https://huggingface.co/ZJU-AI4H/Hulu-Med-32B) | Zhejiang University (ZJU-AI4H) | medical | Apache 2.0 | from 4 to 235 billion, by their names | rented machine | to try |
-| [Lingshu](https://huggingface.co/lingshu-medical-mllm/Lingshu-32B) | lingshu-medical-mllm | medical, also images | MIT | 7 and 32 billion, by their names | rented machine | later |
-| [MedGemma 2 (26B)](https://huggingface.co/google/medgemma-2-26B-A4B-it) | Google | medical | Google's own terms, to accept | 26 billion parameters | rented machine | to try |
+| [LingSante 3.1 flash](https://huggingface.co/inclusionAI/LingSante-3.1-flash) | Ant Group (inclusionAI) | medical | MIT | 572 billion parameters | machine rented by the hour | first of the medical ones |
+| [AntAngelMed](https://huggingface.co/MedAIBase/AntAngelMed) | Ant Group and Zhejiang health information centre (MedAIBase) | medical | Apache 2.0 | 103 billion parameters | machine rented by the hour | first of the medical ones |
+| [Baichuan M3](https://huggingface.co/baichuan-inc/Baichuan-M3-235B) | Baichuan | medical | Apache 2.0 | 235 billion parameters | machine rented by the hour | to try |
+| [HuatuoGPT 3 (27B)](https://huggingface.co/FreedomIntelligence/HuatuoGPT-3-27B) | FreedomIntelligence | medical | Apache 2.0 | 27 billion, by its name | machine rented by the hour | to try |
+| [Hulu-Med](https://huggingface.co/ZJU-AI4H/Hulu-Med-32B) | Zhejiang University (ZJU-AI4H) | medical | Apache 2.0 | from 4 to 235 billion, by their names | machine rented by the hour | to try |
+| [Lingshu](https://huggingface.co/lingshu-medical-mllm/Lingshu-32B) | lingshu-medical-mllm | medical, also images | MIT | 7 and 32 billion, by their names | machine rented by the hour | later |
+| [MedGemma 2 (26B)](https://huggingface.co/google/medgemma-2-26B-A4B-it) | Google | medical | Google's own terms, to accept | 26 billion parameters | machine rented by the hour | to try |
 | [Longevity Grok (PLSI)](https://github.com/Insilico-org/plsi) | Insilico Medicine with David Sinclair | longevity, a set of agents on Grok | MIT for the code | not public | Grok Bot, with an xAI account | needs an account |
 
 **Three jobs, because they are not good at the same thing**
@@ -146,7 +146,16 @@ A model without web search quotes from memory: its numbers are never used, not e
 
 **Longevity Grok is not Sinclair.** What it says is the answer of a program. Sinclair's own opinion comes only from his words (#7).
 
-**Where they can run.** Not on our two servers: no graphics card. For the big ones: public trial pages by hand, then an API or a machine rented for a few hours. Each needs its terms read first, and a cost agreed. We send only questions on published values, never data of a person.
+**Where they run.** Decided by Fabio on 2026-12-31: rented by the hour when needed, on Hugging Face or a similar service, switched off at the end. None of the medical models is served ready to use by the Hugging Face providers today, so each needs its own machine. Prices of Hugging Face Endpoints read on 2026-12-31; the match of model and machine is a calculation from the size of the files, not yet tried.
+
+| Model | Files | Machine | Dollars per hour |
+|---|---|---|---|
+| MedGemma 2 (26B), HuatuoGPT 3 (27B) | 52 to 55 GB | one A100, 80 GB | 2.50 |
+| Lingshu 32B, Baichuan M2 32B | 67 to 70 GB | one A100, 80 GB, or one RTX PRO 6000, 96 GB | 2.50 to 2.75 |
+| AntAngelMed, reduced to 4 bit | 55 GB | one A100, 80 GB | 2.50 |
+| LingSante 3.1 flash | 574 GB | eight A100, 640 GB | 20 |
+
+One session for each model, with all the questions ready before the machine starts. We send only questions on published values, never data of a person.
 
 ## 7. Steps
 | By | Step |
@@ -157,7 +166,7 @@ A model without web search quotes from memory: its numbers are never used, not e
 | 9 January | hematocrit: full run, cost and defects |
 | 12 January | creatinine and HbA1c; two runs compared; prompt corrected |
 | 14 January | ApoB and vitamin D; page on the site |
-| 15 January | first comparison with the medical AIs that can be used by hand |
+| 15 January | first comparison with the medical AIs on a rented machine |
 | 15 January | text of the proposal for AI4L, ready to be read by Fabio |
 
 The dates hold if the weekly limit allows them: the first run will tell.
