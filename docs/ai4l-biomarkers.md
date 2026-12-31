@@ -1,0 +1,137 @@
+# AI for Longevity Biomarkers: technical analysis
+
+Version 0.1, 2026-12-31. Read: AI4L 3.0.1 (`9f31728`, MIT, Forever Healthy): `ER.md`, skill, agents, `CONTRIBUTING.md`. Nothing here was run yet.
+
+**Aim.** AI4L reviews an *intervention* (a medicine, a supplement). We add the same method for a *biomarker*: which values are minimum, maximum and optimal, for which sex, age and ancestry, who says so, and how much that voice weighs. When it works we offer it to AI4L.
+
+## 0. Does it exist already? Checked on 2026-12-31
+| Who | What they have on biomarkers | What is missing |
+|---|---|---|
+| **Evipedia**, 949 reviews | none is about a test; all are about interventions. Each has a small table of tests: 5,422 rows in all | the values are looked for again each time. HbA1c has a goal in 161 rows, among them below 5.7%, below 5.4%, 4.8–5.4%, 4.8–5.3%; in 51 of them the row has no link. Ferritin: 50–150, 50–100, 70–150 ([table](../knowledge/evipedia-spread.md)) |
+| **AI4L 3.0.1** | rules for that table (27.5 to 27.10): name the source, do not mix usual range and target | nothing that reviews a test |
+| **Health Plus** (Forever Healthy) | not released: the repository holds three files. It will organise a person's own data | unknown. It may bring ranges with it |
+| **Their Longevity Strategy** | about 16 optimal values on web pages | no source beside the value, no age, no ancestry |
+| **[Longevity Ranges](https://github.com/Biokub/longevity-ranges)** (Biokub) | **the nearest to us:** optimal values by sex, age and ancestry, each with its quotation. We import it | official values country by country, several voices side by side, audited reviews, interactions |
+
+**So:** the method exists and is theirs; optimal values with a quotation exist and are Biokub's. We do not do either again. What we did not find anywhere: official values of several regions beside optimal ones, each voice kept apart, checked by an audit, and joined to compounds and diseases. That is the value, and its first user is AI4L itself.
+
+**When to stop:** if Forever Healthy says that they are doing the same, we give them what we have and work on theirs.
+
+## 1. How AI4L works, and what we keep
+| Part of AI4L | We |
+|---|---|
+| **Audit-driven prompt:** `ER.md` describes the audit, and the writer must pass it | keep: `BR.md` (Biomarker Review), grown from `method/MR.md` |
+| Four agents: creator, auditor, fixer, combiner. The creator never sees other reviews; the auditor starts fresh | keep, same names with `br-` |
+| Skill `/er create, audit, fix, iterate, full, compare` | keep: `/br` with the same commands |
+| Loop until several audits in a row pass, with a maximum number of rounds | keep |
+| `evidence-mcp` checks claims against sources | keep |
+| Pinned fields: name, version and address are not changed by a fixer | keep, and add the numbers |
+| Files for several AIs, generated from `.claude/` | later: Claude only now |
+| Sections on benefits, risks, protocol | replaced by section 3 below |
+
+## 2. Where it joins AI4L
+Section 27 of `ER.md` asks each review for a table of tests with an "Optimal Functional Range", a named source and the usual range. Today each review searches for them again. With this extension the table can take them from a review already checked, or from this catalog, with its version. **This is the useful part for AI4L, and the first thing to show them.**
+
+## 3. What a Biomarker Review holds
+1. What it is, unit, specimen, code, and whether laboratories can be compared
+2. **Usual values:** by region and country, sex, age, ancestry
+3. **Limits for a decision:** disease, danger, treatment
+4. **Optimal values:** each with its name; official bodies, research, experts
+5. What changes it: disease, medicine, hormone, peptide, supplement, exercise, pregnancy
+6. How much it moves by itself between two tests
+7. Where the voices disagree, and why
+8. What is not known
+9. The rows, as data
+
+**Two outputs from one run:** the text (`.md`, for people) and the rows (`.json`, in the shape of `rows/`). A program compares them: a number in the text that is not in the rows is an error.
+
+## 4. Two scales, never one mark
+"Authoritative" has two meanings. We keep them apart and never add them up. Both follow from facts that a program or an auditor can check, not from taste.
+
+| Who says it | |
+|---|---|
+| W1 | law or standard of a state |
+| W2 | guideline of an official body or an international or national medical society |
+| W3 | population study published in a journal with review |
+| W4 | named expert, own words |
+| W5 | laboratory, company or project |
+
+| What it rests on | |
+|---|---|
+| E1 | trials on people with a real outcome, more than one |
+| E2 | large studies that follow people over time, or one trial |
+| E3 | distribution measured in healthy people |
+| E4 | opinion, or not stated |
+
+So a famous person can be W4 and E4, and a law can be W1 and E3. The reader sees both. The scales are a proposal: to be tried on three markers, then fixed with a version. AI4L has its own evidence levels (High to Speculative): we write the correspondence, so that the two can be read together.
+
+**Ancestry:** only as the source writes it. If a source does not say it, the row says "not stated". We never move a value from one group to another.
+
+## 5. What the program does, and what the AI does
+| Program | AI |
+|---|---|
+| gives the AI the rows already in the catalog, only to the auditor and after the first draft | searches, opens, quotes |
+| checks address, quotation, numbers inside the quotation, unit, strict limits | chooses the kind and explains disagreements |
+| assigns W and E from fields that are filled in | fills in those fields, with the quotation that proves them |
+| compares two runs and counts what is the same | |
+| writes model, day, prompt version, cost | |
+
+The creator works blind, as in AI4L. So we can measure how many of our known values it finds by itself.
+
+## 5b. Knowledge prepared before the review
+The skill does not start from zero. For each marker a program builds a **dossier**, `knowledge/<marker>.json`, before any AI is called. It grows at each round.
+
+| Part | From | State |
+|---|---|---|
+| Values already checked | `catalog/` | ready |
+| Differences between countries | `eu/` | first version |
+| **Compounds** that Evipedia ties to this test, with the reason (goal of the treatment or safety check) | `imports/evipedia-tests.csv` | imported |
+| **How much a supplement moves it**, from trials | LifeFrom, supplement effects, 212 estimates | to import |
+| How much it moves by itself | LifeFrom, biological variation | to import |
+| **Primary diseases** that change the value, the goal or the measurement | guidelines, one row for each with its quotation | to do |
+| Medicines that disturb the measurement | labels (FDA DailyMed, EMA) | to do |
+| What earlier reviews got wrong | audits | from the first review |
+
+**Compound and disease together.** A row may name both: for example a hormone therapy in a person with a kidney disease. It is written only if a source speaks of both. The program never combines two rows to make a third.
+
+**Which diseases.** Not chosen by us: those named in the guidelines and labels that we read for that marker, with their MeSH code. For each marker the list says which ones were searched and gave nothing.
+
+**It must not teach the AI the answer.** Two ways of working, always written in the result:
+- `blind`: the creator does not see the dossier. It measures how good the method is.
+- `prepared`: creator and auditor see it, as leads to be checked and never as sources. It is the way for daily use: less cost, fewer things forgotten.
+
+**It grows by itself, with a gate.** After each review the program proposes new rows. They enter the dossier only if the quotation is in the source, and the catalog only after the second reading. When a source changes, the markers that use it are listed for a new review.
+
+## 6. Prototype: Claude only
+- **Where:** folder `ai4l-biomarkers/` here, with the same folders as AI4L, so that the difference can be sent as it is. A fork is made only when we propose it.
+- **Markers:** hematocrit (sources already read), creatinine (country differences measured), HbA1c (decision limits), then ApoB (opinions of experts) and vitamin D (societies disagree).
+- **Model:** Claude Opus 5.6, low effort. Other AIs later, with the same prompt.
+- **One at a time**, inside the weekly limit. The cost of the first review is measured before the second starts.
+
+**It passes if**
+- 0 numbers without a quotation found in the source
+- at least 90% of the values we already checked are found, or it is written why not
+- two runs on the same marker give the same rows for official values
+- a person reads the first three reviews and signs what was checked
+
+## 7. Steps
+| By | Step |
+|---|---|
+| 4 January | dossiers of the first five markers, by program |
+| 5 January | `BR.md` from `MR.md`; fields for W and E; data shape |
+| 7 January | agents and skill; the checking program |
+| 9 January | hematocrit: full run, cost and defects |
+| 12 January | creatinine and HbA1c; two runs compared; prompt corrected |
+| 14 January | ApoB and vitamin D; page on the site |
+| 15 January | text of the proposal for AI4L, ready to be read by Fabio |
+
+The dates hold if the weekly limit allows them: the first run will tell.
+
+## 8. Giving it back
+AI4L asks to start from its GitHub Discussions. We would offer, in this order: (a) the join with section 27, small; (b) `BR.md` with its agents, as a second kind of review. Nothing is sent without Fabio's yes, and the name is agreed with them, because AI4L is their project. Until then the working name is "AI for Longevity Biomarkers", always with "extension proposed by biohack.it, not a product of Forever Healthy". Their notice and MIT licence stay in every file derived from theirs; what we add to those files is MIT too, so that they can take it.
+
+## 9. Risks
+- **The AI remembers our own catalog or the usual web lists.** The creator works blind and every number needs an opened source.
+- **The audit passes because writer and auditor make the same mistake.** The program checks numbers; a person reads the first reviews.
+- **Cost.** AI4L uses 500 audit items and several rounds. `BR.md` starts with about 60.
+- **They are preparing something similar** (Health Plus). Better to ask early than to do it twice: Fabio decides when.

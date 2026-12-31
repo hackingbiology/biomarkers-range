@@ -356,13 +356,13 @@
   "name": "Evipedia",
   "by": "Forever Healthy",
   "where": "world",
-  "holds": "949 reviews of interventions; 5,493 rows on markers to follow",
+  "holds": "949 reviews of interventions; 5,422 rows of tests, none reviewed as such",
   "url": "https://evipedia.ai/",
   "terms": "CC BY 4.0",
-  "use": "leads",
-  "why": "says which marker matters for which substance; its ranges are not uniform",
+  "use": "in use",
+  "why": "tables of tests of all reviews, as leads: which compounds touch which test",
   "read": "data",
-  "version": "loaded 2026-12-29",
+  "version": "corpus of 2026-12-31, 949 reviews",
   "seen_on": "2026-12-31",
   "pros": "connects markers to what people take",
   "cons": "ranges differ from page to page"
@@ -1006,5 +1006,21 @@
   "seen_on": "2026-12-31",
   "pros": "methods of the field",
   "cons": "need thousands of results"
+ },
+ {
+  "group": "named experts",
+  "name": "Longevity Strategy",
+  "by": "Forever Healthy",
+  "where": "international",
+  "holds": "about 16 optimal values, two of them by sex",
+  "url": "https://forever-healthy.org/longevity-strategy/integrative-medicine/functional-testing/",
+  "terms": "no licence found",
+  "use": "leads",
+  "why": "no source beside the values",
+  "read": "page",
+  "version": null,
+  "seen_on": "2026-12-31",
+  "pros": "from the authors of AI4L",
+  "cons": "no source, no date"
  }
 ]

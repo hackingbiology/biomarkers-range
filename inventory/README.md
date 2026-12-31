@@ -1,8 +1,8 @@
 # Inventory
 
-Everything we found, used or not, with the reason: 63 entries. Written by `scripts/inventory.py` from `inventory.json`.
+Everything we found, used or not, with the reason: 64 entries. Written by `scripts/inventory.py` from `inventory.json`.
 
-**In use now: WS/T 404 (10 parts) and WS/T 405, NORIP, NHANES, Testosterone therapy 2018, Longevity Ranges, NHANES Lab Percentiles, AI4L, Peter Attia, Harmonised intervals, Croatia, Blood count for Estonia, Nordic intervals as introduced in Denmark, SEQC-ML blood count, Lab Reference Ranges.**
+**In use now: WS/T 404 (10 parts) and WS/T 405, NORIP, NHANES, Testosterone therapy 2018, Longevity Ranges, NHANES Lab Percentiles, Evipedia, AI4L, Peter Attia, Harmonised intervals, Croatia, Blood count for Estonia, Nordic intervals as introduced in Denmark, SEQC-ML blood count, Lab Reference Ranges.**
 
 **Read** says how far we went: `file`, `code`, `data`, `docs` or `page` mean that we opened it; `summary` means that we only saw it in the summary of a search.
 
@@ -52,7 +52,7 @@ Everything we found, used or not, with the reason: 63 entries. Written by `scrip
 | [Longevity Ranges](https://github.com/Biokub/longevity-ranges) | **in use**: imported whole; [questions sent](https://github.com/Biokub/longevity-ranges/issues/43) | 313 ranges on 174 measures, with quotations | a quotation, a day and a LOINC code for almost each value; build repeatable | one optimal value for each group; 70 rows from functional medicine; some old guidelines; one author group | Biokub; world | CC BY 4.0, MIT | code, 1.3.1, 0bf7c26 |
 | [NHANES Lab Percentiles](https://github.com/caraulani/nhanes-lab-percentiles) | **in use**: 47 of our measures imported; more to map | percentiles of 479 analytes by sex and age | sample size, limits of confidence and method notes on each value | not an official product; United States only | LifeFrom; United States | CC BY 4.0, MIT | code, 1.0.0, 7ea9712 |
 | [Open Masala](https://github.com/masalahealth/open-masala) | **to import**: first source by population | 41 rows with level of authority | level of authority on each row; by population | 41 rows; half not reviewed | Masala Health; people of South Asian origin | CC BY 4.0 | code, 64f859b |
-| [Evipedia](https://evipedia.ai/) | **leads**: says which marker matters for which substance; its ranges are not uniform | 949 reviews of interventions; 5,493 rows on markers to follow | connects markers to what people take | ranges differ from page to page | Forever Healthy; world | CC BY 4.0 | data, loaded 2026-12-29 |
+| [Evipedia](https://evipedia.ai/) | **in use**: tables of tests of all reviews, as leads: which compounds touch which test | 949 reviews of interventions; 5,422 rows of tests, none reviewed as such | connects markers to what people take | ranges differ from page to page | Forever Healthy; world | CC BY 4.0 | data, corpus of 2026-12-31, 949 reviews |
 | [Kenyan reference values](https://zenodo.org/records/3901708) | **later**: real open data; outside the first regions | chemistry, immunoassay and blood count intervals | open data in the public domain | outside the first regions | authors of the study; Kenya | CC0 | summary, no version |
 | [Body composition by DEXA, NHANES](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0007038) | **wave 2**: the device is part of the value | curves by age, sex and ethnicity, 1999-2004 | by age, sex and ethnicity, open | 1999-2004; depends on the device | Kelly and others; United States | open article | summary, no version |
 | [LabQAR](https://github.com/balubhasuran/LabQAR) | **not used**: no licence | questions on laboratory ranges, to test AIs | could test AIs | no licence | authors of the study; – | no licence found | summary, no version |
@@ -92,6 +92,7 @@ Everything we found, used or not, with the reason: 63 entries. Written by `scrip
 |---|---|---|---|---|---|---|---|
 | [Peter Attia](https://peterattiamd.com/) | **in use**: through Longevity Ranges; more to read | numbers on his own pages: ApoB, uric acid, liver enzymes | says his numbers in public and explains them | opinion of one person; few markers | physician; United States | web pages | page, no version |
 | [David Sinclair](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6221874/) | **not found**: the zones of InsideTracker are of a company and their method is not public | **no list of values published by him found** | known voice | no number of his own found | researcher; United States | – | summary, no version |
+| [Longevity Strategy](https://forever-healthy.org/longevity-strategy/integrative-medicine/functional-testing/) | **leads**: no source beside the values | about 16 optimal values, two of them by sex | from the authors of AI4L | no source, no date | Forever Healthy; international | no licence found | page, no version |
 
 ## Not sources
 

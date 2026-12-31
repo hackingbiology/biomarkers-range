@@ -28,7 +28,8 @@ def main() -> int:
         ("European Union", "eu/", "First version", f"Who has reference values, where they come from, how much they differ. 27 countries: {lists} with a national list, {none} where we found nothing. {len(comparison)} comparisons.", "Open the page"),
         ("Catalog of values", f"{REPO}/blob/main/catalog/README.md", "Growing", f"{len(rows)} values for {len({r['measure'] for r in rows})} tests, each with who says it and for whom.", "Open the catalog"),
         ("Sources", f"{REPO}/blob/main/inventory/README.md", "Growing", f"{len(inventory)} sources and projects found, {used} in use, each with its limits.", "Open the inventory"),
-        ("Optimal values for longevity", f"{REPO}/issues", "Being prepared", "What scientists, doctors and well-known voices call optimal, with their exact words, beside the official values.", "Follow the work"),
+        ("Optimal values for longevity", f"{REPO}/issues/7", "Being prepared", "What scientists, doctors and well-known voices call optimal, with their exact words, beside the official values.", "Follow the work"),
+        ("AI for Longevity Biomarkers", f"{REPO}/blob/main/docs/ai4l-biomarkers.md", "Being prepared", "A review of each test written by an AI and audited until it passes, after the open method AI4L of Forever Healthy. Our proposal, not their product.", "Read the plan"),
         ("United States, Europe, China", f"{REPO}/issues/3", "Planned", "The same tests compared between the three regions.", "Follow the work"),
         ("How we search", f"{REPO}/tree/main/method", "In use", "The questions we give to search engines and AIs, kept so that anyone can repeat them.", "Open the method"),
     ]
