@@ -106,6 +106,16 @@ def layer_of(r: dict) -> str:
     return "research" if re.search(r"et al|consortium", said, re.IGNORECASE) else "laboratory"
 
 
+def rules_of(r: dict) -> list[str]:
+    """The rules of method/rules.json that brought the row where it is."""
+    voice = {"official": "V1", "research": "V2", "opinion": "V3", "laboratory": "V4"}
+    out = ["S2"] if r["layer"] == "commercial" else ["S1", voice[r["layer"]]]
+    out += ["K1", "P1", "N1"]
+    if r["through"] == "own" and r["evidence"]["how"] == "text":
+        out.append("N2")
+    return out
+
+
 def cell(words: str) -> str:
     return " ".join(words.replace("|", "/").split())
 
@@ -121,7 +131,8 @@ def everything(data: dict) -> list[dict]:
                     "state": "imported" if r["bounds_in_quote"] else "imported, bound derived from the quotation"})
     for r in data["imports"]["nhanes-lab-percentiles"]["rows"]:
         out.append({**r, "layer": "research", "region": "US", "countries": [], "said_by": f"NHANES {r['cycles']}, {r['people']} people", "url": "https://github.com/caraulani/nhanes-lab-percentiles", "through": "nhanes-lab-percentiles", "state": "imported"})
-    return out
+    version = json.loads((ROOT / "method/rules.json").read_text(encoding="utf-8"))["version"]
+    return [{**r, "rules": rules_of(r), "rules_version": version} for r in out]
 
 
 def page(key: str, m: dict, rows: list[dict]) -> str:
@@ -166,9 +177,9 @@ def table(rows: list[dict]) -> str:
     keys = ["measure", "kind", "layer", "region", "sex", "age_from", "age_to", "ancestry", "low", "low_included", "high", "high_included", "unit", "said_by", "url", "quote", "through", "state"]
     handle = io.StringIO()
     writer = csv.writer(handle, lineterminator="\n")
-    writer.writerow([*keys, "applies_when"])
+    writer.writerow([*keys, "applies_when", "rules"])
     for r in rows:
-        writer.writerow([*(r.get(k) for k in keys), ";".join(f"{c['type']}:{c['code']}" for c in r.get("applies_when", []))])
+        writer.writerow([*(r.get(k) for k in keys), ";".join(f"{c['type']}:{c['code']}" for c in r.get("applies_when", [])), " ".join(r["rules"])])
     return handle.getvalue()
 
 

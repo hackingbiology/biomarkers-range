@@ -7,10 +7,12 @@
 - 185 measures listed, also those that are not in blood
 - The same question for several AIs, tried on one marker with two models
 - First version of the measure review, on the method of AI4L (not tried yet)
+- The method declared as numbered rules; every row carries the rules that brought it there
 - Inventory of institutions, guidelines, open data, software and experts, also those not used, with the reason
 - Written to the authors of Longevity Ranges
 
 ## Wave 1: blood
+- [ ] Our rules compared one by one with IFCC, EFLM, CLSI, GRADE, AGREE II, PRISMA and FAIR, before the first reviewed row
 - [ ] **Trial of the method on 3 markers**: hematocrit, creatinine, HbA1c. Errors counted against sources already read
 - [ ] The first 10 markers for biohack.it, then the 40: for each region a row, or a written "not found"
 - [ ] All parts of the Chinese standards WS/T 404 and 405

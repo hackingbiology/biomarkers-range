@@ -1,6 +1,6 @@
 # Rules for people and AI agents
 
-Read [GOALS](docs/GOALS.md) and [REPRODUCIBILITY](docs/REPRODUCIBILITY.md) first: they win over everything else here.
+Read [METHOD](docs/METHOD.md), [GOALS](docs/GOALS.md) and [REPRODUCIBILITY](docs/REPRODUCIBILITY.md) first: they win over everything else here. You apply rules; you never pick a value.
 
 - **One GitHub issue for each piece of work**, opened before starting. Commits name it.
 - **Edit only** `rows/`, `sources/`, `measures/`, `imports/PINS.json`, `docs/`, `method/`, `scripts/`. `catalog/` and `imports/*.json` are written by programs.

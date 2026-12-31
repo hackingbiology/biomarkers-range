@@ -4,9 +4,11 @@
 
 A laboratory report prints one range. Behind it there are many: official standards that differ by country, limits that name a disease, values that researchers link to a longer life, goals that experts defend. This project puts them side by side, by sex, age and situation, and lets anybody take each number again from its source.
 
+**We do not choose the numbers. We choose a [method](docs/METHOD.md), declared before looking at them, and each row says which rules brought it here.**
+
 > **Not medical advice.** First days of the project: nothing has been reviewed by a person with medical training yet. Rows say `draft` or `imported`.
 
-[Browse the catalog](catalog/README.md) · [CSV](catalog/catalog.csv) · [JSON](catalog/catalog.json) · [Inventory of sources](inventory/README.md) · [Goals](docs/GOALS.md) · [Roadmap](docs/ROADMAP.md) · [Rules of reproducibility](docs/REPRODUCIBILITY.md) · [State of the art](docs/state-of-the-art.md)
+[Browse the catalog](catalog/README.md) · [CSV](catalog/catalog.csv) · [JSON](catalog/catalog.json) · [Inventory of sources](inventory/README.md) · [Method](docs/METHOD.md) · [Goals](docs/GOALS.md) · [Roadmap](docs/ROADMAP.md) · [Rules of reproducibility](docs/REPRODUCIBILITY.md) · [State of the art](docs/state-of-the-art.md)
 
 ## Today
 | | |
