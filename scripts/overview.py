@@ -19,7 +19,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 REPO = "https://github.com/hackingbiology/biomarkers-range"
 TESTS = {"fasting-glucose": ("Glicemia a digiuno", "Fasting glucose"), "hba1c": ("Emoglobina glicata", "HbA1c"), "total-cholesterol": ("Colesterolo totale", "Total cholesterol"), "ldl-cholesterol": ("Colesterolo LDL", "LDL cholesterol"),
-         "apob": ("ApoB", "ApoB"), "lipoprotein-a": ("Lp(a)", "Lp(a)"), "triglycerides": ("Trigliceridi", "Triglycerides"), "egfr": ("Funzione dei reni (eGFR)", "Kidney function (eGFR)"), "uacr": ("Albumina nelle urine", "Albumin in urine")}
+         "hdl-cholesterol": ("Colesterolo HDL", "HDL cholesterol"), "apob": ("ApoB", "ApoB"), "lipoprotein-a": ("Lp(a)", "Lp(a)"), "triglycerides": ("Trigliceridi", "Triglycerides"), "egfr": ("Funzione dei reni (eGFR)", "Kidney function (eGFR)"), "uacr": ("Albumina nelle urine", "Albumin in urine")}
 RARE = {("apob", "disease"): " (inherited disorders of blood fats)"}  # otherwise it would look like the limit of a common disease
 ITALIAN = [(" to below ", " fino a meno di "), (" to ", "–"), (" or more", " o più"), ("inherited disorders of blood fats", "malattie ereditarie dei grassi"), ("earlier guidelines and consensus statements", "linee guida precedenti"), ("the classification papers it cites", "gli studi che cita"), ("international guidelines", "linee guida internazionali"), ("World Health Organization", "Organizzazione mondiale della sanità")]
 PLACES = {"WORLD": ("Mondo", "World"), "INT": ("Mondo", "World"), "EU": ("Europa", "Europe"), "US": ("Stati Uniti", "United States"), "CN": ("Cina", "China"), "GB": ("Regno Unito", "United Kingdom"), "DE": ("Germania", "Germany"), "CA": ("Canada", "Canada"), "JP": ("Giappone", "Japan")}
@@ -83,7 +83,7 @@ def facts() -> dict[str, object]:
     with (ROOT / "imports/evipedia-tests.csv").open(encoding="utf-8") as file:
         evipedia = sum(1 for _ in csv.DictReader(file))
     kinds = Counter(r["kind"] for r in rows)
-    rounds = [log["rounds"][-1] for log in done.values()]
+    rounds = [log["rounds"][log.get("best_round", len(log["rounds"])) - 1] for log in done.values()]
     return {
         "catalog": len(rows), "catalog_tests": len({r["measure"] for r in rows}), "own": sum(r["through"] == "own" for r in rows), "measures": len(load("measures/measures.json")), "sources": len(load("inventory/inventory.json")),
         "eu_values": len(load("eu/values.json")), "comparisons": len(comparison), "list": sum(c["status"] == "list" for c in countries), "partial": sum(c["status"] == "partial" for c in countries),
@@ -118,7 +118,7 @@ def tables(lang: int) -> dict[str, tuple[list[str], list[list[str]]]]:
     runs = []
     for test, folder in reviews().items():
         log = json.loads((folder / "log.json").read_text(encoding="utf-8"))
-        last = log["rounds"][-1]
+        last = log["rounds"][log.get("best_round", len(log["rounds"])) - 1]
         runs.append([TESTS[test][lang], log["version"], str(last["check"]["rows"]), str(last["check"]["proved_by_program"]), f"{last['pass']} / {last['pass'] + last['na'] + len(last['fail'])}", str(last["false_rows"])])
     return {
         "bodies": (["Esame", "Dove", "Chi", "Normale", "Gradino lieve", "Fattore di rischio", "Malattia", "Preso da"] if it else ["Test", "Where", "Who", "Normal", "Mild step", "Risk factor", "Disease", "Taken from"], bodies),

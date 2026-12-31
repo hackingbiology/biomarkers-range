@@ -1,0 +1,655 @@
+{
+ "note": "Leads only. Open every source again.",
+ "checked_before": [
+  {
+   "kind": "optimal",
+   "sex": "any",
+   "high": "88",
+   "unit": "mg/dL",
+   "said_by": "Thomsen et al. 2014, Clin Chem: Low nonfasting triglycerides and reduced all-cause mortality, a mendelian randomization study (Copenhagen City Heart Study, 13,957 adults)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24436475/",
+   "quote": "0.59 (0.51-0.68) for individuals with nonfasting triglycerides <89 mg/dL (<1.00 mmol/L)",
+   "note": "Lowest all-cause mortality below 89 mg/dL (HR 0.59 versus 266-442 mg/dL), and genetically lower triglycerides also lowered mortality. Measured nonfasting; fasting values run lower, so the bound is conservative on a fasting sample. Upper bound 88 on a whole-number report."
+  },
+  {
+   "kind": "decision_limit",
+   "sex": "any",
+   "low": "200",
+   "unit": "mg/dL",
+   "said_by": "NCEP Adult Treatment Panel III (NHLBI), At-a-Glance Quick Desk Reference, 2001",
+   "url": "https://www.nhlbi.nih.gov/files/docs/guidelines/atglance.pdf",
+   "quote": "150-199 Borderline high 200-499 High",
+   "note": "ATP III: 200 mg/dL and above is high."
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 18,
+   "low": "39.0",
+   "high": "224.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 667 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 18,
+   "age_to": 29,
+   "low": "35.0",
+   "high": "168.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 129 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 30,
+   "age_to": 39,
+   "low": "43.0",
+   "high": "209.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 130 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 40,
+   "age_to": 49,
+   "low": "34.0",
+   "high": "268.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2011-2020P, 435 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 50,
+   "age_to": 59,
+   "low": "31.0",
+   "high": "220.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2011-2020P, 358 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 60,
+   "age_to": 69,
+   "low": "44.0",
+   "high": "224.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 145 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 18,
+   "low": "37.0",
+   "high": "298.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 520 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 18,
+   "age_to": 29,
+   "low": "29.0",
+   "high": "251.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2011-2020P, 616 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 30,
+   "age_to": 39,
+   "low": "37.0",
+   "high": "436.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2011-2020P, 432 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 40,
+   "age_to": 49,
+   "low": "42.0",
+   "high": "495.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2011-2020P, 406 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 50,
+   "age_to": 59,
+   "low": "40.0",
+   "high": "352.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2011-2020P, 324 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 60,
+   "age_to": 69,
+   "low": "32.0",
+   "high": "304.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2011-2020P, 244 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  }
+ ],
+ "steps_read": [
+  {
+   "source": {
+    "body": "Chinese lipid guideline committee",
+    "region": "CN",
+    "document": "2023 Chinese guideline for lipid management",
+    "year": 2023,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10498001/",
+    "text": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10498001&retmode=xml"
+   },
+   "test": "triglycerides",
+   "step": "slight elevation",
+   "kind": "mild",
+   "limit": "1.7 to below 2.3",
+   "unit": "mmol/L",
+   "for_whom": "people at low risk, before any treatment, fasting",
+   "quote": "Slight elevation ≥5.2&<6.2 ≥3.4&<4.1 - ≥1.7&<2.3 ≥4.1&<4.9 -",
+   "note": null
+  },
+  {
+   "source": {
+    "body": "Chinese lipid guideline committee",
+    "region": "CN",
+    "document": "2023 Chinese guideline for lipid management",
+    "year": 2023,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10498001/",
+    "text": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10498001&retmode=xml"
+   },
+   "test": "triglycerides",
+   "step": "elevation",
+   "kind": "high",
+   "limit": "2.3 or more",
+   "unit": "mmol/L",
+   "for_whom": "people at low risk, before any treatment, fasting",
+   "quote": "Elevation ≥6.2 ≥4.1 - ≥2.3 ≥4.9 ≥300",
+   "note": null
+  }
+ ],
+ "diseases_and_bodies_from_memory": [
+  {
+   "test": "triglycerides",
+   "disease": "Hypertriglyceridemia",
+   "mesh_code": "D015228",
+   "role": [
+    "diagnosis",
+    "danger",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "European Society of Cardiology / European Atherosclerosis Society",
+     "short": "ESC/EAS",
+     "region": "europe",
+     "document": "Guidelines for the management of dyslipidaemias",
+     "year": 2019,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Endocrine Society",
+     "short": "ES",
+     "region": "us",
+     "document": "Evaluation and Treatment of Hypertriglyceridemia: clinical practice guideline",
+     "year": 2012,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American College of Cardiology",
+     "short": "ACC",
+     "region": "us",
+     "document": "Expert Consensus Decision Pathway on the management of ASCVD risk reduction in patients with persistent hypertriglyceridemia",
+     "year": 2021,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Joint Committee on the Chinese Guidelines for Lipid Management",
+     "short": "JCCGLM",
+     "region": "china",
+     "document": "Chinese guidelines for lipid management",
+     "year": 2023,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "NG238 Cardiovascular disease: risk assessment and reduction, including lipid modification",
+     "year": 2023,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world"
+   ]
+  },
+  {
+   "test": "triglycerides",
+   "disease": "Metabolic Syndrome",
+   "mesh_code": "D024821",
+   "role": [
+    "diagnosis"
+   ],
+   "bodies": [
+    {
+     "name": "International Diabetes Federation",
+     "short": "IDF",
+     "region": "world",
+     "document": "Consensus worldwide definition of the metabolic syndrome",
+     "year": 2006,
+     "relation": "adopts the value of NCEP ATP III",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Heart Association / National Heart, Lung, and Blood Institute",
+     "short": "AHA/NHLBI",
+     "region": "us",
+     "document": "Diagnosis and Management of the Metabolic Syndrome: scientific statement",
+     "year": 2005,
+     "relation": "adopts the value of NCEP ATP III",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Diabetes Society",
+     "short": "CDS",
+     "region": "china",
+     "document": "Guideline for the prevention and treatment of type 2 diabetes mellitus in China (2020 edition)",
+     "year": 2021,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "europe"
+   ]
+  }
+ ],
+ "steps_from_memory": [
+  {
+   "test": "triglycerides",
+   "has_mild_form": true,
+   "steps": [
+    {
+     "name": "Normal",
+     "kind": "normal",
+     "body": "NCEP ATP III",
+     "year": 2001,
+     "meaning": "",
+     "sure": "sure"
+    },
+    {
+     "name": "Borderline high",
+     "kind": "early or mild form",
+     "body": "NCEP ATP III",
+     "year": 2001,
+     "meaning": "risk of the disease",
+     "sure": "sure"
+    },
+    {
+     "name": "High",
+     "kind": "disease",
+     "body": "NCEP ATP III",
+     "year": 2001,
+     "meaning": "",
+     "sure": "sure"
+    },
+    {
+     "name": "Very high",
+     "kind": "severe or danger",
+     "body": "NCEP ATP III",
+     "year": 2001,
+     "meaning": "",
+     "sure": "sure"
+    },
+    {
+     "name": "Mild hypertriglyceridemia",
+     "kind": "early or mild form",
+     "body": "Endocrine Society",
+     "year": 2012,
+     "meaning": "risk of the disease",
+     "sure": "sure"
+    },
+    {
+     "name": "Moderate hypertriglyceridemia",
+     "kind": "disease",
+     "body": "Endocrine Society",
+     "year": 2012,
+     "meaning": "",
+     "sure": "sure"
+    },
+    {
+     "name": "Severe hypertriglyceridemia",
+     "kind": "severe or danger",
+     "body": "Endocrine Society",
+     "year": 2012,
+     "meaning": "",
+     "sure": "sure"
+    },
+    {
+     "name": "Very severe hypertriglyceridemia",
+     "kind": "severe or danger",
+     "body": "Endocrine Society",
+     "year": 2012,
+     "meaning": "",
+     "sure": "sure"
+    }
+   ],
+   "debate": "The word 'severe' starts at different levels: AHA/ACC (2018) uses only 'moderate' and 'severe', with severe starting lower than in the Endocrine Society scheme. The top steps mainly signal pancreatitis risk; the lower ones cardiovascular risk."
+  }
+ ],
+ "persons_from_memory": [
+  {
+   "test": "Triglycerides",
+   "person": "William Davis",
+   "role": "doctor",
+   "low": null,
+   "high": 60,
+   "unit": "mg/dL",
+   "for_whom": "People trying to limit coronary plaque; part of his '60-60-60' rule",
+   "where_said": "Track Your Plaque book/program; year uncertain",
+   "year": null,
+   "sells": "Paid programs; supplement ties",
+   "sure": "probable"
+  },
+  {
+   "test": "Triglycerides",
+   "person": "Casey Means",
+   "role": "doctor",
+   "low": null,
+   "high": 80,
+   "unit": "mg/dL",
+   "for_whom": "Adults generally",
+   "where_said": "Book: Good Energy",
+   "year": 2024,
+   "sells": "Co-founder of Levels (glucose monitoring and lab tests)",
+   "sure": "probable"
+  }
+ ],
+ "specific_questions": [],
+ "compounds_in_evipedia": [
+  {
+   "compound": "acetate",
+   "value": "Below 150 mg/dL (MedlinePlus healthy category)",
+   "why": "Expected to change: blood fats",
+   "context": "Category from the [MedlinePlus triglycerides test](https://medlineplus.gov/lab-tests/triglycerides-test/); 9–12-hour fast; part of the lipid panel"
+  },
+  {
+   "compound": "anthocyanins",
+   "value": "Below 150 mg/dL indicates lower risk (ESC/EAS)",
+   "why": "Expected to change: may fall",
+   "context": "ESC/EAS risk marker ([ESC/EAS 2019 guideline](https://pubmed.ncbi.nlm.nih.gov/31504418/)), from clinician societies with no revenue tied to anthocyanins; standard reference range below 150 mg/dL; 8–12 hours of fasting improves accuracy"
+  },
+  {
+   "compound": "astaxanthin",
+   "value": "Less than 150 mg/dL (MedlinePlus healthy category)",
+   "why": "Expected to change: decrease, mainly in diabetes",
+   "context": "Risk category, not a reference range ([MedlinePlus triglycerides test](https://medlineplus.gov/lab-tests/triglycerides-test/)); fast 9–12 hours if requested"
+  },
+  {
+   "compound": "betaine",
+   "value": "Below 150 mg/dL (NCEP ATP III \"normal\" category)",
+   "why": "Safety check: rose 0.14 mmol/L at 6 g/day",
+   "context": "[NHLBI ATP III report](https://www.nhlbi.nih.gov/resources/third-report-expert-panel-detection-evaluation-and-treatment-high-blood-cholesterol-0); rise reported by [Olthof 2005](https://pubmed.ncbi.nlm.nih.gov/15916468/); a 9–12-hour fast improves accuracy"
+  },
+  {
+   "compound": "black_pepper",
+   "value": "Below 150 mg/dL (treatment target per [MedlinePlus high blood cholesterol levels](https://medlineplus.gov/ency/article/000403.htm))",
+   "why": "Marker the intervention is expected to change: the one piperine trial lowered triglycerides against placebo ([Nouri-Vaskeh 2024](https://pubmed.ncbi.nlm.nih.gov/38200253/))",
+   "context": "Target source: [MedlinePlus high blood cholesterol levels](https://medlineplus.gov/ency/article/000403.htm). 9-12 hour fast required; pair with the full lipid panel in the same draw"
+  },
+  {
+   "compound": "borage_oil",
+   "value": "Below 150 mg/dL, MedlinePlus guideline category for healthy adult levels",
+   "why": "Expected to change: lowered in one trial ([DiSilvestro 2021](https://pubmed.ncbi.nlm.nih.gov/34606560/))",
+   "context": "Guideline category per [MedlinePlus triglycerides test page](https://medlineplus.gov/lab-tests/triglycerides-test/); fasting 9–12 hours; the same lipid panel reports HDL cholesterol, which rose in one trial ([DiSilvestro 2021](https://pubmed.ncbi.nlm.nih.gov/3"
+  },
+  {
+   "compound": "carnivore_diet",
+   "value": "Below 150 mg/dL (\"healthy\" category, MedlinePlus)",
+   "why": "Safety check: pancreatitis risk; also expected to change (often falls)",
+   "context": "Category from [MedlinePlus triglycerides test](https://medlineplus.gov/lab-tests/triglycerides-test/); a 9–12-hour fast may be needed; 500 mg/dL or higher is \"very high\""
+  },
+  {
+   "compound": "celery_seed_extract",
+   "value": "Below 150 mg/dL (harmonized metabolic syndrome statement cutoff)",
+   "why": "Expected to change",
+   "context": "The harmonized metabolic syndrome definition counts triglycerides ≥150 mg/dL (1.7 mmol/L) as elevated ([Alberti 2009](https://pubmed.ncbi.nlm.nih.gov/19805654/)), a joint statement of diabetes, heart and obesity societies whose clinician members derive revenue"
+  },
+  {
+   "compound": "chia_seeds",
+   "value": "Below 150 mg/dL (MedlinePlus normal level)",
+   "why": "Expected to change modestly",
+   "context": "Category from the National Library of Medicine ([MedlinePlus](https://medlineplus.gov/cholesterollevelswhatyouneedtoknow.html)); fasting sample in the same lipid panel"
+  },
+  {
+   "compound": "cinnamon",
+   "value": "Below 150 mg/dL (joint IDF/AHA/NHLBI statement: 150 mg/dL or higher counts as elevated, a metabolic syndrome criterion)",
+   "why": "Expected to change: most consistent lipid response",
+   "context": "IDF: International Diabetes Federation; AHA: American Heart Association; NHLBI: National Heart, Lung, and Blood Institute; cutoff from [Alberti 2009](https://pubmed.ncbi.nlm.nih.gov/19805654/) (these bodies' members earn nothing from cinnamon); 9–12-hour fast;"
+  },
+  {
+   "compound": "cjc_1295",
+   "value": "Below 150 mg/dL (standard reference range)",
+   "why": "Expected to change",
+   "context": "Fell with tesamorelin ([Falutz 2010](https://pubmed.ncbi.nlm.nih.gov/20554713/)); fasting lipid panel"
+  },
+  {
+   "compound": "cla",
+   "value": "Below 150 mg/dL (ESC/EAS lower-risk level)",
+   "why": "Safety check: t10,c12 can raise them",
+   "context": "Level from [Mach 2020](https://pubmed.ncbi.nlm.nih.gov/31504418/) (ESC/EAS: European Society of Cardiology/European Atherosclerosis Society, whose memberships earn no direct revenue from this level); 9–12-hour fast; pair with HDL cholesterol"
+  },
+  {
+   "compound": "cryotherapy",
+   "value": "<1.7 mmol/L (<150 mg/dL) (standard reference range); track change from own baseline",
+   "why": "Expected to change: lower after chamber courses",
+   "context": "10–12 hour fast; effect pooled by [Rymaszewska et al., 2020](https://pubmed.ncbi.nlm.nih.gov/33220621/)"
+  },
+  {
+   "compound": "delphinidins",
+   "value": "Below 150 mg/dL (lower-risk level, ESC/EAS guidelines)",
+   "why": "Marker expected to change: delphinidin-based products lowered triglycerides",
+   "context": "Level from the [ESC/EAS 2019 dyslipidaemia guidelines](https://pubmed.ncbi.nlm.nih.gov/31504418/) (European Society of Cardiology and European Atherosclerosis Society, whose members derive no direct revenue from delphinidin supplements), which set no triglycer"
+  },
+  {
+   "compound": "egcg",
+   "value": "Below 150 mg/dL indicates lower risk (ESC/EAS 2019 guideline)",
+   "why": "Safety check: rose slightly with long-term extract",
+   "context": "ESC/EAS ([Mach 2020](https://pubmed.ncbi.nlm.nih.gov/31504418/)), whose members treat lipid disorders; rise seen mainly in obese women and statin users ([Samavat 2016](https://pubmed.ncbi.nlm.nih.gov/27806972/)); fasting sample preferred"
+  },
+  {
+   "compound": "ellagic_acid",
+   "value": "Below 150 mg/dL indicates lower risk (ESC/EAS guideline)",
+   "why": "Expected to change: the most consistent lipid effect",
+   "context": "Threshold from the [ESC/EAS 2019 dyslipidaemia guideline](https://pubmed.ncbi.nlm.nih.gov/31504418/); members derive no direct revenue from it; 10–12 hour fast; avoid alcohol the day before"
+  },
+  {
+   "compound": "enclomiphene_testosterone",
+   "value": "Below 150 mg/dL (standard reference range)",
+   "why": "Safety check; a marked rise stops use",
+   "context": "Pretreatment screening per the [clomiphene label (Drugs.com)](https://www.drugs.com/pro/clomiphene.html), repeated periodically with a personal or family lipid-disorder history; 9–12 hour fast"
+  },
+  {
+   "compound": "evening_primrose_oil",
+   "value": "<150 mg/dL (below the metabolic syndrome cut point of ≥150 mg/dL, Alberti 2009 joint statement)",
+   "why": "Expected change: may fall at ≤4 g/day",
+   "context": "Fasting 9–12 hours; elevated triglycerides defined as ≥150 mg/dL by [Alberti 2009](https://pubmed.ncbi.nlm.nih.gov/19805654/), a joint statement of diabetes, heart and obesity societies and a US government institute whose members sell no product tied to these "
+  },
+  {
+   "compound": "fenugreek",
+   "value": "Below 150 mg/dL (MedlinePlus normal level)",
+   "why": "Expected to change: fenugreek lowers them",
+   "context": "[MedlinePlus cholesterol levels](https://medlineplus.gov/cholesterollevelswhatyouneedtoknow.html); 9–12-hour fast required"
+  },
+  {
+   "compound": "fermented_cod_liver_oil",
+   "value": "Below 150 mg/dL (MedlinePlus \"normal\" category)",
+   "why": "Expected to change: omega-3s lower it",
+   "context": "8–12 hour fast; category from [MedlinePlus triglyceride page](https://medlineplus.gov/ency/article/003493.htm); pair with a full lipid panel"
+  },
+  {
+   "compound": "garcinia_cambogia",
+   "value": "No established target; track change from own baseline",
+   "why": "Expected to change",
+   "context": "Fasting 9–12 hours; meta-analysis shows lowering ([Amini 2024](https://pubmed.ncbi.nlm.nih.gov/38151892/))"
+  },
+  {
+   "compound": "ginger",
+   "value": "Below 150 mg/dL (joint statement: 150 mg/dL or higher is a metabolic syndrome criterion)",
+   "why": "Expected to change",
+   "context": "Metabolic syndrome criterion from a joint statement of the IDF (International Diabetes Federation), AHA and other bodies ([metabolic syndrome joint statement 2009](https://pubmed.ncbi.nlm.nih.gov/19805654/)); bodies whose clinician members treat cardiometaboli"
+  },
+  {
+   "compound": "gla",
+   "value": "Below 150 mg/dL (NCEP ATP III normal category)",
+   "why": "Marker expected to change: possible fall with evening primrose oil",
+   "context": "NCEP ATP III is the US National Cholesterol Education Program Adult Treatment Panel III ([NCEP ATP III report](https://www.nhlbi.nih.gov/resources/third-report-expert-panel-detection-evaluation-and-treatment-high-blood-cholesterol-0)); 9–12-hour fast"
+  },
+  {
+   "compound": "goji_berries",
+   "value": "Below 150 mg/dL (healthy category, MedlinePlus)",
+   "why": "Expected to change: falls modestly with whole berries",
+   "context": "Category from [MedlinePlus triglycerides test](https://medlineplus.gov/lab-tests/triglycerides-test/); 9–12-hour fast; measured within the full lipid panel"
+  },
+  {
+   "compound": "green_tea_extract",
+   "value": "Below 150 mg/dL (\"healthy\"); 150–199 mg/dL is \"borderline high\" (National Heart, Lung, and Blood Institute categories)",
+   "why": "Safety check: may rise in some users",
+   "context": "Categories: [NHLBI triglycerides page](https://www.nhlbi.nih.gov/health/high-blood-triglycerides); fasting sample of 9–12 hours preferred; rises seen mainly in obese women and statin users ([Samavat 2016](https://pubmed.ncbi.nlm.nih.gov/27806972/))"
+  },
+  {
+   "compound": "guggul",
+   "value": "Below 150 mg/dL (MedlinePlus normal level)",
+   "why": "Expected to change in some trials",
+   "context": "Target from [MedlinePlus cholesterol levels page](https://medlineplus.gov/cholesterollevelswhatyouneedtoknow.html); fasting required; alcohol the day before raises values"
+  },
+  {
+   "compound": "high_intensity_interval_training",
+   "value": "Below 150 mg/dL; 150 mg/dL or more is the elevated-triglyceride criterion of metabolic syndrome in the 2009 joint statement (risk cutoff)",
+   "why": "Expected to change (small effect)",
+   "context": "Joint statement of IDF, NHLBI, AHA and others (International Diabetes Federation; National Heart, Lung, and Blood Institute), whose clinician members treat the conditions these cutoffs define ([metabolic syndrome joint statement](https://pubmed.ncbi.nlm.nih.go"
+  },
+  {
+   "compound": "idebenone",
+   "value": "Below 150 mg/dL (NCEP ATP III normal category)",
+   "why": "Safety check: label lists triglyceride rise",
+   "context": "NCEP ATP III: National Cholesterol Education Program Adult Treatment Panel III ([NCEP ATP III report](https://www.nhlbi.nih.gov/resources/third-report-expert-panel-detection-evaluation-and-treatment-high-blood-cholesterol-0)); fasting 9–12 hours; pair with tot"
+  },
+  {
+   "compound": "inulin",
+   "value": "Below 150 mg/dL (ESC/EAS lower-risk level)",
+   "why": "Expected to change: small reduction with inulin",
+   "context": "ESC/EAS level indicating lower risk ([ESC/EAS 2019 dyslipidaemia guidelines](https://pubmed.ncbi.nlm.nih.gov/31504418/)); members earn no revenue from inulin. Standard reference range below 150 mg/dL. Fasting sample preferred; recent alcohol or large meals rai"
+  },
+  {
+   "compound": "inulin_type_fructans",
+   "value": "Below 150 mg/dL (standard reference range)",
+   "why": "Expected to change: small fall",
+   "context": "10–12 h fast improves accuracy; larger falls when baseline exceeds 1.5 mmol/L ([Jackson 1999](https://pubmed.ncbi.nlm.nih.gov/10655953/))"
+  },
+  {
+   "compound": "jiaogulan",
+   "value": "Below 150 mg/dL, the \"healthy\" category in MedlinePlus",
+   "why": "Expected to change",
+   "context": "Category from [MedlinePlus triglycerides test](https://medlineplus.gov/lab-tests/triglycerides-test/); fasting sample preferred; pair with LDL and HDL cholesterol"
+  },
+  {
+   "compound": "ketogenic_diet",
+   "value": "Below 150 mg/dL indicates lower risk (ESC/EAS 2019 guideline)",
+   "why": "Expected to change: falls on the diet",
+   "context": "Risk cutoff from the same societies, whose members prescribe lipid-lowering drugs ([Mach 2020](https://pubmed.ncbi.nlm.nih.gov/31504418/)); 9–12 hour fast"
+  },
+  {
+   "compound": "low_carbohydrate_diet",
+   "value": "Below 150 mg/dL indicates lower risk (ESC/EAS)",
+   "why": "Expected to fall",
+   "context": "Risk threshold ([Mach 2020](https://pubmed.ncbi.nlm.nih.gov/31504418/)), from guideline authors whose income does not depend on diet choice; best measured after a 9–12 hour fast"
+  },
+  {
+   "compound": "medium_chain_triglycerides",
+   "value": "Below 150 mg/dL (\"healthy\" category, MedlinePlus)",
+   "why": "Safety check: MCTs can raise them",
+   "context": "Guideline category from [MedlinePlus triglycerides test](https://medlineplus.gov/lab-tests/triglycerides-test/); fast 9–12 hours; pair with LDL"
+  },
+  {
+   "compound": "mung_bean_extract",
+   "value": "Below 150 mg/dL (standard reference range)",
+   "why": "Expected to change",
+   "context": "Fasting sample; trend-level fall in the main trial ([Kohno 2018](https://pubmed.ncbi.nlm.nih.gov/29372050/))"
+  },
+  {
+   "compound": "naringenin",
+   "value": "<150 mg/dL (\"normal\", NCEP ATP III guideline)",
+   "why": "Expected to change: largest lipid response in the trial",
+   "context": "9–12 hour fast; alcohol and recent meals raise values; NCEP ATP III is a US government panel without member revenue ties ([NCEP ATP III 2002](https://pubmed.ncbi.nlm.nih.gov/12485966/)); conventional reference range below 150 mg/dL"
+  },
+  {
+   "compound": "niacin",
+   "value": "Below 150 mg/dL fasting (ESC/EAS guideline: cardiovascular risk is increased above it)",
+   "why": "Expected to change",
+   "context": "Risk threshold for fasting triglycerides ([Mach 2020](https://pubmed.ncbi.nlm.nih.gov/31504418/)); ESC and EAS physician members prescribe but do not sell lipid drugs. Standard reference range below 150 mg/dL fasting."
+  },
+  {
+   "compound": "nordic_walking",
+   "value": "Below 150 mg/dL (metabolic syndrome cut point, Alberti 2009)",
+   "why": "Expected-change marker",
+   "context": "Cut point from [Alberti 2009](https://pubmed.ncbi.nlm.nih.gov/19805654/) (joint society statement; members earn from metabolic care); fasting sample preferred"
+  },
+  {
+   "compound": "oleoylethanolamide",
+   "value": "Below 150 mg/dL (AHA/NHLBI metabolic syndrome cutoff)",
+   "why": "Expected to change",
+   "context": "9–12 hour fast; avoid alcohol 48 hours before; cutoff from the AHA/NHLBI (American Heart Association/National Heart, Lung, and Blood Institute) statement ([Grundy 2005](https://pubmed.ncbi.nlm.nih.gov/16157765/)); AHA (a nonprofit professional body) and NHLBI "
+  },
+  {
+   "compound": "olive_leaf_extract",
+   "value": "Below 150 mg/dL (MedlinePlus \"healthy\" adult category)",
+   "why": "Expected to change",
+   "context": "Source: [MedlinePlus triglycerides test page](https://medlineplus.gov/lab-tests/triglycerides-test/). The MedlinePlus level is a risk category, not a laboratory reference range. Track change from the individual's own baseline. 9–12 hour fast improves accuracy"
+  }
+ ]
+}

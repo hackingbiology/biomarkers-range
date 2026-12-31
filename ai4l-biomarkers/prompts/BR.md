@@ -1,6 +1,6 @@
 # Quality assurance guideline for Biomarker Reviews (BR)
 
-Version 0.2.0. After the audit-driven method of AI4L 3.0.1 (`ER.md`), copyright Forever Healthy, MIT licence. An extension proposed by biohack.it, not a product of Forever Healthy.
+Version 0.3.0. After the audit-driven method of AI4L 3.0.1 (`ER.md`), copyright Forever Healthy, MIT licence. An extension proposed by biohack.it, not a product of Forever Healthy.
 
 This document describes an **audit**. The creator uses it the other way round: write a review that passes. Lines between backticks are hints for judging, not checklist items.
 
@@ -116,12 +116,13 @@ If `dossier.json` is in the folder, it holds what the project already knows: row
 * 10.3 Plain words, short sentences; each technical word is explained once
 * 10.4 No advice, no dose, no "you should", no "everything is fine"
 * 10.5 "In short" can stand alone: usual value, limit of the disease, mild step, whether optimal is debated
-* 10.6 "What is not known" holds at least two open points
-* 10.7 Sections and length are those asked for
+* 10.6 "In short" uses one unit for the same test, the one most bodies use; if two cannot be converted exactly, as mg/dL and nmol/L for lipoprotein(a), it says so and does not put them side by side
+* 10.7 "What is not known" holds at least two open points
+* 10.8 Sections and length are those asked for
 
 ## Audit
 1. Start fresh. You have never seen this review. Do not trust it, and do not trust your memory.
-2. Read `check.json`: a program already tried 3.1, 3.3, 3.4, 10.1 and the layout and length of 10.7. Where it says that a page could not be opened, open it yourself.
+2. Read `check.json`: a program already tried 3.1, 3.3, 3.4, 10.1 and the layout and length of 10.8. Where it says that a page could not be opened, open it yourself.
 3. Open the document of every row that the program could not confirm, and of at least five others.
 4. Judge every item. `pass`, `fail` or `na`; `na` only if the item has a condition that is not met. Not fully satisfied is `fail`.
 5. Do not correct anything.

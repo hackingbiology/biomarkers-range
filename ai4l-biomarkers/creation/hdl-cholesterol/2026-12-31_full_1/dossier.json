@@ -1,0 +1,445 @@
+{
+ "note": "Leads only. Open every source again.",
+ "checked_before": [
+  {
+   "kind": "optimal",
+   "sex": "male",
+   "low": "54",
+   "high": "77",
+   "unit": "mg/dL",
+   "said_by": "Madsen et al. 2017, Eur Heart J (lowest all-cause mortality concentration, 116,508 adults)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28419274/",
+   "quote": "The concentration of HDL cholesterol associated with the lowest all-cause mortality was 1.9 mmol/L (95% CI: 1.4-2.0) (73 mg/dL (54-77)) in men and 2.4 mmol/L (1.8-2.5) (93 mg/dL (69-97)) in women.",
+   "note": "Bounds are the 95% CI around the concentration associated with lowest all-cause mortality; HDL-C shows a U-shaped mortality association and extreme high values are not protective."
+  },
+  {
+   "kind": "decision_limit",
+   "sex": "male",
+   "high": "40",
+   "unit": "mg/dL",
+   "said_by": "NCEP Adult Treatment Panel III (NHLBI), At-a-Glance Quick Desk Reference, 2001",
+   "url": "https://www.nhlbi.nih.gov/files/docs/guidelines/atglance.pdf",
+   "quote": "HDL Cholesterol <40 Low"
+  },
+  {
+   "kind": "optimal",
+   "sex": "female",
+   "low": "69",
+   "high": "97",
+   "unit": "mg/dL",
+   "said_by": "Madsen et al. 2017, Eur Heart J (lowest all-cause mortality concentration, 116,508 adults)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28419274/",
+   "quote": "The concentration of HDL cholesterol associated with the lowest all-cause mortality was 1.9 mmol/L (95% CI: 1.4-2.0) (73 mg/dL (54-77)) in men and 2.4 mmol/L (1.8-2.5) (93 mg/dL (69-97)) in women.",
+   "note": "Bounds are the 95% CI around the concentration associated with lowest all-cause mortality; HDL-C shows a U-shaped mortality association and extreme high values are not protective."
+  },
+  {
+   "kind": "decision_limit",
+   "sex": "female",
+   "high": "40",
+   "unit": "mg/dL",
+   "said_by": "NCEP Adult Treatment Panel III (NHLBI), At-a-Glance Quick Desk Reference, 2001",
+   "url": "https://www.nhlbi.nih.gov/files/docs/guidelines/atglance.pdf",
+   "quote": "HDL Cholesterol <40 Low",
+   "note": "ATP III gives one low-HDL threshold for both sexes."
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 18,
+   "low": "37.0",
+   "high": "89.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 1204 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 18,
+   "age_to": 29,
+   "low": "36.0",
+   "high": "83.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 246 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 30,
+   "age_to": 39,
+   "low": "37.0",
+   "high": "84.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 241 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 40,
+   "age_to": 49,
+   "low": "37.0",
+   "high": "88.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 196 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 50,
+   "age_to": 59,
+   "low": "38.0",
+   "high": "90.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 174 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 60,
+   "age_to": 69,
+   "low": "39.0",
+   "high": "103.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 234 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 70,
+   "age_to": 79,
+   "low": "40.0",
+   "high": "121.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2011-2020P, 208 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 18,
+   "low": "33.0",
+   "high": "78.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 993 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 18,
+   "age_to": 29,
+   "low": "33.0",
+   "high": "76.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 216 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 30,
+   "age_to": 39,
+   "low": "34.0",
+   "high": "80.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 188 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 40,
+   "age_to": 49,
+   "low": "33.0",
+   "high": "72.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 179 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 50,
+   "age_to": 59,
+   "low": "35.0",
+   "high": "72.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 121 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 60,
+   "age_to": 69,
+   "low": "32.0",
+   "high": "85.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 179 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 70,
+   "age_to": 79,
+   "low": "32.0",
+   "high": "90.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2011-2020P, 196 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  }
+ ],
+ "steps_read": [],
+ "diseases_and_bodies_from_memory": [],
+ "steps_from_memory": [
+  {
+   "test": "HDL cholesterol",
+   "has_mild_form": false,
+   "steps": [
+    {
+     "name": "Low",
+     "kind": "disease",
+     "body": "NCEP ATP III",
+     "year": 2001,
+     "meaning": "",
+     "sure": "sure"
+    },
+    {
+     "name": "High",
+     "kind": "normal",
+     "body": "NCEP ATP III",
+     "year": 2001,
+     "meaning": "",
+     "sure": "sure"
+    }
+   ],
+   "debate": "No recognised mild form: ATP III names only the two ends and leaves the middle unnamed. 'Low' is a risk marker, not a disease. ATP III used one line for both sexes to define low HDL, but sex-specific lines for metabolic syndrome. ESC/EAS (2019) sets no HDL goal. ATP III treated high HDL as protective; later studies question this at very high levels."
+  }
+ ],
+ "persons_from_memory": [],
+ "specific_questions": [],
+ "compounds_in_evipedia": [
+  {
+   "compound": "astaxanthin",
+   "value": "60 mg/dL or higher is best (MedlinePlus healthy level for adults)",
+   "why": "Expected to change: small increase",
+   "context": "Guideline-based healthy level ([MedlinePlus cholesterol levels](https://medlineplus.gov/lab-tests/cholesterol-levels/)); same blood draw as LDL"
+  },
+  {
+   "compound": "avoiding_peanuts",
+   "value": "40 mg/dL or higher in men, 50 mg/dL or higher in women: lower values are an AHA/NHLBI metabolic syndrome criterion (Grundy 2005)",
+   "why": "Expected to change: peanut-feeding trials raised HDL",
+   "context": "Reduced HDL (below 40 mg/dL in men or below 50 mg/dL in women) is a metabolic syndrome criterion in [Grundy 2005](https://pubmed.ncbi.nlm.nih.gov/16157765/); AHA/NHLBI: American Heart Association and National Heart, Lung, and Blood Institute, a statement whose"
+  },
+  {
+   "compound": "b_pseudocatenulatum",
+   "value": "60 mg/dL (1.55 mmol/L) or above, the optimal value named by MedlinePlus",
+   "why": "Marker the intervention is expected to change; it rose in the one trial of this species ([Sanchis-Chordà 2019](https://pubmed.ncbi.nlm.nih.gov/30251018/))",
+   "context": "HDL is high-density lipoprotein, the protective cholesterol fraction. Standard reference range 40 to 60 mg/dL ([MLabs HDL cholesterol test](https://mlabs.umich.edu/tests/hdl-cholesterol)). Optimal value and at-risk cutoffs (below 40 mg/dL for men, below 50 mg/"
+  },
+  {
+   "compound": "chia_seeds",
+   "value": "60 mg/dL or higher is best; below 40 (men) or 50 (women) is low (MedlinePlus healthy levels)",
+   "why": "Safety check: chia may lower it",
+   "context": "Healthy-level categories from the National Library of Medicine ([MedlinePlus](https://medlineplus.gov/cholesterollevelswhatyouneedtoknow.html)); fast 9–12 hours; pair with triglycerides and LDL"
+  },
+  {
+   "compound": "dhea",
+   "value": "At least 50 mg/dL in women and 40 mg/dL in men (metabolic-syndrome cutoff, Alberti 2009; the issuing societies earn no DHEA revenue)",
+   "why": "Safety check; DHEA lowers HDL in women",
+   "context": "Cutoff from the harmonized metabolic-syndrome definition ([Alberti 2009](https://pubmed.ncbi.nlm.nih.gov/19805654/)); HDL fall in women in a meta-analysis ([Qin 2020](https://pubmed.ncbi.nlm.nih.gov/32675010/)); usually measured within a full lipid panel"
+  },
+  {
+   "compound": "eggs",
+   "value": "40 mg/dL or higher in men, 50 mg/dL or higher in women (standard reference range); track change from own baseline",
+   "why": "Expected to change: eggs raise HDL",
+   "context": "Laboratory reference range for adults ([Quest Diagnostics lipid panel reference ranges](https://testdirectory.questdiagnostics.com/test/test-detail/7600/lipid-panel-standard?cc=MASTER)); the 2019 ESC/EAS guideline, from societies whose members earn revenue fro"
+  },
+  {
+   "compound": "evening_primrose_oil",
+   "value": "≥40 mg/dL in men, ≥50 mg/dL in women (above the metabolic syndrome cut points of <40 mg/dL in men and <50 mg/dL in women, Alberti 2009 joint statement)",
+   "why": "Expected change: may rise in high-lipid states",
+   "context": "Pair with triglycerides; reduced HDL defined as <40 mg/dL (men) and <50 mg/dL (women) by [Alberti 2009](https://pubmed.ncbi.nlm.nih.gov/19805654/), whose endorsing societies' members sell no product tied to these cutoffs"
+  },
+  {
+   "compound": "fenugreek",
+   "value": "60 mg/dL or higher (MedlinePlus best level)",
+   "why": "Expected to change: fenugreek raises it",
+   "context": "[MedlinePlus cholesterol levels](https://medlineplus.gov/cholesterollevelswhatyouneedtoknow.html); part of the same lipid panel"
+  },
+  {
+   "compound": "flaxseed",
+   "value": "50–80 mg/dL",
+   "why": "Detect unintended drop",
+   "context": "Conventional reference: >40 mg/dL (men), >50 mg/dL (women); one 12-month trial saw a small fall ([Dodin et al., 2005](https://pubmed.ncbi.nlm.nih.gov/15613422/))"
+  },
+  {
+   "compound": "garcinia_cambogia",
+   "value": "No established target; track change from own baseline",
+   "why": "Expected to change",
+   "context": "Measured with triglycerides in the same fasting panel ([Amini 2024](https://pubmed.ncbi.nlm.nih.gov/38151892/))"
+  },
+  {
+   "compound": "gla",
+   "value": "40 mg/dL or higher (NCEP ATP III; below 40 mg/dL is low)",
+   "why": "Marker expected to change: possible rise in people with high lipids",
+   "context": "Cutoff from the [NCEP ATP III report](https://www.nhlbi.nih.gov/resources/third-report-expert-panel-detection-evaluation-and-treatment-high-blood-cholesterol-0); same fasting panel as triglycerides"
+  },
+  {
+   "compound": "goji_berries",
+   "value": "60 mg/dL or higher (MedlinePlus \"best\" level)",
+   "why": "Expected to change: rises modestly with whole berries",
+   "context": "HDL is high-density lipoprotein; category from [MedlinePlus cholesterol levels](https://medlineplus.gov/lab-tests/cholesterol-levels/); measured in the same fasting lipid panel"
+  },
+  {
+   "compound": "guggul",
+   "value": "60 mg/dL or higher (MedlinePlus healthy level)",
+   "why": "Expected to change (small rise in pooled data)",
+   "context": "HDL carries cholesterol back to the liver; target from [MedlinePlus cholesterol levels page](https://medlineplus.gov/cholesterollevelswhatyouneedtoknow.html); same fasting sample"
+  },
+  {
+   "compound": "high_intensity_interval_training",
+   "value": "At least 40 mg/dL in men and 50 mg/dL in women, the metabolic syndrome cutoff in the 2009 joint statement (risk cutoff)",
+   "why": "Expected to change (small effect)",
+   "context": "Same joint statement, whose clinician members treat the conditions these cutoffs define ([metabolic syndrome joint statement](https://pubmed.ncbi.nlm.nih.gov/19805654/)); measured with the triglyceride panel"
+  },
+  {
+   "compound": "hydrogen_water",
+   "value": "60 mg/dL or higher is best; below 40 (men) or 50 (women) is low (MedlinePlus)",
+   "why": "Expected to change: small fall reported",
+   "context": "Same panel; levels from [MedlinePlus cholesterol levels](https://medlineplus.gov/cholesterollevelswhatyouneedtoknow.html); HDL (high-density lipoprotein)"
+  },
+  {
+   "compound": "low_carbohydrate_diet",
+   "value": "40 mg/dL or above in men, 50 mg/dL or above in women (harmonized metabolic syndrome cutoff)",
+   "why": "Expected to rise",
+   "context": "Lower values count as reduced HDL cholesterol in the joint metabolic syndrome statement ([Alberti 2009](https://pubmed.ncbi.nlm.nih.gov/19805654/)), from diabetes, heart and obesity societies whose members do not earn from diet choice; measured in the same lip"
+  },
+  {
+   "compound": "monolaurin",
+   "value": "60 mg/dL or higher is best; below 40 (men) or 50 (women) is low (MedlinePlus)",
+   "why": "Marker expected to rise with lauric acid",
+   "context": "Same fasting sample as LDL; levels from [MedlinePlus cholesterol guide](https://medlineplus.gov/cholesterollevelswhatyouneedtoknow.html)"
+  },
+  {
+   "compound": "nordic_walking",
+   "value": "At or above 40 mg/dL in men, 50 mg/dL in women (metabolic syndrome cut point, Alberti 2009)",
+   "why": "Expected-change marker",
+   "context": "Cut points from [Alberti 2009](https://pubmed.ncbi.nlm.nih.gov/19805654/) (joint statement of diabetes, heart and obesity societies; members earn from metabolic care); measured with the lipid panel"
+  },
+  {
+   "compound": "olive_oil",
+   "value": "60 mg/dL or higher, the best level per MedlinePlus",
+   "why": "Expected to change: small rise with high-polyphenol oil",
+   "context": "Level from [MedlinePlus cholesterol page](https://medlineplus.gov/cholesterollevelswhatyouneedtoknow.html); below 40 mg/dL (men) or 50 mg/dL (women) is low per the same page"
+  },
+  {
+   "compound": "oregano_oil",
+   "value": "No established target; track change from own baseline",
+   "why": "Expected to change: HDL rose in oil and distillate trials",
+   "context": "Same fasting panel as LDL; track change from own baseline ([Maral 2022](https://pubmed.ncbi.nlm.nih.gov/34496170/))"
+  },
+  {
+   "compound": "oxandrolone_muscle",
+   "value": "60 mg/dL or higher is best; below 40 (men) or 50 (women) mg/dL is low (MedlinePlus desirable levels)",
+   "why": "Safety check: expected to fall",
+   "context": "Fasting 9–12 hours with full lipid panel; levels from [MedlinePlus cholesterol levels](https://medlineplus.gov/cholesterollevelswhatyouneedtoknow.html); boxed warning on HDL fall ([Oxandrin label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f62261"
+  },
+  {
+   "compound": "paleo_diet",
+   "value": "40 mg/dL or higher in men, 50 mg/dL or higher in women (below 40 mg/dL in men or 50 mg/dL in women is the AHA/NHLBI metabolic syndrome criterion)",
+   "why": "Expected to rise slightly",
+   "context": "AHA earns Heart-Check fees from grain-based foods; NHLBI does not. Cutoff from [Grundy 2005](https://pubmed.ncbi.nlm.nih.gov/16157765/)"
+  },
+  {
+   "compound": "rooibos",
+   "value": "60 mg/dL or higher (MedlinePlus)",
+   "why": "Expected to change: lipid benefit",
+   "context": "Desirable level per [MedlinePlus cholesterol page](https://medlineplus.gov/cholesterollevelswhatyouneedtoknow.html); same draw as LDL"
+  },
+  {
+   "compound": "theobromine",
+   "value": "No established target; track change from own baseline",
+   "why": "Expected to change (rise in some trials)",
+   "context": "Same panel; response inconsistent between trials ([Neufingerl 2013](https://pubmed.ncbi.nlm.nih.gov/23595874/))"
+  },
+  {
+   "compound": "zinc",
+   "value": "At risk below 40 mg/dL (men) or 50 mg/dL (women) (MedlinePlus risk thresholds)",
+   "why": "Safety check at doses above 40 mg",
+   "context": "Thresholds from [MedlinePlus HDL test](https://medlineplus.gov/ency/article/007810.htm); fasting 9 to 12 hours preferred; part of a lipid panel"
+  },
+  {
+   "compound": "anthocyanins",
+   "value": "40 mg/dL or higher (standard reference range)",
+   "why": "Expected to change: may rise",
+   "context": "Part of the lipid panel; best paired with LDL and triglycerides"
+  },
+  {
+   "compound": "avocado_oil",
+   "value": "50–80 mg/dL",
+   "why": "Context for lipid ratio",
+   "context": "High-density lipoprotein, the reverse cholesterol carrier; conventional minimum 40 mg/dL (men), 50 mg/dL (women)"
+  },
+  {
+   "compound": "bilberry",
+   "value": ">50 mg/dL (men), >60 mg/dL (women)",
+   "why": "CETP-related rise",
+   "context": "Conventional: >40 mg/dL (men), >50 mg/dL (women)"
+  },
+  {
+   "compound": "bulbine_natalensis_testosterone",
+   "value": "40–60 mg/dL (standard reference range)",
+   "why": "Safety check: rodent dosing lowered it while raising the atherogenic index",
+   "context": "HDL is high-density lipoprotein cholesterol, the fraction that carries cholesterol away from the artery wall; fasting draw with the full lipid panel including triglycerides; compared against the individual's own pre-use value rather than the population range a"
+  },
+  {
+   "compound": "cranberry",
+   "value": "Above 60 mg/dL",
+   "why": "Metabolic effect",
+   "context": "Conventional above 40 mg/dL (men) and 50 mg/dL (women); best paired with total cholesterol ratio"
+  },
+  {
+   "compound": "deuterium_depleted_water",
+   "value": "55–85 mg/dL",
+   "why": "Tracks reported HDL rise",
+   "context": "Conventional target above 40 mg/dL (men) or 50 mg/dL (women); fasting lipid panel"
+  },
+  {
+   "compound": "grapefruit",
+   "value": "55–80 mg/dL",
+   "why": "Preload trials showed increases",
+   "context": "Conventional minimum 40 mg/dL (men) and 50 mg/dL (women)"
+  },
+  {
+   "compound": "pu_erh_tea",
+   "value": "50–80 mg/dL",
+   "why": "Lipid context",
+   "context": "High-density lipoprotein, the protective cholesterol carrier; conventional >40 mg/dL (men), >50 mg/dL (women)"
+  },
+  {
+   "compound": "pyruvate",
+   "value": "Above 39 mg/dL (1.0 mmol/L) (standard reference range)",
+   "why": "Expected to change (possible blunting with training)",
+   "context": "Guidelines set no HDL treatment goal; track change from own pre-supplement baseline; measure with the lipid panel in the same laboratory each time"
+  },
+  {
+   "compound": "sumac",
+   "value": "Above 39 mg/dL (standard reference range)",
+   "why": "Expected to change",
+   "context": "Measured within the lipid panel"
+  },
+  {
+   "compound": "vanadyl_sulfate",
+   "value": "No established target; track change from own baseline",
+   "why": "Safety check: a fall was seen at 300 mg/day",
+   "context": "Part of the fasting lipid panel"
+  }
+ ]
+}

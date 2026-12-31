@@ -104,6 +104,7 @@ def main() -> None:
         audit = json.loads((folder / "audit.json").read_text(encoding="utf-8"))
         shutil.move(folder / "audit.json", folder / f"audit_{n}.json")
         shutil.copy(folder / "rows.json", folder / f"rows_{n}.json")
+        shutil.copy(folder / "review.md", folder / f"review_{n}.md")
         score = judged(audit)
         log["rounds"].append({"round": n, "check": summary, **score})
         print(json.dumps(log["rounds"][-1]), flush=True)
@@ -113,7 +114,13 @@ def main() -> None:
         keep(agent("fixer", f"Correct the Biomarker Review of: {test}. Today is {day}.", folder, ["review.md", "rows.json", "check.json", "audit.json"], books))
         (folder / "audit.json").unlink()
         summary = tried()
-    log["passed"] = not log["rounds"][-1]["fail"]
+    # a correction can make things worse: the round with the fewest defects is the result, not the last one
+    best = min(log["rounds"], key=lambda r: (len(r["fail"]) + r["false_rows"], -r["round"]))
+    log["best_round"], log["passed"] = best["round"], not best["fail"] and not best["false_rows"]
+    if best["round"] != log["rounds"][-1]["round"]:
+        shutil.copy(folder / f"rows_{best['round']}.json", folder / "rows.json")
+        shutil.copy(folder / f"review_{best['round']}.md", folder / "review.md")
+        tried()
     (folder / "log.json").write_text(json.dumps(log, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"{folder}: {'passed' if log['passed'] else 'not passed'}, {log['usd']} USD")
 

@@ -1,0 +1,3 @@
+[
+ {"id": "missing: usual ranges by adult age group and region in China (Fan et al., Tables 4 and 5)", "kept_because": "The text now says that age and region made little difference, which the audit accepts under 4.4, but the 20 age, sex and region ranges are not added as rows. Source: PMID 38434556. Table 3 gives SDR 0.09 for age and 0.17 for region, both under the authors' guide of 0.3 for splitting a range; Table 6, their final result, splits HDL cholesterol only by sex (rows ri-cn-men and ri-cn-women). The Results call the age changes of HDL cholesterol small."}
+]

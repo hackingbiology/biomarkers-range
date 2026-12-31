@@ -1,0 +1,11 @@
+[
+{"id": "ri-eg-f-old", "kept_because": "Item 3.7, smaller remark: age_to stays null. Table 3 of PMC7979267 prints '45~' for these women, with no upper age, while it prints '18~65' for the men; its methods say 'older than 18 years with no upper limit of age for participation'. Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC7979267/"},
+{"id": "ri-tr-m", "kept_because": "Item 3.7: the lower limit was added, but no age was set. Table 5 of PMC7347104 prints the men's range on the line 20–49 and leaves the men's cells empty on the line 50–79, so it is not clear whether the range is for younger men only or for all men. The row and the text say this. Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC7347104/"},
+{"id": "eas-borderline", "kept_because": "Program remark, high_included empty: Box 1 prints 1.2–1.7 and then 1.7–5.7, and the passages read do not say which band holds 1.7 itself. Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC8670783/"},
+{"id": "eas-moderate", "kept_because": "Program remark, low_included empty: same reason, 1.7 stands in two bands. The upper bound was filled in, because the legend of Figure 6 puts severe above 5.7. Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC8670783/"},
+{"id": "fx-garlic", "kept_because": "Program remark, low_included empty: the number is a mean change, not a bound, so nothing is included or excluded. Source: the row's own quotation, https://pubmed.ncbi.nlm.nih.gov/40580481/ (not opened again)"},
+{"id": "fx-coq10", "kept_because": "Program remark, low_included empty: a mean change, not a bound. Source: the row's own quotation, https://pubmed.ncbi.nlm.nih.gov/36337001/ (not opened again)"},
+{"id": "fx-meal", "kept_because": "Program remark, low_included empty: a mean change, not a bound. Source: the row's own quotation, https://pmc.ncbi.nlm.nih.gov/articles/PMC4929379/ (not opened again)"},
+{"id": "fx-exercise", "kept_because": "Program remark, low_included empty: a mean change, not a bound. Source: the row's own quotation, https://pmc.ncbi.nlm.nih.gov/articles/PMC11787149/ (not opened again)"},
+{"id": "fx-sglt2", "kept_because": "Program remark, low_included empty: a mean change, not a bound. Source: the row's own quotation, https://pubmed.ncbi.nlm.nih.gov/37582673/ (not opened again)"}
+]
