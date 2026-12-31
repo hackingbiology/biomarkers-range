@@ -1,0 +1,145 @@
+{
+ "test": "homocysteine",
+ "way": "full",
+ "day": "2026-12-31",
+ "model": "claude-opus-5-6",
+ "effort": "low",
+ "version": "0.3.0",
+ "prompt_sha256": "50f0d77ae3f763e358cee556b6664f8a1e858d523b5b74274a596b6e10dcb31d",
+ "agents_sha256": {
+  "creator": "2e5ac72a37a935d47c32665f94e11d1705ecfa00205681909fdf70339e581b03",
+  "auditor": "dcf545f422a7b006b95c7fc25dc2ce54b30f15ba91470d9b56d5eb0a770be948",
+  "fixer": "f6b26ad208e61d29a18c1cc5b5f4d8e14334353c5e94a2168abee63538b45980"
+ },
+ "read_by_a_person": false,
+ "steps": [
+  {
+   "role": "creator",
+   "turns": 187,
+   "usd": 2.49,
+   "minutes": 12.5,
+   "said": "ic limit for vitamin B12 deficiency, no danger limit, and no range measured in healthy European adults.\n\nThese gaps are recorded in `not_found` in `rows.json` or in the row concerned.\n\nCREATED 61 rows"
+  },
+  {
+   "role": "auditor",
+   "turns": 80,
+   "usd": 0.91,
+   "minutes": 3.0,
+   "said": " Mayo Clinic Laboratories page or GeneReviews. A 10 µmol/L limit attributed to the American Heart Association and American Stroke Association is recorded only as an unconfirmed lead.\n\nAUDITED 15 fails"
+  },
+  {
+   "role": "fixer",
+   "turns": 101,
+   "usd": 1.12,
+   "minutes": 4.5,
+   "said": " estimate the review is now about 1,550 words without tables, because I moved the ranges and effects into tables. Please rerun the check program to confirm the length and the new quotations.\n\nFIXED 15"
+  },
+  {
+   "role": "auditor",
+   "turns": 78,
+   "usd": 1.09,
+   "minutes": 2.6,
+   "said": "AUDITED 5 fails"
+  },
+  {
+   "role": "fixer",
+   "turns": 74,
+   "usd": 0.97,
+   "minutes": 2.8,
+   "said": "ext now says so.\n- **Layout:** the missing empty line is in place.\n\nTo save words, I removed one sentence giving the Korean authors' view that each population and method needs its own range.\n\nFIXED 11"
+  },
+  {
+   "role": "auditor",
+   "turns": 87,
+   "usd": 1.16,
+   "minutes": 2.9,
+   "said": "n\".\n\n**Not confirmed:** the Mayo Clinic Laboratories page refused access. Its ranges, and its possible use of nmol/mL as a unit, are recorded only as a lead and not counted as a fail.\n\nAUDITED 4 fails"
+  }
+ ],
+ "rounds": [
+  {
+   "round": 1,
+   "check": {
+    "rows": 61,
+    "proved_by_program": 60,
+    "quotation_not_found": 0,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 1,
+    "fields_wrong": 0,
+    "words": 1647
+   },
+   "pass": 41,
+   "na": 1,
+   "fail": [
+    "2.4",
+    "2.5",
+    "3.9",
+    "3.10",
+    "4.2",
+    "4.4",
+    "5.1",
+    "5.3",
+    "6.2",
+    "7.3",
+    "8.2",
+    "8.4",
+    "9.1",
+    "10.2",
+    "10.8"
+   ],
+   "left_out": [],
+   "false_rows": 5,
+   "missing": 6
+  },
+  {
+   "round": 2,
+   "check": {
+    "rows": 81,
+    "proved_by_program": 80,
+    "quotation_not_found": 0,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 1,
+    "fields_wrong": 0,
+    "words": 1437
+   },
+   "pass": 52,
+   "na": 0,
+   "fail": [
+    "3.10",
+    "4.2",
+    "7.5",
+    "9.1",
+    "10.3"
+   ],
+   "left_out": [],
+   "false_rows": 2,
+   "missing": 4
+  },
+  {
+   "round": 3,
+   "check": {
+    "rows": 84,
+    "proved_by_program": 83,
+    "quotation_not_found": 0,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 1,
+    "fields_wrong": 0,
+    "words": 1581
+   },
+   "pass": 53,
+   "na": 0,
+   "fail": [
+    "2.5",
+    "7.4",
+    "9.1",
+    "9.3"
+   ],
+   "left_out": [],
+   "false_rows": 0,
+   "missing": 5
+  }
+ ],
+ "usd": 7.74,
+ "best_round": 3,
+ "passed": false
+}

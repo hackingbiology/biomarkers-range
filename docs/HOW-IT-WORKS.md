@@ -35,7 +35,7 @@ Between the search and the final value there are tables that stay public. They s
 | [Compounds and tests](../knowledge/evipedia-spread.md) | 5422 rows from the reviews of Evipedia | imported, as leads |
 | [European countries](../eu/README.md) | 193 values, 31 comparisons | first version |
 | [Answers of the AIs](../method/search/LEADS.md) | 34 searches on the web, 41 from memory, each with the full question | leads |
-| [Complete reviews](../ai4l-biomarkers/creation) | 16 tests, 1339 values | 0 passed, 0 read by a person |
+| [Complete reviews](../ai4l-biomarkers/creation) | 18 tests, 1485 values | 0 passed, 0 read by a person |
 
 ## Six kinds of value, never to be mixed
 
@@ -198,6 +198,19 @@ The table is built from the documents read so far, only with public bodies, medi
 | Vitamin B12 | World | World Health Organization, 2016 | > 221 pmol/L | 148–221 pmol/L | — | < 148 pmol/L | — |
 | Vitamin B12 | China | National Health and Family Planning Commission of China, 2016 | — | — | — | < 74-103 pmol/L | 《血液病诊断及疗效标准》 |
 | Vitamin B12 | United Kingdom | NICE, 2024 | > 258 pmol per litre | 133–258 pmol per litre; 25–70 pmol per litre | — | < 133 pmol per litre; < 25 pmol per litre | — |
+| hs-CRP | Europe | European Society of Cardiology / European Atherosclerosis Society, 2025 | — | — | > 2 mg/L | — | — |
+| hs-CRP | United States | ACC/AHA and partner societies, 2026 | — | — | ≥ 2 mg/L | — | — |
+| hs-CRP | United States | American College of Cardiology / American Heart Association, 2019 | — | — | ≥ 2.0 mg/L | — | 2018 AHA/ACC cholesterol guideline |
+| hs-CRP | United States | CDC and AHA (statement of 2003), 2003 | < 1.0 mg/L | — | > 3.0 mg/L | — | — |
+| hs-CRP | China | Committees of the Chinese Medical Doctor Association (中国医师协会) and the evidence-based medicine branch of 中国医疗保健国际交流促进会, with others, 2026 | < 1.0 mg/L | — | > 3.0 mg/L | — | — |
+| hs-CRP | China | Joint committee of the Chinese guideline for lipid management, 2023 | — | — | ≥ 2.0 mg/L | — | — |
+| hs-CRP | Canada | Canadian Cardiovascular Society, 2021 | — | — | ≥ 2.0 mg/L | — | — |
+| Homocysteine | Europe | DACH-LIGA Homocysteine (German, Austrian and Swiss Homocysteine Society), 2003 | — | > 12 micromol/l | — | — | — |
+| Homocysteine | Europe | Huemer et al., guideline on remethylation disorders, 2017 | — | — | — | > 50 μmol/L | Carrillo-Carrasco et al. 2009 |
+| Homocysteine | Europe | Morris et al., 2017 | — | — | — | > 100 μmol/L | — |
+| Homocysteine | United States | American Society of Human Genetics / American College of Medical Genetics working group, 1998 | — | 10–15 microM | > 15 microM | — | — |
+| Homocysteine | United States | Association for Diagnostics & Laboratory Medicine (ADLM), 2023 | — | — | — | > 100 uM | — |
+| Homocysteine | China | Shanghai Municipal Center for Disease Control and Prevention, 2023 | 5–15 μmol/L | 15–30 μmol/L | — | > 15.0 μmol/L; 31–100 μmol/L; > 100 μmol/L | — |
 
 A dash means that we did not find it, not that it does not exist. Some documents were read through others: the review of each test says which.
 
@@ -248,7 +261,7 @@ Part of the differences comes from different laboratory methods, not from people
 
 ## The first complete reviews
 
-They prove that the path works from beginning to end, with a single AI, Claude. In all 1339 values, 1289 with the sentence found in the document by a program, for 139 dollars of consumption. **0 of 16 passed every point, and 0 were read by a person.**
+They prove that the path works from beginning to end, with a single AI, Claude. In all 1485 values, 1431 with the sentence found in the document by a program, for 154 dollars of consumption. **0 of 18 passed every point, and 0 were read by a person.**
 
 | Test | Version | Values | Proved by the program | Points passed | Wrong at the end |
 |---|---|---|---|---|---|
@@ -260,6 +273,8 @@ They prove that the path works from beginning to end, with a single AI, Claude. 
 | HbA1c | 0.1.0 | 79 | 77 | 47 / 53 | 2 |
 | HDL cholesterol | 0.2.0 | 76 | 76 | 50 / 56 | 1 |
 | Haemoglobin | 0.3.0 | 115 | 106 | 53 / 57 | 1 |
+| Homocysteine | 0.3.0 | 84 | 83 | 53 / 57 | 0 |
+| hs-CRP | 0.3.0 | 62 | 59 | 52 / 57 | 0 |
 | LDL cholesterol | 0.2.0 | 84 | 84 | 50 / 56 | 5 |
 | Lp(a) | 0.2.0 | 67 | 67 | 51 / 56 | 0 |
 | Total cholesterol | 0.3.0 | 85 | 82 | 54 / 57 | 0 |

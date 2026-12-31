@@ -1,0 +1,541 @@
+{
+ "note": "Leads only. Open every source again.",
+ "checked_before": [
+  {
+   "kind": "optimal",
+   "sex": "any",
+   "high": "1",
+   "unit": "mg/L",
+   "said_by": "AHA/CDC consensus (Pearson 2003) (<1.0)",
+   "url": "https://www.ahajournals.org/doi/10.1161/01.CIR.0000052939.59093.45",
+   "quote": "The cutpoints of low risk (<1.0 mg/L), average risk (1.0 to 3.0 mg/L), and high risk (>3.0 mg/L)"
+  },
+  {
+   "kind": "optimal",
+   "sex": "any",
+   "high": "0.49",
+   "unit": "mg/L",
+   "said_by": "Ridker 2003, Circulation 107:363-369: Clinical application of C-reactive protein for cardiovascular disease detection and prevention (hsCRP quintiles)",
+   "url": "https://doi.org/10.1161/01.CIR.0000053730.47739.3C",
+   "quote": "approximate quintile cut-points of <0.5, 0.5 to 1.0, 1.0 to 2.0, 2.0 to 4.0, and >4.0 mg/L have been suggested for use",
+   "note": "Bottom quintile of the hsCRP distribution (below 0.5 mg/L), where cardiovascular risk is lowest along a graded relation; not a separate guideline category."
+  },
+  {
+   "kind": "decision_limit",
+   "sex": "any",
+   "low": "3",
+   "unit": "mg/L",
+   "said_by": "AHA/CDC consensus (Pearson 2003)",
+   "url": "https://www.ahajournals.org/doi/10.1161/01.CIR.0000052939.59093.45",
+   "quote": "The cutpoints of low risk (<1.0 mg/L), average risk (1.0 to 3.0 mg/L), and high risk (>3.0 mg/L)",
+   "note": "High cardiovascular risk. Values above 10 mg/L suggest acute inflammation; repeat the test."
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 18,
+   "low": "0.22",
+   "high": "19.64",
+   "unit": "mg/L",
+   "said_by": "NHANES 2021-2023, 1229 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 18,
+   "age_to": 29,
+   "low": "0.15",
+   "high": "35.7",
+   "unit": "mg/L",
+   "said_by": "NHANES 2021-2023, 253 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 30,
+   "age_to": 39,
+   "low": "0.22",
+   "high": "31.84",
+   "unit": "mg/L",
+   "said_by": "NHANES 2021-2023, 242 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 40,
+   "age_to": 49,
+   "low": "0.2",
+   "high": "14.7",
+   "unit": "mg/L",
+   "said_by": "NHANES 2021-2023, 200 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 50,
+   "age_to": 59,
+   "low": "0.28",
+   "high": "19.1",
+   "unit": "mg/L",
+   "said_by": "NHANES 2021-2023, 178 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 60,
+   "age_to": 69,
+   "low": "0.22",
+   "high": "12.37",
+   "unit": "mg/L",
+   "said_by": "NHANES 2021-2023, 238 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 18,
+   "low": "0.21",
+   "high": "9.39",
+   "unit": "mg/L",
+   "said_by": "NHANES 2021-2023, 1022 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 18,
+   "age_to": 29,
+   "low": "0.17",
+   "high": "13.07",
+   "unit": "mg/L",
+   "said_by": "NHANES 2021-2023, 229 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 30,
+   "age_to": 39,
+   "low": "0.2",
+   "high": "7.09",
+   "unit": "mg/L",
+   "said_by": "NHANES 2021-2023, 195 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 40,
+   "age_to": 49,
+   "low": "0.29",
+   "high": "8.63",
+   "unit": "mg/L",
+   "said_by": "NHANES 2021-2023, 181 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 50,
+   "age_to": 59,
+   "low": "0.21",
+   "high": "8.01",
+   "unit": "mg/L",
+   "said_by": "NHANES 2021-2023, 123 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 60,
+   "age_to": 69,
+   "low": "0.29",
+   "high": "12.74",
+   "unit": "mg/L",
+   "said_by": "NHANES 2021-2023, 182 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  }
+ ],
+ "steps_read": [],
+ "diseases_and_bodies_from_memory": [
+  {
+   "test": "high-sensitivity CRP",
+   "disease": "Cardiovascular Diseases",
+   "mesh_code": "D002318",
+   "role": [
+    "risk"
+   ],
+   "bodies": [
+    {
+     "name": "European Society of Cardiology / European Atherosclerosis Society",
+     "short": "ESC/EAS",
+     "region": "europe",
+     "document": "Focused update of the guidelines for the management of dyslipidaemias",
+     "year": 2025,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Heart Association / Centers for Disease Control and Prevention",
+     "short": "AHA/CDC",
+     "region": "us",
+     "document": "Markers of Inflammation and Cardiovascular Disease: statement for healthcare professionals",
+     "year": 2003,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American College of Cardiology / American Heart Association",
+     "short": "ACC/AHA",
+     "region": "us",
+     "document": "Guideline on the Primary Prevention of Cardiovascular Disease",
+     "year": 2019,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Society of Cardiology",
+     "short": "CSC",
+     "region": "china",
+     "document": "Chinese guideline on the primary prevention of cardiovascular diseases",
+     "year": 2020,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world"
+   ]
+  }
+ ],
+ "steps_from_memory": [
+  {
+   "test": "high-sensitivity CRP",
+   "has_mild_form": true,
+   "steps": [
+    {
+     "name": "Low risk",
+     "kind": "normal",
+     "body": "CDC/AHA",
+     "year": 2003,
+     "meaning": "",
+     "sure": "sure"
+    },
+    {
+     "name": "Average risk",
+     "kind": "high normal or low normal",
+     "body": "CDC/AHA",
+     "year": 2003,
+     "meaning": "risk of the disease",
+     "sure": "sure"
+    },
+    {
+     "name": "High risk",
+     "kind": "disease",
+     "body": "CDC/AHA",
+     "year": 2003,
+     "meaning": "",
+     "sure": "sure"
+    }
+   ],
+   "debate": "These are bands of relative cardiovascular risk, not disease stages; 'average risk' is only loosely a mild form. AHA/ACC (2018) uses a single risk-enhancer line, set below the start of the CDC/AHA high band. Very high results suggest infection or other inflammation and should be repeated. ESC (2021) does not recommend routine use of such biomarkers for risk assessment."
+  }
+ ],
+ "persons_from_memory": [
+  {
+   "test": "hs-CRP",
+   "person": "Paul Ridker",
+   "role": "scientist",
+   "low": null,
+   "high": 1,
+   "unit": "mg/L",
+   "for_whom": "Adults; the lower-risk cardiovascular category, not a longevity optimum",
+   "where_said": "Articles in Circulation on clinical use of CRP",
+   "year": 2003,
+   "sells": "Named co-inventor on patents for inflammatory biomarkers held by his hospital",
+   "sure": "sure"
+  },
+  {
+   "test": "hs-CRP",
+   "person": "Dale Bredesen",
+   "role": "scientist",
+   "low": null,
+   "high": 0.9,
+   "unit": "mg/L",
+   "for_whom": "People preventing or addressing cognitive decline",
+   "where_said": "Book: The End of Alzheimer's",
+   "year": 2017,
+   "sells": "Linked to Apollo Health (paid protocol and testing)",
+   "sure": "probable"
+  },
+  {
+   "test": "hs-CRP",
+   "person": "Casey Means",
+   "role": "doctor",
+   "low": null,
+   "high": 0.3,
+   "unit": "mg/L",
+   "for_whom": "Adults generally",
+   "where_said": "Book: Good Energy",
+   "year": 2024,
+   "sells": "Co-founder of Levels (glucose monitoring and lab tests)",
+   "sure": "probable"
+  }
+ ],
+ "specific_questions": [],
+ "compounds_in_evipedia": [
+  {
+   "compound": "aged_garlic_extract",
+   "value": "Risk-enhancing at 2.0 mg/L or higher (ACC/AHA primary prevention guideline); otherwise track change from own baseline",
+   "why": "Expected to change",
+   "context": "hs-CRP: high-sensitivity C-reactive protein, an inflammation marker. ACC/AHA members derive revenue from cardiovascular care. Guideline cutoff, not a reference range ([Arnett 2019](https://pubmed.ncbi.nlm.nih.gov/30879355/)); not measured during acute illness"
+  },
+  {
+   "compound": "anthocyanins",
+   "value": "Below 1.0 mg/L (low cardiovascular risk category, Ridker review)",
+   "why": "Expected to change: may fall",
+   "context": "A review reports that hs-CRP below 1 mg/L, 1 to 3 mg/L and above 3 mg/L corresponds to low, average and high cardiovascular risk ([Ridker 2016](https://pubmed.ncbi.nlm.nih.gov/26868696/)); its author is co-inventor on licensed patents for inflammatory biomarke"
+  },
+  {
+   "compound": "boron",
+   "value": "<1.0 mg/L (low-risk category for cardiovascular disease, Ridker review)",
+   "why": "Expected change: boron lowered hs-CRP in small studies",
+   "context": "Risk category from a review of hs-CRP testing ([Ridker 2016](https://pubmed.ncbi.nlm.nih.gov/26868696/)); repeat if above 10 mg/L (acute infection)"
+  },
+  {
+   "compound": "boswellia_extract",
+   "value": "Below 2.0 mg/L (ACC/AHA risk-enhancer threshold)",
+   "why": "Expected to change: inflammation marker",
+   "context": "ACC (American College of Cardiology)/AHA (American Heart Association) prevention guideline ([Arnett 2019](https://pubmed.ncbi.nlm.nih.gov/30879355/)) lists 2.0 mg/L or higher as a risk-enhancing factor (the societies' members derive no direct revenue from this"
+  },
+  {
+   "compound": "ceramic_implants_vs_root_canals",
+   "value": "Below 2.0 mg/L (below the cardiovascular risk-enhancing threshold, Arnett 2019)",
+   "why": "Marker expected to change after treating root-tip infection",
+   "context": "A level of 2.0 mg/L or higher is a risk-enhancing factor in the American College of Cardiology/American Heart Association guideline, whose members do not perform dental procedures ([Arnett 2019](https://pubmed.ncbi.nlm.nih.gov/30879355/)); standard reference r"
+  },
+  {
+   "compound": "chondroitin",
+   "value": "Below about 5 mg/L (standard reference range); track change from the individual's baseline",
+   "why": "Expected to change: inflammation marker",
+   "context": "hs-CRP, high-sensitivity C-reactive protein; fell 23% with glucosamine-chondroitin ([Navarro 2015](https://pubmed.ncbi.nlm.nih.gov/25719429/)); avoid testing during infection; pair with the pain score"
+  },
+  {
+   "compound": "cla",
+   "value": "Below 2.0 mg/L (below the ACC/AHA risk-enhancing level of 2.0 mg/L or higher)",
+   "why": "Safety check: CLA can raise it",
+   "context": "Level from [Arnett 2019](https://pubmed.ncbi.nlm.nih.gov/30879355/) (ACC/AHA: American College of Cardiology/American Heart Association, whose memberships earn no direct revenue from this level); avoid testing during acute illness"
+  },
+  {
+   "compound": "curcumin",
+   "value": "Below 2.0 mg/L; 2.0 mg/L or higher is a cardiovascular risk-enhancing factor (ACC/AHA guideline)",
+   "why": "Expected to change: inflammation",
+   "context": "hs-CRP is high-sensitivity C-reactive protein; risk-enhancer cutoff from the 2019 ACC/AHA primary prevention guideline, [Arnett 2019](https://pubmed.ncbi.nlm.nih.gov/30879355/), whose society members earn no curcumin revenue; repeat if above 10 mg/L (acute ill"
+  },
+  {
+   "compound": "eggshell_membrane",
+   "value": "Below 3.0 mg/L (upper limit of the 1.0–3.0 mg/L average-risk category, Ridker 2016 review); track change from the individual's own baseline",
+   "why": "Expected to change: fell in one older-adult pilot",
+   "context": "Risk categories summarized in a review: low below 1.0, average 1.0–3.0, high above 3.0 mg/L ([Ridker 2016](https://pubmed.ncbi.nlm.nih.gov/26868696/)); pilot data from [Rønning 2023](https://pubmed.ncbi.nlm.nih.gov/38288061/); repeat if above 10 mg/L (likely a"
+  },
+  {
+   "compound": "eloralintide",
+   "value": "Below 2.0 mg/L (2019 ACC/AHA risk-enhancing threshold)",
+   "why": "Expected to change",
+   "context": "An hs-CRP of 2.0 mg/L or higher is a risk-enhancing factor in the 2019 ACC/AHA primary prevention guideline ([2019 ACC/AHA guideline](https://pubmed.ncbi.nlm.nih.gov/30879355/)), issued by societies whose members earn revenue from cardiovascular prevention and"
+  },
+  {
+   "compound": "extraction_of_root_canal_treated_teeth",
+   "value": "Below 1 mg/L, the lower cardiovascular-risk stratum used by Garrido's group (risk category)",
+   "why": "Expected to change: falls when an active lesion is treated",
+   "context": "Fasting morning sample, outside acute illness; Garrido's group treated 1 mg/L or more as moderate to high cardiovascular risk ([Garrido 2024](https://pubmed.ncbi.nlm.nih.gov/38243897/)); reductions appear by 6 months in a meta-analysis ([Jakovljevic 2025](http"
+  },
+  {
+   "compound": "ferulic_acid",
+   "value": "Below 1 mg/L (low cardiovascular risk category, Ridker 2016 review)",
+   "why": "Expected to change: fell versus placebo in the lipid trial",
+   "context": "A review summarizes that levels below 1 mg/L indicate low cardiovascular risk, 1 to 3 mg/L moderate risk and above 3 mg/L high risk ([Ridker 2016](https://pubmed.ncbi.nlm.nih.gov/26868696/)); measure when free of infection"
+  },
+  {
+   "compound": "glp_1_receptor_agonists",
+   "value": "No established target; track change from own baseline",
+   "why": "Expected to change",
+   "context": "Fell markedly in STEP-HFpEF ([Kosiborod 2023](https://pubmed.ncbi.nlm.nih.gov/37622681/)); acute illness raises values"
+  },
+  {
+   "compound": "indole_3_lactic_acid",
+   "value": "Low risk <1.0 mg/L (Ridker review)",
+   "why": "Expected to change: animal data show lower systemic inflammation",
+   "context": "Low cardiovascular risk below 1 mg/L per a review by Ridker ([Ridker 2016](https://pubmed.ncbi.nlm.nih.gov/26868696/)), a co-inventor on licensed patents for inflammatory biomarkers in cardiovascular disease; testing during acute illness is avoided"
+  },
+  {
+   "compound": "lacticaseibacillus_paracasei",
+   "value": "<2.0 mg/L, below the cardiovascular risk-enhancing threshold (ACC/AHA 2019 guideline)",
+   "why": "Expected to change: fell versus placebo with strain PS23",
+   "context": "The American College of Cardiology (ACC) and American Heart Association (AHA) 2019 primary-prevention guideline lists hs-CRP of 2.0 mg/L or higher as a cardiovascular risk-enhancing factor ([ACC/AHA 2019 guideline](https://pubmed.ncbi.nlm.nih.gov/30879355/)); "
+  },
+  {
+   "compound": "olive_oil",
+   "value": "Below 1.00 mg/L, the low-risk category per Labcorp",
+   "why": "Expected to change: modest fall in a meta-analysis of trials ([Schwingshackl 2015](https://pubmed.ncbi.nlm.nih.gov/26378571/))",
+   "context": "Category from the [Labcorp hs-CRP test page](https://www.labcorp.com/tests/120766/c-reactive-protein-crp-high-sensitivity-cardiac-risk-assessment), a commercial laboratory that sells the test; it cautions that infection or injury raises values and that serial "
+  },
+  {
+   "compound": "p21",
+   "value": "Below 1.0 mg/L, the low-risk category of the CDC/AHA statement",
+   "why": "Safety check: the parent protein triggered an acute-phase response (a body-wide inflammatory reaction) ([ACTS Study Group 1995](https://pubmed.ncbi.nlm.nih.gov/8681312/)); a rise changes use",
+   "context": "hs-CRP: high-sensitivity C-reactive protein. Range source: Centers for Disease Control and Prevention (CDC) and American Heart Association (AHA) ([Pearson 2003](https://pubmed.ncbi.nlm.nih.gov/12551878/)); a federal agency and a non-profit whose memberships de"
+  },
+  {
+   "compound": "phellodendron_amurense",
+   "value": "Below 2.0 mg/L; 2.0 mg/L or higher is a risk-enhancing factor (ACC/AHA guideline)",
+   "why": "Expected to change",
+   "context": "hs-CRP is high-sensitivity CRP; ACC/AHA (American College of Cardiology/American Heart Association) guideline ([Arnett 2019](https://pubmed.ncbi.nlm.nih.gov/30879355/)); both bodies receive industry funding, and ACC's cardiologist members derive no direct reve"
+  },
+  {
+   "compound": "pqq",
+   "value": "Below 1.0 mg/L (AHA/CDC \"low risk\" category; AHA's membership earns no direct revenue from this category)",
+   "why": "Expected to change: possible fall",
+   "context": "AHA/CDC are the American Heart Association and Centers for Disease Control and Prevention ([Pearson et al., 2003](https://pubmed.ncbi.nlm.nih.gov/12551878/)); conventional reference range for hs-CRP on many U.S. lab reports: 0–3.0 mg/L; an infection in the pre"
+  },
+  {
+   "compound": "prebiotics",
+   "value": "No established target; track change from own baseline",
+   "why": "Expected to change; unvalidated as a treatment surrogate",
+   "context": "High-sensitivity C-reactive protein; repeat if above baseline after recent infection or hard exercise. Prebiotics lowered CRP in a meta-analysis ([McLoughlin 2017](https://pubmed.ncbi.nlm.nih.gov/28793992/))"
+  },
+  {
+   "compound": "propolis",
+   "value": "Below 2.0 mg/L (ACC/AHA risk-enhancer threshold)",
+   "why": "Expected to change: inflammation marker reduced in trials",
+   "context": "hs-CRP is high-sensitivity C-reactive protein, a blood inflammation marker; ACC/AHA (clinician societies with no revenue tied to propolis) list hs-CRP of 2.0 mg/L or higher as a risk-enhancing factor for atherosclerotic cardiovascular disease (heart and blood "
+  },
+  {
+   "compound": "pycnogenol",
+   "value": "No established target; track change from the individual's own baseline",
+   "why": "Expected to change",
+   "context": "hs-CRP: high-sensitivity C-reactive protein; avoid testing during acute illness; pooled reduction in [Nikpayam 2018](https://pubmed.ncbi.nlm.nih.gov/29713620/)"
+  },
+  {
+   "compound": "serrapeptase",
+   "value": "Below 1 mg/L, the lower-risk category of the AHA/CDC statement",
+   "why": "Marker the intervention is expected to change; no trial has measured it",
+   "context": "Source: [Pearson 2003](https://pubmed.ncbi.nlm.nih.gov/12551878/); hs-CRP is high-sensitivity C-reactive protein; AHA (American Heart Association) and CDC (Centers for Disease Control and Prevention) members do not derive revenue from serrapeptase; conventiona"
+  },
+  {
+   "compound": "sesame_seed_extract",
+   "value": "<1.0 mg/L (low-risk category, CDC/AHA 2003 statement)",
+   "why": "Expected to change in inflammatory conditions",
+   "context": "CDC: Centers for Disease Control and Prevention. Source: [CDC/AHA 2003 statement](https://pubmed.ncbi.nlm.nih.gov/12551878/); a federal agency and a physician-led association, neither with revenue tied to sesame. Conventional laboratory reference: commonly bel"
+  },
+  {
+   "compound": "spermidine",
+   "value": "<1.0 mg/L (AHA/CDC low-risk category)",
+   "why": "Expected to change (exploratory anti-inflammatory signal; POLYCAD co-primary endpoint)",
+   "context": "hs-CRP = high-sensitivity C-reactive protein, a blood inflammation marker; AHA/CDC = American Heart Association/Centers for Disease Control and Prevention. Source: [Pearson 2003](https://pubmed.ncbi.nlm.nih.gov/12551878/); neither body derives revenue from spe"
+  },
+  {
+   "compound": "stephania_tetrandra",
+   "value": "<10 mg/L (standard reference range)",
+   "why": "Expected to change: inflammation marker lowered in arthritis trials",
+   "context": "Lowered in rheumatoid arthritis RCTs pooled in a meta-analysis ([Xu 2024](https://pubmed.ncbi.nlm.nih.gov/38650449/)); avoid testing during acute infection"
+  },
+  {
+   "compound": "sunflower_oil",
+   "value": "No established target; track change from own baseline",
+   "why": "Safety check: inflammation concern",
+   "context": "Linoleic acid did not raise inflammatory markers in a systematic review of trials ([Johnson 2012](https://pubmed.ncbi.nlm.nih.gov/22889633/)); a rise from own baseline warrants review. Repeat if above 10 mg/L (acute illness)."
+  },
+  {
+   "compound": "tart_cherry",
+   "value": "Below 2.0 mg/L (ACC/AHA risk-enhancer threshold)",
+   "why": "Expected to change: inflammation marker lowered in pooled trials",
+   "context": "American College of Cardiology and American Heart Association primary prevention guideline lists 2.0 mg/L or higher as a risk-enhancing factor ([ACC/AHA 2019 primary prevention guideline](https://pubmed.ncbi.nlm.nih.gov/30879355/)); their cardiologist members "
+  },
+  {
+   "compound": "tributyrin",
+   "value": "<2.0 mg/L (below the ACC/AHA risk-enhancing threshold)",
+   "why": "Expected to change: fell with tributyrin",
+   "context": "Threshold from [Arnett 2019](https://pubmed.ncbi.nlm.nih.gov/30879355/); ACC/AHA members have no revenue tied to tributyrin; a risk cutoff, not a reference range; avoid testing during acute illness; pair with lipid panel"
+  },
+  {
+   "compound": "3haa",
+   "value": "<1.0 mg/L",
+   "why": "Inflammation response",
+   "context": "Conventional <3.0 mg/L; not during acute illness"
+  },
+  {
+   "compound": "5_meo_dmt",
+   "value": "<0.5 mg/L",
+   "why": "Baseline inflammatory tone, since anti-inflammatory signaling is a proposed mechanism",
+   "context": "hs-CRP is high-sensitivity C-reactive protein, a marker of body-wide inflammation; conventional low-risk cut-off is <1.0 mg/L; repeat if recently unwell"
+  },
+  {
+   "compound": "akkermansia_muciniphila",
+   "value": "Below 0.5 mg/L",
+   "why": "Tracks the low-grade inflammation the barrier mechanism targets",
+   "context": "hs-CRP is high-sensitivity C-reactive protein; conventional threshold is 3.0 mg/L; invalid within two weeks of infection"
+  },
+  {
+   "compound": "avocado_oil",
+   "value": "<1.0 mg/L",
+   "why": "Low-grade inflammation",
+   "context": "Conventional cutoff <3.0 mg/L; avoid testing during acute illness"
+  },
+  {
+   "compound": "ayahuasca",
+   "value": "<1.0 mg/L",
+   "why": "Inflammation reference",
+   "context": "hs-CRP = high-sensitivity C-reactive protein; conventional low-risk <3 mg/L; avoid testing during infection"
+  },
+  {
+   "compound": "bilberry",
+   "value": "<1.0 mg/L (ideally <0.5 mg/L)",
+   "why": "Inflammation claim",
+   "context": "Conventional: <3.0 mg/L. Avoid testing within 2 weeks of infection or intense exercise"
+  },
+  {
+   "compound": "bpc_157",
+   "value": "<1.0 mg/L",
+   "why": "Systemic inflammation baseline",
+   "context": "High-sensitivity C-reactive protein; conventional reference <3.0 mg/L; avoid testing within 2 weeks of acute illness or hard training"
+  },
+  {
+   "compound": "bronchogen",
+   "value": "< 1.0 mg/L",
+   "why": "General inflammation marker",
+   "context": "hs-CRP = high-sensitivity C-reactive protein; conventional < 3.0 mg/L; repeat if recent infection; no fasting needed"
+  },
+  {
+   "compound": "butyrate",
+   "value": "<1.0 mg/L",
+   "why": "Systemic inflammation",
+   "context": "Repeat if >10 mg/L (acute illness); conventional low-risk cut-off <3.0 mg/L"
+  },
+  {
+   "compound": "calorie_restriction",
+   "value": "Below 0.5 mg/L",
+   "why": "Tracks the inflammation reduction seen only after sustained restriction",
+   "context": "hs-CRP is high-sensitivity C-reactive protein; defer for 2 weeks after any infection or hard training; conventional laboratories call anything below 3.0 mg/L low cardiovascular risk"
+  },
+  {
+   "compound": "cardio_training",
+   "value": "Below 1.0 mg/L",
+   "why": "Tracks systemic inflammation and recovery status",
+   "context": "hs-CRP is high-sensitivity C-reactive protein. Conventional cut-off is below 3.0 mg/L. Transiently elevated for 48–72 hours after hard or long sessions, so rested sampling is standard"
+  }
+ ]
+}

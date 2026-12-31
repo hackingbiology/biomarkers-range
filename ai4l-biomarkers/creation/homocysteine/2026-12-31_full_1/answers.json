@@ -1,0 +1,4 @@
+[
+{"id": "missing: Refsum et al. 2004", "kept_because": "No row was added, because no value could be read. The abstract (PMID 14709635) prints no number; the journal page (academic.oup.com) and the copy at Trinity College Dublin (tara.tcd.ie) both answered 403. The paper is now named in not_found and in searches."},
+{"id": "missing: review of 256 studies on MTHFR 677TT", "kept_because": "The variant was added as row mthfr-tt from PMID 12119198, which prints the 16%. The review (PMID 29722849) has no row of its own: its abstract calls the variant the most established genetic factor but gives no size of the effect. It is named in the place field of mthfr-tt."}
+]

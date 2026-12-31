@@ -16,7 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 KINDS = ("reference_interval", "decision_limit", "optimal", "context_limit", "population_percentiles", "context_effect")
 PLACES = {"WORLD": 0, "EU": 1, "US": 2, "CN": 3}
-KEEP = ("kind", "step", "low", "high", "low_included", "high_included", "unit", "sex", "age_from", "age_to", "ancestry", "for_whom", "said_by", "region", "relation", "document", "year", "url", "quote", "interests")
+KEEP = ("id", "kind", "step", "low", "high", "low_included", "high_included", "unit", "sex", "age_from", "age_to", "ancestry", "for_whom", "said_by", "region", "relation", "document", "year", "url", "quote", "interests")
 
 
 def load(path: Path) -> dict:

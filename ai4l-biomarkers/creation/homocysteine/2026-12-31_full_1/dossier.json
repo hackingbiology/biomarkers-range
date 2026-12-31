@@ -1,0 +1,241 @@
+{
+ "note": "Leads only. Open every source again.",
+ "checked_before": [
+  {
+   "kind": "optimal",
+   "sex": "any",
+   "high": "10",
+   "unit": "µmol/L",
+   "said_by": "DACH-LIGA Homocysteine Society consensus 2003, Clin Chem Lab Med (risk rises from ~10 µmol/L); Fan et al. 2017, Sci Rep (dose-response meta-analysis)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14656016/",
+   "quote": "Starting at a plasma homocysteine concentration of approximately 10 micromol/l, the risk increase follows a linear dose-response relationship with no specific threshold level.",
+   "note": "Risk is described as increasing linearly from ~10 µmol/L, with no specific threshold; no lower bound is established."
+  }
+ ],
+ "steps_read": [],
+ "diseases_and_bodies_from_memory": [
+  {
+   "test": "homocysteine",
+   "disease": "Homocystinuria",
+   "mesh_code": "D006712",
+   "role": [
+    "diagnosis",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "European Network and Registry for Homocystinurias and Methylation Defects",
+     "short": "E-HOD",
+     "region": "europe",
+     "document": "Guidelines for the diagnosis and management of cystathionine beta-synthase deficiency",
+     "year": 2017,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world",
+    "us",
+    "china"
+   ]
+  },
+  {
+   "test": "homocysteine",
+   "disease": "Hyperhomocysteinemia",
+   "mesh_code": "D020138",
+   "role": [
+    "diagnosis",
+    "risk"
+   ],
+   "bodies": [
+    {
+     "name": "Writing Group of the Chinese Guidelines for the Management of Hypertension",
+     "short": "Chinese Hypertension Guidelines",
+     "region": "china",
+     "document": "Chinese guidelines for prevention and treatment of hypertension",
+     "year": 2018,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world",
+    "europe",
+    "us"
+   ]
+  }
+ ],
+ "steps_from_memory": [
+  {
+   "test": "homocysteine",
+   "has_mild_form": true,
+   "steps": [
+    {
+     "name": "Normal",
+     "kind": "normal",
+     "body": "AHA",
+     "year": 1999,
+     "meaning": "",
+     "sure": "probable"
+    },
+    {
+     "name": "Moderate hyperhomocysteinemia (often called 'mild' elsewhere)",
+     "kind": "early or mild form",
+     "body": "AHA",
+     "year": 1999,
+     "meaning": "risk of the disease",
+     "sure": "probable"
+    },
+    {
+     "name": "Intermediate hyperhomocysteinemia",
+     "kind": "disease",
+     "body": "AHA",
+     "year": 1999,
+     "meaning": "",
+     "sure": "probable"
+    },
+    {
+     "name": "Severe hyperhomocysteinemia",
+     "kind": "severe or danger",
+     "body": "AHA",
+     "year": 1999,
+     "meaning": "",
+     "sure": "probable"
+    }
+   ],
+   "debate": "The lowest abnormal step is called 'moderate' or 'mild' depending on the source, and the upper limit of normal is disputed. Trials of lowering homocysteine with B vitamins did not show clear prevention of heart attacks, and the USPSTF (2009) found insufficient evidence for using it in coronary risk screening. The severe step usually points to inherited homocystinuria."
+  }
+ ],
+ "persons_from_memory": [
+  {
+   "test": "Homocysteine",
+   "person": "Dale Bredesen",
+   "role": "scientist",
+   "low": null,
+   "high": 7,
+   "unit": "µmol/L",
+   "for_whom": "People preventing or addressing cognitive decline",
+   "where_said": "Book: The End of Alzheimer's",
+   "year": 2017,
+   "sells": "Linked to Apollo Health (paid protocol and testing)",
+   "sure": "sure"
+  },
+  {
+   "test": "Homocysteine",
+   "person": "David Perlmutter",
+   "role": "doctor",
+   "low": null,
+   "high": 8,
+   "unit": "µmol/L",
+   "for_whom": "Adults concerned with brain health",
+   "where_said": "Book: Grain Brain",
+   "year": 2013,
+   "sells": "Has sold or endorsed supplements",
+   "sure": "probable"
+  },
+  {
+   "test": "Homocysteine",
+   "person": "Peter Attia",
+   "role": "doctor",
+   "low": null,
+   "high": 9,
+   "unit": "µmol/L",
+   "for_whom": "His patients / adults generally",
+   "where_said": "The Peter Attia Drive podcast; episode and year not remembered",
+   "year": null,
+   "sells": "Runs a paid medical practice; co-founder of Biograph (testing clinic); has supplement company ties",
+   "sure": "probable"
+  }
+ ],
+ "specific_questions": [],
+ "compounds_in_evipedia": [
+  {
+   "compound": "5_amino_1mq",
+   "value": "5–15 µmol/L (standard reference range)",
+   "why": "Safety check on one-carbon metabolism, the pathway the blocked reaction feeds",
+   "context": "The target enzyme's locus is a major genetic determinant of plasma levels ([Souto 2005](https://pubmed.ncbi.nlm.nih.gov/15849667/)). Fasting sample, processed quickly, as levels rise in standing blood"
+  },
+  {
+   "compound": "metformin",
+   "value": "5–15 µmol/L (standard reference range)",
+   "why": "Safety check: rises with B12 deficiency",
+   "context": "Rose with metformin-induced deficiency in [de Jager 2010](https://pubmed.ncbi.nlm.nih.gov/20488910/); fasting sample preferred"
+  },
+  {
+   "compound": "nad",
+   "value": "About 5–15 µmol/L (standard reference range)",
+   "why": "Safety check (methyl-group drain)",
+   "context": "Fasting sample; pair with vitamin B12 and folate; rose 1.66 µmol/L with NR 3 g/day ([Berven 2023](https://pubmed.ncbi.nlm.nih.gov/38016950/))"
+  },
+  {
+   "compound": "nicotinamide_riboside",
+   "value": "Below 15.9 µmol/L over age 60; below 14.2 µmol/L at ages 41–60 (standard reference range)",
+   "why": "Safety check; a rise reduces or stops high-dose use",
+   "context": "Reference values as reported in a high-dose NR trial ([Berven 2023](https://pubmed.ncbi.nlm.nih.gov/38016950/)); fasting morning sample; pair with folate and vitamin B12"
+  },
+  {
+   "compound": "vitamin_b6",
+   "value": "<9 µmol/L, Peter Attia's target",
+   "why": "Expected to change (mainly with folate and B12 co-supplementation)",
+   "context": "Target reported in [FoundMyFitness clip](https://www.foundmyfitness.com/episodes/how-rhonda-patrick-and-peter-attia-compare-their-supplement-routines); conventional reference range about 5–15 µmol/L; fasting; pair with B12 and folate"
+  },
+  {
+   "compound": "betalains",
+   "value": "5–15 µmol/L (standard reference range)",
+   "why": "Expected to change: fell with betalain supplements",
+   "context": "No source names an optimal functional range; fasting sample"
+  },
+  {
+   "compound": "centrophenoxine",
+   "value": "5–8 µmol/L",
+   "why": "Reflects choline and methylation (chemical tagging of DNA and proteins) status",
+   "context": "Conventional upper limit about 15 µmol/L; fasting sample"
+  },
+  {
+   "compound": "chlorogenic_acid",
+   "value": "About 5–15 µmol/L (standard reference range)",
+   "why": "Safety check: high doses raise homocysteine",
+   "context": "Fasting morning sample; folate and vitamin B12 status affect results"
+  },
+  {
+   "compound": "essential_amino_acids",
+   "value": "5–15 µmol/L (standard reference range)",
+   "why": "Safety check: methionine is converted to homocysteine",
+   "context": "Fasting sample; read together with folate and vitamin B12 status and MTHFR genotype if known"
+  },
+  {
+   "compound": "glynac",
+   "value": "6–8 µmol/L",
+   "why": "N-acetylcysteine lowers it; glycine loads the same methyl-group pathway",
+   "context": "An amino acid linked to vascular and cognitive risk. Fasting and prompt plasma separation are required; conventional labs accept up to 15 µmol/L"
+  },
+  {
+   "compound": "green_coffee_extract",
+   "value": "About 5–15 µmol/L (standard reference range)",
+   "why": "Safety check: rise at high chlorogenic acid doses",
+   "context": "Fasting sample preferred; folate and vitamin B12 status affect it"
+  },
+  {
+   "compound": "nmn",
+   "value": "5–15 µmol/L (standard reference range)",
+   "why": "Safety check (methyl-group drain)",
+   "context": "Fasting sample; low folate or vitamin B12 also raise it"
+  },
+  {
+   "compound": "nmn_vs_nr",
+   "value": "5–8 µmol/L",
+   "why": "Flags methyl-donor drain",
+   "context": "Fasting; conventional upper limit ~15 µmol/L; best paired with folate and vitamin B12"
+  },
+  {
+   "compound": "vegan_diet",
+   "value": "5–15 µmol/L (standard reference range)",
+   "why": "Safety check: rises with B12 deficiency",
+   "context": "Fasting sample preferred; folate is usually high in vegans, so a rise points to B12"
+  }
+ ]
+}

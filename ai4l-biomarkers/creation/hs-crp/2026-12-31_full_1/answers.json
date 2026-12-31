@@ -1,0 +1,4 @@
+[
+{"id": "us_2019", "kept_because": "The row is kept, now marked as replaced in the row and in the text. Its quotation is confirmed by the program, and it is the last version of this guideline whose own text is open (https://pmc.ncbi.nlm.nih.gov/articles/PMC7734661/). The 2026 guideline that replaces it (https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2026/12/09/15/31/New-Primary-Prevention-Guideline) has its own row, us_2026_prev, but could be read only through https://drprimerong.com.au/acc-aha-2026-prevention-guideline. The 2019 text no longer supports 'In short' or 'Disagreements'."},
+{"id": "dk_both, dk_f, dk_m", "kept_because": "check.json says 'low is not a number'. The source prints the lower end as '<0.2' (https://pubmed.ncbi.nlm.nih.gov/10757452/, abstract, as quoted in the rows). Writing 0.2 or null would change what it says. The audit agrees under 3.6."}
+]

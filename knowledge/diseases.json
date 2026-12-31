@@ -18,8 +18,14 @@
      "year": 2006,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "who-dm"
+     ],
+     "urls": [
+      "https://www.staff.ncl.ac.uk/philip.home/who_dmc.htm"
+     ]
     },
     {
      "name": "European Society of Cardiology",
@@ -30,7 +36,9 @@
      "relation": "adopts the value of WHO and ADA",
      "sure": "probable",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     },
     {
      "name": "American Diabetes Association",
@@ -40,8 +48,16 @@
      "year": 2025,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "ada-dm",
+      "ada-goal"
+     ],
+     "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690178",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690183"
+     ]
     },
     {
      "name": "Chinese Diabetes Society",
@@ -51,8 +67,16 @@
      "year": 2021,
      "relation": "adopts the value of WHO",
      "sure": "probable",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "cn-dm",
+      "cn-screen-cap",
+      "cn-screen-ven"
+     ],
+     "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12766796/"
+     ]
     },
     {
      "name": "Deutsche Diabetes Gesellschaft",
@@ -62,8 +86,14 @@
      "year": 2023,
      "relation": "not known",
      "sure": "probable",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "ddg-dm"
+     ],
+     "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6965559/"
+     ]
     }
    ],
    "gaps": []
@@ -85,8 +115,14 @@
      "year": 2006,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "who-ifg"
+     ],
+     "urls": [
+      "https://www.staff.ncl.ac.uk/philip.home/who_dmc.htm"
+     ]
     },
     {
      "name": "European Society of Cardiology",
@@ -97,7 +133,9 @@
      "relation": "not known",
      "sure": "probable",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     },
     {
      "name": "American Diabetes Association",
@@ -107,8 +145,14 @@
      "year": 2025,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "ada-ifg"
+     ],
+     "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690183"
+     ]
     },
     {
      "name": "Chinese Diabetes Society",
@@ -118,8 +162,14 @@
      "year": 2021,
      "relation": "adopts the value of WHO",
      "sure": "probable",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "cn-ifg"
+     ],
+     "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12766796/"
+     ]
     },
     {
      "name": "National Institute for Health and Care Excellence",
@@ -129,8 +179,14 @@
      "year": 2012,
      "relation": "own value",
      "sure": "probable",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "nice-risk"
+     ],
+     "urls": [
+      "https://www.nice.org.uk/guidance/ph38/chapter/Recommendations"
+     ]
     }
    ],
    "gaps": []
@@ -153,7 +209,9 @@
      "relation": "adopts the value of IADPSG",
      "sure": "sure",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     },
     {
      "name": "International Association of Diabetes and Pregnancy Study Groups",
@@ -163,8 +221,14 @@
      "year": 2010,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "iadpsg-gdm"
+     ],
+     "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/20190296/"
+     ]
     },
     {
      "name": "American Diabetes Association",
@@ -174,8 +238,16 @@
      "year": 2025,
      "relation": "adopts the value of IADPSG",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "ada-gdm1",
+      "ada-gdm2",
+      "ada-early"
+     ],
+     "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690183"
+     ]
     },
     {
      "name": "Chinese Society of Obstetrics and Gynecology, Chinese Medical Association",
@@ -186,7 +258,9 @@
      "relation": "adopts the value of IADPSG",
      "sure": "probable",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     },
     {
      "name": "National Institute for Health and Care Excellence",
@@ -196,8 +270,15 @@
      "year": 2015,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "nice-gdm",
+      "nice-goal"
+     ],
+     "urls": [
+      "https://www.nice.org.uk/guidance/ng3/chapter/Recommendations"
+     ]
     }
    ],
    "gaps": [
@@ -220,8 +301,14 @@
      "year": 2011,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "who_disease"
+     ],
+     "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3553643"
+     ]
     },
     {
      "name": "European Society of Cardiology",
@@ -232,7 +319,9 @@
      "relation": "adopts the value of WHO and ADA",
      "sure": "probable",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     },
     {
      "name": "American Diabetes Association",
@@ -242,8 +331,19 @@
      "year": 2025,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "ada_disease",
+      "ada_mild",
+      "ada_normal",
+      "ada_goal"
+     ],
+     "urls": [
+      "https://diabetes.org/about-diabetes/diagnosis",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13875134",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13875141"
+     ]
     },
     {
      "name": "Chinese Diabetes Society",
@@ -253,8 +353,15 @@
      "year": 2021,
      "relation": "adopts the value of WHO",
      "sure": "probable",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "cds_disease",
+      "cds_ogtt"
+     ],
+     "urls": [
+      "https://www.sohu.com/a/846767147_121124574"
+     ]
     },
     {
      "name": "Deutsche Diabetes Gesellschaft",
@@ -265,7 +372,9 @@
      "relation": "not known",
      "sure": "probable",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     }
    ],
    "gaps": []
@@ -286,8 +395,15 @@
      "year": 2025,
      "relation": "not known",
      "sure": "probable",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "idf_goal",
+      "idf_insulin"
+     ],
+     "urls": [
+      "https://cmeindia.in/idf-2025-clinical-practice-recommendations-a-comprehensive-review-for-physicians/"
+     ]
     },
     {
      "name": "European Association for the Study of Diabetes (jointly with ADA)",
@@ -298,7 +414,9 @@
      "relation": "own value",
      "sure": "probable",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     },
     {
      "name": "American Diabetes Association",
@@ -309,7 +427,9 @@
      "relation": "own value",
      "sure": "sure",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     },
     {
      "name": "Chinese Diabetes Society",
@@ -319,8 +439,16 @@
      "year": 2021,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "cds_goal",
+      "cds_goal_strict",
+      "cds_insulin"
+     ],
+     "urls": [
+      "https://www.sohu.com/a/846767147_121124574"
+     ]
     },
     {
      "name": "National Institute for Health and Care Excellence",
@@ -330,8 +458,21 @@
      "year": 2015,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "nice_disease",
+      "nice_mild",
+      "nice_priority",
+      "nice_moderate",
+      "nice_goal_low",
+      "nice_goal_high",
+      "nice_intensify"
+     ],
+     "urls": [
+      "https://www.nice.org.uk/guidance/ng28/chapter/blood-glucose-management",
+      "https://www.nice.org.uk/guidance/ph38/chapter/Recommendations"
+     ]
     },
     {
      "name": "Haute Autorité de Santé",
@@ -342,7 +483,9 @@
      "relation": "own value",
      "sure": "probable",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     }
    ],
    "gaps": []
@@ -364,8 +507,15 @@
      "year": 2025,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "ada_mild",
+      "ada_very_high"
+     ],
+     "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13875134"
+     ]
     },
     {
      "name": "National Institute for Health and Care Excellence",
@@ -375,8 +525,15 @@
      "year": 2012,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "nice_mild",
+      "nice_priority"
+     ],
+     "urls": [
+      "https://www.nice.org.uk/guidance/ph38/chapter/Recommendations"
+     ]
     }
    ],
    "gaps": [
@@ -403,7 +560,9 @@
      "relation": "own value",
      "sure": "probable",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     },
     {
      "name": "European Society of Cardiology / European Atherosclerosis Society",
@@ -413,8 +572,18 @@
      "year": 2019,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "esc_high_risk",
+      "esc_116",
+      "esc_100",
+      "esc_70",
+      "esc_55"
+     ],
+     "urls": [
+      "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2019/09/12/15/13/2019-esc-eas-guidelines-for-dyslipidaemias"
+     ]
     },
     {
      "name": "American College of Cardiology / American Heart Association",
@@ -424,8 +593,21 @@
      "year": 2018,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "acc_160",
+      "acc_goal_100",
+      "acc_goal_70",
+      "acc_goal_55",
+      "acc_goal_low",
+      "acc_goal_ascvd",
+      "acc_goal_ascvd_opt"
+     ],
+     "urls": [
+      "https://dig.pharmacy.uic.edu/faqs/2026-2/may-2026-faqs/what-are-key-updates-from-the-2026-acc-aha-aacvpr-abc-acpm-ada-ags-apha-aspc-nla-pcna-guideline-on-dyslipidemia-management/",
+      "https://www.acc.org/latest-in-cardiology/journal-scans/2026/03/13/15/20/acc-aha-release-new-clinical-guideline-for-managing-dyslipidemia"
+     ]
     },
     {
      "name": "Joint Committee on the Chinese Guidelines for Lipid Management",
@@ -435,8 +617,21 @@
      "year": 2023,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "cn_reasonable",
+      "cn_slight",
+      "cn_elevated",
+      "cn_high_risk",
+      "cn_goal_low",
+      "cn_goal_mid",
+      "cn_goal_very_high",
+      "cn_goal_ultra"
+     ],
+     "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10498001/"
+     ]
     },
     {
      "name": "National Institute for Health and Care Excellence",
@@ -446,8 +641,14 @@
      "year": 2023,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "nice_goal_2"
+     ],
+     "urls": [
+      "https://www.nice.org.uk/guidance/ng238/chapter/Recommendations"
+     ]
     }
    ],
    "gaps": []
@@ -469,8 +670,23 @@
      "year": 2013,
      "relation": "adopts the value of the Dutch Lipid Clinic Network",
      "sure": "probable",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "eas_child_30",
+      "eas_hofh",
+      "eas_child_45",
+      "eas_child_35",
+      "eas_danger_adult",
+      "eas_danger_child",
+      "eas_danger_hofh"
+     ],
+     "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13337236/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4929379/",
+      "https://pubmed.ncbi.nlm.nih.gov/27122601/",
+      "https://pubmed.ncbi.nlm.nih.gov/37130090/"
+     ]
     },
     {
      "name": "American Heart Association",
@@ -480,8 +696,14 @@
      "year": 2015,
      "relation": "own value",
      "sure": "probable",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "acc_190"
+     ],
+     "urls": [
+      "https://dig.pharmacy.uic.edu/faqs/2026-2/may-2026-faqs/what-are-key-updates-from-the-2026-acc-aha-aacvpr-abc-acpm-ada-ags-apha-aspc-nla-pcna-guideline-on-dyslipidemia-management/"
+     ]
     },
     {
      "name": "Joint Committee on the Chinese Guidelines for Lipid Management",
@@ -492,7 +714,9 @@
      "relation": "own value",
      "sure": "probable",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     },
     {
      "name": "National Institute for Health and Care Excellence",
@@ -502,8 +726,15 @@
      "year": 2008,
      "relation": "adopts the value of the Simon Broome criteria and the Dutch Lipid Clinic Network",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "nice_hofh_adult",
+      "nice_hofh_child"
+     ],
+     "urls": [
+      "https://www.nice.org.uk/guidance/cg71/chapter/Recommendations"
+     ]
     }
    ],
    "gaps": [
@@ -528,7 +759,9 @@
      "relation": "own value",
      "sure": "sure",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     },
     {
      "name": "American College of Cardiology / American Heart Association",
@@ -538,8 +771,23 @@
      "year": 2018,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "us_enh",
+      "us_2018",
+      "us_vh",
+      "us_ascvd",
+      "us_hi",
+      "us_lo",
+      "us_tg_hi",
+      "us_tg_ascvd",
+      "us_tg_vh"
+     ],
+     "urls": [
+      "https://dig.pharmacy.uic.edu/faqs/2026-2/may-2026-faqs/what-are-key-updates-from-the-2026-acc-aha-aacvpr-abc-acpm-ada-ags-apha-aspc-nla-pcna-guideline-on-dyslipidemia-management/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7403606/"
+     ]
     },
     {
      "name": "National Lipid Association",
@@ -549,8 +797,16 @@
      "year": 2024,
      "relation": "own value",
      "sure": "probable",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "nla_vh",
+      "nla_h",
+      "nla_m"
+     ],
+     "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11734832/"
+     ]
     },
     {
      "name": "Joint Committee on the Chinese Guidelines for Lipid Management",
@@ -560,8 +816,14 @@
      "year": 2023,
      "relation": "own value",
      "sure": "probable",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "cn_enh"
+     ],
+     "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10498001/"
+     ]
     }
    ],
    "gaps": [
@@ -584,8 +846,20 @@
      "year": 2022,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "eas-2010-goal",
+      "eas-low",
+      "eas-grey",
+      "eas-high",
+      "esc-2025"
+     ],
+     "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3295201/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9639807/",
+      "https://www.escardio.org/communities/councils/cardiology-practice/education/cardiopractice/what-is-new-in-the-2025-focused-update-of-the-2019-esc-eas-guidelines-for-the-m/"
+     ]
     },
     {
      "name": "European Society of Cardiology / European Atherosclerosis Society",
@@ -595,8 +869,20 @@
      "year": 2025,
      "relation": "own value",
      "sure": "probable",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "esc-2025",
+      "eas-2010-goal",
+      "eas-low",
+      "eas-grey",
+      "eas-high"
+     ],
+     "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3295201/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9639807/",
+      "https://www.escardio.org/communities/councils/cardiology-practice/education/cardiopractice/what-is-new-in-the-2025-focused-update-of-the-2019-esc-eas-guidelines-for-the-m/"
+     ]
     },
     {
      "name": "American College of Cardiology / American Heart Association",
@@ -606,8 +892,15 @@
      "year": 2018,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "acc-aha-125",
+      "acc-aha-250"
+     ],
+     "urls": [
+      "https://newsroom.heart.org/news/accaha-issue-updated-guideline-for-managing-lipids-cholesterol"
+     ]
     },
     {
      "name": "National Lipid Association",
@@ -617,8 +910,16 @@
      "year": 2024,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "nla-low",
+      "nla-mid",
+      "nla-high"
+     ],
+     "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/38565461/"
+     ]
     },
     {
      "name": "Joint Committee on the Chinese Guidelines for Lipid Management",
@@ -628,8 +929,14 @@
      "year": 2023,
      "relation": "own value",
      "sure": "probable",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "cn-enhancer"
+     ],
+     "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10498001/"
+     ]
     },
     {
      "name": "HEART UK",
@@ -639,8 +946,17 @@
      "year": 2019,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "heartuk-minor",
+      "heartuk-moderate",
+      "heartuk-high",
+      "heartuk-very-high"
+     ],
+     "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7791270/"
+     ]
     }
    ],
    "gaps": [
@@ -665,8 +981,24 @@
      "year": 2019,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "esc-danger",
+      "esc-drug",
+      "esc-2025",
+      "eas-severe",
+      "eas-extreme",
+      "efl-fasting",
+      "efl-nonfasting",
+      "efl-danger"
+     ],
+     "urls": [
+      "https://oup.silverchair-cdn.com/article-minimal/5556353",
+      "https://oup.silverchair-cdn.com/article-minimal/8234482",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4929379/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8670783/"
+     ]
     },
     {
      "name": "Endocrine Society",
@@ -676,8 +1008,17 @@
      "year": 2012,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "es-mild",
+      "es-moderate",
+      "es-severe",
+      "es-verysevere"
+     ],
+     "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3431581/"
+     ]
     },
     {
      "name": "American College of Cardiology",
@@ -687,8 +1028,24 @@
      "year": 2021,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "acc-fasting",
+      "acc-nonfasting",
+      "acc-mild",
+      "acc-severe",
+      "acc-drug",
+      "acc21-mild",
+      "acc21-mild-nonfasting",
+      "acc21-severe",
+      "acc21-persistent"
+     ],
+     "urls": [
+      "https://dig.pharmacy.uic.edu/faqs/2026-2/may-2026-faqs/what-are-key-updates-from-the-2026-acc-aha-aacvpr-abc-acpm-ada-ags-apha-aspc-nla-pcna-guideline-on-dyslipidemia-management/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13608459/",
+      "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2021/07/27/21/04/2021-ACC-ECDP-Hypertriglyceridemia"
+     ]
     },
     {
      "name": "Joint Committee on the Chinese Guidelines for Lipid Management",
@@ -698,8 +1055,17 @@
      "year": 2023,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "cn-slight",
+      "cn-elevated",
+      "cn-danger",
+      "cn-drug"
+     ],
+     "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10498001/"
+     ]
     },
     {
      "name": "National Institute for Health and Care Excellence",
@@ -709,8 +1075,16 @@
      "year": 2023,
      "relation": "own value",
      "sure": "probable",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "nice-45",
+      "nice-10",
+      "nice-20"
+     ],
+     "urls": [
+      "https://www.nice.org.uk/guidance/ng238/chapter/Recommendations"
+     ]
     }
    ],
    "gaps": [
@@ -733,8 +1107,14 @@
      "year": 2006,
      "relation": "adopts the value of NCEP ATP III",
      "sure": "probable",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "mets-joint"
+     ],
+     "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC2965027/"
+     ]
     },
     {
      "name": "American Heart Association / National Heart, Lung, and Blood Institute",
@@ -744,8 +1124,14 @@
      "year": 2005,
      "relation": "adopts the value of NCEP ATP III",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "mets-joint"
+     ],
+     "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC2965027/"
+     ]
     },
     {
      "name": "Chinese Diabetes Society",
@@ -755,8 +1141,14 @@
      "year": 2021,
      "relation": "own value",
      "sure": "probable",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "mets-cds"
+     ],
+     "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7245414"
+     ]
     }
    ],
    "gaps": [
@@ -781,8 +1173,15 @@
      "year": 2024,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "kdigo_ckd",
+      "kdigo_g2"
+     ],
+     "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/40197825/"
+     ]
     },
     {
      "name": "European Society of Cardiology",
@@ -792,8 +1191,14 @@
      "year": 2023,
      "relation": "adopts the value of KDIGO",
      "sure": "probable",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "esc_statin"
+     ],
+     "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/43081679/"
+     ]
     },
     {
      "name": "National Kidney Foundation, Kidney Disease Outcomes Quality Initiative",
@@ -803,8 +1208,14 @@
      "year": 2014,
      "relation": "adopts the value of KDIGO",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "nkf_mild"
+     ],
+     "urls": [
+      "https://www.kidney.org/kidney-topics/estimated-glomerular-filtration-rate-egfr"
+     ]
     },
     {
      "name": "Chinese Society of Nephrology",
@@ -815,7 +1226,9 @@
      "relation": "adopts the value of KDIGO",
      "sure": "guess",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     },
     {
      "name": "National Institute for Health and Care Excellence",
@@ -825,8 +1238,19 @@
      "year": 2021,
      "relation": "adopts the value of KDIGO",
      "sure": "probable",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "nice_g2",
+      "nice_repeat",
+      "nice_g3a",
+      "nice_g3b",
+      "nice_g4",
+      "nice_g5"
+     ],
+     "urls": [
+      "https://www.nice.org.uk/guidance/ng203/chapter/Recommendations"
+     ]
     },
     {
      "name": "Haute Autorité de Santé",
@@ -837,7 +1261,9 @@
      "relation": "adopts the value of KDIGO",
      "sure": "probable",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     }
    ],
    "gaps": []
@@ -860,7 +1286,9 @@
      "relation": "own value",
      "sure": "sure",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     },
     {
      "name": "European Renal Best Practice",
@@ -871,7 +1299,9 @@
      "relation": "adopts the value of KDIGO",
      "sure": "probable",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     },
     {
      "name": "National Kidney Foundation, Kidney Disease Outcomes Quality Initiative",
@@ -882,7 +1312,9 @@
      "relation": "adopts the value of KDIGO",
      "sure": "probable",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     },
     {
      "name": "National Institute for Health and Care Excellence",
@@ -893,7 +1325,9 @@
      "relation": "adopts the value of KDIGO, RIFLE and AKIN",
      "sure": "probable",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     }
    ],
    "gaps": [
@@ -918,8 +1352,17 @@
      "year": 2024,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "kdigo-normal",
+      "kdigo-a2",
+      "kdigo-a3",
+      "kdigo-ckd"
+     ],
+     "urls": [
+      "https://www.2minutemedicine.com/guidelines/kdigo-ckd-staging/"
+     ]
     },
     {
      "name": "European Society of Hypertension",
@@ -929,8 +1372,14 @@
      "year": 2023,
      "relation": "adopts the value of KDIGO",
      "sure": "probable",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "esh-ckd"
+     ],
+     "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11139525/"
+     ]
     },
     {
      "name": "National Kidney Foundation, Kidney Disease Outcomes Quality Initiative",
@@ -941,7 +1390,9 @@
      "relation": "adopts the value of KDIGO",
      "sure": "sure",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     },
     {
      "name": "National Institute for Health and Care Excellence",
@@ -951,8 +1402,19 @@
      "year": 2021,
      "relation": "adopts the value of KDIGO",
      "sure": "probable",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "nice-a1",
+      "nice-a2",
+      "nice-a3",
+      "nice-important",
+      "nice-repeat",
+      "nice-refer"
+     ],
+     "urls": [
+      "https://www.nice.org.uk/guidance/ng203/chapter/Recommendations"
+     ]
     }
    ],
    "gaps": [
@@ -978,7 +1440,9 @@
      "relation": "own value",
      "sure": "sure",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     },
     {
      "name": "European Society of Cardiology",
@@ -988,8 +1452,14 @@
      "year": 2023,
      "relation": "adopts the value of KDIGO",
      "sure": "probable",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "esc-finerenone"
+     ],
+     "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13897876/"
+     ]
     },
     {
      "name": "American Diabetes Association",
@@ -999,8 +1469,18 @@
      "year": 2025,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "ada-normal",
+      "ada-moderate",
+      "ada-severe",
+      "ada-ckd",
+      "ada-goal"
+     ],
+     "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13875158/"
+     ]
     },
     {
      "name": "Chinese Diabetes Society",
@@ -1011,7 +1491,9 @@
      "relation": "not known",
      "sure": "probable",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     },
     {
      "name": "National Institute for Health and Care Excellence",
@@ -1022,7 +1504,9 @@
      "relation": "own value",
      "sure": "probable",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     }
    ],
    "gaps": []
@@ -1273,8 +1757,20 @@
      "year": 2020,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "who_id",
+      "who_id_child",
+      "who_id_child5",
+      "who_id_infl",
+      "who_id_infl_child"
+     ],
+     "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11247274/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13743953/",
+      "https://www.who.int/tools/elena/interventions/ferritin-concentrations"
+     ]
     },
     {
      "name": "European Crohn's and Colitis Organisation",
@@ -1285,7 +1781,9 @@
      "relation": "own value",
      "sure": "sure",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     },
     {
      "name": "American Gastroenterological Association",
@@ -1295,8 +1793,14 @@
      "year": 2020,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "aga_id"
+     ],
+     "urls": [
+      "https://gastro.org/clinical-guidance/gastrointestinal-evaluation-of-iron-deficiency-anemia/"
+     ]
     },
     {
      "name": "Chinese Society of Hematology, Chinese Medical Association",
@@ -1306,8 +1810,14 @@
      "year": 2022,
      "relation": "not known",
      "sure": "probable",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "csh_id"
+     ],
+     "urls": [
+      "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7342231"
+     ]
     },
     {
      "name": "British Society of Gastroenterology",
@@ -1317,8 +1827,16 @@
      "year": 2021,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "bsg_absent",
+      "bsg_low",
+      "bsg_45"
+     ],
+     "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8515119/"
+     ]
     }
    ],
    "gaps": []
@@ -1340,8 +1858,17 @@
      "year": 2022,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "easl_f",
+      "easl_m",
+      "easl_goal_ind",
+      "easl_goal_main"
+     ],
+     "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/35662478/"
+     ]
     },
     {
      "name": "American College of Gastroenterology",
@@ -1351,8 +1878,14 @@
      "year": 2019,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "acg_1000"
+     ],
+     "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/31335359/"
+     ]
     },
     {
      "name": "British Society for Haematology",
@@ -1363,7 +1896,9 @@
      "relation": "own value",
      "sure": "sure",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     },
     {
      "name": "Haute Autorité de Santé",
@@ -1374,7 +1909,9 @@
      "relation": "own value",
      "sure": "probable",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     }
    ],
    "gaps": [
@@ -1400,8 +1937,21 @@
      "year": 2024,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "who_f",
+      "who_m",
+      "who_mild_f",
+      "who_mild_m",
+      "who_mod_f",
+      "who_mod_m",
+      "who_sev_f",
+      "who_sev_m"
+     ],
+     "urls": [
+      "https://guidelinecentral.com/guideline/3534081"
+     ]
     },
     {
      "name": "European Crohn's and Colitis Organisation",
@@ -1412,7 +1962,9 @@
      "relation": "adopts the value of WHO",
      "sure": "probable",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     },
     {
      "name": "Centers for Disease Control and Prevention",
@@ -1423,7 +1975,9 @@
      "relation": "own value",
      "sure": "sure",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     },
     {
      "name": "National Health Commission of China (then National Health and Family Planning Commission)",
@@ -1434,7 +1988,9 @@
      "relation": "adopts the value of WHO",
      "sure": "probable",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     },
     {
      "name": "National Institute for Health and Care Excellence",
@@ -1445,7 +2001,9 @@
      "relation": "own value",
      "sure": "sure",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     }
    ],
    "gaps": []
@@ -1467,7 +2025,9 @@
      "relation": "own value",
      "sure": "sure",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     },
     {
      "name": "National Comprehensive Cancer Network",
@@ -1478,7 +2038,9 @@
      "relation": "adopts the value of WHO and the International Consensus Classification",
      "sure": "probable",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     },
     {
      "name": "Chinese Society of Hematology, Chinese Medical Association",
@@ -1488,8 +2050,15 @@
      "year": 2022,
      "relation": "adopts the value of WHO",
      "sure": "probable",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "cn_pv_f",
+      "cn_pv_m"
+     ],
+     "urls": [
+      "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9395570/"
+     ]
     }
    ],
    "gaps": [
@@ -1513,8 +2082,19 @@
      "year": 2013,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "eta_mild",
+      "eta_severe",
+      "eta25_10",
+      "eta25_7",
+      "goal_eta"
+     ],
+     "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12323320/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3923601/"
+     ]
     },
     {
      "name": "American Association of Clinical Endocrinologists / American Thyroid Association",
@@ -1524,8 +2104,14 @@
      "year": 2012,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "aace_10"
+     ],
+     "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/23246686/"
+     ]
     },
     {
      "name": "Chinese Society of Endocrinology",
@@ -1535,8 +2121,15 @@
      "year": 2017,
      "relation": "own value",
      "sure": "probable",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "cse_mild",
+      "cse_severe"
+     ],
+     "urls": [
+      "https://cmab.yiigle.com/uploads/guide_html/%E6%88%90%E4%BA%BA%E7%94%B2%E7%8A%B6%E8%85%BA%E5%8A%9F%E8%83%BD%E5%87%8F%E9%80%80%E7%97%87%E8%AF%8A%E6%B2%BB%E6%8C%87%E5%8D%97.html"
+     ]
     },
     {
      "name": "National Institute for Health and Care Excellence",
@@ -1546,8 +2139,19 @@
      "year": 2019,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "nice_10",
+      "nice_trial",
+      "nice_child_20",
+      "nice_child_10",
+      "nice_child_5",
+      "nice_infant_10"
+     ],
+     "urls": [
+      "https://www.nice.org.uk/guidance/ng145/chapter/recommendations"
+     ]
     },
     {
      "name": "Haute Autorité de Santé",
@@ -1558,7 +2162,9 @@
      "relation": "own value",
      "sure": "probable",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     }
    ],
    "gaps": [
@@ -1583,8 +2189,15 @@
      "year": 2015,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "eta_low1",
+      "eta_low2"
+     ],
+     "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4637513/"
+     ]
     },
     {
      "name": "American Thyroid Association",
@@ -1594,8 +2207,15 @@
      "year": 2016,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "ata_low1",
+      "ata_low2"
+     ],
+     "urls": [
+      "https://www.aafp.org/pubs/afp/issues/2017/0601/p710.html"
+     ]
     },
     {
      "name": "Chinese Society of Endocrinology",
@@ -1605,8 +2225,14 @@
      "year": 2022,
      "relation": "not known",
      "sure": "probable",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "cse_low"
+     ],
+     "urls": [
+      "https://www.cn-healthcare.com/articlewm/20221101/content-1459365.html"
+     ]
     },
     {
      "name": "National Institute for Health and Care Excellence",
@@ -1616,8 +2242,14 @@
      "year": 2019,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "nice_low"
+     ],
+     "urls": [
+      "https://www.nice.org.uk/guidance/ng145/chapter/recommendations"
+     ]
     }
    ],
    "gaps": [
@@ -1642,8 +2274,15 @@
      "year": 2021,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "ch_eu_20",
+      "ch_eu_mild"
+     ],
+     "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8001676/"
+     ]
     },
     {
      "name": "American Academy of Pediatrics",
@@ -1653,8 +2292,14 @@
      "year": 2023,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "ch_us_10"
+     ],
+     "urls": [
+      "https://mdedge.com/content/guidance-updated-congenital-hypothyroidism-screening-management"
+     ]
     }
    ],
    "gaps": [
@@ -1680,7 +2325,9 @@
      "relation": "own value",
      "sure": "sure",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     },
     {
      "name": "Institute of Medicine (now National Academy of Medicine)",
@@ -1691,7 +2338,9 @@
      "relation": "own value",
      "sure": "sure",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     },
     {
      "name": "Endocrine Society",
@@ -1702,7 +2351,9 @@
      "relation": "own value",
      "sure": "sure",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     },
     {
      "name": "National Health Commission of China",
@@ -1712,8 +2363,16 @@
      "year": 2020,
      "relation": "own value",
      "sure": "probable",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "cn-suf",
+      "cn-ins",
+      "cn-def"
+     ],
+     "urls": [
+      "https://www.okaybio.com/topics/WST677-2020/"
+     ]
     },
     {
      "name": "Scientific Advisory Committee on Nutrition",
@@ -1724,7 +2383,9 @@
      "relation": "own value",
      "sure": "sure",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     },
     {
      "name": "Royal Osteoporosis Society",
@@ -1734,8 +2395,16 @@
      "year": 2018,
      "relation": "adopts the value of IOM",
      "sure": "probable",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "ros-def",
+      "ros-mild",
+      "ros-suf"
+     ],
+     "urls": [
+      "https://gpnotebook.com/en-IE/pages/diabetes-and-endocrinology/vitamin-d-deficiency"
+     ]
     }
    ],
    "gaps": [
@@ -1759,8 +2428,16 @@
      "year": 2016,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "gc-def",
+      "gc-ins",
+      "gc-suf"
+     ],
+     "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880117/"
+     ]
     },
     {
      "name": "European Society for Paediatric Gastroenterology, Hepatology and Nutrition",
@@ -1771,7 +2448,9 @@
      "relation": "own value",
      "sure": "probable",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     }
    ],
    "gaps": [
@@ -2063,8 +2742,14 @@
      "year": 2025,
      "relation": "own value",
      "sure": "probable",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "eu_2025"
+     ],
+     "urls": [
+      "https://www.escardio.org/communities/councils/cardiology-practice/education/cardiopractice/what-is-new-in-the-2025-focused-update-of-the-2019-esc-eas-guidelines-for-the-m/"
+     ]
     },
     {
      "name": "American Heart Association / Centers for Disease Control and Prevention",
@@ -2074,8 +2759,16 @@
      "year": 2003,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "cdc_aha_low",
+      "cdc_aha_mid",
+      "cdc_aha_high"
+     ],
+     "urls": [
+      "https://testing.com/tests/high-sensitivity-c-reactive-protein-hs-crp"
+     ]
     },
     {
      "name": "American College of Cardiology / American Heart Association",
@@ -2085,8 +2778,20 @@
      "year": 2019,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "us_2026_prev",
+      "us_2019",
+      "us_2026",
+      "us_ascvd"
+     ],
+     "urls": [
+      "https://drprimerong.com.au/acc-aha-2026-prevention-guideline",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13921181/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7734661/",
+      "https://www.acc.org/Latest-in-Cardiology/Articles/2025/12/01/01/Prioritizing-Health-hsCRP"
+     ]
     },
     {
      "name": "Chinese Society of Cardiology",
@@ -2096,8 +2801,14 @@
      "year": 2020,
      "relation": "not known",
      "sure": "probable",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "cn_2026_cad"
+     ],
+     "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13526576/"
+     ]
     }
    ],
    "gaps": [
@@ -2121,8 +2832,16 @@
      "year": 2017,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "cbs-100",
+      "cbs-goal-50",
+      "cbs-goal-100"
+     ],
+     "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5203861/"
+     ]
     }
    ],
    "gaps": [
@@ -2149,7 +2868,9 @@
      "relation": "own value",
      "sure": "probable",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     }
    ],
    "gaps": [
@@ -2417,8 +3138,16 @@
      "year": 2008,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "who-def",
+      "who-low",
+      "who-ok"
+     ],
+     "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4921487/"
+     ]
     },
     {
      "name": "National Institute for Health and Care Excellence",
@@ -2428,8 +3157,16 @@
      "year": 2024,
      "relation": "own value",
      "sure": "sure",
-     "state": "draft",
-     "confirmed_by": null
+     "state": "read",
+     "confirmed_by": null,
+     "rows": [
+      "nice-def",
+      "nice-mid",
+      "nice-unlikely"
+     ],
+     "urls": [
+      "https://www.nice.org.uk/guidance/ng239/chapter/Recommendations"
+     ]
     },
     {
      "name": "British Society for Haematology",
@@ -2440,7 +3177,9 @@
      "relation": "own value",
      "sure": "sure",
      "state": "draft",
-     "confirmed_by": null
+     "confirmed_by": null,
+     "rows": [],
+     "urls": []
     }
    ],
    "gaps": [

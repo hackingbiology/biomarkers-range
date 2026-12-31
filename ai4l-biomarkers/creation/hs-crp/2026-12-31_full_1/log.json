@@ -1,0 +1,140 @@
+{
+ "test": "hs-crp",
+ "way": "full",
+ "day": "2026-12-31",
+ "model": "claude-opus-5-6",
+ "effort": "low",
+ "version": "0.3.0",
+ "prompt_sha256": "50f0d77ae3f763e358cee556b6664f8a1e858d523b5b74274a596b6e10dcb31d",
+ "agents_sha256": {
+  "creator": "2e5ac72a37a935d47c32665f94e11d1705ecfa00205681909fdf70339e581b03",
+  "auditor": "dcf545f422a7b006b95c7fc25dc2ce54b30f15ba91470d9b56d5eb0a770be948",
+  "fixer": "f6b26ad208e61d29a18c1cc5b5f4d8e14334353c5e94a2168abee63538b45980"
+ },
+ "read_by_a_person": false,
+ "steps": [
+  {
+   "role": "creator",
+   "turns": 169,
+   "usd": 2.21,
+   "minutes": 8.2,
+   "said": "not_found`, and I used the 2017–March 2020 NHANES figures instead.\n- **No world-level limit:** I found none from a world body, and the review says this doesn't prove that none exists.\n\nCREATED 45 rows"
+  },
+  {
+   "role": "auditor",
+   "turns": 71,
+   "usd": 1.17,
+   "minutes": 2.7,
+   "said": "AUDITED 8 fails"
+  },
+  {
+   "role": "fixer",
+   "turns": 61,
+   "usd": 1.09,
+   "minutes": 4.2,
+   "said": "parison of nine methods was not added, because it has a published correction I could not read.\n\nNo row was removed. To stay within the length limit I also shortened a few existing sentences.\n\nFIXED 12"
+  },
+  {
+   "role": "auditor",
+   "turns": 70,
+   "usd": 1.05,
+   "minutes": 2.7,
+   "said": "AUDITED 7 fails"
+  },
+  {
+   "role": "fixer",
+   "turns": 66,
+   "usd": 1.14,
+   "minutes": 5.2,
+   "said": "stead of as a row.\n- **Length:** I shortened the text and estimate just under 1,600 words, but I had no word counter here. Run the check program again to confirm this and the new quotations.\n\nFIXED 13"
+  },
+  {
+   "role": "auditor",
+   "turns": 79,
+   "usd": 1.04,
+   "minutes": 2.5,
+   "said": "third and the median of Western populations.\n\nI could not open two society documents listed under `missing`: the Canadian guideline chapter and the American Heart Association toolkit.\n\nAUDITED 4 fails"
+  }
+ ],
+ "rounds": [
+  {
+   "round": 1,
+   "check": {
+    "rows": 45,
+    "proved_by_program": 42,
+    "quotation_not_found": 0,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 0,
+    "fields_wrong": 3,
+    "words": 1465
+   },
+   "pass": 48,
+   "na": 1,
+   "fail": [
+    "3.7",
+    "3.9",
+    "4.2",
+    "4.4",
+    "5.4",
+    "7.6",
+    "8.1",
+    "9.1"
+   ],
+   "left_out": [],
+   "false_rows": 3,
+   "missing": 7
+  },
+  {
+   "round": 2,
+   "check": {
+    "rows": 57,
+    "proved_by_program": 54,
+    "quotation_not_found": 0,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 0,
+    "fields_wrong": 3,
+    "words": 1622
+   },
+   "pass": 48,
+   "na": 2,
+   "fail": [
+    "2.5",
+    "3.9",
+    "5.3",
+    "7.5",
+    "9.1",
+    "10.3",
+    "10.8"
+   ],
+   "left_out": [],
+   "false_rows": 5,
+   "missing": 5
+  },
+  {
+   "round": 3,
+   "check": {
+    "rows": 62,
+    "proved_by_program": 59,
+    "quotation_not_found": 0,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 0,
+    "fields_wrong": 3,
+    "words": 1600
+   },
+   "pass": 52,
+   "na": 1,
+   "fail": [
+    "4.2",
+    "6.1",
+    "9.1",
+    "9.3"
+   ],
+   "left_out": [],
+   "false_rows": 0,
+   "missing": 3
+  }
+ ],
+ "usd": 7.7,
+ "best_round": 3,
+ "passed": false
+}
