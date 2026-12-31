@@ -42,8 +42,17 @@ def reviews() -> dict[str, Path]:
     return found
 
 
+def adult(row: dict) -> bool:
+    """A limit for pregnancy, children or adolescents must not stand beside those of adults: here it would look like one of them."""
+    text = re.sub(r"(?i)\b(non-?|not )(currently )?pregnant|without pregnancy|(outside|except|excluding)( of| in)? pregnancy|excluding [^,;.]*pregnant|excluding gestational[^,;.]*", "", f"{row.get('for_whom') or ''} {row.get('document') or ''}")
+    if re.search(r"(?i)pregnan|gestation|trimester|newborn|neonat|infant|cord blood", text) or (row.get("age_to") and float(row["age_to"]) <= 19):
+        return False
+    return not re.search(r"(?i)child|adolescen|paediatric|pediatric", text) or bool(re.search(r"(?i)adult", text))
+
+
 def limit(row: dict) -> str:
     low, high = row["low"], row["high"]
+    row = row | {"unit": "" if row["unit"].startswith("not printed") else row["unit"]}
     if low and high:
         return f"{low}–{'<' if row['high_included'] is False else ''}{high} {row['unit']}"
     return f"{'≥' if row['low_included'] else '>'} {low} {row['unit']}" if low else f"{'≤' if row['high_included'] else '<'} {high} {row['unit']}"
@@ -62,7 +71,7 @@ def by_body() -> list[dict]:
     done, newest = reviews(), {}
     for test, folder in done.items():
         for r in json.loads((folder / "rows.json").read_text(encoding="utf-8"))["rows"]:
-            if r["kind"] == "decision_limit" and r["issuer"] in ("society", "state", "international_body") and r["region"] in PLACES and r["step"] in ("normal", "mild", "risk_factor", "disease") and r["unit"] != "percentile":
+            if r["kind"] == "decision_limit" and adult(r) and r["issuer"] in ("society", "state", "international_body") and r["region"] in PLACES and r["step"] in ("normal", "mild", "risk_factor", "disease") and r["unit"] != "percentile":
                 body = re.split(r", read through|, guideline of|, first auth| \(expert|, for the|, supported| of 2019", r["said_by"])[0]
                 body = re.sub(r"\s*\([^()]*学[^()]*\)", "", body)
                 newest[test, body] = max(newest.get((test, body), 0), int(r["year"] or 0))
