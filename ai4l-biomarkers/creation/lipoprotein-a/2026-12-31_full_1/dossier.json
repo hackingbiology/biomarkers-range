@@ -1,0 +1,248 @@
+{
+ "note": "Leads only. Open every source again.",
+ "checked_before": [
+  {
+   "kind": "optimal",
+   "sex": "any",
+   "high": "30",
+   "unit": "mg/dL",
+   "said_by": "Kronenberg et al. 2022, European Atherosclerosis Society consensus statement on lipoprotein(a), Eur Heart J",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36036785/",
+   "quote": "Lp(a) cut-offs to ‘rule out’ (<30 mg/dL or <75 nmol/L) or ‘rule-in’ (>50 mg/dL or >125 nmol/L) risk",
+   "note": "The quoted 30 mg/dL is the ESC 'rule out' threshold for low risk, not a proven optimal target; risk rises continuously and lower is better. Results depend on the assay. The source states the cut-off in each unit (30 mg/dL, 75 nmol/L); for a result in nmol/L use lipoprotein-a-molar rather than converting, since the conversion depends on the assay. Lp(a) concentration varies by ancestry (higher in people of African and South Asian ancestry); the EAS applies the same cut-offs to all ancestries, so no ancestry-specific range is given."
+  },
+  {
+   "kind": "decision_limit",
+   "sex": "any",
+   "low": "50",
+   "unit": "mg/dL",
+   "said_by": "Kronenberg et al. 2022, European Atherosclerosis Society consensus statement on lipoprotein(a), Eur Heart J",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36036785/",
+   "quote": "Lp(a) cut-offs to ‘rule out’ (<30 mg/dL or <75 nmol/L) or ‘rule-in’ (>50 mg/dL or >125 nmol/L) risk",
+   "note": "EAS rule-in threshold for raised cardiovascular risk."
+  }
+ ],
+ "steps_read": [
+  {
+   "source": {
+    "body": "Chinese lipid guideline committee",
+    "region": "CN",
+    "document": "2023 Chinese guideline for lipid management",
+    "year": 2023,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10498001/",
+    "text": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10498001&retmode=xml"
+   },
+   "test": "lipoprotein-a",
+   "step": "elevation",
+   "kind": "high",
+   "limit": "300 or more (30 mg/dL)",
+   "unit": "mg/L",
+   "for_whom": "people at low risk, before any treatment, fasting",
+   "quote": "Elevation ≥6.2 ≥4.1 - ≥2.3 ≥4.9 ≥300",
+   "note": null
+  },
+  {
+   "source": {
+    "body": "EAS",
+    "region": "EU",
+    "document": "Lipoprotein(a) consensus statement",
+    "year": 2022,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9639807/",
+    "text": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9639807&retmode=xml"
+   },
+   "test": "lipoprotein-a",
+   "step": "risk ruled out",
+   "kind": "normal",
+   "limit": "below 30 (75 nmol/L)",
+   "unit": "mg/dL",
+   "for_whom": null,
+   "quote": "cut-offs to ‘rule out’ (<30 mg/dL or <75 nmol/L) or ‘rule-in’ (>50 mg/dL or >125 nmol/L) risk",
+   "note": null
+  },
+  {
+   "source": {
+    "body": "EAS",
+    "region": "EU",
+    "document": "Lipoprotein(a) consensus statement",
+    "year": 2022,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9639807/",
+    "text": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9639807&retmode=xml"
+   },
+   "test": "lipoprotein-a",
+   "step": "grey zone",
+   "kind": "mild",
+   "limit": "30 to 50 (75 to 125 nmol/L)",
+   "unit": "mg/dL",
+   "for_whom": null,
+   "quote": "The interim grey zone (i.e. 30–50 mg/dL; 75–125 nmol/l)",
+   "note": "counts when there are other risk factors"
+  },
+  {
+   "source": {
+    "body": "EAS",
+    "region": "EU",
+    "document": "Lipoprotein(a) consensus statement",
+    "year": 2022,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9639807/",
+    "text": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9639807&retmode=xml"
+   },
+   "test": "lipoprotein-a",
+   "step": "risk present",
+   "kind": "high",
+   "limit": "above 50 (125 nmol/L)",
+   "unit": "mg/dL",
+   "for_whom": null,
+   "quote": "cut-offs to ‘rule out’ (<30 mg/dL or <75 nmol/L) or ‘rule-in’ (>50 mg/dL or >125 nmol/L) risk",
+   "note": null
+  },
+  {
+   "source": {
+    "body": "ESC/EAS",
+    "region": "EU",
+    "document": "The 10 commandments for the 2025 focused update on dyslipidaemias",
+    "year": 2025,
+    "url": "https://pure.eur.nl/ws/files/229107946/ehaf919.pdf",
+    "text": "https://pure.eur.nl/ws/files/229107946/ehaf919.pdf"
+   },
+   "test": "lipoprotein-a",
+   "step": "raises the risk class",
+   "kind": "high",
+   "limit": "above 50 (105 nmol/L)",
+   "unit": "mg/dL",
+   "for_whom": null,
+   "quote": "consider levels >50 mg/dL (>105 nmol/L)",
+   "note": "same limit in mg/dL as the statement of 2022, another one in nmol/L"
+  }
+ ],
+ "diseases_and_bodies_from_memory": [
+  {
+   "test": "lipoprotein(a)",
+   "disease": "Cardiovascular Diseases",
+   "mesh_code": "D002318",
+   "role": [
+    "risk"
+   ],
+   "bodies": [
+    {
+     "name": "European Atherosclerosis Society",
+     "short": "EAS",
+     "region": "europe",
+     "document": "Lipoprotein(a) in atherosclerotic cardiovascular disease and aortic stenosis: consensus statement",
+     "year": 2022,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Society of Cardiology / European Atherosclerosis Society",
+     "short": "ESC/EAS",
+     "region": "europe",
+     "document": "Focused update of the guidelines for the management of dyslipidaemias",
+     "year": 2025,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American College of Cardiology / American Heart Association",
+     "short": "ACC/AHA",
+     "region": "us",
+     "document": "Guideline on the Management of Blood Cholesterol",
+     "year": 2018,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Lipid Association",
+     "short": "NLA",
+     "region": "us",
+     "document": "Focused update to the scientific statement on use of lipoprotein(a) in clinical practice",
+     "year": 2024,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Joint Committee on the Chinese Guidelines for Lipid Management",
+     "short": "JCCGLM",
+     "region": "china",
+     "document": "Chinese guidelines for lipid management",
+     "year": 2023,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "HEART UK",
+     "short": "HEART UK",
+     "region": "GB",
+     "document": "Consensus statement on lipoprotein(a): a call to action",
+     "year": 2019,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world"
+   ]
+  }
+ ],
+ "steps_from_memory": [
+  {
+   "test": "lipoprotein(a)",
+   "has_mild_form": true,
+   "steps": [
+    {
+     "name": "Low risk",
+     "kind": "normal",
+     "body": "National Lipid Association",
+     "year": 2024,
+     "meaning": "",
+     "sure": "probable"
+    },
+    {
+     "name": "Intermediate risk (the 'grey zone' in the EAS statement)",
+     "kind": "early or mild form",
+     "body": "National Lipid Association; EAS",
+     "year": 2024,
+     "meaning": "risk of the disease",
+     "sure": "probable"
+    },
+    {
+     "name": "High risk",
+     "kind": "disease",
+     "body": "National Lipid Association",
+     "year": 2024,
+     "meaning": "",
+     "sure": "probable"
+    }
+   ],
+   "debate": "The EAS consensus (2022) uses similar bands but stresses that risk is continuous. AHA/ACC (2018) uses a single risk-enhancer line with no middle step. ESC/EAS (2019) highlighted a much higher level, marking very high inherited lifetime risk. These are risk bands, not disease stages."
+  }
+ ],
+ "persons_from_memory": [
+  {
+   "test": "Lp(a)",
+   "person": "Børge Nordestgaard",
+   "role": "scientist",
+   "low": null,
+   "high": 50,
+   "unit": "mg/dL",
+   "for_whom": "Adults, especially at intermediate or high cardiovascular risk; a desirable level, not a longevity optimum",
+   "where_said": "European Atherosclerosis Society consensus paper, European Heart Journal (lead author)",
+   "year": 2010,
+   "sells": "None known to me; has reported pharma consulting",
+   "sure": "sure"
+  }
+ ],
+ "specific_questions": [],
+ "compounds_in_evipedia": []
+}

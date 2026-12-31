@@ -14,7 +14,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent.parent
-OTHER_NAMES = {"hba1c": ["hba1c", "hemoglobin a1c", "glycated hemoglobin"], "apob": ["apob", "apolipoprotein b"], "hematocrit": ["hematocrit"], "creatinine": ["creatinine", "serum creatinine", "creatinine with egfr"],
+OTHER_NAMES = {"lipoprotein-a": ["lipoprotein a", "lipoprotein(a)", "lp(a)"], "ldl-cholesterol": ["ldl cholesterol", "ldl-c"],"hba1c": ["hba1c", "hemoglobin a1c", "glycated hemoglobin"], "apob": ["apob", "apolipoprotein b"], "hematocrit": ["hematocrit"], "creatinine": ["creatinine", "serum creatinine", "creatinine with egfr"],
                "vitamin-d": ["vitamin d (25-oh)", "25-hydroxyvitamin d", "vitamin d"]}
 
 

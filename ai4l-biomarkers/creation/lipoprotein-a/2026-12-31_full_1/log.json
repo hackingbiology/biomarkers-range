@@ -1,0 +1,136 @@
+{
+ "test": "lipoprotein-a",
+ "way": "full",
+ "day": "2026-12-31",
+ "model": "claude-opus-5-6",
+ "effort": "low",
+ "version": "0.2.0",
+ "prompt_sha256": "ab1eed60d203d18b400684707ae2e01efaa2d28c454de221b84b5afe81f554d0",
+ "agents_sha256": {
+  "creator": "2e5ac72a37a935d47c32665f94e11d1705ecfa00205681909fdf70339e581b03",
+  "auditor": "dcf545f422a7b006b95c7fc25dc2ce54b30f15ba91470d9b56d5eb0a770be948",
+  "fixer": "f6b26ad208e61d29a18c1cc5b5f4d8e14334353c5e94a2168abee63538b45980"
+ },
+ "read_by_a_person": false,
+ "steps": [
+  {
+   "role": "creator",
+   "turns": 151,
+   "usd": 2.06,
+   "minutes": 8.3,
+   "said": "l range for healthy people, no separate limit for stroke or aortic valve narrowing, and nothing on altitude. These are listed in `not_found`, with the dossier leads that did not hold.\n\nCREATED 54 rows"
+  },
+  {
+   "role": "auditor",
+   "turns": 76,
+   "usd": 1.46,
+   "minutes": 3.4,
+   "said": "`esc-2019-extreme` and `eas-2010-goal`. Five missing values or documents are listed with addresses, including a 2026 Japanese consensus and a German state decision on blood filtering.\n\nAUDITED 6 fails"
+  },
+  {
+   "role": "fixer",
+   "turns": 73,
+   "usd": 1.26,
+   "minutes": 5.3,
+   "said": "FIXED 9"
+  },
+  {
+   "role": "auditor",
+   "turns": 80,
+   "usd": 1.28,
+   "minutes": 3.1,
+   "said": "iew reports as not found (50 mg/dL or 100 nmol/L) is printed second-hand in a 2025 Cleveland Clinic article. I listed it under `missing`; I did not open the Canadian guideline itself.\n\nAUDITED 5 fails"
+  },
+  {
+   "role": "fixer",
+   "turns": 66,
+   "usd": 0.89,
+   "minutes": 3.9,
+   "said": "FIXED 9"
+  },
+  {
+   "role": "auditor",
+   "turns": 72,
+   "usd": 1.26,
+   "minutes": 3.0,
+   "said": "AUDITED 5 fails"
+  }
+ ],
+ "rounds": [
+  {
+   "round": 1,
+   "check": {
+    "rows": 54,
+    "proved_by_program": 54,
+    "quotation_not_found": 0,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 0,
+    "fields_wrong": 0,
+    "words": 1594
+   },
+   "pass": 50,
+   "na": 0,
+   "fail": [
+    "2.5",
+    "3.6",
+    "3.7",
+    "7.3",
+    "9.1",
+    "10.2"
+   ],
+   "left_out": [],
+   "false_rows": 2,
+   "missing": 5
+  },
+  {
+   "round": 2,
+   "check": {
+    "rows": 59,
+    "proved_by_program": 59,
+    "quotation_not_found": 0,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 0,
+    "fields_wrong": 0,
+    "words": 1601
+   },
+   "pass": 51,
+   "na": 0,
+   "fail": [
+    "3.8",
+    "5.2",
+    "8.2",
+    "9.1",
+    "10.7"
+   ],
+   "left_out": [],
+   "false_rows": 2,
+   "missing": 4
+  },
+  {
+   "round": 3,
+   "check": {
+    "rows": 67,
+    "proved_by_program": 67,
+    "quotation_not_found": 0,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 0,
+    "fields_wrong": 0,
+    "words": 1539
+   },
+   "pass": 51,
+   "na": 0,
+   "fail": [
+    "2.5",
+    "3.10",
+    "9.3",
+    "10.2",
+    "10.5"
+   ],
+   "left_out": [],
+   "false_rows": 0,
+   "missing": 3
+  }
+ ],
+ "usd": 8.21,
+ "passed": false
+}
