@@ -1,0 +1,89 @@
+{
+ "ai": "claude-opus-5-6 low web",
+ "asked_on": "2026-12-31",
+ "prompt_sha256": "5cab3019e88b1524c5517d5c0838fcd89df97638c7c1789f060eb74ab23ca969",
+ "answer": {
+  "country": "IE",
+  "documents": [
+   {
+    "kind": "recommended_list",
+    "title": "The Irish Reference Interval Harmonisation Project (in National Laboratory Handbook, Volume 1)",
+    "body": "National Clinical Programme for Pathology (Health Service Executive / Royal College of Physicians of Ireland)",
+    "year": 2016,
+    "url": "https://hse.ie/eng/about/who/cspd/lsr/resources/the-irish-reference-interval-harmonisation-project.pdf",
+    "quote": "for most analytes there is no single range that would be identical to the current reference intervals in use in a majority of hospitals",
+    "tests": "10 common clinical chemistry analytes; the summaries name sodium, potassium, urea, albumin, bicarbonate/total CO2 and phosphate; full list not confirmed",
+    "people": "Not confirmed from the text; the document compares intervals in use in Irish clinical laboratories (survey data collected in 2012)",
+    "origin": "Another country, at least in part: UK Pathology Harmony intervals adopted for some analytes, after comparison with the Irish laboratory survey, European and US guidelines and New Zealand agreed ranges; not a new measurement in the Irish population",
+    "opened": false
+   },
+   {
+    "kind": "survey_of_laboratories",
+    "title": "Survey report on Reference Intervals for the Full Blood Count in the Republic of Ireland",
+    "body": "National Clinical Programme for Pathology (Health Service Executive), National Laboratory Handbook",
+    "year": 2017,
+    "url": "https://www.hse.ie/eng/about/who/cspd/lsr/resources/report-on-reference-intervals-for-the-fbc-in-roi-november-2017.pdf",
+    "quote": "The purpose of the survey carried out was to investigate the status of reference intervals in Irish hospitals in 2016, via laboratory managers.",
+    "tests": "Full blood count",
+    "people": "Adult reference limits as used by 29 responding laboratories; not a sample of persons",
+    "origin": "Mixed, as stated by each laboratory: a handbook (Dacie & Lewis), other literature, in-house ranges, the maker of the instrument",
+    "opened": false
+   },
+   {
+    "kind": "regional_study",
+    "title": "Reference intervals for commonly requested biochemical and haematological parameters in a healthy Irish adult Caucasian population",
+    "body": "Islam MN et al., Galway University Hospitals / National University of Ireland Galway; Irish Journal of Medical Science",
+    "year": 2021,
+    "url": "https://link.springer.com/article/10.1007/s11845-021-02535-0",
+    "quote": "RIs for the majority of biochemical/haematological parameters were broadly in accord with those provided by Pathology Harmony (UK)/Irish RI Harmonisation Project and the manufacturer Roche Diagnostics.",
+    "tests": "37 tests: 26 biochemical and 11 haematological, including HbA1c",
+    "people": "132 healthy, non-pregnant Irish Caucasian adults included out of 208 volunteers; 65 men; median age 29.7 years, range 18.1-62.2",
+    "origin": "Own population (healthy volunteers, IFCC recommended method)",
+    "opened": false
+   },
+   {
+    "kind": "regional_study",
+    "title": "Lipid reference values in an Irish population",
+    "body": "Hughes D, Crowley J, O'Shea P, McEvoy JW, Griffin DG, University Hospital Galway; Irish Journal of Medical Science",
+    "year": 2021,
+    "url": "https://research.universityofgalway.ie/en/publications/lipid-reference-values-in-an-irish-population/",
+    "quote": "This study provides lipid reference values for clinical biochemistry laboratories and clinicians working in Ireland.",
+    "tests": "Total cholesterol, triglycerides, HDL cholesterol, LDL cholesterol",
+    "people": "Over 110,000 lipid profiles selected from about 1.5 million consecutive profiles, 2004-2017; age 10 to over 90, by age and sex, so the adult groups must be separated from the younger ones",
+    "origin": "Routine data (one hospital laboratory, University Hospital Galway)",
+    "opened": false
+   },
+   {
+    "kind": "survey_of_laboratories",
+    "title": "Measurement of Serum Immunoglobulins: A National Survey of Practice",
+    "body": "Beverland A, Cronin T, Khalib K, Keogan M, Beaumont Hospital, Dublin; Irish Medical Journal",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35279057/",
+    "quote": "Aim To survey how serum immunoglobulins (IgG, IgA, IgM) are measured and reported across public hospitals in Ireland.",
+    "tests": "Serum IgG, IgA, IgM",
+    "people": "12 of 16 public hospital laboratories answered; not a sample of persons",
+    "origin": "Mixed: the sources of the intervals differed between laboratories; details not seen",
+    "opened": false
+   }
+  ],
+  "searches": [
+   "Ireland harmonised reference intervals adults National Clinical Programme for Pathology HSE clinical biochemistry",
+   "Irish adult population reference intervals multicentre study blood tests Ireland",
+   "Association of Clinical Biochemists in Ireland ACBI reference intervals harmonisation recommendation survey laboratories",
+   "Ireland national laboratory test catalogue MedLIS harmonised reference ranges full blood count adults",
+   "TILDA Trinity Biobank Irish adults reference ranges haematology biochemistry reference intervals older adults Ireland",
+   "Department of Health Ireland statutory instrument OR national clinical guideline laboratory reference ranges blood tests adults mandatory",
+   "Hughes Crowley O'Shea lipid reference values Irish adult population 2020",
+   "Measurement of Serum Immunoglobulins: A National Survey of Practice Ireland reference intervals",
+   "Irish adults reference intervals ferritin OR vitamin D OR TSH OR testosterone OR B12 population-based study Ireland \"reference intervals\"",
+   "data.gov.ie open data laboratory test reference intervals Ireland dataset national laboratory test catalogue",
+   "\"Irish Reference Interval Harmonisation Project\" National Clinical Programme for Pathology recommended common reference intervals ten analytes 2016",
+   "\"Survey report on Reference Intervals for the Full Blood Count in the Republic of Ireland\" Boran 2017",
+   "\"Lipid reference values in an Irish population\" abstract Irish Journal of Medical Science",
+   "The Irish Reference Interval Harmonisation Project hse.ie \"reference intervals\" sodium potassium urea albumin recommendation adults exact wording \"this project\" Irish clinical laboratories survey 2012",
+   "National Laboratory Handbook report reference intervals FBC Republic of Ireland November 2017 adults upper lower limits survey laboratories recommendation Pathology Harmony",
+   "Beverland Keogan \"Measurement of Serum Immunoglobulins\" national survey Irish Medical Journal adult reference intervals sixteen laboratories"
+  ],
+  "remarks": "No full document could be opened: the two HSE PDFs and the Galway repository page returned HTTP 403, the Springer article redirected to a login page, PubMed showed only a cookie notice, and the Irish Medical Journal PDF returned 404. All entries therefore have opened=false. The two HSE entries rest on search summaries only. For the three journal articles I also queried the Europe PMC record, which was returned to me as a summary. The quotes come from search summaries (both HSE documents and the Islam study) or from Europe PMC abstracts as returned by the tool (lipid and immunoglobulin papers); check them word for word against the originals. The harmonisation project quote is a fragment, not a full sentence. BEST LEAD: the 2016 harmonisation project, the only national recommendation of common intervals found. Confirm its ten analytes, its adult scope and whether it is still current. LIMITS: both Galway studies come from one centre, so they are not national or multicentre; drop them if your rule on single laboratories also covers published studies. The two surveys describe what laboratories use; I saw no evidence that they set common intervals, and I could not confirm that the immunoglobulin paper tabulates them. NOT FOUND: a law, order or ministry standard giving the values or making them mandatory; a list issued by the Association of Clinical Biochemists in Ireland; a national or multicentre population study (for the TILDA ageing study, only biomarker documentation and no reference intervals); an open data set on data.gov.ie or a national test catalogue (MedLIS) with values. These are results of limited searches, not proof of absence. A later HSE advice note (https://assets.hse.ie/media/documents/Recommendation_for_Reporting_Units.pdf, dated 2024 in a search summary) asks HSE and HSE-funded laboratories to harmonise reference intervals as far as practical; its text could not be read and I saw no sign that it gives intervals, so it is not listed. Hospital laboratory manuals (for example Cork, Cavan, Letterkenny, Tallaght) were excluded as local lists."
+ }
+}

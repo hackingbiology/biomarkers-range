@@ -7,7 +7,8 @@
 
 ``--fetch`` downloads the documents again and takes every number again from them (eu/values.json).
 Without options: compares the values and writes eu/comparison.json, eu/README.md and eu/index.html.
-``--check`` fails when these files are not up to date. No number is typed by hand, no threshold is ours.
+``--check`` fails when these files are not up to date. Numbers are taken by a program, except those of a
+table published as a picture, marked as such. No threshold is ours.
 """
 
 import csv
@@ -58,8 +59,12 @@ def fetch() -> int:
         if d["sha256"] and hashlib.sha256(path.read_bytes()).hexdigest() != d["sha256"]:
             print(f"FILE CHANGED  {name}")
             bad += 1
-        texts[name] = words(path, d["format"])
+        texts[name] = "" if d["format"] == "png" else words(path, d["format"])
     for row in load("rows.json"):
+        if image := row.get("image"):  # a table published as a picture: read by eye, the fingerprint of the picture is checked
+            values.append({"measure": row["measure"], "sex": row["sex"], "age": row["age"], "unit": row["unit"], **image, "countries": documents[row["document"]]["countries"],
+                           "document": row["document"], "level": documents[row["document"]]["level"], "as_printed": row["note"]})
+            continue
         found = re.search(row["pattern"], texts[row["document"]])
         if not found:
             print(f"NOT FOUND  {row['document']} {row['measure']} {row['sex']}")
@@ -106,7 +111,7 @@ def compare(values: list[dict]) -> list[dict]:
 
 def readme(countries: list[dict], comparison: list[dict], documents: dict) -> str:
     count = {s: [c for c in countries if c["status"] == s] for s in STATUS}
-    title = {"list": "A national list", "partial": "A list for some tests", "study": "A national study, not a list", "local": "Only local studies", "none": "Nothing found"}
+    title = {"list": "A national list", "partial": "A partial list", "study": "A national study, not a list", "local": "Only local studies", "none": "Nothing found"}
     out = ["# Reference values in the European Union", "", "Written by `scripts/eu.py`. The page is `index.html`; the data are the `.json` files.", "",
            "**There is no list of the European Union.** " + "; ".join(f"{title[s].lower()}: {len(count[s])}" for s in STATUS) + ", out of 27 countries.", "",
            "\"Nothing found\" means that our searches found nothing. It does not prove that nothing exists: tell us in an issue.", "",

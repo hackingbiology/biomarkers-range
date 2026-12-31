@@ -1,0 +1,52 @@
+{
+ "ai": "claude-opus-5-6 low web",
+ "asked_on": "2026-12-31",
+ "prompt_sha256": "71494e34fc772b5e1e46730c653b75e625ba687e5194b75211c807c2a5dff732",
+ "answer": {
+  "country": "LV",
+  "documents": [
+   {
+    "kind": "national_study",
+    "title": "Variation of Serum Vitamin B12 Level in the Blood from Patients of Different Age Among the Latvian Population",
+    "body": "Authors: Didzis Gavars, Dmitry Perminov, Eriks Tauckels, Ilze Lindenberga, Agnese Miķelsone, Agris Auce (data of E. Gulbis Laboratory); published in Proceedings of the Latvian Academy of Sciences, Section B, vol. 78, issue 2",
+    "year": 2024,
+    "url": "https://reference-global.com/article/10.2478/prolas-2024-0020",
+    "quote": "The data represents the general population of Latvia.",
+    "tests": "Serum vitamin B12 only",
+    "people": "Patients of different ages, in two-year age groups. The abstract page gives no exact number, says only 'a large number of patients', and does not state the upper age limit. The discussion centres on children.",
+    "origin": "Routine data: patient results accumulated in one private laboratory (E. Gulbis Laboratory), indirect in silico method",
+    "opened": true
+   },
+   {
+    "kind": "national_study",
+    "title": "Extraction of B12 Reference Intervals from a Large Amount of General Patient Data",
+    "body": "Published in Proceedings of the Latvian Academy of Sciences, vol. 76, issue 3 (data of E. Gulbis Laboratory)",
+    "year": 2022,
+    "url": "https://reference-global.com/article/10.2478/prolas-2022-0050",
+    "quote": "The blood level of B12 vitamin was selected as the model system for this study.",
+    "tests": "Vitamin B12 in blood only",
+    "people": "132 379 patients, data collected over 15 years. The abstract page does not state their ages, so an adult-only interval is not confirmed.",
+    "origin": "Routine data: anonymised patient results of one private laboratory (E. Gulbis Laboratory), indirect method, compared with intervals from the literature",
+    "opened": true
+   }
+  ],
+  "searches": [
+   "Ministru kabineta noteikumi laboratorisko izmeklējumu references intervāli asins analīzes pieaugušajiem Veselības ministrija",
+   "Latvijas Laboratorijas speciālistu biedrība rekomendācijas references intervāli vienoti pilna asins aina klīniskā ķīmija",
+   "reference intervals Latvian population adults blood haematology biochemistry study Latvia biobank",
+   "e-veselība laboratorisko izmeklējumu klasifikators references vērtības atvērtie dati NVD SPKC LOINC",
+   "references intervālu noteikšana Latvijas iedzīvotājiem pētījums veseli pieaugušie asins rādītāji promocijas darbs",
+   "E. Gulbja laboratorija indirect in silico method reference intervals Latvia TSH ferritin vitamin D haemoglobin Proceedings Latvian Academy of Sciences",
+   "klīniskās vadlīnijas Latvija laboratorijas rādītāji references vērtības hemoglobīns feritīns TSH pieaugušajiem SPKC klīniskie algoritmi",
+   "Baltic Latvia Estonia Lithuania multicentre reference intervals adults clinical chemistry haematology NORIP Latvian laboratories",
+   "Latvian adults cross-sectional national survey cardiovascular risk factors laboratory reference percentiles 2.5 97.5 Latvia healthy blood donors reference values",
+   "data.gov.lv laboratoriskie izmeklējumi references intervāli datu kopa vienotais laboratorisko izmeklējumu saraksts",
+   "\"Reference Intervals for Complete Blood Count Parameters in Latvian Adults Using an Indirect Approach\"",
+   "Latvian population reference intervals indirect method Perminov Gavars Auce laboratory data adults",
+   "Audzīte Stašulāns Stašulāne reference intervals complete blood count Latvian adults XVIII Baltic Congress of Laboratory Medicine 2026 abstract book",
+   "SPKC klīniskās vadlīnijas dzelzs deficīts anēmija \"references\" intervāls hemoglobīns pieaugušie tabula normas Latvijas Hematologu asociācija",
+   "XVIII Baltic Congress of Laboratory Medicine Riga 2026 abstracts reference intervals complete blood count Latvian adults refineR results"
+  ],
+  "remarks": "No mandatory list, society recommendation, open data set or national catalogue with adult reference intervals was found. This means not found in these searches, not proof that none exists. WEAK POINT OF THE TWO DOCUMENTS: both cover vitamin B12 only and use the data of one private laboratory. They are listed because they are population-type studies, and the 2024 paper says its data represent the general population of Latvia. If your rule excludes data from a single laboratory, treat the result for Latvia as 'not found'. I read only the abstract pages; the PDFs could not be read by my tool, so intervals for adult age groups must be checked in the full text. BEST LEAD, NOT COUNTED: the talk 'Reference Intervals for Complete Blood Count Parameters in Latvian Adults Using an Indirect Approach' (Ieva Audzīte, Jānis Stašulāns, A. Stašulāne; XVIII Baltic Congress of Laboratory Medicine, Riga, 15 May 2026), listed at https://science.rsu.lv/en/activities/reference-intervals-for-complete-blood-count-parameters-in-latvia/. That page refused access (HTTP 403). I saw only the search listing and found no abstract, values or data source. BY CHANNEL: (1) Law: the search returned no Cabinet regulation setting values. (2) Society: the documents and articles pages of the Latvian society (llsb.lv) show no title on reference intervals; I did not open the individual files. (3) Surveys: the search showed cross-sectional surveys of cardiovascular risk factors, but its results gave no reference intervals; I did not open those papers. (4) Open data: the search for data.gov.lv returned no relevant data set. The SPKC clinical guideline on iron deficiency (https://spkc.gov.lv/lv/media/25951/download?attachment=) appears in the search summaries to give decision thresholds, not reference intervals; its PDF could not be read. Otherwise the searches returned lists of single hospitals (Stradiņš, Rīgas 2. slimnīca, Jūrmala, Bauska), which do not count."
+ }
+}

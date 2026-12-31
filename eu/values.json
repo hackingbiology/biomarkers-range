@@ -1004,6 +1004,440 @@
   "as_printed": "triazinom (TPTZ) ženski ≥20 g. 8 – 30"
  },
  {
+  "measure": "rbc",
+  "sex": "female",
+  "age": "over 15",
+  "unit": "10^12/L",
+  "low": "3.80",
+  "high": "5.20",
+  "countries": [
+   "CZ"
+  ],
+  "document": "cz-2026",
+  "level": "recommendation",
+  "as_printed": "(RBC) 10 /L 3,80 - 5,20"
+ },
+ {
+  "measure": "rbc",
+  "sex": "male",
+  "age": "over 15",
+  "unit": "10^12/L",
+  "low": "4.00",
+  "high": "5.80",
+  "countries": [
+   "CZ"
+  ],
+  "document": "cz-2026",
+  "level": "recommendation",
+  "as_printed": "(RBC) 10 /L 3,80 - 5,20 4,00 - 5,80"
+ },
+ {
+  "measure": "hemoglobin",
+  "sex": "female",
+  "age": "over 15",
+  "unit": "g/L",
+  "low": "120",
+  "high": "160",
+  "countries": [
+   "CZ"
+  ],
+  "document": "cz-2026",
+  "level": "recommendation",
+  "as_printed": "(HGB) g/L 120 - 160"
+ },
+ {
+  "measure": "hemoglobin",
+  "sex": "male",
+  "age": "over 15",
+  "unit": "g/L",
+  "low": "135",
+  "high": "175",
+  "countries": [
+   "CZ"
+  ],
+  "document": "cz-2026",
+  "level": "recommendation",
+  "as_printed": "(HGB) g/L 120 - 160 135-175"
+ },
+ {
+  "measure": "hematocrit",
+  "sex": "female",
+  "age": "over 15",
+  "unit": "L/L",
+  "low": "0.350",
+  "high": "0.470",
+  "countries": [
+   "CZ"
+  ],
+  "document": "cz-2026",
+  "level": "recommendation",
+  "as_printed": "(HCT) L/L 0,350 - 0,470"
+ },
+ {
+  "measure": "hematocrit",
+  "sex": "male",
+  "age": "over 15",
+  "unit": "L/L",
+  "low": "0.400",
+  "high": "0.500",
+  "countries": [
+   "CZ"
+  ],
+  "document": "cz-2026",
+  "level": "recommendation",
+  "as_printed": "(HCT) L/L 0,350 - 0,470 0,400 - 0,500"
+ },
+ {
+  "measure": "wbc",
+  "sex": "any",
+  "age": "over 15",
+  "unit": "10^9/L",
+  "low": "4.0",
+  "high": "10.0",
+  "countries": [
+   "CZ"
+  ],
+  "document": "cz-2026",
+  "level": "recommendation",
+  "as_printed": "(WBC) 109/L 4,0 - 10,0"
+ },
+ {
+  "measure": "mcv",
+  "sex": "any",
+  "age": "over 15",
+  "unit": "fL",
+  "low": "82.0",
+  "high": "98.0",
+  "countries": [
+   "CZ"
+  ],
+  "document": "cz-2026",
+  "level": "recommendation",
+  "as_printed": "(MCV) fL 82,0 - 98,0"
+ },
+ {
+  "measure": "platelets",
+  "sex": "any",
+  "age": "over 15",
+  "unit": "10^9/L",
+  "low": "150",
+  "high": "400",
+  "countries": [
+   "CZ"
+  ],
+  "document": "cz-2026",
+  "level": "recommendation",
+  "as_printed": "(PLT) 10 /L 150 - 400"
+ },
+ {
+  "measure": "hemoglobin",
+  "sex": "male",
+  "age": "adults",
+  "unit": "g/L",
+  "low": "130",
+  "high": "170",
+  "countries": [
+   "SI"
+  ],
+  "document": "si-2016",
+  "level": "recommendation",
+  "as_printed": "Hb (g/L) ♂ 130-170"
+ },
+ {
+  "measure": "hemoglobin",
+  "sex": "female",
+  "age": "adults",
+  "unit": "g/L",
+  "low": "120",
+  "high": "150",
+  "countries": [
+   "SI"
+  ],
+  "document": "si-2016",
+  "level": "recommendation",
+  "as_printed": "Hb (g/L) ♂ 130-170 1 ♀ 120-150"
+ },
+ {
+  "measure": "hematocrit",
+  "sex": "male",
+  "age": "adults",
+  "unit": "L/L",
+  "low": "0.400",
+  "high": "0.500",
+  "countries": [
+   "SI"
+  ],
+  "document": "si-2016",
+  "level": "recommendation",
+  "as_printed": "Hct (/) ♂ 0,400-0,500"
+ },
+ {
+  "measure": "hematocrit",
+  "sex": "female",
+  "age": "adults",
+  "unit": "L/L",
+  "low": "0.360",
+  "high": "0.460",
+  "countries": [
+   "SI"
+  ],
+  "document": "si-2016",
+  "level": "recommendation",
+  "as_printed": "Hct (/) ♂ 0,400-0,500 1 ♀ 0,360-0,460"
+ },
+ {
+  "measure": "rbc",
+  "sex": "male",
+  "age": "adults",
+  "unit": "10^12/L",
+  "low": "4.50",
+  "high": "5.50",
+  "countries": [
+   "SI"
+  ],
+  "document": "si-2016",
+  "level": "recommendation",
+  "as_printed": "Eri (*10 /L) ♂ 4,50-5,50"
+ },
+ {
+  "measure": "rbc",
+  "sex": "female",
+  "age": "adults",
+  "unit": "10^12/L",
+  "low": "3.80",
+  "high": "4.80",
+  "countries": [
+   "SI"
+  ],
+  "document": "si-2016",
+  "level": "recommendation",
+  "as_printed": "Eri (*10 /L) ♂ 4,50-5,50 1 ♀ 3,80-4,80"
+ },
+ {
+  "measure": "mcv",
+  "sex": "any",
+  "age": "adults",
+  "unit": "fL",
+  "low": "83.0",
+  "high": "101.0",
+  "countries": [
+   "SI"
+  ],
+  "document": "si-2016",
+  "level": "recommendation",
+  "as_printed": "MCV(fL) 83,0-101,0"
+ },
+ {
+  "measure": "wbc",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "low": "4.00",
+  "high": "10.00",
+  "countries": [
+   "SI"
+  ],
+  "document": "si-2016",
+  "level": "recommendation",
+  "as_printed": "Lkc (*109/L) 4,00-10,00"
+ },
+ {
+  "measure": "neutrophils",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "low": "1.50",
+  "high": "7.40",
+  "countries": [
+   "SI"
+  ],
+  "document": "si-2016",
+  "level": "recommendation",
+  "as_printed": "Nevtrofilci (*10 /L) 1,50-7,40"
+ },
+ {
+  "measure": "lymphocytes",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "low": "1.10",
+  "high": "3.50",
+  "countries": [
+   "SI"
+  ],
+  "document": "si-2016",
+  "level": "recommendation",
+  "as_printed": "Limfociti (*109/L) 1,10-3,50"
+ },
+ {
+  "measure": "platelets",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "low": "150",
+  "high": "410",
+  "countries": [
+   "SI"
+  ],
+  "document": "si-2016",
+  "level": "recommendation",
+  "as_printed": "Tr (*109/L) 150-410"
+ },
+ {
+  "measure": "wbc",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "low": "4.0",
+  "high": "10.0",
+  "countries": [
+   "PL"
+  ],
+  "document": "pl-2024",
+  "level": "recommendation",
+  "as_printed": "read by an AI on the image of the table; g/dl and % turned into g/L and L/L"
+ },
+ {
+  "measure": "neutrophils",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "low": "1.9",
+  "high": "7.0",
+  "countries": [
+   "PL"
+  ],
+  "document": "pl-2024",
+  "level": "recommendation",
+  "as_printed": "read by an AI on the image of the table; g/dl and % turned into g/L and L/L"
+ },
+ {
+  "measure": "lymphocytes",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "low": "1.5",
+  "high": "4.5",
+  "countries": [
+   "PL"
+  ],
+  "document": "pl-2024",
+  "level": "recommendation",
+  "as_printed": "read by an AI on the image of the table; g/dl and % turned into g/L and L/L"
+ },
+ {
+  "measure": "rbc",
+  "sex": "male",
+  "age": "adults",
+  "unit": "10^12/L",
+  "low": "4.6",
+  "high": "6.5",
+  "countries": [
+   "PL"
+  ],
+  "document": "pl-2024",
+  "level": "recommendation",
+  "as_printed": "read by an AI on the image of the table; g/dl and % turned into g/L and L/L"
+ },
+ {
+  "measure": "rbc",
+  "sex": "female",
+  "age": "adults",
+  "unit": "10^12/L",
+  "low": "4.2",
+  "high": "5.5",
+  "countries": [
+   "PL"
+  ],
+  "document": "pl-2024",
+  "level": "recommendation",
+  "as_printed": "read by an AI on the image of the table; g/dl and % turned into g/L and L/L"
+ },
+ {
+  "measure": "hemoglobin",
+  "sex": "male",
+  "age": "adults",
+  "unit": "g/L",
+  "low": "135",
+  "high": "180",
+  "countries": [
+   "PL"
+  ],
+  "document": "pl-2024",
+  "level": "recommendation",
+  "as_printed": "read by an AI on the image of the table; g/dl and % turned into g/L and L/L"
+ },
+ {
+  "measure": "hemoglobin",
+  "sex": "female",
+  "age": "adults",
+  "unit": "g/L",
+  "low": "120",
+  "high": "160",
+  "countries": [
+   "PL"
+  ],
+  "document": "pl-2024",
+  "level": "recommendation",
+  "as_printed": "read by an AI on the image of the table; g/dl and % turned into g/L and L/L"
+ },
+ {
+  "measure": "hematocrit",
+  "sex": "male",
+  "age": "adults",
+  "unit": "L/L",
+  "low": "0.40",
+  "high": "0.52",
+  "countries": [
+   "PL"
+  ],
+  "document": "pl-2024",
+  "level": "recommendation",
+  "as_printed": "read by an AI on the image of the table; g/dl and % turned into g/L and L/L"
+ },
+ {
+  "measure": "hematocrit",
+  "sex": "female",
+  "age": "adults",
+  "unit": "L/L",
+  "low": "0.37",
+  "high": "0.47",
+  "countries": [
+   "PL"
+  ],
+  "document": "pl-2024",
+  "level": "recommendation",
+  "as_printed": "read by an AI on the image of the table; g/dl and % turned into g/L and L/L"
+ },
+ {
+  "measure": "mcv",
+  "sex": "any",
+  "age": "adults",
+  "unit": "fL",
+  "low": "80.0",
+  "high": "98.0",
+  "countries": [
+   "PL"
+  ],
+  "document": "pl-2024",
+  "level": "recommendation",
+  "as_printed": "read by an AI on the image of the table; g/dl and % turned into g/L and L/L"
+ },
+ {
+  "measure": "platelets",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "low": "150",
+  "high": "400",
+  "countries": [
+   "PL"
+  ],
+  "document": "pl-2024",
+  "level": "recommendation",
+  "as_printed": "read by an AI on the image of the table; g/dl and % turned into g/L and L/L"
+ },
+ {
   "measure": "albumin",
   "sex": "any",
   "age": "Serum (adult)",

@@ -1,0 +1,111 @@
+{
+ "ai": "claude-opus-5-6 low web",
+ "asked_on": "2026-12-31",
+ "prompt_sha256": "cd8cf27fba1883c7a89c7b6dbb3526218acd9aad18f2ead17317dbf2c6e38f06",
+ "answer": {
+  "country": "IT",
+  "documents": [
+   {
+    "kind": "national_study",
+    "title": "Age- And Sex-Related Variations in Platelet Count in Italy: A Proposal of Reference Ranges Based on 40987 Subjects' Data",
+    "body": "Biino G, Santimone I, Minelli C, et al.; PLoS ONE 8(1): e54289",
+    "year": 2013,
+    "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0054289",
+    "quote": "We analysed electronic records of subjects enrolled in three population-based studies that investigated inhabitants of seven Italian areas including six geographic isolates.",
+    "tests": "Platelet count only",
+    "people": "40,987 inhabitants of seven Italian areas, aged 10 months to 105 years; intervals by sex and age class, with separate adult classes (Table 2) and by population (Table 3)",
+    "origin": "own population",
+    "opened": true
+   },
+   {
+    "kind": "national_study",
+    "title": "An Italian national multicenter study for the definition of reference ranges for normal values of peripheral blood lymphocyte subsets in healthy adults",
+    "body": "Santagostino A, Garbaccio G, Pistorio A, et al.; Haematologica 84(6): 499-504",
+    "year": 1999,
+    "url": "https://haematologica.org/article/view/1388",
+    "quote": "Fifty-three flow cytometry laboratories at different institutions in Italy participated in this study.",
+    "tests": "Lymphocyte subsets (T, B and NK cells), percentages and absolute counts",
+    "people": "1,311 healthy adults enrolled (blood donors and volunteers), aged 18 to 70; 968 eligible for statistical analysis",
+    "origin": "own population",
+    "opened": true
+   },
+   {
+    "kind": "national_study",
+    "title": "A multicenter study for the evaluation of the reference interval for TSH in Italy (ELAS TSH Italian Study)",
+    "body": "Clerico A, Trenti T, Aloe R, Dittadi R, et al., for the Italian section of the European Ligand Assay Society (ELAS); Clinical Chemistry and Laboratory Medicine 57: 259-267",
+    "year": 2019,
+    "url": "https://read.qxmd.com/read/30016276/a-multicenter-study-for-the-evaluation-of-the-reference-interval-for-tsh-in-italy-elas-tsh-italian-study",
+    "quote": "The aims of this study were: (1) to calculate reliable thyroid stimulating hormone (TSH) reference intervals using laboratory databases; (2) to evaluate the relationship between TSH, sex and age values in different large Italian populations.",
+    "tests": "TSH only, on one immunoassay platform",
+    "people": "146,801 TSH measurements from the laboratories of four Italian city hospitals; ages 0 to 105, so not adults only",
+    "origin": "routine data",
+    "opened": true
+   },
+   {
+    "kind": "national_study",
+    "title": "Common reference intervals for aspartate aminotransferase (AST), alanine aminotransferase (ALT) and γ-glutamyl transferase (GGT) in serum: results from an IFCC multicenter study",
+    "body": "Ceriotti F, et al.; IFCC Committee on Reference Intervals and Decision Limits (C-RIDL) and Committee on Reference Systems for Enzymes (C-RSE); Clinical Chemistry and Laboratory Medicine 48(11): 1593-1601",
+    "year": 2010,
+    "url": "https://acikerisim.uludag.edu.tr/handle/11452/22484",
+    "quote": "Three centers (two in Italy and one in China) measured their own freshly collected samples",
+    "tests": "AST, ALT, GGT",
+    "people": "765 adults aged 18 to 85, from Milan, Beijing, Bursa and the Nordic countries",
+    "origin": "own population, mixed with other countries (China, Turkey, Nordic countries)",
+    "opened": true
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Utilizzo in Pronto Soccorso dei metodi ad alta sensibilità per le troponine cardiache per i pazienti con sospetto di infarto acuto del miocardio senza sopraslivellamento del tratto ST",
+    "body": "Joint document of SIBioC, ELAS (Italian section) and SIPMeL; Biochimica Clinica 45(4): 412-426",
+    "year": 2021,
+    "url": "https://biochimicaclinica.it/wp-content/uploads/2023/03/1764-pag412-426.pdf",
+    "quote": "Distribuzione dei valori di hs-cTnI (ng/L) misurati in una popolazione di riferimento Italiana",
+    "tests": "High-sensitivity cardiac troponin I only (percentiles in Table 2)",
+    "people": "Italian reference population of apparently healthy adults: 700 women and 765 men",
+    "origin": "own population",
+    "opened": true
+   },
+   {
+    "kind": "national_study",
+    "title": "Programma per il biomonitoraggio dell'esposizione della popolazione italiana (PROBE): dose interna dei metalli (Rapporti ISTISAN 11/9)",
+    "body": "Istituto Superiore di Sanità (Alimonti A, Bocca B, Mattei D, Pino A)",
+    "year": 2011,
+    "url": "https://www.iss.it/documents/20126/45616/11_9_web.pdf",
+    "quote": "the study design and the analytical and statistical methods used in PROBE for the assessment of the internal dose of 20 metals in the Italian population",
+    "tests": "20 metals in blood and serum; not routine clinical chemistry or haematology",
+    "people": "General population; a later summary of PROBE gives 1,423 people aged 18 to 65 from five regions",
+    "origin": "own population",
+    "opened": false
+   }
+  ],
+  "searches": [
+   "decreto Ministero della Salute intervalli di riferimento esami di laboratorio valori di riferimento obbligatori referto",
+   "SIBioC SIPMeL raccomandazioni intervalli di riferimento armonizzati adulti esami ematologici biochimica clinica Italia",
+   "Italian multicentre study reference intervals adults blood tests population Italy IFCC C-RIDL SIBioC",
+   "catalogo nazionale esami di laboratorio valori di riferimento open data dataset Italia intervalli di riferimento",
+   "Moli-sani OR \"blood donors\" Italy reference intervals haemoglobin complete blood count adults regional population study",
+   "indagine intervalli di riferimento laboratori italiani emocromo variabilità tra laboratori Biochimica Clinica",
+   "armonizzazione intervalli di riferimento laboratori regione delibera rete laboratori intervalli di riferimento comuni Toscana Veneto Emilia-Romagna Piemonte",
+   "intervalli di riferimento studio multicentrico italiano adulti sani siero Biochimica Clinica SIBioC gruppo di studio",
+   "indirect reference intervals Italy adults multicenter laboratories TSH OR creatinine OR hemoglobin OR ferritin Italian population",
+   "Istituto Superiore di Sanità valori di riferimento popolazione italiana sangue elementi metalli biomonitoraggio PROBE adulti Rapporto ISTISAN",
+   "Società Italiana Valori di Riferimento SIVR lista valori di riferimento elementi metalli sangue urine popolazione italiana",
+   "Regione Lombardia decreto armonizzazione referti medicina di laboratorio intervalli di riferimento allegato tabella unità di misura 2024 2025 CReSMeL",
+   "Italian multicentre study peripheral blood lymphocyte subsets reference values 1311 healthy adults Haematologica 1999 fifty-three flow cytometry laboratories",
+   "\"Common reference intervals for aspartate aminotransferase\" Ceriotti 2010 abstract Milan Bergamo three centers two in Italy",
+   "\"Reference Intervals With Indirect Methods in Italy\" NCT07433777 complete blood count 10 regions",
+   "\"armonizzazione del referto di medicina di laboratorio\" Lombardia decreto allegato intervalli di riferimento comuni elenco esami d.g.r. XII/1827",
+   "Alimonti Bocca human biomonitoring metals Italian population reference values blood serum PROBE Annali ISS 2010 Calabria Umbria abstract",
+   "SIVR valori di riferimento lista 2017 terza edizione PDF piombo ematico elementi sangue siero popolazione generale italiana valori-riferimento.it",
+   "intervalli di riferimento raccomandati Italia SIBioC documento proteine siero emoglobina A2 omocisteina transaminasi creatinina \"intervalli di riferimento\" raccomandazione tabella adulti",
+   "Lombardia DGR XII/2227 22 aprile 2024 armonizzazione referto medicina di laboratorio allegato \"intervalli di riferimento\" emocromo creatinina laboratori",
+   "\"A multicenter study for the evaluation of the reference interval for TSH in Italy (ELAS TSH Italian Study)\" abstract Clerico 2018",
+   "\"TSH reference intervals in Italy: A two-site geoepidemiological study\" abstract",
+   "Rapporti ISTISAN 11/9 PROBE dose interna metalli popolazione italiana valori di riferimento sangue siero riassunto \"PROgramme for Biomonitoring\"",
+   "Rapporti ISTISAN 10/22 \"Biomonitoraggio della popolazione italiana per l'esposizione ai metalli: valori di riferimento 1990-2009\"",
+   "dati.gov.it OR zenodo dataset reference intervals laboratory tests Italy adults haematology biochemistry open data",
+   "\"Reference Values of Ceruloplasmin across the Adult Age Range in a Large Italian Healthy Population\" blood donors centre Rome Squitti"
+  ],
+  "remarks": "MAIN RESULT: no general national list of adult reference intervals was found: no ministry law or order giving values or making them mandatory, no common list from SIBioC or SIPMeL, no open data set and no national catalogue with values. dati.gov.it was not searched directly. The documents listed cover single tests or small groups of tests. QUOTATIONS TO CHECK: (a) PROBE: the PDF was downloaded but its text could not be read; the quotation is a fragment in English taken from a search summary, not a sentence checked in the Italian report. (b) TSH: the quotation comes from the abstract as shown in a search summary; the linked abstract page was opened but did not return this sentence in full. (c) Platelets: the page returned the sentence in two consecutive parts, joined here. (d) AST/ALT/GGT: the quotation is the first part of a longer sentence. (e) Troponin: the quotation is a table caption, not a full sentence. For the lymphocyte, TSH and AST/ALT/GGT studies only the abstract or record was seen, so it is not confirmed that the full tables are freely available. TROPONIN: this is guidance on one test (99th percentile), so 'recommended_list' is only the nearest kind. OPEN LEAD, NOT COUNTED: Lombardy is harmonising laboratory reports (DGR XII/1827 of 31 January 2024 and an implementing act, cited as DGR XII/2227 of 22 April 2024 but also as XII/2277 of 30 April 2024). A press article says it covers associated reference values, but a Humanitas laboratory page describes only units of measure, with intervals changed as a consequence. The act and its annex could not be read, so it is not known whether it contains common intervals. ALSO NOT COUNTED: complete blood count on Sysmex XN 9000 in 240 adults (reported as a single laboratory); TSH in Pordenone (TRIPP, one hospital laboratory); ESR at Arezzo Hospital (one hospital); ceruloplasmin in 1,706 Italian blood donors aged 18 to 65 (https://pubmed.ncbi.nlm.nih.gov/39239918/, number of centres not confirmed); a two-site TSH and free T4 study (https://www.researchgate.net/publication/348869029_TSH_reference_intervals_in_Italy_A_two-site_geoepidemiological_study, page blocked); Rapporti ISTISAN 10/22, metals reference values 1990-2009 (only the catalogue page was opened, origin of values unclear); the SIVR list of trace elements, largely in urine (the list itself could not be opened). FUTURE: NCT07433777, 'Reference Intervals With Indirect Methods in Italy' (sponsor Centro di Riferimento Oncologico, Aviano; 24 sites; routine data), has no results yet; they are expected in June 2028."
+ }
+}

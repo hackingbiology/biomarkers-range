@@ -708,5 +708,348 @@
   "pattern": "triazinom \\(TPTZ\\) ženski ≥20 g\\. (?P<low>\\d+) – (?P<high>\\d+)",
   "scale": 0,
   "note": null
+ },
+ {
+  "document": "cz-2026",
+  "measure": "rbc",
+  "sex": "female",
+  "age": "over 15",
+  "unit": "10^12/L",
+  "pattern": "\\(RBC\\) (?:12 )?10 ?/L (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "cz-2026",
+  "measure": "rbc",
+  "sex": "male",
+  "age": "over 15",
+  "unit": "10^12/L",
+  "pattern": "\\(RBC\\) (?:12 )?10 ?/L [\\d,]+ ?- ?[\\d,]+ (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "cz-2026",
+  "measure": "hemoglobin",
+  "sex": "female",
+  "age": "over 15",
+  "unit": "g/L",
+  "pattern": "\\(HGB\\) g/L (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "cz-2026",
+  "measure": "hemoglobin",
+  "sex": "male",
+  "age": "over 15",
+  "unit": "g/L",
+  "pattern": "\\(HGB\\) g/L [\\d,]+ ?- ?[\\d,]+ (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "cz-2026",
+  "measure": "hematocrit",
+  "sex": "female",
+  "age": "over 15",
+  "unit": "L/L",
+  "pattern": "\\(HCT\\) L/L (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "cz-2026",
+  "measure": "hematocrit",
+  "sex": "male",
+  "age": "over 15",
+  "unit": "L/L",
+  "pattern": "\\(HCT\\) L/L [\\d,]+ ?- ?[\\d,]+ (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "cz-2026",
+  "measure": "wbc",
+  "sex": "any",
+  "age": "over 15",
+  "unit": "10^9/L",
+  "pattern": "\\(WBC\\) 109/L (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "cz-2026",
+  "measure": "mcv",
+  "sex": "any",
+  "age": "over 15",
+  "unit": "fL",
+  "pattern": "\\(MCV\\) fL (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "cz-2026",
+  "measure": "platelets",
+  "sex": "any",
+  "age": "over 15",
+  "unit": "10^9/L",
+  "pattern": "\\(PLT\\) (?:9 )?10 ?/L (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "si-2016",
+  "measure": "hemoglobin",
+  "sex": "male",
+  "age": "adults",
+  "unit": "g/L",
+  "pattern": "Hb \\(g/L\\) ♂ (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "si-2016",
+  "measure": "hemoglobin",
+  "sex": "female",
+  "age": "adults",
+  "unit": "g/L",
+  "pattern": "Hb \\(g/L\\) ♂ [\\d,]+ ?- ?[\\d,]+ (?:\\d )?♀ (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "si-2016",
+  "measure": "hematocrit",
+  "sex": "male",
+  "age": "adults",
+  "unit": "L/L",
+  "pattern": "Hct \\(/\\) ♂ (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "si-2016",
+  "measure": "hematocrit",
+  "sex": "female",
+  "age": "adults",
+  "unit": "L/L",
+  "pattern": "Hct \\(/\\) ♂ [\\d,]+ ?- ?[\\d,]+ (?:\\d )?♀ (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "si-2016",
+  "measure": "rbc",
+  "sex": "male",
+  "age": "adults",
+  "unit": "10^12/L",
+  "pattern": "Eri \\(\\*10 /L\\) ♂ (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "si-2016",
+  "measure": "rbc",
+  "sex": "female",
+  "age": "adults",
+  "unit": "10^12/L",
+  "pattern": "Eri \\(\\*10 /L\\) ♂ [\\d,]+ ?- ?[\\d,]+ (?:\\d )?♀ (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "si-2016",
+  "measure": "mcv",
+  "sex": "any",
+  "age": "adults",
+  "unit": "fL",
+  "pattern": "MCV ?\\(fL\\) (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "si-2016",
+  "measure": "wbc",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "pattern": "Lkc \\(\\*109/L\\) (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "si-2016",
+  "measure": "neutrophils",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "pattern": "Nevtrofilci \\(\\*10 /L\\) (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "si-2016",
+  "measure": "lymphocytes",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "pattern": "Limfociti \\(\\*109/L\\) (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "si-2016",
+  "measure": "platelets",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "pattern": "Tr \\(\\*109/L\\) (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "pl-2024",
+  "measure": "wbc",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "image": {
+   "low": "4.0",
+   "high": "10.0"
+  },
+  "scale": 0,
+  "note": "read by an AI on the image of the table; g/dl and % turned into g/L and L/L"
+ },
+ {
+  "document": "pl-2024",
+  "measure": "neutrophils",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "image": {
+   "low": "1.9",
+   "high": "7.0"
+  },
+  "scale": 0,
+  "note": "read by an AI on the image of the table; g/dl and % turned into g/L and L/L"
+ },
+ {
+  "document": "pl-2024",
+  "measure": "lymphocytes",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "image": {
+   "low": "1.5",
+   "high": "4.5"
+  },
+  "scale": 0,
+  "note": "read by an AI on the image of the table; g/dl and % turned into g/L and L/L"
+ },
+ {
+  "document": "pl-2024",
+  "measure": "rbc",
+  "sex": "male",
+  "age": "adults",
+  "unit": "10^12/L",
+  "image": {
+   "low": "4.6",
+   "high": "6.5"
+  },
+  "scale": 0,
+  "note": "read by an AI on the image of the table; g/dl and % turned into g/L and L/L"
+ },
+ {
+  "document": "pl-2024",
+  "measure": "rbc",
+  "sex": "female",
+  "age": "adults",
+  "unit": "10^12/L",
+  "image": {
+   "low": "4.2",
+   "high": "5.5"
+  },
+  "scale": 0,
+  "note": "read by an AI on the image of the table; g/dl and % turned into g/L and L/L"
+ },
+ {
+  "document": "pl-2024",
+  "measure": "hemoglobin",
+  "sex": "male",
+  "age": "adults",
+  "unit": "g/L",
+  "image": {
+   "low": "135",
+   "high": "180"
+  },
+  "scale": 0,
+  "note": "read by an AI on the image of the table; g/dl and % turned into g/L and L/L"
+ },
+ {
+  "document": "pl-2024",
+  "measure": "hemoglobin",
+  "sex": "female",
+  "age": "adults",
+  "unit": "g/L",
+  "image": {
+   "low": "120",
+   "high": "160"
+  },
+  "scale": 0,
+  "note": "read by an AI on the image of the table; g/dl and % turned into g/L and L/L"
+ },
+ {
+  "document": "pl-2024",
+  "measure": "hematocrit",
+  "sex": "male",
+  "age": "adults",
+  "unit": "L/L",
+  "image": {
+   "low": "0.40",
+   "high": "0.52"
+  },
+  "scale": 0,
+  "note": "read by an AI on the image of the table; g/dl and % turned into g/L and L/L"
+ },
+ {
+  "document": "pl-2024",
+  "measure": "hematocrit",
+  "sex": "female",
+  "age": "adults",
+  "unit": "L/L",
+  "image": {
+   "low": "0.37",
+   "high": "0.47"
+  },
+  "scale": 0,
+  "note": "read by an AI on the image of the table; g/dl and % turned into g/L and L/L"
+ },
+ {
+  "document": "pl-2024",
+  "measure": "mcv",
+  "sex": "any",
+  "age": "adults",
+  "unit": "fL",
+  "image": {
+   "low": "80.0",
+   "high": "98.0"
+  },
+  "scale": 0,
+  "note": "read by an AI on the image of the table; g/dl and % turned into g/L and L/L"
+ },
+ {
+  "document": "pl-2024",
+  "measure": "platelets",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "image": {
+   "low": "150",
+   "high": "400"
+  },
+  "scale": 0,
+  "note": "read by an AI on the image of the table; g/dl and % turned into g/L and L/L"
  }
 ]

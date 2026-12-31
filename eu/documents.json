@@ -72,5 +72,41 @@
   "year": 2021,
   "level": "recommendation",
   "origin": "copied from the British handbook by Dacie and Lewis"
+ },
+ "cz-2026": {
+  "countries": [
+   "CZ"
+  ],
+  "title": "Reference limits of the blood count for adults, version 2, revision 3 (Czech Society of Haematology)",
+  "url": "https://labsekce.hematology.cz/wp-content/uploads/2026/09/Doporuceni_LS_CHS_CLS_JEP-Ref_meze_dospeli-KO_Diff_Ret_NRBC_v02_rev03_.pdf",
+  "format": "pdf",
+  "sha256": "b1422b7b10315f0dc751561db57c3b2231a7d196eb5b400bd7d66825159a2f25",
+  "year": 2026,
+  "level": "recommendation",
+  "origin": "agreed by the society; the outer limits that a laboratory should not exceed"
+ },
+ "si-2016": {
+  "countries": [
+   "SI"
+  ],
+  "title": "Proposed common reference values of the blood count for adults (SZKKLM)",
+  "url": "http://www.szkklm.si/assets/images/upload/ORV_odrasli_avtorji.pdf",
+  "format": "pdf",
+  "sha256": "40da5a251d3405b6b9278b0e41738bb81399cb2c603d0edcbc7dde69498380f9",
+  "year": 2016,
+  "level": "recommendation",
+  "origin": "British handbooks: Dacie and Lewis, and Bain"
+ },
+ "pl-2024": {
+  "countries": [
+   "PL"
+  ],
+  "title": "Guidelines on the blood count, table X (PTDL and College of Laboratory Medicine)",
+  "url": "https://diagnostykalaboratoryjna.eu/api/files/view/2641257",
+  "format": "png",
+  "sha256": "d69023d65235c8070ec0acb7729b84797fb1bbc0c6cc92fa4865dfd28318ec36",
+  "year": 2024,
+  "level": "recommendation",
+  "origin": "literature and first analyses of the working group, not measured on the Polish population"
  }
 }
