@@ -51,11 +51,13 @@ def draft() -> None:
 
 def match() -> None:
     path = ROOT / "knowledge/diseases.json"
-    data, limits = json.loads(path.read_text(encoding="utf-8")), {t["id"]: {r["id"]: r for r in t["rows"] if r["kind"] in ("decision_limit", "context_limit", "reference_interval")} for t in tests()}
+    data, limits = json.loads(path.read_text(encoding="utf-8")), {t["id"]: {r["id"]: r for r in t["rows"] if r["kind"] in ("decision_limit", "context_limit", "reference_interval") and (r.get("low") or r.get("high"))} for t in tests()}
     prompt = (ROOT / "method/direct/match.md").read_text(encoding="utf-8")
     for test in dict.fromkeys(r["test"] for r in data["rows"] if limits.get(SAME.get(r["test"], ""))):
         rows = limits[SAME[test]]
-        links = {f"{i}.{k}": b for i, r in enumerate(data["rows"]) if r["test"] == test for k, b in enumerate(r["bodies"]) if b["state"] != "confirmed"}
+        links = {f"{i}.{k}": b for i, r in enumerate(data["rows"]) if r["test"] == test for k, b in enumerate(r["bodies"]) if b["state"] == "draft"}
+        if not links:
+            continue
         asked = [{"link": n, "disease": data["rows"][int(n.split(".")[0])]["disease"], "body": b["name"], "region": b["region"]} for n, b in links.items()]
         given = [{k: r.get(k) for k in ("id", "said_by", "document", "for_whom", "step", "low", "high", "unit", "quote")} for r in rows.values()]
         run = subprocess.run(["claude", "-p", "--model", "claude-opus-5-6", "--effort", "low", "--output-format", "json", "--tools", ""], input=f"{prompt}\n\nTest: {test}\nLinks: {json.dumps(asked, ensure_ascii=False)}\nRows: {json.dumps(given, ensure_ascii=False)}",

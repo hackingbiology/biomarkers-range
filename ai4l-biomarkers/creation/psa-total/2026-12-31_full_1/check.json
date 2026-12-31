@@ -1,0 +1,889 @@
+{
+ "rows": [
+  {
+   "id": "oest-40",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "oest-50",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "oest-60",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "oest-70",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "yuan-30",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "yuan-40",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "yuan-50",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "yuan-60",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "yuan-70",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "tsai-40",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "tsai-50",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "tsai-60",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "tsai-70",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "tsai-20",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "tsai-30",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "tsai-80",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "miao-60",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "women-max",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "morgan-40",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "morgan-50",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "morgan-60",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "morgan-70",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "eau-3",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E1",
+   "cited_in_text": true
+  },
+  {
+   "id": "eau-3-10",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E1",
+   "cited_in_text": true
+  },
+  {
+   "id": "eau-40y",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "eau-60y",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "acs-3",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "acs-65",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "aua-4",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "aua-3",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "aua-1-3",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "aua-40s",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "aua-50s",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "aua-60s",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "aua-70s",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "nccn-1-3",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "nccn-4-10",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "nccn-75",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "nci-4",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "nice-40",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "nice-50",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "nice-60",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "nice-70",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "de-low",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "de-mid",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "de-3",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "cn-4",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "cn-4-10",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "cn-10",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "cn-1",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "endo-4",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "endo-3",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "trans-1",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "eau-highrisk",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "eau-persist",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "eau-04",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "phoenix-2",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "eau-rt",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "mahal-low",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "vickers-1",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "bjerner-05",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "thompson-05",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "lef-1",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W5",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "faloon-1",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W4",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "healthrx",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W5",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-5ari",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W5",
+   "E": "E1",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-finasteride",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-testosterone",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-statin",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-statin-5y",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-thiazide",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-nsaid",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-metformin",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-biotin",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-sawpalmetto",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-benign",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-uti",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-variation",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-calibration",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-ejaculation",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-cycling",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-exercise-nci",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-obesity",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-altitude",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-pregnancy",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-ancestry",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "black-us-40",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "black-us-50",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "black-us-60",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "black-us-70",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-black-mean",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-white-mean",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "eau-100",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "eau-crpc",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-retention",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-hypogonadism",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-cycling-review",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E4",
+   "cited_in_text": true
+  }
+ ],
+ "numbers_in_text_without_a_row": [],
+ "citations_without_a_row": [],
+ "layout": [],
+ "summary": {
+  "rows": 97,
+  "proved_by_program": 97,
+  "quotation_not_found": 0,
+  "document_not_reachable": 0,
+  "number_not_in_quotation": 0,
+  "fields_wrong": 0,
+  "words": 1599
+ }
+}

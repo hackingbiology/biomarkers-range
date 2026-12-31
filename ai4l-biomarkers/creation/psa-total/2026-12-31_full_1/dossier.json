@@ -1,0 +1,363 @@
+{
+ "note": "Leads only. Open every source again.",
+ "checked_before": [
+  {
+   "kind": "reference_interval",
+   "sex": "male",
+   "age_from": 40,
+   "age_to": 49,
+   "high": "2.5",
+   "unit": "ng/mL",
+   "said_by": "Oesterling et al. 1993, JAMA: age-specific reference ranges for serum PSA (Olmsted County, 95th percentile)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7688054/",
+   "quote": "40 to 49 years is 0.0 to 2.5 ng/mL"
+  },
+  {
+   "kind": "reference_interval",
+   "sex": "male",
+   "age_from": 50,
+   "age_to": 59,
+   "high": "3.5",
+   "unit": "ng/mL",
+   "said_by": "Oesterling et al. 1993, JAMA: age-specific reference ranges for serum PSA (Olmsted County, 95th percentile)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7688054/",
+   "quote": "50 to 59 years, 0.0 to 3.5 ng/mL"
+  },
+  {
+   "kind": "reference_interval",
+   "sex": "male",
+   "age_from": 60,
+   "age_to": 69,
+   "high": "4.5",
+   "unit": "ng/mL",
+   "said_by": "Oesterling et al. 1993, JAMA: age-specific reference ranges for serum PSA (Olmsted County, 95th percentile)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7688054/",
+   "quote": "60 to 69 years, 0.0 to 4.5 ng/mL"
+  },
+  {
+   "kind": "reference_interval",
+   "sex": "male",
+   "age_from": 70,
+   "age_to": 79,
+   "high": "6.5",
+   "unit": "ng/mL",
+   "said_by": "Oesterling et al. 1993, JAMA: age-specific reference ranges for serum PSA (Olmsted County, 95th percentile)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7688054/",
+   "quote": "70 to 79 years, 0.0 to 6.5 ng/mL"
+  }
+ ],
+ "steps_read": [],
+ "diseases_and_bodies_from_memory": [
+  {
+   "test": "PSA",
+   "disease": "Prostatic Neoplasms",
+   "mesh_code": "D011471",
+   "role": [
+    "risk",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "European Association of Urology",
+     "short": "EAU",
+     "region": "europe",
+     "document": "EAU-EANM-ESTRO-ESUR-ISUP-SIOG Guidelines on Prostate Cancer",
+     "year": 2024,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Urological Association / Society of Urologic Oncology",
+     "short": "AUA/SUO",
+     "region": "us",
+     "document": "Early Detection of Prostate Cancer: guideline",
+     "year": 2023,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Comprehensive Cancer Network",
+     "short": "NCCN",
+     "region": "us",
+     "document": "Clinical Practice Guidelines in Oncology: Prostate Cancer Early Detection",
+     "year": 2024,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Society of Clinical Oncology",
+     "short": "CSCO",
+     "region": "china",
+     "document": "Guidelines for prostate cancer",
+     "year": 2023,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "NG12 Suspected cancer: recognition and referral",
+     "year": 2015,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Deutsche Gesellschaft für Urologie (German Guideline Program in Oncology)",
+     "short": "DGU",
+     "region": "DE",
+     "document": "S3-Leitlinie Prostatakarzinom",
+     "year": 2021,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world"
+   ]
+  }
+ ],
+ "steps_from_memory": [
+  {
+   "test": "PSA",
+   "has_mild_form": false,
+   "steps": [
+    {
+     "name": "Elevated PSA",
+     "kind": "high normal or low normal",
+     "body": "AUA/SUO",
+     "year": 2023,
+     "meaning": "risk of the disease",
+     "sure": "probable"
+    }
+   ],
+   "debate": "No recognised mild form and no agreed ladder. The 'grey zone' is common in the literature but is not a formal disease stage. PSA shows a probability of prostate cancer; biopsy makes the diagnosis. NICE uses age-specific referral lines, while other bodies use a single line or risk calculators. After diagnosis, PSA helps form risk groups (for example NCCN and EAU), together with tumour grade and stage."
+  }
+ ],
+ "persons_from_memory": [],
+ "specific_questions": [],
+ "compounds_in_evipedia": [
+  {
+   "compound": "butea_superba_testosterone",
+   "value": "Threshold: above 4 ng/mL warrants urological evaluation before testosterone therapy (Endocrine Society guideline)",
+   "why": "Safety check: androgen exposure and the prostate",
+   "context": "Threshold from [Bhasin 2018](https://pubmed.ncbi.nlm.nih.gov/29562364/); Endocrine Society members earn revenue from treating hypogonadism; applied by analogy"
+  },
+  {
+   "compound": "dang_shen",
+   "value": "At or below 4.0 ng/mL (screening cutoff, NCI); track change from the individual's own baseline",
+   "why": "Safety check: androgen receptor concern",
+   "context": "Cutoff from the [NCI PSA fact sheet](https://www.cancer.gov/types/prostate/psa-fact-sheet) (NCI, the National Cancer Institute), which notes age-adjusted cutoffs and no single normal threshold; same laboratory each time; avoid ejaculation and cycling for 48 ho"
+  },
+  {
+   "compound": "dhea",
+   "value": "Below 4.0 ng/mL (biopsy-referral cutoff, National Cancer Institute)",
+   "why": "Safety check; a rise prompts evaluation and stopping",
+   "context": "Cutoff and age-related variation ([National Cancer Institute PSA fact sheet](https://www.cancer.gov/types/prostate/psa-fact-sheet)); ejaculation and vigorous cycling in the 2 days before testing can raise PSA temporarily"
+  },
+  {
+   "compound": "dutasteride_hair",
+   "value": "0–4.0 ng/mL (standard reference range); on dutasteride, double the measured value is compared",
+   "why": "Safety check: a rise can signal prostate cancer",
+   "context": "New baseline at least 3 months after starting; any confirmed rise from the lowest on-treatment value is evaluated ([Avodart label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=960797b3-09b1-4d6a-8ece-8b5d918e93e4)); no fasting needed; ejaculation w"
+  },
+  {
+   "compound": "enclomiphene_testosterone",
+   "value": "No established target; track change from own baseline",
+   "why": "Safety check; prompts urologic review",
+   "context": "Endocrine Society flags a rise above 1.4 ng/mL within 12 months on testosterone therapy ([Bhasin 2018](https://pubmed.ncbi.nlm.nih.gov/29562364/); its members bill for hormone care whichever agent is used)"
+  },
+  {
+   "compound": "finasteride",
+   "value": "0–4.0 ng/mL (standard reference range); on finasteride, track change from the lowest on-treatment value",
+   "why": "Safety check: a confirmed rise prompts evaluation",
+   "context": "Falls about 50% on 5 mg ([Proscar label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6f988153-fc74-4ca4-b29a-111f750c4a4b)); test before starting and at 6 months; ejaculation within 48 hours before testing can raise PSA"
+  },
+  {
+   "compound": "finasteride_hair",
+   "value": "≤2.0 ng/mL under 40, ≤2.5 ng/mL at 40–49, ≤3.5 ng/mL at 50–59 (standard reference range)",
+   "why": "Safety check: drug masks prostate cancer",
+   "context": "Range from [Mayo Clinic Laboratories PSA test](https://www.mayocliniclabs.com/test-catalog/overview/9284); on finasteride, track the lowest on-treatment value and evaluate any confirmed rise ([Propecia label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?"
+  },
+  {
+   "compound": "lycopene",
+   "value": "4 ng/mL, the common cutoff for further testing (Cochrane review)",
+   "why": "Marker expected to change; lycopene may lower it in men with high baseline values",
+   "context": "Cutoff described in the Cochrane review ([Ilic 2011](https://pubmed.ncbi.nlm.nih.gov/22071840/)); no ejaculation or cycling for 48 hours before; free PSA as a paired test if borderline"
+  },
+  {
+   "compound": "male_hrt",
+   "value": "Urological evaluation above 4 ng/mL, or above 3 ng/mL in higher-risk men (Endocrine Society cutoff)",
+   "why": "Safety check; testosterone raises PSA",
+   "context": "Cutoff from [Bhasin 2018](https://pubmed.ncbi.nlm.nih.gov/29562364/) (Endocrine Society, whose members treat hypogonadism). PSA is not tested soon after a urinary infection or urinary procedure ([MedlinePlus PSA page](https://medlineplus.gov/ency/article/00334"
+  },
+  {
+   "compound": "nanoknife_prostate",
+   "value": "Below 4.0 ng/mL (standard reference range)",
+   "why": "Expected to change: falls after ablation; a rise prompts imaging",
+   "context": "No validated failure cutoff exists after focal therapy; trend tracked against the man's own post-treatment nadir; median nadir at 3.5 months ([George 2026](https://pubmed.ncbi.nlm.nih.gov/40685282/)); no fasting needed"
+  },
+  {
+   "compound": "oxandrolone_muscle",
+   "value": "No established target; track change from own baseline",
+   "why": "Safety check: label prostate warning ([Oxandrin label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f622616e-4c11-4149-bf00-5ea5ce97800b))",
+   "context": "No specific normal level exists ([MedlinePlus PSA test](https://medlineplus.gov/lab-tests/prostate-specific-antigen-psa-test/)); ejaculation or cycling in the prior 48 hours can raise PSA"
+  },
+  {
+   "compound": "phellodendron_amurense",
+   "value": "0–4.0 ng/mL (standard reference range)",
+   "why": "Expected to change",
+   "context": "Track change from own baseline; declines were uncontrolled ([Swanson 2015](https://pubmed.ncbi.nlm.nih.gov/25205619/)); no ejaculation or cycling in the 48 hours before testing"
+  },
+  {
+   "compound": "pygeum",
+   "value": "Screening cutoff: 4.0 µg/L or higher prompts further evaluation (Catalona 1991)",
+   "why": "Safety check: a raised value calls for cancer work-up before or during use",
+   "context": "Cutoff from screening study ([Catalona 1991](https://pubmed.ncbi.nlm.nih.gov/1707140/)); avoid testing within 48 hours of ejaculation or vigorous cycling"
+  },
+  {
+   "compound": "sarcosine",
+   "value": "Below 4.0 ng/mL (standard reference range)",
+   "why": "Safety check: laboratory data link sarcosine to prostate cancer invasion",
+   "context": "Rationale from laboratory invasion data ([Sreekumar 2009](https://pubmed.ncbi.nlm.nih.gov/19212411/)); draw before any prostate examination; no ejaculation or cycling for 48 hours beforehand; age-specific ranges exist"
+  },
+  {
+   "compound": "saw_palmetto",
+   "value": "0–4.0 ng/mL (standard reference range)",
+   "why": "Safety check: rise changes use",
+   "context": "PSA (prostate-specific antigen); saw palmetto does not lower it, so a rise stays interpretable and warrants evaluation ([Andriole 2013](https://pubmed.ncbi.nlm.nih.gov/23253958/)); lab and age-specific ranges vary; ejaculation or cycling in the 48 hours before"
+  },
+  {
+   "compound": "sermorelin",
+   "value": "No established target; track change from the individual's own baseline",
+   "why": "Safety check; persistent rise stops use",
+   "context": "Concern based on IGF-1 and prostate cancer ([Watts 2023](https://pubmed.ncbi.nlm.nih.gov/35726641/)). The common 4.0 ng/mL value is a screening cutoff, not a reference range. Ejaculation or cycling within 48 hours before testing can raise PSA."
+  },
+  {
+   "compound": "stinging_nettle",
+   "value": "No established target; track change from own baseline",
+   "why": "Safety check: a rise prompts cancer evaluation before attributing symptoms to enlargement",
+   "context": "PSA (prostate-specific antigen); avoid ejaculation and cycling 48 hours before; unchanged with nettle in one trial ([Safarinejad 2005](https://pubmed.ncbi.nlm.nih.gov/16635963/))"
+  },
+  {
+   "compound": "tadalafil",
+   "value": "About 0–4 ng/mL (standard reference range)",
+   "why": "Safety check: excludes prostate cancer before treating urinary symptoms",
+   "context": "Label advises considering other urological conditions before BPH treatment ([FDA label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bcd8f8ab-81a2-4891-83db-24a0b0e25895)); ejaculation or cycling within 48 hours before testing can raise PSA"
+  },
+  {
+   "compound": "tocopherols",
+   "value": "≤4.0 ng/mL (standard reference range)",
+   "why": "Safety check; a sustained rise stops use",
+   "context": "Prostate-specific antigen; track change from own baseline; SELECT enrolled men at 4.0 ng/mL or below ([Klein 2011](https://pubmed.ncbi.nlm.nih.gov/21990298/)); ejaculation or cycling within 48 hours can raise PSA"
+  },
+  {
+   "compound": "topical_dutasteride_hair",
+   "value": "<4.0 ng/mL (standard reference range); on treatment, track change from the lowest on-treatment value",
+   "why": "Safety check: confirmed rise warrants evaluation",
+   "context": "Oral dutasteride lowers PSA about 50% within 3–6 months, and the label calls for a new baseline at least 3 months after starting ([Avodart label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=960797b3-09b1-4d6a-8ece-8b5d918e93e4)); ejaculation or cy"
+  },
+  {
+   "compound": "bpc_157",
+   "value": "No established functional target; track change from own baseline",
+   "why": "Screens for hidden prostate cancer",
+   "context": "Prostate-specific antigen; conventional age-based cutoffs about 2.5–6.5 ng/mL; a rise >0.75 ng/mL per year prompts evaluation; avoid ejaculation and cycling for 48 hours before"
+  },
+  {
+   "compound": "cjc_1295",
+   "value": "Below 4.0 ng/mL (standard reference range)",
+   "why": "Safety check",
+   "context": "Rise from own baseline is tracked; ejaculation and cycling in the 48 hours before testing can raise PSA"
+  },
+  {
+   "compound": "epitalon",
+   "value": "Below 1.0 ng/mL under age 60; stable over time",
+   "why": "Prostate cancer screening",
+   "context": "Conventional age-based cut-offs 2.5–4.0 ng/mL. Ejaculation or cycling within 48 hours can raise values"
+  },
+  {
+   "compound": "ipamorelin",
+   "value": "Age-specific laboratory range (standard reference range)",
+   "why": "Safety check: a rise stops use pending evaluation",
+   "context": "Prostate-specific antigen; avoid ejaculation and cycling for 48 hours before testing"
+  },
+  {
+   "compound": "kisspeptin_10",
+   "value": "No established target; track change from the individual's own baseline",
+   "why": "Safety check on the prostate during any androgen rise; a rising trend stops use pending assessment",
+   "context": "Raised for 48 hours after ejaculation or cycling. Every 6 months"
+  },
+  {
+   "compound": "modified_citrus_pectin_cancer",
+   "value": "0–4.0 ng/mL (standard reference range)",
+   "why": "Marker expected to change; tracks disease activity",
+   "context": "After prostatectomy or radiation, values are read against the post-treatment low point; same laboratory each time; no ejaculation or cycling 48 hours before testing"
+  },
+  {
+   "compound": "peg_mgf",
+   "value": "No established target; track change from the individual's own baseline",
+   "why": "Safety check: tracks the prostate tissue in which the Ec peptide is linked to tumour stage ([Armakolas 2015](https://pubmed.ncbi.nlm.nih.gov/25569803/)); a rise stops use pending urological review",
+   "context": "Screening cutoffs are not a functional target, so track change from the individual's own baseline; avoid testing within 48 hours of cycling, ejaculation or prostate examination"
+  },
+  {
+   "compound": "prostamax",
+   "value": "<2.5 ng/mL (age 40–59); stable year to year",
+   "why": "Cancer and enlargement screen",
+   "context": "Conventional cutoff <4.0 ng/mL; avoid ejaculation and cycling for 48 hours before the draw; halved by finasteride or dutasteride"
+  },
+  {
+   "compound": "pumpkin_seed_extract",
+   "value": "0–4.0 ng/mL (standard reference range)",
+   "why": "Safety check: exclude cancer before attributing symptoms",
+   "context": "No fasting needed; ejaculation and cycling in the preceding 48 hours can raise values; usually paired with medical examination"
+  },
+  {
+   "compound": "shilajit",
+   "value": "Below 2.5 ng/mL, stable year to year",
+   "why": "Guards the deliberate androgen rise",
+   "context": "Conventional labs flag only above 4.0 ng/mL. Cycling, ejaculation and prostate examination within 48 hours beforehand raise the value. Trend matters more than any single value"
+  },
+  {
+   "compound": "sulforaphane",
+   "value": "No established target; track the individual's PSA slope and doubling time",
+   "why": "Expected to change: rise may slow",
+   "context": "Same laboratory each time; avoid ejaculation and cycling 48 hours before the draw"
+  },
+  {
+   "compound": "testagen",
+   "value": "Below 1.0 ng/mL, stable over time",
+   "why": "Prostate safety",
+   "context": "Conventional cutoff 4.0 ng/mL; avoid ejaculation and cycling for 48 hours before testing"
+  },
+  {
+   "compound": "tongkat_ali_testosterone",
+   "value": "Below 1.0 ng/mL under 50; below 2.0 ng/mL from 50",
+   "why": "Baseline before any androgen-raising intervention in men from age 40",
+   "context": "Prostate-specific antigen (PSA) is a protein made by the prostate whose level rises with prostate growth, inflammation or cancer. Ejaculation and cycling in the 48 hours before testing raise the value"
+  },
+  {
+   "compound": "tribulus_terrestris",
+   "value": "0–4.0 ng/mL (standard reference range)",
+   "why": "Safety check: rose in one trial ([GamalEl Din 2019](https://pubmed.ncbi.nlm.nih.gov/30253697/)); a rise changes screening interpretation",
+   "context": "Ejaculation or cycling in the prior 48 hours can raise PSA"
+  },
+  {
+   "compound": "vardenafil",
+   "value": "No established functional target; track change from own baseline",
+   "why": "Excludes prostate cancer before attributing symptoms to enlargement",
+   "context": "PSA = prostate-specific antigen; conventional age-based cut-offs about 2.5–4.0 ng/mL; avoid ejaculation 48 hours before testing"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+[
+ {"id": "missing: Bidlingmaier 2022", "kept_because": "Added as eff-us-europe, but with the figures of the abstract, not the 15% to 20% of the audit: upper limits in the United States are higher by 20.3% in adult men and 13.8% in adult women (https://pubmed.ncbi.nlm.nih.gov/35673402/). It fits the French and Labcorp ranges for men, not those for women, and the text says so."},
+ {"id": "missing: Cao 2022", "kept_because": "Not made a row: the abstract prints no limits and no full text was found (https://pubmed.ncbi.nlm.nih.gov/35430364/). It is named in not_found."},
+ {"id": "7.4", "kept_because": "The row opt-longo stays. No transcript with his own words was found; the only text is the show notes (https://theproof.com/the-peptides-quietly-accelerating-aging-dr-valter-longo/). The text and the row now say this, which is the second solution the audit allows."},
+ {"id": "2.1", "kept_because": "Partly open: the exact words of the first PubMed searches for children's guidelines were not kept in the files and were not invented. The searches made for this correction are listed in rows.json, and not_found says so."},
+ {"id": "check.json: 'is not a number' (acro-it-goal, acro-world-mild, acro-world-cabergoline, ghd-adult-aace, ghd-adult-yuen, pigfd-us, opt-attia)", "kept_because": "BR.md asks for low and high as text, as in the source. The audit opened all seven rows and passed 3.3 and 3.4. The new row ghd-child-nl holds 'zero to -2' for the same reason (https://pmc.ncbi.nlm.nih.gov/articles/PMC7291410/)."}
+]

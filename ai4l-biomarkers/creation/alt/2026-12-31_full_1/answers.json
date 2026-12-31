@@ -1,0 +1,4 @@
+[
+{"id": "3.3", "kept_because": "The three quotations are in the PDF, word for word. Its pages were read as images, because text extraction fails. bsg-350: page 2, Recommendation 9. bsg-referral: page 2, Recommendation 20, repeated on page 16. bsg-mild: page 16, section 'Mild asymptomatic liver blood test abnormalities, negative aetiology screen and low-risk fibrosis assessment'. Source: https://www.bsg.org.uk/BSG/media/BSG-Media/PDFs/gutjnl-2026-339875.pdf"},
+{"id": "missing: healthy older people in northeast China", "kept_because": "No row was added. The full text (https://pubmed.ncbi.nlm.nih.gov/35799982/) gives the ALT ranges only in Figure 4 and a supplemental table, which were not read, so no number could be proved. It is named in not_found. The gap for older people is filled by the Shuyang study (rows old-m and old-f)."}
+]

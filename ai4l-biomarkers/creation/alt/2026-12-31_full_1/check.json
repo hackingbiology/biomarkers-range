@@ -1,0 +1,882 @@
+{
+ "rows": [
+  {
+   "id": "ifcc-m",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "ifcc-f",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "prati-m",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "prati-f",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "valenti-m",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "valenti-f",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "han-m",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "han-f",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "donor-m",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "donor-f",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "old-m",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "old-f",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "safety-m",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "safety-f",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "cn-child-0",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "cn-child-1",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "cn-child-2",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "cn-child-13-m",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "cn-child-13-f",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "cn-child-0-b6",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "cn-child-1-b6",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "cn-child-2-b6",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "cn-child-13-m-b6",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "cn-child-13-f-b6",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "cn-std-m",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "cn-std-f",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "cn-std-m-b6",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "cn-std-f-b6",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "medlineplus",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "nhanes-m",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W5",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "nhanes-f",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W5",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "acg-m",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "acg-f",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "easl-masld-m",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "easl-masld-f",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "aasld-nafld-m",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "aasld-nafld-f",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "who-hbv-m",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "who-hbv-f",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "nice-hbv-m",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "nice-hbv-f",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "easl-hbv",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "aasld-hbv-m",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "aasld-hbv-f",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "aasld-hbv-treat",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "kasl-hbv-m",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "kasl-hbv-f",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "aasld-dili",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "cn-dili",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "cn-dili-bili",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "hys-law",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "ici-1",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "ici-2",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "ici-3",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "critical-cn",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W5",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "bsg-350",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "no",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "bsg-referral",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "no",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "bsg-mild",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "no",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "aih-mild",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "aih-overlap-bsg",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "aih-overlap-kasl",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "massive",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W4",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "massive-table",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W4",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "moderate-burra",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W4",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "mild-burra",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W4",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "borderline-acg",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "no",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "mild-acg",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "no",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "moderate-acg",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "severe-acg",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "massive-acg",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "no",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "visaria-m",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "visaria-f",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "means-rupa",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W4",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "means-levels",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W4",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "lustig",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W4",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "lustig-aa",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W4",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "attia",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W4",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "low-alt-us",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "low-alt-meta",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "lab-spread-m",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "lab-spread-f",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "b6-assay",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "liver-disease",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "weight",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W5",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "muscle",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W5",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "age",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "exercise",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "paracetamol",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "green-tea",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "hormones",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "pregnancy",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "pregnancy-who",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "dialysis",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "macro-alt",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "hemolysis",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W5",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "ancestry-gene",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  }
+ ],
+ "numbers_in_text_without_a_row": [],
+ "citations_without_a_row": [],
+ "layout": [
+  "line 54: no empty line before a table or a title"
+ ],
+ "summary": {
+  "rows": 96,
+  "proved_by_program": 90,
+  "quotation_not_found": 6,
+  "document_not_reachable": 0,
+  "number_not_in_quotation": 0,
+  "fields_wrong": 0,
+  "words": 1543
+ }
+}

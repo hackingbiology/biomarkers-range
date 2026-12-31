@@ -1,0 +1,145 @@
+{
+ "test": "alt",
+ "way": "full",
+ "day": "2026-12-31",
+ "model": "claude-opus-5-6",
+ "effort": "low",
+ "version": "0.3.0",
+ "prompt_sha256": "50f0d77ae3f763e358cee556b6664f8a1e858d523b5b74274a596b6e10dcb31d",
+ "agents_sha256": {
+  "creator": "2e5ac72a37a935d47c32665f94e11d1705ecfa00205681909fdf70339e581b03",
+  "auditor": "dcf545f422a7b006b95c7fc25dc2ce54b30f15ba91470d9b56d5eb0a770be948",
+  "fixer": "f6b26ad208e61d29a18c1cc5b5f4d8e14334353c5e94a2168abee63538b45980"
+ },
+ "read_by_a_person": false,
+ "steps": [
+  {
+   "role": "creator",
+   "turns": 207,
+   "usd": 2.82,
+   "minutes": 9.9,
+   "said": " not an optimal value, because the paper uses its cut-offs to pick out fatty liver. The Lustig and Means book figures were not confirmed in the books. These are listed in `not_found`.\n\nCREATED 61 rows"
+  },
+  {
+   "role": "auditor",
+   "turns": 84,
+   "usd": 1.46,
+   "minutes": 3.5,
+   "said": "ct, so its ALT limits still need to be looked up.\n- **Chinese standard:** its second set of ranges, listed under `missing`, comes from a secondary page, not from the standard itself.\n\nAUDITED 12 fails"
+  },
+  {
+   "role": "fixer",
+   "turns": 98,
+   "usd": 1.44,
+   "minutes": 4.9,
+   "said": "e read through a laboratory website, not the standard itself, and the row says so.\n- **Attia's link to Lustig:** it rests on a pointer in his show notes. I did not read the episode it names.\n\nFIXED 22"
+  },
+  {
+   "role": "auditor",
+   "turns": 92,
+   "usd": 1.43,
+   "minutes": 3.5,
+   "said": " disagreement. The hepatitis B pairs are not named with their values.\n\nI also listed two rows with a wrong region field (`valenti-m`, `valenti-f`) and seven missing values or sources.\n\nAUDITED 5 fails"
+  },
+  {
+   "role": "fixer",
+   "turns": 79,
+   "usd": 1.13,
+   "minutes": 4.4,
+   "said": "FIXED 12"
+  },
+  {
+   "role": "auditor",
+   "turns": 95,
+   "usd": 1.56,
+   "minutes": 4.0,
+   "said": " conditions, each with an address.\n\nThe web fetches saved copies of those PDFs outside the review folder. I did not open them, because my instructions allow only the four named files.\n\nAUDITED 7 fails"
+  }
+ ],
+ "rounds": [
+  {
+   "round": 1,
+   "check": {
+    "rows": 61,
+    "proved_by_program": 61,
+    "quotation_not_found": 0,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 0,
+    "fields_wrong": 0,
+    "words": 1576
+   },
+   "pass": 45,
+   "na": 0,
+   "fail": [
+    "2.4",
+    "2.5",
+    "3.10",
+    "4.4",
+    "5.1",
+    "5.2",
+    "5.3",
+    "6.1",
+    "8.1",
+    "8.3",
+    "9.1",
+    "9.3"
+   ],
+   "left_out": [],
+   "false_rows": 4,
+   "missing": 6
+  },
+  {
+   "round": 2,
+   "check": {
+    "rows": 74,
+    "proved_by_program": 71,
+    "quotation_not_found": 3,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 0,
+    "fields_wrong": 0,
+    "words": 1538
+   },
+   "pass": 52,
+   "na": 0,
+   "fail": [
+    "3.3",
+    "4.4",
+    "6.1",
+    "7.4",
+    "9.1"
+   ],
+   "left_out": [],
+   "false_rows": 2,
+   "missing": 7
+  },
+  {
+   "round": 3,
+   "check": {
+    "rows": 96,
+    "proved_by_program": 90,
+    "quotation_not_found": 6,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 0,
+    "fields_wrong": 0,
+    "words": 1543
+   },
+   "pass": 50,
+   "na": 0,
+   "fail": [
+    "3.3",
+    "3.9",
+    "4.2",
+    "5.3",
+    "9.1",
+    "10.2",
+    "10.3"
+   ],
+   "left_out": [],
+   "false_rows": 0,
+   "missing": 5
+  }
+ ],
+ "usd": 9.84,
+ "best_round": 3,
+ "passed": false
+}

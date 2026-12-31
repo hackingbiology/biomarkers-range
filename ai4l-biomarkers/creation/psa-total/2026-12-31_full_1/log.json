@@ -1,0 +1,146 @@
+{
+ "test": "psa-total",
+ "way": "full",
+ "day": "2026-12-31",
+ "model": "claude-opus-5-6",
+ "effort": "low",
+ "version": "0.3.0",
+ "prompt_sha256": "50f0d77ae3f763e358cee556b6664f8a1e858d523b5b74274a596b6e10dcb31d",
+ "agents_sha256": {
+  "creator": "2e5ac72a37a935d47c32665f94e11d1705ecfa00205681909fdf70339e581b03",
+  "auditor": "dcf545f422a7b006b95c7fc25dc2ce54b30f15ba91470d9b56d5eb0a770be948",
+  "fixer": "f6b26ad208e61d29a18c1cc5b5f4d8e14334353c5e94a2168abee63538b45980"
+ },
+ "read_by_a_person": false,
+ "steps": [
+  {
+   "role": "creator",
+   "turns": 145,
+   "usd": 2.43,
+   "minutes": 8.3,
+   "said": " value.\n- Only one named person gave a number, William Faloon, and his is a warning line rather than an optimal value.\n- Four dossier leads did not hold and are listed in `not_found`.\n\nCREATED 70 rows"
+  },
+  {
+   "role": "auditor",
+   "turns": 73,
+   "usd": 1.22,
+   "minutes": 2.9,
+   "said": "treatment chapter behind `eau-persist`, `eau-04` and `eau-rt`. Those three rows rest on `check.json`.\n- **Failed items:** 3.6, 3.10, 4.4, 6.1, 7.4, 8.2, 8.3, 9.1, 9.3, 10.2 and 10.8.\n\nAUDITED 11 fails"
+  },
+  {
+   "role": "fixer",
+   "turns": 69,
+   "usd": 1.04,
+   "minutes": 3.8,
+   "said": "udit point to be wrong.\n- **Removed rows:** none.\n- **Evidence library:** two of my lookups used wrong article IDs, so two unrelated records were stored there. Neither is used in the review.\n\nFIXED 13"
+  },
+  {
+   "role": "auditor",
+   "turns": 75,
+   "usd": 1.59,
+   "minutes": 3.1,
+   "said": "ntly show a rise.\n\nI could not open the 2026 NCCN article on early detection that the American Cancer Society guideline cites. It is listed under `missing`, with its values unchecked.\n\nAUDITED 7 fails"
+  },
+  {
+   "role": "fixer",
+   "turns": 65,
+   "usd": 1.21,
+   "minutes": 4.0,
+   "said": "row.\n\n**Not checked:** I had no word counter or checking program here. I estimate the text at just under the 1,600-word limit, so run the program again to confirm the length and the new rows.\n\nFIXED 9"
+  },
+  {
+   "role": "auditor",
+   "turns": 86,
+   "usd": 1.76,
+   "minutes": 3.4,
+   "said": "lled \"not given\", but the cited source gives −13% to +2.3%. |\n| 9.1 | Germany's 1.5 ng/mL start and five-year interval are not set against the two US bodies, which start at 1 ng/mL. |\n\nAUDITED 7 fails"
+  }
+ ],
+ "rounds": [
+  {
+   "round": 1,
+   "check": {
+    "rows": 70,
+    "proved_by_program": 69,
+    "quotation_not_found": 0,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 0,
+    "fields_wrong": 1,
+    "words": 1705
+   },
+   "pass": 46,
+   "na": 0,
+   "fail": [
+    "3.6",
+    "3.10",
+    "4.4",
+    "6.1",
+    "7.4",
+    "8.2",
+    "8.3",
+    "9.1",
+    "9.3",
+    "10.2",
+    "10.8"
+   ],
+   "left_out": [],
+   "false_rows": 5,
+   "missing": 6
+  },
+  {
+   "round": 2,
+   "check": {
+    "rows": 86,
+    "proved_by_program": 86,
+    "quotation_not_found": 0,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 0,
+    "fields_wrong": 0,
+    "words": 1554
+   },
+   "pass": 50,
+   "na": 0,
+   "fail": [
+    "2.1",
+    "4.2",
+    "4.4",
+    "5.1",
+    "8.1",
+    "9.1",
+    "9.3"
+   ],
+   "left_out": [],
+   "false_rows": 0,
+   "missing": 6
+  },
+  {
+   "round": 3,
+   "check": {
+    "rows": 97,
+    "proved_by_program": 97,
+    "quotation_not_found": 0,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 0,
+    "fields_wrong": 0,
+    "words": 1599
+   },
+   "pass": 50,
+   "na": 0,
+   "fail": [
+    "3.10",
+    "5.1",
+    "5.3",
+    "6.3",
+    "8.1",
+    "8.3",
+    "9.1"
+   ],
+   "left_out": [],
+   "false_rows": 0,
+   "missing": 5
+  }
+ ],
+ "usd": 9.25,
+ "best_round": 3,
+ "passed": false
+}

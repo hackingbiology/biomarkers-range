@@ -1,0 +1,641 @@
+{
+ "note": "Leads only. Open every source again.",
+ "checked_before": [
+  {
+   "kind": "optimal",
+   "sex": "male",
+   "high": "30",
+   "unit": "U/L",
+   "said_by": "Männistö et al. 2024, JHEP Rep (general population cohort; ALT thresholds for steatotic liver disease)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39430577/",
+   "quote": "SLD was identified by alanine aminotransferase (ALT) levels >20 U/L in women and >30 U/L in men (primary analysis)",
+   "note": "Upper bound is the sex-specific ALT threshold the study used to define steatotic liver disease, not a cutoff it derived from outcome data; no lower bound is established."
+  },
+  {
+   "kind": "optimal",
+   "sex": "male",
+   "high": "19",
+   "unit": "U/L",
+   "said_by": "Peter Attia, Metabolic dysfunction case study and a framework for metabolic health (The Drive show notes)",
+   "url": "https://peterattiamd.com/metabolic-dysfunction-case-study-and-a-framework-for-metabolic-health/",
+   "quote": "Peter thinks of normal ALT and AST as being below 20 whereas the labs will say that below 40 is normal",
+   "note": "Clinician target from a podcast, not outcome data; matches the female optimal bound. Upper bound 19 on a whole-number report."
+  },
+  {
+   "kind": "optimal",
+   "sex": "female",
+   "high": "20",
+   "unit": "U/L",
+   "said_by": "Männistö et al. 2024, JHEP Rep (general population cohort; ALT thresholds for steatotic liver disease)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39430577/",
+   "quote": "SLD was identified by alanine aminotransferase (ALT) levels >20 U/L in women and >30 U/L in men (primary analysis)",
+   "note": "Upper bound is the sex-specific ALT threshold the study used to define steatotic liver disease, not a cutoff it derived from outcome data; no lower bound is established."
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 18,
+   "low": "7.0",
+   "high": "48.0",
+   "unit": "U/L",
+   "said_by": "NHANES 2021-2023, 1185 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 18,
+   "age_to": 29,
+   "low": "7.0",
+   "high": "57.0",
+   "unit": "U/L",
+   "said_by": "NHANES 2021-2023, 241 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 30,
+   "age_to": 39,
+   "low": "8.0",
+   "high": "53.0",
+   "unit": "U/L",
+   "said_by": "NHANES 2021-2023, 239 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 40,
+   "age_to": 49,
+   "low": "7.0",
+   "high": "42.0",
+   "unit": "U/L",
+   "said_by": "NHANES 2021-2023, 192 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 50,
+   "age_to": 59,
+   "low": "9.0",
+   "high": "69.0",
+   "unit": "U/L",
+   "said_by": "NHANES 2021-2023, 171 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 60,
+   "age_to": 69,
+   "low": "8.0",
+   "high": "40.0",
+   "unit": "U/L",
+   "said_by": "NHANES 2021-2023, 230 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 70,
+   "age_to": 79,
+   "low": "8.203",
+   "high": "37.81",
+   "unit": "U/L",
+   "said_by": "NHANES 2011-2020P, 207 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 18,
+   "low": "10.0",
+   "high": "69.0",
+   "unit": "U/L",
+   "said_by": "NHANES 2021-2023, 979 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 18,
+   "age_to": 29,
+   "low": "10.0",
+   "high": "65.0",
+   "unit": "U/L",
+   "said_by": "NHANES 2021-2023, 213 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 30,
+   "age_to": 39,
+   "low": "10.0",
+   "high": "79.0",
+   "unit": "U/L",
+   "said_by": "NHANES 2021-2023, 186 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 40,
+   "age_to": 49,
+   "low": "11.0",
+   "high": "81.0",
+   "unit": "U/L",
+   "said_by": "NHANES 2021-2023, 178 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 50,
+   "age_to": 59,
+   "low": "11.0",
+   "high": "64.46",
+   "unit": "U/L",
+   "said_by": "NHANES 2011-2020P, 686 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 60,
+   "age_to": 69,
+   "low": "10.0",
+   "high": "65.0",
+   "unit": "U/L",
+   "said_by": "NHANES 2021-2023, 175 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 70,
+   "age_to": 79,
+   "low": "8.203",
+   "high": "42.74",
+   "unit": "U/L",
+   "said_by": "NHANES 2011-2020P, 195 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  }
+ ],
+ "steps_read": [],
+ "diseases_and_bodies_from_memory": [
+  {
+   "test": "ALT",
+   "disease": "Hepatitis B, Chronic",
+   "mesh_code": "D019694",
+   "role": [
+    "follow_up",
+    "risk"
+   ],
+   "bodies": [
+    {
+     "name": "World Health Organization",
+     "short": "WHO",
+     "region": "world",
+     "document": "Guidelines for the prevention, diagnosis, care and treatment for people with chronic hepatitis B infection",
+     "year": 2024,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Association for the Study of the Liver",
+     "short": "EASL",
+     "region": "europe",
+     "document": "Clinical Practice Guidelines on the management of hepatitis B virus infection",
+     "year": 2025,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Association for the Study of Liver Diseases",
+     "short": "AASLD",
+     "region": "us",
+     "document": "Update on prevention, diagnosis, and treatment of chronic hepatitis B: hepatitis B guidance",
+     "year": 2018,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Society of Hepatology / Chinese Society of Infectious Diseases, Chinese Medical Association",
+     "short": "CSH/CSID",
+     "region": "china",
+     "document": "Guidelines for the prevention and treatment of chronic hepatitis B",
+     "year": 2022,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "CG165 Hepatitis B (chronic): diagnosis and management",
+     "year": 2013,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": []
+  },
+  {
+   "test": "ALT",
+   "disease": "Chemical and Drug Induced Liver Injury",
+   "mesh_code": null,
+   "role": [
+    "diagnosis",
+    "danger"
+   ],
+   "bodies": [
+    {
+     "name": "Council for International Organizations of Medical Sciences",
+     "short": "CIOMS",
+     "region": "world",
+     "document": "Drug-induced liver injury (DILI): current status and future directions for drug development and the post-market setting",
+     "year": 2020,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Association for the Study of the Liver",
+     "short": "EASL",
+     "region": "europe",
+     "document": "Clinical Practice Guidelines: Drug-induced liver injury",
+     "year": 2019,
+     "relation": "adopts the value of an international expert working group (2011)",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American College of Gastroenterology",
+     "short": "ACG",
+     "region": "us",
+     "document": "Clinical Guideline: Diagnosis and Management of Idiosyncratic Drug-Induced Liver Injury",
+     "year": 2021,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Medical Association",
+     "short": "CMA",
+     "region": "china",
+     "document": "Guideline for diagnosis and treatment of drug-induced liver injury in China",
+     "year": 2023,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": []
+  }
+ ],
+ "steps_from_memory": [
+  {
+   "test": "ALT",
+   "has_mild_form": true,
+   "steps": [
+    {
+     "name": "Normal",
+     "kind": "normal",
+     "body": "ACG",
+     "year": 2017,
+     "meaning": "",
+     "sure": "sure"
+    },
+    {
+     "name": "Borderline elevation",
+     "kind": "early or mild form",
+     "body": "ACG",
+     "year": 2017,
+     "meaning": "statistical band only",
+     "sure": "probable"
+    },
+    {
+     "name": "Mild elevation",
+     "kind": "early or mild form",
+     "body": "ACG",
+     "year": 2017,
+     "meaning": "statistical band only",
+     "sure": "probable"
+    },
+    {
+     "name": "Moderate elevation",
+     "kind": "disease",
+     "body": "ACG",
+     "year": 2017,
+     "meaning": "",
+     "sure": "probable"
+    },
+    {
+     "name": "Severe elevation",
+     "kind": "severe or danger",
+     "body": "ACG",
+     "year": 2017,
+     "meaning": "",
+     "sure": "probable"
+    },
+    {
+     "name": "Massive elevation",
+     "kind": "severe or danger",
+     "body": "ACG",
+     "year": 2017,
+     "meaning": "",
+     "sure": "probable"
+    }
+   ],
+   "debate": "These grade a sign of liver injury, not a disease. ACG proposes lower, sex-specific upper limits of normal than many laboratories use. The British Society of Gastroenterology (2018) advises acting on the likely cause rather than on the degree of elevation alone."
+  }
+ ],
+ "persons_from_memory": [
+  {
+   "test": "ALT",
+   "person": "Robert Lustig",
+   "role": "doctor",
+   "low": null,
+   "high": 25,
+   "unit": "U/L",
+   "for_whom": "Adults; he treats higher values as a hint of fatty liver and gives a lower cutoff for some groups",
+   "where_said": "Book: Metabolical; also interviews",
+   "year": 2021,
+   "sells": "Books; has advised food and health companies",
+   "sure": "probable"
+  },
+  {
+   "test": "ALT",
+   "person": "Casey Means",
+   "role": "doctor",
+   "low": null,
+   "high": 17,
+   "unit": "U/L",
+   "for_whom": "Adults generally",
+   "where_said": "Book: Good Energy",
+   "year": 2024,
+   "sells": "Co-founder of Levels (glucose monitoring and lab tests)",
+   "sure": "guess"
+  }
+ ],
+ "specific_questions": [],
+ "compounds_in_evipedia": [
+  {
+   "compound": "acd856",
+   "value": "7–55 U/L (standard reference range)",
+   "why": "Safety check: detects liver enzyme elevation",
+   "context": "ALT = alanine aminotransferase. A transient liver enzyme rise (enzymes not specified) occurred in the microdose study ([Nilsson 2024](https://pubmed.ncbi.nlm.nih.gov/38353689/)). Pair with AST (aspartate aminotransferase, a second liver enzyme that leaks into "
+  },
+  {
+   "compound": "aloe_vera",
+   "value": "About 7–56 U/L (standard reference range)",
+   "why": "Safety check: liver injury",
+   "context": "U/L means units per liter; range varies by laboratory; usually paired with AST (aspartate aminotransferase, a liver and muscle enzyme released into the blood when those cells are damaged) and bilirubin; fasting may be requested ([MedlinePlus ALT test](https://"
+  },
+  {
+   "compound": "angelica_gigas_nakai",
+   "value": "At or below 29–33 IU/L for men, 19–25 IU/L for women (upper limit of a \"true healthy normal\" level, ACG guideline, Kwo 2017)",
+   "why": "Safety check: liver enzyme elevation",
+   "context": "\"True healthy normal\" upper limit from the American College of Gastroenterology (ACG) guideline ([Kwo 2017](https://pubmed.ncbi.nlm.nih.gov/27995906/)), a professional society whose gastroenterologist members are paid for the liver work-ups that abnormal resul"
+  },
+  {
+   "compound": "artemisia_annua",
+   "value": "10–55 IU/L (standard reference range)",
+   "why": "Safety check: liver injury",
+   "context": "Range as cited in [CDC 2009](https://pubmed.ncbi.nlm.nih.gov/19680221/); no fasting needed; pair with bilirubin and alkaline phosphatase (a liver and bone enzyme that rises when bile flow is blocked)"
+  },
+  {
+   "compound": "artichoke_extract",
+   "value": "Up to 29–33 U/L in men, 19–25 U/L in women (ACG guideline \"true healthy normal\")",
+   "why": "Safety check and expected to change",
+   "context": "From [Kwo 2017](https://pubmed.ncbi.nlm.nih.gov/27995906/) (ACG: American College of Gastroenterology); standard reference range about 7–56 U/L, varying by laboratory"
+  },
+  {
+   "compound": "astaxanthin",
+   "value": "4–36 U/L (standard reference range)",
+   "why": "Safety check: a rise pauses use",
+   "context": "Range from [MedlinePlus ALT test](https://medlineplus.gov/ency/article/003473.htm); labs vary; avoid heavy exercise and alcohol for 1–2 days before testing"
+  },
+  {
+   "compound": "atractylodis_macrocephalae",
+   "value": "7–55 U/L (standard reference range)",
+   "why": "Safety check: detects liver injury, which would stop use",
+   "context": "ALT is a liver enzyme released into blood when liver cells are damaged. No fasting needed. Pair with aspartate aminotransferase and bilirubin if a result is raised. Rationale is that atractylenolide I combined with coumarin reduced the viability of human liver"
+  },
+  {
+   "compound": "atx_304",
+   "value": "Up to 29 to 33 IU/L for men, 19 to 25 IU/L for women (American College of Gastroenterology)",
+   "why": "Safety check and marker the compound is expected to change",
+   "context": "ALT is a liver enzyme released when liver cells are injured; healthy-normal range from the [American College of Gastroenterology liver chemistries guideline](https://pubmed.ncbi.nlm.nih.gov/27995906/); laboratory reference intervals run higher, to about 40 IU/"
+  },
+  {
+   "compound": "baikal_skullcap",
+   "value": "7–56 U/L (standard reference range)",
+   "why": "Safety check: hepatocellular (liver-cell) injury",
+   "context": "No fasting needed; pair with AST; recheck within 2–3 months, per a review ([Shimada 2022](https://pubmed.ncbi.nlm.nih.gov/33551404/)); lab ranges vary"
+  },
+  {
+   "compound": "bakuchi_skin",
+   "value": "Within the laboratory's normal limits (standard reference range)",
+   "why": "Safety check: rises in drug-induced liver injury",
+   "context": "A liver enzyme released when liver cells are damaged; oral seed use only; median level at onset of Bu Gu Zhi injury was 673.5 U/L ([Wang 2020](https://pubmed.ncbi.nlm.nih.gov/31758650/)); fasting not required"
+  },
+  {
+   "compound": "benfotiamine",
+   "value": "Men 7–55 U/L, women 7–45 U/L (standard reference range)",
+   "why": "Safety check: liver-enzyme rises",
+   "context": "[Mayo Clinic Laboratories ALT test](https://mml.testcatalog.org/show/ALT); pair with AST (aspartate aminotransferase, another liver enzyme)"
+  },
+  {
+   "compound": "bhringaraj_hair",
+   "value": "Below the reporting laboratory's upper limit of normal (standard reference range)",
+   "why": "Safety check (liver injury)",
+   "context": "Pair with AST; monitored in the tablet trial ([Mote 2025](https://doi.org/10.21760/jaims.10.12.6)). Avoid strenuous exercise 48 hours before testing."
+  },
+  {
+   "compound": "black_cohosh",
+   "value": "7–35 U/L in women (standard reference range)",
+   "why": "Safety check: liver injury stops use",
+   "context": "Most sensitive marker of hepatocellular injury; ranges vary by laboratory; latency of injury usually 2–12 weeks ([LiverTox record](https://www.ncbi.nlm.nih.gov/books/NBK547990/))"
+  },
+  {
+   "compound": "black_pepper",
+   "value": "4 to 36 U/L (standard reference range)",
+   "why": "Safety check: piperine-boosted turmeric products are implicated in hepatocellular liver injury ([Halegoua-DeMarzio 2023](https://pubmed.ncbi.nlm.nih.gov/36252717/))",
+   "context": "Source: [MedlinePlus ALT blood test](https://medlineplus.gov/ency/article/003473.htm). No fasting needed; pair with aspartate aminotransferase, alkaline phosphatase (an enzyme that rises when bile flow is blocked) and bilirubin; stop above 3x the upper limit o"
+  },
+  {
+   "compound": "black_tea_extract",
+   "value": "About 7–56 U/L (standard reference range)",
+   "why": "Safety check: liver strain at high doses",
+   "context": "Ranges vary by laboratory; in the green tea extract trial, 90 U/L triggered stopping ([Yu 2017](https://pubmed.ncbi.nlm.nih.gov/28765194/)); pair with AST (aspartate aminotransferase, a second liver enzyme)"
+  },
+  {
+   "compound": "bromantane",
+   "value": "7–56 U/L (standard reference range)",
+   "why": "Safety check: a rise above 3 times normal stops use",
+   "context": "Liver metabolizes bromantane; enlarged liver cells in high-dose rat studies ([Bugaeva 1999](https://pubmed.ncbi.nlm.nih.gov/10513335/)); pair with AST (aspartate aminotransferase, a second enzyme that leaks from damaged liver cells); avoid hard exercise 48 hou"
+  },
+  {
+   "compound": "bulbine_natalensis_testosterone",
+   "value": "29–33 IU/L for men (American College of Gastroenterology guideline)",
+   "why": "Safety check: the rodent signal falls on the liver",
+   "context": "ALT is alanine aminotransferase, a liver enzyme released when liver cells are injured; the standard laboratory reference range commonly runs to about 40–55 IU/L, above the healthy-normal ceiling given here; no fasting needed; interpreted alongside aspartate am"
+  },
+  {
+   "compound": "caffeic_acid_phenethyl_ester",
+   "value": "29–33 IU/L or lower for men, 19–25 IU/L or lower for women (American College of Gastroenterology healthy normal)",
+   "why": "Safety check: a rise prompts stopping",
+   "context": "Values from the [ACG 2017 abnormal liver chemistries guideline](https://pubmed.ncbi.nlm.nih.gov/27995906/) (American College of Gastroenterology, whose members evaluate abnormal liver tests). Standard laboratory reference ranges are wider, commonly up to about"
+  },
+  {
+   "compound": "carnosine",
+   "value": "<25 U/L",
+   "why": "Liver safety check",
+   "context": "ALT is alanine aminotransferase, a liver enzyme; conventional upper limit about 40 U/L; beta-alanine caused small rises within reference ranges ([Dolan et al., 2019](https://pubmed.ncbi.nlm.nih.gov/30980076/))"
+  },
+  {
+   "compound": "chemical_peel_skin",
+   "value": "7–56 U/L (standard reference range)",
+   "why": "Safety check: liver metabolism of phenol",
+   "context": "ALT: alanine aminotransferase, a liver enzyme. Liver dysfunction excludes phenol peeling ([Soleymani 2018](https://pubmed.ncbi.nlm.nih.gov/30214663/)); pair with AST (aspartate aminotransferase, a second liver enzyme)"
+  },
+  {
+   "compound": "chinese_rhubarb",
+   "value": "29–33 IU/L or lower in men, 19–25 IU/L or lower in women (American College of Gastroenterology guideline)",
+   "why": "Safety check: liver injury",
+   "context": "A true healthy normal ALT level ranges from 29 to 33 IU/L for males and 19 to 25 IU/L for females ([Kwo 2017](https://pubmed.ncbi.nlm.nih.gov/27995906/)). The guideline society's members (gastroenterologists) evaluate abnormal liver tests. Standard reference r"
+  },
+  {
+   "compound": "chlorella",
+   "value": "Upper limit of healthy normal 29–33 IU/L in men, 19–25 IU/L in women (ACG guideline)",
+   "why": "Expected to change in fatty liver; also a liver safety check",
+   "context": "Healthy normal limits from [Kwo 2017](https://pubmed.ncbi.nlm.nih.gov/27995906/); ACG: American College of Gastroenterology, whose members derive no direct revenue from these limits; standard reference range about 7–56 U/L (laboratory-specific); pair with AST"
+  },
+  {
+   "compound": "chlorophyllin",
+   "value": "4–36 U/L (standard reference range)",
+   "why": "Safety check: liver injury from copper",
+   "context": "ALT: alanine aminotransferase; [MedlinePlus ALT test](https://medlineplus.gov/ency/article/003473.htm); pair with AST (aspartate aminotransferase, a second liver enzyme)"
+  },
+  {
+   "compound": "choline",
+   "value": "7–55 U/L (standard reference range)",
+   "why": "Safety check; also expected to change, as it rises in choline deficiency",
+   "context": "ALT (alanine aminotransferase, a liver enzyme released by damaged liver cells) was the basis of the IOM adequate intakes ([ODS fact sheet](https://ods.od.nih.gov/factsheets/Choline-HealthProfessional/)); commonly paired with AST (aspartate aminotransferase, an"
+  },
+  {
+   "compound": "chrysin_cancer",
+   "value": "7–56 U/L (standard reference range)",
+   "why": "Safety check: liver strain",
+   "context": "Baseline and 4 weeks; no fasting needed; pair with AST (aspartate aminotransferase, a second liver enzyme); ranges vary by laboratory; liver changes seen in high-dose rats ([Yao 2021](https://pubmed.ncbi.nlm.nih.gov/31724432/))"
+  },
+  {
+   "compound": "cinnamon",
+   "value": "29–33 IU/L men, 19–25 IU/L women (ACG guideline healthy range)",
+   "why": "Safety check: rise signals coumarin liver injury",
+   "context": "Range from [Kwo 2017](https://pubmed.ncbi.nlm.nih.gov/27995906/) (ACG members earn nothing from cinnamon); lab reference upper limits are often higher (standard reference range about 7–56 U/L); pair with AST"
+  },
+  {
+   "compound": "clove",
+   "value": "At or below 29–33 IU/L (men), 19–25 IU/L (women), ACG upper limit of healthy normal",
+   "why": "Safety check: liver strain from eugenol",
+   "context": "ACG: American College of Gastroenterology ([ACG liver chemistry guideline](https://pubmed.ncbi.nlm.nih.gov/27995906/)), a physicians' society whose members derive no direct revenue from where this ALT limit is set. Standard laboratory reference range: upper li"
+  },
+  {
+   "compound": "cnidium_monnieri",
+   "value": "29–33 IU/L or lower in men, 19–25 IU/L or lower in women (ACG guideline)",
+   "why": "Safety check: liver injury seen in animals",
+   "context": "ACG (American College of Gastroenterology) healthy-normal values from [Kwo 2017](https://pubmed.ncbi.nlm.nih.gov/27995906/); ACG members (gastroenterologists) evaluate the abnormal results these cutoffs flag; standard reference range 4–36 U/L ([MedlinePlus ALT"
+  },
+  {
+   "compound": "colloidal_silver",
+   "value": "4–36 U/L (standard reference range)",
+   "why": "Safety check: liver injury",
+   "context": "ALT (alanine aminotransferase, a liver enzyme), range per [MedlinePlus ALT test](https://medlineplus.gov/ency/article/003473.htm); labs vary slightly"
+  },
+  {
+   "compound": "coriolus_versicolor_cancer",
+   "value": "7–56 U/L (standard reference range)",
+   "why": "Safety check: rising values stop or change use",
+   "context": "ALT (alanine aminotransferase, a liver enzyme); liver impairment occurred in both arms of a PSK trial ([Nakazato 1994](https://pubmed.ncbi.nlm.nih.gov/7910230/)); pair with AST (aspartate aminotransferase, a second liver enzyme) and bilirubin"
+  },
+  {
+   "compound": "curcumin",
+   "value": "29–33 IU/L (men), 19–25 IU/L (women), ACG guideline healthy range",
+   "why": "Safety check: liver injury",
+   "context": "ALT (alanine aminotransferase) and AST (aspartate aminotransferase) are liver-cell enzymes; ACG (American College of Gastroenterology) range from [Kwo 2017](https://pubmed.ncbi.nlm.nih.gov/27995906/); ACG's gastroenterologist members earn no revenue from curcu"
+  },
+  {
+   "compound": "d_serine",
+   "value": "7–56 U/L (standard reference range)",
+   "why": "Safety check: silent elevation occurred at the highest dose tested",
+   "context": "ALT is a liver enzyme released when liver cells are stressed. Two participants at 120 mg/kg discontinued for this, both resolving fully ([Kantrowitz 2010](https://pubmed.ncbi.nlm.nih.gov/20541910/)). No fasting required; best paired with aspartate aminotransfe"
+  },
+  {
+   "compound": "danshen",
+   "value": "7–56 U/L (standard reference range)",
+   "why": "Safety check: liver enzyme rises reported with injections",
+   "context": "ALT: alanine aminotransferase; no fasting needed; pair with AST; ranges vary by laboratory; abnormal liver function reported with polyphenol injection ([Cheng 2020](https://pubmed.ncbi.nlm.nih.gov/32103121/))"
+  },
+  {
+   "compound": "daraxonrasib_afatinib_sd_36_cancer",
+   "value": "7–55 U/L (standard reference range)",
+   "why": "Safety check: triggers withholding or discontinuation",
+   "context": "Periodic liver testing is specified for the receptor blocker ([Gilotrif label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fd638e5e-8032-e7ca-0179-95e96ab5d387)); no fasting needed; best paired with bilirubin"
+  },
+  {
+   "compound": "dehydrozingerone",
+   "value": "Up to 29–33 IU/L in men, 19–25 IU/L in women (ACG healthy normal)",
+   "why": "Safety check: detects liver injury",
+   "context": "ACG (American College of Gastroenterology, a specialist society with no stake in this compound) guideline values ([Kwo 2017](https://pubmed.ncbi.nlm.nih.gov/27995906/)); standard reference range 4–36 U/L, varying by laboratory ([MedlinePlus ALT test](https://m"
+  },
+  {
+   "compound": "dendrobium",
+   "value": "7–56 U/L (standard reference range; varies by laboratory)",
+   "why": "Expected to change in fatty liver",
+   "context": "Pair with AST (aspartate aminotransferase, a second liver enzyme); fall reported with *D. nobile* add-on ([Le 2024](https://pubmed.ncbi.nlm.nih.gov/39649546/))"
+  },
+  {
+   "compound": "dihydromyricetin",
+   "value": "29–33 U/L or less (men), 19–25 U/L or less (women), American College of Gastroenterology guideline",
+   "why": "Safety check and expected to change",
+   "context": "Source: [Kwo 2017](https://pubmed.ncbi.nlm.nih.gov/27995906/); members gain no direct revenue from these values; conventional laboratory upper limits are often about 40–55 U/L; avoid heavy exercise and alcohol 24–48 hours before"
+  },
+  {
+   "compound": "dihydromyricetin_skin",
+   "value": "≤33 U/L (men), ≤25 U/L (women), American College of Gastroenterology healthy upper limit",
+   "why": "Safety check; also expected to fall in fatty liver disease",
+   "context": "Guideline values from [Kwo 2017](https://pubmed.ncbi.nlm.nih.gov/27995906/) (American College of Gastroenterology, whose gastroenterologist members are paid to evaluate abnormal liver tests); standard laboratory reference range typically about 7–56 U/L (varies"
+  },
+  {
+   "compound": "dong_quai",
+   "value": "7–56 U/L (standard reference range)",
+   "why": "Safety check: a rise stops use",
+   "context": "Supplements are a recognized cause of drug-induced liver injury per an American College of Gastroenterology guideline, whose members derive no revenue from supplements ([ACG guideline](https://pubmed.ncbi.nlm.nih.gov/33929376/)); pair with AST (aspartate amino"
+  },
+  {
+   "compound": "dt_109",
+   "value": "Men 30 U/L or below; women 19 U/L or below (healthy range defined by Prati)",
+   "why": "Safety check and a marker the compound is expected to change",
+   "context": "An enzyme released by injured liver cells. Source: updated healthy upper limits of 30 U/L for men and 19 U/L for women, below the then-current limits of 40 U/L for men and 30 U/L for women, which are the standard reference range ([Prati 2002](https://pubmed.nc"
+  }
+ ]
+}

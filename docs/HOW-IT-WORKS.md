@@ -35,7 +35,7 @@ Between the search and the final value there are tables that stay public. They s
 | [Compounds and tests](../knowledge/evipedia-spread.md) | 5422 rows from the reviews of Evipedia | imported, as leads |
 | [European countries](../eu/README.md) | 193 values, 31 comparisons | first version |
 | [Answers of the AIs](../method/search/LEADS.md) | 34 searches on the web, 41 from memory, each with the full question | leads |
-| [Complete reviews](../ai4l-biomarkers/creation) | 18 tests, 1485 values | 0 passed, 0 read by a person |
+| [Complete reviews](../ai4l-biomarkers/creation) | 27 tests, 2300 values | 0 passed, 0 read by a person |
 
 ## Six kinds of value, never to be mixed
 
@@ -211,6 +211,65 @@ The table is built from the documents read so far, only with public bodies, medi
 | Homocysteine | United States | American Society of Human Genetics / American College of Medical Genetics working group, 1998 | — | 10–15 microM | > 15 microM | — | — |
 | Homocysteine | United States | Association for Diagnostics & Laboratory Medicine (ADLM), 2023 | — | — | — | > 100 uM | — |
 | Homocysteine | China | Shanghai Municipal Center for Disease Control and Prevention, 2023 | 5–15 μmol/L | 15–30 μmol/L | — | > 15.0 μmol/L; 31–100 μmol/L; > 100 μmol/L | — |
+| Uric acid | World | ACR and EULAR, 2015 | — | — | — | ≥ 10 mg/dl | — |
+| Uric acid | United States | American College of Rheumatology (ACR), 2020 | — | ≥ 6.8 mg/dl | — | — | — |
+| Uric acid | China | Chinese Rheumatology Association and the Committee for Rheumatologists and Immunologists of Chinese Primary Health Care Foundation, 2026 | — | > 420 μmol/L | — | — | — |
+| Uric acid | China | Expert panel of the 2024 Chinese guideline update (Sun et al.), 2025 | — | > 420 μmol/L | ≥ 9 mg/dL | — | the 2019 Chinese guideline |
+| Uric acid | United Kingdom | NICE, 2022 | — | — | — | ≥ 360 micromol/litre | — |
+| Uric acid | Japan | Guideline group for renal hypouricemia (Nakayama et al.), 2019 | — | 2.1–3.0 mg/dl | — | ≤ 2.0 mg/dl | — |
+| Uric acid | Japan | Japanese guideline on hyperuricemia and gout, 3rd edition, 2021 | — | > 7 mg/dL | ≥ 9 mg/dL | — | — |
+| ALT | Europe | EASL, EASD and EASO (European societies for liver, diabetes and obesity), 2024 | — | — | > 33 U/L; > 25 U/L | — | Prati 2002 |
+| ALT | United States | American Association for the Study of Liver Diseases (AASLD), 2023 | — | — | — | > 5 × ULN | — |
+| ALT | United States | American College of Gastroenterology (ACG), 2017 | ≤ 33 IU/l; ≤ 25 IU/l | — | — | — | — |
+| ALT | United States | American College of Gastroenterology (ACG), Kwo et al., 2017 | — | < 2 X ULN; 2–5 X ULN | — | — | — |
+| ALT | China | Chinese Medical Biotechnology Association and Chinese Society of Hepatology, drug-induced liver disease groups (read in the reprint of cn-healthcare.com), 2023 | — | — | — | ≥ 5 ×ULN; ≥ 3 ×ULN | — |
+| ALT | United Kingdom | British Society of Gastroenterology (BSG), Gleeson et al., 2025 | — | — | — | ≥ 5 × ULN | the Paris criteria |
+| ALT | United Kingdom | British Society of Gastroenterology (BSG), McPherson et al., 2026 | — | < 5 × ULN | — | — | — |
+| Potassium | World | Lindner et al., summary of a KDIGO conference, 2020 | — | — | — | ≥ 5.5 mmol/l | European Resuscitation Council 2015 |
+| Potassium | Europe | Working Group on Cardiovascular Pharmacotherapy of the European Society of Cardiology, 2018 | — | 5.0–<5.5 mEq/L | — | > 5 mmol/L; 5.5–6.0 mEq/L | — |
+| Potassium | United States | American Heart Association, 2005, 2005 | — | 5.1–5.9 mmol/L | — | 6.0–7.0 mmol/L | — |
+| Potassium | United States | US National Kidney Foundation, 2014, 2014 | — | 5.1–5.5 mmol/L | — | 5.6–6.0 mmol/L | — |
+| Potassium | China | Chinese multidisciplinary expert consensus on hyperkalaemia, 2026 | — | 5.0–5.5 mmol/L | — | > 5.0 mmol/L; 5.5–<6.5 mmol/L | — |
+| Potassium | United Kingdom | NHS Specialist Pharmacy Service, 2026 | — | 3.0–3.5 mmol/L | — | < 3.5 mmol/L; 2.5–2.9 mmol/L | — |
+| Potassium | United Kingdom | Resuscitation Council UK, 2025 | — | — | — | 6.0–6.4 mmol L-1 | European Resuscitation Council 2025 |
+| Potassium | United Kingdom | UK Kidney Association, 2026 | — | 5.5–5.9 mmol/l | — | ≥ 5.5 mmol/l; 6.0–6.4 mmol/l | European Resuscitation Council |
+| Potassium | Canada | Canadian Cardiovascular Society, 2016, 2016 | — | 5.0–5.5 mmol/L | — | 5.6–5.9 mmol/L | — |
+| Calcium | United Kingdom | NHS Lothian, 2021 | — | — | — | > 2.6 mmol/L | — |
+| Calcium | United Kingdom | NICE, 2019 | — | — | — | ≥ 2.6 mmol/litre | — |
+| Calcium | United Kingdom | Society for Endocrinology, 2016 | — | < 3.0 mmol/L; > 1.9 mmol/L | — | 3.0–3.5 mmol/L | — |
+| Sodium | Europe | European Society of Intensive Care Medicine, European Society of Endocrinology and European Renal Association, 2014 | — | — | — | < 135 mmol/l | — |
+| Sodium | China | Electrolyte disorders group, Chinese Society of Endocrinology (Chinese Medical Association), 2023 | — | 130–135 mmol/L | — | < 135 mmol/L; 125–129 mmol/L | — |
+| Sodium | United Kingdom | NHS Highland, 2026 | — | 146–149 mmol/L | — | > 145 mmol/L; 150–159 mmol/L | — |
+| Sodium | United Kingdom | Society for Endocrinology, 2016 | — | 130–135 mmol/L | — | 125–129 mmol/L | — |
+| Platelets | World | International Consensus Classification (Arber and colleagues), 2022 | — | — | — | ≥ 450 ×10^9/L | — |
+| Platelets | China | Chinese Society of Hematology, Chinese Medical Association, 2026 | — | — | — | < 100 ×10^9/L; ≥ 450 ×10^9/L | International Consensus Classification 2022 |
+| Platelets | United Kingdom | UK guidance, 2020 | — | — | > 400 ×10^9/L | — | — |
+| Platelets | Germany | DGHO with the Austrian and Swiss haematology societies (Onkopedia), 2024 | — | — | — | < 100 x 10^9/L | internationally accepted criteria |
+| PSA | Europe | European Association of Urology (with EANM, ESTRO, ESUR, ISUP, SIOG), 2026 | — | 3–10 ng/mL | ≥ 3.0 ng/mL; > 100 ng/mL | — | — |
+| PSA | United States | American Cancer Society, 2026 | — | — | ≥ 3.0 ng/mL; ≥ 6.5 ng/mL | — | — |
+| PSA | United States | American Urological Association / Society of Urologic Oncology, 2023 | — | 1–3 ng/mL | > 4 ng/mL; ≥ 3 ng/mL; > 2.5 ng/mL; > 3.5 ng/mL; > 4.5 ng/mL; > 6.5 ng/mL | — | early studies of patients thought to be free of prostate cancer |
+| PSA | United States | National Cancer Institute, 2026 | — | — | > 4.0 ng/mL | — | — |
+| PSA | United States | National Comprehensive Cancer Network, 2026 | — | 1–3 ng/mL; 4–10 ng/mL | ≥ 4 ng/mL | — | — |
+| PSA | China | National Cancer Center of China, guideline commissioned by the National Health Commission; read in the reprint on cn-healthcare.com, 2022 | < 1.0 ng/ml | 4.0–10.0 ng/ml | > 4.0 ng/ml; > 10.0 ng/ml | — | Chinese treatment standard for prostate cancer |
+| PSA | United Kingdom | National Institute for Health and Care Excellence, 2026 | — | — | > 2.5 micrograms/litre; > 3.5 micrograms/litre; > 4.5 micrograms/litre; > 6.5 micrograms/litre | — | studies of people with symptoms |
+| PSA | Germany | German S3 guideline on prostate cancer, 2025 | < 1.5 ng/ml | 1.5–2.99 ng/ml | ≥ 3 ng/ml | — | — |
+| IGF-1 | World | Acromegaly Consensus Group (14th conference), 2024 | — | — | — | > 1.3 times the upper limit of normal (ULN) for age | — |
+| IGF-1 | World | GH Research Society, with European, Japanese, Australian and paediatric endocrine societies, 2007 | — | — | — | < None low; no figure given | — |
+| IGF-1 | World | Growth Hormone Research Society, Delphi survey (Arlien-Søborg et al.), 2025 | — | — | — | < None subnormal; no figure given in the abstract | — |
+| IGF-1 | United States | American Association of Clinical Endocrinologists and American College of Endocrinology, 2019 (read through Aversa et al. 2024), 2024 | — | — | — | < −2 SDS | — |
+| IGF-1 | United States | Endocrine Society (read through the Acromegaly Consensus Group, 2024), 2014 | — | — | — | < None above normal for age; no figure given | — |
+| Total testosterone | World | Fifth International Consultation on Sexual Medicine (ICSM 2024), 2025 | — | — | — | < 12 nmol/L | — |
+| Total testosterone | World | International Society for Sexual Medicine, 2025 | — | — | — | < 350 ng/dL | — |
+| Total testosterone | World | International Society for the Study of the Aging Male, 2025 | — | — | — | < 350 ng/dL | — |
+| Total testosterone | World | International expert panel for general practitioners, sponsored by the Androgen Society, 2026 | — | — | — | < 12 nmol/L | — |
+| Total testosterone | Europe | European Academy of Andrology, 2025 | > 12 nmol/L | 8–12 nmol/L | — | < 8 nmol/L | — |
+| Total testosterone | Europe | European Association of Urology, 2026 | — | < 12 nmol/L | — | ≤ 12 nmol/L; < 8 nmol/L | — |
+| Total testosterone | United States | American Association of Clinical Endocrinology, 2025 | — | — | — | < 200 ng/dL | — |
+| Total testosterone | United States | American Urological Association 2018, 2018 | — | — | — | < 300 ng/dL | — |
+| Total testosterone | United States | Endocrine Society, 2026 | — | 200–400 ng/dL | — | < 264 ng/dL; < 300 ng/dL | Travison et al. 2017 |
+| Total testosterone | China | China Association for Health Care of the Elderly, committee on growth and gonadal disease (中国老年保健协会生长发育和性腺疾病专业委员会), 2025 | — | — | — | ≤ 3.5 ng/ml | — |
+| Total testosterone | United Kingdom | British Society for Sexual Medicine, 2023 | — | 8–14 nmol/L; 8–12 nmol/L | — | < 12 nmol/L | — |
+| Total testosterone | United Kingdom | Society for Endocrinology 2022, 2022 | > 12 nmol/L | — | — | < 8 nmol/L | — |
 
 A dash means that we did not find it, not that it does not exist. Some documents were read through others: the review of each test says which.
 
@@ -261,11 +320,13 @@ Part of the differences comes from different laboratory methods, not from people
 
 ## The first complete reviews
 
-They prove that the path works from beginning to end, with a single AI, Claude. In all 1485 values, 1431 with the sentence found in the document by a program, for 154 dollars of consumption. **0 of 18 passed every point, and 0 were read by a person.**
+They prove that the path works from beginning to end, with a single AI, Claude. In all 2300 values, 2215 with the sentence found in the document by a program, for 235 dollars of consumption. **0 of 27 passed every point, and 0 were read by a person.**
 
 | Test | Version | Values | Proved by the program | Points passed | Wrong at the end |
 |---|---|---|---|---|---|
+| ALT | 0.3.0 | 96 | 90 | 50 / 57 | 0 |
 | ApoB | 0.2.0 | 84 | 77 | 53 / 56 | 0 |
+| Calcium | 0.3.0 | 94 | 82 | 49 / 57 | 3 |
 | Creatinine | 0.3.0 | 76 | 75 | 52 / 57 | 1 |
 | Kidney function (eGFR) | 0.3.0 | 73 | 64 | 50 / 57 | 0 |
 | Fasting glucose | 0.3.0 | 75 | 75 | 53 / 57 | 0 |
@@ -275,12 +336,19 @@ They prove that the path works from beginning to end, with a single AI, Claude. 
 | Haemoglobin | 0.3.0 | 115 | 106 | 53 / 57 | 1 |
 | Homocysteine | 0.3.0 | 84 | 83 | 53 / 57 | 0 |
 | hs-CRP | 0.3.0 | 62 | 59 | 52 / 57 | 0 |
+| IGF-1 | 0.3.0 | 79 | 71 | 56 / 57 | 0 |
 | LDL cholesterol | 0.2.0 | 84 | 84 | 50 / 56 | 5 |
 | Lp(a) | 0.2.0 | 67 | 67 | 51 / 56 | 0 |
+| Platelets | 0.3.0 | 73 | 71 | 50 / 57 | 3 |
+| Potassium | 0.3.0 | 78 | 78 | 55 / 57 | 0 |
+| PSA | 0.3.0 | 97 | 97 | 50 / 57 | 0 |
+| Sodium | 0.3.0 | 97 | 97 | 53 / 57 | 1 |
 | Total cholesterol | 0.3.0 | 85 | 82 | 54 / 57 | 0 |
+| Total testosterone | 0.3.0 | 94 | 93 | 53 / 57 | 2 |
 | Triglycerides | 0.2.0 | 103 | 96 | 48 / 56 | 0 |
 | TSH | 0.3.0 | 79 | 78 | 52 / 57 | 2 |
 | Albumin in urine | 0.3.0 | 61 | 60 | 50 / 57 | 0 |
+| Uric acid | 0.3.0 | 107 | 105 | 54 / 57 | 1 |
 | Vitamin B12 | 0.3.0 | 79 | 74 | 52 / 57 | 0 |
 | Vitamin D | 0.3.0 | 98 | 98 | 51 / 57 | 1 |
 

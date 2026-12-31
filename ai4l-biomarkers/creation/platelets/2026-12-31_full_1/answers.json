@@ -1,0 +1,4 @@
+[
+ {"id": "3.10 (aasld-150, aasld-110)", "kept_because": "Partly kept. The relation now names Baveno VII and the ANTICIPATE model as the shared and earlier source, but it still begins with 'not stated' and not with 'adopts'. The commentary (https://hbsn.amegroups.org/article/view/136197/html, second paragraph) gives the limits as those of 'AASLD and the Baveno VII \"rule of five\"' together and does not say that AASLD took them over. The AASLD guidance itself (PubMed 37870298) could not be read."},
+ {"id": "ctc6-4", "kept_because": "Kept as it was. The official CTCAE version 6 PDF (https://dctd.cancer.gov/research/ctep-trials/for-sites/adverse-events/ctcae-v6.pdf) was tried again and its text could not be extracted. The limit still rests on the published post, as the text and not_found already say."}
+]

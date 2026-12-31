@@ -1,0 +1,84 @@
+{
+ "note": "Leads only. Open every source again.",
+ "checked_before": [
+  {
+   "kind": "optimal",
+   "sex": "any",
+   "low": "120",
+   "high": "160",
+   "unit": "ng/mL",
+   "said_by": "Rahmani et al. 2022, Aging Cell: Association between IGF-1 levels ranges and all-cause mortality, a meta-analysis (30,876 subjects)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35048526/",
+   "quote": "Both high and low levels of IGF‐1 increase mortality risk, with a specific 120–160 ng/ml range being associated with the lowest mortality.",
+   "note": "U-shaped relation with all-cause mortality, lowest in the 120-160 ng/mL range across pooled adult cohorts. Not age-specific: IGF-1 falls with age, and the authors note a low value from frailty or illness does not carry the same meaning as a low value from diet. Two authors hold equity in a company selling a medical food."
+  }
+ ],
+ "steps_read": [],
+ "diseases_and_bodies_from_memory": [
+  {
+   "test": "IGF-1",
+   "disease": "Acromegaly",
+   "mesh_code": "D000172",
+   "role": [
+    "diagnosis",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "Acromegaly Consensus Group",
+     "short": "Acromegaly Consensus Group",
+     "region": "world",
+     "document": "Consensus on criteria for acromegaly diagnosis and remission",
+     "year": 2024,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Endocrine Society",
+     "short": "ES",
+     "region": "us",
+     "document": "Acromegaly: clinical practice guideline",
+     "year": 2014,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "China Pituitary Adenoma Specialist Council",
+     "short": "CPASC",
+     "region": "china",
+     "document": "Chinese consensus on the diagnosis and treatment of acromegaly",
+     "year": 2021,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "europe"
+   ]
+  }
+ ],
+ "steps_from_memory": [],
+ "persons_from_memory": [
+  {
+   "test": "IGF-1",
+   "person": "Valter Longo",
+   "role": "scientist",
+   "low": 120,
+   "high": 160,
+   "unit": "ng/mL",
+   "for_whom": "Adults; the range with lowest mortality in a meta-analysis he co-authored, not clearly a personal target",
+   "where_said": "Meta-analysis on IGF-1 and mortality, Aging Cell",
+   "year": 2022,
+   "sells": "Founder of L-Nutra (ProLon fasting kits); has said he donates his proceeds",
+   "sure": "probable"
+  }
+ ],
+ "specific_questions": [],
+ "compounds_in_evipedia": []
+}

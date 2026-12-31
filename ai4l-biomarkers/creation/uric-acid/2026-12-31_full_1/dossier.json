@@ -1,0 +1,440 @@
+{
+ "note": "Leads only. Open every source again.",
+ "checked_before": [
+  {
+   "kind": "optimal",
+   "sex": "male",
+   "low": "3",
+   "high": "6.9",
+   "unit": "mg/dL",
+   "said_by": "Konta et al. 2020, Sci Rep: serum uric acid and mortality in 500,511 Japanese adults aged 40-74 (nationwide health checkup cohort)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32269262/",
+   "quote": "A significant increase in the hazard ratio for all-cause mortality was noted with serum uric acid levels ≥ 7 mg/dL in men and ≥ 5 mg/dL in women.",
+   "note": "J-shaped relation. In men, adjusted all-cause mortality was higher from 7 mg/dL (HR 1.18 at 7.0-7.9) and below 2.9 mg/dL (HR 1.49, Table 3); 3.0-6.9 mg/dL did not differ significantly from the lowest-risk group."
+  },
+  {
+   "kind": "optimal",
+   "sex": "male",
+   "low": "4",
+   "high": "4.9",
+   "unit": "mg/dL",
+   "said_by": "Konta et al. 2020, Sci Rep: serum uric acid and mortality in 500,511 Japanese adults aged 40-74 (nationwide health checkup cohort)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32269262/",
+   "quote": "the uric acid group with the lowest HR for mortality (4.0–4.9 mg/dL in both males and females",
+   "note": "Lowest-mortality group. Consistent with Peter Attia's clinical target of below 5 mg/dL."
+  },
+  {
+   "kind": "optimal",
+   "sex": "female",
+   "low": "3",
+   "high": "4.9",
+   "unit": "mg/dL",
+   "said_by": "Konta et al. 2020, Sci Rep: serum uric acid and mortality in 500,511 Japanese adults aged 40-74 (nationwide health checkup cohort)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32269262/",
+   "quote": "A significant increase in the hazard ratio for all-cause mortality was noted with serum uric acid levels ≥ 7 mg/dL in men and ≥ 5 mg/dL in women.",
+   "note": "J-shaped relation. In women, adjusted all-cause mortality was higher from 5 mg/dL (HR 1.20 at 5.0-5.9) and below 2.9 mg/dL (HR 1.52, Table 3); the lowest-risk group was 4.0-4.9 mg/dL."
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 18,
+   "low": "2.7",
+   "high": "6.9",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 1187 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 18,
+   "age_to": 29,
+   "low": "2.7",
+   "high": "6.9",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 241 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 30,
+   "age_to": 39,
+   "low": "2.6",
+   "high": "6.7",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 241 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 40,
+   "age_to": 49,
+   "low": "2.6",
+   "high": "6.3",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 192 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 50,
+   "age_to": 59,
+   "low": "2.7",
+   "high": "7.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 171 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 60,
+   "age_to": 69,
+   "low": "2.6",
+   "high": "6.9",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 230 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 70,
+   "age_to": 79,
+   "low": "2.54",
+   "high": "7.5",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2011-2020P, 207 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 18,
+   "low": "3.7",
+   "high": "8.4",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 982 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 18,
+   "age_to": 29,
+   "low": "3.8",
+   "high": "7.9",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 213 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 30,
+   "age_to": 39,
+   "low": "3.4",
+   "high": "9.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 188 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 40,
+   "age_to": 49,
+   "low": "4.1",
+   "high": "8.1",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 178 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 50,
+   "age_to": 59,
+   "low": "4.257",
+   "high": "8.5",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2011-2020P, 687 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 60,
+   "age_to": 69,
+   "low": "3.6",
+   "high": "8.5",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 175 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 70,
+   "age_to": 79,
+   "low": "3.399",
+   "high": "8.4",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2011-2020P, 195 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  }
+ ],
+ "steps_read": [],
+ "diseases_and_bodies_from_memory": [
+  {
+   "test": "uric acid",
+   "disease": "Gout",
+   "mesh_code": "D006073",
+   "role": [
+    "follow_up",
+    "diagnosis"
+   ],
+   "bodies": [
+    {
+     "name": "European Alliance of Associations for Rheumatology",
+     "short": "EULAR",
+     "region": "europe",
+     "document": "Updated evidence-based recommendations for the management of gout",
+     "year": 2016,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American College of Rheumatology",
+     "short": "ACR",
+     "region": "us",
+     "document": "Guideline for the Management of Gout",
+     "year": 2020,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Society of Endocrinology",
+     "short": "CSE",
+     "region": "china",
+     "document": "Guideline for the diagnosis and management of hyperuricemia and gout in China",
+     "year": 2019,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "NG219 Gout: diagnosis and management",
+     "year": 2022,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "British Society for Rheumatology",
+     "short": "BSR",
+     "region": "GB",
+     "document": "Guideline for the management of gout",
+     "year": 2017,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Société Française de Rhumatologie",
+     "short": "SFR",
+     "region": "FR",
+     "document": "Recommendations for the management of gout: urate-lowering therapy",
+     "year": 2020,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world"
+   ]
+  },
+  {
+   "test": "uric acid",
+   "disease": "Hyperuricemia",
+   "mesh_code": "D033461",
+   "role": [
+    "diagnosis"
+   ],
+   "bodies": [
+    {
+     "name": "Chinese Society of Endocrinology",
+     "short": "CSE",
+     "region": "china",
+     "document": "Guideline for the diagnosis and management of hyperuricemia and gout in China",
+     "year": 2019,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world",
+    "europe",
+    "us"
+   ]
+  }
+ ],
+ "steps_from_memory": [
+  {
+   "test": "uric acid",
+   "has_mild_form": true,
+   "steps": [
+    {
+     "name": "Asymptomatic hyperuricaemia",
+     "kind": "early or mild form",
+     "body": "G-CAN (gout nomenclature consensus)",
+     "year": 2019,
+     "meaning": "risk of the disease",
+     "sure": "probable"
+    },
+    {
+     "name": "Gout",
+     "kind": "disease",
+     "body": "ACR/EULAR classification criteria",
+     "year": 2015,
+     "meaning": "",
+     "sure": "sure"
+    }
+   ],
+   "debate": "Gout is defined by crystals and clinical features, not by the blood level alone. The line for hyperuricaemia varies: some use the urate saturation point, others sex-specific laboratory ranges. ACR (2020) conditionally recommends against urate-lowering drugs for asymptomatic hyperuricaemia; Japanese guidance is more open to treatment in selected people."
+  }
+ ],
+ "persons_from_memory": [
+  {
+   "test": "Uric acid",
+   "person": "David Perlmutter",
+   "role": "doctor",
+   "low": null,
+   "high": 5.5,
+   "unit": "mg/dL",
+   "for_whom": "Adults generally",
+   "where_said": "Book: Drop Acid",
+   "year": 2022,
+   "sells": "Has sold or endorsed supplements",
+   "sure": "sure"
+  },
+  {
+   "test": "Uric acid",
+   "person": "Peter Attia",
+   "role": "doctor",
+   "low": null,
+   "high": 5,
+   "unit": "mg/dL",
+   "for_whom": "His patients / adults generally",
+   "where_said": "The Peter Attia Drive podcast, in discussions of uric acid; year not remembered",
+   "year": null,
+   "sells": "Runs a paid medical practice; co-founder of Biograph (testing clinic); has supplement company ties",
+   "sure": "probable"
+  },
+  {
+   "test": "Uric acid",
+   "person": "Casey Means",
+   "role": "doctor",
+   "low": null,
+   "high": 5,
+   "unit": "mg/dL",
+   "for_whom": "Men; her range for women is lower, about 2 to 4",
+   "where_said": "Book: Good Energy",
+   "year": 2024,
+   "sells": "Co-founder of Levels (glucose monitoring and lab tests)",
+   "sure": "probable"
+  }
+ ],
+ "specific_questions": [],
+ "compounds_in_evipedia": [
+  {
+   "compound": "celery_seed_extract",
+   "value": "Below 6 mg/dL (ACR gout treatment target)",
+   "why": "Expected to change",
+   "context": "ACR (American College of Rheumatology) target for gout ([FitzGerald 2020](https://pubmed.ncbi.nlm.nih.gov/32391934/)); member rheumatologists derive revenue from treating gout; standard reference range about 3.5–7.2 mg/dL, varying by laboratory and sex; applie"
+  },
+  {
+   "compound": "chlorella",
+   "value": "143–339 µmol/L in women, 202–417 µmol/L in men (standard reference range)",
+   "why": "Safety check: rose at high chlorella intake",
+   "context": "Range as quoted by [Sandgruber 2023](https://pubmed.ncbi.nlm.nih.gov/37049486/); in gout the treatment target is below 6 mg/dL ([FitzGerald 2020](https://pubmed.ncbi.nlm.nih.gov/32391934/)), set by the American College of Rheumatology, whose members derive no "
+  },
+  {
+   "compound": "dry_fasting",
+   "value": "Below 5.5 mg/dL",
+   "why": "Gout and stone risk",
+   "context": "Conventional up to 7.0 mg/dL (men) and 6.0 mg/dL (women); roughly doubled in a five-day dry fast ([Papagiannopoulos-Vatopaidinos et al., 2020](https://pubmed.ncbi.nlm.nih.gov/31958788/))"
+  },
+  {
+   "compound": "full_fasting",
+   "value": "3.5–7.2 mg/dL (standard reference range)",
+   "why": "Safety: expected to rise; matters with gout",
+   "context": "Rose in total-fasting patients ([Runcie 1969](https://pubmed.ncbi.nlm.nih.gov/5821185/)); dehydration raises values"
+  },
+  {
+   "compound": "avoiding_fructose",
+   "value": "3.5–5.5 mg/dL",
+   "why": "Fructose-driven urate",
+   "context": "Conventional upper limit about 7.0 mg/dL (men); avoid testing during a gout flare"
+  },
+  {
+   "compound": "d_ribose",
+   "value": "3.5–5.5 mg/dL",
+   "why": "Purine load",
+   "context": "Conventional up to about 7.0 mg/dL in men and 6.0 mg/dL in women; morning fasting sample"
+  },
+  {
+   "compound": "empagliflozin_vs_canagliflozin",
+   "value": "Men 3.4–7.0 mg/dL, women 2.4–6.0 mg/dL (standard reference range)",
+   "why": "Marker expected to change",
+   "context": "Expected to fall; morning fasting sample preferred"
+  },
+  {
+   "compound": "intermittent_fasting",
+   "value": "<5.5 mg/dL",
+   "why": "Gout and kidney stone risk",
+   "context": "Rises transiently during fasting; conventional upper limit about 7.0 mg/dL"
+  },
+  {
+   "compound": "niacin",
+   "value": "About 3.5–7.2 mg/dL (standard reference range)",
+   "why": "Safety check",
+   "context": "Most relevant with gout history; ranges vary by laboratory and sex."
+  },
+  {
+   "compound": "shilajit",
+   "value": "3.5–5.5 mg/dL",
+   "why": "Tracks the theoretical stone and gout concern",
+   "context": "Conventional upper limits reach 7.0 mg/dL in men and 6.0 mg/dL in women. Fasting draw; rises with dehydration and alcohol, so conditions are standardised between measurements"
+  },
+  {
+   "compound": "tetraselmis_chuii",
+   "value": "About 3.5–7.2 mg/dL (standard reference range)",
+   "why": "Safety check: rose in one trial",
+   "context": "Laboratory-specific range; higher in men; alcohol or heavy exercise before testing can raise values"
+  },
+  {
+   "compound": "topical_diazoxide_hair",
+   "value": "3.5–7.2 mg/dL (standard reference range)",
+   "why": "Safety check: detects hyperuricemia",
+   "context": "Lab ranges vary by sex and lab; non-fasting acceptable"
+  }
+ ]
+}

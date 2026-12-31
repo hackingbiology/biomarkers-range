@@ -1,0 +1,144 @@
+{
+ "test": "platelets",
+ "way": "full",
+ "day": "2026-12-31",
+ "model": "claude-opus-5-6",
+ "effort": "low",
+ "version": "0.3.0",
+ "prompt_sha256": "50f0d77ae3f763e358cee556b6664f8a1e858d523b5b74274a596b6e10dcb31d",
+ "agents_sha256": {
+  "creator": "2e5ac72a37a935d47c32665f94e11d1705ecfa00205681909fdf70339e581b03",
+  "auditor": "dcf545f422a7b006b95c7fc25dc2ce54b30f15ba91470d9b56d5eb0a770be948",
+  "fixer": "f6b26ad208e61d29a18c1cc5b5f4d8e14334353c5e94a2168abee63538b45980"
+ },
+ "read_by_a_person": false,
+ "steps": [
+  {
+   "role": "creator",
+   "turns": 204,
+   "usd": 2.45,
+   "minutes": 10.4,
+   "said": "e length.\n- **Judgement calls:** for the high-count limits and the French-speaking group's low-count limit I used the step `risk_factor`, because no step in `BR.md` fits them exactly.\n\nCREATED 66 rows"
+  },
+  {
+   "role": "auditor",
+   "turns": 66,
+   "usd": 1.28,
+   "minutes": 2.8,
+   "said": "AUDITED 9 fails"
+  },
+  {
+   "role": "fixer",
+   "turns": 78,
+   "usd": 0.89,
+   "minutes": 3.5,
+   "said": "FIXED 26"
+  },
+  {
+   "role": "auditor",
+   "turns": 91,
+   "usd": 1.56,
+   "minutes": 3.5,
+   "said": "uld not read the official version 6 of the side-effect grades or the 2021 international pregnancy guideline. Those limits still rest on second-hand sources, as the review itself says.\n\nAUDITED 6 fails"
+  },
+  {
+   "role": "fixer",
+   "turns": 67,
+   "usd": 1.06,
+   "minutes": 3.4,
+   "said": "dit had not criticised.\n\n`answers.json` explains two points: the wording of the liver relation, and the side-effect limit from version 6, kept because the official PDF still couldn't be read.\n\nFIXED 8"
+  },
+  {
+   "role": "auditor",
+   "turns": 94,
+   "usd": 1.68,
+   "minutes": 3.4,
+   "said": "Denmark.\n\n`false_rows` lists `fr-normal`, `et-cn-1000` and `et-cn-1500`. The two numbers the program flagged in the Chinese rows are correct; the source only prints them with a space.\n\nAUDITED 8 fails"
+  }
+ ],
+ "rounds": [
+  {
+   "round": 1,
+   "check": {
+    "rows": 66,
+    "proved_by_program": 64,
+    "quotation_not_found": 0,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 0,
+    "fields_wrong": 2,
+    "words": 1561
+   },
+   "pass": 48,
+   "na": 0,
+   "fail": [
+    "3.7",
+    "3.9",
+    "3.10",
+    "4.2",
+    "5.1",
+    "6.1",
+    "7.4",
+    "9.1",
+    "9.3"
+   ],
+   "left_out": [],
+   "false_rows": 10,
+   "missing": 6
+  },
+  {
+   "round": 2,
+   "check": {
+    "rows": 73,
+    "proved_by_program": 71,
+    "quotation_not_found": 0,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 0,
+    "fields_wrong": 2,
+    "words": 1529
+   },
+   "pass": 50,
+   "na": 1,
+   "fail": [
+    "2.5",
+    "3.10",
+    "6.1",
+    "8.1",
+    "9.1",
+    "10.3"
+   ],
+   "left_out": [],
+   "false_rows": 3,
+   "missing": 5
+  },
+  {
+   "round": 3,
+   "check": {
+    "rows": 85,
+    "proved_by_program": 83,
+    "quotation_not_found": 0,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 2,
+    "fields_wrong": 0,
+    "words": 1592
+   },
+   "pass": 48,
+   "na": 1,
+   "fail": [
+    "2.4",
+    "2.5",
+    "3.9",
+    "3.10",
+    "4.4",
+    "5.1",
+    "6.2",
+    "9.1"
+   ],
+   "left_out": [],
+   "false_rows": 3,
+   "missing": 3
+  }
+ ],
+ "usd": 8.92,
+ "best_round": 2,
+ "passed": false
+}

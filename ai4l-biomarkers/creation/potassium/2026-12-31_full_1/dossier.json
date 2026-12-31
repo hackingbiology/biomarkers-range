@@ -1,0 +1,374 @@
+{
+ "note": "Leads only. Open every source again.",
+ "checked_before": [
+  {
+   "kind": "optimal",
+   "sex": "any",
+   "low": "4",
+   "high": "4.5",
+   "unit": "mmol/L",
+   "said_by": "CKD Prognosis Consortium meta-analysis (lowest all-cause mortality 4.0-4.5 mmol/L; PMC5930249)",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5930249/",
+   "quote": "the lowest risk at serum potassium of 4–4.5 mmol/L"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 18,
+   "low": "3.5",
+   "high": "4.7",
+   "unit": "mmol/L",
+   "said_by": "NHANES 2021-2023, 1187 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 18,
+   "age_to": 29,
+   "low": "3.6",
+   "high": "4.6",
+   "unit": "mmol/L",
+   "said_by": "NHANES 2021-2023, 241 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 30,
+   "age_to": 39,
+   "low": "3.5",
+   "high": "4.8",
+   "unit": "mmol/L",
+   "said_by": "NHANES 2021-2023, 236 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 40,
+   "age_to": 49,
+   "low": "3.6",
+   "high": "4.5",
+   "unit": "mmol/L",
+   "said_by": "NHANES 2021-2023, 193 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 50,
+   "age_to": 59,
+   "low": "3.4",
+   "high": "4.7",
+   "unit": "mmol/L",
+   "said_by": "NHANES 2021-2023, 174 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 60,
+   "age_to": 69,
+   "low": "3.5",
+   "high": "4.8",
+   "unit": "mmol/L",
+   "said_by": "NHANES 2021-2023, 233 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 70,
+   "age_to": 79,
+   "low": "3.36",
+   "high": "4.7",
+   "unit": "mmol/L",
+   "said_by": "NHANES 2011-2020P, 207 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 18,
+   "low": "3.6",
+   "high": "4.7",
+   "unit": "mmol/L",
+   "said_by": "NHANES 2021-2023, 971 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 18,
+   "age_to": 29,
+   "low": "3.7",
+   "high": "4.7",
+   "unit": "mmol/L",
+   "said_by": "NHANES 2021-2023, 213 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 30,
+   "age_to": 39,
+   "low": "3.7",
+   "high": "4.5",
+   "unit": "mmol/L",
+   "said_by": "NHANES 2021-2023, 180 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 40,
+   "age_to": 49,
+   "low": "3.6",
+   "high": "4.7",
+   "unit": "mmol/L",
+   "said_by": "NHANES 2021-2023, 176 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 50,
+   "age_to": 59,
+   "low": "3.38",
+   "high": "4.8",
+   "unit": "mmol/L",
+   "said_by": "NHANES 2011-2020P, 686 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 60,
+   "age_to": 69,
+   "low": "3.6",
+   "high": "4.8",
+   "unit": "mmol/L",
+   "said_by": "NHANES 2021-2023, 176 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 70,
+   "age_to": 79,
+   "low": "3.58",
+   "high": "5.2",
+   "unit": "mmol/L",
+   "said_by": "NHANES 2011-2020P, 195 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  }
+ ],
+ "steps_read": [],
+ "diseases_and_bodies_from_memory": [
+  {
+   "test": "potassium",
+   "disease": "Hyperkalemia",
+   "mesh_code": "D006947",
+   "role": [
+    "diagnosis",
+    "danger",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "Kidney Disease: Improving Global Outcomes",
+     "short": "KDIGO",
+     "region": "world",
+     "document": "Potassium homeostasis and management of dyskalemia in kidney diseases: Controversies Conference conclusions",
+     "year": 2020,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Resuscitation Council",
+     "short": "ERC",
+     "region": "europe",
+     "document": "Guidelines: cardiac arrest in special circumstances",
+     "year": 2021,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Heart Association",
+     "short": "AHA",
+     "region": "us",
+     "document": "Guidelines for CPR and Emergency Cardiovascular Care: special circumstances",
+     "year": 2020,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Society of Nephrology",
+     "short": "CSN",
+     "region": "china",
+     "document": "Expert consensus on the management of serum potassium in patients with chronic kidney disease",
+     "year": 2020,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "UK Kidney Association",
+     "short": "UKKA",
+     "region": "GB",
+     "document": "Clinical Practice Guidelines: Treatment of Acute Hyperkalaemia in Adults",
+     "year": 2020,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": []
+  },
+  {
+   "test": "potassium",
+   "disease": "Hypokalemia",
+   "mesh_code": "D007008",
+   "role": [
+    "diagnosis",
+    "danger"
+   ],
+   "bodies": [
+    {
+     "name": "European Resuscitation Council",
+     "short": "ERC",
+     "region": "europe",
+     "document": "Guidelines: cardiac arrest in special circumstances",
+     "year": 2021,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world",
+    "us",
+    "china"
+   ]
+  }
+ ],
+ "steps_from_memory": [
+  {
+   "test": "potassium",
+   "has_mild_form": true,
+   "steps": [
+    {
+     "name": "Mild hyperkalaemia",
+     "kind": "early or mild form",
+     "body": "UK Kidney Association; European Resuscitation Council",
+     "year": 2021,
+     "meaning": "statistical band only",
+     "sure": "sure"
+    },
+    {
+     "name": "Moderate hyperkalaemia",
+     "kind": "disease",
+     "body": "UK Kidney Association; European Resuscitation Council",
+     "year": 2021,
+     "meaning": "",
+     "sure": "sure"
+    },
+    {
+     "name": "Severe hyperkalaemia",
+     "kind": "severe or danger",
+     "body": "UK Kidney Association; European Resuscitation Council",
+     "year": 2021,
+     "meaning": "",
+     "sure": "sure"
+    }
+   ],
+   "debate": "The starting line for hyperkalaemia differs between bodies. A KDIGO conference (2020) proposed grading acute severity by the ECG as well as the level. Low potassium is also commonly called mild, moderate or severe, but I recall no single body whose ladder is standard. The mild band marks severity, not a pre-disease."
+  }
+ ],
+ "persons_from_memory": [],
+ "specific_questions": [],
+ "compounds_in_evipedia": [
+  {
+   "compound": "acetate",
+   "value": "3.7–5.2 mmol/L (standard reference range)",
+   "why": "Safety check: electrolyte loss with high intake",
+   "context": "Range from [MedlinePlus potassium test](https://medlineplus.gov/ency/article/003484.htm), which notes it varies by laboratory; most relevant above 30 mL/day or with diuretics"
+  },
+  {
+   "compound": "aloe_vera",
+   "value": "3.5–5.0 mmol/L (standard reference range)",
+   "why": "Safety check: latex-related loss",
+   "context": "Part of an electrolyte panel; fist clenching during the draw can falsely raise results ([MedlinePlus potassium test](https://medlineplus.gov/lab-tests/potassium-blood-test/))"
+  },
+  {
+   "compound": "canagliflozin",
+   "value": "3.5–5.0 mmol/L (standard reference range)",
+   "why": "Safety check: rises with reduced kidney function",
+   "context": "Higher values with 300 mg in moderate kidney impairment ([Invokana label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b9057d3b-b104-4f09-8a61-c61ef9d4a3f3)); hemolyzed samples (damaged red cells release potassium) read falsely high"
+  },
+  {
+   "compound": "exogenous_lactate",
+   "value": "3.5–5.0 mmol/L (standard reference range)",
+   "why": "Safety check: falls as alkalinity drives potassium into cells, risking irregular heartbeat",
+   "context": "Fell to 3.3 mmol/L despite replacement during infusion ([Nalos 2014](https://pubmed.ncbi.nlm.nih.gov/24666826/)); best paired with magnesium and phosphate"
+  },
+  {
+   "compound": "full_fasting",
+   "value": "3.5–5.0 mmol/L (standard reference range)",
+   "why": "Safety: low values signal refeeding risk",
+   "context": "Low potassium before refeeding is a NICE high-risk criterion (review: [Mehanna 2008](https://pubmed.ncbi.nlm.nih.gov/18583681/)); pair with magnesium"
+  },
+  {
+   "compound": "ipamorelin",
+   "value": "3.5–5.0 mmol/L (standard reference range)",
+   "why": "Safety check: low values pause use",
+   "context": "Hypokalemia was more frequent in the ipamorelin surgical trial ([Beck 2014](https://pubmed.ncbi.nlm.nih.gov/25331030/)); check closely with diuretics"
+  },
+  {
+   "compound": "angelica_gigas_nakai",
+   "value": "3.5–5.0 mmol/L (standard reference range)",
+   "why": "Safety check: hypokalemia",
+   "context": "For diuretic users or anyone with palpitations; avoid hemolyzed (damaged-cell) samples"
+  },
+  {
+   "compound": "dasatinib_quercetin_senolytic",
+   "value": "4.0–4.5 mmol/L",
+   "why": "Low potassium amplifies QT prolongation",
+   "context": "Conventional range is 3.5–5.0 mmol/L, so a \"normal\" 3.6 is still below the functional band; avoid a tourniquet held long, which falsely raises the value"
+  },
+  {
+   "compound": "dry_fasting",
+   "value": "4.0–4.8 mmol/L",
+   "why": "Electrolyte balance",
+   "context": "Conventional 3.5–5.0 mmol/L; diuretics and ACE inhibitors (angiotensin-converting enzyme blockers) shift levels"
+  },
+  {
+   "compound": "evodia_rutaecarpa",
+   "value": "3.5–5.0 mmol/L (standard reference range)",
+   "why": "Safety check: low values amplify QT risk and pause use",
+   "context": "Measure with the electrocardiogram; diuretics (drugs that increase urine output) lower it"
+  },
+  {
+   "compound": "molecular_hydrogen",
+   "value": "3.5–5.0 mmol/L (standard reference range)",
+   "why": "Safety check: hyperkalemia with high-pH electrolyzed water",
+   "context": "Hemolyzed samples (red cells burst during the blood draw) falsely raise potassium; a recheck is informative in users of ACE inhibitors or spironolactone"
+  },
+  {
+   "compound": "ozone_autohemotherapy",
+   "value": "4.0–4.5 mmol/L",
+   "why": "Detects hyperkalemia from hemolysis",
+   "context": "Conventional range 3.5–5.0 mmol/L; hemolyzed samples read falsely high; pre-session checks if kidney function is reduced"
+  }
+ ]
+}

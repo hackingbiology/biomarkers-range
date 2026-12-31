@@ -1,0 +1,4 @@
+[
+{"id": "urrah-total", "kept_because": "check.json says low_included is empty. The abstract (https://pubmed.ncbi.nlm.nih.gov/31813345/) calls 4.7 mg/dL a cutoff and does not say whether 4.7 itself is included, so null is kept and explained in `place`. The new row urrah-cv (5.6 mg/dL) has the same null for the same reason."},
+{"id": "9.1", "kept_because": "Only the part about the floor: no disagreement on it was added, because the sources agree. The 2026 Chinese consensus says to avoid <180 μmol/L (https://pmc.ncbi.nlm.nih.gov/articles/PMC13544823/, Consensus 10.4), the 2026 Chinese guideline, through the news report, also gives <180 μmol/L (https://news.qq.com/rain/a/20261225A0EQWV00), and the 2024 update starts its goal range at 180 μmol/L (https://pmc.ncbi.nlm.nih.gov/articles/PMC12280528/). The other pairs named by the audit were added."}
+]

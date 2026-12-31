@@ -1,0 +1,141 @@
+{
+ "test": "igf-1",
+ "way": "full",
+ "day": "2026-12-31",
+ "model": "claude-opus-5-6",
+ "effort": "low",
+ "version": "0.3.0",
+ "prompt_sha256": "50f0d77ae3f763e358cee556b6664f8a1e858d523b5b74274a596b6e10dcb31d",
+ "agents_sha256": {
+  "creator": "2e5ac72a37a935d47c32665f94e11d1705ecfa00205681909fdf70339e581b03",
+  "auditor": "dcf545f422a7b006b95c7fc25dc2ce54b30f15ba91470d9b56d5eb0a770be948",
+  "fixer": "f6b26ad208e61d29a18c1cc5b5f4d8e14334353c5e94a2168abee63538b45980"
+ },
+ "read_by_a_person": false,
+ "steps": [
+  {
+   "role": "creator",
+   "turns": 172,
+   "usd": 2.23,
+   "minutes": 8.8,
+   "said": "st show notes.\n  - **Johnson:** it comes from a third-party copy of his page, which prints no unit.\n  - **Attia:** it comes from an automatic transcript whose key sentence is garbled.\n\nCREATED 48 rows"
+  },
+  {
+   "role": "auditor",
+   "turns": 55,
+   "usd": 1.14,
+   "minutes": 3.8,
+   "said": "some sources only as abstracts, including the 2025 document and the UK Biobank study. The −2 figure comes from a review that cites the guidelines, not from the guidelines themselves.\n\nAUDITED 11 fails"
+  },
+  {
+   "role": "fixer",
+   "turns": 92,
+   "usd": 1.41,
+   "minutes": 5.1,
+   "said": "FIXED 13"
+  },
+  {
+   "role": "auditor",
+   "turns": 81,
+   "usd": 1.36,
+   "minutes": 3.0,
+   "said": "d. |\n| 10.8 | The review has 1,633 words without tables; the limit is 1,600. |\n\n`audit.json` also lists one false row (`ghd-adult-aace`) and five missing sources with their addresses.\n\nAUDITED 8 fails"
+  },
+  {
+   "role": "fixer",
+   "turns": 53,
+   "usd": 1.0,
+   "minutes": 3.4,
+   "said": "stract, 20.3% for men and 13.8% for women, not the audit's 15% to 20%. Cao 2022 is only in `not_found`, because its abstract prints no limits and no full text was found.\n\nNo row was removed.\n\nFIXED 10"
+  },
+  {
+   "role": "auditor",
+   "turns": 83,
+   "usd": 1.48,
+   "minutes": 3.0,
+   "said": "ldren. The review says it found no Chinese consensus on this disease, but PubMed lists this guideline. I could not open its full text, so I don't know whether it gives an IGF-1 limit.\n\nAUDITED 1 fails"
+  }
+ ],
+ "rounds": [
+  {
+   "round": 1,
+   "check": {
+    "rows": 50,
+    "proved_by_program": 46,
+    "quotation_not_found": 0,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 0,
+    "fields_wrong": 4,
+    "words": 1538
+   },
+   "pass": 46,
+   "na": 0,
+   "fail": [
+    "2.5",
+    "3.9",
+    "3.10",
+    "4.4",
+    "5.1",
+    "5.4",
+    "8.1",
+    "8.2",
+    "8.3",
+    "9.1",
+    "10.3"
+   ],
+   "left_out": [],
+   "false_rows": 6,
+   "missing": 7
+  },
+  {
+   "round": 2,
+   "check": {
+    "rows": 70,
+    "proved_by_program": 63,
+    "quotation_not_found": 0,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 0,
+    "fields_wrong": 7,
+    "words": 1633
+   },
+   "pass": 49,
+   "na": 0,
+   "fail": [
+    "2.1",
+    "3.7",
+    "4.4",
+    "7.3",
+    "7.4",
+    "9.1",
+    "10.2",
+    "10.8"
+   ],
+   "left_out": [],
+   "false_rows": 1,
+   "missing": 5
+  },
+  {
+   "round": 3,
+   "check": {
+    "rows": 79,
+    "proved_by_program": 71,
+    "quotation_not_found": 0,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 0,
+    "fields_wrong": 8,
+    "words": 1463
+   },
+   "pass": 56,
+   "na": 0,
+   "fail": [
+    "9.1"
+   ],
+   "left_out": [],
+   "false_rows": 0,
+   "missing": 6
+  }
+ ],
+ "usd": 8.62,
+ "best_round": 3,
+ "passed": false
+}

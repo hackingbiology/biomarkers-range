@@ -1,0 +1,488 @@
+{
+ "note": "Leads only. Open every source again.",
+ "checked_before": [
+  {
+   "kind": "optimal",
+   "sex": "any",
+   "low": "200",
+   "high": "300",
+   "unit": "10^3/µL",
+   "said_by": "Rupa Health, Optimal Ranges (Labcorp column; Access Medical Labs and Boston Heart agree)",
+   "url": "https://www.rupahealth.com/optimal-ranges",
+   "quote": "Platelets x10E3/µL Labcorp Below Optimal: < 200.00 Above Optimal: > 300.00",
+   "note": "Outcome data show a U-shaped mortality curve; the lowest risk sits near the middle of the reference interval rather than at its edges."
+  }
+ ],
+ "steps_read": [],
+ "diseases_and_bodies_from_memory": [
+  {
+   "test": "platelets",
+   "disease": "Purpura, Thrombocytopenic, Idiopathic",
+   "mesh_code": "D016553",
+   "role": [
+    "diagnosis",
+    "danger",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "International Consensus Group on immune thrombocytopenia",
+     "short": "ICR",
+     "region": "world",
+     "document": "Updated international consensus report on the investigation and management of primary immune thrombocytopenia",
+     "year": 2019,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Society of Hematology",
+     "short": "ASH",
+     "region": "us",
+     "document": "Guidelines for immune thrombocytopenia",
+     "year": 2019,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Society of Hematology, Chinese Medical Association",
+     "short": "CSH",
+     "region": "china",
+     "document": "Chinese guideline on the diagnosis and management of adult primary immune thrombocytopenia",
+     "year": 2020,
+     "relation": "not known",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Deutsche Gesellschaft für Hämatologie und Medizinische Onkologie",
+     "short": "DGHO",
+     "region": "DE",
+     "document": "Onkopedia-Leitlinie Immunthrombozytopenie",
+     "year": 2021,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Haute Autorité de Santé",
+     "short": "HAS",
+     "region": "FR",
+     "document": "Protocole national de diagnostic et de soins: purpura thrombopénique immunologique",
+     "year": 2017,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "europe"
+   ]
+  },
+  {
+   "test": "platelets",
+   "disease": "Thrombocythemia, Essential",
+   "mesh_code": "D013920",
+   "role": [
+    "diagnosis",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "World Health Organization / International Agency for Research on Cancer",
+     "short": "WHO/IARC",
+     "region": "world",
+     "document": "WHO Classification of Haematolymphoid Tumours, 5th edition",
+     "year": 2022,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European LeukemiaNet",
+     "short": "ELN",
+     "region": "europe",
+     "document": "Philadelphia chromosome-negative classical myeloproliferative neoplasms: revised management recommendations",
+     "year": 2018,
+     "relation": "adopts the value of WHO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Comprehensive Cancer Network",
+     "short": "NCCN",
+     "region": "us",
+     "document": "Clinical Practice Guidelines in Oncology: Myeloproliferative Neoplasms",
+     "year": 2024,
+     "relation": "adopts the value of WHO and the International Consensus Classification",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Society of Hematology, Chinese Medical Association",
+     "short": "CSH",
+     "region": "china",
+     "document": "Chinese expert consensus on the diagnosis and treatment of essential thrombocythemia",
+     "year": 2016,
+     "relation": "adopts the value of WHO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": []
+  },
+  {
+   "test": "platelets",
+   "disease": "Pre-Eclampsia",
+   "mesh_code": "D011225",
+   "role": [
+    "diagnosis",
+    "danger"
+   ],
+   "bodies": [
+    {
+     "name": "International Society for the Study of Hypertension in Pregnancy",
+     "short": "ISSHP",
+     "region": "world",
+     "document": "Classification, diagnosis and management recommendations for international practice",
+     "year": 2021,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American College of Obstetricians and Gynecologists",
+     "short": "ACOG",
+     "region": "us",
+     "document": "Practice Bulletin 222: Gestational Hypertension and Preeclampsia",
+     "year": 2020,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Society of Obstetrics and Gynecology, Chinese Medical Association",
+     "short": "CSOG",
+     "region": "china",
+     "document": "Diagnosis and treatment of hypertension and pre-eclampsia in pregnancy: a clinical practice guideline in China",
+     "year": 2020,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "NG133 Hypertension in pregnancy: diagnosis and management",
+     "year": 2019,
+     "relation": "adopts the value of ISSHP",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "europe"
+   ]
+  }
+ ],
+ "steps_from_memory": [
+  {
+   "test": "platelets",
+   "has_mild_form": true,
+   "steps": [
+    {
+     "name": "Grade 1 platelet count decreased",
+     "kind": "early or mild form",
+     "body": "US National Cancer Institute (CTCAE v5)",
+     "year": 2017,
+     "meaning": "statistical band only",
+     "sure": "sure"
+    },
+    {
+     "name": "Grade 2 platelet count decreased",
+     "kind": "disease",
+     "body": "US National Cancer Institute (CTCAE v5)",
+     "year": 2017,
+     "meaning": "",
+     "sure": "sure"
+    },
+    {
+     "name": "Grade 3 platelet count decreased",
+     "kind": "severe or danger",
+     "body": "US National Cancer Institute (CTCAE v5)",
+     "year": 2017,
+     "meaning": "",
+     "sure": "sure"
+    },
+    {
+     "name": "Grade 4 platelet count decreased",
+     "kind": "severe or danger",
+     "body": "US National Cancer Institute (CTCAE v5)",
+     "year": 2017,
+     "meaning": "",
+     "sure": "sure"
+    }
+   ],
+   "debate": "CTCAE grades side effects of treatment and is not a general diagnostic ladder. The International Working Group on immune thrombocytopenia (2009) set its diagnostic line below the usual laboratory lower limit, so a slightly low count alone does not qualify. For high counts, WHO uses a line as one criterion for essential thrombocythaemia, but I know of no widely accepted official mild step."
+  }
+ ],
+ "persons_from_memory": [],
+ "specific_questions": [],
+ "compounds_in_evipedia": [
+  {
+   "compound": "17_dmag",
+   "value": "150–450 × 10⁹/L (standard reference range)",
+   "why": "Safety check: a fall stops or reduces exposure",
+   "context": "Grade 3 or 4 thrombocytopenia in 4% of patients ([Ramanathan 2010](https://pubmed.ncbi.nlm.nih.gov/20177028/)); bone marrow toxicity dose-limiting in animals ([Glaze 2005](https://pubmed.ncbi.nlm.nih.gov/15986212/)). Drawn with the full blood count"
+  },
+  {
+   "compound": "cryotherapy",
+   "value": "150–400 ×10⁹/L (standard reference range)",
+   "why": "Safety check: <50 ×10⁹/L excludes chamber use",
+   "context": "Part of a complete blood count; threshold from the practitioner-led panel ([Capodaglio et al., 2025](https://pubmed.ncbi.nlm.nih.gov/40303546/))"
+  },
+  {
+   "compound": "danshen",
+   "value": "150–450 × 10⁹/L (standard reference range)",
+   "why": "Safety check: thrombocytopenia reported with Danshen injection",
+   "context": "Part of a complete blood count; no fasting needed; pair with clotting tests if on antiplatelet drugs; thrombocytopenia with depside salt injection reported in spontaneous-report data ([Chang 2014](https://pubmed.ncbi.nlm.nih.gov/25618981/))"
+  },
+  {
+   "compound": "daraxonrasib_afatinib_sd_36_cancer",
+   "value": "150–400 × 10⁹/L (standard reference range)",
+   "why": "Safety check: relevant to the documented bleeding excess",
+   "context": "Fell in 45% versus 58% on chemotherapy ([Rasonque label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=13a65923-d072-4dac-8620-8eabbf8c3641)); relevant before any procedure"
+  },
+  {
+   "compound": "dfpp_vs_tpe",
+   "value": "150–450 ×10⁹/L (standard reference range)",
+   "why": "Safety check: TPE lowers platelets more",
+   "context": "Part of a complete blood count; per-session fall larger with TPE ([Moranne 2026](https://pubmed.ncbi.nlm.nih.gov/42844560/))"
+  },
+  {
+   "compound": "edta_chelation_vascular",
+   "value": "Hold below 100,000 or after a 50% fall (TACT protocol)",
+   "why": "Safety check: heparin is omitted",
+   "context": "([Lamas 2012](https://pubmed.ncbi.nlm.nih.gov/22172430/))"
+  },
+  {
+   "compound": "hydroxocobalamin",
+   "value": "150–400 × 10⁹/L (standard reference range)",
+   "why": "Safety check: reactive thrombocytosis",
+   "context": "Monitored during the first weeks in megaloblastic anemia ([UK SmPC Neo-Cytamen](https://www.medicines.org.uk/emc/product/9746/smpc))"
+  },
+  {
+   "compound": "jiaogulan",
+   "value": "150–450 × 10⁹/L (standard reference range)",
+   "why": "Safety check: a fall stops use",
+   "context": "Part of the CBC (complete blood count); basis is the reported thrombocytopenia case ([Ding 2025](https://pubmed.ncbi.nlm.nih.gov/40779472/))"
+  },
+  {
+   "compound": "navitoclax_senolytic",
+   "value": "At or above 75 × 10⁹/L to continue dose escalation ([Harrison 2022](https://pubmed.ncbi.nlm.nih.gov/35180010/))",
+   "why": "Safety check: the dose-limiting toxicity, and the value that stops or reduces use",
+   "context": "Threshold is the trial escalation rule from Harrison's phase 2 ([Harrison 2022](https://pubmed.ncbi.nlm.nih.gov/35180010/)), not a reference range; the standard reference range is 150-450 × 10⁹/L. No fasting needed"
+  },
+  {
+   "compound": "niacin",
+   "value": "150–450 ×10³/µL (standard reference range)",
+   "why": "Safety check",
+   "context": "Only with anticoagulant or antiplatelet therapy, paired with prothrombin time; niacin lowers platelets ([Niaspan label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0dd18020-c211-423d-b3d8-a926ae626e14))."
+  },
+  {
+   "compound": "niacinamide",
+   "value": "150–450 ×10⁹/L (standard reference range)",
+   "why": "Safety check: falls with nicotinamide in kidney failure",
+   "context": "Part of a complete blood count; no fasting needed; most relevant with low eGFR or on dialysis ([Ketteler 2023](https://pubmed.ncbi.nlm.nih.gov/35751625/))"
+  },
+  {
+   "compound": "p7c3",
+   "value": "150–400 × 10⁹/L (standard reference range)",
+   "why": "Safety check: a fall stops use",
+   "context": "Marrow is a high-turnover tissue dependent on this recycling pathway, and human blood-count effects of activating it are unmeasured, per a systematic review ([Chen 2026](https://pubmed.ncbi.nlm.nih.gov/42698301/)). Draw as part of the full count"
+  },
+  {
+   "compound": "pai_1_inhibitors",
+   "value": "150–450 ×10⁹/L (standard reference range)",
+   "why": "Safety check — a low count compounds bleeding exposure",
+   "context": "Part of a complete blood count, the standard panel of blood cell measures. Lymphopenia, a low lymphocyte count, was a drug-related event in the leukemia trial ([Takahashi 2023](https://pubmed.ncbi.nlm.nih.gov/36151699/))"
+  },
+  {
+   "compound": "panax_notoginseng",
+   "value": "150,000–400,000 per microliter (standard reference range)",
+   "why": "Safety check: low counts add to antiplatelet bleeding risk",
+   "context": "No fasting needed; bleeding risk rises below 50,000 ([MedlinePlus platelet count](https://medlineplus.gov/ency/article/003647.htm)); pair with INR in warfarin users"
+  },
+  {
+   "compound": "piracetam",
+   "value": "150–450 × 10⁹/L (standard reference range)",
+   "why": "Safety check; low count stops use",
+   "context": "Part of a complete blood count; rechecked if bruising appears; immune thrombocytopenia has been reported ([Deeren 2011](https://pubmed.ncbi.nlm.nih.gov/21789794/))"
+  },
+  {
+   "compound": "sodium_oligomannate",
+   "value": "150–450 × 10⁹/L (standard reference range)",
+   "why": "Safety check: one discontinuation for low platelets",
+   "context": "Discontinuation reported in [NMPA label Jiuqiyi](https://www.yao86.com/%E8%A5%BF%E8%8D%AF/%E7%94%98%E9%9C%B2%E7%89%B9%E9%92%A0%E8%83%B6%E5%9B%8A); part of a complete blood count"
+  },
+  {
+   "compound": "stem_cell_educator_therapy",
+   "value": "150–400 × 10⁹/L (standard reference range)",
+   "why": "Safety check: apheresis blood-cell loss",
+   "context": "Part of a complete blood count; check before and 24 hours after; source [MedlinePlus platelet count](https://medlineplus.gov/ency/article/003647.htm)"
+  },
+  {
+   "compound": "therapeutic_plasma_exchange",
+   "value": "150–450 ×10⁹/L (standard reference range)",
+   "why": "Safety check: platelets can fall after exchange",
+   "context": "Platelet count did not change across AMBAR, which postponed sessions below 100 ×10⁹/L ([Grifols 2023](https://pubmed.ncbi.nlm.nih.gov/37211527/))"
+  },
+  {
+   "compound": "uv_blood_irradiation",
+   "value": "150–450 × 10⁹/L (standard reference range)",
+   "why": "Safety: a fall signals heparin-induced thrombocytopenia (HIT)",
+   "context": "HIT defined as a drop below 50% of baseline or below 100 × 10⁹/L plus a positive laboratory HIT test in a meta-analysis ([Martel 2005](https://pubmed.ncbi.nlm.nih.gov/15985543/)); no fasting needed"
+  },
+  {
+   "compound": "ace_031_muscle",
+   "value": "150–400 × 10⁹/L (standard reference range)",
+   "why": "Safety check: identifies reduced capacity to stop the bleeding this compound provokes",
+   "context": "Non-fasting. Part of the same full blood count as haemoglobin, so no extra draw is needed"
+  },
+  {
+   "compound": "adamax",
+   "value": "150–450 × 10⁹/L (standard reference range)",
+   "why": "Safety check: falling platelets would compound the antiplatelet effect seen in rats and prompt stopping",
+   "context": "No fasting needed; pair with the clotting time below. Repeated bruising matters even with a normal count"
+  },
+  {
+   "compound": "bromelain",
+   "value": "175-250 x 10⁹/L",
+   "why": "Bleeding safety margin",
+   "context": "Conventional range 150-450 x 10⁹/L; drawn as part of a full blood count, best paired with the clotting studies below"
+  },
+  {
+   "compound": "dang_shen",
+   "value": "150–450 × 10⁹/L (standard reference range)",
+   "why": "Safety check: bleeding tendency",
+   "context": "Part of the complete blood count, which also reports white-cell counts relevant to chemotherapy settings"
+  },
+  {
+   "compound": "dasatinib_quercetin_senolytic",
+   "value": "200–350 × 10⁹/L",
+   "why": "Dasatinib's most ranked blood toxicity",
+   "context": "Below 150 is grounds to defer a cycle; no fasting needed"
+  },
+  {
+   "compound": "electroacupuncture",
+   "value": "150–450 × 10⁹/L (standard reference range)",
+   "why": "Safety check: low counts raise needle-site bleeding",
+   "context": "Relevant during chemotherapy; pair with international normalized ratio (a clotting-time test) for warfarin users"
+  },
+  {
+   "compound": "etomerzol",
+   "value": "150–450 ×10⁹/L (standard reference range)",
+   "why": "Safety check: platelet swings in rats and bleeding risk",
+   "context": "Part of complete blood count; a value below 100 ×10⁹/L is the stopping threshold"
+  },
+  {
+   "compound": "evening_primrose_oil",
+   "value": "150–450 × 10³/µL (standard reference range)",
+   "why": "Safety check: low counts add bleeding risk",
+   "context": "Part of a complete blood count; recheck if bruising appears"
+  },
+  {
+   "compound": "flossing",
+   "value": "150–450 × 10⁹/L (standard reference range)",
+   "why": "Safety check: a very low count pauses flossing",
+   "context": "No flossing-specific threshold exists; result comes from the treating clinician"
+  },
+  {
+   "compound": "foxo4_dri",
+   "value": "150–450 × 10⁹/L (standard reference range)",
+   "why": "Safety check: severe platelet loss is the known toxicity of another senolytic class, and platelets were the tolerability check in the animal work; a fall stops use",
+   "context": "Drawn in EDTA tubes (EDTA = the tube additive that stops the sample clotting); platelet clumping can falsely lower the result, so a low value is repeated before acting on it"
+  },
+  {
+   "compound": "htert_gene_therapy",
+   "value": "200–350 × 10⁹/L",
+   "why": "Early signal of thrombotic microangiopathy",
+   "context": "Paired with lactate dehydrogenase and a blood film; a falling trend matters more than any single value, even one inside the reference range"
+  },
+  {
+   "compound": "idebenone",
+   "value": "150–450 × 10⁹/L (standard reference range)",
+   "why": "Safety check: thrombocytopenia reports",
+   "context": "Same blood draw as the neutrophil count"
+  },
+  {
+   "compound": "nobiletin",
+   "value": "150–450 × 10⁹/L (standard reference range)",
+   "why": "Safety check: low counts add to antiplatelet risk",
+   "context": "Part of a complete blood count; no fasting needed"
+  },
+  {
+   "compound": "ozone_autohemotherapy",
+   "value": "200,000–350,000/µL",
+   "why": "Detects bleeding risk",
+   "context": "Conventional range 150,000–450,000/µL; treatment is withheld below 50,000/µL"
+  },
+  {
+   "compound": "pdrn_hair",
+   "value": "150–400 × 10⁹/L",
+   "why": "Bleeding risk from scalp injections",
+   "context": "Same as conventional range; below 50 × 10⁹/L avoid injections"
+  },
+  {
+   "compound": "pinealon",
+   "value": "Men 135–317 ×10⁹/L; women 157–371 ×10⁹/L (standard reference range)",
+   "why": "Safety check: falling values stop use",
+   "context": "Drawn with the white-cell count; compare with own baseline"
+  },
+  {
+   "compound": "platelet_rich_plasma_skin",
+   "value": "200–350 ×10³/µL",
+   "why": "Sets concentrate strength",
+   "context": "Conventional range 150–400 ×10³/µL; below 100 ×10³/µL treatment is avoided; no fasting needed"
+  },
+  {
+   "compound": "procyanidin_c1_senolytic",
+   "value": "150-400 × 10⁹/L (standard reference range)",
+   "why": "Safety check: other senolytics lower platelets, and this compound class inhibits platelets in laboratory tests",
+   "context": "Part of a complete blood count; check before surgery and before starting anticoagulants"
+  },
+  {
+   "compound": "rolfing",
+   "value": "150–400 × 10⁹/L",
+   "why": "Bleeding and bruising risk",
+   "context": "Same as conventional range; below 50 × 10⁹/L excludes deep work"
+  },
+  {
+   "compound": "saffron_extract",
+   "value": "150–450 × 10⁹/L (standard reference range)",
+   "why": "Safety check; decreased at high doses",
+   "context": "Part of the complete blood count; pair with hemoglobin."
+  },
+  {
+   "compound": "safranal",
+   "value": "150–450 × 10⁹/L (standard reference range)",
+   "why": "Safety check: saffron slightly lowered platelets",
+   "context": "Part of a complete blood count; no fasting needed; paired with clotting tests in those on anticoagulants"
+  }
+ ]
+}

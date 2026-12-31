@@ -1,0 +1,195 @@
+{
+ "note": "Leads only. Open every source again.",
+ "checked_before": [
+  {
+   "kind": "optimal",
+   "sex": "any",
+   "low": "9.2",
+   "high": "9.9",
+   "unit": "mg/dL",
+   "said_by": "Hou et al. 2023, Front Nutr (NHANES 1999-2018, 51,042 adults; L-shaped serum calcium mortality; lower bound) / Rupa Health, Optimal Ranges, Access Medical Labs column (upper bound)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36687714/",
+   "quote": "Compared with participants in the first quartile (Q1) of serum calcium level [≤2.299 mmol/L], the risk of all-cause mortality was lower for participants in the second quartile (Q2) [2.300-2.349 mmol/L] / Calcium mg/dL Access Medical Labs Below Optimal: < 8.60 Above Optimal: > 9.90",
+   "note": "Total serum calcium. Lower bound: all-cause mortality is higher in the bottom quartile (≤2.299 mmol/L); 2.300 mmol/L = 9.2 mg/dL at 0.25 mmol/L per mg/dL. Mortality did not change further above the median (2.350 mmol/L, 9.4 mg/dL). No outcome source supports a higher upper bound."
+  }
+ ],
+ "steps_read": [],
+ "diseases_and_bodies_from_memory": [
+  {
+   "test": "calcium",
+   "disease": "Hyperparathyroidism, Primary",
+   "mesh_code": "D049950",
+   "role": [
+    "diagnosis",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "Fifth International Workshop on Primary Hyperparathyroidism",
+     "short": "Fifth International Workshop",
+     "region": "world",
+     "document": "Evaluation and Management of Primary Hyperparathyroidism: summary statement and guidelines",
+     "year": 2022,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Association of Endocrine Surgeons",
+     "short": "AAES",
+     "region": "us",
+     "document": "Guidelines for Definitive Management of Primary Hyperparathyroidism",
+     "year": 2016,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Society of Osteoporosis and Bone Mineral Research",
+     "short": "CSOBMR",
+     "region": "china",
+     "document": "Guideline for the diagnosis and treatment of primary hyperparathyroidism",
+     "year": 2014,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "NG132 Hyperparathyroidism (primary): diagnosis, assessment and initial management",
+     "year": 2019,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "europe"
+   ]
+  },
+  {
+   "test": "calcium",
+   "disease": "Hypercalcemia",
+   "mesh_code": "D006934",
+   "role": [
+    "danger",
+    "diagnosis"
+   ],
+   "bodies": [
+    {
+     "name": "Endocrine Society",
+     "short": "ES",
+     "region": "us",
+     "document": "Treatment of Hypercalcemia of Malignancy in Adults: clinical practice guideline",
+     "year": 2023,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Society for Endocrinology",
+     "short": "SfE",
+     "region": "GB",
+     "document": "Emergency guidance: acute hypercalcaemia in adult patients",
+     "year": 2016,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world",
+    "europe",
+    "china"
+   ]
+  },
+  {
+   "test": "calcium",
+   "disease": "Hypocalcemia",
+   "mesh_code": "D006996",
+   "role": [
+    "danger",
+    "diagnosis"
+   ],
+   "bodies": [
+    {
+     "name": "Society for Endocrinology",
+     "short": "SfE",
+     "region": "GB",
+     "document": "Emergency guidance: emergency management of acute hypocalcaemia in adult patients",
+     "year": 2016,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world",
+    "europe",
+    "us",
+    "china"
+   ]
+  }
+ ],
+ "steps_from_memory": [
+  {
+   "test": "calcium",
+   "has_mild_form": true,
+   "steps": [
+    {
+     "name": "Mild hypercalcaemia",
+     "kind": "early or mild form",
+     "body": "Society for Endocrinology (UK)",
+     "year": 2016,
+     "meaning": "disease without symptoms",
+     "sure": "guess"
+    },
+    {
+     "name": "Moderate hypercalcaemia",
+     "kind": "disease",
+     "body": "Society for Endocrinology (UK)",
+     "year": 2016,
+     "meaning": "",
+     "sure": "guess"
+    },
+    {
+     "name": "Severe hypercalcaemia",
+     "kind": "severe or danger",
+     "body": "Society for Endocrinology (UK)",
+     "year": 2016,
+     "meaning": "",
+     "sure": "probable"
+    },
+    {
+     "name": "Mild hypocalcaemia",
+     "kind": "early or mild form",
+     "body": "Society for Endocrinology (UK)",
+     "year": 2016,
+     "meaning": "disease without symptoms",
+     "sure": "probable"
+    },
+    {
+     "name": "Severe hypocalcaemia",
+     "kind": "severe or danger",
+     "body": "Society for Endocrinology (UK)",
+     "year": 2016,
+     "meaning": "",
+     "sure": "probable"
+    }
+   ],
+   "debate": "No universal ladder; the mild, moderate and severe bands vary between sources, and symptoms and speed of change also count. CTCAE uses its own numbered grades. A separate early form, normocalcaemic primary hyperparathyroidism, is recognised by the International Workshop on primary hyperparathyroidism (2022), but it is defined by raised parathyroid hormone with normal calcium."
+  }
+ ],
+ "persons_from_memory": [],
+ "specific_questions": [],
+ "compounds_in_evipedia": []
+}

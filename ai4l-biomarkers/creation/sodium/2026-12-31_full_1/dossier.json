@@ -1,0 +1,274 @@
+{
+ "note": "Leads only. Open every source again.",
+ "checked_before": [
+  {
+   "kind": "optimal",
+   "sex": "any",
+   "low": "138",
+   "high": "142",
+   "unit": "mmol/L",
+   "said_by": "Rupa Health, Optimal Ranges (Labcorp column; Access Medical Labs and Boston Heart agree)",
+   "url": "https://www.rupahealth.com/optimal-ranges",
+   "quote": "Sodium mmol/L Labcorp Below Optimal: < 138.00 Above Optimal: > 142.00"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 18,
+   "low": "135.0",
+   "high": "143.0",
+   "unit": "mmol/L",
+   "said_by": "NHANES 2021-2023, 1201 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 18,
+   "age_to": 29,
+   "low": "136.0",
+   "high": "141.0",
+   "unit": "mmol/L",
+   "said_by": "NHANES 2021-2023, 246 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 30,
+   "age_to": 39,
+   "low": "135.0",
+   "high": "142.0",
+   "unit": "mmol/L",
+   "said_by": "NHANES 2021-2023, 241 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 40,
+   "age_to": 49,
+   "low": "136.0",
+   "high": "143.0",
+   "unit": "mmol/L",
+   "said_by": "NHANES 2021-2023, 195 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 50,
+   "age_to": 59,
+   "low": "136.0",
+   "high": "144.0",
+   "unit": "mmol/L",
+   "said_by": "NHANES 2021-2023, 174 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 60,
+   "age_to": 69,
+   "low": "135.0",
+   "high": "144.0",
+   "unit": "mmol/L",
+   "said_by": "NHANES 2021-2023, 233 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 70,
+   "age_to": 79,
+   "low": "135.0",
+   "high": "144.0",
+   "unit": "mmol/L",
+   "said_by": "NHANES 2011-2020P, 207 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 18,
+   "low": "136.0",
+   "high": "143.0",
+   "unit": "mmol/L",
+   "said_by": "NHANES 2021-2023, 987 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 18,
+   "age_to": 29,
+   "low": "136.0",
+   "high": "143.0",
+   "unit": "mmol/L",
+   "said_by": "NHANES 2021-2023, 214 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 30,
+   "age_to": 39,
+   "low": "137.0",
+   "high": "143.0",
+   "unit": "mmol/L",
+   "said_by": "NHANES 2021-2023, 189 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 40,
+   "age_to": 49,
+   "low": "136.0",
+   "high": "143.0",
+   "unit": "mmol/L",
+   "said_by": "NHANES 2021-2023, 178 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 50,
+   "age_to": 59,
+   "low": "136.0",
+   "high": "143.0",
+   "unit": "mmol/L",
+   "said_by": "NHANES 2021-2023, 120 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 60,
+   "age_to": 69,
+   "low": "136.0",
+   "high": "144.0",
+   "unit": "mmol/L",
+   "said_by": "NHANES 2021-2023, 177 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 70,
+   "age_to": 79,
+   "low": "135.0",
+   "high": "144.0",
+   "unit": "mmol/L",
+   "said_by": "NHANES 2011-2020P, 195 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  }
+ ],
+ "steps_read": [],
+ "diseases_and_bodies_from_memory": [
+  {
+   "test": "sodium",
+   "disease": "Hyponatremia",
+   "mesh_code": "D007010",
+   "role": [
+    "diagnosis",
+    "danger",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "European Society of Intensive Care Medicine / European Society of Endocrinology / European Renal Association - European Dialysis and Transplant Association",
+     "short": "ESICM/ESE/ERA-EDTA",
+     "region": "europe",
+     "document": "Clinical practice guideline on diagnosis and treatment of hyponatraemia",
+     "year": 2014,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Hyponatremia Expert Panel (United States)",
+     "short": "Expert Panel",
+     "region": "us",
+     "document": "Diagnosis, evaluation, and treatment of hyponatremia: expert panel recommendations",
+     "year": 2013,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Society for Endocrinology",
+     "short": "SfE",
+     "region": "GB",
+     "document": "Emergency guidance: emergency management of severe symptomatic hyponatraemia in adult patients",
+     "year": 2016,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world",
+    "china"
+   ]
+  }
+ ],
+ "steps_from_memory": [
+  {
+   "test": "sodium",
+   "has_mild_form": true,
+   "steps": [
+    {
+     "name": "Mild hyponatraemia",
+     "kind": "early or mild form",
+     "body": "ESICM/ESE/ERA-EDTA (European guideline)",
+     "year": 2014,
+     "meaning": "statistical band only",
+     "sure": "sure"
+    },
+    {
+     "name": "Moderate hyponatraemia",
+     "kind": "disease",
+     "body": "ESICM/ESE/ERA-EDTA (European guideline)",
+     "year": 2014,
+     "meaning": "",
+     "sure": "sure"
+    },
+    {
+     "name": "Profound hyponatraemia",
+     "kind": "severe or danger",
+     "body": "ESICM/ESE/ERA-EDTA (European guideline)",
+     "year": 2014,
+     "meaning": "",
+     "sure": "sure"
+    }
+   ],
+   "debate": "The European guideline says 'profound' for the level and keeps 'severe' for symptoms; many other sources say 'severe' for the level, sometimes with a different line. Even mild chronic hyponatraemia is associated with falls and fractures. I know of no equally accepted ladder for high sodium."
+  }
+ ],
+ "persons_from_memory": [],
+ "specific_questions": [],
+ "compounds_in_evipedia": [
+  {
+   "compound": "daraxonrasib_afatinib_sd_36_cancer",
+   "value": "135–145 mmol/L (standard reference range)",
+   "why": "Safety check: fell more often than on chemotherapy",
+   "context": "Fell in 36% versus 30% on chemotherapy ([Rasonque label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=13a65923-d072-4dac-8620-8eabbf8c3641)); falls further with severe diarrhoea"
+  },
+  {
+   "compound": "exogenous_lactate",
+   "value": "135–145 mmol/L (standard reference range)",
+   "why": "Safety check: a hypertonic sodium load raises it, and the rise sets the dose ceiling",
+   "context": "Rose about 10 mmol/L over 24 hours of infusion ([Nalos 2014](https://pubmed.ncbi.nlm.nih.gov/24666826/)); venous or arterial sample, no fasting needed; best paired with osmolality"
+  },
+  {
+   "compound": "full_fasting",
+   "value": "135–145 mmol/L (standard reference range)",
+   "why": "Safety: hyponatremia stops the fast",
+   "context": "Grade 4 hyponatremia occurred on day 9 of a supervised fast ([Finnell 2018](https://pubmed.ncbi.nlm.nih.gov/29458369/)); pair with chloride"
+  }
+ ]
+}

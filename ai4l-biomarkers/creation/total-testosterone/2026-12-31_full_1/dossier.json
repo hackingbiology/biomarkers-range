@@ -1,0 +1,622 @@
+{
+ "note": "Leads only. Open every source again.",
+ "checked_before": [
+  {
+   "kind": "reference_interval",
+   "sex": "male",
+   "age_from": 20,
+   "age_to": 24,
+   "low": "409",
+   "high": "900",
+   "unit": "ng/dL",
+   "said_by": "Zhu et al. 2022, J Urol (NHANES 2011-2016, 1,486 men; age-specific low-testosterone cutoffs = lower bound of the AUA middle tertile) / Lamkin Clinic functional optimal range (upper bound)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36282060/",
+   "quote": "Age-specific middle tertile levels were 409-558 ng/dL (20-24 years old) / FM Optimal (M) 500 to 900 ng/dL",
+   "note": "Lower bound: age-specific cutoff for low testosterone (bottom of the NHANES middle tertile, morning samples). Upper bound: Lamkin Clinic functional optimum, not age-specific."
+  },
+  {
+   "kind": "reference_interval",
+   "sex": "male",
+   "age_from": 25,
+   "age_to": 29,
+   "low": "413",
+   "high": "900",
+   "unit": "ng/dL",
+   "said_by": "Zhu et al. 2022, J Urol (NHANES 2011-2016, 1,486 men; age-specific low-testosterone cutoffs = lower bound of the AUA middle tertile) / Lamkin Clinic functional optimal range (upper bound)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36282060/",
+   "quote": "413-575 ng/dL (25-29 years old) / FM Optimal (M) 500 to 900 ng/dL",
+   "note": "Lower bound: age-specific cutoff for low testosterone (bottom of the NHANES middle tertile, morning samples). Upper bound: Lamkin Clinic functional optimum, not age-specific."
+  },
+  {
+   "kind": "reference_interval",
+   "sex": "male",
+   "age_from": 30,
+   "age_to": 34,
+   "low": "359",
+   "high": "900",
+   "unit": "ng/dL",
+   "said_by": "Zhu et al. 2022, J Urol (NHANES 2011-2016, 1,486 men; age-specific low-testosterone cutoffs = lower bound of the AUA middle tertile) / Lamkin Clinic functional optimal range (upper bound)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36282060/",
+   "quote": "359-498 ng/dL (30-34 years old) / FM Optimal (M) 500 to 900 ng/dL",
+   "note": "Lower bound: age-specific cutoff for low testosterone (bottom of the NHANES middle tertile, morning samples). Upper bound: Lamkin Clinic functional optimum, not age-specific."
+  },
+  {
+   "kind": "reference_interval",
+   "sex": "male",
+   "age_from": 35,
+   "age_to": 39,
+   "low": "352",
+   "high": "900",
+   "unit": "ng/dL",
+   "said_by": "Zhu et al. 2022, J Urol (NHANES 2011-2016, 1,486 men; age-specific low-testosterone cutoffs = lower bound of the AUA middle tertile) / Lamkin Clinic functional optimal range (upper bound)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36282060/",
+   "quote": "352-478 ng/dL (35-39 years old) / FM Optimal (M) 500 to 900 ng/dL",
+   "note": "Lower bound: age-specific cutoff for low testosterone (bottom of the NHANES middle tertile, morning samples). Upper bound: Lamkin Clinic functional optimum, not age-specific."
+  },
+  {
+   "kind": "reference_interval",
+   "sex": "male",
+   "age_from": 40,
+   "age_to": 49,
+   "low": "251",
+   "high": "914",
+   "unit": "ng/dL",
+   "said_by": "Mohr et al. 2005, Clin Endocrinol (Massachusetts Male Ageing Study; apparently healthy men, 2.5th-97.5th percentile by decade)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15638872/",
+   "quote": "Ninety-five percent of apparently healthy men in their 40s, 50s, 60s and 70s would be expected to have total T in the range (2.5-97.5th percentile): 8.7-31.7, 7.5-30.4, 6.8-29.8 and 5.4-28.4 nm (251-914, 216-876, 196-859, 156-818 ng/dl), respectively.",
+   "note": "Apparently healthy men: no self-reported chronic disease, BMI ≤29 kg/m², nonsmoking; samples within 4 h of waking."
+  },
+  {
+   "kind": "reference_interval",
+   "sex": "male",
+   "age_from": 50,
+   "age_to": 59,
+   "low": "216",
+   "high": "876",
+   "unit": "ng/dL",
+   "said_by": "Mohr et al. 2005, Clin Endocrinol (Massachusetts Male Ageing Study; apparently healthy men, 2.5th-97.5th percentile by decade)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15638872/",
+   "quote": "Ninety-five percent of apparently healthy men in their 40s, 50s, 60s and 70s would be expected to have total T in the range (2.5-97.5th percentile): 8.7-31.7, 7.5-30.4, 6.8-29.8 and 5.4-28.4 nm (251-914, 216-876, 196-859, 156-818 ng/dl), respectively.",
+   "note": "Apparently healthy men: no self-reported chronic disease, BMI ≤29 kg/m², nonsmoking; samples within 4 h of waking."
+  },
+  {
+   "kind": "reference_interval",
+   "sex": "male",
+   "age_from": 60,
+   "age_to": 69,
+   "low": "196",
+   "high": "859",
+   "unit": "ng/dL",
+   "said_by": "Mohr et al. 2005, Clin Endocrinol (Massachusetts Male Ageing Study; apparently healthy men, 2.5th-97.5th percentile by decade)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15638872/",
+   "quote": "Ninety-five percent of apparently healthy men in their 40s, 50s, 60s and 70s would be expected to have total T in the range (2.5-97.5th percentile): 8.7-31.7, 7.5-30.4, 6.8-29.8 and 5.4-28.4 nm (251-914, 216-876, 196-859, 156-818 ng/dl), respectively.",
+   "note": "Apparently healthy men: no self-reported chronic disease, BMI ≤29 kg/m², nonsmoking; samples within 4 h of waking."
+  },
+  {
+   "kind": "reference_interval",
+   "sex": "male",
+   "age_from": 70,
+   "age_to": 79,
+   "low": "156",
+   "high": "818",
+   "unit": "ng/dL",
+   "said_by": "Mohr et al. 2005, Clin Endocrinol (Massachusetts Male Ageing Study; apparently healthy men, 2.5th-97.5th percentile by decade)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15638872/",
+   "quote": "Ninety-five percent of apparently healthy men in their 40s, 50s, 60s and 70s would be expected to have total T in the range (2.5-97.5th percentile): 8.7-31.7, 7.5-30.4, 6.8-29.8 and 5.4-28.4 nm (251-914, 216-876, 196-859, 156-818 ng/dl), respectively.",
+   "note": "Apparently healthy men: no self-reported chronic disease, BMI ≤29 kg/m², nonsmoking; samples within 4 h of waking."
+  },
+  {
+   "kind": "reference_interval",
+   "sex": "female",
+   "age_from": 17,
+   "age_to": 50,
+   "low": "8.4",
+   "high": "48.1",
+   "unit": "ng/dL",
+   "said_by": "MedlinePlus (US National Library of Medicine), Testosterone test",
+   "url": "https://medlineplus.gov/ency/article/003707.htm",
+   "quote": "Female age 17 to 50 years: 8.4 to 48.1 ng/dL"
+  },
+  {
+   "kind": "reference_interval",
+   "sex": "female",
+   "age_from": 51,
+   "low": "2.9",
+   "high": "40.1",
+   "unit": "ng/dL",
+   "said_by": "MedlinePlus (US National Library of Medicine), Testosterone test",
+   "url": "https://medlineplus.gov/ency/article/003707.htm",
+   "quote": "Female age over 50 years: 2.9 to 40.1 ng/dL"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 18,
+   "low": "6.51",
+   "high": "70.7",
+   "unit": "ng/dL",
+   "said_by": "NHANES 2021-2023, 1213 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 18,
+   "age_to": 29,
+   "low": "10.2",
+   "high": "100.0",
+   "unit": "ng/dL",
+   "said_by": "NHANES 2021-2023, 252 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 30,
+   "age_to": 39,
+   "low": "10.4",
+   "high": "68.2",
+   "unit": "ng/dL",
+   "said_by": "NHANES 2021-2023, 242 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 40,
+   "age_to": 49,
+   "low": "8.37",
+   "high": "64.7",
+   "unit": "ng/dL",
+   "said_by": "NHANES 2021-2023, 197 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 50,
+   "age_to": 59,
+   "low": "4.54",
+   "high": "49.4",
+   "unit": "ng/dL",
+   "said_by": "NHANES 2021-2023, 176 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 60,
+   "age_to": 69,
+   "low": "4.1",
+   "high": "61.6",
+   "unit": "ng/dL",
+   "said_by": "NHANES 2021-2023, 231 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 18,
+   "low": "158.0",
+   "high": "956.0",
+   "unit": "ng/dL",
+   "said_by": "NHANES 2021-2023, 1017 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 18,
+   "age_to": 29,
+   "low": "205.0",
+   "high": "999.0",
+   "unit": "ng/dL",
+   "said_by": "NHANES 2021-2023, 226 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 30,
+   "age_to": 39,
+   "low": "136.0",
+   "high": "915.0",
+   "unit": "ng/dL",
+   "said_by": "NHANES 2021-2023, 195 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 40,
+   "age_to": 49,
+   "low": "140.0",
+   "high": "1060.0",
+   "unit": "ng/dL",
+   "said_by": "NHANES 2021-2023, 181 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 50,
+   "age_to": 59,
+   "low": "154.0",
+   "high": "870.0",
+   "unit": "ng/dL",
+   "said_by": "NHANES 2021-2023, 122 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 60,
+   "age_to": 69,
+   "low": "189.0",
+   "high": "872.0",
+   "unit": "ng/dL",
+   "said_by": "NHANES 2021-2023, 182 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  }
+ ],
+ "steps_read": [],
+ "diseases_and_bodies_from_memory": [
+  {
+   "test": "total testosterone",
+   "disease": "Hypogonadism",
+   "mesh_code": "D007006",
+   "role": [
+    "diagnosis",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "International Society for Sexual Medicine",
+     "short": "ISSM",
+     "region": "world",
+     "document": "Process of care for the assessment and management of testosterone deficiency in adult men",
+     "year": 2015,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Association of Urology",
+     "short": "EAU",
+     "region": "europe",
+     "document": "Guidelines on Sexual and Reproductive Health",
+     "year": 2024,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Endocrine Society",
+     "short": "ES",
+     "region": "us",
+     "document": "Testosterone Therapy in Men With Hypogonadism: clinical practice guideline",
+     "year": 2018,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Urological Association",
+     "short": "AUA",
+     "region": "us",
+     "document": "Evaluation and Management of Testosterone Deficiency: guideline",
+     "year": 2018,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "British Society for Sexual Medicine",
+     "short": "BSSM",
+     "region": "GB",
+     "document": "Guidelines on adult testosterone deficiency",
+     "year": 2017,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "china"
+   ]
+  },
+  {
+   "test": "total testosterone",
+   "disease": "Prostatic Neoplasms, Castration-Resistant",
+   "mesh_code": "D064129",
+   "role": [
+    "diagnosis",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "European Association of Urology",
+     "short": "EAU",
+     "region": "europe",
+     "document": "EAU-EANM-ESTRO-ESUR-ISUP-SIOG Guidelines on Prostate Cancer",
+     "year": 2024,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Urological Association / Society of Urologic Oncology",
+     "short": "AUA/SUO",
+     "region": "us",
+     "document": "Advanced Prostate Cancer: guideline",
+     "year": 2020,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Society of Clinical Oncology",
+     "short": "CSCO",
+     "region": "china",
+     "document": "Guidelines for prostate cancer",
+     "year": 2023,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world"
+   ]
+  }
+ ],
+ "steps_from_memory": [
+  {
+   "test": "total testosterone",
+   "has_mild_form": true,
+   "steps": [
+    {
+     "name": "Normal",
+     "kind": "normal",
+     "body": "Endocrine Society",
+     "year": 2018,
+     "meaning": "",
+     "sure": "probable"
+    },
+    {
+     "name": "Borderline range (check free testosterone)",
+     "kind": "high normal or low normal",
+     "body": "Endocrine Society; EAU",
+     "year": 2018,
+     "meaning": "statistical band only",
+     "sure": "probable"
+    },
+    {
+     "name": "Low testosterone / testosterone deficiency (male hypogonadism when symptoms are present)",
+     "kind": "disease",
+     "body": "AUA; Endocrine Society",
+     "year": 2018,
+     "meaning": "",
+     "sure": "sure"
+    }
+   ],
+   "debate": "Applies to adult men. The borderline range is a prompt for more testing, not a named mild disease. The AUA, Endocrine Society, EAU and British Society for Sexual Medicine draw the low line in different places. All require symptoms as well as repeated low results. 'Compensated' or 'subclinical' hypogonadism appears in research but is not generally accepted as a diagnosis."
+  }
+ ],
+ "persons_from_memory": [],
+ "specific_questions": [],
+ "compounds_in_evipedia": [
+  {
+   "compound": "akarkara",
+   "value": "264–916 ng/dL (standard reference range)",
+   "why": "Expected to change: rose with the substitute extract",
+   "context": "Harmonized range for healthy non-obese men aged 19–39 ([Travison 2017](https://pubmed.ncbi.nlm.nih.gov/28324103/)); draw fasting between 7 and 10 a.m."
+  },
+  {
+   "compound": "boron_testosterone",
+   "value": "240–950 ng/dL, men ≥19 years (standard reference range)",
+   "why": "Marker the intervention is claimed to change",
+   "context": "Morning, fasting, repeated; range from [Mayo Clinic Laboratories testosterone reference](https://mml.testcatalog.org/show/TGRP)"
+  },
+  {
+   "compound": "bulbine_natalensis_testosterone",
+   "value": "264–916 ng/dL (standard reference range)",
+   "why": "Marker the intervention is expected to change: the entire claim rests on it",
+   "context": "Harmonized range for healthy nonobese men aged 19 to 39 years ([Travison 2017](https://pubmed.ncbi.nlm.nih.gov/28324103/)); fasting draw before 10 a.m. on two separate days; paired with sex hormone-binding globulin (the protein that carries testosterone in blo"
+  },
+  {
+   "compound": "butea_superba_testosterone",
+   "value": "Diagnostic cutoff: below 300 ng/dL indicates low testosterone (AUA guideline)",
+   "why": "Marker expected to change: the goal outcome",
+   "context": "Drawn before 10 a.m. on two occasions; cutoff from [Mulhall 2018](https://pubmed.ncbi.nlm.nih.gov/29601923/); AUA members, mainly urologists, earn revenue from diagnosing and treating testosterone deficiency"
+  },
+  {
+   "compound": "calcium_d_glucarate",
+   "value": "264–916 ng/dL (standard reference range)",
+   "why": "Safety check for hormone lowering",
+   "context": "Harmonized range for healthy non-obese men aged 19–39 ([Travison 2017](https://pubmed.ncbi.nlm.nih.gov/28324103/)); draw in the morning"
+  },
+  {
+   "compound": "d_aspartic_acid_testosterone",
+   "value": "264–916 ng/dL (standard reference range)",
+   "why": "Marker the intervention is expected to change; it is the outcome the intervention is taken for",
+   "context": "Morning draw, 8–10 a.m., with a second morning draw if borderline. Falls as well as rises have been reported, the fall at 6 g daily ([Melville 2015](https://pubmed.ncbi.nlm.nih.gov/25844073/))"
+  },
+  {
+   "compound": "dermorphin",
+   "value": "264–916 ng/dL (standard reference range)",
+   "why": "Expected to change: sustained mu-opioid activity suppresses testosterone in men",
+   "context": "Morning draw, fasting preferred; a low value is repeated before it is acted on; class effect quantified by [Bawor 2015](https://pubmed.ncbi.nlm.nih.gov/25702934/)"
+  },
+  {
+   "compound": "dhea",
+   "value": "8–60 ng/dL (standard reference range)",
+   "why": "Safety check; a rise above range signals androgen excess",
+   "context": "Adult women 19 years and older ([Mayo Clinic Laboratories TTST](https://pediatric.testcatalog.org/show/TTST)); mass spectrometry preferred at low female levels; morning sample"
+  },
+  {
+   "compound": "dim",
+   "value": "264–916 ng/dL (standard reference range)",
+   "why": "Safety check: anti-androgen concern",
+   "context": "Laboratory anti-androgen activity ([Le 2003](https://pubmed.ncbi.nlm.nih.gov/12665522/)); morning fasting sample"
+  },
+  {
+   "compound": "dutasteride_hair",
+   "value": "264–916 ng/dL (standard reference range)",
+   "why": "Expected to change: rises modestly as less is converted to DHT",
+   "context": "Median rise about 19% ([Avodart label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=960797b3-09b1-4d6a-8ece-8b5d918e93e4)); morning samples (before 10 a.m.) capture the daily peak"
+  },
+  {
+   "compound": "ecdysteroids",
+   "value": "264–916 ng/dL men (standard reference range)",
+   "why": "Safety check: hormonal disruption",
+   "context": "Morning draw (7–10 a.m.); rat data showed lowering ([Osman 2026](https://pubmed.ncbi.nlm.nih.gov/42356409/)), human data did not ([Wilborn 2006](https://pubmed.ncbi.nlm.nih.gov/18500969/))"
+  },
+  {
+   "compound": "enclomiphene_testosterone",
+   "value": "450–600 ng/dL (AUA guideline target)",
+   "why": "Expected to change; defines response",
+   "context": "Drawn 7–10 a.m.; American Urological Association (AUA) target per [Mulhall 2018](https://pubmed.ncbi.nlm.nih.gov/29601923/) (AUA urologists prescribe both testosterone and SERM therapy); conventional reference 264–916 ng/dL ([Travison 2017](https://pubmed.ncbi"
+  },
+  {
+   "compound": "fadogia_agrestis_testosterone",
+   "value": "264–916 ng/dL (standard reference range)",
+   "why": "Marker the intervention is expected to change; it is the stated goal",
+   "context": "Fasting morning draw, confirmed on a second morning ([Bhasin 2018](https://pubmed.ncbi.nlm.nih.gov/29562364/)); that guideline comes from the Endocrine Society, whose endocrinologist members derive direct revenue from diagnosing and treating testosterone defic"
+  },
+  {
+   "compound": "finasteride",
+   "value": "Laboratory reference range, roughly 264–916 ng/dL in men (standard reference range)",
+   "why": "Expected to change: rises about 15%",
+   "context": "Morning sample; rise stays within physiological range ([Propecia label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6f904709-65aa-44ce-b144-b4c8a0416e36))"
+  },
+  {
+   "compound": "ibutamoren_mesylate",
+   "value": "Age-specific laboratory range (standard reference range)",
+   "why": "Marker the intervention is expected to change",
+   "context": "Drawn before 10:00. Eight weeks of treatment lowered total testosterone in obese men ([Svensson 1999](https://pubmed.ncbi.nlm.nih.gov/10468903/))"
+  },
+  {
+   "compound": "male_hrt",
+   "value": "350–750 ng/dL pre-dose morning level on gel (AndroGel label titration target)",
+   "why": "Expected to change; guides dose",
+   "context": "Treatment target from [AndroGel label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f4e8d29b-8707-4d47-e053-2a95a90aecee); standard reference range about 300–1,000 ng/dL in healthy men (same label). Fasting, morning; injections measured at trough. "
+  },
+  {
+   "compound": "massularia_acuminata",
+   "value": "At or above 300 ng/dL (American Urological Association guideline cutoff for testosterone deficiency)",
+   "why": "Expected to change: rat testosterone rises",
+   "context": "Cutoff from the [American Urological Association guideline](https://pubmed.ncbi.nlm.nih.gov/29601923/); its urologist members diagnose and treat testosterone deficiency under this cutoff; draw between 7 and 10 a.m., repeat if low"
+  },
+  {
+   "compound": "mucuna_pruriens",
+   "value": "264–916 ng/dL (standard reference range)",
+   "why": "Marker expected to change: rose in infertile men",
+   "context": "Fasting draw before 10 a.m., paired with LH; testosterone rose with treatment in infertile men ([Shukla 2009](https://pubmed.ncbi.nlm.nih.gov/18973898/))"
+  },
+  {
+   "compound": "nefiracetam",
+   "value": "264–916 ng/dL (standard reference range)",
+   "why": "Safety check: testicular testosterone fell first in animal toxicity",
+   "context": "Draw before 10 a.m. fasting; pair with luteinizing hormone. In dogs, serum testosterone fell while luteinizing and follicle-stimulating hormone did not change ([Shimomura 2004](https://pubmed.ncbi.nlm.nih.gov/15082078/))"
+  },
+  {
+   "compound": "pregnenolone",
+   "value": "Men 264–916 ng/dL (standard reference range); women: laboratory's range (standard reference range)",
+   "why": "Safety check: detects androgenic excess",
+   "context": "Harmonized range for non-obese men aged 19–39 ([Travison 2017](https://pubmed.ncbi.nlm.nih.gov/28324103/)); morning, fasting draw"
+  },
+  {
+   "compound": "rapamycin",
+   "value": "264–916 ng/dL (standard reference range, Travison 2017)",
+   "why": "Safety check: sirolimus lowers testosterone",
+   "context": "Harmonized range for healthy non-obese men aged 19–39 ([Travison 2017](https://pubmed.ncbi.nlm.nih.gov/28324103/)); morning, fasting draw"
+  },
+  {
+   "compound": "calorie_restriction",
+   "value": "500–900 ng/dL",
+   "why": "Detects the reproductive-axis suppression that follows low energy availability",
+   "context": "Morning draw before 10 am; confirm any low result on a second sample; conventional reference ranges start around 300 ng/dL"
+  },
+  {
+   "compound": "female_hrt",
+   "value": "20–70 ng/dL when testosterone is used",
+   "why": "Prevents supraphysiological dosing and androgenic side effects",
+   "context": "Draw in the morning before gel application, alongside SHBG so free testosterone can be calculated"
+  },
+  {
+   "compound": "fenugreek",
+   "value": "About 300–1,000 ng/dL (standard reference range; varies by laboratory)",
+   "why": "Expected to change: small rise claimed",
+   "context": "Morning draw (before 10 a.m.); best paired with SHBG (sex hormone-binding globulin, the protein that carries testosterone) and free testosterone"
+  },
+  {
+   "compound": "foxo4_dri",
+   "value": "264–916 ng/dL (standard reference range)",
+   "why": "Expected to change: recovery of testosterone output was the clearest organ-level effect in aged male mice",
+   "context": "Draw between 07:00 and 10:00 after an overnight fast; a low result is confirmed on a second morning sample before it is treated as real"
+  },
+  {
+   "compound": "inositol",
+   "value": "15–70 ng/dL (standard reference range)",
+   "why": "Expected to fall",
+   "context": "Early-morning draw in the early follicular phase (days 2–5 of the cycle); range varies by laboratory"
+  },
+  {
+   "compound": "intermittent_fasting",
+   "value": "500–900 ng/dL",
+   "why": "Androgen status",
+   "context": "Conventional about 264–916 ng/dL; draw before 10:00"
+  },
+  {
+   "compound": "kisspeptin_10",
+   "value": "264-916 ng/dL (standard reference range)",
+   "why": "Marker the intervention is expected to change, and the safety check that detects a lost response if it falls below baseline",
+   "context": "Fasting morning draw before 10:00; harmonised adult-male range used by US laboratories. Drawn with LH"
+  },
+  {
+   "compound": "molybdenum",
+   "value": "500–900 ng/dL",
+   "why": "Reproductive-hormone check",
+   "context": "Conventional range about 264–916 ng/dL; early-morning sample; relevant given exposure associations"
+  },
+  {
+   "compound": "sh_polypeptide_86_hair",
+   "value": "15–40 ng/dL",
+   "why": "Excess androgen accelerates pattern loss",
+   "context": "Conventional range about 8–60 ng/dL; early-morning draw; pair with SHBG (sex hormone-binding globulin) and DHEA-S (an adrenal androgen)"
+  },
+  {
+   "compound": "shilajit",
+   "value": "600–900 ng/dL",
+   "why": "The primary trial-supported endpoint",
+   "context": "Fasting draw before 10 a.m.; conventional labs call 300 ng/dL normal, well below the functional target. Paired with free testosterone and SHBG (sex hormone-binding globulin, the carrier protein that keeps testosterone inactive)"
+  },
+  {
+   "compound": "testagen",
+   "value": "600–900 ng/dL",
+   "why": "Main claimed target",
+   "context": "Conventional range about 264–916 ng/dL; draw 7–10 a.m., fasting; confirm low values twice"
+  },
+  {
+   "compound": "thc",
+   "value": "600–900 ng/dL",
+   "why": "Cannabis has been linked to altered reproductive hormones in some cohorts",
+   "context": "Conventional reference range runs from roughly 264 to 916 ng/dL, far lower at its floor than the functional target. Drawn between 7 and 10 a.m., paired with sex hormone-binding globulin and luteinising hormone"
+  },
+  {
+   "compound": "tongkat_ali_testosterone",
+   "value": "600–900 ng/dL",
+   "why": "The primary target of the intervention",
+   "context": "Conventional laboratories call 300–1,000 ng/dL normal; functional practice treats the lower half of that as suboptimal. Fasting, 07:00–10:00, confirmed on a second morning"
+  }
+ ]
+}

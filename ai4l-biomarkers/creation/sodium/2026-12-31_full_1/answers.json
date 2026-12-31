@@ -1,0 +1,4 @@
+[
+{"id": "missing: critical values of a New York medical center", "kept_because": "Added, but not in the form the audit gives (below 120, above 155). That form comes from a summary. The abstract of the original study says '120 mEq/L (120 mmol/L) or less and 155 mEq/L (155 mmol/L) or more', so the rows critical-low-us and critical-high-us include both limits. Only the abstract of the original could be read. Source: https://pubmed.ncbi.nlm.nih.gov/17145633/"},
+{"id": "missing: 160 as upper critical value in many hospital laboratories", "kept_because": "Not added as a row. The summary only says 'In many hospital laboratories 160 mEq/L is chosen as the upper critical value': it names no laboratory and does not say whether 160 itself is included, and the abstract of the original study does not give the figure. Source: https://acutecaretesting.org/en/journal-scans/critical-values-for-sodium-estimation"}
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "2.1",
+    "kept_because": "Corrected in part. The search on castration-resistant cancer quoted in `not_found` was added to `searches`. The words first used to find NICE, the American Cancer Society, the Endocrine Society, metformin and biotin are not recorded in any file, so they were not reconstructed. New searches on these subjects were made and are listed with the mark 'at correction'."
+  },
+  {
+    "id": "4.4",
+    "kept_because": "Corrected in the text, but `ancestry` stays 'not stated' in the rows oest-40 to oest-70: the abstract those rows quote (https://pubmed.ncbi.nlm.nih.gov/7688054/) names no ancestry. The description as Caucasian American ranges is given in the text as that of Tsai et al. (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10019637/, Introduction)."
+  },
+  {
+    "id": "missing: Cheng 2026",
+    "kept_because": "This is not the NCCN article on early detection. It is 'NCCN Guidelines Insights: Genetic/Familial High-Risk Assessment: Breast, Ovarian, Pancreatic, and Prostate, Version 2.2026' (https://pubmed.ncbi.nlm.nih.gov/41671423/; reference 16 of the American Cancer Society guideline, whose reference 67 is the NCCN early detection guideline). Its abstract says it covers prostate screening recommendations but gives no PSA value, and the full text did not open (error 405). No row was made; it is named in `not_found`."
+  },
+  {
+    "id": "8.1",
+    "kept_because": "Corrected, but the rows for urinary retention and hypogonadism quote the original studies (https://pubmed.ncbi.nlm.nih.gov/17629877/ and https://pubmed.ncbi.nlm.nih.gov/19095599/) instead of the EAU table, because the EAU table gives no size for retention and no direction for hypogonadism."
+  }
+]
