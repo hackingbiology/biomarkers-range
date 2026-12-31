@@ -67,6 +67,18 @@ So a famous person can be W4 and E4, and a law can be W1 and E3. The reader sees
 
 **Ancestry:** only as the source writes it. If a source does not say it, the row says "not stated". We never move a value from one group to another.
 
+## 4b. Two rules that hold for every step
+**An extension that stands by itself.** It works alone, from this project, and it can be taken by AI4L without changes.
+- Same folders, names, commands and prompt style as AI4L; our own files only beside theirs, never a changed copy of `ER.md`.
+- The AI4L version we follow is fixed (`9f31728`, 3.0.1). A weekly check says when a new one comes out, and what changes for us.
+- Nothing here needs biohack.it or this catalog to run: the catalog is an input that can be left out or replaced.
+- What we improve in the common method (agents, checks) is offered to them as a small separate change. What they do not take stays here and keeps working.
+
+**Repeatable by anyone.** Each review is stored with: the prompt and its fingerprint, the AI4L version, the model with its exact version, the settings, the day, every search made, every page opened with its fingerprint, the dossier used and its version, all audits also when failed, time and cost.
+- For the open models also the commit of the weights, the program that ran them, the machine and the random seed. They are the only ones that can be run again identical years later: a good reason to have them beside the services, which change without notice.
+- An AI does not give the same words twice. So what must be the same is the **rows**, and we publish how many are in three runs.
+- One command repeats a review, one compares two. Who repeats it and finds something else opens an issue.
+
 ## 5. What the program does, and what the AI does
 | Program | AI |
 |---|---|
