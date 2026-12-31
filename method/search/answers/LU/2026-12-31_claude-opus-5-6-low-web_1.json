@@ -1,0 +1,66 @@
+{
+ "ai": "claude-opus-5-6 low web",
+ "asked_on": "2026-12-31",
+ "prompt_sha256": "f70f674d49a31f0c92a5917ab315d81aa5c1caec379ba994916ef85ad61beb6d",
+ "answer": {
+  "country": "LU",
+  "documents": [
+   {
+    "kind": "survey_of_laboratories",
+    "title": "Le bilan biologique hépato-biliaire en médecine générale - version longue (mise à jour 2024)",
+    "body": "Conseil scientifique (domaine de la santé), Luxembourg - GT Examens de laboratoire",
+    "year": 2024,
+    "url": "https://conseil-scientifique.public.lu/dam-assets/publications/examens-laboratoire/bilan-hepato-biliaire-2024-valide-cs.pdf",
+    "quote": "Les valeurs normales des principaux dosages biologiques à réaliser en première et deuxième intention dans un bilan hépatique sont présentées à titre indicatif dans le tableau ci-dessous",
+    "tests": "Liver tests: ALAT/GPT, ASAT/GOT, alkaline phosphatase (PAL), GT, bilirubin",
+    "people": "Values split by sex (H/F); age range not seen in the summary; written for general practice",
+    "origin": "Values collected from 6 laboratories in Luxembourg; the table note reads \"(Données de 6 laboratoires d'analyses biologiques au Luxembourg)\". How each laboratory obtained its values: not stated in what I read",
+    "opened": false
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Le bilan biologique thyroïdien en médecine générale - version longue (mise à jour 2020 et reconduite en 2025)",
+    "body": "Conseil scientifique (domaine de la santé), Luxembourg - GT Examens de laboratoire",
+    "year": 2025,
+    "url": "https://conseil-scientifique.public.lu/dam-assets/publications/examens-laboratoire/bilan-biologique-thyroidien-valide-cs.pdf",
+    "quote": "Les valeurs des différents paramètres peuvent varier fortement d'un laboratoire à l'autre, il est donc utile de se référer aux valeurs de référence communiquées par le laboratoire ayant effectué l'analyse en question.",
+    "tests": "Thyroid tests: TSH and free thyroid hormone (T4 libre in the summary; check the hormone label in the PDF)",
+    "people": "Adults",
+    "origin": "not stated in what I read (the summary mentions a 2015 source for the free hormone values, without naming it)",
+    "opened": false
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Examens de laboratoire dans le diagnostic d'une anémie en médecine générale - version longue (mise à jour 2021)",
+    "body": "Conseil scientifique (domaine de la santé), Luxembourg - GT Examens de laboratoire",
+    "year": 2021,
+    "url": "https://conseil-scientifique.public.lu/dam-assets/publications/examens-laboratoire/Anemies-version-longue-2021.pdf",
+    "quote": "Examens de laboratoire dans le diagnostic d'une anémie en médecine générale - version longue (mise à jour 2021)",
+    "tests": "Haemoglobin (diagnostic thresholds), red cell indices VGM and CCMH (classification limits), haematocrit, ferritin (reference ranges)",
+    "people": "Adult men and adult women for ferritin; haemoglobin thresholds by population group, including pregnant women",
+    "origin": "Haemoglobin: World Health Organization thresholds, not own population. Ferritin and the others: not stated in what I read",
+    "opened": false
+   }
+  ],
+  "searches": [
+   "Luxembourg règlement grand-ducal laboratoires d'analyses médicales valeurs de référence intervalles de référence biologie médicale",
+   "Société Luxembourgeoise de Biologie Clinique SLBC valeurs de référence recommandation harmonisation laboratoires Luxembourg",
+   "reference intervals blood adults Luxembourg population study ORISCAV-LUX OR \"Luxembourg\" biobank reference values",
+   "Luxembourg open data catalogue analyses de laboratoire valeurs de référence data.public.lu nomenclature LOINC eSanté",
+   "Luxemburg Referenzwerte Blut Labor Erwachsene Referenzbereiche Laboratoire national de santé Luxemburg Studie",
+   "\"Luxembourg\" healthy adults \"reference intervals\" OR \"reference ranges\" OR \"reference values\" lymphocyte subsets OR haematology OR thyroid OR trace elements Luxembourg Institute of Health Laboratoire national de santé",
+   "valeurs de référence population adulte luxembourgeoise étude dosage sanguin intervalles de référence Grand-Duché de Luxembourg",
+   "Conseil scientifique domaine de la santé Luxembourg recommandation analyses de laboratoire bilan sanguin valeurs normales adulte",
+   "multicentre reference interval study Europe participating laboratories Luxembourg adults serum clinical chemistry haematology",
+   "conseil-scientifique.public.lu examens de laboratoire version longue valeurs de référence thyroïde rein lipides ferritine vitamine D",
+   "\"valeurs de référence\" TSH adulte \"à titre indicatif\" \"de chaque laboratoire\" bilan biologique thyroïdien médecine générale Conseil scientifique Luxembourg citation exacte",
+   "Examens de laboratoire diagnostic d'une anémie médecine générale Conseil scientifique Luxembourg \"valeurs de référence\" hémoglobine hématocrite VGM ferritine source OMS laboratoire",
+   "bilan hépato-biliaire Conseil scientifique Luxembourg \"valeurs normales\" ALAT ASAT GT PAL bilirubine \"à titre indicatif\" source laboratoire national de santé hommes femmes",
+   "\"six laboratoires d'analyses\" Luxembourg valeurs normales ALAT PAL bilan hépatique \"sont présentées à titre indicatif\" phrase exacte tableau nombre de laboratoires",
+   "phrase exacte \"valeurs de référence\" \"peuvent varier\" laboratoire TSH T4 libre bilan biologique thyroïdien version longue Luxembourg \"se référer\"",
+   "phrase exacte ferritine \"valeurs de référence\" hommes adultes femmes adultes \"varient\" âge anémie version longue 2021 Conseil scientifique Luxembourg",
+   "marqueurs biologiques de l'inflammation 2026 Conseil scientifique Luxembourg valeurs de référence CRP VS procalcitonine laboratoires luxembourgeois"
+  ],
+  "remarks": "No general national list of adult reference intervals was found. The three documents are national good-practice recommendations, each covering a few tests, and the liver and thyroid ones say their values are indicative only. IMPORTANT: \"opened\" is false for all three because I fetched the PDFs but their text could not be decoded; content and quotations come from search summaries. Check each quotation against the PDF. For the anaemia document the quotation is only its title, because I could not confirm a suitable sentence without a value in it. The liver document is the strongest lead; it could also be classed as recommended_list. By topic: (1) Law: I found no text that sets or mandates reference values. The search summary says a 2005 version of the laboratory fee nomenclature mentions the limits of the 'domaine de référence' only as a billing condition; I could not read the 2024 nomenclature PDF or the CNS-FLLAM specifications. The summary of the accreditation guide OLAS A011 says each laboratory must define its own reference intervals. (2) Professional society: no recommendation from a Luxembourg society of laboratory medicine, clinical chemistry or haematology was found; slbc.fr, which the search returned, is a French site, not a Luxembourg one. (3) Studies: ORISCAV-LUX took blood samples from adults in a national sample, but I found no publication of reference intervals from it; its vitamin D paper reports status categories. For a European eight-laboratory study (doi 10.1515/labmed-2023-0042) and a 2026 European single-centre study (PubMed 42567298), the pages could not be read, so any Luxembourg participation is unknown; neither is listed. (4) Open data: no data set or national test catalogue with reference values was found on data.public.lu or from eSanté. Other Conseil scientifique texts not listed: inflammation markers (2026) seems to give only a single upper limit for CRP, vitamin D (2023) discusses ranges but notes there is no consensus on the deficiency cut-off, and creatinine (2025) was not checked for values. A search result also mentions a Croix-Rouge laboratory guide with reference values; it appears to be a single-laboratory list and was excluded."
+ }
+}

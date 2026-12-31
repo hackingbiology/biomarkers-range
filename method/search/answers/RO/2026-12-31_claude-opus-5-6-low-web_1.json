@@ -1,0 +1,63 @@
+{
+ "ai": "claude-opus-5-6 low web",
+ "asked_on": "2026-12-31",
+ "prompt_sha256": "3775cee451bffacfa559992619b9ce4560dc2c5aca586cac4cd6b7c87aee6a59",
+ "answer": {
+  "country": "RO",
+  "documents": [
+   {
+    "kind": "national_study",
+    "title": "Estimation of Sex- and Age-Specific Reference Values for Serum Creatinine Using Three Indirect Methods in a Multicenter Setting",
+    "body": "The Journal of Applied Laboratory Medicine; authors from Abbott (Germany and Romania), the University of Medicine, Pharmacy, Science and Technology of Targu Mures, and Marienhospital Stuttgart",
+    "year": 2026,
+    "url": "https://academic.oup.com/jalm/article/11/4/863/8504009",
+    "quote": "Data were collected retrospectively from 6 laboratories representing a diverse patient population.",
+    "tests": "Serum creatinine only (compensated Jaffe, Abbott Alinity c)",
+    "people": "Adults 18-90 years, by sex and age group; patients of 6 Romanian laboratories (emergency county hospitals and private outpatient facilities); total number not seen on the page",
+    "origin": "routine data",
+    "opened": true
+   },
+   {
+    "kind": "regional_study",
+    "title": "Lymphocyte subset reference ranges in Romanian adult Caucasians",
+    "body": "Center of Immunology, St. Nicolau Institute of Virology, Bucharest; Romanian Journal of Internal Medicine 33(1-2):27-36",
+    "year": 1995,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8535349/",
+    "quote": "The paper reports the distribution of lymphocyte subpopulations in the Caucasian population of Romania.",
+    "tests": "Lymphocyte subsets: CD3, CD19, CD4, CD8, CD16/CD56, CD4/CD8 ratio",
+    "people": "About 100 healthy adult volunteers (51 men, 49 women); recruitment place not stated in the abstract",
+    "origin": "own population",
+    "opened": false
+   },
+   {
+    "kind": "recommended_list",
+    "title": "GHID din 8 noiembrie 2010 de practică medicală pentru tratament în boala cronică de rinichi - Anexa 7",
+    "body": "Ministerul Sănătății (approved by Order 1.392/2010; Monitorul Oficial nr. 290 bis, 26 April 2011); anaemia text by the working group of the Societatea Română de Nefrologie",
+    "year": 2010,
+    "url": "https://legislatie.just.ro/Public/FormaPrintabila/00000G01JMVWCBPD1IG3KPMYZK3GI1F8",
+    "quote": "GHID din 8 noiembrie 2010 de practică medicală pentru tratament în boala cronică de rinichi",
+    "tests": "Normal values given in passing for a few tests: haemoglobin, haematocrit, reticulocytes, MCV, hypochromic red cells, serum iron, total iron-binding capacity, prealbumin. The ferritin figures are treatment thresholds, not a reference interval",
+    "people": "Adults; haemoglobin, haematocrit and serum iron are given separately for men and women",
+    "origin": "not stated",
+    "opened": true
+   }
+  ],
+  "searches": [
+   "ordin ministerul sănătății valori de referință analize medicale laborator adulți intervale biologice de referință ghid hemoleucogramă",
+   "Asociația de Medicină de Laborator din România RoMedLab SRML recomandare intervale biologice de referință listă comună",
+   "reference intervals Romanian adult population multicentre study haematology biochemistry healthy adults Romania",
+   "catalog național analize de laborator România valori de referință set de date deschise data.gov.ro nomenclator analize",
+   "Revista Romana de Medicina de Laborator reference intervals Romania population indirect method adults establishment",
+   "intervale de referință populația adultă din România studiu hemogramă TSH vitamina D valori de referință populație sănătoasă multicentric",
+   "Romania reference values adults lymphocyte subsets OR hemoglobin OR thyroid OR IGF-1 OR lipid \"Romanian population\" reference interval study blood donors",
+   "ghid practică medicală medicină de laborator Ministerul Sănătății ordin 1608/2022 OR ghiduri \"valori de referință\" hematologie biochimie Societatea Română de Hematologie valori normale adulți",
+   "SEPHAR Romania national survey OR biobank serum biochemistry reference values percentiles adult population uric acid creatinine",
+   "Romanian laboratories reference intervals \"Romania\" Dobreanu Oprea indirect reference intervals refineR hemoglobin TSH adults multicenter",
+   "Asociația de Medicină de Laborator din România almr.ro ghiduri recomandări intervale de referință armonizare laboratoare",
+   "\"valori de referință\" hemoglobină feritină adulți ordin ministrul sănătății ghid anemie Monitorul Oficial anexă valori normale donatori de sânge",
+   "Romania healthy adults normal values study \"reference values\" Cluj OR Iași OR Timișoara OR București serum determination regional population laboratory parameters",
+   "legislatie.just.ro ghid de practică medicală anexă ordin ministrul sănătății \"valori normale\" analize sânge adulți tabel constante biologice"
+  ],
+  "remarks": "No general national list of adult reference intervals was found: no mandatory list, no common list of the laboratory medicine society (AMLR), no open data set and no national test catalogue with values. This means not found in these searches, not proven absent; data.gov.ro was not browsed directly. CAUTIONS ON THE THREE DOCUMENTS: (1) Creatinine study: the strongest lead, but one test only. It is multicentre, not a representative national sample, and the page does not name the cities. (2) Lymphocyte study: the PubMed page did not open; the abstract was read through the Europe PMC record (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ext_id:8535349&resultType=core&format=json). It is old, small and apparently from one centre, so 'regional_study' is the nearest kind, and it may fail the 'beyond one laboratory' rule. (3) Kidney disease guide: a treatment guide, not a reference interval list, so 'recommended_list' is only the nearest kind. The quotation is its title line; the values are scattered in the text. About the first 200,000 of 357,837 characters were read; whether it is still in force was not checked. NOT LISTED: Norms on medical laboratories under Order 1301/2007 (https://legislatie.just.ro/Public/DetaliiDocument/223952): opened, no reference values found. Serum uric acid study, 2019 (https://reference-global.com/article/10.2478/rrlm-2019-0019): opened, Romanian patients, but data from one university rheumatology hospital only. Vitamin D paper from the European Health Examination Survey in Romania, 2024 (https://pmc.ncbi.nlm.nih.gov/articles/PMC10975605/): opened; it announces a supplementary Table S1 'Normal ranges for laboratory values', but that table was not opened, its origin is not stated, and the text does not present the ranges as derived from the survey. A European study of indirect methods in eight laboratories (https://www.degruyterbrill.com/document/doi/10.1515/labmed-2023-0042/html) could not be opened, so whether Romania took part is unknown. Other search results with values were single laboratories, hospitals or health information sites, which do not count, and an anaemia protocol of the Republic of Moldova, which is another country."
+ }
+}

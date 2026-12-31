@@ -1,0 +1,118 @@
+{
+ "ai": "claude-opus-5-6 low memory",
+ "asked_on": "2026-12-31",
+ "prompt_file": "MEMORY.md",
+ "prompt_sha256": "0bdad1641340d39cb32eb648928f054ce1d05d6d852be2076fc5b1279e44ee14",
+ "prompt": "From memory, without searching: which documents do you know that give reference intervals of blood tests for ADULTS in Spain (ES), valid beyond one single laboratory? Think also in the languages of the country: Spanish.\n\nGo through them one by one: laws or standards of the ministry of health; recommendations of the national societies of laboratory medicine, clinical chemistry and haematology; national or multicentre studies, health surveys and biobanks; open data; national catalogues of laboratory tests. Say also whether laboratories there usually take the values from another country, from a handbook or from the maker of the instrument.\n\nFor each document say how sure you are that it exists: \"sure\", \"probable\", \"guess\". If you know nothing, leave the list empty: it is a useful answer. Do not write any reference value and do not write a web address, because from memory they are often wrong.\n\nName also the bodies, journals and exact words, in the local language, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"country\": \"ES\", \"documents\": [{\"kind\": \"mandatory_list | recommended_list | national_study | regional_study | open_data | survey_of_laboratories\", \"title\": \"\", \"body\": \"\", \"year\": 0, \"tests\": \"\", \"people\": \"\", \"origin\": \"\", \"sure\": \"\"}], \"usual_practice\": \"\", \"where_to_search\": [\"\"], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "country": "ES",
+  "documents": [
+   {
+    "kind": "recommended_list",
+    "title": "Documents of the SEQC on the theory, production, transfer and verification of biological reference values (exact titles not remembered; mainly methods, not a list of intervals)",
+    "body": "Sociedad Española de Química Clínica (SEQC, now SEQC-ML), committee or expert group on reference values",
+    "year": 0,
+    "tests": "General method for clinical chemistry and other laboratory quantities",
+    "people": "Reference individuals in general; not a table for Spanish adults",
+    "origin": "Spanish adaptation of the IFCC approach to reference values",
+    "sure": "probable"
+   },
+   {
+    "kind": "regional_study",
+    "title": "Regional reference values for some quantities measured with the ADVIA Centaur analyser. A model of co-operation between the in vitro diagnostic industry and clinical laboratories (title from memory)",
+    "body": "Fuentes-Arderiu X and co-workers, several laboratories, mainly in Catalonia; Clinical Chemistry and Laboratory Medicine",
+    "year": 0,
+    "tests": "Quantities measured by immunoassay on one analyser, such as hormones; exact list not remembered",
+    "people": "Reference adults from the area of the participating laboratories; details not remembered",
+    "origin": "Own multicentre measurement, dependent on the analyser",
+    "sure": "probable"
+   },
+   {
+    "kind": "regional_study",
+    "title": "Other papers on multicentre production of reference values and shared reference limits (exact titles not remembered)",
+    "body": "Ferré-Masferrer M, Fuentes-Arderiu X and co-workers, with Spanish clinical laboratories",
+    "year": 0,
+    "tests": "Clinical chemistry quantities, possibly also proteins and haematology",
+    "people": "Mostly adults; details not remembered",
+    "origin": "Values produced jointly by several laboratories with the same measuring system",
+    "sure": "probable"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Documento de consenso para la determinación e informe del perfil lipídico en laboratorios clínicos españoles (title from memory)",
+    "body": "Several Spanish scientific societies, including laboratory medicine and arteriosclerosis societies",
+    "year": 0,
+    "tests": "Lipid profile: cholesterol, triglycerides, lipoproteins and related quantities",
+    "people": "Mainly adults",
+    "origin": "Consensus based largely on European guidelines; gives decision or alert limits rather than population reference intervals",
+    "sure": "probable"
+   },
+   {
+    "kind": "national_study",
+    "title": "Di@bet.es study, including publications on thyroid function in the Spanish adult population",
+    "body": "CIBERDEM, Sociedad Española de Diabetes and collaborating groups",
+    "year": 0,
+    "tests": "Glucose and diabetes tests; TSH and thyroid hormones in later publications",
+    "people": "Population sample of adults from the whole of Spain",
+    "origin": "Own national survey; the study is sure, but whether it publishes formal reference intervals must be checked",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "ENRICA: Estudio de Nutrición y Riesgo Cardiovascular en España",
+    "body": "Universidad Autónoma de Madrid and collaborators",
+    "year": 0,
+    "tests": "Lipids, glucose and other cardiovascular risk markers",
+    "people": "Population sample of adults in Spain",
+    "origin": "Own national survey; gives distributions and prevalences, not known to give formal reference intervals",
+    "sure": "sure"
+   },
+   {
+    "kind": "regional_study",
+    "title": "Influence of age, gender and lifestyle in lymphocyte subsets: report from the Spanish Gait-2 Study (title from memory)",
+    "body": "GAIT-2 project investigators, Barcelona",
+    "year": 0,
+    "tests": "Lymphocyte subsets",
+    "people": "Members of Spanish families; age range to be checked",
+    "origin": "Own measurement in a family study, not a random national sample",
+    "sure": "probable"
+   }
+  ],
+  "usual_practice": "I know of no law or ministry standard that imposes one national list of reference intervals for adults. As far as I know, laboratories usually take intervals from the maker of the reagent or instrument, or from handbooks and published, often foreign, studies, ideally after verification in local people. Some produce their own values, directly or indirectly from patient data. For lipids, glucose and HbA1c, decision limits from international or European guidelines are commonly used. Laboratories accredited to ISO 15189 must document the origin of their intervals and review them. This is general knowledge; I cannot cite a Spanish survey that measures how frequent each practice is.",
+  "where_to_search": [
+   "Sociedad Española de Medicina de Laboratorio (SEQC-ML), formerly Sociedad Española de Química Clínica",
+   "Asociación Española de Biopatología Médica - Medicina de Laboratorio (AEBM-ML)",
+   "Asociación Española del Laboratorio Clínico (AEFA)",
+   "Sociedad Española de Hematología y Hemoterapia (SEHH)",
+   "Sociedad Española de Endocrinología y Nutrición (SEEN)",
+   "Sociedad Española de Arteriosclerosis (SEA)",
+   "Ministerio de Sanidad: cartera común de servicios del Sistema Nacional de Salud",
+   "Health services of the autonomous communities: laboratory test catalogues",
+   "Instituto de Salud Carlos III, CIBER and Biobanco Nacional de ADN",
+   "Entidad Nacional de Acreditación (ENAC)",
+   "Journals: Química Clínica; Revista del Laboratorio Clínico; Advances in Laboratory Medicine / Avances en Medicina de Laboratorio; Clinical Chemistry and Laboratory Medicine; Medicina Clínica; Endocrinología, Diabetes y Nutrición",
+   "Databases: PubMed, SciELO España, IBECS, Dialnet, TESEO (doctoral theses)"
+  ],
+  "words_to_search": [
+   "valores de referencia biológicos",
+   "intervalos de referencia",
+   "intervalo de referencia biológico",
+   "límites de referencia",
+   "valores normales en población adulta española",
+   "producción multicéntrica de valores de referencia",
+   "estudio multicéntrico valores de referencia laboratorio clínico",
+   "transferencia y verificación de intervalos de referencia",
+   "métodos indirectos intervalos de referencia",
+   "armonización de intervalos de referencia",
+   "valores de referencia hematológicos adultos España",
+   "hemograma valores de referencia población española",
+   "valores de referencia TSH población española",
+   "límites de decisión clínica",
+   "catálogo de pruebas de laboratorio",
+   "cartera de servicios laboratorio clínico",
+   "valors de referència (Catalan)",
+   "reference intervals Spain adults multicentre"
+  ],
+  "remarks": "Everything is from memory and nothing was checked. Year 0 means that I do not remember the year with enough certainty. Titles marked as from memory may differ in wording. I know of no mandatory list, no open data set of reference intervals and no specific national survey of laboratories on this subject; this does not prove that none exists. National test catalogues and the cartera de servicios describe services or tests, and I do not know that they contain reference intervals. The multicentre studies depend on the analyser and are probably old, so their values may not fit present methods. Population surveys describe the general population, including ill people, so they are not reference intervals unless healthy people were selected."
+ }
+}

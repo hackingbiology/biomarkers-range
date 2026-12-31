@@ -1,0 +1,141 @@
+{
+ "ai": "claude-opus-5-6 low memory",
+ "asked_on": "2026-12-31",
+ "prompt_file": "MEMORY.md",
+ "prompt_sha256": "1f5af6798f454ff676b4eeca8b614b20d412518015ba3e47c6c0317ba9285f17",
+ "prompt": "From memory, without searching: which documents do you know that give reference intervals of blood tests for ADULTS in Austria (AT), valid beyond one single laboratory? Think also in the languages of the country: German.\n\nGo through them one by one: laws or standards of the ministry of health; recommendations of the national societies of laboratory medicine, clinical chemistry and haematology; national or multicentre studies, health surveys and biobanks; open data; national catalogues of laboratory tests. Say also whether laboratories there usually take the values from another country, from a handbook or from the maker of the instrument.\n\nFor each document say how sure you are that it exists: \"sure\", \"probable\", \"guess\". If you know nothing, leave the list empty: it is a useful answer. Do not write any reference value and do not write a web address, because from memory they are often wrong.\n\nName also the bodies, journals and exact words, in the local language, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"country\": \"AT\", \"documents\": [{\"kind\": \"mandatory_list | recommended_list | national_study | regional_study | open_data | survey_of_laboratories\", \"title\": \"\", \"body\": \"\", \"year\": 0, \"tests\": \"\", \"people\": \"\", \"origin\": \"\", \"sure\": \"\"}], \"usual_practice\": \"\", \"where_to_search\": [\"\"], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "country": "AT",
+  "documents": [
+   {
+    "kind": "recommended_list",
+    "title": "ELGA Implementierungsleitfaden Laborbefund (HL7 CDA / HL7 Austria), with the associated laboratory value set of LOINC-coded tests",
+    "body": "ELGA GmbH / HL7 Austria, with the Austrian ministry of health",
+    "year": 0,
+    "tests": "National catalogue of laboratory tests: names, codes, units and report structure",
+    "people": "Not population-specific",
+    "origin": "National e-health standard. As I recall, it defines how the reporting laboratory transmits its own reference range and does not set common national intervals. Exact title and current version to be checked.",
+    "sure": "sure"
+   },
+   {
+    "kind": "mandatory_list",
+    "title": "Blutspenderverordnung (BSV)",
+    "body": "Austrian ministry of health; published in the Bundesgesetzblatt",
+    "year": 1999,
+    "tests": "Haemoglobin and a few other eligibility criteria for donors of blood and plasma",
+    "people": "Adult blood and plasma donors",
+    "origin": "Legal eligibility thresholds, linked to blood safety law. They are NOT reference intervals. Year and later amendments to be checked.",
+    "sure": "sure"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Leitlinien der Österreichischen Diabetes Gesellschaft (Diabetes mellitus – Anleitungen für die Praxis)",
+    "body": "Österreichische Diabetes Gesellschaft (ÖDG); published in Wiener klinische Wochenschrift",
+    "year": 0,
+    "tests": "Glucose, HbA1c and some related tests",
+    "people": "Mainly adults, with separate chapters for other groups",
+    "origin": "Clinical decision limits, largely aligned with international criteria. They are NOT population reference intervals. Updated periodically.",
+    "sure": "sure"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Österreichischer Lipidkonsensus",
+    "body": "Several Austrian medical societies",
+    "year": 2016,
+    "tests": "Lipids",
+    "people": "Adults, by cardiovascular risk",
+    "origin": "Treatment targets based on international evidence and guidelines, NOT reference intervals. Year to be checked.",
+    "sure": "probable"
+   },
+   {
+    "kind": "national_study",
+    "title": "Österreichischer Ernährungsbericht (editions with biochemical status measurements, for example 2012)",
+    "body": "Universität Wien, Institut/Department für Ernährungswissenschaften (I. Elmadfa et al.), for the ministry of health",
+    "year": 2012,
+    "tests": "Nutritional status markers such as vitamins, minerals and some lipids; exact list to be checked",
+    "people": "Samples of the Austrian population, including adults and older people",
+    "origin": "National nutrition survey. It gives distributions and status against literature cut-offs, not formally derived reference intervals.",
+    "sure": "sure"
+   },
+   {
+    "kind": "regional_study",
+    "title": "Vorarlberg Health Monitoring and Promotion Programme (VHM&PP), a series of publications",
+    "body": "Arbeitskreis für Vorsorge- und Sozialmedizin (aks), Vorarlberg, with academic partners",
+    "year": 0,
+    "tests": "Routine health-examination tests such as cholesterol, triglycerides, glucose, gamma-GT and uric acid",
+    "people": "Large cohort of adults in Vorarlberg attending health examinations",
+    "origin": "Regional cohort data, mainly used for risk epidemiology. I do not recall a specific reference interval publication.",
+    "sure": "sure"
+   },
+   {
+    "kind": "regional_study",
+    "title": "LEAD Study (Lung, hEart, sociAl, boDy)",
+    "body": "Ludwig Boltzmann Institut, Vienna",
+    "year": 0,
+    "tests": "Mainly lung function and body composition, with some blood tests",
+    "people": "General population of Vienna and part of Lower Austria, including adults",
+    "origin": "Population cohort. The study is certain; a publication of blood test reference intervals from it is only a possibility to check.",
+    "sure": "sure"
+   },
+   {
+    "kind": "regional_study",
+    "title": "Paracelsus 10,000 study",
+    "body": "Paracelsus Medizinische Privatuniversität, Salzburg",
+    "year": 0,
+    "tests": "Broad laboratory panel; exact list to be checked",
+    "people": "Middle-aged adults from the Salzburg region",
+    "origin": "Population cohort with biobank. I do not recall a specific reference interval publication.",
+    "sure": "sure"
+   },
+   {
+    "kind": "survey_of_laboratories",
+    "title": "ÖQUASTA Ringversuche (external quality assessment reports)",
+    "body": "ÖQUASTA (Österreichische Gesellschaft für Qualitätssicherung und Standardisierung medizinisch-diagnostischer Untersuchungen)",
+    "year": 0,
+    "tests": "Clinical chemistry, haematology, coagulation, immunology and others",
+    "people": "Participating laboratories, not a reference population",
+    "origin": "The scheme is certain. It compares measured results; whether it has published a survey of the reference intervals in use is unknown to me.",
+    "sure": "sure"
+   }
+  ],
+  "usual_practice": "I know of no single national list of adult reference intervals in Austria, whether mandatory or recommended. From general knowledge, not from an Austrian survey I can cite, each laboratory chooses and is responsible for its own intervals. They are usually taken from the package inserts of the reagent or instrument maker, from German-language handbooks (notably Lothar Thomas, 'Labor und Diagnose'), and from German or international publications and societies, such as the DGKL and IFCC. Some large hospital laboratories may verify or derive their own. For glucose, HbA1c and lipids, guideline decision limits commonly replace reference intervals.",
+  "where_to_search": [
+   "Österreichische Gesellschaft für Laboratoriumsmedizin und Klinische Chemie (ÖGLMKC)",
+   "ÖQUASTA",
+   "Österreichische Gesellschaft für Hämatologie und Medizinische Onkologie (OeGHO)",
+   "Austrian ministry of health (Gesundheitsministerium; its name and abbreviation change over time)",
+   "Rechtsinformationssystem des Bundes (RIS), for laws and regulations",
+   "ELGA GmbH and HL7 Austria, for the laboratory report guide and test catalogue",
+   "Gesundheit Österreich GmbH (GÖG)",
+   "AGES (Österreichische Agentur für Gesundheit und Ernährungssicherheit)",
+   "Dachverband der Sozialversicherungsträger, for the Vorsorgeuntersuchung",
+   "data.gv.at, the Austrian open data portal",
+   "BBMRI.at, the Austrian biobank network",
+   "Medical universities of Vienna, Graz and Innsbruck, and Paracelsus Medizinische Privatuniversität Salzburg: repositories, theses and laboratory test directories",
+   "Journals: Wiener klinische Wochenschrift; Wiener Medizinische Wochenschrift; Journal of Laboratory Medicine (formerly LaboratoriumsMedizin); Clinical Chemistry and Laboratory Medicine; Clinica Chimica Acta",
+   "Deutsche Gesellschaft für Klinische Chemie und Laboratoriumsmedizin (DGKL), for German-language documents also used in Austria",
+   "PubMed"
+  ],
+  "words_to_search": [
+   "Referenzbereiche Erwachsene Österreich",
+   "Referenzintervalle Labor Österreich",
+   "Referenzwerte Blutbild Erwachsene Österreich",
+   "Normalwerte Laborwerte Österreich",
+   "Normwerte Blutuntersuchung",
+   "Harmonisierung Referenzbereiche Labormedizin Österreich",
+   "Referenzbereiche ÖGLMKC",
+   "Empfehlung Referenzintervalle Laboratoriumsmedizin",
+   "ÖQUASTA Ringversuch Referenzbereiche",
+   "ELGA Laborbefund Referenzbereich LOINC",
+   "Leistungsverzeichnis Labor Referenzbereiche",
+   "Referenzwerte Blutspender Österreich",
+   "Vorsorgeuntersuchung Laborwerte Perzentilen",
+   "Österreichischer Ernährungsbericht Blutwerte",
+   "indirekte Referenzintervalle Österreich",
+   "reference intervals Austria adults",
+   "reference intervals Austrian population",
+   "reference values Vienna Graz Innsbruck Salzburg healthy adults"
+  ],
+  "remarks": "Everything here is from memory and unverified. 'sure' refers to the existence of the document, programme or study, not to its containing reference intervals. None of the listed items is, to my knowledge, a true multi-test set of adult reference intervals for Austria: they are decision limits, donor criteria, catalogues, cohorts or quality schemes. I also recall no Austrian open dataset of reference intervals and no national multicentre reference interval study, but one may exist. A year of 0 means unknown, ongoing or with several editions. Single-laboratory lists, such as those of university hospitals, are easy to find but were left out because they do not apply beyond one laboratory. German documents should not be recorded as Austrian unless an Austrian body has adopted them."
+ }
+}

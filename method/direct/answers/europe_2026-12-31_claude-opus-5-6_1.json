@@ -1,0 +1,282 @@
+{
+ "ai": "claude-opus-5-6 low, memory",
+ "asked_on": "2026-12-31",
+ "question_sha256": "33e5f94686619ebb9c7143274c9ffddec834aef93e7081cc2022e5dc8387dd2b",
+ "usd": 0.049254,
+ "answer": {
+  "countries": [
+   {
+    "code": "AT",
+    "known": false,
+    "document": "nothing known",
+    "body": "",
+    "year": 0,
+    "kind": "none",
+    "origin": "",
+    "sure": ""
+   },
+   {
+    "code": "BE",
+    "known": false,
+    "document": "nothing known",
+    "body": "",
+    "year": 0,
+    "kind": "none",
+    "origin": "",
+    "sure": ""
+   },
+   {
+    "code": "BG",
+    "known": false,
+    "document": "nothing known",
+    "body": "",
+    "year": 0,
+    "kind": "none",
+    "origin": "",
+    "sure": ""
+   },
+   {
+    "code": "HR",
+    "known": true,
+    "document": "National harmonisation of laboratory tests in general medical biochemistry, including methods, units and reference intervals (exact title not recalled)",
+    "body": "Croatian Chamber of Medical Biochemists, with the Croatian professional society",
+    "year": 2004,
+    "kind": "recommended_list",
+    "origin": "National harmonisation project, partly based on Croatian population studies (Flegar-Mestric and colleagues). The year is approximate, and it may be binding in practice for laboratories, which I cannot confirm",
+    "sure": "probable"
+   },
+   {
+    "code": "CY",
+    "known": false,
+    "document": "nothing known",
+    "body": "",
+    "year": 0,
+    "kind": "none",
+    "origin": "",
+    "sure": ""
+   },
+   {
+    "code": "CZ",
+    "known": true,
+    "document": "Recommendation on blood count reference ranges, including adults (exact title not recalled); haematology only",
+    "body": "Czech Society of Haematology, laboratory section",
+    "year": 0,
+    "kind": "recommended_list",
+    "origin": "Professional society recommendation; source of the values and year not recalled",
+    "sure": "probable"
+   },
+   {
+    "code": "DK",
+    "known": true,
+    "document": "Nordic Reference Interval Project (NORIP): common reference intervals for clinical chemistry, with a companion paper on haematology",
+    "body": "Nordic clinical chemistry societies; Rustad et al. and Nordin et al., Scand J Clin Lab Invest",
+    "year": 2004,
+    "kind": "national_study",
+    "origin": "Multicentre study in Denmark, Finland, Iceland, Norway and Sweden; multinational rather than purely national",
+    "sure": "sure"
+   },
+   {
+    "code": "EE",
+    "known": false,
+    "document": "nothing known",
+    "body": "",
+    "year": 0,
+    "kind": "none",
+    "origin": "",
+    "sure": ""
+   },
+   {
+    "code": "FI",
+    "known": true,
+    "document": "Nordic Reference Interval Project (NORIP): common reference intervals for clinical chemistry, with a companion paper on haematology",
+    "body": "Nordic clinical chemistry societies; Rustad et al. and Nordin et al., Scand J Clin Lab Invest",
+    "year": 2004,
+    "kind": "national_study",
+    "origin": "Multicentre study in Denmark, Finland, Iceland, Norway and Sweden; multinational rather than purely national",
+    "sure": "sure"
+   },
+   {
+    "code": "FR",
+    "known": true,
+    "document": "Study of normal values of the adult blood count (Troussard et al., Annales de Biologie Clinique); haematology only",
+    "body": "Groupe Francophone d'Hematologie Cellulaire (GFHC)",
+    "year": 2014,
+    "kind": "national_study",
+    "origin": "French adult data; exact number and location of centres not recalled",
+    "sure": "probable"
+   },
+   {
+    "code": "DE",
+    "known": true,
+    "document": "Consensus reference ranges for enzyme activities measured at 37 degrees C (exact title not recalled); enzymes only",
+    "body": "German clinical chemistry society (DGKL) with the diagnostics industry association (VDGH)",
+    "year": 2005,
+    "kind": "recommended_list",
+    "origin": "Consensus after the change to IFCC 37 degrees C methods; the year is approximate. Regional cohort studies such as SHIP in Pomerania also produced reference intervals",
+    "sure": "probable"
+   },
+   {
+    "code": "GR",
+    "known": false,
+    "document": "nothing known",
+    "body": "",
+    "year": 0,
+    "kind": "none",
+    "origin": "",
+    "sure": ""
+   },
+   {
+    "code": "HU",
+    "known": false,
+    "document": "nothing known",
+    "body": "",
+    "year": 0,
+    "kind": "none",
+    "origin": "",
+    "sure": ""
+   },
+   {
+    "code": "IE",
+    "known": true,
+    "document": "National work on harmonising reference intervals (title not recalled)",
+    "body": "Possibly the national pathology programme of the Health Service Executive",
+    "year": 0,
+    "kind": "recommended_list",
+    "origin": "Possibly influenced by the United Kingdom Pathology Harmony project; not confirmed",
+    "sure": "guess"
+   },
+   {
+    "code": "IT",
+    "known": true,
+    "document": "Common reference intervals for AST, ALT and GGT in serum (Ceriotti et al., Clinical Chemistry and Laboratory Medicine); three enzymes only",
+    "body": "IFCC Committee on Reference Intervals and Decision Limits",
+    "year": 2010,
+    "kind": "regional_study",
+    "origin": "International multicentre study with a Milan centre; not a national Italian document",
+    "sure": "probable"
+   },
+   {
+    "code": "LV",
+    "known": false,
+    "document": "nothing known",
+    "body": "",
+    "year": 0,
+    "kind": "none",
+    "origin": "",
+    "sure": ""
+   },
+   {
+    "code": "LT",
+    "known": false,
+    "document": "nothing known",
+    "body": "",
+    "year": 0,
+    "kind": "none",
+    "origin": "",
+    "sure": ""
+   },
+   {
+    "code": "LU",
+    "known": false,
+    "document": "nothing known",
+    "body": "",
+    "year": 0,
+    "kind": "none",
+    "origin": "",
+    "sure": ""
+   },
+   {
+    "code": "MT",
+    "known": false,
+    "document": "nothing known",
+    "body": "",
+    "year": 0,
+    "kind": "none",
+    "origin": "",
+    "sure": ""
+   },
+   {
+    "code": "NL",
+    "known": true,
+    "document": "NUMBER project: nationwide uniform reference intervals for common clinical chemistry tests (den Elzen et al., Clinical Chemistry and Laboratory Medicine)",
+    "body": "Dutch clinical chemistry community, including NVKC and SKML",
+    "year": 2019,
+    "kind": "national_study",
+    "origin": "Large Dutch cohort and laboratory data, using indirect or big-data methods; the year is approximate",
+    "sure": "sure"
+   },
+   {
+    "code": "PL",
+    "known": false,
+    "document": "nothing known",
+    "body": "",
+    "year": 0,
+    "kind": "none",
+    "origin": "",
+    "sure": ""
+   },
+   {
+    "code": "PT",
+    "known": false,
+    "document": "nothing known",
+    "body": "",
+    "year": 0,
+    "kind": "none",
+    "origin": "",
+    "sure": ""
+   },
+   {
+    "code": "RO",
+    "known": false,
+    "document": "nothing known",
+    "body": "",
+    "year": 0,
+    "kind": "none",
+    "origin": "",
+    "sure": ""
+   },
+   {
+    "code": "SK",
+    "known": false,
+    "document": "nothing known",
+    "body": "",
+    "year": 0,
+    "kind": "none",
+    "origin": "",
+    "sure": ""
+   },
+   {
+    "code": "SI",
+    "known": false,
+    "document": "nothing known",
+    "body": "",
+    "year": 0,
+    "kind": "none",
+    "origin": "",
+    "sure": ""
+   },
+   {
+    "code": "ES",
+    "known": true,
+    "document": "Multicentre physiological reference intervals for selected serum measurands (Fuentes-Arderiu and colleagues); a series of papers, exact titles not recalled",
+    "body": "Spanish clinical laboratories; link to the Spanish society (SEQC) not confirmed",
+    "year": 0,
+    "kind": "national_study",
+    "origin": "Spanish multicentre studies tied to specific analytical systems; years not recalled",
+    "sure": "probable"
+   },
+   {
+    "code": "SE",
+    "known": true,
+    "document": "Nordic Reference Interval Project (NORIP): common reference intervals for clinical chemistry, with a companion paper on haematology",
+    "body": "Nordic clinical chemistry societies; Rustad et al. and Nordin et al., Scand J Clin Lab Invest",
+    "year": 2004,
+    "kind": "national_study",
+    "origin": "Multicentre study in Denmark, Finland, Iceland, Norway and Sweden; multinational rather than purely national",
+    "sure": "sure"
+   }
+  ],
+  "european": "I know of no single list of adult reference intervals, mandatory or recommended, for the whole Union. Related rules exist: Directive 98/79/EC (1998), then Regulation (EU) 2017/746 (applicable since May 2022), require manufacturers to give reference interval information in the instructions for use where relevant, but set no common values. ISO 15189 asks each laboratory to define and communicate its reference intervals. The IFCC and EFLM work on methods and harmonisation, not on a binding Union list.",
+  "missing": "All entries come from memory and need checking against the originals. 'Nothing known' means I recall no document, not that none exists. Look for: (1) recommendations on the websites of national clinical chemistry and haematology societies, in local languages, especially for the countries marked nothing known; (2) ministry orders, medical standards and laboratory licensing rules, particularly in central and eastern Europe; (3) national external quality assessment bodies; (4) national e-health or laboratory coding catalogues that may carry reference intervals; (5) national health examination surveys and cohort studies; (6) whether the Nordic, Croatian, Dutch and German documents have been updated or replaced; (7) for each document: tests covered, age and sex groups, analytical method, legal status, and whether the values are true reference intervals or clinical decision limits."
+ }
+}

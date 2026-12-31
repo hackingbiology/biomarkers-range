@@ -1,0 +1,44 @@
+{
+ "ai": "claude-opus-5-6 low web",
+ "asked_on": "2026-12-31",
+ "prompt_sha256": "94e22881536830e4366eb846175d28095e91ba04f383202bc0085e53366f136b",
+ "answer": {
+  "country": "HU",
+  "documents": [
+   {
+    "kind": "regional_study",
+    "title": "The establishment of tocopherol reference intervals for Hungarian adult population using a validated HPLC method",
+    "body": "Veres G, Szpisjak L, Bajtai A, Siska A, Klivényi P, Ilisz I, Földesi I, Vécsei L, Zádori D; Biomedical Chromatography 31(9)",
+    "year": 2017,
+    "url": "https://read.qxmd.com/read/28182842/the-establishment-of-tocopherol-reference-intervals-for-hungarian-adult-population-using-a-validated-hplc-method",
+    "quote": "The aim of the current study was to first provide reference intervals for serum tocopherols in the adult Hungarian population with appropriate sample size, recruiting healthy control subjects and neurological patients suffering from conditions without symptoms of ataxia, myopathy or cognitive deficiency.",
+    "tests": "Serum alpha-, beta/gamma- and delta-tocopherol (vitamin E), and tocopherol/cholesterol ratios. No routine blood tests.",
+    "people": "Adults in Hungary: healthy controls plus neurological patients without ataxia, myopathy or cognitive deficiency. The number of people and the place of recruitment were not visible in the abstract.",
+    "origin": "own population",
+    "opened": true
+   }
+  ],
+  "searches": [
+   "EMMI rendelet laboratóriumi vizsgálatok referencia tartomány felnőtt egészségügyi szakmai irányelv referenciaintervallum",
+   "Magyar Laboratóriumi Diagnosztikai Társaság ajánlás referencia tartományok harmonizáció egységes referenciaintervallum felnőtt",
+   "Hungarian adult population reference intervals multicentre study blood laboratory parameters Hungary",
+   "országos laboratóriumi vizsgálatok katalógusa referencia értékek adatbázis NEAK OENO laboratóriumi kódok referenciatartomány nyílt adat",
+   "magyar felnőtt lakosság referenciatartomány meghatározása vérkép pajzsmirigy TSH referencia intervallum hazai vizsgálat Orvosi Hetilap",
+   "\"reference intervals\" OR \"reference ranges\" healthy Hungarian adults established Debrecen OR Szeged OR Pécs OR Budapest serum blood donors study",
+   "MLDT Laboratóriumi Medicina Szakmai Kollégium ajánlás referencia tartomány orvosi laboratóriumi szakmai irányelv vérkép klinikai kémia mldt.hu",
+   "orvosi laboratóriumok minimumfeltételek rendelet jogszabály lelet referenciatartomány feltüntetése 60/2003 ESzCsM referencia érték laboratórium",
+   "indirect reference intervals Hungary laboratory data mining Hungarian population thyroid TSH haematology Semmelweis University",
+   "országos reprezentatív egészségfelmérés magyar felnőtt lakosság laboratóriumi paraméterek referenciaértékek biobank OTÁP szérum percentilis",
+   "survey of laboratories Hungary reference intervals harmonisation Hungarian laboratories common reference intervals external quality QualiCont",
+   "Veres Gábor tocopherol reference intervals Hungarian adult population HPLC healthy controls Szeged 2017 Biomedical Chromatography abstract",
+   "egészségügyi szakmai irányelv laboratóriumi diagnosztika \"referenciatartomány\" hazai ajánlás pajzsmirigy vashiány anaemia felnőtt Egészségügyi Közlöny táblázat referenciaértékek",
+   "\"Hungarian population\" reference range determination healthy volunteers haemostasis OR immunoglobulin OR hormone OR \"vitamin D\" OR homocysteine adults Hungary \"reference range\"",
+   "\"referenciatartomány\" egészséges magyar önkéntesek véradók meghatározása saját referenciatartomány több laboratórium multicentrikus vizsgálat Magyarország",
+   "Egészségügyi Minisztérium szakmai protokollja Orvosi laboratóriumi vizsgálatok Szakmai Kollégium referenciatartomány felnőtt laboratóriumi diagnosztika protokoll lab1.doc lab2.doc lab3.doc",
+   "mldt.hu ajánlások \"referencia\" MLDT munkabizottság ajánlás hematológia hemosztázis lipid eGFR referenciatartományok országos egységesítés",
+   "MLDT \"vizsgálati regiszter\" laboratóriumi vizsgálatok országos regiszter referencia tartomány",
+   "Hungary adults reference interval determination ELISA OR flow cytometry OR coagulation \"Hungarian\" healthy individuals University of Debrecen Clinical Research Center Kappelmayer Muszbek reference interval factor XIII"
+  ],
+  "remarks": "NO GENERAL LIST FOUND: I found no Hungarian law, national society list, multicentre study, open data set or survey of laboratories that gives adult reference intervals for routine blood tests. This means 'not found', not proof that none exists. THE ONE DOCUMENT IS A WEAK MATCH: it covers vitamin E only and aims at the adult Hungarian population, but I could not confirm that more than one centre took part. 'regional_study' is therefore my cautious choice of kind; drop the entry if you need proof of several centres. I read only the abstract, on QxMD; the publisher page refused access and the repository copy is restricted. The page tool returned the quoted sentence in three consecutive pieces, which I joined; please check it against the page. LAW AND GUIDELINES: the search summary of the 2025 Ministry of Interior guideline on unified laboratory nomenclature (https://jogkodex.hu/doc/4168896, page refused access) says the LOINC code table does not contain reference ranges and that reports show the ranges set in each laboratory's own information system. An older Ministry of Health thyroid laboratory protocol (https://weborvos.hu/adat/files/agi/protokolliranyelv/lab4.doc) was opened, but its text was garbled; the page reader found no adult intervals in it. The guidelines on critical laboratory results and on pre-analytics came back as unreadable PDFs, so I could not check them for values. For decree 60/2003 I saw only search summaries, which showed no reference values. NATIONAL SOCIETY (MLDT): its website could not be opened (certificate error and refused access), so any list held there would have been missed; this is the main gap. Its online test register covers special tests, and the abstract (https://real.mtak.hu/77847/) does not mention reference intervals; the register address mldt-regiszter.hu did not resolve. REVIEW ARTICLE: a 2026 Orvosi Hetilap review (https://real.mtak.hu/246253/) describes methods for setting reference intervals; its abstract mentions no national list, and I could not read the full text. NOT COUNTED: lists of single laboratories (Semmelweis University, University of Pécs, University of Debrecen, Corden)."
+ }
+}

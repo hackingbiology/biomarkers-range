@@ -1,0 +1,81 @@
+{
+ "ai": "claude-opus-5-6 low memory",
+ "asked_on": "2026-12-31",
+ "prompt_file": "MEMORY.md",
+ "prompt_sha256": "be28c5581ca77e9356c82a0d4194f70de3cf37f36e678bc8e39de4d7f1599628",
+ "prompt": "From memory, without searching: which documents do you know that give reference intervals of blood tests for ADULTS in Luxembourg (LU), valid beyond one single laboratory? Think also in the languages of the country: French, German.\n\nGo through them one by one: laws or standards of the ministry of health; recommendations of the national societies of laboratory medicine, clinical chemistry and haematology; national or multicentre studies, health surveys and biobanks; open data; national catalogues of laboratory tests. Say also whether laboratories there usually take the values from another country, from a handbook or from the maker of the instrument.\n\nFor each document say how sure you are that it exists: \"sure\", \"probable\", \"guess\". If you know nothing, leave the list empty: it is a useful answer. Do not write any reference value and do not write a web address, because from memory they are often wrong.\n\nName also the bodies, journals and exact words, in the local language, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"country\": \"LU\", \"documents\": [{\"kind\": \"mandatory_list | recommended_list | national_study | regional_study | open_data | survey_of_laboratories\", \"title\": \"\", \"body\": \"\", \"year\": 0, \"tests\": \"\", \"people\": \"\", \"origin\": \"\", \"sure\": \"\"}], \"usual_practice\": \"\", \"where_to_search\": [\"\"], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "country": "LU",
+  "documents": [
+   {
+    "kind": "national_study",
+    "title": "ORISCAV-LUX (Observation des risques et de la santé cardiovasculaire au Luxembourg), first wave",
+    "body": "CRP-Santé, now Luxembourg Institute of Health (LIH)",
+    "year": 2007,
+    "tests": "Fasting lipids, glucose and other cardiometabolic blood markers; the exact list must be checked",
+    "people": "Random population sample of adults, about 18 to 69 years, about 1,400 participants; fieldwork about 2007-2008 (year given is the start of fieldwork)",
+    "origin": "Local measurements in residents of Luxembourg. The study is about risk factors and prevalence. I know of no formal reference intervals derived from it; it is a possible source of distributions, not a reference interval document.",
+    "sure": "sure (study exists); guess (that any reference intervals were published from it)"
+   },
+   {
+    "kind": "national_study",
+    "title": "ORISCAV-LUX 2, second wave",
+    "body": "Luxembourg Institute of Health (LIH)",
+    "year": 2016,
+    "tests": "Cardiometabolic blood markers similar to the first wave; the exact list must be checked",
+    "people": "Adults resident in Luxembourg, partly participants of the first wave; fieldwork about 2016-2018",
+    "origin": "Local measurements. Same limit: a possible source of distributions, with no formal reference intervals known to me.",
+    "sure": "sure (study exists); guess (that any reference intervals were published from it)"
+   },
+   {
+    "kind": "national_study",
+    "title": "EHES-LUX (European Health Examination Survey in Luxembourg)",
+    "body": "Luxembourg Institute of Health (LIH), with the health authorities",
+    "year": 2013,
+    "tests": "Probably lipids, glucose or HbA1c and some other blood markers; to be checked",
+    "people": "Adults resident in Luxembourg, about 25 to 64 years; fieldwork about 2013-2015",
+    "origin": "Local measurements within a European survey framework. Health survey, with no formal reference intervals known to me.",
+    "sure": "sure (study exists); guess (that any reference intervals were published from it)"
+   }
+  ],
+  "usual_practice": "I know of no national list of adult reference intervals for Luxembourg, whether mandatory or recommended. Probably each laboratory prints its own intervals on its reports, taken mainly from the instrument or reagent maker's package inserts, and also from handbooks, the literature and French, Belgian, German or international recommendations, then checked under ISO 15189. This is an inference from general European practice and the small size of the country; I do not know of a survey of Luxembourg laboratories that proves it.",
+  "where_to_search": [
+   "Laboratoire national de santé (LNS), Dudelange: test catalogue",
+   "Société luxembourgeoise de biologie clinique (SLBC): exact name to be checked",
+   "Ministère de la Santé et de la Sécurité sociale; Direction de la santé",
+   "Legilux / Journal officiel du Grand-Duché de Luxembourg (Mémorial)",
+   "Caisse nationale de santé (CNS): nomenclature of laboratory tests",
+   "Conseil scientifique du domaine de la santé: recommendations on laboratory tests",
+   "Office luxembourgeois d'accréditation et de surveillance (OLAS): accredited laboratories",
+   "Luxembourg Institute of Health (LIH), including the Integrated BioBank of Luxembourg (IBBL)",
+   "Observatoire national de la santé",
+   "Luxembourg open data portal (data.public.lu)",
+   "Test catalogues of single laboratories: Laboratoires Ketterthill, Laboratoires Réunis, BioneXt Lab",
+   "Hospital laboratories: Centre hospitalier de Luxembourg (CHL), Hôpitaux Robert Schuman (HRS), Centre hospitalier Emile Mayrisch (CHEM), Centre hospitalier du Nord (CHdN)",
+   "Bulletin de la Société des sciences médicales du Grand-Duché de Luxembourg",
+   "Journals: Clinical Chemistry and Laboratory Medicine; Clinica Chimica Acta; Annales de biologie clinique",
+   "PubMed, with Luxembourg as place or affiliation",
+   "EFLM and IFCC: contact with the national society of Luxembourg"
+  ],
+  "words_to_search": [
+   "valeurs de référence biologie clinique Luxembourg",
+   "intervalles de référence adultes Luxembourg",
+   "valeurs usuelles analyses de sang Luxembourg",
+   "valeurs normales hémogramme adulte Luxembourg",
+   "catalogue des analyses LNS",
+   "manuel de prélèvement laboratoire Luxembourg",
+   "nomenclature des actes et services des laboratoires d'analyses médicales et de biologie clinique",
+   "règlement grand-ducal laboratoires d'analyses médicales",
+   "Referenzwerte Labor Luxemburg",
+   "Referenzbereiche Erwachsene Blutwerte Luxemburg",
+   "Normalwerte Blutbild Luxemburg",
+   "Referenzintervalle klinische Chemie Luxemburg",
+   "Laborverzeichnis Luxemburg",
+   "ORISCAV-LUX reference values",
+   "ORISCAV-LUX percentiles biomarkers",
+   "EHES-LUX blood",
+   "reference intervals Luxembourg adults"
+  ],
+  "remarks": "Answer from memory, nothing checked. The three entries are population studies that could hold useful distributions; none is known to me as a source of official reference intervals, so on a strict reading the list is empty. By category: (1) Laws: Luxembourg has a law on medical analysis laboratories (I recall 1984) and grand-ducal regulations on their operation; I do not recall any that fixes reference intervals. (2) National societies: I know of no recommended national list. (3) Biobank: IBBL exists, but I know of no reference interval publication for the general adult population. (4) Open data: no dataset known. (5) National catalogue: the CNS nomenclature lists tests for reimbursement and, as far as I know, gives no reference intervals. Catalogues of LNS and private laboratories may show intervals, but these are valid for that laboratory only and were therefore not listed as documents. Survey years are approximate. Values from risk factor studies should not be confused with reference intervals, because participants were not selected as healthy, and clinical decision limits for lipids, glucose or HbA1c are a different thing. The most direct route is to ask LNS and the national society whether any shared list exists."
+ }
+}

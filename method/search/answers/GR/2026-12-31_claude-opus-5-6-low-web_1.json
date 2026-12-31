@@ -1,0 +1,33 @@
+{
+ "ai": "claude-opus-5-6 low web",
+ "asked_on": "2026-12-31",
+ "prompt_sha256": "cf8bcbaaa53cfe4917a25b472baf6121802060c86a0c58e0669f36fc2aa9b543",
+ "answer": {
+  "country": "GR",
+  "documents": [],
+  "searches": [
+   "υπουργική απόφαση τιμές αναφοράς εργαστηριακών εξετάσεων αίματος Υπουργείο Υγείας φυσιολογικές τιμές ΦΕΚ",
+   "Ελληνική Εταιρεία Κλινικής Χημείας τιμές αναφοράς ενηλίκων κοινά διαστήματα αναφοράς σύσταση",
+   "reference intervals Greek adult population blood biochemical haematological multicentre study Greece",
+   "εθνικός κατάλογος εργαστηριακών εξετάσεων τιμές αναφοράς ανοικτά δεδομένα ΕΟΠΥΥ ΗΔΙΚΑ LOINC",
+   "Ελληνική Αιματολογική Εταιρεία τιμές αναφοράς γενική αίματος ενήλικες ελληνικός πληθυσμός μελέτη",
+   "healthy Greek adults reference values serum \"Greek population\" reference intervals establishment thyroid OR ferritin OR lipids OR vitamin blood donors",
+   "πολυκεντρική μελέτη καθορισμός τιμών αναφοράς βιοχημικών αιματολογικών παραμέτρων υγιείς ενήλικες Ελλάδα διαστήματα αναφοράς",
+   "EMENO OR HYDRIA OR ATTICA national health survey Greece reference values percentiles blood biochemical haematological adults",
+   "Greece multicenter reference intervals lymphocyte subsets OR \"complete blood count\" OR hemoglobin OR TSH healthy Greek adults laboratories",
+   "\"Copper and zinc concentrations in serum of healthy Greek adults\" abstract blood donors reference intervals pubmed",
+   "distribution of clinical chemistry analytes healthy Greek individuals Drama Central European Journal of Medicine 2007 reference intervals abstract",
+   "\"reference values\" OR \"reference intervals\" \"in Greece\" OR \"Greek population\" OR \"northern Greece\" OR \"Crete\" adults haematological biochemical immunoglobulins lymphocyte homocysteine study laboratory",
+   "ΕΕΚΧ-ΚΒ OR ΕΙΕ-ΕΔ εναρμόνιση τιμών αναφοράς εργαστήρια Ελλάδα κατευθυντήριες οδηγίες βιοπαθολογία διαστήματα αναφοράς έρευνα εργαστηρίων",
+   "Kouremenou-Dona Dona Papoutsis Spiliopoulou copper zinc serum healthy Greek adults 506 blood donors reference",
+   "\"10.2478/s11536-007-0035-1\" distribution clinical chemistry analytes healthy Greek individuals General Hospital of Drama",
+   "vitamin B12 OR folate reference limits Greek population 14,748 aged 1-115 years Greece",
+   "τιμές αναφοράς ελληνικού πληθυσμού υγιείς αιμοδότες προσδιορισμός ορίων αναφοράς διδακτορική διατριβή κλινική χημεία",
+   "Lamia Greece laboratory indirect methods reference intervals eight medical laboratories European multicenter study Alinity creatinine",
+   "Kouremenou-Dona 2006 copper zinc healthy Greek blood donors \"reference\" range percentiles recruited hospitals regions of Greece Athens IKA",
+   "Hellenic multicentre study reference range thyroid hormones OR PSA OR HbA2 OR \"free light chains\" OR \"lymphocyte subsets\" healthy adults Greece hospitals several regions",
+   "Κατάλογος Ενιαίας Ονοματολογίας και Κωδικοποίησης Εργαστηριακών Εξετάσεων ΚΕΟΚΕΕ περιεχόμενο στήλες κωδικός ονομασία μονάδες τιμές αναφοράς"
+  ],
+  "remarks": "Not found: no document that clearly meets the criteria. This is not proof that none exists; several PDFs and publisher pages could not be read. (1) Law: the ministerial decisions found concern prescribing control and reimbursement prices of tests, not clinical reference intervals. (2) Societies: no common list from the clinical chemistry society (ΕΕΚΧ-ΚΒ) or the haematology society was found. The ΕΕΚΧ-ΚΒ newsletter no. 36, December 2020 (https://eekx-kb.gr/wp-content/uploads/2024/05/ENIMEROTIKO_36.pdf), appears from a search summary to discuss flagging lipid results by decision limits; the PDF could not be read, so a manual check is worthwhile. (3) National surveys: the EMENO and ATTICA results seen report prevalence and means, not reference intervals; no HYDRIA publication came up. (4) Catalogue: the ministry's test catalogue ΚΕΟΚΕΕ (https://www.moh.gov.gr/articles/epitroph-promhtheiwn-ygeias/katalogos-eniaias-onomatologias-kai-kwdikopoihshs-ergasthriakwn-eksetasewn-keokee/) is described in search summaries as a nomenclature and coding list. No sign of reference values was seen, but its files could not be read, so this is not confirmed. NEAR MISSES, not listed as documents: (a) Copper and zinc in serum of 506 healthy Greek blood donors aged 18-60, 2006 (https://www.osti.gov/etdeweb/biblio/20784730): abstract page read; it reports means and says nothing of reference intervals; a search summary says the donors lived mostly in Athens. This is the best candidate for a check of the full text. (b) Cystatin C in healthy Greek adults, 2011 (https://pmc.ncbi.nlm.nih.gov/articles/PMC2957100/): opened; it derives reference intervals, but for one test and from visitors to one Athens hospital. (c) 185 healthy adults, 21 biochemical parameters, General Hospital of Drama, 2007 (https://d-nb.info/1372639322/34): search summary only; one hospital, and a multivariate analysis rather than a clear setting of intervals. (d) Whole blood viscosity in 336 healthy blood donors, thesis, Democritus University of Thrace, 1994 (https://www.didaktorika.gr/eadd/handle/10442/3227): record opened; it reports means for one non-routine test, and the origin of the donors is not stated. (e) European comparison of indirect methods in eight laboratories, 2023 (https://www.degruyterbrill.com/document/doi/10.1515/labmed-2023-0042/html): search summary only, the page refused access; Greece contributes a single laboratory (Lamia). Other Greek lists found were web pages of private laboratories or medical sites and university teaching material, which do not count."
+ }
+}

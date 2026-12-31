@@ -1,0 +1,165 @@
+{
+ "ai": "claude-opus-5-6 low memory",
+ "asked_on": "2026-12-31",
+ "prompt_file": "MEMORY.md",
+ "prompt_sha256": "bfa4d3eb3dc3ca7f3d75e84e919b3d65c22e776d4ee3f120f8f323efc2ca4edc",
+ "prompt": "From memory, without searching: which documents do you know that give reference intervals of blood tests for ADULTS in Portugal (PT), valid beyond one single laboratory? Think also in the languages of the country: Portuguese.\n\nGo through them one by one: laws or standards of the ministry of health; recommendations of the national societies of laboratory medicine, clinical chemistry and haematology; national or multicentre studies, health surveys and biobanks; open data; national catalogues of laboratory tests. Say also whether laboratories there usually take the values from another country, from a handbook or from the maker of the instrument.\n\nFor each document say how sure you are that it exists: \"sure\", \"probable\", \"guess\". If you know nothing, leave the list empty: it is a useful answer. Do not write any reference value and do not write a web address, because from memory they are often wrong.\n\nName also the bodies, journals and exact words, in the local language, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"country\": \"PT\", \"documents\": [{\"kind\": \"mandatory_list | recommended_list | national_study | regional_study | open_data | survey_of_laboratories\", \"title\": \"\", \"body\": \"\", \"year\": 0, \"tests\": \"\", \"people\": \"\", \"origin\": \"\", \"sure\": \"\"}], \"usual_practice\": \"\", \"where_to_search\": [\"\"], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "country": "PT",
+  "documents": [
+   {
+    "kind": "recommended_list",
+    "title": "Norma da DGS sobre prescrição e determinação do hemograma (I recall it as Norma n.º 063/2011)",
+    "body": "Direção-Geral da Saúde (DGS), with the Ordem dos Médicos",
+    "year": 2011,
+    "tests": "Full blood count (hemograma)",
+    "people": "Mainly adults; exact scope to be checked",
+    "origin": "National clinical guideline; any limits in it probably come from international literature or WHO, not from Portuguese measurements. I am not sure that it contains a full table of reference intervals.",
+    "sure": "probable"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Norma da DGS sobre prescrição de exames laboratoriais para avaliação de dislipidemias (I recall it as Norma n.º 066/2011)",
+    "body": "Direção-Geral da Saúde (DGS)",
+    "year": 2011,
+    "tests": "Lipids: total cholesterol, HDL, LDL, triglycerides",
+    "people": "Adults",
+    "origin": "Decision limits and targets, probably from European guidelines; not population reference intervals",
+    "sure": "probable"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Norma da DGS sobre prevenção e tratamento da deficiência de vitamina D (I recall it as Norma n.º 004/2019)",
+    "body": "Direção-Geral da Saúde (DGS)",
+    "year": 2019,
+    "tests": "25-hydroxyvitamin D",
+    "people": "Adults and possibly other groups",
+    "origin": "Decision thresholds from international literature; not reference intervals",
+    "sure": "probable"
+   },
+   {
+    "kind": "mandatory_list",
+    "title": "Manual de Boas Práticas Laboratoriais (I recall it as approved by Despacho n.º 8835/2001)",
+    "body": "Ministério da Saúde",
+    "year": 2001,
+    "tests": "Laboratory work in general; as far as I recall, it asks for reference values on the report but gives no national list of values",
+    "people": "Not specific to a population",
+    "origin": "Quality rules; may have been replaced or amended by later licensing rules",
+    "sure": "probable"
+   },
+   {
+    "kind": "national_study",
+    "title": "Inquérito Nacional de Saúde com Exame Físico (INSEF)",
+    "body": "Instituto Nacional de Saúde Doutor Ricardo Jorge (INSA)",
+    "year": 2015,
+    "tests": "Blood tests including lipids, HbA1c and, I believe, full blood count",
+    "people": "Residents of Portugal aged 25 to 74 years, probability sample from all regions",
+    "origin": "Portuguese measurements; health survey giving distributions and prevalences, a possible source for deriving intervals. I do not know of an official set of reference intervals from it.",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "Estudo e_COR, with publications on lipid and other cardiovascular biomarker distributions or percentiles in the Portuguese population (exact titles not remembered)",
+    "body": "Instituto Nacional de Saúde Doutor Ricardo Jorge (INSA), group of Mafalda Bourbon",
+    "year": 0,
+    "tests": "Lipids, apolipoproteins and other cardiovascular risk markers",
+    "people": "Adults in mainland Portugal",
+    "origin": "Portuguese measurements; percentiles rather than classical reference intervals",
+    "sure": "probable"
+   },
+   {
+    "kind": "national_study",
+    "title": "EMPIRE study: prevalence of anaemia and iron deficiency in Portugal",
+    "body": "Anemia Working Group Portugal; first author C. Fonseca",
+    "year": 2016,
+    "tests": "Haemoglobin, ferritin",
+    "people": "Adults in mainland Portugal",
+    "origin": "Portuguese measurements judged against WHO-type cut-offs; prevalence study, not a reference interval study",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "PORMETS study, publications on metabolic syndrome and on thyroid function and autoimmunity",
+    "body": "Group of L. Raposo and A. C. Santos, Porto",
+    "year": 0,
+    "tests": "TSH, free thyroid hormones, thyroid antibodies, glucose, lipids, insulin",
+    "people": "Adults in mainland Portugal, recruited through primary care",
+    "origin": "Portuguese measurements; mainly distributions and associations. Whether formal reference intervals were published must be checked.",
+    "sure": "probable"
+   },
+   {
+    "kind": "national_study",
+    "title": "Prevalence of vitamin D deficiency in the Portuguese population, from the EpiReumaPt cohort (title approximate)",
+    "body": "Sociedade Portuguesa de Reumatologia / EpiReumaPt; first author C. Duarte",
+    "year": 2020,
+    "tests": "25-hydroxyvitamin D",
+    "people": "Adults, mainland Portugal and islands",
+    "origin": "Portuguese measurements judged against international cut-offs; not reference intervals",
+    "sure": "probable"
+   },
+   {
+    "kind": "national_study",
+    "title": "PREVADIAB, study of diabetes prevalence in Portugal",
+    "body": "Sociedade Portuguesa de Diabetologia, with APDP and DGS",
+    "year": 2009,
+    "tests": "Glucose, oral glucose tolerance test; further tests on stored samples in later work",
+    "people": "Adults aged 20 to 79 years",
+    "origin": "Portuguese measurements with WHO diagnostic limits; not reference intervals",
+    "sure": "sure"
+   },
+   {
+    "kind": "open_data",
+    "title": "Catálogo Português de Análises Laboratoriais (CPAL)",
+    "body": "Serviços Partilhados do Ministério da Saúde (SPMS)",
+    "year": 0,
+    "tests": "National catalogue of names and codes of laboratory tests",
+    "people": "Not specific to a population",
+    "origin": "Coding and interoperability catalogue; I do not recall any reference intervals in it",
+    "sure": "probable"
+   }
+  ],
+  "usual_practice": "I know of no official national list of adult reference intervals for Portugal. My understanding, from general knowledge and not from a Portuguese survey I can cite, is that each laboratory sets its own intervals, mostly from the reagent or instrument maker's package insert, and otherwise from international handbooks (for example Tietz), foreign studies or international guidelines, sometimes with a local verification on a small number of healthy people or blood donors, following CLSI EP28. For lipids, glucose, HbA1c and vitamin D, decision limits from guidelines are generally used instead of reference intervals.",
+  "where_to_search": [
+   "Direção-Geral da Saúde (DGS): normas e orientações clínicas",
+   "Diário da República: portarias e despachos on laboratórios de patologia clínica / análises clínicas",
+   "Instituto Nacional de Saúde Doutor Ricardo Jorge (INSA): institutional repository, INSEF, e_COR, Boletim Epidemiológico Observações",
+   "Programa Nacional de Avaliação Externa da Qualidade (PNAEQ), INSA",
+   "Serviços Partilhados do Ministério da Saúde (SPMS): CPAL",
+   "Administração Central do Sistema de Saúde (ACSS): tables of MCDT",
+   "Sociedade Portuguesa de Química Clínica, Genética e Medicina Laboratorial (check current name)",
+   "Sociedade Portuguesa de Patologia Clínica",
+   "Sociedade Portuguesa de Hematologia",
+   "Ordem dos Farmacêuticos: Colégio de Especialidade de Análises Clínicas",
+   "Ordem dos Médicos: Colégio de Patologia Clínica",
+   "Associação Nacional dos Laboratórios Clínicos",
+   "Instituto Português do Sangue e da Transplantação (IPST): blood donor studies",
+   "Biobanco.pt and university cohorts such as EPIPorto (ISPUP)",
+   "RCAAP: Portuguese open repositories, for master's and doctoral theses",
+   "Journals: Acta Médica Portuguesa, Revista Portuguesa de Cardiologia, Clinical Chemistry and Laboratory Medicine",
+   "PubMed and SciELO Portugal"
+  ],
+  "words_to_search": [
+   "valores de referência",
+   "intervalos de referência",
+   "intervalos de referência biológicos",
+   "limites de referência",
+   "valores de referência na população portuguesa",
+   "valores de referência em adultos portugueses",
+   "determinação de intervalos de referência",
+   "verificação de intervalos de referência",
+   "método indireto intervalos de referência",
+   "valores de referência hemograma população portuguesa",
+   "parâmetros hematológicos dadores de sangue Portugal",
+   "parâmetros bioquímicos adultos Portugal",
+   "percentis lípidos população portuguesa",
+   "valores de referência TSH Portugal",
+   "análises clínicas",
+   "patologia clínica",
+   "medicina laboratorial",
+   "harmonização de intervalos de referência",
+   "reference intervals Portuguese population",
+   "reference values Portugal adults multicentre"
+  ],
+  "remarks": "All from memory, nothing checked. Numbers of DGS normas and of the Despacho, titles and years need verification; year 0 means that I do not remember it or that it does not apply. None of the documents listed is, to my knowledge, a formal national set of adult reference intervals: they are guidelines with decision limits, quality rules, a test catalogue, or population studies with distributions or prevalences. Regional or single-hospital studies and theses, including for the Azores, Madeira or blood donors, may well exist, but I cannot name one with confidence. In searches, exclude Brazilian results: the same Portuguese words lead to many Brazilian documents, such as the Pesquisa Nacional de Saúde, which do not concern Portugal."
+ }
+}

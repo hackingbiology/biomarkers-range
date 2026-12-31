@@ -1,0 +1,112 @@
+{
+ "ai": "claude-opus-5-6 low memory",
+ "asked_on": "2026-12-31",
+ "prompt_file": "MEMORY.md",
+ "prompt_sha256": "600d2348d8bd758e9e2dbc0fefa32945eba7331ee83059b29ef206a07c904d3e",
+ "prompt": "From memory, without searching: which documents do you know that give reference intervals of blood tests for ADULTS in Ireland (IE), valid beyond one single laboratory? Think also in the languages of the country: English.\n\nGo through them one by one: laws or standards of the ministry of health; recommendations of the national societies of laboratory medicine, clinical chemistry and haematology; national or multicentre studies, health surveys and biobanks; open data; national catalogues of laboratory tests. Say also whether laboratories there usually take the values from another country, from a handbook or from the maker of the instrument.\n\nFor each document say how sure you are that it exists: \"sure\", \"probable\", \"guess\". If you know nothing, leave the list empty: it is a useful answer. Do not write any reference value and do not write a web address, because from memory they are often wrong.\n\nName also the bodies, journals and exact words, in the local language, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"country\": \"IE\", \"documents\": [{\"kind\": \"mandatory_list | recommended_list | national_study | regional_study | open_data | survey_of_laboratories\", \"title\": \"\", \"body\": \"\", \"year\": 0, \"tests\": \"\", \"people\": \"\", \"origin\": \"\", \"sure\": \"\"}], \"usual_practice\": \"\", \"where_to_search\": [\"\"], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "country": "IE",
+  "documents": [
+   {
+    "kind": "recommended_list",
+    "title": "National Laboratory Handbook (exact title and volume/edition uncertain)",
+    "body": "Health Service Executive (HSE), National Clinical Programme for Pathology",
+    "year": 0,
+    "tests": "Guidance on the appropriate use of selected common tests. I do not remember a complete table of adult reference intervals in it.",
+    "people": "Mainly adult patients of the public health service; no reference population of its own that I know of",
+    "origin": "Expert consensus and existing guidelines, not a national reference study",
+    "sure": "probable"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Harmonised test catalogue and reference intervals prepared for the national laboratory information system (MedLIS); descriptive title, not an exact one",
+    "body": "HSE, MedLIS project, with the National Clinical Programme for Pathology",
+    "year": 0,
+    "tests": "Probably common clinical chemistry and haematology tests",
+    "people": "Users of public hospital laboratories; age and sex groups unknown to me",
+    "origin": "Probably consensus, perhaps influenced by UK Pathology Harmony. The MedLIS project itself is certain; a public document listing the intervals is not.",
+    "sure": "guess"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "National prostate cancer GP referral guideline (title approximate)",
+    "body": "National Cancer Control Programme (NCCP), HSE",
+    "year": 0,
+    "tests": "PSA: age-related referral thresholds, which are decision limits and not true reference intervals",
+    "people": "Adult men in primary care",
+    "origin": "Guideline consensus and international literature",
+    "sure": "probable"
+   },
+   {
+    "kind": "regional_study",
+    "title": "Serum total prolactin and monomeric prolactin reference intervals determined by precipitation with polyethylene glycol: evaluation and validation on common immunoassay platforms",
+    "body": "Beltran L, Fahie-Wilson MN, McKenna TJ, Kavanagh L, Smith TP; Clinical Chemistry",
+    "year": 2008,
+    "tests": "Total and monomeric prolactin, by immunoassay platform",
+    "people": "Healthy adult men and women; the exact recruitment place should be checked",
+    "origin": "Direct measurement by an Irish and UK group on several analysers; not a nationally representative sample",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "National Adult Nutrition Survey (NANS), 2008-2010, and related biomarker papers",
+    "body": "Irish Universities Nutrition Alliance (IUNA)",
+    "year": 2011,
+    "tests": "Nutritional and some metabolic biomarkers, including 25-hydroxyvitamin D",
+    "people": "Adults aged 18 and over living in the Republic of Ireland; blood taken from a subgroup",
+    "origin": "National survey. It gives population distributions and status, not formal clinical reference intervals.",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "The Irish Longitudinal Study on Ageing (TILDA): blood biomarker data and publications",
+    "body": "Trinity College Dublin",
+    "year": 0,
+    "tests": "Among others lipids, HbA1c, vitamin D, vitamin B12 and folate",
+    "people": "Community-dwelling adults, mainly aged 50 and over",
+    "origin": "Nationally representative cohort. It gives distributions and prevalence; I am not sure of any paper presenting formal reference intervals for these tests.",
+    "sure": "sure"
+   }
+  ],
+  "usual_practice": "I know of no law or ministry standard that imposes one set of adult reference intervals in Ireland. As far as I know, each laboratory publishes its own intervals in its user manual or on its reports, under ISO 15189 accreditation by the Irish National Accreditation Board (INAB), which requires intervals to be defined, their basis documented and users informed. The usual sources are probably the instrument or reagent maker's leaflet, UK Pathology Harmony values, handbooks and published literature, with local verification; complete local studies are probably uncommon. For HbA1c, glucose, lipids and similar tests, international guideline decision limits are generally used. This description is general knowledge, not the result of a survey I can cite.",
+  "where_to_search": [
+   "Health Service Executive (HSE): National Clinical Programme for Pathology",
+   "HSE MedLIS project (national laboratory information system)",
+   "National Cancer Control Programme (NCCP)",
+   "Department of Health, Ireland",
+   "Health Information and Quality Authority (HIQA)",
+   "Association of Clinical Biochemists in Ireland (ACBI)",
+   "Academy of Clinical Science and Laboratory Medicine (ACSLM)",
+   "Royal College of Physicians of Ireland, Faculty of Pathology",
+   "Haematology Association of Ireland",
+   "Irish External Quality Assessment Scheme (IEQAS)",
+   "Irish National Accreditation Board (INAB)",
+   "Lenus, the Irish health repository",
+   "Irish Social Science Data Archive (ISSDA), for TILDA and other survey data",
+   "Irish Universities Nutrition Alliance (IUNA)",
+   "User manuals of large hospital laboratories: St James's, Beaumont, Mater, St Vincent's, Tallaght, Cork and Galway University Hospitals",
+   "Journals: Irish Journal of Medical Science, Irish Medical Journal, Annals of Clinical Biochemistry, Clinical Chemistry and Laboratory Medicine, Clinical Chemistry, International Journal of Laboratory Hematology"
+  ],
+  "words_to_search": [
+   "reference intervals Ireland adults",
+   "reference ranges Irish population",
+   "normal ranges Irish adults blood",
+   "harmonisation of reference intervals Ireland",
+   "Pathology Harmony Ireland",
+   "National Laboratory Handbook HSE",
+   "MedLIS reference intervals",
+   "MedLIS national test catalogue",
+   "full blood count reference range Ireland",
+   "haematology reference intervals Irish",
+   "clinical biochemistry reference intervals Irish",
+   "thyroid function reference intervals Irish",
+   "pregnancy reference intervals Ireland",
+   "laboratory user manual reference ranges hospital Ireland",
+   "primary care laboratory handbook reference ranges Ireland",
+   "IEQAS survey reference intervals",
+   "TILDA blood biomarkers",
+   "National Adult Nutrition Survey biomarkers"
+  ],
+  "remarks": "All from memory, nothing checked. Year 0 means unknown or not a single year. I know of no comprehensive national study of adult reference intervals for routine blood tests in Ireland, and no open dataset made for that purpose. NANS and TILDA are certain to exist, but as population surveys, not as sources of ready clinical intervals. The UK Pathology Harmony work is a foreign source likely to be used in Ireland, so it is not listed as an Irish document. Studies covering the whole island or Northern Ireland should be separated from those for the Republic of Ireland. A survey of Irish laboratories on the origin of their intervals may exist through IEQAS or ACBI, but I cannot name one."
+ }
+}

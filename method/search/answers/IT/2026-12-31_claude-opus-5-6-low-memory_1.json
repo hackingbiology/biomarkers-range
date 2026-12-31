@@ -1,0 +1,152 @@
+{
+ "ai": "claude-opus-5-6 low memory",
+ "asked_on": "2026-12-31",
+ "prompt_file": "MEMORY.md",
+ "prompt_sha256": "87baba11cc08898e214980e1687c051f326c58a526625c59cef87e87c49de9a1",
+ "prompt": "From memory, without searching: which documents do you know that give reference intervals of blood tests for ADULTS in Italy (IT), valid beyond one single laboratory? Think also in the languages of the country: Italian.\n\nGo through them one by one: laws or standards of the ministry of health; recommendations of the national societies of laboratory medicine, clinical chemistry and haematology; national or multicentre studies, health surveys and biobanks; open data; national catalogues of laboratory tests. Say also whether laboratories there usually take the values from another country, from a handbook or from the maker of the instrument.\n\nFor each document say how sure you are that it exists: \"sure\", \"probable\", \"guess\". If you know nothing, leave the list empty: it is a useful answer. Do not write any reference value and do not write a web address, because from memory they are often wrong.\n\nName also the bodies, journals and exact words, in the local language, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"country\": \"IT\", \"documents\": [{\"kind\": \"mandatory_list | recommended_list | national_study | regional_study | open_data | survey_of_laboratories\", \"title\": \"\", \"body\": \"\", \"year\": 0, \"tests\": \"\", \"people\": \"\", \"origin\": \"\", \"sure\": \"\"}], \"usual_practice\": \"\", \"where_to_search\": [\"\"], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "country": "IT",
+  "documents": [
+   {
+    "kind": "national_study",
+    "title": "A multicenter study for the evaluation of the reference interval for TSH in Italy (ELAS TSH Italian Study)",
+    "body": "Clerico A. et al.; Clinical Chemistry and Laboratory Medicine",
+    "year": 2018,
+    "tests": "TSH",
+    "people": "Adults, data from several Italian laboratories",
+    "origin": "Italian multicentre data; method-dependent",
+    "sure": "probable"
+   },
+   {
+    "kind": "national_study",
+    "title": "Age- and sex-related variations in platelet count in Italy: a proposal of reference ranges based on 40987 subjects' data",
+    "body": "Biino G. et al.; PLoS ONE",
+    "year": 2013,
+    "tests": "Platelet count",
+    "people": "Inhabitants of several Italian areas, pooled from population studies; by age and sex, not only adults",
+    "origin": "Italian population cohorts",
+    "sure": "sure"
+   },
+   {
+    "kind": "regional_study",
+    "title": "White blood cell count, sex and age are major determinants of heterogeneity of platelet indices in an adult general population: results from the MOLI-SANI project",
+    "body": "Santimone I. et al., Moli-sani project; Haematologica",
+    "year": 2011,
+    "tests": "Platelet count and platelet indices",
+    "people": "Adults of the general population of Molise",
+    "origin": "Regional cohort; mainly a study of determinants, to be checked for usable reference intervals",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "Common reference intervals for aspartate aminotransferase (AST), alanine aminotransferase (ALT) and gamma-glutamyl transferase (GGT) in serum: results from an IFCC multicenter study",
+    "body": "Ceriotti F. et al., IFCC Committee on Reference Intervals and Decision Limits; Clinical Chemistry and Laboratory Medicine",
+    "year": 2010,
+    "tests": "AST, ALT, GGT",
+    "people": "Healthy adults from centres in several countries, including Milan",
+    "origin": "International study with an Italian centre; not a purely national study",
+    "sure": "sure"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Reference intervals for serum creatinine concentrations: assessment of available data for global application",
+    "body": "Ceriotti F. et al., IFCC; Clinical Chemistry",
+    "year": 2008,
+    "tests": "Serum creatinine",
+    "people": "Adults and children",
+    "origin": "Critical review of international data with an Italian first author; not specific to Italy",
+    "sure": "sure"
+   },
+   {
+    "kind": "regional_study",
+    "title": "Updated definitions of healthy ranges for serum alanine aminotransferase levels",
+    "body": "Prati D. et al.; Annals of Internal Medicine",
+    "year": 2002,
+    "tests": "ALT",
+    "people": "Blood donors in the Milan area",
+    "origin": "Local donor data, probably measured in one centre; widely cited beyond it",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "Evaluation of 99th percentile and reference change values of a high-sensitivity cTnI method: a multicenter study",
+    "body": "Clerico A. et al.; Clinica Chimica Acta",
+    "year": 2019,
+    "tests": "High-sensitivity cardiac troponin I",
+    "people": "Apparently healthy adults from Italian centres",
+    "origin": "Italian multicentre study; upper reference limit for a specific method",
+    "sure": "probable"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Lista dei valori di riferimento per elementi, composti organici e loro metaboliti (title approximate; several editions)",
+    "body": "Società Italiana Valori di Riferimento (SIVR)",
+    "year": 2011,
+    "tests": "Trace elements, metals, organic compounds and metabolites in blood, urine and other matrices; not routine clinical chemistry",
+    "people": "General Italian population without occupational exposure",
+    "origin": "Italian studies and literature; year is that of one edition as remembered",
+    "sure": "probable"
+   },
+   {
+    "kind": "national_study",
+    "title": "PROBE - Programme for biomonitoring the Italian population exposure (title approximate)",
+    "body": "Istituto Superiore di Sanità (ISS)",
+    "year": 2010,
+    "tests": "Metals in blood and serum",
+    "people": "Italian general population, adults and a separate adolescent part",
+    "origin": "National human biomonitoring; exposure reference values, year approximate",
+    "sure": "probable"
+   },
+   {
+    "kind": "open_data",
+    "title": "Progetto CUORE - Osservatorio Epidemiologico Cardiovascolare / Health Examination Survey",
+    "body": "Istituto Superiore di Sanità (ISS), with ANMCO",
+    "year": 0,
+    "tests": "Lipids, glucose and other cardiovascular risk factors",
+    "people": "Samples of the adult general population from Italian regions",
+    "origin": "National survey; gives population distributions and means, not formal reference intervals; free access to individual data not confirmed",
+    "sure": "sure"
+   }
+  ],
+  "usual_practice": "I know of no law or ministerial list that imposes common reference intervals for routine blood tests in Italy. Each laboratory normally chooses and prints its own. My general understanding, not based on a survey I can cite, is that most take them from the reagent or instrument maker's package insert, often with limited local verification, or from handbooks and international literature (Tietz, IFCC, CLSI EP28). Some analytes use decision limits from guidelines (lipids, glucose, HbA1c, vitamin D) instead of reference intervals. Some regional or hospital networks may have harmonised their intervals internally, but I cannot name a specific document with confidence.",
+  "where_to_search": [
+   "Società Italiana di Biochimica Clinica e Biologia Molecolare Clinica (SIBioC)",
+   "Biochimica Clinica (journal of SIBioC)",
+   "Società Italiana di Patologia Clinica e Medicina di Laboratorio (SIPMeL)",
+   "La Rivista Italiana della Medicina di Laboratorio",
+   "Società Italiana di Ematologia (SIE)",
+   "Società Italiana per lo Studio dell'Emostasi e della Trombosi (SISET)",
+   "Associazione Italiana di Patologia Clinica e Medicina Molecolare (AIPaCMeM)",
+   "Istituto Superiore di Sanità (ISS): Rapporti ISTISAN, Annali dell'Istituto Superiore di Sanità",
+   "Ministero della Salute and Gazzetta Ufficiale: LEA, nomenclatore della specialistica ambulatoriale",
+   "Sistema Nazionale Linee Guida (SNLG)",
+   "Società Italiana Valori di Riferimento (SIVR)",
+   "Moli-sani, InCHIANTI and CHRIS (Alto Adige) cohort studies",
+   "BBMRI.it (Italian biobank network)",
+   "Regional health authorities and regional laboratory networks",
+   "Clinical Chemistry and Laboratory Medicine, Clinica Chimica Acta, Haematologica, PubMed"
+  ],
+  "words_to_search": [
+   "intervalli di riferimento",
+   "valori di riferimento",
+   "valori normali esami del sangue adulti",
+   "limiti di riferimento",
+   "limiti decisionali",
+   "intervalli di riferimento popolazione italiana",
+   "intervalli di riferimento comuni",
+   "armonizzazione degli intervalli di riferimento",
+   "studio multicentrico intervalli di riferimento",
+   "valori di riferimento emocromo adulti",
+   "intervalli di riferimento esame emocromocitometrico",
+   "intervalli di riferimento donatori di sangue",
+   "verifica degli intervalli di riferimento",
+   "metodo indiretto intervalli di riferimento",
+   "raccomandazioni SIBioC intervalli di riferimento",
+   "armonizzazione referto di laboratorio",
+   "nomenclatore tariffario prestazioni di laboratorio",
+   "reference intervals Italy adults multicenter",
+   "reference ranges Italian population"
+  ],
+  "remarks": "All from memory and unverified; check titles, years and authors before citing. The national catalogue of services (LEA, DPCM 12 gennaio 2017, and the related nomenclatore) lists and codes laboratory tests but, as far as I know, contains no reference intervals, so it is not listed as a document. I do not recall a single Italian multicentre study covering a full panel of routine haematology and biochemistry in adults; the known evidence is analyte by analyte. SIBioC or SIPMeL may have published general guidance on producing, verifying or harmonising reference intervals, but I cannot give a reliable title. I also know of no national survey of the intervals used by Italian laboratories. Sardinian and other isolated populations can differ from the rest of the country (for example thalassaemia carriers and platelet counts), so regional results should not be generalised without checking."
+ }
+}

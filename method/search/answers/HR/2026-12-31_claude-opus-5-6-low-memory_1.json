@@ -1,0 +1,112 @@
+{
+ "ai": "claude-opus-5-6 low memory",
+ "asked_on": "2026-12-31",
+ "prompt_file": "MEMORY.md",
+ "prompt_sha256": "dd4e431d736228fc8af6e6a2ee792d989a67c145ccc28a3256575ce70b334e4d",
+ "prompt": "From memory, without searching: which documents do you know that give reference intervals of blood tests for ADULTS in Croatia (HR), valid beyond one single laboratory? Think also in the languages of the country: Croatian.\n\nGo through them one by one: laws or standards of the ministry of health; recommendations of the national societies of laboratory medicine, clinical chemistry and haematology; national or multicentre studies, health surveys and biobanks; open data; national catalogues of laboratory tests. Say also whether laboratories there usually take the values from another country, from a handbook or from the maker of the instrument.\n\nFor each document say how sure you are that it exists: \"sure\", \"probable\", \"guess\". If you know nothing, leave the list empty: it is a useful answer. Do not write any reference value and do not write a web address, because from memory they are often wrong.\n\nName also the bodies, journals and exact words, in the local language, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"country\": \"HR\", \"documents\": [{\"kind\": \"mandatory_list | recommended_list | national_study | regional_study | open_data | survey_of_laboratories\", \"title\": \"\", \"body\": \"\", \"year\": 0, \"tests\": \"\", \"people\": \"\", \"origin\": \"\", \"sure\": \"\"}], \"usual_practice\": \"\", \"where_to_search\": [\"\"], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "country": "HR",
+  "documents": [
+   {
+    "kind": "recommended_list",
+    "title": "Harmonizacija laboratorijskih nalaza u području opće medicinske biokemije (wording of the title approximate)",
+    "body": "Hrvatska komora medicinskih biokemičara (HKMB, Croatian Chamber of Medical Biochemists); editors, as I recall, include Čvorišćec, Flegar-Meštrić and Juretić",
+    "year": 2004,
+    "tests": "General medical biochemistry: substrates, electrolytes, enzymes, lipids, proteins; probably also haematology, basic coagulation and urine. Recommended methods, units and reference intervals",
+    "people": "Adults by sex and age; also children",
+    "origin": "Professional consensus for common use in all Croatian laboratories. The intervals are probably a mixture of Croatian data, literature and international method recommendations. Year may be off by one or two; later revisions or supplements are possible",
+    "sure": "sure"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Harmonizacija laboratorijskih nalaza u području specijalne medicinske biokemije / specijalnih pretraga (title uncertain)",
+    "body": "Hrvatska komora medicinskih biokemičara (HKMB)",
+    "year": 0,
+    "tests": "Specialised tests, possibly hormones, tumour markers, specific proteins, coagulation, drugs",
+    "people": "Probably adults and children",
+    "origin": "Follow-up to the general biochemistry harmonisation; it is unclear whether it gives common intervals or refers to method-dependent ones",
+    "sure": "probable"
+   },
+   {
+    "kind": "regional_study",
+    "title": "Haematological profile in healthy urban population (8 to 70 years of age)",
+    "body": "Flegar-Meštrić Z, Nazor A, Jagarinec N; Collegium Antropologicum (Zagreb)",
+    "year": 2000,
+    "tests": "Complete blood count parameters",
+    "people": "Healthy urban population, Zagreb area, including adults",
+    "origin": "Own measurements in local people; probably one laboratory (Merkur University Hospital, Zagreb), so it is a population study but not multicentre",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "Standardization in laboratory medicine: Adoption of common reference intervals to the Croatian population",
+    "body": "Flegar-Meštrić Z, Perkov S, Radeljak A; World Journal of Methodology",
+    "year": 2016,
+    "tests": "Common clinical chemistry analytes; may also cover some haematology",
+    "people": "Croatian adults",
+    "origin": "Concerns the transfer or verification of common reference intervals, as I recall mainly the Nordic NORIP intervals, for the Croatian population. The kind is approximate: the testing was probably done in one Zagreb centre although the purpose is national",
+    "sure": "sure"
+   },
+   {
+    "kind": "regional_study",
+    "title": "Epidemiology of hypothyroidism, hyperthyroidism and positive thyroid antibodies in the Croatian population (wording approximate)",
+    "body": "University of Split School of Medicine group, using the '10,001 Dalmatians' biobank; journal probably Biology (Basel)",
+    "year": 2022,
+    "tests": "Thyroid hormones, TSH and thyroid antibodies",
+    "people": "Adults from Split and the islands of Korčula and Vis",
+    "origin": "Biobank cohort. Mainly a prevalence study; it may only apply existing cut-offs and not derive new reference intervals",
+    "sure": "probable"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Croatian national recommendations on laboratory diagnostics of chronic kidney disease (title approximate)",
+    "body": "Hrvatsko društvo za medicinsku biokemiju i laboratorijsku medicinu (HDMBLM) with HKMB; probably also published in Biochemia Medica",
+    "year": 2017,
+    "tests": "Creatinine, estimated glomerular filtration rate, urine albumin and protein",
+    "people": "Mainly adults",
+    "origin": "Adapted from international guidelines; mostly decision limits and reporting rules, not a general list of reference intervals",
+    "sure": "probable"
+   }
+  ],
+  "usual_practice": "As far as I remember, many Croatian laboratories use the common reference intervals from the HKMB harmonisation documents for general biochemistry and haematology, which makes Croatia more harmonised than many countries. For immunoassays (hormones, tumour markers, cardiac markers, vitamins) and other method-dependent tests, they usually take the values from the reagent or instrument maker, sometimes after a local check. For lipids, glucose and HbA1c, decision limits from European or international guidelines are common. Foreign sources such as NORIP and handbooks serve as supplements. I cannot give proportions, and I do not know of a law or ministry regulation that lists reference intervals.",
+  "where_to_search": [
+   "Hrvatska komora medicinskih biokemičara (HKMB): professional documents, recommendations, harmonisation manuals",
+   "Hrvatsko društvo za medicinsku biokemiju i laboratorijsku medicinu (HDMBLM): working groups and national recommendations",
+   "CROQALM: Croatian external quality assessment programme",
+   "Biochemia Medica (journal of HDMBLM)",
+   "Collegium Antropologicum",
+   "Acta Clinica Croatica",
+   "Croatian Medical Journal",
+   "Liječnički vjesnik",
+   "Hrčak: portal of Croatian scientific journals",
+   "CROSBI: Croatian scientific bibliography",
+   "DABAR: repository of theses, including those of the Faculty of Pharmacy and Biochemistry, University of Zagreb",
+   "Nacionalna i sveučilišna knjižnica u Zagrebu (library catalogue, for the printed HKMB manuals)",
+   "Narodne novine (official gazette) and Ministarstvo zdravstva",
+   "Hrvatski zavod za javno zdravstvo (HZJZ): health surveys",
+   "Hrvatski zavod za zdravstveno osiguranje (HZZO): catalogue of procedures, likely without reference intervals",
+   "Klinička bolnica Merkur, Zagreb: publications of the Flegar-Meštrić group",
+   "10,001 Dalmatians biobank, University of Split School of Medicine"
+  ],
+  "words_to_search": [
+   "referentni intervali",
+   "referentne vrijednosti",
+   "referentni interval odrasli",
+   "harmonizacija laboratorijskih nalaza",
+   "harmonizacija laboratorijskih nalaza u području opće medicinske biokemije",
+   "harmonizacija specijalna medicinska biokemija",
+   "preporučene metode i referentni intervali HKMB",
+   "zajednički referentni intervali",
+   "provjera referentnih intervala",
+   "hematološke pretrage referentni intervali",
+   "kompletna krvna slika referentne vrijednosti",
+   "koagulacijske pretrage referentni intervali",
+   "medicinsko-biokemijski laboratorij",
+   "katalog laboratorijskih pretraga",
+   "nacionalne preporuke laboratorijska medicina",
+   "Flegar-Meštrić reference intervals Croatian population",
+   "common reference intervals Croatia harmonization"
+  ],
+  "remarks": "Everything is from memory and unchecked; titles, years and editors need verification. The HKMB harmonisation manual is the most important lead: look for the original and any newer edition. It may exist only in print or in a members' area, but individual laboratories often cite it in their test catalogues or reports. I recall no open dataset, no national health survey publishing adult reference intervals, and no official national catalogue containing them; this does not prove they do not exist. Studies of children were left out because the question concerns adults."
+ }
+}

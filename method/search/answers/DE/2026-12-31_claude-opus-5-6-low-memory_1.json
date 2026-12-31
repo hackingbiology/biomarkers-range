@@ -1,0 +1,192 @@
+{
+ "ai": "claude-opus-5-6 low memory",
+ "asked_on": "2026-12-31",
+ "prompt_file": "MEMORY.md",
+ "prompt_sha256": "179d338ed1f8dac6155055c29dfb4b598786e655868ab9356064a9829f100884",
+ "prompt": "From memory, without searching: which documents do you know that give reference intervals of blood tests for ADULTS in Germany (DE), valid beyond one single laboratory? Think also in the languages of the country: German.\n\nGo through them one by one: laws or standards of the ministry of health; recommendations of the national societies of laboratory medicine, clinical chemistry and haematology; national or multicentre studies, health surveys and biobanks; open data; national catalogues of laboratory tests. Say also whether laboratories there usually take the values from another country, from a handbook or from the maker of the instrument.\n\nFor each document say how sure you are that it exists: \"sure\", \"probable\", \"guess\". If you know nothing, leave the list empty: it is a useful answer. Do not write any reference value and do not write a web address, because from memory they are often wrong.\n\nName also the bodies, journals and exact words, in the local language, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"country\": \"DE\", \"documents\": [{\"kind\": \"mandatory_list | recommended_list | national_study | regional_study | open_data | survey_of_laboratories\", \"title\": \"\", \"body\": \"\", \"year\": 0, \"tests\": \"\", \"people\": \"\", \"origin\": \"\", \"sure\": \"\"}], \"usual_practice\": \"\", \"where_to_search\": [\"\"], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "country": "DE",
+  "documents": [
+   {
+    "kind": "recommended_list",
+    "title": "Consensus of DGKL and VDGH for interim reference intervals on enzymes in serum (title approximate)",
+    "body": "Deutsche Gesellschaft für Klinische Chemie und Laboratoriumsmedizin (DGKL) and Verband der Diagnostica-Industrie (VDGH); Thomas L, Müller M, Schumann G et al.; Journal of Laboratory Medicine / LaboratoriumsMedizin",
+    "year": 2005,
+    "tests": "Serum enzymes standardised to the IFCC 37 °C procedures (e.g. ALT, AST, GGT, ALP, CK, LDH, amylase, lipase; exact list to be checked)",
+    "people": "Adults, by sex",
+    "origin": "Consensus of society and industry, drawing on published and manufacturer data; not one new national sample",
+    "sure": "sure"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Consensus of a group of professional societies and diagnostic companies on guidelines for interim reference ranges for 14 proteins in serum based on the standardization against the IFCC/BCR/CAP reference material (CRM 470)",
+    "body": "Dati F, Schumann G, Thomas L et al.; German and international societies and diagnostic companies; European Journal of Clinical Chemistry and Clinical Biochemistry",
+    "year": 1996,
+    "tests": "14 serum proteins (e.g. immunoglobulins, transferrin, C3, C4, haptoglobin, CRP, albumin)",
+    "people": "Adults",
+    "origin": "International consensus with strong German participation",
+    "sure": "sure"
+   },
+   {
+    "kind": "regional_study",
+    "title": "New IFCC reference procedures for the determination of catalytic activity concentrations of five enzymes in serum: preliminary upper reference limits obtained in hospitalized subjects",
+    "body": "Schumann G, Klauke R (Hannover); Clinica Chimica Acta",
+    "year": 2003,
+    "tests": "ALT, AST, GGT, CK, LDH",
+    "people": "Selected hospitalised adults, by sex",
+    "origin": "Own German data, essentially one centre, but reused by others because the methods are IFCC reference procedures",
+    "sure": "sure"
+   },
+   {
+    "kind": "regional_study",
+    "title": "Indirect determination of hematology reference intervals in adult patients on Beckman Coulter UniCell DxH 800 and Abbott CELL-DYN Sapphire devices",
+    "body": "Zierk J, Arzideh F, Haeckel R, Rascher W, Rauh M, Metzler M; Clinical Chemistry and Laboratory Medicine",
+    "year": 2013,
+    "tests": "Blood count",
+    "people": "Adult patients, by sex and age",
+    "origin": "German hospital laboratory data, indirect statistical method; number of centres to be checked",
+    "sure": "sure"
+   },
+   {
+    "kind": "regional_study",
+    "title": "Reference intervals of serum thyroid function tests in a previously iodine-deficient area",
+    "body": "Study of Health in Pomerania (SHIP), Universitätsmedizin Greifswald; Völzke H et al.; Thyroid",
+    "year": 2005,
+    "tests": "TSH, free T3, free T4",
+    "people": "Adults from the general population of north-east Germany without known thyroid disease",
+    "origin": "Own population data, regional",
+    "sure": "sure"
+   },
+   {
+    "kind": "regional_study",
+    "title": "Reference intervals for serum concentrations of three bone turnover markers for men and women",
+    "body": "SHIP, Greifswald; Michelsen J et al.; Bone",
+    "year": 2013,
+    "tests": "Bone turnover markers (osteocalcin, P1NP, CTX or similar; check exact list)",
+    "people": "Healthy adults, by sex and age",
+    "origin": "Own population data, regional",
+    "sure": "sure"
+   },
+   {
+    "kind": "regional_study",
+    "title": "SHIP papers on reference ranges for hormones (IGF-I and IGFBP-3, sex hormones, aldosterone and renin); a group of papers, titles not remembered exactly",
+    "body": "SHIP, Greifswald; Friedrich N, Hannemann A, Wallaschofski H and others",
+    "year": 0,
+    "tests": "IGF-I, IGFBP-3, testosterone and other sex hormones, aldosterone, renin",
+    "people": "Adults of the general population, by sex and age",
+    "origin": "Own population data, regional, assay-specific",
+    "sure": "probable"
+   },
+   {
+    "kind": "national_study",
+    "title": "Referenzwerte für die Bestimmungen der Transaminasen GOT und GPT sowie der alkalischen Phosphatase im Serum mit optimierten Standardmethoden (title approximate)",
+    "body": "Thefeld W, Hoffmeister H et al.; Deutsche Medizinische Wochenschrift",
+    "year": 1974,
+    "tests": "GOT/AST, GPT/ALT, alkaline phosphatase",
+    "people": "Adults; sampling to be checked, national coverage not certain",
+    "origin": "Own German data, old methods, now historical only",
+    "sure": "probable"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Referenzwerte und HBM-Werte der Kommission Human-Biomonitoring",
+    "body": "Umweltbundesamt (UBA), Kommission Human-Biomonitoring; Bundesgesundheitsblatt",
+    "year": 0,
+    "tests": "Environmental substances in blood, e.g. lead, cadmium, mercury, some organochlorines; not routine clinical chemistry",
+    "people": "General population, including adults",
+    "origin": "Mostly German environmental surveys (Umwelt-Survey / GerES); updated repeatedly",
+    "sure": "sure"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "S2k-Leitlinie Erhöhter TSH-Wert in der Hausarztpraxis",
+    "body": "Deutsche Gesellschaft für Allgemeinmedizin und Familienmedizin (DEGAM); AWMF register",
+    "year": 0,
+    "tests": "TSH",
+    "people": "Adults, with attention to age",
+    "origin": "Guideline based on literature; mainly decision limits, not a reference interval study",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "Bundes-Gesundheitssurvey 1998 (BGS98) and DEGS1 (2008-2011): laboratory data and publications",
+    "body": "Robert Koch-Institut (RKI)",
+    "year": 0,
+    "tests": "Selected blood tests, e.g. lipids, HbA1c, ferritin or vitamin D, depending on the survey",
+    "people": "Adults in Germany, nationwide sample",
+    "origin": "Own national data; the surveys surely exist, but I know of no official general list of reference intervals from them. They give mainly distributions and prevalences; microdata on application",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "NAKO Gesundheitsstudie (German National Cohort): laboratory data, possible source of reference intervals",
+    "body": "NAKO e.V.",
+    "year": 0,
+    "tests": "Blood count and basic clinical chemistry, to be checked",
+    "people": "Adults, about 20 to 70 years at recruitment, many study centres",
+    "origin": "Own multicentre data; the cohort surely exists, a reference interval publication from it is only a guess",
+    "sure": "guess"
+   },
+   {
+    "kind": "regional_study",
+    "title": "Reference values from other cohorts: KORA (Augsburg), Gutenberg-Gesundheitsstudie (Mainz), LIFE-Adult (Leipzig); no exact titles remembered",
+    "body": "Helmholtz Munich; Universitätsmedizin Mainz; Universität Leipzig",
+    "year": 0,
+    "tests": "Probably single markers, e.g. cardiac troponin, thyroid or other hormones",
+    "people": "Adults of the general population, regional",
+    "origin": "Own regional data; the cohorts surely exist, the specific papers need checking",
+    "sure": "probable"
+   },
+   {
+    "kind": "open_data",
+    "title": "HCV data (laboratory values of blood donors and hepatitis C patients)",
+    "body": "Lichtinghagen R, Klawonn F, Hoffmann G; Medizinische Hochschule Hannover; UCI Machine Learning Repository",
+    "year": 2020,
+    "tests": "About ten liver-related tests, e.g. albumin, ALP, ALT, AST, bilirubin, cholinesterase, cholesterol, creatinine, GGT, protein",
+    "people": "Adult blood donors and patients, with age and sex",
+    "origin": "German single-centre raw data; does not itself state reference intervals, but they can be calculated from it",
+    "sure": "sure"
+   }
+  ],
+  "usual_practice": "I know of no legally binding national list of reference intervals for adults. The Richtlinie der Bundesärztekammer (Rili-BÄK) governs quality assurance and expects reference ranges to be given with results, but to my knowledge does not set the values. In practice, laboratories usually take the values from the maker of the reagent or instrument (package insert), and also from handbooks, notably Lothar Thomas, 'Labor und Diagnose', from the literature or from consensus papers. DIN EN ISO 15189 expects the origin to be documented and the suitability for the population served to be considered. Some laboratories check or derive their own limits from routine patient data by indirect methods, promoted by the DGKL working group on reference limits. For lipids, glucose and HbA1c, guideline decision limits or targets are commonly used. This description is general knowledge; I do not remember a national survey that measures how often each source is used.",
+  "where_to_search": [
+   "Deutsche Gesellschaft für Klinische Chemie und Laboratoriumsmedizin (DGKL), including its working group on reference limits (AG Richtwerte / Entscheidungsgrenzen)",
+   "Bundesärztekammer (Rili-BÄK) and Deutsches Ärzteblatt",
+   "Berufsverband Deutscher Laborärzte (BDL)",
+   "Verband der Diagnostica-Industrie (VDGH)",
+   "Deutsche Gesellschaft für Hämatologie und Medizinische Onkologie (DGHO), Onkopedia",
+   "Gesellschaft für Thrombose- und Hämostaseforschung (GTH)",
+   "Deutsche Gesellschaft für Endokrinologie (DGE)",
+   "AWMF guideline register",
+   "Robert Koch-Institut (RKI), Forschungsdatenzentrum",
+   "Umweltbundesamt (UBA), Kommission Human-Biomonitoring",
+   "SHIP / Forschungsverbund Community Medicine, Greifswald",
+   "NAKO Gesundheitsstudie; KORA; Gutenberg-Gesundheitsstudie; LIFE-Adult",
+   "External quality assessment bodies: INSTAND e.V. and Referenzinstitut für Bioanalytik (RfB)",
+   "Journal of Laboratory Medicine (formerly LaboratoriumsMedizin)",
+   "Clinical Chemistry and Laboratory Medicine (CCLM)",
+   "Deutsche Medizinische Wochenschrift; Bundesgesundheitsblatt",
+   "PubMed, LIVIVO, Deutsche Nationalbibliothek (dissertations)"
+  ],
+  "words_to_search": [
+   "Referenzintervalle Erwachsene",
+   "Referenzbereiche Blutbild Erwachsene",
+   "Referenzwerte klinische Chemie",
+   "Normwerte Labor",
+   "Richtwerte Laboratoriumsmedizin",
+   "Referenzgrenzen indirekte Methode",
+   "Entscheidungsgrenzen Laboratoriumsmedizin",
+   "vorläufige Referenzbereiche Enzyme 37 °C IFCC Konsensus DGKL VDGH",
+   "Referenzbereiche Plasmaproteine CRM 470",
+   "Referenzintervalle Schilddrüse TSH SHIP",
+   "Referenzintervalle Blutspender",
+   "altersabhängige Referenzintervalle",
+   "Leistungsverzeichnis Labor Referenzbereich",
+   "Rili-BÄK Referenzbereich",
+   "Haeckel Wosniok Arzideh reference limits",
+   "Study of Health in Pomerania reference intervals",
+   "German adults reference intervals multicentre"
+  ],
+  "remarks": "Everything is from memory and unverified; check titles, years and test lists. A year of 0 means unknown, or several editions or papers. 'sure' refers to the existence of the document, survey or dataset, not to its containing a complete set of intervals. Known gap: I remember no single, current, nationwide, multi-test set of adult reference intervals for Germany. Several entries are regional, single-centre or old, and are included as leads although they do not strictly meet the 'beyond one laboratory' condition. Do not confuse with paediatric sources: KiGGS (RKI) and PEDREF concern children and adolescents. German-language reviews of haematology reference ranges may come from Switzerland or Austria. National catalogues and code systems (EBM, GOÄ, LOINC as distributed by BfArM) list or code tests and, to my knowledge, give no general reference intervals. The indirect methods and tools (Reference Limit Estimator of the DGKL group, refineR, reflimR) are methods, not lists of values."
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "ai": "claude-opus-5-6 low web",
+ "asked_on": "2026-12-31",
+ "prompt_sha256": "6e9734727606a2875933ff478d42391d8e7ba8ed0d491179284936307bd5e1d8",
+ "answer": {
+  "country": "PT",
+  "documents": [
+   {
+    "kind": "national_study",
+    "title": "Estudo para a determinação dos valores de referência das enzimas aspartato aminnotransferase (AST), alanina aminotransferase (ALT) e gama- glutamil transferase (GGT), no soro",
+    "body": "Instituto Nacional de Saúde Doutor Ricardo Jorge (INSA)",
+    "year": 2022,
+    "url": "https://repositorio.insa.pt/entities/publication/92cc3a6b-fbd5-4588-ac3f-c2b6a50a7e7b",
+    "quote": "A amostra inicial foi de 1688 indivíduos de Portugal continental, dos quais 1122 foram excluídos após a análise dos questionários",
+    "tests": "AST, ALT and GGT in serum (enzymatic method, Cobas INTEGRA)",
+    "people": "1688 people from mainland Portugal, 1122 excluded (disease and/or smoking); results by sex; exact age range not seen",
+    "origin": "own population",
+    "opened": false
+   },
+   {
+    "kind": "regional_study",
+    "title": "Valores de referência para hemograma na população da zona metropolitana de Lisboa",
+    "body": "Ana Paula Azevedo et al., Acta Médica Portuguesa 23(4):597-604",
+    "year": 2010,
+    "url": "https://www.actamedicaportuguesa.com/revista/index.php/amp/article/download/697/375/1248",
+    "quote": "sentimos necessidade de avaliar a nossa população (população adulta saudável da área metropolitana de Lisboa) relativamente aos valores de referência para hemograma",
+    "tests": "blood count (hemograma)",
+    "people": "363 samples from blood donors, healthy adults, Lisbon metropolitan area",
+    "origin": "own population",
+    "opened": false
+   },
+   {
+    "kind": "regional_study",
+    "title": "Dados Normativos Ajustados a Idade e Intervalos Percentuais para os Níveis Séricos de Neurofilamentos de Cadeia Leve",
+    "body": "Anuschka Spínola et al., Sinapse vol. 25 n.º 4 (2025), online 2026-01-04",
+    "year": 2025,
+    "url": "https://sinapse.pt/index.php/journal/article/view/150",
+    "quote": "Os nossos resultados fornecem uma base normativa única a nível nacional para a população portuguesa.",
+    "tests": "serum neurofilament light chain only (SiMoA); upper 95th percentile limits by age, not two-sided intervals",
+    "people": "335 people aged 20 to 99 without cognitive impairment, central region of Portugal",
+    "origin": "own population",
+    "opened": true
+   },
+   {
+    "kind": "regional_study",
+    "title": "Serum homocysteine concentrations in Portuguese young adults reference interval",
+    "body": "Brandão, Pimentel and Cardoso, Acta Médica Portuguesa 24(2):271-278",
+    "year": 2011,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22011599/",
+    "quote": "Serum homocysteine concentrations in Portuguese young adults reference interval",
+    "tests": "total homocysteine in serum only",
+    "people": "469 undergraduates of one Portuguese university, about 74% women, mean age 20.4 years",
+    "origin": "own population",
+    "opened": false
+   },
+   {
+    "kind": "regional_study",
+    "title": "Adjustment of testosterone and dihydrotestosterone reference intervals to the male Portuguese population",
+    "body": "Joana Simões-Pereira et al., Endocrine Abstracts 41 EP720 (ECE 2016 conference abstract)",
+    "year": 2016,
+    "url": "https://www.endocrine-abstracts.org/ea/0041/ea0041ep720",
+    "quote": "Adjustment of testosterone and dihydrotestosterone reference intervals to the male Portuguese population",
+    "tests": "total testosterone, free testosterone, dihydrotestosterone",
+    "people": "125 healthy male blood donors aged 21 to 70",
+    "origin": "own population",
+    "opened": false
+   },
+   {
+    "kind": "mandatory_list",
+    "title": "Prescrição e Determinação do Hemograma (Norma n.º 063/2011)",
+    "body": "Direção-Geral da Saúde; copy hosted by Ordem dos Médicos",
+    "year": 2011,
+    "url": "https://ordemdosmedicos.pt/files/pdfs/yqcl-prescricao-e-determinacao-do-hemograma-1.pdf",
+    "quote": "Prescrição e Determinação do Hemograma",
+    "tests": "blood count; a haemoglobin table by age and sex was seen in the search extract, other parameters not verified",
+    "people": "children and adults; the adult rows are given as over 11 years, by sex",
+    "origin": "not stated",
+    "opened": false
+   },
+   {
+    "kind": "recommended_list",
+    "title": "VALORES LABORATORIAIS DE REFERÊNCIA (ADULTOS)",
+    "body": "Administração Central do Sistema de Saúde (ACSS)",
+    "year": 2025,
+    "url": "https://www.acss.min-saude.pt/wp-content/uploads/2018/09/159-25_ACSS_Tabela.pdf",
+    "quote": "VALORES LABORATORIAIS DE REFERÊNCIA (ADULTOS)",
+    "tests": "broad table; extracts of the ACSS versions show biochemistry, hormones, ferritin and haematology",
+    "people": "adults; reference population not described in what was seen",
+    "origin": "not stated",
+    "opened": false
+   }
+  ],
+  "searches": [
+   "norma Direção-Geral da Saúde valores de referência hemograma adultos análises clínicas laboratório",
+   "intervalos de referência harmonização Sociedade Portuguesa de Medicina Laboratorial OR \"Sociedade Portuguesa de Química Clínica\" recomendação valores de referência adultos",
+   "estudo intervalos de referência população portuguesa adultos parâmetros bioquímicos hematológicos INSEF Instituto Ricardo Jorge",
+   "reference intervals Portuguese adult population blood tests multicentre study Portugal",
+   "Catálogo Português de Análises de Laboratório CPAL SPMS valores de referência unidades dados abertos",
+   "valores de referência AST ALT GGT Portugal continental população adulta estudo INSA Instituto Ricardo Jorge laboratórios",
+   "\"valores de referência\" \"população portuguesa\" adultos soro estudo hormonas tiroideias TSH vitamina hemoglobina percentis dadores de sangue",
+   "Portaria Manual de Boas Práticas Laboratoriais laboratórios de patologia clínica análises clínicas \"valores de referência\" boletim de resultados Diário da República",
+   "Direção-Geral da Saúde norma prescrição determinação laboratorial intervalos de referência adultos TSH ferritina perfil lipídico \"valores de referência\" norma DGS",
+   "reference values healthy Portuguese adults serum \"Portuguese population\" reference intervals lymphocyte subsets OR immunoglobulins OR thyroid OR trace elements OR haematology",
+   "ACSS \"valores laboratoriais de referência (adultos)\" Prova Nacional de Acesso formação especializada tabela fonte",
+   "neurofilamentos de cadeia leve séricos valores de referência Portugal Sinapse coorte região centro sNfL age-stratified reference",
+   "INSEF valores de referência hemograma população residente em Portugal intervalos de referência hemoglobina repositorio.insa.pt",
+   "DGS Norma 063/2011 \"Prescrição e Determinação do Hemograma\" quadro valores de referência adulto homem mulher hemoglobina anexo bibliografia",
+   "Prova Nacional de Acesso PNA ACSS tabela valores laboratoriais de referência NBME National Board of Medical Examiners origem tabela 2025 2026",
+   "\"Valores de referência para hemograma\" Lisboa fumadores não fumadores Acta Médica Portuguesa 2010 população adulta saudável área metropolitana resumo",
+   "\"Estudo para a determinação dos valores de referência das enzimas aspartato aminotransferase\" INSA autores ano resumo laboratórios",
+   "dados.gov.pt análises clínicas valores de referência conjunto de dados intervalos de referência laboratório Portugal LOINC",
+   "Adjustment of testosterone and dihydrotestosterone reference intervals to the male Portuguese population blood donors abstract authors 2016",
+   "Serum homocysteine concentrations in Portuguese young adults reference interval Acta Médica Portuguesa 2011 estudantes universitários homocisteína intervalo de referência resumo",
+   "Norma 063/2011 DGS hemograma \"valores de referência\" \"hemoglobina\" \"idade\" critérios texto da norma valores normais do hemograma segundo idade e sexo Ordem dos Médicos",
+   "inquérito laboratórios Portugal intervalos de referência utilizados variabilidade PNAEQ avaliação externa da qualidade valores de referência hematologia química clínica",
+   "Prova Nacional de Acesso 2026 \"valores laboratoriais de referência\" ACSS tabela PNA matriz prova informação candidatos"
+  ],
+  "remarks": "SUMMARY: I found no list of reference intervals in force that is mandatory for laboratories, no common list from a national society, no broad national study and no open data set. What exists is a set of narrow studies, one apparently revoked DGS norm and one examination table. ACCESS: only the Sinapse page could be read directly. The other pages were blocked (HTTP 403 or bot check) or came back as unreadable PDF, so 'opened' is false and those entries rest on search summaries and extracts. QUOTES: for homocysteine, testosterone, the DGS norm and the ACSS table, the quote is only the title, because no full sentence could be read. The INSA and Lisbon quotes were taken from search extracts, not from the page itself. Please check all six against the originals. DGS NORM 063/2011: the DGS portal page for a norm of this name shows 'Solicitação de Norma Revogada', so it appears to be revoked. It is a prescribing norm that contains reference values; 'mandatory_list' is the nearest kind, and I did not confirm that the values were ever binding on laboratories. ACSS TABLE: it is linked from the ACSS page of the Prova Nacional de Acesso (medical specialty entrance examination), and the 2026 regulation mentions such a sheet. It is not shown to be a recommendation to laboratories, so 'recommended_list' is only the nearest kind and you may wish to exclude it. The year 2025 is inferred from the file name and PDF metadata. Earlier versions: https://www.acss.min-saude.pt/wp-content/uploads/2018/09/158-24_ACSS_Tabela.pdf and https://www.acss.min-saude.pt/wp-content/uploads/2018/09/218-23_ACSS_Tabela_final.pdf. STUDIES: the kind 'regional_study' for homocysteine (one university) and testosterone (recruitment area not seen) is my judgement. Whether each study's measurements were made in a single laboratory was not verified. LAW: according to search summaries, the Manual de Boas Práticas Laboratoriais (Despacho n.º 10009/2019) defines reference values and requires them on reports; I saw no sign that it sets numbers, but could not read the full text. SURVEY: an INSA manual for the health examination survey is reported to name reference levels for haematology and biochemistry as an aim, but I found no published INSEF intervals. CATALOGUE: the extracts of CPAL (national laboratory catalogue) show codes, names, LOINC and units; I could not confirm whether it has a reference value column. No survey of the intervals used by Portuguese laboratories was found."
+ }
+}

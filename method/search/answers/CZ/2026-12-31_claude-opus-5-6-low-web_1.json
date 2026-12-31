@@ -1,0 +1,91 @@
+{
+ "ai": "claude-opus-5-6 low web",
+ "asked_on": "2026-12-31",
+ "prompt_sha256": "36bfe2892fdb97c5387c6700cbd1c1eada486b2db7574a1f937438d781c116e0",
+ "answer": {
+  "country": "CZ",
+  "documents": [
+   {
+    "kind": "recommended_list",
+    "title": "Referenční meze krevního obrazu, retikulocytů, normoblastů a diferenciálního rozpočtu leukocytů dospělých (v02 rev03)",
+    "body": "Laboratorní sekce České hematologické společnosti ČLS JEP",
+    "year": 2026,
+    "url": "https://labsekce.hematology.cz/wp-content/uploads/2026/09/Doporuceni_LS_CHS_CLS_JEP-Ref_meze_dospeli-KO_Diff_Ret_NRBC_v02_rev03_.pdf",
+    "quote": "Referenční meze krevního obrazu, retikulocytů, normoblastů a diferenciálního rozpočtu leukocytů dospělých",
+    "tests": "blood count, reticulocytes, normoblasts, leukocyte differential",
+    "people": "adults",
+    "origin": "not stated (PDF text could not be read)",
+    "opened": false
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Referenční meze pro koagulační stanovení u dětí a dospělých (v7, revize 2)",
+    "body": "Laboratorní sekce České hematologické společnosti ČLS JEP",
+    "year": 2025,
+    "url": "https://labsekce.hematology.cz/wp-content/uploads/2025/05/Doporuceni_LS_CHS_CLS_JEP-Referencni_meze-koagulace_v7_revize2.pdf",
+    "quote": "Na stránce s referenčními mezemi bylo aktualizováno doporučení ČHS ČLS JEP Referenční meze pro koagulační stanovení u dětí a dospělých.",
+    "tests": "coagulation tests (full list not read)",
+    "people": "children and adults",
+    "origin": "not stated (PDF text could not be read)",
+    "opened": false
+   },
+   {
+    "kind": "national_study",
+    "title": "[Normal blood values in the adult population in the Czech Republic]",
+    "body": "E. Cmunt et al., reference laboratory of the Czech Ministry of Health for hematology automation, Prague; Časopis lékařů českých 134(19):630-633",
+    "year": 1995,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7585876/",
+    "quote": "In a group of 2033 healthy subjects-1475 men, mean age 36 years and 558 women mean age 51 years-normal values of the haemogram of the present healthy Czech population were assessed.",
+    "tests": "haemoglobin, haematocrit, red cells, MCV, white cells, platelets",
+    "people": "2033 healthy adults: 1475 men, 558 women",
+    "origin": "own population",
+    "opened": false
+   },
+   {
+    "kind": "national_study",
+    "title": "Blood and urine levels of Pb, Cd and Hg in the general population of the Czech Republic and proposed reference values",
+    "body": "Batariova et al., Czech Human Biological Monitoring project; International Journal of Hygiene and Environmental Health 209(4):359-366",
+    "year": 2006,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16740414/",
+    "quote": "Blood and urine levels of Pb, Cd and Hg in the general population of the Czech Republic and proposed reference values",
+    "tests": "lead, cadmium and mercury in blood (also cadmium and mercury in urine); exposure reference values, not routine clinical intervals",
+    "people": "1188 adult blood donors for the blood tests, 2001-2003; children also studied",
+    "origin": "own population",
+    "opened": false
+   },
+   {
+    "kind": "open_data",
+    "title": "Národní číselník laboratorních položek (NČLP), reference limits in the linked file \"škály\"",
+    "body": "Ministerstvo zdravotnictví ČR, DASTA data standard",
+    "year": 2026,
+    "url": "https://ciselniky.dasta.mzcr.cz/hypertext/202630/hypertext/MZAIA.htm",
+    "quote": "Na národní úrovni se jedná o orientační údaje, vlastní škály si vytváří a sděluje laboratoř.",
+    "tests": "numerical items of the national catalogue of laboratory tests; how many carry limits was not checked",
+    "people": "not stated on the page; whether there are separate adult limits was not checked",
+    "origin": "a handbook (a search summary says the limits are literature-based; the opened page only calls them orientational)",
+    "opened": true
+   }
+  ],
+  "searches": [
+   "Ministerstvo zdravotnictví věstník referenční meze laboratorní vyšetření krve dospělí závazné hodnoty",
+   "Česká hematologická společnost doporučení referenční meze krevní obraz dospělí ČHS ČLS JEP",
+   "ČSKB doporučení referenční intervaly klinická biochemie dospělí doporučené referenční meze harmonizace",
+   "reference intervals Czech population adults multicentre study blood biochemistry haematology",
+   "Národní číselník laboratorních položek NČLP referenční meze databáze ke stažení",
+   "labsekce.hematology.cz referenční meze krevního obrazu, retikulocytů a diferenciálního rozpočtu leukocytů u dospělých doporučení Laboratorní sekce ČHS pdf",
+   "referenční intervaly česká populace dospělí multicentrická studie stanovení referenčních mezí zdraví dárci krve",
+   "Czech Republic population-based reference values serum adults Czech-HBM OR \"Czech post-MONICA\" OR Kardiovize OR biobank reference intervals laboratory",
+   "ČSKB cskb.cz doporučení referenční intervaly sjednocení SEKK referenční meze průzkum laboratoří",
+   "Sjednocení a validace referenčních intervalů – pilotní studie Klinická biochemie a metabolismus 2014",
+   "Normální hodnoty krevního obrazu dospělé populace v České republice 1995 studie hemogram",
+   "SZÚ monitoring zdravotního stavu biologický monitoring referenční hodnoty krev dospělí olovo kadmium rtuť selen česká populace",
+   "Unification and validation of reference intervals pilot study Klin. Biochem. Metab. 2014 Czech laboratories abstract authors",
+   "Doporučení LS ČHS ČLS JEP \"Referenční meze pro koagulační stanovení u dětí a dospělých\" zdroj hodnot literatura",
+   "\"Sjednocení a validace referenčních intervalů\" pilotní studie prolekare.cz",
+   "Krsková referenční hodnoty SZÚ biologický monitoring krev dospělí dárci krve revize referenčních hodnot česká populace",
+   "Laboratorní sekce ČHS doporučení referenční meze krevní obraz dospělí v02 rev03 \"nejsou závazné\" zdroj hodnot literatura výrobce analyzátor",
+   "NČLP Národní číselník laboratorních položek referenční meze hodnoty položka údaje pro klinickou interpretaci otevřená data NZIS"
+  ],
+  "remarks": "SUMMARY: national recommended lists for adults were found for haematology and coagulation. No common list for clinical biochemistry and no law, order or ministry standard giving mandatory values was found. The ministry was covered by one dedicated search, so its absence is not proven. HOW EACH DOCUMENT WAS READ: \"opened\" is false where the document itself could not be read. The two society PDFs downloaded but their text was not readable; their titles, validity dates and links come from the society page https://labsekce.hematology.cz/referencni-meze/, which was opened. PubMed blocked access, so the two studies were read as Europe PMC record summaries and search summaries. QUOTES TO CHECK: for the blood count recommendation and the Pb/Cd/Hg study the quote is the title, not a sentence, because no complete sentence could be copied. The coagulation sentence and the 1995 sentence come from search summaries, not from the linked files. The 1995 article is in Czech, but only its English abstract was available. BLOOD COUNT LIST: valid from 29 September 2026, with a transition period to 1 January 2027. A search summary of the previous revision (v02 rev02, 2021) says the ranges are not binding; this was not confirmed for rev03. NČLP: the opened page says the limits are kept in a separate file, \"škály\". That file was not opened, and neither its download nor an open data licence was confirmed. CLINICAL BIOCHEMISTRY: the recommendations page of the Czech Society of Clinical Biochemistry (https://www.cskb.cz/doporuceni/) lists no document dedicated to reference intervals. Its recommendations on single topics, such as lipids and thyroid, were not opened and may contain some limits. UNRESOLVED LEADS: (1) \"Sjednocení a validace referenčních intervalů – pilotní studie\", Klinická biochemie a metabolismus 3/2014, indexed on prolekare.cz; its content could not be read, so it is not listed. (2) The 2022 monitoring report of the National Institute of Public Health (SZÚ), https://szu.gov.cz/wp-content/uploads/2023/12/SZU_Monitoring-zdravotniho-stavu-obyvatel-CR_2022.pdf; a search summary says it tabulates reference values for environmental chemicals in serum, but the PDF was not readable. EXCLUDED: lists of single hospitals and private laboratories, children's lists, the society's adult myelogram limits (bone marrow, not blood), and a 2000 study of metals in blood donors (PMID 10857051), whose abstract gives medians but no explicit reference ranges. No reference intervals for routine tests from a biobank or a national health survey were found."
+ }
+}

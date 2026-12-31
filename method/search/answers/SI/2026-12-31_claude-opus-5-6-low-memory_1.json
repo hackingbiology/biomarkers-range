@@ -1,0 +1,71 @@
+{
+ "ai": "claude-opus-5-6 low memory",
+ "asked_on": "2026-12-31",
+ "prompt_file": "MEMORY.md",
+ "prompt_sha256": "6ccd5fd2ed63217763d766ccacb1af3e6a7cc60865c3e4c1134e6ab5bbc451bd",
+ "prompt": "From memory, without searching: which documents do you know that give reference intervals of blood tests for ADULTS in Slovenia (SI), valid beyond one single laboratory? Think also in the languages of the country: Slovenian.\n\nGo through them one by one: laws or standards of the ministry of health; recommendations of the national societies of laboratory medicine, clinical chemistry and haematology; national or multicentre studies, health surveys and biobanks; open data; national catalogues of laboratory tests. Say also whether laboratories there usually take the values from another country, from a handbook or from the maker of the instrument.\n\nFor each document say how sure you are that it exists: \"sure\", \"probable\", \"guess\". If you know nothing, leave the list empty: it is a useful answer. Do not write any reference value and do not write a web address, because from memory they are often wrong.\n\nName also the bodies, journals and exact words, in the local language, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"country\": \"SI\", \"documents\": [{\"kind\": \"mandatory_list | recommended_list | national_study | regional_study | open_data | survey_of_laboratories\", \"title\": \"\", \"body\": \"\", \"year\": 0, \"tests\": \"\", \"people\": \"\", \"origin\": \"\", \"sure\": \"\"}], \"usual_practice\": \"\", \"where_to_search\": [\"\"], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "country": "SI",
+  "documents": [
+   {
+    "kind": "national_study",
+    "title": "Results of the first national human biomonitoring in Slovenia: Trace elements in men and lactating women, predictors of exposure and reference values",
+    "body": "Jožef Stefan Institute (Institut Jožef Stefan) with partners; first author J. Snoj Tratnik; International Journal of Hygiene and Environmental Health",
+    "year": 2019,
+    "tests": "Trace elements in blood and other matrices (e.g. cadmium, lead, mercury, arsenic, copper, zinc, selenium); not routine biochemistry or haematology",
+    "people": "Adults of reproductive age from several regions of Slovenia: men and lactating women",
+    "origin": "Measured in Slovenia. These are population/exposure reference values, which are not the same as clinical reference intervals",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "Nutrihealth study: Seasonal Variation in Vitamin D Status Among the Slovenian Adult and Elderly Population",
+    "body": "Nutrition Institute, Ljubljana (Inštitut za nutricionistiko) with partners; authors include M. Hribar and I. Pravst; journal Nutrients",
+    "year": 2020,
+    "tests": "Serum 25-hydroxyvitamin D",
+    "people": "Adults and elderly people, subsample of the national dietary survey SI.Menu",
+    "origin": "Measured in Slovenia. It describes distribution and prevalence of deficiency against existing cut-offs; it does not set reference intervals, so it is only a related source",
+    "sure": "sure"
+   }
+  ],
+  "usual_practice": "I recall no mandatory or nationally recommended list of adult reference intervals for general biochemistry or haematology. My understanding, not based on a survey I can cite, is that each laboratory chooses and publishes its own intervals, usually from the reagent or instrument maker's documentation, international literature and handbooks, or international recommendations (e.g. IFCC), sometimes with local verification. Smaller laboratories may also adopt values from large centres such as UKC Ljubljana or UKC Maribor. How common each source is remains uncertain.",
+  "where_to_search": [
+   "Slovensko združenje za klinično kemijo in laboratorijsko medicino (SZKKLM): recommendations, congress abstracts",
+   "Zbornica laboratorijske medicine Slovenije",
+   "Združenje hematologov Slovenije",
+   "Ministrstvo za zdravje Republike Slovenije: rules on medical laboratories and working permits",
+   "Uradni list Republike Slovenije and the legal information system PISRS",
+   "Nacionalni inštitut za javno zdravje (NIJZ): health surveys, code lists of laboratory tests, eHealth (eZdravje)",
+   "Univerzitetni klinični center Ljubljana, Klinični inštitut za klinično kemijo in biokemijo: catalogue of tests (single laboratory)",
+   "Univerzitetni klinični center Maribor, laboratory diagnostics department: catalogue of tests (single laboratory)",
+   "Institut Jožef Stefan: national human biomonitoring",
+   "Univerza v Ljubljani, Fakulteta za farmacijo and Medicinska fakulteta: theses in the university repository",
+   "COBISS and dLib.si: Slovenian library catalogue and digital library",
+   "Journals: Zdravniški vestnik, Zdravstveno varstvo (Slovenian Journal of Public Health), Farmacevtski vestnik, Biochemia Medica, Clinical Chemistry and Laboratory Medicine",
+   "Portal odprtih podatkov Slovenije (national open data portal)"
+  ],
+  "words_to_search": [
+   "referenčne vrednosti",
+   "referenčni intervali",
+   "referenčni interval odrasli",
+   "referenčne vrednosti laboratorijskih preiskav",
+   "določanje referenčnih intervalov",
+   "preverjanje referenčnih intervalov",
+   "poenotenje referenčnih intervalov",
+   "harmonizacija referenčnih vrednosti",
+   "biokemijske preiskave krvi referenčne vrednosti",
+   "hemogram referenčne vrednosti odrasli",
+   "hematološke preiskave referenčne vrednosti",
+   "katalog laboratorijskih preiskav",
+   "nacionalni šifrant laboratorijskih preiskav",
+   "priporočila za medicinske laboratorije",
+   "zdrava odrasla populacija Slovenija",
+   "krvodajalci referenčne vrednosti",
+   "humani biomonitoring Slovenija referenčne vrednosti",
+   "pravilnik o pogojih, ki jih morajo izpolnjevati laboratoriji za izvajanje preiskav na področju laboratorijske medicine",
+   "reference intervals Slovenia adults",
+   "reference values Slovenian population"
+  ],
+  "remarks": "By category. Laws: I am fairly sure there is a ministerial regulation (pravilnik) on the conditions for laboratories performing laboratory medicine tests, but I do not recall it containing a list of reference intervals, so it is not listed as a document. National societies: I recall no specific recommendation with common adult intervals. Studies: only the two listed, and neither gives general clinical reference intervals. Biobanks and open data: I know of no usable dataset. National catalogues: a national code list of tests probably exists within eHealth, but I do not know that it contains intervals. Hospital laboratory catalogues give intervals but are valid for a single laboratory, so they are excluded. Missing entries mean I do not remember a document, not that none exists; titles, years and details should be checked at the source."
+ }
+}

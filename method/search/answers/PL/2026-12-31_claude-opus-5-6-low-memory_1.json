@@ -1,0 +1,170 @@
+{
+ "ai": "claude-opus-5-6 low memory",
+ "asked_on": "2026-12-31",
+ "prompt_file": "MEMORY.md",
+ "prompt_sha256": "fc44b55e885bd1281dc3cc1bc72b49600e31ee15f9364d9b62e6225d4ae4e7e8",
+ "prompt": "From memory, without searching: which documents do you know that give reference intervals of blood tests for ADULTS in Poland (PL), valid beyond one single laboratory? Think also in the languages of the country: Polish.\n\nGo through them one by one: laws or standards of the ministry of health; recommendations of the national societies of laboratory medicine, clinical chemistry and haematology; national or multicentre studies, health surveys and biobanks; open data; national catalogues of laboratory tests. Say also whether laboratories there usually take the values from another country, from a handbook or from the maker of the instrument.\n\nFor each document say how sure you are that it exists: \"sure\", \"probable\", \"guess\". If you know nothing, leave the list empty: it is a useful answer. Do not write any reference value and do not write a web address, because from memory they are often wrong.\n\nName also the bodies, journals and exact words, in the local language, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"country\": \"PL\", \"documents\": [{\"kind\": \"mandatory_list | recommended_list | national_study | regional_study | open_data | survey_of_laboratories\", \"title\": \"\", \"body\": \"\", \"year\": 0, \"tests\": \"\", \"people\": \"\", \"origin\": \"\", \"sure\": \"\"}], \"usual_practice\": \"\", \"where_to_search\": [\"\"], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "country": "PL",
+  "documents": [
+   {
+    "kind": "mandatory_list",
+    "title": "Rozporządzenie Ministra Zdrowia w sprawie standardów jakości dla medycznych laboratoriów diagnostycznych i mikrobiologicznych",
+    "body": "Minister Zdrowia (Dziennik Ustaw)",
+    "year": 2006,
+    "tests": "All laboratory tests in general. As far as I remember, it deals with procedures and with reporting reference ranges, and is not a list of numerical intervals",
+    "people": "All patients",
+    "origin": "National regulation, later amended. Placed under this kind only because it is binding; its current legal status after the 2022 act must be checked",
+    "sure": "sure"
+   },
+   {
+    "kind": "mandatory_list",
+    "title": "Ustawa o medycynie laboratoryjnej",
+    "body": "Sejm RP / Minister Zdrowia (Dziennik Ustaw)",
+    "year": 2022,
+    "tests": "General legal framework for laboratories; I know of no table of intervals in it",
+    "people": "All patients",
+    "origin": "National law, replaced the earlier act on laboratory diagnostics (ustawa o diagnostyce laboratoryjnej). Useful mainly to find new implementing regulations",
+    "sure": "sure"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Joint guidelines on laboratory diagnostics of lipid metabolism disorders (wytyczne PTDL i PTL dotyczące diagnostyki laboratoryjnej zaburzeń gospodarki lipidowej; exact title to be checked)",
+    "body": "Polskie Towarzystwo Diagnostyki Laboratoryjnej (PTDL) and Polskie Towarzystwo Lipidologiczne (PTL)",
+    "year": 2020,
+    "tests": "Lipid profile and related lipid tests",
+    "people": "Mainly adults",
+    "origin": "Expert consensus based largely on European guidelines; decision limits and target values, not population reference intervals. I believe a later update exists",
+    "sure": "sure"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Zalecenia kliniczne dotyczące postępowania u osób z cukrzycą (earlier: u chorych na cukrzycę)",
+    "body": "Polskie Towarzystwo Diabetologiczne (PTD)",
+    "year": 0,
+    "tests": "Glucose, oral glucose tolerance test, HbA1c",
+    "people": "Adults, with separate parts for pregnancy and children",
+    "origin": "Updated regularly, about every year; diagnostic decision limits based on international criteria, not reference intervals",
+    "sure": "sure"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Guidelines for Preventing and Treating Vitamin D Deficiency: A 2023 Update in Poland",
+    "body": "Polish multidisciplinary expert group; journal Nutrients",
+    "year": 2023,
+    "tests": "25-hydroxyvitamin D",
+    "people": "General population, including adults",
+    "origin": "Expert consensus; categories of vitamin D status, not reference intervals",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "Reference values for TSH and free thyroid hormones in healthy pregnant women in Poland: a prospective, multicenter study",
+    "body": "Polish endocrinology centres; European Thyroid Journal",
+    "year": 2017,
+    "tests": "TSH, free T4, free T3",
+    "people": "Healthy pregnant women, by trimester; not the general adult population",
+    "origin": "Measured in Polish women; intervals depend on the immunoassay used",
+    "sure": "probable"
+   },
+   {
+    "kind": "national_study",
+    "title": "WOBASZ and WOBASZ II (Wieloośrodkowe Ogólnopolskie Badanie Stanu Zdrowia Ludności)",
+    "body": "Narodowy Instytut Kardiologii (earlier Instytut Kardiologii), Warszawa, with medical universities",
+    "year": 0,
+    "tests": "Lipids, glucose and some other markers",
+    "people": "Random national samples of adults; about 2003-2005 and 2013-2014",
+    "origin": "Polish population data; publications give distributions and prevalence, not formal reference intervals",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "NATPOL 2011",
+    "body": "Gdański Uniwersytet Medyczny and partners",
+    "year": 2011,
+    "tests": "Lipids, glucose and other cardiovascular risk markers",
+    "people": "Representative sample of adults in Poland",
+    "origin": "Polish population data; distributions and prevalence, not formal reference intervals",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "PolSenior and PolSenior2",
+    "body": "Międzynarodowy Instytut Biologii Molekularnej i Komórkowej, Warszawa (PolSenior); Gdański Uniwersytet Medyczny (PolSenior2); with consortia",
+    "year": 0,
+    "tests": "Blood count, biochemistry, some hormones and vitamins",
+    "people": "Older adults, national samples",
+    "origin": "Polish population data; some articles may give distributions or percentiles for older people, to be checked",
+    "sure": "sure"
+   },
+   {
+    "kind": "regional_study",
+    "title": "Białystok PLUS",
+    "body": "Uniwersytet Medyczny w Białymstoku",
+    "year": 0,
+    "tests": "Broad laboratory panel",
+    "people": "Residents of Białystok, mainly adults",
+    "origin": "Regional population cohort; I do not know of a published set of reference intervals from it",
+    "sure": "sure"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "List of laboratory norms used for the state medical examinations (LEK / LDEK)",
+    "body": "Centrum Egzaminów Medycznych (CEM), Łódź",
+    "year": 0,
+    "tests": "Common blood tests",
+    "people": "Probably adults",
+    "origin": "Would be an examination aid probably taken from handbooks, not a standard for laboratories",
+    "sure": "guess"
+   }
+  ],
+  "usual_practice": "I know of no single national list of adult reference intervals that is binding for all laboratories in Poland. Each laboratory sets its own ranges, usually taken from the reagent or instrument maker's leaflet, or from handbooks and foreign literature, sometimes after a small verification. Ranges therefore differ between laboratories and analysers. For lipids, glucose, HbA1c and vitamin D, reports often use decision limits from Polish or European guidelines. This description is from general knowledge, not from a survey that I can cite.",
+  "where_to_search": [
+   "Polskie Towarzystwo Diagnostyki Laboratoryjnej (PTDL)",
+   "Krajowa Izba Diagnostów Laboratoryjnych (KIDL)",
+   "Centralny Ośrodek Badań Jakości w Diagnostyce Laboratoryjnej (COBJwDL), Łódź",
+   "Ministerstwo Zdrowia",
+   "Dziennik Ustaw / ISAP (Internetowy System Aktów Prawnych)",
+   "Centrum e-Zdrowia (coding and catalogues of laboratory tests)",
+   "Polskie Towarzystwo Hematologów i Transfuzjologów (PTHiT)",
+   "Instytut Hematologii i Transfuzjologii, Warszawa",
+   "Polskie Towarzystwo Endokrynologiczne",
+   "Polskie Towarzystwo Nefrologiczne",
+   "Narodowy Instytut Zdrowia Publicznego PZH - PIB",
+   "BBMRI.pl (Polish biobank network)",
+   "Journal: Diagnostyka Laboratoryjna (Journal of Laboratory Diagnostics)",
+   "Journal: Badanie i Diagnoza",
+   "Journal: Acta Haematologica Polonica",
+   "Journal: Endokrynologia Polska",
+   "Journal: Polish Archives of Internal Medicine",
+   "Handbook: Dembińska-Kieć, Naskalski, Diagnostyka laboratoryjna z elementami biochemii klinicznej",
+   "Handbook: Interna Szczeklika",
+   "Polska Bibliografia Lekarska (Główna Biblioteka Lekarska)",
+   "PubMed",
+   "dane.gov.pl (national open data portal)"
+  ],
+  "words_to_search": [
+   "wartości referencyjne",
+   "przedziały referencyjne",
+   "zakresy referencyjne",
+   "zakres wartości prawidłowych",
+   "wartości prawidłowe badań laboratoryjnych",
+   "normy badań laboratoryjnych dorośli",
+   "biologiczne przedziały referencyjne",
+   "wartości referencyjne populacja polska",
+   "wartości referencyjne morfologia krwi dorośli",
+   "przedziały referencyjne parametry hematologiczne",
+   "przedziały referencyjne parametry biochemiczne surowica",
+   "weryfikacja przedziałów referencyjnych w laboratorium",
+   "harmonizacja przedziałów referencyjnych",
+   "wartości decyzyjne",
+   "rekomendacje PTDL",
+   "zalecenia KIDL",
+   "standardy jakości dla medycznych laboratoriów diagnostycznych",
+   "dawcy krwi wartości referencyjne",
+   "reference intervals Polish adults",
+   "reference values healthy Polish population multicenter"
+  ],
+  "remarks": "All from memory, nothing was checked. Year 0 means that the year is unknown to me, or that the document has several editions or phases. Most documents listed are not true lists of adult reference intervals: they are legal frameworks, decision limits or population surveys. The closest to a real reference interval study is the one on thyroid hormones, and it covers only pregnant women. I do not recall a national multicentre study of adult intervals for blood count or general biochemistry, nor open data or a national catalogue of tests with intervals; this does not prove that none exists. The OLAF and OLA studies concern children and adolescents, so they were left out."
+ }
+}

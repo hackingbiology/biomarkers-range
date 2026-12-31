@@ -1,0 +1,77 @@
+{
+ "ai": "claude-opus-5-6 low memory",
+ "asked_on": "2026-12-31",
+ "prompt_file": "MEMORY.md",
+ "prompt_sha256": "54d3c5848b7bd7c88301f4c67de1970f36a477a3a9b961fbaf8c47d93e7e1b24",
+ "prompt": "From memory, without searching: which documents do you know that give reference intervals of blood tests for ADULTS in Bulgaria (BG), valid beyond one single laboratory? Think also in the languages of the country: Bulgarian.\n\nGo through them one by one: laws or standards of the ministry of health; recommendations of the national societies of laboratory medicine, clinical chemistry and haematology; national or multicentre studies, health surveys and biobanks; open data; national catalogues of laboratory tests. Say also whether laboratories there usually take the values from another country, from a handbook or from the maker of the instrument.\n\nFor each document say how sure you are that it exists: \"sure\", \"probable\", \"guess\". If you know nothing, leave the list empty: it is a useful answer. Do not write any reference value and do not write a web address, because from memory they are often wrong.\n\nName also the bodies, journals and exact words, in the local language, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"country\": \"BG\", \"documents\": [{\"kind\": \"mandatory_list | recommended_list | national_study | regional_study | open_data | survey_of_laboratories\", \"title\": \"\", \"body\": \"\", \"year\": 0, \"tests\": \"\", \"people\": \"\", \"origin\": \"\", \"sure\": \"\"}], \"usual_practice\": \"\", \"where_to_search\": [\"\"], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "country": "BG",
+  "documents": [
+   {
+    "kind": "mandatory_list",
+    "title": "Наредба за утвърждаване на медицински стандарт „Клинична лаборатория“ (ordinance approving the medical standard for clinical laboratories; exact number and wording not certain)",
+    "body": "Министерство на здравеопазването (Ministry of Health); published in Държавен вестник",
+    "year": 2014,
+    "tests": "Organisation, staffing, equipment, quality control and reporting of results in clinical laboratories. I do not recall a national table of reference intervals in it; check the text and annexes.",
+    "people": "Not a population study; applies to clinical laboratories in Bulgaria",
+    "origin": "Regulatory document. Classed as mandatory because it is binding, not because it is confirmed to contain a list of intervals. The year is approximate, and earlier or later versions may exist.",
+    "sure": "probable"
+   },
+   {
+    "kind": "national_study",
+    "title": "Bulgarian population study of thyroid function and TSH, with possible analysis of the TSH reference range by age (descriptive title, not the exact one)",
+    "body": "Bulgarian endocrinology group in Sofia (authors to search: A. Shinkov, A.-M. Borissova, R. Kovatcheva and co-authors); Българско дружество по ендокринология",
+    "year": 0,
+    "tests": "TSH, possibly free T4 and thyroid antibodies",
+    "people": "Adults from several regions of Bulgaria",
+    "origin": "Local population data. I am fairly confident that the group published population thyroid data, less so that a paper formally derives reference intervals.",
+    "sure": "probable"
+   }
+  ],
+  "usual_practice": "I know of no single national list of adult reference intervals used by all Bulgarian laboratories. Probably each laboratory prints its own intervals, taken mainly from the reagent or instrument maker's instructions, and otherwise from handbooks (Bulgarian or international) or international guidelines, with limited local verification. Decision limits, for example for lipids, glucose and HbA1c, probably follow European or international guidelines. This is a general impression, not based on a survey of Bulgarian laboratories that I can name.",
+  "where_to_search": [
+   "Министерство на здравеопазването: наредби, медицински стандарти",
+   "Държавен вестник (official gazette)",
+   "Bulgarian legal databases such as Lex.bg, Ciela and Апис, for the current text and annexes of the ordinance",
+   "Българско дружество по клинична лаборатория (national society of clinical laboratory; check the exact current name)",
+   "Българско медицинско сдружение по хематология (haematology society; check the exact current name)",
+   "Българско дружество по ендокринология",
+   "Национален център по обществено здраве и анализи (НЦОЗА): national health and nutrition surveys",
+   "Национална здравноосигурителна каса (НЗОК): national framework contract and list of laboratory tests, probably without reference intervals",
+   "Изпълнителна агенция „Българска служба за акредитация“: accredited medical laboratories under ISO 15189",
+   "Национална система за външна оценка на качеството in clinical laboratory",
+   "Централна медицинска библиотека, Медицински университет – София: catalogue, dissertations and Bulgarian medical literature database",
+   "Medical universities of Sofia, Plovdiv, Varna and Pleven: dissertation repositories",
+   "Национален портал за отворени данни",
+   "Journals: Ендокринология; Обща медицина; Съвременна медицина; Хематология; Folia Medica (Plovdiv); Acta Medica Bulgarica",
+   "PubMed, with Bulgaria or Bulgarian population as a term",
+   "Bulgarian textbooks and handbooks entitled Клинична лаборатория or Клинична химия"
+  ],
+  "words_to_search": [
+   "референтни граници",
+   "референтни стойности",
+   "референтни интервали",
+   "референтен интервал",
+   "нормални стойности",
+   "лабораторни показатели референтни граници възрастни",
+   "медицински стандарт клинична лаборатория",
+   "наредба медицински стандарт „Клинична лаборатория“",
+   "референтни граници българска популация",
+   "референтни стойности здрави лица България",
+   "определяне на референтни граници",
+   "верификация на референтни интервали",
+   "клинична лаборатория",
+   "клинична химия",
+   "хематологични показатели референтни стойности",
+   "пълна кръвна картина референтни граници",
+   "кръводарители референтни стойности",
+   "TSH референтни граници българско население",
+   "многоцентрово проучване референтни граници",
+   "национално проучване здравен статус биохимични показатели",
+   "дисертация референтни граници клинична лаборатория",
+   "reference intervals Bulgarian population",
+   "reference values healthy adults Bulgaria"
+  ],
+  "remarks": "Written from memory, with nothing checked. Neither listed document is confirmed to contain adult reference intervals: the first is a regulatory standard, the second a population study whose exact title and year I do not recall. I cannot name a recommended national list from the laboratory medicine or haematology societies, a multicentre Bulgarian study covering general biochemistry or blood count, an open dataset, a biobank publication, a national test catalogue with intervals, or a survey of laboratories on the origin of their intervals. That is a limit of my memory, not proof that none exists. Bulgarian surveys of vitamin D status and metabolic disease also exist, but I recall them as prevalence studies, not as sources of reference intervals. Printed Bulgarian handbooks and dissertations may hold relevant data that are poorly indexed online."
+ }
+}

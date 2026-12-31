@@ -1,0 +1,90 @@
+{
+ "ai": "claude-opus-5-6 low memory",
+ "asked_on": "2026-12-31",
+ "prompt_file": "MEMORY.md",
+ "prompt_sha256": "0ebb7521ced3b64c7669b53f0552aa2d6fe6946f3a73559f31ec1f93e047dfb6",
+ "prompt": "From memory, without searching: which documents do you know that give reference intervals of blood tests for ADULTS in Romania (RO), valid beyond one single laboratory? Think also in the languages of the country: Romanian.\n\nGo through them one by one: laws or standards of the ministry of health; recommendations of the national societies of laboratory medicine, clinical chemistry and haematology; national or multicentre studies, health surveys and biobanks; open data; national catalogues of laboratory tests. Say also whether laboratories there usually take the values from another country, from a handbook or from the maker of the instrument.\n\nFor each document say how sure you are that it exists: \"sure\", \"probable\", \"guess\". If you know nothing, leave the list empty: it is a useful answer. Do not write any reference value and do not write a web address, because from memory they are often wrong.\n\nName also the bodies, journals and exact words, in the local language, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"country\": \"RO\", \"documents\": [{\"kind\": \"mandatory_list | recommended_list | national_study | regional_study | open_data | survey_of_laboratories\", \"title\": \"\", \"body\": \"\", \"year\": 0, \"tests\": \"\", \"people\": \"\", \"origin\": \"\", \"sure\": \"\"}], \"usual_practice\": \"\", \"where_to_search\": [\"\"], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "country": "RO",
+  "documents": [
+   {
+    "kind": "mandatory_list",
+    "title": "Ordinul ministrului sănătății publice nr. 1301/2007 pentru aprobarea Normelor privind funcționarea laboratoarelor de analize medicale (with later amendments)",
+    "body": "Ministerul Sănătății (at that time Ministerul Sănătății Publice); published in Monitorul Oficial al României",
+    "year": 2007,
+    "tests": "Rules on organisation, staff, equipment, quality and reporting of results. As far as I remember, it does not contain a table of reference intervals. It is listed because it is the main legal text; the 'kind' is only the nearest available category.",
+    "people": "Not a population study; applies to medical laboratories in Romania",
+    "origin": "Regulation; I recall no national reference values in it. Check the consolidated text and annexes.",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "PREDATORR study (prevalence of diabetes, prediabetes, overweight, obesity, dyslipidaemia and related conditions in Romania); several articles, title given from memory",
+    "body": "Romanian diabetes and nephrology researchers, with the Societatea Română de Diabet, Nutriție și Boli Metabolice",
+    "year": 2016,
+    "tests": "Glucose, HbA1c, lipids, kidney markers and probably uric acid. Gives prevalences and distributions, not formal reference intervals.",
+    "people": "Adults from the general population, several regions; not selected as healthy reference individuals. The year is that of a main publication, approximate.",
+    "origin": "Romanian measured data, interpreted with international diagnostic cut-offs",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "SEPHAR surveys (Study for the Evaluation of Prevalence of Hypertension and cardiovascular risk in Romania), several waves",
+    "body": "Romanian cardiology and hypertension researchers, with the Societatea Română de Hipertensiune",
+    "year": 2012,
+    "tests": "Mainly blood pressure; some waves include blood tests such as lipids, glucose and creatinine. Not formal reference intervals.",
+    "people": "Representative samples of Romanian adults; not selected as healthy reference individuals. The year is approximate for one wave.",
+    "origin": "Romanian measured data, interpreted with international cut-offs",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "Study of vitamin D status and its seasonal variation in Romania, based on a large set of laboratory results (exact title not certain)",
+    "body": "Endocrinology researchers from Bucharest (Institutul Național de Endocrinologie C. I. Parhon / UMF Carol Davila)",
+    "year": 2017,
+    "tests": "25-hydroxyvitamin D; describes status and seasonal variation, not a formal reference interval",
+    "people": "People tested in routine care, not selected as healthy; year approximate",
+    "origin": "Romanian laboratory data, interpreted with international cut-offs",
+    "sure": "probable"
+   }
+  ],
+  "usual_practice": "I know of no national table of adult reference intervals, mandatory or recommended, for Romania. To my knowledge, laboratories usually take the values from the reagent or instrument maker's instructions (prospect / insert), completed by international handbooks (for example Tietz, or Thomas's Clinical Laboratory Diagnostics) and international clinical guidelines for decision limits such as lipids, glucose and HbA1c. Laboratories accredited to SR EN ISO 15189 must document the origin of their intervals and their suitability for the population served; in practice this is probably more often a verification of borrowed values than a new local study. This is general knowledge, not the result of a Romanian survey that I can cite.",
+  "where_to_search": [
+   "Ministerul Sănătății (orders and guidelines)",
+   "Monitorul Oficial al României and Portal Legislativ (consolidated legal texts)",
+   "Casa Națională de Asigurări de Sănătate (CNAS): contract-cadru and its application rules, for the list of reimbursed tests, not for reference values",
+   "Institutul Național de Sănătate Publică (INSP)",
+   "Asociația de Medicină de Laborator din România (AMLR)",
+   "Societatea Română de Medicină de Laborator",
+   "Societatea Română de Hematologie",
+   "Ordinul Biochimiștilor, Biologilor și Chimiștilor din sistemul sanitar din România (OBBCSSR)",
+   "RENAR (Asociația de Acreditare din România)",
+   "Revista Română de Medicină de Laborator (Romanian Journal of Laboratory Medicine)",
+   "Romanian Journal of Internal Medicine",
+   "Acta Endocrinologica (Bucharest)",
+   "Doctoral theses of the medical universities of București, Cluj-Napoca, Iași, Timișoara, Târgu Mureș and Craiova",
+   "PubMed and Scopus, with Romanian affiliation",
+   "data.gov.ro (open data; I know of no reference interval set there)"
+  ],
+  "words_to_search": [
+   "intervale biologice de referință",
+   "intervale de referință adulți",
+   "valori de referință analize medicale",
+   "valori normale analize de sânge populația României",
+   "stabilirea intervalelor de referință",
+   "verificarea intervalelor de referință",
+   "intervale de referință hemoleucogramă adulți",
+   "intervale de referință biochimie populație adultă România",
+   "valori de referință hematologie donatori de sânge",
+   "metoda indirectă intervale de referință",
+   "studiu multicentric intervale de referință România",
+   "ghid de medicină de laborator valori de referință",
+   "Ordinul 1301/2007 laboratoare de analize medicale",
+   "SR EN ISO 15189 intervale biologice de referință",
+   "teză de doctorat intervale de referință",
+   "reference intervals Romanian adult population",
+   "reference values healthy Romanian adults"
+  ],
+  "remarks": "Answered from memory, without searching. None of the listed documents is, to my knowledge, a true set of national adult reference intervals: one is a regulation and the others are population or patient data that show distributions or prevalences. If only real reference interval documents are wanted, the list should be treated as empty. Smaller Romanian studies for single tests or single centres may exist, particularly in Revista Română de Medicină de Laborator, but I cannot name one reliably. I also recall no society recommendation, biobank or open data set with such intervals; not recalling one does not prove that none exists. Years, titles and amendments should be checked at the source. Searching with and without Romanian diacritics (referință / referinta) is advisable."
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "ai": "claude-opus-5-6 low memory",
+ "asked_on": "2026-12-31",
+ "prompt_file": "MEMORY.md",
+ "prompt_sha256": "f058ef60e2f00df399316621d8aca4acd2b83604918fde88115d5b5661bb1a24",
+ "prompt": "From memory, without searching: which documents do you know that give reference intervals of blood tests for ADULTS in Cyprus (CY), valid beyond one single laboratory? Think also in the languages of the country: Greek.\n\nGo through them one by one: laws or standards of the ministry of health; recommendations of the national societies of laboratory medicine, clinical chemistry and haematology; national or multicentre studies, health surveys and biobanks; open data; national catalogues of laboratory tests. Say also whether laboratories there usually take the values from another country, from a handbook or from the maker of the instrument.\n\nFor each document say how sure you are that it exists: \"sure\", \"probable\", \"guess\". If you know nothing, leave the list empty: it is a useful answer. Do not write any reference value and do not write a web address, because from memory they are often wrong.\n\nName also the bodies, journals and exact words, in the local language, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"country\": \"CY\", \"documents\": [{\"kind\": \"mandatory_list | recommended_list | national_study | regional_study | open_data | survey_of_laboratories\", \"title\": \"\", \"body\": \"\", \"year\": 0, \"tests\": \"\", \"people\": \"\", \"origin\": \"\", \"sure\": \"\"}], \"usual_practice\": \"\", \"where_to_search\": [\"\"], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "country": "CY",
+  "documents": [],
+  "usual_practice": "I know of no survey of Cypriot laboratories on this point, so this is inference, not documented fact. Laboratories probably take their adult intervals mainly from the reagent or instrument maker's package inserts, supplemented by international handbooks (e.g. Tietz), international guidelines (decision limits for lipids, glucose, HbA1c) and sometimes Greek or other European sources. Accredited laboratories (ISO 15189) must document the origin of their intervals and review them periodically, but this normally yields laboratory-specific values, not national ones. Intervals may therefore differ between public hospitals, private laboratories and laboratory chains.",
+  "where_to_search": [
+   "Υπουργείο Υγείας Κύπρου (Ministry of Health), including the department or registration body responsible for clinical laboratories",
+   "Οργανισμός Ασφάλισης Υγείας (ΟΑΥ / HIO), General Healthcare System ΓεΣΥ (GeSY): catalogue of laboratory tests; I would expect codes and reimbursement, not reference intervals",
+   "Οργανισμός Κρατικών Υπηρεσιών Υγείας (ΟΚΥπΥ / SHSO): public hospital laboratories, e.g. Nicosia General Hospital; laboratory handbooks or user guides",
+   "Cypriot professional association of clinical laboratory directors, biomedical and clinical laboratory scientists (exact current name to be checked), and its page as a national society in EFLM and IFCC",
+   "Cypriot haematology society (exact name to be checked)",
+   "Παγκύπριος Ιατρικός Σύλλογος (Cyprus Medical Association)",
+   "Κυπριακός Οργανισμός Προώθησης Ποιότητας (ΚΟΠΠ), Cyprus Accreditation Body (ΚΟΔ / CYS-CYSAB): list of ISO 15189 accredited laboratories",
+   "Πανεπιστήμιο Κύπρου: biobank.cy Center of Excellence in Biobanking and Biomedical Research; Medical School",
+   "Ινστιτούτο Νευρολογίας και Γενετικής Κύπρου (Cyprus Institute of Neurology and Genetics)",
+   "Κέντρο Θαλασσαιμίας (Thalassaemia Centre), Nicosia: for red cell indices and HbA2",
+   "Τεχνολογικό Πανεπιστήμιο Κύπρου (Cyprus University of Technology) and Ευρωπαϊκό Πανεπιστήμιο Κύπρου (European University Cyprus): theses and repositories",
+   "Στατιστική Υπηρεσία Κύπρου (CYSTAT) and the national open data portal: health surveys, though I would expect mostly interview data",
+   "CyLaw: Cypriot legislation database, for laws and regulations on clinical laboratories",
+   "Journals: Clinical Chemistry and Laboratory Medicine (CCLM), Clinica Chimica Acta, Clinical Biochemistry, Biochemia Medica, International Journal of Laboratory Hematology, Hemoglobin, Αρχεία Ελληνικής Ιατρικής (Archives of Hellenic Medicine)",
+   "PubMed, Google Scholar, and the Greek National Documentation Centre (ΕΚΤ) thesis archive",
+   "For the northern part of the island: Near East University and other universities there, and Turkish-language journals such as Türk Biyokimya Dergisi"
+  ],
+  "words_to_search": [
+   "τιμές αναφοράς Κύπρος",
+   "διαστήματα αναφοράς αιματολογικών εξετάσεων Κύπρος",
+   "όρια αναφοράς βιοχημικών εξετάσεων ενήλικες Κύπρος",
+   "φυσιολογικές τιμές εξετάσεων αίματος Κύπρος",
+   "γενική αίματος τιμές αναφοράς ενήλικες κυπριακός πληθυσμός",
+   "βιοχημικές παράμετροι υγιείς ενήλικες Κύπρος",
+   "αιμοσφαιρίνη τιμές αναφοράς Κύπριοι",
+   "θυρεοειδικές ορμόνες τιμές αναφοράς Κύπρος",
+   "περί Κλινικών Εργαστηρίων Νόμος Κύπρος",
+   "κατάλογος εργαστηριακών εξετάσεων ΓεΣΥ ΟΑΥ",
+   "εγχειρίδιο εργαστηρίου τιμές αναφοράς ΟΚΥπΥ",
+   "διαπίστευση κλινικών εργαστηρίων ISO 15189 Κύπρος",
+   "βιοτράπεζα Κύπρος βιοχημικοί δείκτες",
+   "reference intervals Cyprus adults",
+   "reference values healthy Cypriot population",
+   "Greek Cypriot adults haematological biochemical parameters",
+   "Kuzey Kıbrıs referans aralıkları erişkin",
+   "Kıbrıs biyokimya referans değerleri"
+  ],
+  "remarks": "The empty list means that I cannot recall any document giving adult reference intervals for Cyprus valid beyond one laboratory; it does not prove that none exists. By category: (1) Laws or ministry standards: Cyprus has legislation on the registration and operation of clinical laboratories (sure in general, exact title and number to be checked), but I know of no part that sets reference intervals. (2) National societies: a national laboratory medicine association exists (sure), but I recall no recommendation from it on common reference intervals. (3) Studies, surveys and biobanks: the biobank.cy centre at the University of Cyprus exists (sure) and may hold laboratory data on adult volunteers, but I know of no reference intervals published from it. Cypriot studies on thalassaemia carriers, vitamin D or cardiovascular risk may report population distributions, which are not reference intervals. (4) Open data: none known. (5) National catalogues: the GeSY test catalogue exists (sure), but I do not recall it containing intervals. Points to watch: Greek-language results often come from Greece, not Cyprus, so check the country of each source; thalassaemia carriers are common in Cyprus, so any red cell study should state whether they were excluded; sources from the northern part of the island are mostly in Turkish and follow a separate health administration. A direct enquiry to the national laboratory association, the ΟΚΥπΥ laboratories and biobank.cy is probably more productive than a literature search alone."
+ }
+}

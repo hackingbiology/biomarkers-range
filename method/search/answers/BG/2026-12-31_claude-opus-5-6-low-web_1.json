@@ -1,0 +1,60 @@
+{
+ "ai": "claude-opus-5-6 low web",
+ "asked_on": "2026-12-31",
+ "prompt_sha256": "2c4b2dbd6e1a63d68f4207c5de6216ae8b7cba5a316f9a7e1214d29f3a724d72",
+ "answer": {
+  "country": "BG",
+  "documents": [
+   {
+    "kind": "national_study",
+    "title": "Reference Intervals of Serum Copper, Selenium, Rubidium, Zinc, and Magnesium with Evaluation of the Influence of Age, Sex, and Physical Activity",
+    "body": "Davcheva, Kirova, Terzieva, Simitchiev (Preprints.org, version 1)",
+    "year": 2025,
+    "url": "https://www.preprints.org/manuscript/202501.2378",
+    "quote": "A reference group of 120 directly selected healthy volunteers of Bulgarian nationality (60 males and 60 females, aged 18 to 65 years) were included in the study.",
+    "tests": "serum copper, zinc, selenium, rubidium, magnesium (ICP-MS)",
+    "people": "120 healthy volunteers, 60 men and 60 women, aged 18 to 65; study period 2017 to 2022",
+    "origin": "own population",
+    "opened": false
+   },
+   {
+    "kind": "national_study",
+    "title": "Serum Hepcidin Levels in Bulgarian Population",
+    "body": "Manolov, Atanasova, Velizarova, Vasilev, Tzatchev (journal Clinical Laboratory)",
+    "year": 2014,
+    "url": "https://www.clin-lab-publications.com/article/1689",
+    "quote": "This study describes an ELISA immunoassay for hepcidin quantification in human serum and reference ranges for Bulgarian population.",
+    "tests": "serum hepcidin-25 (sandwich ELISA)",
+    "people": "healthy adults; number and recruitment not stated in the abstract",
+    "origin": "own population",
+    "opened": true
+   }
+  ],
+  "searches": [
+   "наредба медицински стандарт клинична лаборатория референтни стойности Министерство на здравеопазването приложение референтни граници",
+   "Българско дружество по клинична лаборатория препоръки референтни интервали възрастни хематология клинична химия",
+   "reference intervals Bulgarian adult population blood multicentre study clinical laboratory",
+   "национална номенклатура лабораторни изследвания НЗИС референтни стойности отворени данни CL022 CL024",
+   "референтни граници българска популация проучване здрави лица кръвни показатели определяне на референтни стойности",
+   "Bulgaria national study reference range healthy adults serum Bulgarian population TSH OR ferritin OR vitamin D OR haemoglobin OR selenium \"reference values\" Bulgarians",
+   "Българско дружество по клинична лаборатория БДКЛ консенсус уеднаквяване референтни граници лаборатории България",
+   "nhis.bg номенклатури медико-диагностични изследвания показатели референтни граници мерни единици НЗИС",
+   "Българско медицинско сдружение по хематология препоръки референтни стойности кръвна картина възрастни анемия ръководство",
+   "\"reference intervals\" OR \"reference limits\" OR \"reference ranges\" healthy Bulgarian adults established Sofia Plovdiv Varna laboratory indirect method complete blood count lymphocyte subsets",
+   "Bulgarian lymphocyte subsets reference values healthy adults Bulgaria national immunology laboratory flow cytometry",
+   "национално представително проучване биохимични показатели кръв население България референтни стойности НЦОЗА биобанка",
+   "нова наредба медицински стандарт \"Клинична лаборатория\" 2024 2025 2026 обнародвана отменя Наредба № 1 от 2014 референтни граници",
+   "автореферат дисертация \"референтни граници\" здрави българи клинична лаборатория възрастни серум определяне",
+   "Bulgaria adults trace elements OR copper OR zinc OR selenium OR homocysteine OR cystatin C \"reference\" healthy Bulgarian population serum Medical University Sofia clinical laboratory study",
+   "Българско дружество по ендокринология препоръки TSH референтни граници българска популация Борисова Шинков",
+   "Reference Intervals of Serum Copper, Selenium, Rubidium, Zinc, and Magnesium Bulgarian healthy volunteers ICP-MS age sex physical activity journal 2025",
+   "серумен хепсидин референтни граници българска популация Манолов здрави лица ELISA hepcidin reference range Bulgarian population",
+   "Ivanova Atanasova Tzatchev reference intervals serum copper zinc Bulgarian population five regions reference values",
+   "\"Bulgarian population\" \"reference values\" OR \"reference range\" OR \"reference intervals\" healthy volunteers serum ELISA adults Acta Medica Bulgarica OR \"Journal of IMAB\" OR \"Folia Medica\"",
+   "Davcheva Simitchiev \"reference intervals\" serum rubidium Bulgarian population 120 healthy volunteers Plovdiv recruited reference group",
+   "\"Reference values for serum hepcidin in Bulgarian population, according to haptoglobin phenotype\"",
+   "Davcheva Kirova Terzieva Simitchiev Reference Intervals of Serum Copper Selenium Rubidium Zinc Magnesium mdpi Microbiology Research April 2025"
+  ],
+  "remarks": "SUMMARY: I found no mandatory list, no recommended list of a national society, no open data set with values and no broad national or multicentre study for common tests (blood count, routine chemistry). The two documents listed are narrow studies of a few analytes. CAUTION ON BOTH: 'national_study' is the nearest kind, because they claim to describe the Bulgarian population; I could not confirm the number of centres or national recruitment, so they may be single-centre and should be checked against your rule. The preprint page was blocked when I tried to open it: its details and quotation come from search summaries, so check the quotation. A researcher profile says it was later published in Microbiology Research (April 2025), but I did not find that page. For the hepcidin paper I read only the abstract page; the page reader gave the quotation in two pieces (the last word separately), so check it too. LAW: Ordinance No. 1 of 31 January 2014, medical standard 'Клинична лаборатория' (https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=82479), was opened. According to the page reader, item 19.1 says that the laboratory has reference limits and provides them to the other units of the hospital; no table of reference intervals was found, and Table 2 concerns permitted analytical error. A replacement ordinance was drafted in 2021; I could not read the draft PDF or confirm whether it was adopted. NATIONAL CATALOGUE: the national health information system nomenclature CL024 (https://his.bg/bg/dev/nomenclatures/CL024) has codes, units (UCUM) and some LOINC codes; no reference limits were seen in the part read (about 200000 of 430806 characters). SOCIETIES: no list from the clinical laboratory or haematology societies was found. A thyroid guideline of the Bulgarian Society of Endocrinology exists (https://endo-bg.org/wp-content/uploads/2019/10/thyroid.pdf), but its text could not be read. LEADS NOT LISTED: (1) 'Reference values for serum hepcidin in Bulgarian population, according to haptoglobin phenotype' (https://www.researchgate.net/publication/403061392_REFERENCE_VALUES_FOR_SERUM_HEPCIDIN_IN_BULGARIAN_POPULATION_ACCORDING_TO_HAPTOGLOBIN_PHENOTYPE), access refused, no sure quotation; (2) 'Serum Copper and Zinc in a Representative Sample of Bulgarian Population', 2016, 379 people from five regions (https://reference-global.com/article/10.1515/amb-2016-0013), abstract page opened, gives medians and interquartile ranges but no reference intervals; full text not read; (3) a 1987 study by Tzatchev et al. on serum copper, zinc, selenium and magnesium, known only from citations; (4) doctoral summaries from Varna (haptoglobin, limits validated in 54 healthy people) and Plovdiv (anti-PLA2R1), seen only in search summaries. EXCLUDED: studies of newborns and of pregnancy, lists of single private laboratories, and a doctor's blog table of commonly known values."
+ }
+}

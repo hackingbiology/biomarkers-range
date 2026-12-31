@@ -1,0 +1,64 @@
+{
+ "ai": "claude-opus-5-6 low memory",
+ "asked_on": "2026-12-31",
+ "prompt_file": "MEMORY.md",
+ "prompt_sha256": "95b8e7f860c945544ef1f1223307bcf062a7e3c53324450a5f90e0d12a0d7922",
+ "prompt": "From memory, without searching: which documents do you know that give reference intervals of blood tests for ADULTS in Lithuania (LT), valid beyond one single laboratory? Think also in the languages of the country: Lithuanian.\n\nGo through them one by one: laws or standards of the ministry of health; recommendations of the national societies of laboratory medicine, clinical chemistry and haematology; national or multicentre studies, health surveys and biobanks; open data; national catalogues of laboratory tests. Say also whether laboratories there usually take the values from another country, from a handbook or from the maker of the instrument.\n\nFor each document say how sure you are that it exists: \"sure\", \"probable\", \"guess\". If you know nothing, leave the list empty: it is a useful answer. Do not write any reference value and do not write a web address, because from memory they are often wrong.\n\nName also the bodies, journals and exact words, in the local language, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"country\": \"LT\", \"documents\": [{\"kind\": \"mandatory_list | recommended_list | national_study | regional_study | open_data | survey_of_laboratories\", \"title\": \"\", \"body\": \"\", \"year\": 0, \"tests\": \"\", \"people\": \"\", \"origin\": \"\", \"sure\": \"\"}], \"usual_practice\": \"\", \"where_to_search\": [\"\"], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "country": "LT",
+  "documents": [
+   {
+    "kind": "national_study",
+    "title": "Study or studies of lymphocyte subsets (flow cytometry) in healthy Lithuanian adults; exact title not remembered",
+    "body": "Probably Vilnius University / Santaros Clinics or another university centre",
+    "year": 0,
+    "tests": "Lymphocyte subsets",
+    "people": "Healthy adults; number and selection not remembered",
+    "origin": "Would be own measurements, probably from a single centre, so validity beyond one laboratory is doubtful",
+    "sure": "guess"
+   }
+  ],
+  "usual_practice": "I do not remember any survey of Lithuanian laboratories on this point, so this is an inference, not a documented fact. Laboratories probably take most adult intervals from the reagent or instrument maker's instructions, supplemented by handbooks (for example Tietz), international guidelines and scientific articles, sometimes with a local check. Intervals therefore probably differ between laboratories and analysers. For lipids, glucose and HbA1c, decision limits from European or international guidelines are probably used rather than population reference intervals. The Nordic NORIP intervals come from Denmark, Finland, Iceland, Norway and Sweden; Lithuania was not one of the source countries, and I do not know of any official national adoption.",
+  "where_to_search": [
+   "Lietuvos laboratorinės medicinos draugija (Lithuanian Society of Laboratory Medicine)",
+   "Lietuvos Respublikos sveikatos apsaugos ministerija (Ministry of Health): orders, medical norms, diagnostic and treatment descriptions",
+   "Teisės aktų registras (register of legal acts) and the Seimas legal acts database",
+   "Higienos institutas (Institute of Hygiene)",
+   "Nacionalinė visuomenės sveikatos priežiūros laboratorija (National Public Health Surveillance Laboratory)",
+   "Lithuanian national society of haematology (check exact current name)",
+   "Vilniaus universiteto ligoninė Santaros klinikos: laboratory medicine centre and biobank",
+   "Vilniaus universiteto Medicinos fakultetas",
+   "Lietuvos sveikatos mokslų universitetas (LSMU) and Kauno klinikos: laboratory medicine clinic and biobank",
+   "Journal: Laboratorinė medicina",
+   "Journal: Medicina (Kaunas)",
+   "Journal: Acta Medica Lituanica",
+   "eLABa (Lithuanian academic repository, for theses and dissertations)",
+   "Lietuvos nacionalinė Martyno Mažvydo biblioteka (national library, for handbooks)",
+   "PubMed: Lithuania or Lithuanian combined with reference intervals",
+   "Test catalogues of large private laboratories, only as evidence of single-laboratory practice"
+  ],
+  "words_to_search": [
+   "pamatinės vertės",
+   "pamatiniai intervalai",
+   "referentinės vertės",
+   "referentiniai intervalai",
+   "referencinės reikšmės",
+   "normos ribos",
+   "kraujo tyrimų normos suaugusiesiems",
+   "bendrasis kraujo tyrimas",
+   "biocheminiai kraujo tyrimai",
+   "hematologiniai rodikliai",
+   "sveikų suaugusiųjų kraujo rodikliai",
+   "Lietuvos gyventojų populiacija",
+   "laboratorinių tyrimų sąrašas",
+   "laboratorinių tyrimų katalogas",
+   "laboratorinė diagnostika metodinės rekomendacijos",
+   "sveikatos apsaugos ministro įsakymas laboratoriniai tyrimai",
+   "limfocitų subpopuliacijos sveikų suaugusiųjų",
+   "skydliaukės hormonų pamatinės vertės",
+   "reference intervals Lithuanian adults",
+   "reference values healthy Lithuanian population"
+  ],
+  "remarks": "I do not know with certainty of any mandatory or recommended national list of adult blood reference intervals in Lithuania, nor of any open dataset or national catalogue giving them. This is a limit of memory, not proof that none exists. The single listed item is a guess and should be dropped if a search does not confirm it. Related sources that are not reference interval documents: (1) the standard LST EN ISO 15189, which requires laboratories to define and document their reference intervals or decision limits but gives no values; (2) the Lithuanian High Cardiovascular Risk programme (LitHiR), which measured lipids and glucose in middle-aged adults but was designed for risk assessment and prevention; (3) the LITGEN project on the genetics of the Lithuanian population, which may have related laboratory data, though I do not remember any published intervals; (4) Lithuanian university textbooks of clinical biochemistry and laboratory diagnostics, for example by Z. A. Kučinskienė, which may contain tables probably drawn from international literature. Ministry orders on diagnosis and treatment, or on blood donors, may contain individual thresholds, but these are decision or eligibility limits, not reference intervals. Names of bodies and journals should be checked for current spelling."
+ }
+}

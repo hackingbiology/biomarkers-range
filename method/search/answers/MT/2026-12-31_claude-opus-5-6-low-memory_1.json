@@ -1,0 +1,88 @@
+{
+ "ai": "claude-opus-5-6 low memory",
+ "asked_on": "2026-12-31",
+ "prompt_file": "MEMORY.md",
+ "prompt_sha256": "fa03312bbf44861b8330fdf58da91adf4c0c859c38300614efb90a0da0886069",
+ "prompt": "From memory, without searching: which documents do you know that give reference intervals of blood tests for ADULTS in Malta (MT), valid beyond one single laboratory? Think also in the languages of the country: Maltese, English.\n\nGo through them one by one: laws or standards of the ministry of health; recommendations of the national societies of laboratory medicine, clinical chemistry and haematology; national or multicentre studies, health surveys and biobanks; open data; national catalogues of laboratory tests. Say also whether laboratories there usually take the values from another country, from a handbook or from the maker of the instrument.\n\nFor each document say how sure you are that it exists: \"sure\", \"probable\", \"guess\". If you know nothing, leave the list empty: it is a useful answer. Do not write any reference value and do not write a web address, because from memory they are often wrong.\n\nName also the bodies, journals and exact words, in the local language, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"country\": \"MT\", \"documents\": [{\"kind\": \"mandatory_list | recommended_list | national_study | regional_study | open_data | survey_of_laboratories\", \"title\": \"\", \"body\": \"\", \"year\": 0, \"tests\": \"\", \"people\": \"\", \"origin\": \"\", \"sure\": \"\"}], \"usual_practice\": \"\", \"where_to_search\": [\"\"], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "country": "MT",
+  "documents": [
+   {
+    "kind": "recommended_list",
+    "title": "Test catalogue / laboratory user information of the Department of Pathology, Mater Dei Hospital (exact title not known)",
+    "body": "Department of Pathology, Mater Dei Hospital, Msida (public health service)",
+    "year": 0,
+    "tests": "Probably clinical chemistry, haematology, immunology and other pathology tests; not known whether reference intervals are printed for each test",
+    "people": "Patients of the public health service; adults presumably included",
+    "origin": "Unknown; probably manufacturer, handbook or UK sources rather than a Maltese reference population. Formally the document of one hospital laboratory service, but it serves much of the country's public sector",
+    "sure": "probable"
+   },
+   {
+    "kind": "national_study",
+    "title": "SAĦĦTEK - The University of Malta Health and Wellbeing Study (national cross-sectional survey on diabetes, obesity and related risk factors; title from memory)",
+    "body": "University of Malta (Sarah Cuschieri, Julian Mamo and colleagues)",
+    "year": 0,
+    "tests": "Fasting plasma glucose and lipid profile; possibly others",
+    "people": "Sample of adults living in Malta, examined around 2014-2016",
+    "origin": "Maltese population data. Designed for prevalence and risk factors; I do not know of any formal reference intervals derived from it. It is a possible data source, not a reference interval document",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "Maltese Acute Myocardial Infarction (MAMI) Study, with a control group",
+    "body": "University of Malta (Stephanie Bezzina Wettinger, Rosienne Farrugia and colleagues)",
+    "year": 0,
+    "tests": "Biochemical, haematological and genetic cardiovascular markers; exact list not known",
+    "people": "Maltese adults: patients with myocardial infarction, relatives and controls",
+    "origin": "Maltese case-control data. I do not know of any published general reference intervals from the control group; possible data source only",
+    "sure": "probable"
+   }
+  ],
+  "usual_practice": "I know of no Maltese law, ministry standard or national society recommendation that sets common adult reference intervals. Laboratories probably take their values mainly from the instrument or reagent maker's instructions, supplemented by handbooks and by UK or other international sources, given the close professional links with the United Kingdom, and perhaps with local verification. This is an inference, not based on a survey of Maltese laboratories that I can cite. Each laboratory's report should be taken as the authority for its own intervals.",
+  "where_to_search": [
+   "Department of Pathology, Mater Dei Hospital (ask for the current test catalogue and the source of its intervals)",
+   "Gozo General Hospital laboratory",
+   "Ministry responsible for health, Malta",
+   "Superintendence of Public Health, including its health information and research directorate",
+   "Legislation Malta (laws and subsidiary legislation on medical laboratories)",
+   "National Accreditation Board Malta (NAB-Malta), for laboratories accredited to ISO 15189",
+   "Council for the Professions Complementary to Medicine",
+   "University of Malta: Faculty of Health Sciences (Applied Biomedical Science), Faculty of Medicine and Surgery, Centre for Molecular Medicine and Biobanking",
+   "OAR@UM, the University of Malta open access repository, including student dissertations",
+   "Malta BioBank / BBMRI Malta",
+   "Malta Medical Journal",
+   "Malta Journal of Health Sciences",
+   "Xjenza",
+   "National open data portal of Malta",
+   "PubMed",
+   "Clinical Chemistry and Laboratory Medicine (CCLM)",
+   "Private hospital and clinic laboratories in Malta"
+  ],
+  "words_to_search": [
+   "reference intervals Malta",
+   "reference ranges Maltese population",
+   "reference values Maltese adults",
+   "normal ranges Mater Dei Hospital pathology",
+   "Mater Dei Hospital pathology test catalogue",
+   "laboratory user manual Mater Dei Hospital",
+   "haematology reference range Maltese",
+   "full blood count reference intervals Malta",
+   "clinical chemistry reference intervals Malta dissertation",
+   "haemoglobin A2 Maltese population",
+   "vitamin D Maltese adults",
+   "thyroid function reference range Malta",
+   "SAĦĦTEK Malta health study",
+   "MAMI study Malta controls",
+   "valuri ta' referenza",
+   "valuri normali",
+   "testijiet tad-demm",
+   "analiżi tad-demm",
+   "laboratorju mediku",
+   "Dipartiment tal-Patoloġija",
+   "popolazzjoni Maltija",
+   "adulti",
+   "Saħħa Pubblika"
+  ],
+  "remarks": "From memory only, nothing checked. None of the listed items is confirmed as a national document of adult reference intervals: one is a hospital service catalogue and two are population studies that could supply data. By category: laws or ministry standards with intervals, none known; national society recommendations, none known, and I am not certain of the current names of the relevant societies; dedicated national or multicentre reference interval study, none known; open data, none known; national test catalogue, none known apart from the hospital one. Year 0 means the year is unknown or not certain. Not knowing a document does not prove that it does not exist; unpublished University of Malta dissertations are a likely place for local studies. Scientific and laboratory documents in Malta are mostly in English, so English searches should come first; the Maltese terms should be checked by a native speaker."
+ }
+}

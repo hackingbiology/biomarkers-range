@@ -1,0 +1,138 @@
+{
+ "ai": "claude-opus-5-6 low memory",
+ "asked_on": "2026-12-31",
+ "prompt_file": "MEMORY.md",
+ "prompt_sha256": "0241a29206bc7d5298ccf93a0d98fb80138ac5db4a55ec2c5db2d1aea5d7642b",
+ "prompt": "From memory, without searching: which documents do you know that give reference intervals of blood tests for ADULTS in Netherlands (NL), valid beyond one single laboratory? Think also in the languages of the country: Dutch.\n\nGo through them one by one: laws or standards of the ministry of health; recommendations of the national societies of laboratory medicine, clinical chemistry and haematology; national or multicentre studies, health surveys and biobanks; open data; national catalogues of laboratory tests. Say also whether laboratories there usually take the values from another country, from a handbook or from the maker of the instrument.\n\nFor each document say how sure you are that it exists: \"sure\", \"probable\", \"guess\". If you know nothing, leave the list empty: it is a useful answer. Do not write any reference value and do not write a web address, because from memory they are often wrong.\n\nName also the bodies, journals and exact words, in the local language, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"country\": \"NL\", \"documents\": [{\"kind\": \"mandatory_list | recommended_list | national_study | regional_study | open_data | survey_of_laboratories\", \"title\": \"\", \"body\": \"\", \"year\": 0, \"tests\": \"\", \"people\": \"\", \"origin\": \"\", \"sure\": \"\"}], \"usual_practice\": \"\", \"where_to_search\": [\"\"], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "country": "NL",
+  "documents": [
+   {
+    "kind": "national_study",
+    "title": "NUMBER: standardized reference intervals in the Netherlands using a 'big data' approach",
+    "body": "Den Elzen WPJ, Cobbaert CM and co-authors, with several Dutch laboratories; journal Clinical Chemistry and Laboratory Medicine (CCLM)",
+    "year": 2018,
+    "tests": "Common clinical chemistry tests with standardised or harmonised methods (such as electrolytes, enzymes, creatinine, proteins); exact list to be checked",
+    "people": "Adults; results of patients, mainly from primary care, taken from the information systems of several laboratories",
+    "origin": "Dutch data; indirect (data-mining) method, linked to national standardisation work. Print year may be 2019",
+    "sure": "sure"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Uniform / national reference values agreed for Dutch laboratories and general practice (exact title not remembered; search 'landelijke uniforme referentiewaarden')",
+    "body": "Nederlandse Vereniging voor Klinische Chemie en Laboratoriumgeneeskunde (NVKC), probably with Nederlands Huisartsen Genootschap (NHG)",
+    "year": 0,
+    "tests": "Common chemistry and haematology tests; exact list not remembered",
+    "people": "Adults, probably separated by sex for some tests",
+    "origin": "Probably consensus, supported by Dutch standardisation projects and other studies",
+    "sure": "probable"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Landelijke Eerstelijns Samenwerkings Afspraak (LESA) Rationeel aanvragen van laboratoriumdiagnostiek",
+    "body": "NHG with NVKC and other laboratory organisations",
+    "year": 0,
+    "tests": "Tests requested by general practitioners, arranged by indication; mainly advice on requesting, and it must be checked whether it gives reference values",
+    "people": "Patients in general practice, mainly adults",
+    "origin": "Consensus and guidelines; several versions exist, the first from about 2006",
+    "sure": "sure"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "NHG-Standaarden with laboratory limits (for example Anemie, Schildklieraandoeningen, Chronische nierschade)",
+    "body": "Nederlands Huisartsen Genootschap (NHG)",
+    "year": 0,
+    "tests": "Haemoglobin, MCV, ferritin, TSH, free T4, creatinine/eGFR and others, depending on the guideline",
+    "people": "Patients in general practice, adults and in part children",
+    "origin": "Guideline consensus; many limits are decision limits and not reference intervals. For some tests the guideline may refer to the local laboratory",
+    "sure": "sure"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Diagnostisch Kompas",
+    "body": "College voor zorgverzekeringen (CVZ), now Zorginstituut Nederland",
+    "year": 2003,
+    "tests": "Broad range of laboratory tests and other diagnostics; whether reference values are given for each test must be checked",
+    "people": "Mainly adults",
+    "origin": "National handbook for physicians, probably expert compilation; old and probably no longer updated",
+    "sure": "probable"
+   },
+   {
+    "kind": "national_study",
+    "title": "Age-specific reference intervals for thyroid-stimulating hormones and free thyroxine to optimize diagnosis of thyroid disease",
+    "body": "Jansen HI and co-authors, Amsterdam UMC with several Dutch laboratories; journal Thyroid",
+    "year": 2024,
+    "tests": "TSH, free T4",
+    "people": "Large set of patient results of different ages, including adults and older people",
+    "origin": "Dutch laboratory data; indirect method, several instrument platforms",
+    "sure": "probable"
+   },
+   {
+    "kind": "regional_study",
+    "title": "Thyroid function and prevalence of anti-thyroperoxidase antibodies in a population with borderline sufficient iodine intake: influences of age and sex",
+    "body": "Hoogendoorn EH and co-authors, Nijmegen Biomedical Study, Radboud university medical centre; journal Clinical Chemistry",
+    "year": 2006,
+    "tests": "TSH, free T4, anti-TPO antibodies",
+    "people": "Adults from the general population of Nijmegen",
+    "origin": "Dutch population study; measured in one centre, with method-dependent results",
+    "sure": "sure"
+   },
+   {
+    "kind": "regional_study",
+    "title": "Serum hepcidin: reference ranges and biochemical correlates in the general population",
+    "body": "Galesloot TE and co-authors, Nijmegen Biomedical Study; journal Blood",
+    "year": 2011,
+    "tests": "Hepcidin, with iron parameters as correlates",
+    "people": "Adult men and women from the general population of Nijmegen",
+    "origin": "Dutch population study; measured in one centre, with method-dependent results",
+    "sure": "sure"
+   },
+   {
+    "kind": "regional_study",
+    "title": "Reference intervals derived from the Lifelines cohort (possible publications; no exact title remembered)",
+    "body": "Lifelines cohort and biobank, University Medical Center Groningen",
+    "year": 0,
+    "tests": "Possibly blood count, general chemistry and thyroid tests",
+    "people": "Inhabitants of the northern Netherlands, including many adults",
+    "origin": "Dutch population cohort; data available on application, not as free open data",
+    "sure": "guess"
+   }
+  ],
+  "usual_practice": "I know of no law or ministry standard that imposes one national list of reference intervals. Each laboratory is responsible for its own intervals and for verifying them, under ISO 15189 accreditation. Sources probably are a mixture of national agreements or Dutch studies, foreign studies (such as the Nordic NORIP project), handbooks, the instrument or reagent maker's leaflet, and the laboratory's own data. For immunoassays such as hormones and tumour markers, values from the maker or specific to the method are probably common. The Netherlands has a strong tradition of standardisation (Kalibratie 2000 and SKML external quality assessment), which makes shared intervals more feasible for standardised tests. I do not remember a survey that gives the share of each source.",
+  "where_to_search": [
+   "NVKC (Nederlandse Vereniging voor Klinische Chemie en Laboratoriumgeneeskunde)",
+   "SKML (Stichting Kwaliteitsbewaking Medische Laboratoriumdiagnostiek)",
+   "NHG (Nederlands Huisartsen Genootschap): NHG-Standaarden and LESA",
+   "NVvH (Nederlandse Vereniging voor Hematologie)",
+   "Federatie Medisch Specialisten: Richtlijnendatabase",
+   "Zorginstituut Nederland",
+   "RIVM (Rijksinstituut voor Volksgezondheid en Milieu): health examination surveys and cohorts",
+   "Nictiz: Nederlandse Labcodeset (catalogue of test codes; I do not know it as a source of reference intervals)",
+   "Sanquin Diagnostiek: test catalogue, mainly specialised tests of one organisation",
+   "Lifelines, Rotterdam Study (ERGO), Nijmegen Biomedical Study, Doetinchem Cohort Study",
+   "Nederlands Tijdschrift voor Klinische Chemie en Laboratoriumgeneeskunde",
+   "Nederlands Tijdschrift voor Geneeskunde",
+   "Huisarts en Wetenschap",
+   "Clinical Chemistry and Laboratory Medicine (CCLM)"
+  ],
+  "words_to_search": [
+   "referentiewaarden",
+   "referentie-intervallen",
+   "referentiegrenzen",
+   "normaalwaarden bloedonderzoek volwassenen",
+   "landelijke uniforme referentiewaarden",
+   "uniforme referentiewaarden NVKC NHG",
+   "harmonisatie referentiewaarden klinische chemie",
+   "standaardisatie laboratoriumbepalingen",
+   "Kalibratie 2000",
+   "NUMBER referentiewaarden big data",
+   "referentiewaarden hematologie volwassenen",
+   "bloedbeeld referentiewaarden",
+   "leeftijdsafhankelijke referentiewaarden TSH",
+   "Rationeel aanvragen van laboratoriumdiagnostiek",
+   "bepalingenwijzer",
+   "reference intervals Netherlands indirect method"
+  ],
+  "remarks": "Written from memory without searching; titles, years and authors must be checked. The most useful starting points are the NUMBER study and the NVKC. For the NVKC/NHG uniform list, the exact title, year and current status are not remembered. The Nijmegen studies cover one region and one measuring centre, so their transfer to other methods needs checking. Test catalogues of single hospitals are easy to find but were left out because they apply to one laboratory. I know of no open data set or national survey of laboratories dedicated to adult reference intervals. Dutch reports often use mmol/L for haemoglobin, so units need attention."
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "ai": "claude-opus-5-6 low web",
+ "asked_on": "2026-12-31",
+ "prompt_sha256": "e8d4a904819fe1fb9a32b268bc65d63c2dcf48a9b50d87ef4f9f117bc37fb38e",
+ "answer": {
+  "country": "AT",
+  "documents": [
+   {
+    "kind": "open_data",
+    "title": "Laborwerte-Tabelle, Öffentliches Gesundheitsportal Österreichs (gesundheit.gv.at); page opened as example: Hämoglobin",
+    "body": "Redaktion Gesundheitsportal (public health portal of Austria); expert review by Dr. Gerhard Weigl, specialist in medical and chemical laboratory diagnostics",
+    "year": 2024,
+    "url": "https://www.gesundheit.gv.at/labor/laborwerte/blutbild/haemoglobin.html",
+    "quote": "Daher stellen die oben aufgelisteten Referenzbereiche lediglich einen Orientierungsrahmen dar.",
+    "tests": "One page per test. Reference tables confirmed on the two pages opened: haemoglobin and TSH. The index also groups blood count, coagulation, blood gases, hormones/vitamins/tumour markers, immune system and others; tables on those pages were not checked.",
+    "people": "Adults over 18, men and women separately; under-18s are listed separately on the haemoglobin page",
+    "origin": "Handbook (probable): the haemoglobin page lists German-language laboratory and medical textbooks as its sources, but does not say which one each value comes from",
+    "opened": true
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Konsensuspapier zur standardisierten Labordiagnostik der chronischen Nierenerkrankung (CKD) im Kontext kardiovaskulär-renal-metabolischer Gesundheit (ÖGLMKC, ÖQUASTA, ÖGN)",
+    "body": "ÖGLMKC (laboratory medicine and clinical chemistry), ÖQUASTA (quality assurance), ÖGN (nephrology); Wiener klinische Wochenschrift",
+    "year": 2026,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13263301/",
+    "quote": "Dieses Konsensuspapier formuliert eine gemeinsame Position von ÖGLMKC, ÖQUASTA und ÖGN zur standardisierten Labordiagnostik",
+    "tests": "Very narrow: eGFR is the only blood result with a stated reference range. The paper also covers uACR (urine) and KFRE (risk score). For creatinine and cystatin C in serum it gives no interval and refers to the manufacturer.",
+    "people": "The paper covers adults, and children from 2 years for eGFR; the reference range line does not state an age group",
+    "origin": "Not stated on the reference range line; it matches a KDIGO category limit, so it is a decision limit rather than an interval measured in the Austrian population",
+    "opened": true
+   }
+  ],
+  "searches": [
+   "Österreich Verordnung Gesundheitsministerium Referenzwerte Laborbefund Referenzbereiche verbindlich ELGA Laborbefund Leitfaden",
+   "ÖGLMKC Österreichische Gesellschaft für Laboratoriumsmedizin und Klinische Chemie Referenzbereiche Empfehlung einheitliche Referenzintervalle Erwachsene",
+   "reference intervals Austria adult population study blood laboratory parameters Austrian multicentre",
+   "Österreich Laborparameter Katalog Referenzwerte offene Daten data.gv.at gesundheit.gv.at Laborwerte Referenzbereiche Tabelle",
+   "Referenzintervalle österreichische Bevölkerung Studie Blutbild Erwachsene LEAD Studie Biobank Graz Referenzwerte",
+   "gesundheit.gv.at Laborwerte Hämoglobin Referenzwerte Frauen Männer Erwachsene \"Referenzwerte\"",
+   "Paracelsus 10,000 OR BioPersMed OR \"Austrian LEAD Study\" reference intervals laboratory biomarkers healthy adults Austria",
+   "reference intervals healthy adults Vienna OR Graz OR Innsbruck OR Salzburg OR Linz blood donors \"reference intervals\" Austrian population serum",
+   "ÖGLMKC oeglmkc.at Referenzwerte Konsensus Empfehlung Labor Österreich Harmonisierung Referenzbereiche ÖQUASTA",
+   "Austria reference values healthy adults study \"Austrian\" reference range TSH OR ferritin OR homocysteine OR \"vitamin D\" OR \"bone turnover markers\" OR testosterone OR NT-proBNP population-based reference limits",
+   "10.1515/labmed-2018-0105 reference intervals Journal of Laboratory Medicine Austria",
+   "Konsensuspapier standardisierte Labordiagnostik chronische Nierenerkrankung ÖGLMKC ÖQUASTA ÖGN Referenzbereich Kreatinin Cystatin C Laborbefund",
+   "Lipidkonsensus 2026 Österreich ÖGLMKC Referenzbereiche Laborbefund Zielwerte LDL-Cholesterin Lp(a) Konsensuspapier Wien Klin Wochenschr",
+   "Referenzwerte Umfrage österreichische Labors Vergleich Referenzbereiche Ringversuch ÖQUASTA reference intervals survey Austrian laboratories",
+   "indirect reference intervals routine laboratory data Austria adults Medical University Vienna OR Graz OR Innsbruck OR Linz haematology coagulation age-dependent",
+   "\"Comparison of three indirect methods for verification and validation of reference intervals at eight medical laboratories\" European multicenter study Linz Vienna Austria analytes"
+  ],
+  "remarks": "Main result: the best lead is the public health portal. It is an orientation for patients, not a binding or society-endorsed list. 'open_data' is the nearest kind (national catalogue); I found no downloadable data set. Its index is https://www.gesundheit.gv.at/labor/laborwerte.html. The year 2024 is the last update of the haemoglobin page; other pages have their own dates. NOT FOUND: (1) a law, order or standard giving values or making them mandatory; the ELGA laboratory report guides appeared in search only, and their summaries describe format and coding, not values; (2) a general list of reference intervals from ÖGLMKC; (3) a national or multicentre study measuring intervals in Austrian adults. QUOTE CHECK: the second quotation is the start of a sentence, because the page reader cut it short; complete it from the page. All pages were read through a page-reading tool, so please check quotations against the originals. LEAD NOT VERIFIED: 'Comparison of three indirect methods for verification and validation of reference intervals at eight medical laboratories: a European multicenter study' (2023), https://doi.org/10.1515/labmed-2023-0042. One search summary says sites in Linz and Vienna took part, but a later search could not confirm it and the publisher page refused access (HTTP 405). It is a European method comparison, not a national study. EXCLUDED: the Austrian adolescent study (10.1515/cclm-2018-0715, not adults); Paracelsus 10,000 Salzburg (search summaries show a cohort description, no published intervals); LEAD study papers (lung function, not blood); Österreichischer Lipidkonsensus 2026 (treatment targets and risk classes in the part read; the rest was not read). NOT READABLE: the PDFs https://www.oeglmkc.at/wp-content/uploads/2024/02/Lipidwerte-OeGLMKC-neu_AAS_V4.pdf (lipid targets according to search summaries) and https://www.oedg.at/pdf/Empfehlungen_OEGLMKC_OEDG.pdf (HbA1c/diabetes). The ÖGLMKC home page did not load, so its own site could not be browsed and a document there may have been missed. Search results also included single-hospital material (e.g. Klinik Ottakring), which does not count."
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "ai": "claude-opus-5-6 low memory",
+ "asked_on": "2026-12-31",
+ "prompt_file": "MEMORY.md",
+ "prompt_sha256": "44d6f4356ca1883b5b88c9f230870343eea30567eca090915b11a7f459f4c0dc",
+ "prompt": "From memory, without searching: which documents do you know that give reference intervals of blood tests for ADULTS in Estonia (EE), valid beyond one single laboratory? Think also in the languages of the country: Estonian.\n\nGo through them one by one: laws or standards of the ministry of health; recommendations of the national societies of laboratory medicine, clinical chemistry and haematology; national or multicentre studies, health surveys and biobanks; open data; national catalogues of laboratory tests. Say also whether laboratories there usually take the values from another country, from a handbook or from the maker of the instrument.\n\nFor each document say how sure you are that it exists: \"sure\", \"probable\", \"guess\". If you know nothing, leave the list empty: it is a useful answer. Do not write any reference value and do not write a web address, because from memory they are often wrong.\n\nName also the bodies, journals and exact words, in the local language, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"country\": \"EE\", \"documents\": [{\"kind\": \"mandatory_list | recommended_list | national_study | regional_study | open_data | survey_of_laboratories\", \"title\": \"\", \"body\": \"\", \"year\": 0, \"tests\": \"\", \"people\": \"\", \"origin\": \"\", \"sure\": \"\"}], \"usual_practice\": \"\", \"where_to_search\": [\"\"], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "country": "EE",
+  "documents": [
+   {
+    "kind": "recommended_list",
+    "title": "Possible agreed or harmonised reference intervals (referentsväärtused / referentsvahemikud) for common tests, e.g. haemogram; exact title not known",
+    "body": "Eesti Laborimeditsiini Ühing (ELMÜ, Estonian Society for Laboratory Medicine)",
+    "year": 0,
+    "tests": "Possibly blood count and common clinical chemistry; not confirmed",
+    "people": "Adults, possibly also children; not confirmed",
+    "origin": "Unknown; could be expert consensus or adoption of foreign data",
+    "sure": "guess"
+   },
+   {
+    "kind": "national_study",
+    "title": "Seasonal variance of 25-(OH) vitamin D in the general population of Estonia, a Northern European country",
+    "body": "Kull M. et al., BMC Public Health",
+    "year": 2009,
+    "tests": "25-hydroxyvitamin D; a distribution and deficiency study, not a formal reference interval document",
+    "people": "Adults from the general population of Estonia",
+    "origin": "Measured in an Estonian population sample",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "Cohort Profile: Estonian Biobank of the Estonian Genome Center, University of Tartu",
+    "body": "Leitsalu L. et al., International Journal of Epidemiology; Tartu Ülikooli Eesti geenivaramu",
+    "year": 2015,
+    "tests": "Describes the cohort and its data; it is a possible data source and, as far as I remember, does not give reference intervals",
+    "people": "Adult volunteers from all of Estonia; not selected as healthy reference persons",
+    "origin": "Estonian biobank participants",
+    "sure": "sure"
+   },
+   {
+    "kind": "regional_study",
+    "title": "Studies of reproductive hormones in Estonian men; exact titles not remembered",
+    "body": "Andrology group of Tartu Ülikool / Tartu Ülikooli Kliinikum (Punab M. and colleagues)",
+    "year": 0,
+    "tests": "Probably testosterone, LH, FSH and related hormones; it is uncertain whether formal reference intervals are given",
+    "people": "Men, mainly young men or partners of pregnant women",
+    "origin": "Measured in Estonian men",
+    "sure": "probable"
+   }
+  ],
+  "usual_practice": "I know of no survey on this, so this is an inference. Each laboratory appears to publish its own intervals in its handbook or test catalogue (labori käsiraamat, analüüside loetelu) and on its reports. The values are probably taken mainly from the instrument or reagent maker's instructions, international handbooks and guidelines, and publications from other countries, possibly including the Nordic NORIP project, with local verification under EN ISO 15189. As far as I remember, Estonia was not one of the main NORIP countries. I cannot say which source is the most frequent.",
+  "where_to_search": [
+   "Eesti Laborimeditsiini Ühing (ELMÜ): guidelines, meeting materials and working group documents",
+   "Sotsiaalministeerium",
+   "Riigi Teataja (official publication of laws)",
+   "Tervise ja Heaolu Infosüsteemide Keskus (TEHIK): national laboratory test lists and LOINC-based nomenclature, which may name tests without giving intervals",
+   "Terviseamet",
+   "Tervisekassa (formerly Eesti Haigekassa): list of health services and treatment guidelines",
+   "Tervise Arengu Instituut (TAI): health and nutrition surveys",
+   "Tartu Ülikooli Eesti geenivaramu",
+   "Tartu Ülikool: DSpace repository and theses",
+   "Eesti Hematoloogide Selts",
+   "Eesti Endokrinoloogia Selts",
+   "Eesti Akrediteerimiskeskus (EAK): list of accredited medical laboratories",
+   "Single-laboratory handbooks, for comparison and cited sources only: Tartu Ülikooli Kliinikumi ühendlabor, Põhja-Eesti Regionaalhaigla, Ida-Tallinna Keskhaigla, Lääne-Tallinna Keskhaigla, SYNLAB Eesti",
+   "Journal Eesti Arst",
+   "Journals Clinical Chemistry and Laboratory Medicine and Scandinavian Journal of Clinical and Laboratory Investigation",
+   "PubMed",
+   "ETIS (Eesti Teadusinfosüsteem)",
+   "Eesti avaandmete teabevärav (national open data portal)"
+  ],
+  "words_to_search": [
+   "referentsväärtused",
+   "referentsvahemik",
+   "referentsvahemikud",
+   "referentsintervall",
+   "normväärtused",
+   "vereanalüüsi normid täiskasvanutel",
+   "täiskasvanute referentsväärtused",
+   "hemogrammi referentsväärtused",
+   "kliinilise keemia analüüside referentsväärtused",
+   "referentsväärtuste ühtlustamine",
+   "laboriuuringute harmoneerimine",
+   "Eesti Laborimeditsiini Ühing juhend",
+   "laborimeditsiin",
+   "labori käsiraamat",
+   "laboriuuringute loetelu",
+   "analüüside nimekiri",
+   "otsustuspiir",
+   "Eesti rahvastik vereanalüüsid uuring",
+   "reference intervals Estonia adults",
+   "reference values Estonian population",
+   "Estonian Biobank reference intervals"
+  ],
+  "remarks": "I do not know of any mandatory national list of adult reference intervals in Estonia, nor can I confirm a recommended one. This is a limit of memory, not proof that none exists. The ELMÜ entry is only a search lead. The two entries marked sure exist, but they are not formal reference interval documents. I also recall no open dataset of intervals and no survey of laboratories about their sources. Handbooks of single laboratories were left out of the documents because they are not valid beyond the issuing laboratory or network. The quickest check is to ask ELMÜ directly and to read the sources cited in the large hospital laboratories' handbooks. Year 0 means unknown."
+ }
+}

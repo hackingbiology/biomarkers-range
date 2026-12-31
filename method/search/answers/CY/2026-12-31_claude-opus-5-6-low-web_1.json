@@ -1,0 +1,41 @@
+{
+ "ai": "claude-opus-5-6 low web",
+ "asked_on": "2026-12-31",
+ "prompt_sha256": "60095fa1a6f447af0186b2b80002e75d6adc16fe7fb24828480ee390a80f678f",
+ "answer": {
+  "country": "CY",
+  "documents": [
+   {
+    "kind": "recommended_list",
+    "title": "Εξετάσεις λειτουργίας του θυρεοειδούς: διάγνωση και παρακολούθηση των ανωμαλιών λειτουργίας του θυρεοειδούς σε ενήλικες για την Πρωτοβάθμια Φροντίδα Υγείας",
+    "body": "Υπουργείο Υγείας, Κυπριακή Δημοκρατία (Ministry of Health; file hosted on the GeSY / Health Insurance Organisation site)",
+    "year": 0,
+    "url": "https://www.gesy.org.cy/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1528287934407&ssbinary=true",
+    "quote": "Εξετάσεις λειτουργίας του θυρεοειδούς: διάγνωση και παρακολούθηση των ανωμαλιών λειτουργίας του θυρεοειδούς σε ενήλικες για την Πρωτοβάθμια Φροντίδα Υγείας",
+    "tests": "Thyroid function only: TSH; free T4 is discussed, but limits for it were not confirmed",
+    "people": "Adults in primary health care (the search summary says it also has separate TSH targets for pregnancy, which are out of scope)",
+    "origin": "not stated",
+    "opened": false
+   }
+  ],
+  "searches": [
+   "Υπουργείο Υγείας Κύπρος τιμές αναφοράς εργαστηριακών εξετάσεων αίματος ενήλικες νόμος κλινικά εργαστήρια",
+   "Σύνδεσμος Κλινικών Εργαστηρίων Κύπρου κλινική χημεία αιματολογία όρια αναφοράς σύσταση κοινές τιμές αναφοράς",
+   "reference intervals Cyprus adult population blood haematological biochemical parameters Cypriot healthy adults study",
+   "ΟΑΥ ΓεΣΥ κατάλογος εργαστηριακών εξετάσεων τιμές αναφοράς LOINC ανοικτά δεδομένα Κύπρος",
+   "Cyprus biobank OR \"national health survey\" reference values serum adults Cyprus percentiles vitamin D thyroid lipids reference range Greek Cypriot",
+   "περί Εγγραφής Κλινικών Εργαστηρίων Νόμος Κύπρος Κανονισμοί \"τιμές αναφοράς\" αποτελέσματα εξετάσεων cylaw",
+   "\"Cyprus\" \"reference intervals\" OR \"reference values\" OR \"reference range\" haemoglobin A2 OR ferritin OR TSH OR lymphocyte subsets OR complete blood count Cypriot population Nicosia laboratory adults",
+   "φυσιολογικές τιμές γενική αίματος Κύπρος ΟΚΥπΥ κρατικά εργαστήρια εγχειρίδιο εξετάσεων όρια αναφοράς ενήλικες",
+   "Εργαστηριακοί Αλγόριθμοι Υπουργείο Υγείας Κύπρος TSH φερριτίνη τιμές αναφοράς αλγόριθμος pdf gov.cy",
+   "biobank.cy Cypriot population reference ranges clinical biochemistry haematology biomarkers \"Cypriot\" reference intervals indirect method laboratory data",
+   "data.gov.cy εργαστηριακές εξετάσεις αίματος τιμές αναφοράς σύνολο δεδομένων Εθνική Αρχή Ηλεκτρονικής Υγείας Κύπρος",
+   "πολυκεντρική μελέτη τιμές αναφοράς ενήλικες Κύπριοι αιματολογικές βιοχημικές παράμετροι υγιείς αιμοδότες Κύπρος",
+   "Υπουργείο Υγείας Κύπρος ΓεΣΥ κατευθυντήριες οδηγίες εργαστηριακές εξετάσεις αλγόριθμος φυσιολογικά όρια φερριτίνη βιταμίνη B12 βιταμίνη D ηπατική λειτουργία gesy.org.cy pdf",
+   "\"Εξετάσεις λειτουργίας του θυρεοειδούς: διάγνωση και\" παρακολούθηση Υπουργείο Υγείας Κύπρος gesy TSH mU/L ευθυρεοειδισμός ενήλικες",
+   "Υπουργείο Υγείας Κύπρος εργαστηριακοί αλγόριθμοι θυρεοειδική λειτουργία TSH πρωτόκολλο επιτροπή κλινικά εργαστήρια gov.cy moh",
+   "\"Εξετάσεις λειτουργίας του θυρεοειδούς\" Κυπριακή Δημοκρατία Υπουργείο Υγείας \"τιμές αναφοράς\" OR \"φυσιολογικά όρια\" TSH ελεύθερη Τ4 πρωτοβάθμια φροντίδα υγείας αυτούσιο κείμενο εισαγωγή σκοπός"
+  ],
+  "remarks": "No general national list of adult reference intervals for blood tests was found for Cyprus. The one document listed is a weak, partial lead: a Ministry of Health clinical guideline for one test group (thyroid), not a list of reference intervals. I could NOT open it (gesy.org.cy refused the connection); I only read search summaries. The quotation is the document title as reproduced in a search summary, not a full sentence. One summary reported TSH limits for suspected hypo- and hyperthyroidism and for euthyroid adults; two later summaries could not confirm limits from the fragments. These may be decision limits rather than reference intervals. The year was not seen (0 = unknown). A second file, possibly another version, is at https://www.gesy.org.cy/sites/Sites?d=Desktop&locale=el_GR&lookuphost=%2Fel-gr%2F&lookuppage=announcementdef%2Fthyroid-function-0.pdf (also not opened). A person should check both. By point: (1) Law: the clinical laboratories law 132/1988 exists, but cylaw.org returned 403, so I could not check whether it mentions reference values; no search result said that it does. The Ministry page 'Εργαστηριακοί Αλγόριθμοι' (https://www.gov.cy/moh/documents/1567-2/ergastiriakoi-algorithmoi/) also returned 403; summaries mention thyroid, urinary tract, sore throat and infectious disease algorithms. (2) Society: I opened the news page of the association of clinical laboratory directors (https://www.aclcy.org/el/news); its titles show no recommendation or common list of reference intervals. I did not open the individual items. The Clinical Laboratories Council site (https://www.clc.cy/) has none on its home page. (3) Studies: no Cypriot adult reference interval study was found. The biobank.cy cohort paper (https://pmc.ncbi.nlm.nih.gov/articles/PMC11574209/) measured blood count and biochemistry in Cypriot adults, but the summaries showed no reference intervals; the full text could not be opened, so its tables and supplement remain unchecked. A vitamin D paper covering Greece and Cyprus (PMC9502779) appeared to report levels and deficiency, not intervals; it was not opened either. (4) Open data and catalogue: the GeSY laboratory test catalogue appears to be a reimbursement list with mostly LOINC codes; no summary showed reference values in it, but the file was not opened. No data set was found on data.gov.cy through web search; the portal itself was not searched. No single-laboratory list was used."
+ }
+}

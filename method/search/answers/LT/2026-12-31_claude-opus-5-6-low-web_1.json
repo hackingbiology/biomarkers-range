@@ -1,0 +1,28 @@
+{
+ "ai": "claude-opus-5-6 low web",
+ "asked_on": "2026-12-31",
+ "prompt_sha256": "08b5d820537cc2e004fad91d0da8ef93ab8c0fa00a384955a2d164e0f7e699bf",
+ "answer": {
+  "country": "LT",
+  "documents": [],
+  "searches": [
+   "sveikatos apsaugos ministro įsakymas laboratorinių tyrimų norminės (referentinės) reikšmės kraujo tyrimai suaugusiems",
+   "Lietuvos laboratorinės medicinos draugija rekomendacijos referentiniai intervalai kraujo tyrimai suaugusiųjų",
+   "reference intervals Lithuanian adult population blood haematology biochemistry study Vilnius Kaunas",
+   "nacionalinis laboratorinių tyrimų katalogas LOINC referentinės reikšmės atviri duomenys Lietuva e. sveikata",
+   "referentinių intervalų nustatymas Lietuvos suaugusių gyventojų populiacijoje kraujo rodikliai tyrimas Laboratorinė medicina žurnalas",
+   "suaugusiųjų hematologinių rodiklių pamatinių biologinių verčių intervalai nacionalinis susitarimas Laboratorinė medicina",
+   "pamatinių verčių intervalai Lietuvos suaugusiųjų populiacija kraujo donorai nustatymas disertacija",
+   "\"Lithuanian\" adults \"reference intervals\" OR \"reference values\" serum insulin OR ferritin OR TSH OR lymphocyte healthy population Lithuania Kucinskiene Vitkus",
+   "lietuvių suaugusiųjų kraujo rodiklių normos populiacinis tyrimas pamatinis intervalas nustatymas sveiki asmenys Lietuvoje \"pamatiniai intervalai\"",
+   "Lithuania healthy adults reference range established blood donors lymphocyte subsets OR haemoglobin OR vitamin D OR trace elements Lithuanian population study normal values",
+   "klinikinių laboratorinių tyrimų nomenklatūra KLTN pamatiniai biologinių verčių intervalai suvienodinimas Lietuvos laboratorijos sveikatos apsaugos ministerija",
+   "Baltic multicentre reference intervals Estonia Latvia Lithuania adults clinical chemistry NORIP Lithuanian laboratories harmonisation survey",
+   "Jurkevičienė Gogelienė Vitkus insulino pamatinis intervalas jaunų suaugusiųjų Lietuvos populiacijoje insulin reference interval Lithuanian young adults",
+   "zurnalas.llmd.lt pamatinių intervalų nustatymas suaugusiųjų straipsnis Laboratorinė medicina rekomenduojamos ribos sveikų asmenų",
+   "Vilnius Kaunas healthy adults \"reference intervals\" determined Lithuanian subjects immunoglobulin free light chains OR homocysteine OR coagulation OR platelet OR amino acids OR lipids LitHiR",
+   "sveikatos apsaugos ministro įsakymas medicinos norma laboratorija \"pamatiniai biologinių verčių intervalai\" OR \"biologiniai pamatiniai intervalai\" laboratorinės diagnostikos reikalavimai"
+  ],
+  "remarks": "No qualifying document for adults was found. This is a 'not found', not proof that none exists. (1) Law: no ministry act giving adult values was found. Order V-1327 of 22 November 2019, amending order V-998 of 2007 (https://e-seimasx.lrs.lt/rs/legalact/TAD/48857cc10d1a11ea8649a5fd254c4864/), lists among the laboratory's quality documents a list of reference intervals or clinical decision values approved by the head of the laboratory. This suggests that each laboratory sets its own list; I did not check whether this text is still the version in force. Order V-17 of 2012 (https://e-seimas.lrs.lt/rs/legalact/TAD/TAIS.417365/) gives no reference values. The 1998 laboratory accreditation order (https://e-seimas.lrs.lt/rs/legalact/TAD/TAIS.69838/) showed none in the part I could read; the end was cut off. (2) Society: the recommendations page of the Lithuanian Society of Laboratory Medicine (https://llmd.lt/lt/puslapis/rekomendacijos) lists only two documents: one on access and quality indicators, and a national consensus on haematology intervals for children from birth to 18 years (https://zurnalas.llmd.lt/lt/straipsnis/vaiku-hematologiniu-rodikliu-pamatiniu-biologiniu-verciu-intervalai-nacionalinis). The consensus is excluded because it covers children only. (3) Studies: no national or multicentre adult study was found. One unverified lead: a 2010 Baltic congress abstract, 'Determination of insulin reference interval in Lithuanian young adults population' (Jurkevičienė, Gogelienė, Vitkus; Tallinn, p. 57). I saw only its title, in a bibliography (https://elaba.mb.vu.lt/mf/?aut=Dalius+Vitkus), so it is not listed as a document. (4) Catalogue: the national laboratory test nomenclature KLTN (https://www.medicinosnk.lt/klt-atsisiuntimai) can be downloaded only after registration or login. Its page does not mention reference intervals, and I could not inspect the files. (5) Lists of single institutions do exist, for example Santaros klinikos, Centro poliklinika, Ukmergė, Jonava and Medicina Practica, but they do not count under the rules. Not readable: a 2023 article in the journal Laboratorinė medicina, which the search summary describes as being about white cell reference intervals (https://zurnalas.llmd.lt/lt/file/1080/download?token=yg3mX4lE), could not be read because the PDF text was not extracted; the origin of any values in it is unknown."
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "ai": "claude-opus-5-6 low memory",
+ "asked_on": "2026-12-31",
+ "prompt_file": "MEMORY.md",
+ "prompt_sha256": "fe3c07dade536a0150115d4067a3045fc89d44f2d8625f511e864c57403254bb",
+ "prompt": "From memory, without searching: which documents do you know that give reference intervals of blood tests for ADULTS in France (FR), valid beyond one single laboratory? Think also in the languages of the country: French.\n\nGo through them one by one: laws or standards of the ministry of health; recommendations of the national societies of laboratory medicine, clinical chemistry and haematology; national or multicentre studies, health surveys and biobanks; open data; national catalogues of laboratory tests. Say also whether laboratories there usually take the values from another country, from a handbook or from the maker of the instrument.\n\nFor each document say how sure you are that it exists: \"sure\", \"probable\", \"guess\". If you know nothing, leave the list empty: it is a useful answer. Do not write any reference value and do not write a web address, because from memory they are often wrong.\n\nName also the bodies, journals and exact words, in the local language, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"country\": \"FR\", \"documents\": [{\"kind\": \"mandatory_list | recommended_list | national_study | regional_study | open_data | survey_of_laboratories\", \"title\": \"\", \"body\": \"\", \"year\": 0, \"tests\": \"\", \"people\": \"\", \"origin\": \"\", \"sure\": \"\"}], \"usual_practice\": \"\", \"where_to_search\": [\"\"], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "country": "FR",
+  "documents": [
+   {
+    "kind": "national_study",
+    "title": "Full blood count normal reference values for adults in France",
+    "body": "Troussard X. et al.; Journal of Clinical Pathology",
+    "year": 2014,
+    "tests": "Full blood count (haemogram): red cell parameters, white cells and differential, platelets",
+    "people": "Adults in France, by sex and age; exact numbers and recruitment to be checked",
+    "origin": "Original French data, multicentre as I recall",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "Étude des valeurs normales de l'hémogramme chez l'adulte : un besoin pour une meilleure interprétation et pour l'accréditation du laboratoire (wording to be checked)",
+    "body": "Troussard X. et al.; Annales de Biologie Clinique; authors linked to the Groupe Francophone d'Hématologie Cellulaire (GFHC)",
+    "year": 2014,
+    "tests": "Haemogram",
+    "people": "Adults in France",
+    "origin": "French-language publication, probably from the same work as the Journal of Clinical Pathology article",
+    "sure": "probable"
+   },
+   {
+    "kind": "national_study",
+    "title": "Reference Values for IGF-I Serum Concentrations: Comparison of Six Immunoassays (VARIETE study)",
+    "body": "Chanson P. et al.; Journal of Clinical Endocrinology and Metabolism",
+    "year": 2016,
+    "tests": "IGF-I, by assay and age",
+    "people": "Healthy adult volunteers recruited in several French centres (VARIETE cohort)",
+    "origin": "Original French multicentre data",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "Further publications from the VARIETE cohort on parathyroid hormone and bone markers (exact titles not remembered)",
+    "body": "Souberbielle J.-C., Chanson P. and co-authors",
+    "year": 0,
+    "tests": "Parathyroid hormone, bone turnover markers, possibly other hormones",
+    "people": "Healthy adults of the VARIETE cohort",
+    "origin": "Original French multicentre data",
+    "sure": "probable"
+   },
+   {
+    "kind": "regional_study",
+    "title": "Références en biologie clinique",
+    "body": "Siest G., Henny J., Schiele F.; Elsevier; linked to the Centre de Médecine Préventive, Vandoeuvre-lès-Nancy",
+    "year": 1990,
+    "tests": "Common clinical chemistry tests, some proteins and haematology",
+    "people": "Largely people attending health examinations in Lorraine; adults and children",
+    "origin": "Book based largely on data from the Nancy health examination centre; old methods, so many values may no longer be transferable",
+    "sure": "sure"
+   },
+   {
+    "kind": "regional_study",
+    "title": "Interprétation des examens de laboratoire : valeurs de référence et variations biologiques",
+    "body": "Siest G., Henny J., Schiele F. and co-authors; Karger",
+    "year": 1981,
+    "tests": "Common clinical chemistry tests and their biological variation",
+    "people": "Largely people attending health examinations in Lorraine",
+    "origin": "Earlier book by the Nancy group; mostly of historical interest",
+    "sure": "probable"
+   },
+   {
+    "kind": "regional_study",
+    "title": "Blood and urinary levels of metals and metalloids in the general adult population of Northern France: The IMEPOGE study, 2008-2010",
+    "body": "Nisse C. et al.; International Journal of Hygiene and Environmental Health",
+    "year": 2017,
+    "tests": "Metals and metalloids in blood and urine",
+    "people": "General adult population of northern France",
+    "origin": "Original regional data; describes population exposure, not health-based limits",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "Étude ESTEBAN: reports on biomonitoring and nutritional status (several reports, titles to be checked)",
+    "body": "Santé publique France",
+    "year": 0,
+    "tests": "Environmental chemicals and metals; some nutritional and cardiometabolic markers",
+    "people": "General population of mainland France, adults and children; survey carried out about 2014-2016",
+    "origin": "National health survey; gives population distributions and exposure reference values, generally not clinical reference intervals",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "Étude nationale nutrition santé (ENNS), 2006-2007: reports on nutritional status and biomonitoring",
+    "body": "Institut de veille sanitaire (now part of Santé publique France), with Université Paris 13",
+    "year": 0,
+    "tests": "Nutritional markers, lipids, glucose, metals and other environmental chemicals",
+    "people": "General population of mainland France, adults and children",
+    "origin": "National health survey; population distributions, generally not clinical reference intervals",
+    "sure": "sure"
+   }
+  ],
+  "usual_practice": "I know of no legally binding national list of adult reference intervals. Each medical laboratory chooses and justifies its own intervals under ISO 15189 accreditation, assessed by COFRAC. From general knowledge, not from a survey I can cite, laboratories commonly take values from the reagent or instrument maker's leaflet, sometimes after a limited check, and complete them with handbooks, scientific articles or the catalogues of large specialised laboratories. For haematology, the French studies by Troussard et al. are a national source. For lipids, glucose, HbA1c and similar tests, decision limits from French or European recommendations are often used in place of reference intervals.",
+  "where_to_search": [
+   "Annales de Biologie Clinique (journal of the SFBC)",
+   "Société Française de Biologie Clinique (SFBC)",
+   "Groupe Francophone d'Hématologie Cellulaire (GFHC)",
+   "Société Française d'Hématologie (SFH)",
+   "Société Française d'Endocrinologie (SFE)",
+   "Société Française de Toxicologie Analytique (SFTA)",
+   "Haute Autorité de Santé (HAS)",
+   "COFRAC, section Santé humaine: documents on ISO 15189",
+   "Légifrance: Code de la santé publique and orders on medical biology",
+   "Nomenclature des actes de biologie médicale (NABM), Assurance Maladie: a catalogue of reimbursed tests; I do not recall it giving reference intervals",
+   "Agence du Numérique en Santé: LOINC value sets for biology; test codes, not reference intervals",
+   "Santé publique France: ESTEBAN and ENNS",
+   "Cohorte CONSTANCES (Inserm, Assurance Maladie health examination centres)",
+   "Centre de Médecine Préventive, Vandoeuvre-lès-Nancy; STANISLAS cohort",
+   "data.gouv.fr",
+   "Revue Francophone des Laboratoires",
+   "PubMed, HAL and theses.fr (including pharmacy and medicine theses)",
+   "Test catalogues of Eurofins Biomnis and Cerba: single-laboratory sources, useful for tracing citations"
+  ],
+  "words_to_search": [
+   "valeurs de référence",
+   "intervalles de référence",
+   "valeurs normales",
+   "valeurs usuelles",
+   "valeurs biologiques de référence",
+   "intervalles de référence biologiques",
+   "limites de référence",
+   "valeurs normales de l'hémogramme chez l'adulte",
+   "numération formule sanguine valeurs de référence",
+   "population de référence adultes sains",
+   "volontaires sains France valeurs de référence",
+   "étude multicentrique intervalles de référence biologie médicale",
+   "vérification des intervalles de référence ISO 15189",
+   "étude VARIETE valeurs de référence",
+   "valeurs de référence d'exposition population française",
+   "seuils décisionnels biologie médicale",
+   "reference intervals French adults",
+   "reference values healthy French population"
+  ],
+  "remarks": "All entries come from memory and were not checked; titles, years and authors need verification. A year of 0 means that the year is not remembered or that there are several publications. The strongest nationwide evidence I recall covers the full blood count and IGF-I. I do not recall a recent French multicentre study covering the whole of routine clinical chemistry, nor an open data set of adult reference intervals, nor a national survey of the intervals used by laboratories; this does not prove that none exists. HAS documents on individual tests may quote thresholds, but I know of none that is a general list of reference intervals."
+ }
+}

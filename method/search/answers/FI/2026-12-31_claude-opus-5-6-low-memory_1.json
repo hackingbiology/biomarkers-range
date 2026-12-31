@@ -1,0 +1,126 @@
+{
+ "ai": "claude-opus-5-6 low memory",
+ "asked_on": "2026-12-31",
+ "prompt_file": "MEMORY.md",
+ "prompt_sha256": "d1c28d6ba40d9b80ad5122acd6a47f1456206ad3a9c0d2e2ce5db6e6caadd20c",
+ "prompt": "From memory, without searching: which documents do you know that give reference intervals of blood tests for ADULTS in Finland (FI), valid beyond one single laboratory? Think also in the languages of the country: Finnish, Swedish.\n\nGo through them one by one: laws or standards of the ministry of health; recommendations of the national societies of laboratory medicine, clinical chemistry and haematology; national or multicentre studies, health surveys and biobanks; open data; national catalogues of laboratory tests. Say also whether laboratories there usually take the values from another country, from a handbook or from the maker of the instrument.\n\nFor each document say how sure you are that it exists: \"sure\", \"probable\", \"guess\". If you know nothing, leave the list empty: it is a useful answer. Do not write any reference value and do not write a web address, because from memory they are often wrong.\n\nName also the bodies, journals and exact words, in the local language, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"country\": \"FI\", \"documents\": [{\"kind\": \"mandatory_list | recommended_list | national_study | regional_study | open_data | survey_of_laboratories\", \"title\": \"\", \"body\": \"\", \"year\": 0, \"tests\": \"\", \"people\": \"\", \"origin\": \"\", \"sure\": \"\"}], \"usual_practice\": \"\", \"where_to_search\": [\"\"], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "country": "FI",
+  "documents": [
+   {
+    "kind": "recommended_list",
+    "title": "The Nordic Reference Interval Project 2000: recommended reference intervals for 25 common biochemical properties",
+    "body": "NORIP group (Rustad P, Felding P and others), linked to the Nordic Society of Clinical Chemistry (NFKK); published in Scandinavian Journal of Clinical and Laboratory Investigation",
+    "year": 2004,
+    "tests": "25 common clinical chemistry quantities in serum/plasma, such as electrolytes, enzymes, proteins, creatinine, urate, lipids and iron-related tests",
+    "people": "Healthy adults from the Nordic countries, including Finland; many laboratories took part",
+    "origin": "Joint Nordic multicentre study: Denmark, Finland, Iceland, Norway, Sweden",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "A multicentre study of reference intervals for haemoglobin, basic blood cell counts and erythrocyte indices in the adult population of the Nordic countries",
+    "body": "Nordin G, Mårtensson A and others, NORIP; Scandinavian Journal of Clinical and Laboratory Investigation",
+    "year": 2004,
+    "tests": "Haemoglobin, basic blood cell counts, erythrocyte indices",
+    "people": "Healthy adults from the Nordic countries, including Finland",
+    "origin": "Joint Nordic study, not Finland alone",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "Reference intervals for eight enzymes in blood of adult females and males measured in accordance with the International Federation of Clinical Chemistry reference system at 37 °C: part of the Nordic Reference Interval Project",
+    "body": "Strømme JH, Rustad P and others, NORIP; Scandinavian Journal of Clinical and Laboratory Investigation",
+    "year": 2004,
+    "tests": "Eight enzymes in serum/plasma",
+    "people": "Healthy adult women and men from the Nordic countries",
+    "origin": "Joint Nordic study, not Finland alone",
+    "sure": "sure"
+   },
+   {
+    "kind": "open_data",
+    "title": "NOBIDA (Nordic Reference Interval Project Bio-bank and Database)",
+    "body": "NORIP / NFKK",
+    "year": 0,
+    "tests": "Individual results of the NORIP project and stored samples",
+    "people": "NORIP reference persons, Nordic adults",
+    "origin": "Joint Nordic project; current access conditions not known to me",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "Thyroid-stimulating hormone reference range and factors affecting it in a nationwide random sample",
+    "body": "Langén VL and others, using the Finnish Health 2000 Survey (Terveys 2000); Clinical Chemistry and Laboratory Medicine",
+    "year": 2014,
+    "tests": "TSH",
+    "people": "Nationwide random sample of Finnish adults, with a selected reference population",
+    "origin": "Finnish population data",
+    "sure": "sure"
+   },
+   {
+    "kind": "regional_study",
+    "title": "Serum TSH reference interval in healthy Finnish adults using the Abbott Architect 2000i Analyzer",
+    "body": "Schalin-Jäntti C, Tanner P, Välimäki MJ, Hämäläinen E; Scandinavian Journal of Clinical and Laboratory Investigation",
+    "year": 2011,
+    "tests": "TSH",
+    "people": "Healthy Finnish adults",
+    "origin": "Finnish data, one analyser; it may be close to a single-laboratory study, so its wider validity should be checked",
+    "sure": "probable"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Laboratoriolääketiede: Kliininen kemia ja hematologia",
+    "body": "Textbook edited by Niemelä O and Pulkki K; Kandidaattikustannus",
+    "year": 2010,
+    "tests": "Clinical chemistry and haematology; the extent of its reference interval tables is not certain",
+    "people": "Mainly adults, to be checked",
+    "origin": "Finnish handbook, not an official recommendation; the sources of its intervals should be checked",
+    "sure": "probable"
+   }
+  ],
+  "usual_practice": "As far as I remember, there is no single mandatory national list. For common chemistry and basic blood counts, Finnish laboratories widely use the joint Nordic NORIP intervals, sometimes adapted or verified locally. For hormones, tumour markers, cardiac markers and other method-dependent tests, they commonly rely on the instrument or reagent maker, the literature or their own studies. For lipids and glucose, decision limits or targets from clinical guidelines (Käypä hoito) are often used instead of reference intervals. Each laboratory publishes its intervals in its own test handbook (ohjekirja). I know of no survey that measures how often each source is used.",
+  "where_to_search": [
+   "Suomen Kliinisen Kemian Yhdistys (SKKY)",
+   "Nordic Society of Clinical Chemistry (NFKK), NORIP pages",
+   "Suomen Hematologiyhdistys",
+   "Labquality (external quality assessment)",
+   "Sosiaali- ja terveysministeriö (STM) / Social- och hälsovårdsministeriet",
+   "Terveyden ja hyvinvoinnin laitos (THL) / Institutet för hälsa och välfärd: Terveys 2000, Terveys 2011, FINRISKI, FinTerveys 2017",
+   "THL Biopankki and the Finnish biobanks",
+   "Kuntaliitto / Kommunförbundet: Laboratoriotutkimusnimikkeistö",
+   "THL Koodistopalvelu (national code server)",
+   "FINAS (accreditation body)",
+   "Finlex (legislation)",
+   "Test handbooks of HUS Diagnostiikkakeskus, Fimlab, NordLab, ISLAB, Tyks Laboratoriot, SYNLAB Suomi and Vita Laboratoriot",
+   "Duodecim: Terveyskirjasto, Terveysportti, Käypä hoito",
+   "Journals: Scandinavian Journal of Clinical and Laboratory Investigation; Clinical Chemistry and Laboratory Medicine; Kliin Lab; Duodecim; Suomen Lääkärilehti; Finska Läkaresällskapets Handlingar",
+   "Medic (Finnish health sciences database), Finna, PubMed"
+  ],
+  "words_to_search": [
+   "viitearvot",
+   "viitearvo aikuiset",
+   "viiteväli",
+   "viitevälit",
+   "viiterajat",
+   "laboratoriotutkimusten viitearvot",
+   "yhteispohjoismaiset viitearvot",
+   "pohjoismaiset viitevälit NORIP",
+   "viitearvosuositus",
+   "verenkuvan viitearvot",
+   "perusverenkuva viitearvot aikuiset",
+   "kliinisen kemian viitearvot",
+   "päätösraja",
+   "laboratoriotutkimusnimikkeistö",
+   "tutkimusohjekirja viitearvot",
+   "viitearvojen muutos",
+   "referensintervall vuxna",
+   "referensvärden Finland",
+   "nordiska referensintervall",
+   "laboratorieundersökningar referensvärden",
+   "beslutsgräns",
+   "reference interval Finland adults",
+   "Nordic Reference Interval Project"
+  ],
+  "remarks": "Answered from memory, without searching; titles, years and authors need checking. I know of no Finnish law or ministry standard that fixes adult blood reference intervals, but this is not proof that none exists. The Kuntaliitto laboratory nomenclature gives test names and codes and, as far as I know, no reference intervals. I cannot name a specific SKKY or haematology society document that formally adopts NORIP in Finland; look for one in Kliin Lab and SKKY material. The national health surveys and biobanks hold laboratory data, but apart from the TSH study I do not recall a general set of reference intervals from them. The NORIP studies are labelled 'national_study' only because the scheme has no multinational category. NORIP dates from about 2000-2004, so check for later revisions and changes of method, especially for enzymes."
+ }
+}

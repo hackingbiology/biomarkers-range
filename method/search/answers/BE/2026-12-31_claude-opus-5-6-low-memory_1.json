@@ -1,0 +1,130 @@
+{
+ "ai": "claude-opus-5-6 low memory",
+ "asked_on": "2026-12-31",
+ "prompt_file": "MEMORY.md",
+ "prompt_sha256": "b7d2e575d62450667a0bdbf0dbf589b07eebb49e1a50fbdbbb05c5fddcc506be",
+ "prompt": "From memory, without searching: which documents do you know that give reference intervals of blood tests for ADULTS in Belgium (BE), valid beyond one single laboratory? Think also in the languages of the country: French, Dutch.\n\nGo through them one by one: laws or standards of the ministry of health; recommendations of the national societies of laboratory medicine, clinical chemistry and haematology; national or multicentre studies, health surveys and biobanks; open data; national catalogues of laboratory tests. Say also whether laboratories there usually take the values from another country, from a handbook or from the maker of the instrument.\n\nFor each document say how sure you are that it exists: \"sure\", \"probable\", \"guess\". If you know nothing, leave the list empty: it is a useful answer. Do not write any reference value and do not write a web address, because from memory they are often wrong.\n\nName also the bodies, journals and exact words, in the local language, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"country\": \"BE\", \"documents\": [{\"kind\": \"mandatory_list | recommended_list | national_study | regional_study | open_data | survey_of_laboratories\", \"title\": \"\", \"body\": \"\", \"year\": 0, \"tests\": \"\", \"people\": \"\", \"origin\": \"\", \"sure\": \"\"}], \"usual_practice\": \"\", \"where_to_search\": [\"\"], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "country": "BE",
+  "documents": [
+   {
+    "kind": "regional_study",
+    "title": "Establishing age/sex related serum creatinine reference intervals from hospital laboratory data based on different statistical methods",
+    "body": "H. Pottel and colleagues (KU Leuven Kortrijk and Flemish hospital laboratories), Clinica Chimica Acta",
+    "year": 2008,
+    "tests": "Serum creatinine",
+    "people": "Patients of hospital laboratories, by age and sex, adults included",
+    "origin": "Belgian data, indirect method from routine hospital results",
+    "sure": "sure"
+   },
+   {
+    "kind": "regional_study",
+    "title": "Reassessing Free-Testosterone Calculation by Liquid Chromatography-Tandem Mass Spectrometry Direct Equilibrium Dialysis",
+    "body": "T. Fiers, J.-M. Kaufman and colleagues, Ghent University Hospital, Journal of Clinical Endocrinology & Metabolism",
+    "year": 2018,
+    "tests": "Free testosterone, total testosterone, SHBG; the extent of the reference ranges given must be checked",
+    "people": "Adults, partly from Ghent cohorts; details to be checked",
+    "origin": "Belgian data, one main laboratory with a reference-type method",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "Belgian Health Examination Survey (BELHES) 2018",
+    "body": "Sciensano",
+    "year": 2018,
+    "tests": "Selected blood tests such as lipids, glucose or HbA1c and creatinine; exact list to be checked",
+    "people": "Sample of the general adult population of Belgium",
+    "origin": "Belgian data; gives population distributions and prevalences, not formal reference intervals as far as I remember",
+    "sure": "sure"
+   },
+   {
+    "kind": "regional_study",
+    "title": "Asklepios Study (cohort and related publications)",
+    "body": "Ghent University and Ghent University Hospital",
+    "year": 2007,
+    "tests": "Lipids, inflammation markers and other cardiovascular biomarkers; I am not sure which papers give reference intervals",
+    "people": "About 2,500 apparently healthy adults aged about 35-55 years, from Erpe-Mere and Nieuwerkerken",
+    "origin": "Belgian data; the year is that of the main description of the cohort",
+    "sure": "sure"
+   },
+   {
+    "kind": "regional_study",
+    "title": "Flemish human biomonitoring programme (FLEHS / Vlaams humaan biomonitoringsprogramma), reports with reference values",
+    "body": "Steunpunt Milieu en Gezondheid, for the Flemish government",
+    "year": 0,
+    "tests": "Mainly pollutants and metals in blood and urine, such as lead and cadmium; not routine clinical chemistry",
+    "people": "Population of Flanders: newborns, adolescents and adults, depending on the cycle",
+    "origin": "Flemish data; the values describe exposure in the population and are not health limits",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "Reference values for trace elements in the general adult population of Belgium (exact title not remembered)",
+    "body": "P. Hoet and colleagues, Université catholique de Louvain; the best-known paper concerns urine, with blood or plasma probably in a separate paper",
+    "year": 0,
+    "tests": "Metals and trace elements in blood or plasma, and in urine",
+    "people": "Adults without occupational exposure",
+    "origin": "Belgian data",
+    "sure": "probable"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Aanbeveling voor goede medische praktijkvoering: Aanvragen van laboratoriumtests door huisartsen",
+    "body": "Domus Medica (Flemish society of general practitioners)",
+    "year": 0,
+    "tests": "Common tests requested in general practice",
+    "people": "Patients in general practice, mainly adults",
+    "origin": "Guideline on which tests to request; I do not know whether it contains reference intervals, and any would probably be taken from other sources",
+    "sure": "probable"
+   },
+   {
+    "kind": "survey_of_laboratories",
+    "title": "External quality assessment reports for clinical biology (Externe kwaliteitsevaluatie / Évaluation externe de la qualité), possibly with occasional questions on the reference values used",
+    "body": "Sciensano (formerly WIV-ISP)",
+    "year": 0,
+    "tests": "Clinical chemistry, haematology, coagulation, immunology, hormones",
+    "people": "Licensed clinical laboratories in Belgium, not a healthy population",
+    "origin": "The reports certainly exist; that some compare the reference intervals or cut-offs of laboratories is only a guess",
+    "sure": "guess"
+   }
+  ],
+  "usual_practice": "I know of no Belgian law or national society document that imposes or recommends one general list of adult reference intervals. The licensing rules (Royal Decree of 3 December 1999) and the national practice guideline for clinical laboratories, together with ISO 15189, concern quality and reporting; as I understand it, each laboratory remains responsible for choosing and verifying its intervals. Laboratories probably take most values from the instrument or reagent maker's leaflet, then from handbooks (such as Tietz), international publications, and guidelines for decision limits (lipids, glucose, HbA1c). Some may use Dutch, French or Nordic (NORIP) sources, and large hospitals may derive values from their own data. This is general knowledge, not the result of a survey I can cite.",
+  "where_to_search": [
+   "Sciensano: quality of laboratories service, external quality assessment reports, BELHES",
+   "Commissie voor klinische biologie / Commission de biologie clinique",
+   "Royal Belgian Society of Laboratory Medicine (RBSLM), formerly Royal Belgian Society of Clinical Chemistry",
+   "Belgian Hematology Society (BHS)",
+   "Belgian Society on Thrombosis and Haemostasis (BSTH)",
+   "FPS Public Health (FOD Volksgezondheid / SPF Santé publique)",
+   "RIZIV / INAMI: nomenclature of clinical biology (reimbursement, not reference values)",
+   "Belgisch Staatsblad / Moniteur belge",
+   "KCE (Belgian Health Care Knowledge Centre)",
+   "Domus Medica, Société Scientifique de Médecine Générale (SSMG), and Ebpracticenet",
+   "Theses and repositories of KU Leuven, UGent, UAntwerpen, VUB, UCLouvain, ULB and ULiège",
+   "Online laboratory guides of university hospitals (valid for one laboratory only, but they may cite their sources)",
+   "Journals: Acta Clinica Belgica, Clinical Chemistry and Laboratory Medicine, Clinica Chimica Acta, Clinical Chemistry, Archives of Public Health, International Journal of Laboratory Hematology",
+   "PubMed, with the affiliation or word Belgium"
+  ],
+  "words_to_search": [
+   "referentiewaarden bloed volwassenen België",
+   "referentie-intervallen klinische biologie",
+   "normaalwaarden laboratorium",
+   "referentiewaarden hematologie volwassenen",
+   "praktijkrichtlijn klinische biologie",
+   "externe kwaliteitsevaluatie klinische biologie referentiewaarden",
+   "labogids referentiewaarden",
+   "valeurs de référence sang adultes Belgique",
+   "intervalles de référence biologie clinique",
+   "valeurs normales laboratoire",
+   "valeurs de référence hématologie adultes",
+   "directive pratique biologie clinique",
+   "évaluation externe de la qualité biologie clinique valeurs de référence",
+   "guide des analyses laboratoire valeurs de référence",
+   "reference intervals Belgium adults",
+   "reference values Belgian population serum",
+   "indirect reference intervals Belgian laboratories",
+   "Referenzwerte Blut Erwachsene Belgien"
+  ],
+  "remarks": "All from memory, without any check. Year 0 means that I do not remember the year or that there are several editions. 'Sure' refers to the existence of the document or study, not to its containing usable reference intervals. The list is mostly single-topic or regional studies; I know of no complete national set for haematology or clinical chemistry. In Belgium the field is called 'klinische biologie' / 'biologie clinique', so these words work better than 'laboratory medicine'. In Dutch and French, results from the Netherlands and France must be separated from Belgian ones. German is also an official language of Belgium, but I know of no specific document in German."
+ }
+}

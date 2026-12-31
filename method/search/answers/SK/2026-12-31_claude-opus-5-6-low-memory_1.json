@@ -1,0 +1,97 @@
+{
+ "ai": "claude-opus-5-6 low memory",
+ "asked_on": "2026-12-31",
+ "prompt_file": "MEMORY.md",
+ "prompt_sha256": "a23d7e6a25755a2ccaf2df8e1677c1725e107099198722cdf106120c06038523",
+ "prompt": "From memory, without searching: which documents do you know that give reference intervals of blood tests for ADULTS in Slovakia (SK), valid beyond one single laboratory? Think also in the languages of the country: Slovak.\n\nGo through them one by one: laws or standards of the ministry of health; recommendations of the national societies of laboratory medicine, clinical chemistry and haematology; national or multicentre studies, health surveys and biobanks; open data; national catalogues of laboratory tests. Say also whether laboratories there usually take the values from another country, from a handbook or from the maker of the instrument.\n\nFor each document say how sure you are that it exists: \"sure\", \"probable\", \"guess\". If you know nothing, leave the list empty: it is a useful answer. Do not write any reference value and do not write a web address, because from memory they are often wrong.\n\nName also the bodies, journals and exact words, in the local language, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"country\": \"SK\", \"documents\": [{\"kind\": \"mandatory_list | recommended_list | national_study | regional_study | open_data | survey_of_laboratories\", \"title\": \"\", \"body\": \"\", \"year\": 0, \"tests\": \"\", \"people\": \"\", \"origin\": \"\", \"sure\": \"\"}], \"usual_practice\": \"\", \"where_to_search\": [\"\"], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "country": "SK",
+  "documents": [
+   {
+    "kind": "recommended_list",
+    "title": "Professional guidance of the Ministry of Health on laboratory diagnosis and reporting in chronic kidney disease (creatinine, estimated glomerular filtration, albuminuria/proteinuria); exact title not remembered",
+    "body": "Ministerstvo zdravotníctva SR (Vestník MZ SR), with the nephrology and clinical biochemistry societies",
+    "year": 0,
+    "tests": "Creatinine, eGFR, urine albumin/protein",
+    "people": "Mainly adults",
+    "origin": "Probably adapted from international (KDOQI/KDIGO) guidelines; decision limits and reporting rules rather than locally measured reference intervals",
+    "sure": "probable"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Štandardné diagnostické a terapeutické postupy (series of national standard procedures; individual ones, e.g. on lipids, diabetes, thyroid or anaemia, may quote laboratory limits)",
+    "body": "Ministerstvo zdravotníctva SR",
+    "year": 0,
+    "tests": "Varies by disease; not a general list of reference intervals",
+    "people": "Patients, adults or children depending on the procedure",
+    "origin": "Mostly adapted from European or international guidelines; mainly decision limits. The series exists for sure; which procedures contain usable limits is not remembered",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "European Health Examination Survey (EHES) in Slovakia; exact Slovak report title not remembered",
+    "body": "Úrad verejného zdravotníctva SR and regional public health authorities",
+    "year": 0,
+    "tests": "Probably total cholesterol, HDL cholesterol, glucose and possibly other basic tests",
+    "people": "General adult population sample, fieldwork around 2011",
+    "origin": "Slovak measurements; gives population distributions and risk factor prevalence, not formal reference intervals as far as I remember",
+    "sure": "probable"
+   },
+   {
+    "kind": "regional_study",
+    "title": "HepaMeta study (hepatitis and metabolic syndrome in Roma and non-Roma populations)",
+    "body": "Univerzita Pavla Jozefa Šafárika v Košiciach and partners",
+    "year": 0,
+    "tests": "Hepatitis markers, lipids, glucose, liver tests and other biochemistry",
+    "people": "Adults living in Roma settlements and non-Roma adults in eastern Slovakia, fieldwork around 2011",
+    "origin": "Slovak measurements; epidemiological comparison, not designed to establish reference intervals",
+    "sure": "sure"
+   }
+  ],
+  "usual_practice": "I do not remember any mandatory or recommended national general list of adult reference intervals for Slovakia. Most likely each laboratory sets its own intervals and publishes them in its laboratory handbook (laboratórna príručka), taking them mainly from the reagent or instrument maker's leaflets, and also from textbooks, Czech recommendations and international guidelines. Local verification is expected under ISO 15189, but how often it is really done is not known to me. This description is an inference from general practice in the region, not from a Slovak survey I can cite.",
+  "where_to_search": [
+   "Ministerstvo zdravotníctva Slovenskej republiky: Vestník MZ SR, odborné usmernenia, štandardné postupy",
+   "Slov-Lex (legal and information portal, for laws and decrees)",
+   "Slovenská spoločnosť klinickej biochémie (SSKB)",
+   "Slovenská spoločnosť laboratórnej medicíny",
+   "Slovenská hematologická a transfuziologická spoločnosť",
+   "Slovenská lekárska spoločnosť (umbrella body)",
+   "Národné centrum zdravotníckych informácií (NCZI): code lists of laboratory tests and health statistics",
+   "Úrad verejného zdravotníctva SR: EHES and other population surveys",
+   "Slovenská národná akreditačná služba (SNAS): ISO 15189 accredited laboratories and methodical guides",
+   "Slovenská zdravotnícka univerzita, Univerzita Komenského v Bratislave, Univerzita P. J. Šafárika v Košiciach: theses and studies",
+   "Slovenská lekárska knižnica and Centrálny register záverečných prác",
+   "Journal: Laboratórna diagnostika",
+   "Journal: Klinická biochemie a metabolismus (Czech, also relevant to Slovakia)",
+   "Journals: Bratislava Medical Journal (Bratislavské lekárske listy), Vnitřní lékařství, Via practica",
+   "Handbooks of large laboratory networks and university hospitals, for example Unilabs Slovensko, Synlab Slovakia, Medirex (single providers, useful only to see the quoted sources)",
+   "Česká společnost klinické biochemie: Czech recommendations possibly used in Slovakia"
+  ],
+  "words_to_search": [
+   "referenčné intervaly",
+   "referenčné hodnoty",
+   "referenčné rozpätie",
+   "biologické referenčné intervaly",
+   "referenčné medze",
+   "fyziologické hodnoty krvi",
+   "normálne hodnoty laboratórnych vyšetrení",
+   "referenčné intervaly dospelí slovenská populácia",
+   "referenčné hodnoty krvného obrazu dospelí",
+   "harmonizácia referenčných intervalov",
+   "verifikácia referenčných intervalov",
+   "rozhodovacie limity",
+   "odborné usmernenie laboratórna diagnostika",
+   "odporúčanie Slovenskej spoločnosti klinickej biochémie",
+   "štandardný postup laboratórna medicína",
+   "laboratórna príručka referenčné intervaly",
+   "zoznam laboratórnych vyšetrení",
+   "číselník laboratórnych vyšetrení NCZI",
+   "zisťovanie zdravia EHES Slovensko",
+   "klinická biochémia",
+   "hematológia",
+   "referenční intervaly (Czech spelling)",
+   "reference intervals Slovak population adults"
+  ],
+  "remarks": "Answered from memory only, without searching. None of the listed documents is known to me to be a true general table of adult reference intervals: the first two concern guidelines and decision limits, the last two are population studies whose data might at best be reused. Year 0 means the publication year is not remembered. I know of no Slovak open dataset, biobank publication, survey of laboratories or national test catalogue giving adult reference intervals; this does not prove that none exists. Titles marked as not remembered are descriptions, not citations, and must be checked. Czech documents should not be assumed to be officially valid in Slovakia."
+ }
+}

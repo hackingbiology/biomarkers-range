@@ -1,0 +1,94 @@
+{
+ "ai": "claude-opus-5-6 low memory",
+ "asked_on": "2026-12-31",
+ "prompt_file": "MEMORY.md",
+ "prompt_sha256": "c757909562e90e31bfc1fb240a9df5ac82bc4efa7cc5d0164f03eac0042c97d8",
+ "prompt": "From memory, without searching: which documents do you know that give reference intervals of blood tests for ADULTS in Greece (GR), valid beyond one single laboratory? Think also in the languages of the country: Greek.\n\nGo through them one by one: laws or standards of the ministry of health; recommendations of the national societies of laboratory medicine, clinical chemistry and haematology; national or multicentre studies, health surveys and biobanks; open data; national catalogues of laboratory tests. Say also whether laboratories there usually take the values from another country, from a handbook or from the maker of the instrument.\n\nFor each document say how sure you are that it exists: \"sure\", \"probable\", \"guess\". If you know nothing, leave the list empty: it is a useful answer. Do not write any reference value and do not write a web address, because from memory they are often wrong.\n\nName also the bodies, journals and exact words, in the local language, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"country\": \"GR\", \"documents\": [{\"kind\": \"mandatory_list | recommended_list | national_study | regional_study | open_data | survey_of_laboratories\", \"title\": \"\", \"body\": \"\", \"year\": 0, \"tests\": \"\", \"people\": \"\", \"origin\": \"\", \"sure\": \"\"}], \"usual_practice\": \"\", \"where_to_search\": [\"\"], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "country": "GR",
+  "documents": [
+   {
+    "kind": "regional_study",
+    "title": "First- and second-trimester reference intervals for thyroid hormones during pregnancy in \"Rhea\" Mother-Child Cohort, Crete, Greece (wording from memory)",
+    "body": "University of Crete, Rhea cohort; Karakosta P, Chatzi L and colleagues; Journal of Thyroid Research",
+    "year": 2011,
+    "tests": "Thyroid hormones and TSH, by trimester",
+    "people": "Pregnant women in Crete; not the general adult population",
+    "origin": "Own measurements in a regional cohort; probably one assay platform, so transferability must be checked",
+    "sure": "sure"
+   },
+   {
+    "kind": "regional_study",
+    "title": "ATTICA study (series of articles, not one reference-interval document)",
+    "body": "ATTICA study group; Panagiotakos DB, Pitsavos C, Stefanadis C and colleagues",
+    "year": 2002,
+    "tests": "Lipids, glucose, inflammation markers, uric acid, homocysteine and other cardiovascular markers",
+    "people": "Adults of the Attica region without known cardiovascular disease at entry",
+    "origin": "Own measurements in a regional survey; gives distributions and risk associations, not formal reference intervals. The year is the approximate end of enrolment",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "EMENO, National Survey of Morbidity and Risk Factors (Εθνική Μελέτη Νοσηρότητας και Παραγόντων Κινδύνου)",
+    "body": "Greek medical schools, coordinated from the National and Kapodistrian University of Athens; Touloumi G and colleagues",
+    "year": 2016,
+    "tests": "Mainly lipids, glucose and HbA1c, with some other biochemistry; exact list to be checked",
+    "people": "Sample of the adult general population of Greece",
+    "origin": "Own national health examination survey; possible source of distributions, but I know of no formal reference intervals published from it. The year is the approximate end of fieldwork",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "HYDRIA, national health and nutrition survey (Πρόγραμμα ΥΔΡΙΑ)",
+    "body": "Hellenic Health Foundation (Ελληνικό Ίδρυμα Υγείας), with the public health authority",
+    "year": 2014,
+    "tests": "Blood markers such as lipids and glucose; exact list to be checked",
+    "people": "Sample of the adult population of Greece",
+    "origin": "Own national health examination survey; distributions or prevalences, not known to give formal reference intervals. The year is the approximate end of fieldwork",
+    "sure": "sure"
+   }
+  ],
+  "usual_practice": "I know of no mandatory or nationally recommended Greek list of adult reference intervals. From general knowledge, not from a survey I can cite, laboratories probably take most intervals from the reagent or instrument maker's package insert, sometimes from international handbooks or literature (for example Tietz), with limited local verification. Laboratories accredited to ISO 15189 must define, document and review their intervals. For lipids, glucose and HbA1c, decision limits from European, international or Greek clinical guidelines are commonly used; these are not reference intervals.",
+  "where_to_search": [
+   "Ελληνική Εταιρεία Κλινικής Χημείας - Κλινικής Βιοχημείας (Greek Society of Clinical Chemistry - Clinical Biochemistry): recommendations, journal and congress abstracts",
+   "Ελληνική Αιματολογική Εταιρεία (Hellenic Society of Haematology): guidelines and the journal Haema",
+   "Ελληνική Μικροβιολογική Εταιρεία, and the societies of Ιατρική Βιοπαθολογία / Εργαστηριακή Ιατρική",
+   "Ελληνική Ενδοκρινολογική Εταιρεία and the journal Hormones (Athens)",
+   "Ελληνική Εταιρεία Αθηροσκλήρωσης: lipid decision limits",
+   "Υπουργείο Υγείας and Κεντρικό Συμβούλιο Υγείας (ΚΕΣΥ)",
+   "Εφημερίδα της Κυβερνήσεως (ΦΕΚ) and Διαύγεια: laws and administrative decisions",
+   "ΕΟΠΥΥ and ΗΔΙΚΑ: catalogues of reimbursed or electronically prescribed laboratory tests; I do not know of reference intervals in them",
+   "ΕΟΔΥ (National Public Health Organization)",
+   "Εθνικό Σύστημα Διαπίστευσης (ΕΣΥΔ): ISO 15189 accreditation documents",
+   "ΕΣΕΑΠ: external quality assessment for clinical laboratories",
+   "Εθνικό Αρχείο Διδακτορικών Διατριβών (Εθνικό Κέντρο Τεκμηρίωσης): doctoral theses",
+   "Αρχεία Ελληνικής Ιατρικής (Archives of Hellenic Medicine)",
+   "BBMRI-GR: Greek biobank network",
+   "data.gov.gr: open data",
+   "PubMed, with Greece or Greek population in the query",
+   "Clinical Chemistry and Laboratory Medicine; Clinica Chimica Acta; Biochemia Medica"
+  ],
+  "words_to_search": [
+   "τιμές αναφοράς",
+   "διαστήματα αναφοράς",
+   "όρια αναφοράς",
+   "φυσιολογικές τιμές",
+   "φυσιολογικά όρια",
+   "εύρος αναφοράς",
+   "τιμές αναφοράς ενηλίκων ελληνικός πληθυσμός",
+   "διαστήματα αναφοράς βιοχημικών εξετάσεων",
+   "τιμές αναφοράς αιματολογικών παραμέτρων",
+   "γενική αίματος τιμές αναφοράς υγιείς ενήλικες",
+   "τιμές αναφοράς θυρεοειδικών ορμονών",
+   "υγιείς αιμοδότες τιμές αναφοράς",
+   "πολυκεντρική μελέτη τιμές αναφοράς",
+   "έμμεση μέθοδος διαστήματα αναφοράς",
+   "επαλήθευση διαστημάτων αναφοράς ISO 15189",
+   "κατευθυντήριες οδηγίες εργαστηριακή ιατρική",
+   "reference intervals Greek population",
+   "reference values healthy Greek adults",
+   "indirect reference intervals Greece"
+  ],
+  "remarks": "Answered from memory only; nothing was checked. \"Sure\" means that the study exists, not that it contains usable reference intervals. Only the Rhea article is a reference-interval document, and it covers pregnant women in one region. ATTICA, EMENO and HYDRIA are listed as possible data sources. I recall no Greek law, ministry standard, national society list, open data set, national test catalogue or survey of laboratories that gives adult reference intervals; this may reflect limits of my memory, not proof of absence. Single-hospital studies and doctoral theses probably exist, but I cannot name one reliably. Titles, years and test lists should be verified before use."
+ }
+}

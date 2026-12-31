@@ -1,0 +1,149 @@
+{
+ "ai": "claude-opus-5-6 low memory",
+ "asked_on": "2026-12-31",
+ "prompt_file": "MEMORY.md",
+ "prompt_sha256": "ab3d32fd7b3f5a8ea7e85a3401ddb72e93d8928c8b42ecc08792575dfc36c16a",
+ "prompt": "From memory, without searching: which documents do you know that give reference intervals of blood tests for ADULTS in Sweden (SE), valid beyond one single laboratory? Think also in the languages of the country: Swedish.\n\nGo through them one by one: laws or standards of the ministry of health; recommendations of the national societies of laboratory medicine, clinical chemistry and haematology; national or multicentre studies, health surveys and biobanks; open data; national catalogues of laboratory tests. Say also whether laboratories there usually take the values from another country, from a handbook or from the maker of the instrument.\n\nFor each document say how sure you are that it exists: \"sure\", \"probable\", \"guess\". If you know nothing, leave the list empty: it is a useful answer. Do not write any reference value and do not write a web address, because from memory they are often wrong.\n\nName also the bodies, journals and exact words, in the local language, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"country\": \"SE\", \"documents\": [{\"kind\": \"mandatory_list | recommended_list | national_study | regional_study | open_data | survey_of_laboratories\", \"title\": \"\", \"body\": \"\", \"year\": 0, \"tests\": \"\", \"people\": \"\", \"origin\": \"\", \"sure\": \"\"}], \"usual_practice\": \"\", \"where_to_search\": [\"\"], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "country": "SE",
+  "documents": [
+   {
+    "kind": "national_study",
+    "title": "The Nordic Reference Interval Project 2000 (NORIP): recommended reference intervals for 25 common biochemical properties",
+    "body": "Rustad P, Felding P, et al.; Scandinavian Journal of Clinical and Laboratory Investigation; Nordic clinical chemistry societies (NFKK)",
+    "year": 2004,
+    "tests": "About 25 common serum/plasma chemistry quantities: electrolytes, creatinine, urea, urate, bilirubin, proteins, enzymes, lipids, glucose, iron-related tests",
+    "people": "Healthy adults from Denmark, Finland, Iceland, Norway and Sweden, recruited through about 100 Nordic laboratories",
+    "origin": "Original multicentre Nordic data, including Swedish laboratories",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "A multicentre study of reference intervals for haemoglobin, basic blood cell counts and erythrocyte indices in the adult population of the Nordic countries",
+    "body": "Nordin G, Mårtensson A, Swolin B, et al.; Scandinavian Journal of Clinical and Laboratory Investigation (NORIP haematology part)",
+    "year": 2004,
+    "tests": "Haemoglobin, erythrocytes, haematocrit, erythrocyte indices, leukocytes, platelets",
+    "people": "Healthy adults of the Nordic countries, by sex where needed",
+    "origin": "Original multicentre Nordic data, including Swedish participants; first author linked to Equalis, Uppsala",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "Reference intervals for eight enzymes in blood of adult females and males measured in accordance with the International Federation of Clinical Chemistry reference system at 37 °C: part of the Nordic Reference Interval Project",
+    "body": "Strømme JH, Rustad P, et al.; Scandinavian Journal of Clinical and Laboratory Investigation",
+    "year": 2004,
+    "tests": "Eight enzymes, including ALT, AST, ALP, GGT, LD, CK and amylase",
+    "people": "Healthy Nordic adults, by sex and in part by age",
+    "origin": "Original NORIP data, including Sweden",
+    "sure": "sure"
+   },
+   {
+    "kind": "open_data",
+    "title": "NORIP project data and the Nordic Reference Interval Project Bio-bank and Database (NOBIDA)",
+    "body": "NORIP project group / NFKK; samples and data associated with DEKS, Denmark",
+    "year": 0,
+    "tests": "NORIP chemistry and haematology results, and stored samples for later studies of other tests",
+    "people": "NORIP reference persons (Nordic adults)",
+    "origin": "Nordic; the biobank is well documented, but current access and how open the raw data are must be checked",
+    "sure": "probable"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Swedish recommendation to introduce the common Nordic (NORIP) reference intervals (exact title not remembered)",
+    "body": "Equalis expert groups and/or Svensk Förening för Klinisk Kemi (SFKK)",
+    "year": 0,
+    "tests": "Common chemistry and basic haematology",
+    "people": "Adults",
+    "origin": "NORIP",
+    "sure": "probable"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Laurells Klinisk kemi i praktisk medicin",
+    "body": "Textbook, publisher Studentlitteratur; editors of recent editions include Nilsson-Ehle, Berggren Söderlund and Theodorsson; several editions, so year left as 0",
+    "year": 0,
+    "tests": "Broad clinical chemistry, with reference intervals",
+    "people": "Mainly adults",
+    "origin": "Handbook, not an official list; probably draws on NORIP, Swedish laboratories and literature",
+    "sure": "sure"
+   },
+   {
+    "kind": "regional_study",
+    "title": "Reference values for 27 clinical chemistry tests in 70-year-old males and females",
+    "body": "Carlsson L, Lind L, Larsson A; journal Gerontology; Uppsala, PIVUS cohort",
+    "year": 2010,
+    "tests": "27 clinical chemistry tests",
+    "people": "70-year-old men and women living in Uppsala",
+    "origin": "Original Swedish population cohort data; measured in one centre",
+    "sure": "sure"
+   },
+   {
+    "kind": "regional_study",
+    "title": "Reference values for 34 frequently used laboratory tests in 80-year-old men and women",
+    "body": "Helmersson-Karlqvist J, Ridefelt P, Lind L, Larsson A; journal Maturitas; Uppsala, PIVUS cohort",
+    "year": 2016,
+    "tests": "34 frequently used laboratory tests",
+    "people": "80-year-old men and women living in Uppsala",
+    "origin": "Original Swedish population cohort data; measured in one centre",
+    "sure": "probable"
+   },
+   {
+    "kind": "regional_study",
+    "title": "Reference values for clinical chemistry tests during normal pregnancy",
+    "body": "Larsson A, Palm M, Hansson L-O, Axelsson O; journal BJOG; Uppsala",
+    "year": 2008,
+    "tests": "Common clinical chemistry tests",
+    "people": "Healthy pregnant women, by stage of pregnancy; not general adults",
+    "origin": "Original Swedish data; one centre",
+    "sure": "sure"
+   }
+  ],
+  "usual_practice": "From memory, not verified by a survey: for common chemistry and basic haematology, Swedish laboratories widely use the Nordic NORIP intervals, sometimes adjusted locally. These come from a multi-country project in which Sweden took part, so they are not simply borrowed from abroad. For immunoassays (hormones, tumour markers, cardiac markers), coagulation and special tests, values more often come from the instrument or reagent maker, the literature, or a local study or verification. For lipids, glucose, HbA1c and troponin, clinical decision limits from guidelines are often used instead of reference intervals. Each regional or private laboratory publishes its own list and is responsible for its intervals, usually under ISO 15189 accreditation by Swedac.",
+  "where_to_search": [
+   "Equalis (Uppsala): external quality assessment, expert group recommendations",
+   "Svensk Förening för Klinisk Kemi (SFKK)",
+   "Nordisk Förening för Klinisk Kemi (NFKK), including the NORIP pages",
+   "Svensk Förening för Hematologi",
+   "Svenska Sällskapet för Trombos och Hemostas (SSTH)",
+   "Socialstyrelsen: national guidelines and terminology, including NPU codes (check who maintains the Swedish NPU version now)",
+   "Swedac: accreditation of medical laboratories",
+   "SBU (Statens beredning för medicinsk och social utvärdering)",
+   "Biobank Sverige; cohorts PIVUS, ULSAM, SCAPIS, EpiHealth, LifeGene, MONICA/Västerbotten, Malmö Kost Cancer",
+   "Laboratory handbooks (provtagningsanvisningar, analyslistor) of Karolinska Universitetslaboratoriet, Akademiska sjukhuset, Sahlgrenska Universitetssjukhuset, Region Skåne, Region Östergötland, Region Västerbotten, Unilabs and Synlab",
+   "Scandinavian Journal of Clinical and Laboratory Investigation",
+   "Klinisk Biokemi i Norden",
+   "Läkartidningen",
+   "Upsala Journal of Medical Sciences",
+   "Clinical Chemistry and Laboratory Medicine",
+   "PubMed, SwePub and DiVA (Swedish theses and publications)"
+  ],
+  "words_to_search": [
+   "referensintervall",
+   "referensintervall vuxna",
+   "referensvärden",
+   "referensområde",
+   "nordiska referensintervall",
+   "gemensamma referensintervall",
+   "harmonisering av referensintervall",
+   "NORIP referensintervall",
+   "NOBIDA",
+   "beslutsgräns",
+   "klinisk kemi",
+   "laboratoriemedicin",
+   "blodstatus referensintervall",
+   "hemoglobin referensintervall kvinnor män",
+   "koagulation referensintervall",
+   "sköldkörtelprover TSH referensintervall",
+   "referensintervall äldre",
+   "referensintervall gravida",
+   "analyslista",
+   "provtagningsanvisning",
+   "laboratoriehandbok",
+   "Equalis rekommendation referensintervall",
+   "NPU-kod",
+   "reference intervals Sweden adults",
+   "Nordic Reference Interval Project"
+  ],
+  "remarks": "I know of no Swedish law or Socialstyrelsen regulation that sets a mandatory list of reference intervals for adults. NPU is a catalogue of test names, codes and units; as far as I know it does not set reference intervals. The three NORIP articles are the strongest multi-laboratory sources, but they are Nordic, not Sweden-only, and date from 2004, so check for later revisions and method changes. I recall no specific national haematology society list and no published survey of where Swedish laboratories take their intervals. The two Uppsala studies of older people and the pregnancy study cover special groups and were measured in one centre, so their validity beyond that laboratory is limited. SCAPIS and the other cohorts are listed only as places to search, not as known sources of reference intervals. A year of 0 means unknown or not applicable. Everything is from memory; check titles, years and authors before citing."
+ }
+}

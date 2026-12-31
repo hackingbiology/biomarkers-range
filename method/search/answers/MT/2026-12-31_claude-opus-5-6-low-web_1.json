@@ -1,0 +1,26 @@
+{
+ "ai": "claude-opus-5-6 low web",
+ "asked_on": "2026-12-31",
+ "prompt_sha256": "8184edcddb60fab9e1283def72261a69507d4c0343c1a675704c1138c988df66",
+ "answer": {
+  "country": "MT",
+  "documents": [],
+  "searches": [
+   "Malta legislation Ministry for Health laboratory blood tests reference ranges medical laboratories regulations standard",
+   "Malta Association of Biomedical Scientists OR \"Malta\" society clinical chemistry haematology harmonised reference intervals recommendation adults",
+   "reference intervals Maltese adult population study blood haematology biochemistry University of Malta",
+   "Mater Dei Hospital pathology laboratory test catalogue reference ranges Malta national health service user handbook",
+   "valuri ta' referenza testijiet tad-demm laboratorju Malta adulti Ministeru għas-Saħħa",
+   "Malta BioBank OR \"health examination survey\" Maltese population reference values serum normal range establishment",
+   "\"Maltese population\" \"reference ranges\" OR \"reference intervals\" OR \"normal values\" Malta Medical Journal haemoglobin full blood count thyroid lipid vitamin",
+   "um.edu.mt dissertation \"reference intervals\" OR \"reference range\" Maltese healthy adults blood donors determination applied biomedical science",
+   "data.gov.mt open data laboratory tests catalogue reference values pathology Malta",
+   "Malta Department of Health guidelines general practitioners laboratory investigations normal ranges Pathology Department Mater Dei haematology biochemistry \"Malta\"",
+   "\"Survey of hemoglobin, blood urea and plasma uric acid concentrations among a sample of the Maltese population\" normal values Malta",
+   "St Luke's Hospital Gazette normal values serum Maltese adults blood donors haemoglobin cholesterol \"normal\" Malta survey",
+   "Malta Health Examination Survey 2010 pilot EHES blood samples cholesterol glucose adults reference ranges laboratory report",
+   "Maltese adults serum \"reference interval\" Mater Dei Hospital study establish TSH OR ferritin OR creatinine OR \"free light chain\" OR haemoglobin A2 Malta"
+  ],
+  "remarks": "Not found: no qualifying document turned up in any of the four categories (law or standard, national society list, national or multicentre study, open data). This is not proof that none exists. NEAREST LEAD, NOT COUNTED: 'Survey of hemoglobin, blood urea and plasma uric acid concentrations among a sample of the Maltese population' (Schembri Wismayer and Gingell, 1970), https://www.um.edu.mt/library/oar//handle/123456789/14338. It covers 333 blood donors aged 18 to 65 from one transfusion centre. The repository summary describes averages, not reference intervals. The full-text PDF could not be read by the tool, so a person may wish to check whether its tables give ranges. OTHER PAGES: the 2010 pilot of the European Health Examination Survey in Malta (400 adults) measured blood lipids, glucose, HbA1c and lead; the search summary showed no reference intervals, and its manual could not be read (https://ehes.info/manuals/national_manuals/national_manual_Malta_EN.pdf). A study of reference values in healthy Maltese adults (https://pubmed.ncbi.nlm.nih.gov/36598695) concerns cardiac MRI, not blood tests. NOT CHECKED: these returned HTTP 403: the MLN Quality Manual (https://health.gov.mt/wp-content/uploads/2024/04/MLN_Quality_Manual.pdf), the Mater Dei Hospital Pathology Department page (https://materdeihospital.gov.mt/en/departments-and-units/pathology-department/), https://core.ac.uk/download/188259884.pdf (content unknown) and https://www.kantesti.net/lab-report-atlas/malta/ (a commercial guide). The article https://www.um.edu.mt/library/oar/bitstream/123456789/724/1/2006.Vol18.Issue4.A4.pdf was fetched but was unreadable. No published list of a single Maltese hospital or private laboratory was found either. Only one search was made in Maltese; it gave no official Maltese document."
+ }
+}

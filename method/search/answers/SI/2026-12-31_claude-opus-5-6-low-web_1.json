@@ -1,0 +1,49 @@
+{
+ "ai": "claude-opus-5-6 low web",
+ "asked_on": "2026-12-31",
+ "prompt_sha256": "fa6296ec53f9d784d7024419b5e644a96c095bad7c03c83a48ecfbfdb9c608d7",
+ "answer": {
+  "country": "SI",
+  "documents": [
+   {
+    "kind": "recommended_list",
+    "title": "Predlog poenotenja okvirnih referenčnih vrednosti za parametre krvne slike za odrasle",
+    "body": "Slovensko združenje za klinično kemijo in laboratorijsko medicino (SZKKLM), Delovna skupina za laboratorijsko hematologijo; confirmed by the RSK za laboratorijsko diagnostiko",
+    "year": 2016,
+    "url": "http://www.szkklm.si/si/vsebina/projekti-zdruzenja/delovne-skupine/predlog-poenotenja-okvirnih-referencnih-vrednosti-za-parametre-krvne-slike-za-odrasle",
+    "quote": "Predlog je na januarski seji l. 2016 potrdil RSK za laboratorijsko diagnostiko.",
+    "tests": "Complete blood count (haemogram): haemoglobin, erythrocytes, haematocrit, leukocytes, neutrophils, lymphocytes, platelets; possibly more. List taken from a search summary, not read in the PDF.",
+    "people": "Adults; haemoglobin, erythrocytes and haematocrit are given separately for men and women (search summary). No people were measured for this proposal.",
+    "origin": "a handbook: literature values, main source reported as Bain, Blood Cells, 5th ed., 2014; not measured in the Slovenian population (from search summaries of the explanatory notes)",
+    "opened": true
+   },
+   {
+    "kind": "national_study",
+    "title": "Reference intervals of 24 trace elements in blood, plasma and erythrocytes for the Slovenian adult population",
+    "body": "France Štiglic A, Falnoga I, Briški AS, Žavbi M, Osredkar J, Skitek M, Marc J; Clinical Chemistry and Laboratory Medicine 62(5):946-957",
+    "year": 2024,
+    "url": "https://www.degruyterbrill.com/document/doi/10.1515/cclm-2023-0731/html",
+    "quote": "TEs were determined in 192 a priori selected blood donors (107 women and 85 men, aged 18-65 years), using inductively coupled plasma mass spectrometry (ICP-MS).",
+    "tests": "24 trace elements in whole blood, plasma and erythrocytes, including Zn, Cu, Se, Mn, Pb, Cd, Hg, As, Sr, Cs, Rb and Ag; no routine haematology or biochemistry",
+    "people": "192 healthy blood donors, 107 women and 85 men, aged 18-65 years",
+    "origin": "own population",
+    "opened": false
+   }
+  ],
+  "searches": [
+   "pravilnik Ministrstvo za zdravje laboratorijska medicina referenčne vrednosti referenčni intervali medicinski laboratoriji",
+   "Slovensko združenje za klinično kemijo in laboratorijsko medicino priporočila enotni referenčni intervali odrasli harmonizacija",
+   "reference intervals Slovenian adult population blood haematology biochemistry study Slovenia",
+   "nacionalni katalog laboratorijskih preiskav Slovenija šifrant referenčne vrednosti NIJZ odprti podatki",
+   "referenčne vrednosti hemogram odrasli slovenska populacija določitev referenčnih intervalov raziskava",
+   "SZKKLM delovna skupina poenotenje referenčnih vrednosti biokemijske preiskave koagulacija ščitnični hormoni RSK za laboratorijsko diagnostiko odrasli",
+   "Slovenia healthy adults reference values multicentre OR national study lymphocyte subsets OR TSH OR vitamin D OR lipids OR selenium \"Slovenian\" reference interval",
+   "podatki.gov.si laboratorijske preiskave referenčne vrednosti nabor podatkov LOINC eZdravje laboratorijski izvid šifrant",
+   "Delovna skupina za laboratorijsko hematologijo SZKKLM pojasnila referenčne vrednosti \"iz literature\" hemogram odrasli predlog slovenske referenčne vrednosti",
+   "Določanje referenčnih intervalov elementov v sledovih v krvi zdravih odraslih oseb ICP-MS število preiskovancev Slovenija magistrska doktorska",
+   "Pravilnik o pogojih laboratoriji laboratorijska medicina Uradni list 64/2004 \"referenčne\" vrednosti laboratorij dokumentacija izvid člen",
+   "\"Določanje referenčnih intervalov elementov v sledovih v krvi zdravih odraslih oseb\" povzetek avtor leto namen krvodajalci Repozitorij Univerze v Ljubljani"
+  ],
+  "remarks": "DOCUMENT 1: the web page was opened, but the values are in a linked PDF: https://www.szkklm.si/assets/images/upload/ORV_odrasli_avtorji.pdf . Explanatory notes: https://www.szkklm.si/assets/images/upload/Pojasnila_SZKKLM-objava_1.pdf . Both PDFs download, but their text could not be read with my tool, so tests and origin come from search summaries. The page calls it a proposal of approximate ('okvirne') values; I found no sign that it is mandatory. The same page links a further proposal for the relative differential count: https://www.szkklm.si/assets/images/upload/Predlog_orientacijskih_referennih_vrednosti_za_relativne_vrednosti_diferencialne_krvne_slike.pdf ; its text was also unreadable, so I could not confirm that it is for adults. DOCUMENT 2: the publisher page refused access, so only search summaries were read. The quote is the abstract sentence as relayed by a search summary; check it word for word. One summary gave 180 participants, while two others gave 192. 'national_study' follows the title; the study does not appear to be multicentre or a national survey, and its authors include staff of the University Medical Centre Ljubljana. A corrigendum appears to exist (doi 10.1515/cclm-2024-0868); check it before taking numbers. A related master's thesis by Marko Žavbi (2020, 27 elements in whole blood) is at https://repozitorij.uni-lj.si/IzpisGradiva.php?id=120595&lang=slv ; access was refused, and it is not listed separately because it probably overlaps with the article. LAW: no ministry act giving values was found. According to search summaries, the rules on conditions for medical laboratories (Uradni list RS 64/2004, amended 1/2016) only require each laboratory to document reference values; the Uradni list pages could not be opened (expired certificate), so this is not verified in the text. OPEN DATA: no open data set or national catalogue with values was found; the ministry and NIJZ lists that appeared were described as lists of tests, codes or units. I did not search the podatki.gov.si portal directly. NOT FOUND: no common national list for adult biochemistry, coagulation or hormones, and no population study for routine tests. EXCLUDED: lists of single institutions (e.g. UKC Maribor, SB Ptuj, SB Jesenice, ZD Celje, ZD Škofja Loka), the SZKKLM proposal for children, and the SZKKLM lists of critical values, which are not reference intervals."
+ }
+}

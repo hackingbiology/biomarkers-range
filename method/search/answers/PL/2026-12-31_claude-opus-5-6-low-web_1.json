@@ -1,0 +1,82 @@
+{
+ "ai": "claude-opus-5-6 low web",
+ "asked_on": "2026-12-31",
+ "prompt_sha256": "dde9283a2f9b207fc4751ae1785267d382590eead40b893709ca7667f932d23b",
+ "answer": {
+  "country": "PL",
+  "documents": [
+   {
+    "kind": "recommended_list",
+    "title": "Wytyczne Polskiego Towarzystwa Diagnostyki Laboratoryjnej i Kolegium Medycyny Laboratoryjnej dotyczące badania morfologii krwi do stosowania w medycznych laboratoriach diagnostycznych. 2024",
+    "body": "Polskie Towarzystwo Diagnostyki Laboratoryjnej (PTDL) and Kolegium Medycyny Laboratoryjnej (KML); published in Diagnostyka Laboratoryjna 2024; 60(3), DOI 10.5604/01.3001.0054.7416",
+    "year": 2024,
+    "url": "https://diagnostykalaboratoryjna.eu/article/547416/pl",
+    "quote": "Zalecane w wytycznych wartości przedziałów referencyjnych zostały oparte na udokumentowanych źródłach (tab. X).",
+    "tests": "Complete blood count with differential. The adult list is Tabela X, 'Zalecane przedziały wartości referencyjnych badania morfologii u osób dorosłych'; Tabela XI is for children and must be excluded. I could not read the parameter list of Tabela X itself.",
+    "people": "Adults, women and men separately (the table footnote reads K – kobiety; M – mężczyźni). No sample of people was measured for this document.",
+    "origin": "Not own population: the text says 'documented sources' plus preliminary analyses by the working group, and that intervals for the Polish population have not been determined or updated. The exact source of Tabela X is not stated in the text I read.",
+    "opened": true
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Wytyczne Grupy Roboczej Polskiego Towarzystwa Diagnostyki Laboratoryjnej ds. Diagnostyki Hemostazy i Kolegium Medycyny Laboratoryjnej dotyczące oceny parametrów płytkowych i weryfikacji małopłytkowości w automatycznej morfologii krwi. 2026",
+    "body": "PTDL working group on haemostasis diagnostics and Kolegium Medycyny Laboratoryjnej; published in Diagnostyka Laboratoryjna 2026; 62(1), DOI 10.5604/01.3001.0055.7026",
+    "year": 2026,
+    "url": "https://diagnostykalaboratoryjna.eu/article/557026/pl",
+    "quote": "Wytyczne Grupy Roboczej Polskiego Towarzystwa Diagnostyki Laboratoryjnej ds. Diagnostyki Hemostazy i Kolegium Medycyny Laboratoryjnej dotyczące oceny parametrów płytkowych i weryfikacji małopłytkowości w automatycznej morfologii krwi. 2026",
+    "tests": "Platelet count (section 7.1, by age group and sex); MPV, PDW and IPF are also mentioned in the text. The intervals are in running text, not in a table.",
+    "people": "Adults 15-64 years and 65 years or older, women and men. No sample of people was measured for this document.",
+    "origin": "The authors' own proposal, with no source cited for the proposed values, pending Polish intervals. The same section also prints intervals from Italian studies (Biino et al., Zaninetti et al.), which are another country's values and must not be confused with the proposal.",
+    "opened": true
+   },
+   {
+    "kind": "national_study",
+    "title": "Rozrzut rocznych wyników badania glukozy z 21 laboratoriów polskich i wynikające z niego wnioski dotyczące wdrożenia ogólnokrajowych norm glukozy we krwi",
+    "body": "Jerzy Janecki; Diagnostyka Laboratoryjna 2011, pp. 69-75",
+    "year": 2011,
+    "url": "https://diagnostykalaboratoryjna.eu/article/59092/pl",
+    "quote": "Celem pracy było ustalenie, czy realne jest wprowadzenie na terenie całego kraju jednakowych zakresów referencyjnych.",
+    "tests": "Blood glucose only",
+    "people": "21 full-year sets of results from 21 Polish laboratories, 27504 results per set on average. Restriction to adults: not stated in the abstract.",
+    "origin": "routine data",
+    "opened": false
+   },
+   {
+    "kind": "regional_study",
+    "title": "Reference values of lymphocyte subsets from healthy Polish adults",
+    "body": "Central-European Journal of Immunology 2024; 49(1): 26-36",
+    "year": 2024,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11130990/",
+    "quote": "thus we determined reference values for T, B, and NK subsets according to sex and age",
+    "tests": "Lymphocyte subsets: T, B, NK and NKT-like cells and their subpopulations, as percentages and absolute counts (5th to 95th percentiles)",
+    "people": "61 healthy adult blood donors (31 women, 30 men), all from the Regional Blood Centre in Warsaw",
+    "origin": "own population",
+    "opened": true
+   }
+  ],
+  "searches": [
+   "rozporządzenie Ministra Zdrowia standardy jakości laboratoriów diagnostycznych wartości referencyjne przedziały biologiczne wykaz badań",
+   "zalecenia PTDL KIDL zakresy referencyjne morfologia krwi dorośli ujednolicone wartości referencyjne rekomendacje Polskie Towarzystwo Diagnostyki Laboratoryjnej",
+   "reference intervals Polish adult population blood hematology biochemistry multicentre study Poland",
+   "wartości referencyjne populacja polska dorosłych badanie wieloośrodkowe przedziały referencyjne parametry laboratoryjne krwi",
+   "otwarte dane katalog badań laboratoryjnych zakresy referencyjne dane.gov.pl OR ezdrowie LOINC Polska słownik badań wartości referencyjne",
+   "Polskie Towarzystwo Diagnostyki Laboratoryjnej rekomendacje morfologia krwi rozmaz wartości referencyjne dorośli tabela \"Diagnostyka Laboratoryjna\" Kolegium Medycyny Laboratoryjnej",
+   "\"reference intervals\" OR \"reference values\" healthy Polish adults blood NATPOL OR WOBASZ OR PolSenior OR \"Bialystok PLUS\" OR biobank laboratory parameters",
+   "reference intervals Poland indirect method Hoffmann routine laboratory data adults TSH OR ferritin OR creatinine OR hemoglobin Polish population",
+   "wytyczne PTDL PTL laboratoryjna diagnostyka zaburzeń lipidowych wartości referencyjne docelowe ujednolicenie sprawozdania lipidogram zalecenia dorośli",
+   "PolSenior reference values older Polish population hemoglobin ferritin iron vitamin B12 folate 2.5th percentile cutoffs anemia",
+   "ustalenie wartości referencyjnych zdrowi dorośli mieszkańcy Polski dawcy krwi morfologia układ krzepnięcia \"wartości referencyjne\" \"Diagnostyka Laboratoryjna\" praca oryginalna",
+   "ankieta laboratoria w Polsce zakresy referencyjne stosowane różnice między laboratoriami harmonizacja przedziałów referencyjnych badanie ankietowe",
+   "\"reference intervals\" healthy adults Poland established lymphocyte subsets OR thyroid OR vitamin OR trace elements OR hematology \"Polish population\" study",
+   "Wytyczne PTDL hematologia 2024 \"Zalecane przedziały wartości referencyjnych\" badania morfologii u osób dorosłych Tabela X źródło opracowanie Diagnostyka Laboratoryjna 60(3) 137–169",
+   "Diagnostyka Laboratoryjna zakres referencyjny glukozy 21 zbiorów wyników polskie laboratoria brak podstaw do unifikacji zakresu referencyjnego",
+   "zakres referencyjny glukozy zbiory wyników polskich laboratoriów \"Diagnostyka Laboratoryjna\" unifikacja zakresów referencyjnych metoda pośrednia Janecki",
+   "zalecenia PTDL wartości referencyjne dorośli koagulologia OR tarczyca OR białka OR elektrolity OR \"gospodarka żelazem\" wytyczne Kolegium Medycyny Laboratoryjnej przedziały referencyjne",
+   "Janecki \"zakresu referencyjnego glukozy\" 21 laboratoriów metoda JEG unifikacja Diagnostyka Laboratoryjna streszczenie",
+   "Guidelines of the Polish Society of Laboratory Diagnostics complete blood count 2024 recommended reference intervals adults Table X source Pietruczuk Eusebio Golański",
+   "dane.gov.pl zbiór danych wyniki badań laboratoryjnych normy wartości referencyjne Centrum e-Zdrowia katalog badań diagnostycznych",
+   "Janecki 2011 \"Diagnostyka Laboratoryjna\" czy realne jest wprowadzenie na terenie całego kraju jednakowych zakresów referencyjnych glukoza 21 zbiorów"
+  ],
+  "remarks": "MAIN RESULT: yes, but only for the blood count. The strongest document is the 2024 PTDL/KML guideline. I found no general national list for clinical chemistry, hormones or coagulation. The 2024 guideline itself says: 'Do tej pory nie wyznaczono/nie dokonano aktualizacji przedziałów wartości referencyjnych dla populacji polskiej'. FOR THE PROGRAM: on the web page of the 2024 guideline, Tabela X is an image (/api/files/view/2641257). The PDF is at https://ptdl.pl/ptdl/wp-content/uploads/2025/02/DL_45184_Wytyczne-PTDL-hematologia-PL-PUBL_19.09.pdf ; my tool could not read it, and a search summary says adult and child rows run together in its extracted text, so check the numbers by eye. QUOTES: pages were read through a tool that shortens long quotations. The 2026 quote is the document title, because the usable sentences contain values; the lymphocyte quote is only part of a sentence. Check all quotes against the originals. GLUCOSE 2011: I read only the abstract. The address given is the page of another article (Augustynowicz, Owczarek) that also shows this abstract; I did not find the article's own address. The author concludes there is no basis for a common glucose range, and I could not confirm that the full text prints the ranges. LYMPHOCYTES 2024: small, one blood centre, so 'regional_study' is the nearest kind; reject it if you need several centres. LAW: no ministry document with values was found. The 2025 quality standards regulation (Dz.U. 2025 poz. 961, https://api.sejm.gov.pl/eli/acts/DU/2025/961/text.pdf) could not be read by my tool; a press article says it requires each test procedure to define a reference interval or clinical decision values. In the previous regulation (Dz.U. 2019 poz. 1923) the page text has no values, but its annexes were not readable. OPEN DATA: no national catalogue or data set with reference values was found; I searched for dane.gov.pl and e-Zdrowie content but did not open those portals. NOT READABLE: the PZH report on nationwide laboratory results (https://www.pzh.gov.pl/wp-content/uploads/2020/12/raport-Ocena-stanu-zdrowia-populacji-AK.pdf) discusses reference values according to a search summary; worth a manual check. LEFT OUT ON PURPOSE: Wroclaw TSH/fT4 study (PMC8741008), one hospital laboratory; HE4 study in women (PMC6754914), one university, patients, ages from 17; PolSenior anaemia study (PMC8392520), percentile cut-offs not presented as reference intervals; 2024 PTDL/PoLA lipid guidelines (PMC11094830), target and alarm values, not reference intervals; blood count analysis of one private network (https://www.mdpi.com/2075-4418/16/22/3860), no reference interval set published; lists of single hospitals, private laboratories and university teaching material."
+ }
+}

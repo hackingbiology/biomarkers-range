@@ -1,0 +1,55 @@
+{
+ "ai": "claude-opus-5-6 low web",
+ "asked_on": "2026-12-31",
+ "prompt_sha256": "8dd3689cca6b3713fff88bf5eccec6451551033db845a6a3c926f3fdb2941e34",
+ "answer": {
+  "country": "SK",
+  "documents": [
+   {
+    "kind": "recommended_list",
+    "title": "Odporúčanie SSKB pre klinickú prax: Vyšetrenie lipidových parametrov používaných pre odhad rizika aterosklerotických kardiovaskulárnych ochorení",
+    "body": "Slovenská spoločnosť klinickej biochémie (SSKB); Laboratórna diagnostika 1/2025, pp. 11-19",
+    "year": 2025,
+    "url": "https://www.sskb.sk/2022/wp-content/uploads/2025/07/dg_2025_1.pdf",
+    "quote": "Ambíciou tohto odporúčania je harmonizovať činnosť klinicko-biochemických laboratórií s cieľom zosúladiť referenčné/cieľové hodnoty lipidov vo výsledkových listoch so súčasnými klinickými usmerneniami.",
+    "tests": "Lipids only: LDL-C, non-HDL-C, HDL-C, triglycerides, apoB, Lp(a) (Table 1)",
+    "people": "Not a sampled population. The table gives desirable and alarming values, with LDL-C targets by cardiovascular risk category; an explicit adult age limit was not checked",
+    "origin": "another country: European consensus (EAS/EFLM panel and ESC/EAS guidelines), not measured in the Slovak population",
+    "opened": true
+   },
+   {
+    "kind": "regional_study",
+    "title": "Selenium concentration in plasma and erythrocytes in a healthy Slovak population",
+    "body": "Madaric A, Kadrabová J, Ginter E; Journal of Trace Elements and Electrolytes in Health and Disease 8(1), pp. 43-47",
+    "year": 1994,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7804029/",
+    "quote": "To obtain reference values for plasma and erythrocyte selenium concentrations blood specimens were collected",
+    "tests": "Selenium in plasma and in erythrocytes only",
+    "people": "Healthy adults aged 20 to 60 years, Bratislava region; 174 for plasma, 133 for erythrocytes",
+    "origin": "own population",
+    "opened": true
+   }
+  ],
+  "searches": [
+   "Ministerstvo zdravotníctva SR štandardný postup referenčné intervaly laboratórne vyšetrenia dospelí laboratórna medicína odborné usmernenie",
+   "Slovenská spoločnosť klinickej biochémie odporúčanie referenčné intervaly harmonizácia dospelí SSKB",
+   "reference intervals Slovak adult population blood biochemistry haematology multicentre study Slovakia",
+   "národný katalóg laboratórnych vyšetrení NCZI číselník laboratórnych vyšetrení referenčné hodnoty otvorené dáta",
+   "Slovenská hematologická a transfuziologická spoločnosť referenčné hodnoty krvný obraz dospelí odporúčanie",
+   "referenčné hodnoty slovenská populácia zdraví dospelí stanovenie referenčných intervalov sérum multicentrická štúdia Slovensko laboratórna diagnostika časopis",
+   "\"Slovak population\" reference values healthy adults serum OR blood \"reference intervals\" OR \"reference ranges\" Slovakia lymphocyte OR thyroid OR lipid OR trace elements",
+   "Vestník MZ SR odborné usmernenie klinická biochémia referenčné intervaly laboratórne parametre jednotné hodnoty eGFR lipidy odporúčanie SSKB SSLM",
+   "štandardný diagnostický a terapeutický postup MZ SR anémia dospelí krvný obraz referenčné hodnoty standardnepostupy.sk",
+   "EHES Slovensko zisťovanie zdravia meraním biochemické parametre krv dospelí Úrad verejného zdravotníctva referenčné hodnoty výsledky",
+   "data.gov.sk laboratórne vyšetrenia referenčné rozpätie dataset LOINC eLab NCZI",
+   "sskb.sk odporúčania Slovenskej spoločnosti klinickej biochémie referenčné hodnoty Laboratórna diagnostika",
+   "Current Prevalence of Hemoglobinopathies in the Slovak Population 2020-2024 HbA2 HbF reference values adults",
+   "SSKB odporúčanie vyšetrovanie lipidových parametrov harmonizácia referenčných a cieľových hodnôt laboratóriá klinickej biochémie Laboratórna diagnostika 2025",
+   "prieskum referenčné intervaly slovenské laboratóriá porovnanie referenčných rozmedzí medzi laboratóriami Slovensko externé hodnotenie kvality",
+   "\"Selenium concentration in plasma and erythrocytes in a healthy Slovak population\" Madaric Kadrabová Ginter 1994 \"To obtain reference values\"",
+   "referenčné intervaly hematologické parametre Slovensko dospelí darcovia krvi štúdia vlastná populácia imunofenotypizácia lymfocyty homocysteín vitamín D referenčné hodnoty slovenskej populácie",
+   "Europe PMC query: (TITLE:Slovak OR TITLE:Slovakia OR ABSTRACT:\"Slovak population\") AND (ABSTRACT:\"reference values\" OR ABSTRACT:\"reference intervals\" OR ABSTRACT:\"reference ranges\" OR ABSTRACT:\"reference interval\")"
+  ],
+  "remarks": "MAIN RESULT: no general national list of adult reference intervals (biochemistry or blood count) was found for Slovakia: no mandatory list, no multicentre study, no open data set. The two documents listed are narrow and partial matches. (1) The SSKB lipid table holds risk-based desirable and target values, not intervals from a healthy population. SSKB has a correction notice for it, which I did not open: https://www.sskb.sk/2022/oprava-odporucani-sskb/ . (2) The selenium study is old, regional and covers one element; its abstract gives mean and SD, and I did not see an interval. \nHOW THEY WERE READ: the SSKB PDFs, the ministry guideline and the NCZI code list were not readable directly, so I read them through a text-extraction service (r.jina.ai); the URLs given are the originals. For the lipid document, the first part of the quote was confirmed on the page and on Zenodo (https://zenodo.org/records/15790787); the full sentence comes from a search summary. The selenium abstract was read through Europe PMC, because the PubMed page did not load; its quote is the beginning of a longer sentence and punctuation may differ (a comma after 'concentrations'). Please check both quotes against the originals. \nOPENED AND NOT LISTED: SSKB recommendation on glomerular filtration and proteinuria, 2025, corrected 29.12.2026 (https://www.sskb.sk/2022/wp-content/uploads/2026/12/Odporucanie-SSKB_GFR_PU-v.12032025-FINAL_LabDiag_oprava_29122026.pdf): it prints no intervals for creatinine or cystatin C and only suggests taking them from the literature (Ceriotti 2008, Adeli) after verification. Ministry of Health guideline on adult dyslipidaemia, Vestník MZ SR 2015, part 14-30 (https://ssvpl.sk/wp-content/uploads/2019/08/vestnik-2015-14-30-dyslipid%C3%A9mia.pdf): treatment targets adapted from ESC/EAS 2011, not reference intervals; I did not check whether it is still in force. NCZI code list 'Laboratórne položky' (https://www.nczisk.sk/Documents/standardy/standardy_zdravotnickej_informatiky/Rodne_listy/52.pdf): national catalogue of tests, with no field for reference ranges. SSKB article on national analytical quality standards, 2003: quality limits only. Czech and Slovak trace-element review, 1995 (PMID 7754355): says most available data do not meet the criteria for reference intervals. Serum selenium in four Slovak districts, 1994 (PMID 7888281): 576 healthy adults aged 40-60, but it describes levels and the abstract does not present them as reference values. \nSINGLE-INSTITUTION LISTS, NOT COUNTED (seen in search results): NsP Bojnice, FNsP Banská Bystrica (nspbr.sk), Klinická biochémia s.r.o. Žilina, analytx, Medirex, and a teaching sheet of the Jessenius Faculty of Medicine. \nLIMITS: the standardnepostupy.sk and data.gov.sk sites were not opened directly. No results from a Slovak health examination survey were found, only a manual of the EHES pilot. The 2020-2024 haemoglobinopathy study could not be opened. Nothing was found from the Slovak haematology society."
+ }
+}

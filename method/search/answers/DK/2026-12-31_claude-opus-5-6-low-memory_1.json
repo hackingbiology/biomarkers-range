@@ -1,0 +1,158 @@
+{
+ "ai": "claude-opus-5-6 low memory",
+ "asked_on": "2026-12-31",
+ "prompt_file": "MEMORY.md",
+ "prompt_sha256": "028a1639fe7ff84e647233a6302ffcdb247b52e488390f916569efa36fe6b0b2",
+ "prompt": "From memory, without searching: which documents do you know that give reference intervals of blood tests for ADULTS in Denmark (DK), valid beyond one single laboratory? Think also in the languages of the country: Danish.\n\nGo through them one by one: laws or standards of the ministry of health; recommendations of the national societies of laboratory medicine, clinical chemistry and haematology; national or multicentre studies, health surveys and biobanks; open data; national catalogues of laboratory tests. Say also whether laboratories there usually take the values from another country, from a handbook or from the maker of the instrument.\n\nFor each document say how sure you are that it exists: \"sure\", \"probable\", \"guess\". If you know nothing, leave the list empty: it is a useful answer. Do not write any reference value and do not write a web address, because from memory they are often wrong.\n\nName also the bodies, journals and exact words, in the local language, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"country\": \"DK\", \"documents\": [{\"kind\": \"mandatory_list | recommended_list | national_study | regional_study | open_data | survey_of_laboratories\", \"title\": \"\", \"body\": \"\", \"year\": 0, \"tests\": \"\", \"people\": \"\", \"origin\": \"\", \"sure\": \"\"}], \"usual_practice\": \"\", \"where_to_search\": [\"\"], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "country": "DK",
+  "documents": [
+   {
+    "kind": "national_study",
+    "title": "The Nordic Reference Interval Project 2000 (NORIP): recommended reference intervals for 25 common biochemical properties",
+    "body": "Rustad P, Felding P, et al.; Nordic societies of clinical chemistry (NFKK); Scandinavian Journal of Clinical and Laboratory Investigation",
+    "year": 2004,
+    "tests": "About 25 common clinical chemistry tests: electrolytes, creatinine, urea, urate, bilirubin, proteins, iron, lipids, glucose, enzymes",
+    "people": "Healthy adults from Denmark, Finland, Iceland, Norway and Sweden, recruited through many laboratories",
+    "origin": "Own multicentre Nordic measurements, including Danish laboratories; traceability supported by a common reference serum",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "A multicentre study of reference intervals for haemoglobin, basic blood cell counts and erythrocyte indices in the adult population of the Nordic countries",
+    "body": "Nordin G, et al.; Scandinavian Journal of Clinical and Laboratory Investigation",
+    "year": 2004,
+    "tests": "Haemoglobin, red cells, haematocrit, erythrocyte indices, leukocytes, platelets",
+    "people": "Healthy Nordic adults, NORIP participants",
+    "origin": "Own Nordic measurements; haematology part of NORIP",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "Reference intervals for eight enzymes in blood of adult females and males measured in accordance with the IFCC reference system at 37 °C: part of the Nordic Reference Interval Project",
+    "body": "Strømme JH, Rustad P, et al.; Scandinavian Journal of Clinical and Laboratory Investigation",
+    "year": 2004,
+    "tests": "ALT, AST, ALP, GGT, LD, CK, amylase, pancreatic amylase",
+    "people": "Healthy Nordic adults",
+    "origin": "Own Nordic measurements, IFCC-traceable methods",
+    "sure": "sure"
+   },
+   {
+    "kind": "open_data",
+    "title": "NOBIDA (Nordic Reference Interval Project Bio-bank and Database)",
+    "body": "NORIP group / NFKK",
+    "year": 0,
+    "tests": "Individual NORIP results and stored samples",
+    "people": "Healthy Nordic adults, NORIP participants",
+    "origin": "NORIP; present access conditions not known to me, may be on request and not truly open",
+    "sure": "sure"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Danish recommendation or guidance on introducing the NORIP reference intervals (exact title not remembered)",
+    "body": "Dansk Selskab for Klinisk Biokemi (DSKB)",
+    "year": 0,
+    "tests": "NORIP clinical chemistry and haematology tests",
+    "people": "Adults",
+    "origin": "NORIP",
+    "sure": "probable"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Danish recommendation on estimating and reporting kidney function (eGFR, albuminuria) (exact title not remembered)",
+    "body": "Dansk Selskab for Klinisk Biokemi and Dansk Nefrologisk Selskab",
+    "year": 0,
+    "tests": "Creatinine, eGFR, urine albumin/creatinine ratio",
+    "people": "Adults",
+    "origin": "International equations and guidelines; mostly decision limits, not reference intervals",
+    "sure": "probable"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Lægehåndbogen: pages on blood tests and their reference values",
+    "body": "sundhed.dk (Danish Regions and partners)",
+    "year": 0,
+    "tests": "Many common blood tests",
+    "people": "Mainly adults",
+    "origin": "Secondary source, adapted from the Norwegian medical handbook (NEL); probably NORIP for many tests",
+    "sure": "probable"
+   },
+   {
+    "kind": "regional_study",
+    "title": "Establishment of a serum thyroid stimulating hormone (TSH) reference interval in healthy adults (subtitle on environmental factors and thyroid antibodies)",
+    "body": "Jensen E, Hyltoft Petersen P, et al.; Clinical Chemistry and Laboratory Medicine",
+    "year": 2004,
+    "tests": "TSH, with thyroid antibodies used for selection",
+    "people": "Healthy Danish adults, probably from the Odense/Funen area",
+    "origin": "Own Danish measurements",
+    "sure": "probable"
+   },
+   {
+    "kind": "regional_study",
+    "title": "Laboratory reference intervals during pregnancy, delivery and the early postpartum period",
+    "body": "Klajnbard A, et al.; Clinical Chemistry and Laboratory Medicine",
+    "year": 2010,
+    "tests": "Common biochemical, haematological and coagulation tests",
+    "people": "Pregnant and postpartum women in the Copenhagen area; not general adults",
+    "origin": "Own Danish measurements",
+    "sure": "probable"
+   },
+   {
+    "kind": "regional_study",
+    "title": "Reference interval publications from Danish population cohorts such as the Copenhagen General Population Study, the Danish General Suburban Population Study (GESUS) and the Lolland-Falster Health Study (individual titles not remembered)",
+    "body": "University hospitals in Region Hovedstaden and Region Sjælland",
+    "year": 0,
+    "tests": "Varies by paper; the cohorts themselves certainly exist, the specific interval papers must be checked",
+    "people": "General adult population of the areas concerned",
+    "origin": "Own Danish cohort measurements",
+    "sure": "guess"
+   }
+  ],
+  "usual_practice": "To my knowledge, Danish hospital laboratories commonly use the Nordic NORIP intervals for the common chemistry and haematology tests, sometimes adjusted locally or regionally. For tests outside NORIP, such as hormones, tumour markers, coagulation and special proteins, they probably rely on the instrument or reagent maker, published studies or their own local verification. Lipids and HbA1c are usually judged by decision limits or treatment targets. Each laboratory publishes its intervals in its own or its region's test catalogue, so differences remain. I know of no law or ministry list that imposes one national set of reference intervals.",
+  "where_to_search": [
+   "Dansk Selskab for Klinisk Biokemi (DSKB), including its member journal DSKB-Nyt",
+   "Nordic Federation of Clinical Chemistry (NFKK) and its journal Klinisk Biokemi i Norden",
+   "Scandinavian Journal of Clinical and Laboratory Investigation",
+   "Clinical Chemistry and Laboratory Medicine",
+   "Ugeskrift for Læger",
+   "Danish Medical Journal (formerly Danish Medical Bulletin)",
+   "Sundhedsstyrelsen",
+   "Sundhedsdatastyrelsen (NPU terminology and laboratory codes)",
+   "sundhed.dk: Lægehåndbogen and Laboratoriesvar",
+   "Dansk Hæmatologisk Selskab",
+   "Dansk Endokrinologisk Selskab",
+   "Dansk Nefrologisk Selskab",
+   "Dansk Selskab for Trombose og Hæmostase",
+   "DEKS (Danish external quality assessment organisation for laboratories)",
+   "Test catalogues of the five regions and of the departments of clinical biochemistry at Rigshospitalet, Aarhus Universitetshospital, Odense Universitetshospital and Aalborg Universitetshospital",
+   "Danish Blood Donor Study (Det Danske Bloddonorstudie)",
+   "Copenhagen General Population Study (Herlev-Østerbroundersøgelsen)"
+  ],
+  "words_to_search": [
+   "referenceinterval",
+   "referenceintervaller voksne",
+   "referenceværdier blodprøver",
+   "normalværdier",
+   "normalområde",
+   "nordiske referenceintervaller",
+   "NORIP",
+   "NOBIDA",
+   "fælles referenceintervaller",
+   "harmonisering af referenceintervaller",
+   "klinisk biokemi",
+   "klinisk biokemisk afdeling",
+   "analysefortegnelse",
+   "analyseoversigt",
+   "laboratorievejledning",
+   "blodprøver voksne",
+   "hæmatologi referenceinterval",
+   "beslutningsgrænse",
+   "NPU-kode",
+   "raske voksne",
+   "bloddonorer referenceinterval",
+   "befolkningsundersøgelse",
+   "DSKB rekommandation"
+  ],
+  "remarks": "Written from memory, not checked. The NORIP papers of 2004 are the strongest source, but they are Nordic, not Denmark-only, and some method-dependent tests may have been revised since. A year of 0 means I do not remember the year or the document is continuously updated. Entries whose title is marked as not remembered describe a type of document to look for, not a citation. Regional catalogues are useful to see current practice, but each belongs to its own laboratories and is not a national standard."
+ }
+}

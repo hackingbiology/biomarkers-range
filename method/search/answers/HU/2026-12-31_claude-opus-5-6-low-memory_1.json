@@ -1,0 +1,112 @@
+{
+ "ai": "claude-opus-5-6 low memory",
+ "asked_on": "2026-12-31",
+ "prompt_file": "MEMORY.md",
+ "prompt_sha256": "3313d32af5e04c8d46ae0dc5feef32b250225bd1e753b141c7f5717ebd9342c0",
+ "prompt": "From memory, without searching: which documents do you know that give reference intervals of blood tests for ADULTS in Hungary (HU), valid beyond one single laboratory? Think also in the languages of the country: Hungarian.\n\nGo through them one by one: laws or standards of the ministry of health; recommendations of the national societies of laboratory medicine, clinical chemistry and haematology; national or multicentre studies, health surveys and biobanks; open data; national catalogues of laboratory tests. Say also whether laboratories there usually take the values from another country, from a handbook or from the maker of the instrument.\n\nFor each document say how sure you are that it exists: \"sure\", \"probable\", \"guess\". If you know nothing, leave the list empty: it is a useful answer. Do not write any reference value and do not write a web address, because from memory they are often wrong.\n\nName also the bodies, journals and exact words, in the local language, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"country\": \"HU\", \"documents\": [{\"kind\": \"mandatory_list | recommended_list | national_study | regional_study | open_data | survey_of_laboratories\", \"title\": \"\", \"body\": \"\", \"year\": 0, \"tests\": \"\", \"people\": \"\", \"origin\": \"\", \"sure\": \"\"}], \"usual_practice\": \"\", \"where_to_search\": [\"\"], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "country": "HU",
+  "documents": [
+   {
+    "kind": "recommended_list",
+    "title": "Hungarian consensus recommendation on the role of vitamin D in prevention and treatment (Hungarian title, approximate: Magyarországi konszenzusajánlás a D-vitamin szerepéről a betegségek megelőzésében és kezelésében)",
+    "body": "Several Hungarian medical societies; first author I. Takács; published in Orvosi Hetilap",
+    "year": 2012,
+    "tests": "25-hydroxyvitamin D only",
+    "people": "General population and patients in Hungary; not a reference sample",
+    "origin": "Expert consensus based largely on international literature; gives decision or target levels, not statistical reference intervals",
+    "sure": "sure"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Second Hungarian consensus on vitamin D (exact title not certain)",
+    "body": "Hungarian medical societies; first author I. Takács; published, as I recall, in Nutrients",
+    "year": 2022,
+    "tests": "25-hydroxyvitamin D only",
+    "people": "General population and patients in Hungary; not a reference sample",
+    "origin": "Update of the 2012 consensus; decision or target levels, not statistical reference intervals",
+    "sure": "probable"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Recommendations of the Hungarian Cardiovascular Consensus Conference (Magyar Kardiovaszkuláris Konszenzus Konferencia), several editions",
+    "body": "Hungarian cardiovascular, diabetes, atherosclerosis and related societies",
+    "year": 0,
+    "tests": "Lipids and glucose",
+    "people": "Adults, grouped by cardiovascular risk",
+    "origin": "Mostly adapted from European guidelines; risk-based targets, not reference intervals",
+    "sure": "probable"
+   },
+   {
+    "kind": "regional_study",
+    "title": "HunMen cohort work on vitamin D status and bone health in Hungarian men (exact title not certain)",
+    "body": "University of Debrecen; H. P. Bhattoa and colleagues",
+    "year": 2013,
+    "tests": "25-hydroxyvitamin D and probably bone-related markers",
+    "people": "Middle-aged and older men, Debrecen area",
+    "origin": "Own measurements; describes a distribution and prevalence of deficiency, probably not formal reference intervals",
+    "sure": "probable"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Professional guidelines or methodological letters on clinical laboratory testing (szakmai irányelv, módszertani levél); no specific title remembered, and I do not know whether any contains a general adult reference interval table",
+    "body": "Clinical laboratory section of the Health Professional College (Egészségügyi Szakmai Kollégium), with the Hungarian Society of Laboratory Medicine (Magyar Laboratóriumi Diagnosztikai Társaság, MLDT)",
+    "year": 0,
+    "tests": "Unknown",
+    "people": "Unknown",
+    "origin": "Unknown",
+    "sure": "guess"
+   }
+  ],
+  "usual_practice": "I do not remember a survey of Hungarian laboratories on this point, so this is a presumption. Each laboratory probably prints its own intervals, taken mainly from the reagent or instrument manufacturer's leaflet, and otherwise from handbooks (Hungarian or international), international guidelines or earlier in-house values. Verification on a small local sample may be done, especially in accredited laboratories (ISO 15189), while full local studies are probably rare. Lipids, glucose, HbA1c and vitamin D are probably reported mostly against guideline decision limits.",
+  "where_to_search": [
+   "Magyar Laboratóriumi Diagnosztikai Társaság (MLDT): recommendations and congress abstracts",
+   "Magyar Klinikai Kémiai Társaság: as I recall, an earlier name in the history of the laboratory society; useful for older documents",
+   "Egészségügyi Szakmai Kollégium, clinical laboratory section (Klinikai laboratórium tagozat; exact current name to be checked)",
+   "Magyar Hematológiai és Transzfuziológiai Társaság",
+   "Ministry responsible for health and its official gazette Egészségügyi Közlöny",
+   "Nemzeti Népegészségügyi és Gyógyszerészeti Központ (NNGYK), formerly Nemzeti Népegészségügyi Központ (NNK)",
+   "Nemzeti Egészségbiztosítási Alapkezelő (NEAK): OENO procedure code lists, which cover codes and financing and are not expected to give reference intervals",
+   "Elektronikus Egészségügyi Szolgáltatási Tér (EESZT): national e-health system; possible laboratory catalogue or code lists",
+   "QualiCont: Hungarian external quality assessment organiser, Szeged",
+   "Központi Statisztikai Hivatal (KSH): European health interview survey (ELEF), mainly questionnaire data",
+   "Országos Táplálkozási és Tápláltsági Állapot Vizsgálat (OTÁP): national nutrition survey; check whether any round included blood tests",
+   "Laboratory medicine departments of Semmelweis University and the universities of Debrecen, Szeged and Pécs: handbooks and test lists, each valid only for its own laboratory",
+   "Journals: Orvosi Hetilap; Klinikai és Kísérletes Laboratóriumi Medicina (title to be checked); Hematológia-Transzfuziológia; Magyar Belorvosi Archívum; Lege Artis Medicinae (LAM)",
+   "Databases: MATARKA, Magyar Tudományos Művek Tára (MTMT), MOB / Hungarian Medical Bibliography, PubMed",
+   "University repositories, for PhD theses (doktori értekezés)"
+  ],
+  "words_to_search": [
+   "referenciatartomány",
+   "referencia tartomány",
+   "referenciaintervallum",
+   "referenciaérték",
+   "biológiai referenciatartomány",
+   "normálérték",
+   "normál tartomány",
+   "élettani tartomány",
+   "döntési határérték",
+   "felnőtt",
+   "egészséges felnőttek",
+   "magyar lakosság",
+   "hazai populáció",
+   "laboratóriumi vizsgálatok",
+   "laborvizsgálat",
+   "vérkép referenciatartomány",
+   "klinikai kémia referenciatartomány",
+   "hematológia",
+   "szakmai irányelv",
+   "szakmai ajánlás",
+   "módszertani levél",
+   "egészségügyi szakmai irányelv laboratóriumi",
+   "többcentrumos vizsgálat",
+   "laboratóriumi vizsgálatok egységesítése",
+   "harmonizáció",
+   "mintavételi kézikönyv",
+   "laboratóriumi vizsgálatok jegyzéke",
+   "reference interval Hungary adults",
+   "reference range Hungarian population"
+  ],
+  "remarks": "I do not remember any Hungarian law, ministry standard, society recommendation, national or multicentre study, open dataset or national catalogue that gives a general set of adult blood reference intervals valid across laboratories. This is a limit of memory, not proof that none exists. The documents listed are partial: they concern single tests or decision limits, or describe one region, and none should be treated as a national reference interval table. By category: laws or ministry standards: none known with intervals (rules on minimum conditions and procedure codes exist but are not expected to contain them); laboratory society: no specific document remembered; haematology society: none remembered; national studies, surveys and biobanks: none remembered with published adult reference intervals; open data: none known; national test catalogue: code lists only, as far as I know. Titles, years and names of bodies come from memory and must be checked."
+ }
+}

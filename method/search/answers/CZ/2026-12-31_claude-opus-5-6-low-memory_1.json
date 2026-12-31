@@ -1,0 +1,158 @@
+{
+ "ai": "claude-opus-5-6 low memory",
+ "asked_on": "2026-12-31",
+ "prompt_file": "MEMORY.md",
+ "prompt_sha256": "09956d202282a8871969e4c530c08349554431ebb2b323487a870f990aecc613",
+ "prompt": "From memory, without searching: which documents do you know that give reference intervals of blood tests for ADULTS in Czechia (CZ), valid beyond one single laboratory? Think also in the languages of the country: Czech.\n\nGo through them one by one: laws or standards of the ministry of health; recommendations of the national societies of laboratory medicine, clinical chemistry and haematology; national or multicentre studies, health surveys and biobanks; open data; national catalogues of laboratory tests. Say also whether laboratories there usually take the values from another country, from a handbook or from the maker of the instrument.\n\nFor each document say how sure you are that it exists: \"sure\", \"probable\", \"guess\". If you know nothing, leave the list empty: it is a useful answer. Do not write any reference value and do not write a web address, because from memory they are often wrong.\n\nName also the bodies, journals and exact words, in the local language, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"country\": \"CZ\", \"documents\": [{\"kind\": \"mandatory_list | recommended_list | national_study | regional_study | open_data | survey_of_laboratories\", \"title\": \"\", \"body\": \"\", \"year\": 0, \"tests\": \"\", \"people\": \"\", \"origin\": \"\", \"sure\": \"\"}], \"usual_practice\": \"\", \"where_to_search\": [\"\"], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "country": "CZ",
+  "documents": [
+   {
+    "kind": "recommended_list",
+    "title": "Doporučení Laboratorní sekce ČHS ČLS JEP: referenční meze krevního obrazu a diferenciálního rozpočtu leukocytů u dospělých (exact title not certain)",
+    "body": "Česká hematologická společnost ČLS JEP, Laboratorní sekce",
+    "year": 0,
+    "tests": "Complete blood count and leukocyte differential; possibly reticulocytes",
+    "people": "Adults, by sex; related material covers children by age",
+    "origin": "Expert consensus. I do not remember whether it rests on literature, Czech data or both. It has been revised, so look for the latest version.",
+    "sure": "probable"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Doporučení ČHS ČLS JEP for coagulation tests, including reference limits or how to set them (exact title not known)",
+    "body": "Česká hematologická společnost ČLS JEP, Laboratorní sekce; possibly with Česká společnost pro trombózu a hemostázu ČLS JEP",
+    "year": 0,
+    "tests": "Basic coagulation: PT, APTT, fibrinogen, antithrombin, D-dimer",
+    "people": "Adults; possibly children",
+    "origin": "Expert consensus; limits probably depend on reagent and analyser",
+    "sure": "guess"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Společné stanovisko českých odborných společností k laboratorní diagnostice poruch lipidového metabolismu (approximate title)",
+    "body": "Česká společnost klinické biochemie ČLS JEP and Česká společnost pro aterosklerózu",
+    "year": 0,
+    "tests": "Cholesterol, LDL, HDL, non-HDL, triglycerides, apolipoproteins, Lp(a)",
+    "people": "Adults",
+    "origin": "Mostly European guidelines; decision or target limits, not population reference intervals",
+    "sure": "probable"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Doporučení k diagnostice chronického onemocnění ledvin (approximate title)",
+    "body": "Česká nefrologická společnost and Česká společnost klinické biochemie ČLS JEP",
+    "year": 0,
+    "tests": "Creatinine, estimated GFR, cystatin C; also urine albumin",
+    "people": "Adults",
+    "origin": "International guidelines such as KDIGO; mainly decision limits",
+    "sure": "probable"
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Diabetes mellitus: laboratorní diagnostika a sledování stavu pacientů (approximate title)",
+    "body": "Česká diabetologická společnost and Česká společnost klinické biochemie ČLS JEP",
+    "year": 0,
+    "tests": "Plasma glucose, HbA1c",
+    "people": "Adults, including pregnant women",
+    "origin": "International guidelines such as WHO and ADA; mainly decision limits",
+    "sure": "probable"
+   },
+   {
+    "kind": "mandatory_list",
+    "title": "Vyhláška č. 143/2008 Sb., o lidské krvi",
+    "body": "Ministerstvo zdravotnictví ČR",
+    "year": 2008,
+    "tests": "Haemoglobin and a few other eligibility criteria for donors",
+    "people": "Adult donors of blood and blood components",
+    "origin": "Implements European Union blood directives; donor eligibility limits, not reference intervals",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "Blood and urine levels of Pb, Cd and Hg in the general population of the Czech Republic and proposed reference values",
+    "body": "Státní zdravotní ústav, Praha (Batáriová, Černá and co-workers); International Journal of Hygiene and Environmental Health",
+    "year": 2006,
+    "tests": "Lead, cadmium and mercury in blood; also urine",
+    "people": "General population, adults and children",
+    "origin": "Czech human biomonitoring data (CZ-HBM); reference values describe background exposure, not health",
+    "sure": "sure"
+   },
+   {
+    "kind": "national_study",
+    "title": "Czech MONICA and post-MONICA surveys of cardiovascular risk factors (series of articles)",
+    "body": "Institut klinické a experimentální medicíny (IKEM), Praha",
+    "year": 0,
+    "tests": "Mainly blood lipids; other markers in some surveys",
+    "people": "Random adult population samples from several Czech districts",
+    "origin": "Czech measured data; gives distributions and trends, not formal reference intervals",
+    "sure": "sure"
+   },
+   {
+    "kind": "regional_study",
+    "title": "Kardiovize Brno 2030",
+    "body": "Mezinárodní centrum klinického výzkumu (ICRC), Fakultní nemocnice u sv. Anny v Brně",
+    "year": 0,
+    "tests": "Lipids, glucose and other routine biochemistry",
+    "people": "Random sample of adults in the city of Brno",
+    "origin": "Czech measured data; I know of no official reference interval list from it",
+    "sure": "sure"
+   },
+   {
+    "kind": "open_data",
+    "title": "Národní číselník laboratorních položek (NČLP), used with the DASTA data standard",
+    "body": "Ministerstvo zdravotnictví ČR / ÚZIS ČR, with Česká společnost klinické biochemie and other professional societies",
+    "year": 0,
+    "tests": "National catalogue of laboratory items: codes, names, units, procedures",
+    "people": "Not specific to a population",
+    "origin": "National coding catalogue; as far as I remember, not a source of binding reference intervals. DASTA messages can carry the limits of the issuing laboratory.",
+    "sure": "sure"
+   }
+  ],
+  "usual_practice": "I know of no law imposing one national list of reference intervals for adults. To my knowledge each laboratory is responsible for its own intervals and publishes them in its laboratory handbook (laboratorní příručka), as expected under ISO 15189 accreditation or the national NASKL audit. In clinical chemistry and immunoassay, values are probably taken mostly from the maker's package insert, and otherwise from handbooks (Tietz, Thomas, Czech textbooks), foreign multicentre studies or older local values. In haematology, many laboratories probably follow the national society's recommendation for the blood count. Lipids, glucose and HbA1c usually use decision limits from guidelines. This is general knowledge, not the result of a survey I can cite.",
+  "where_to_search": [
+   "Česká společnost klinické biochemie ČLS JEP (ČSKB), section Doporučení",
+   "Česká hematologická společnost ČLS JEP (ČHS), Laboratorní sekce, section Doporučení",
+   "Česká společnost pro trombózu a hemostázu ČLS JEP",
+   "SEKK, external quality assessment provider: reports and surveys",
+   "NASKL (Národní autorizační středisko pro klinické laboratoře)",
+   "Český institut pro akreditaci (ČIA)",
+   "Ministerstvo zdravotnictví ČR, Věstník MZ ČR",
+   "Sbírka zákonů",
+   "ÚZIS ČR: NČLP and DASTA",
+   "Státní zdravotní ústav (SZÚ): human biomonitoring and health surveys",
+   "IKEM and ICRC Brno",
+   "BBMRI-CZ, network of Czech biobanks",
+   "Journal: Klinická biochemie a metabolismus",
+   "Journal: Transfuze a hematologie dnes",
+   "Journal: Časopis lékařů českých",
+   "Journal: Vnitřní lékařství",
+   "Journal: Fons (ČSKB bulletin)",
+   "Encyklopedie laboratorní medicíny pro klinickou praxi",
+   "Bibliographia medica Čechoslovaca (Národní lékařská knihovna)",
+   "Laboratory handbooks of university hospitals: Praha, Brno, Olomouc, Plzeň, Hradec Králové, Ostrava"
+  ],
+  "words_to_search": [
+   "referenční meze",
+   "referenční intervaly",
+   "referenční rozmezí",
+   "referenční hodnoty",
+   "normální hodnoty",
+   "fyziologické hodnoty",
+   "rozhodovací meze",
+   "referenční meze krevního obrazu dospělí",
+   "referenční meze diferenciální rozpočet leukocytů",
+   "referenční meze koagulační vyšetření",
+   "referenční intervaly česká populace",
+   "referenční intervaly multicentrická studie",
+   "doporučení ČSKB referenční intervaly",
+   "doporučení ČHS laboratorní sekce krevní obraz",
+   "harmonizace referenčních intervalů",
+   "verifikace referenčních intervalů",
+   "nepřímé stanovení referenčních intervalů",
+   "laboratorní příručka referenční meze",
+   "Národní číselník laboratorních položek",
+   "reference intervals Czech population adults"
+  ],
+  "remarks": "All from memory, nothing checked. Year 0 means I do not remember the year reliably. Several titles are approximate, as marked. The haematology society's blood count recommendation is the best lead for a true national list. I recall no national multicentre study giving reference intervals for routine clinical chemistry in Czech adults; one may exist. Several entries give decision limits, donor criteria, exposure values or population distributions, and should not be used as reference intervals. Studies from former Czechoslovakia or on single tests, such as thyroid hormones, may also exist, but I cannot name one with confidence."
+ }
+}
