@@ -73,13 +73,13 @@ def by_body() -> list[dict]:
     done, newest = reviews(), {}
     for test, folder in done.items():
         for r in json.loads((folder / "rows.json").read_text(encoding="utf-8"))["rows"]:
-            if r["kind"] == "decision_limit" and adult(r) and r["issuer"] in ("society", "state", "international_body") and r["region"] in PLACES and r["step"] in ("normal", "mild", "risk_factor", "disease") and r["unit"] != "percentile":
+            if r["kind"] == "decision_limit" and (r["low"] or r["high"]) and adult(r) and r["issuer"] in ("society", "state", "international_body") and r["region"] in PLACES and r["step"] in ("normal", "mild", "risk_factor", "disease") and r["unit"] != "percentile":
                 body = re.split(r", read through|, guideline of|, first auth| \(expert|, for the|, supported| of 2019", r["said_by"])[0]
                 body = re.sub(r"\s*\([^()]*学[^()]*\)", "", body)
                 newest[test, body] = max(newest.get((test, body), 0), int(r["year"] or 0))
                 put(test, r["region"], body, r["step"], limit(r) + RARE.get((test, r["step"]), ""), re.split(r"[(,;]", r["relation"][8:])[0].strip() if r["relation"].startswith("adopts") else "")
     for cell in out.values():
-        if newest.get((cell["test"], cell["body"])):
+        if newest.get((cell["test"], cell["body"])) and str(newest[cell["test"], cell["body"]]) not in cell["body"]:
             cell["body"] += f", {newest[cell['test'], cell['body']]}"
     stages = load("knowledge/stages.json")
     for r in stages["rows"]:

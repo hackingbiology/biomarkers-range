@@ -1,0 +1,56 @@
+{
+ "cholesterol": {
+  "title": "Cholesterol",
+  "formula": "C27H46O",
+  "molar_mass": "386.7",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/compound/5997"
+ },
+ "triolein": {
+  "title": "Triolein",
+  "formula": "C57H104O6",
+  "molar_mass": "885.4",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/compound/5497163"
+ },
+ "glucose": {
+  "title": "D-Glucose",
+  "formula": "C6H12O6",
+  "molar_mass": "180.16",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/compound/5793"
+ },
+ "creatinine": {
+  "title": "creatinine",
+  "formula": "C4H7N3O",
+  "molar_mass": "113.12",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/compound/588"
+ },
+ "uric acid": {
+  "title": "Uric Acid",
+  "formula": "C5H4N4O3",
+  "molar_mass": "168.11",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/compound/1175"
+ },
+ "testosterone": {
+  "title": "Testosterone",
+  "formula": "C19H28O2",
+  "molar_mass": "288.4",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/compound/6013"
+ },
+ "calcifediol": {
+  "title": "25-Hydroxyvitamin D3",
+  "formula": "C27H44O2",
+  "molar_mass": "400.6",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/compound/5283731"
+ },
+ "homocysteine": {
+  "title": "L-Homocysteine",
+  "formula": "C4H9NO2S",
+  "molar_mass": "135.19",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/compound/91552"
+ },
+ "calcium": {
+  "title": "Calcium",
+  "formula": "Ca",
+  "molar_mass": "40.08",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/compound/5460341"
+ }
+}

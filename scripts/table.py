@@ -13,6 +13,9 @@ import json
 import sys
 from pathlib import Path
 
+import units
+from overview import TESTS
+
 ROOT = Path(__file__).resolve().parent.parent
 KINDS = ("reference_interval", "decision_limit", "optimal", "context_limit", "population_percentiles", "context_effect")
 PLACES = {"WORLD": 0, "EU": 1, "US": 2, "CN": 3}
@@ -27,8 +30,14 @@ def order(row: dict) -> tuple:
     return PLACES.get(row["region"], 5 if row["region"] == "not stated" else 4), row["region"], KINDS.index(row["kind"]), row["W"], row["E"], row["said_by"] or "", -(row["year"] or 0)
 
 
+def same_unit(test: str, row: dict, masses: dict) -> dict:
+    """The limits in the common unit of the test, only where the printed unit is another one."""
+    low, high = (units.common(test, row.get(k), row.get("unit"), masses) for k in ("low", "high"))
+    return {"cu": units.COMMON[test][0], **({"cl": low} if low else {}), **({"ch": high} if high else {})} if low or high else {}
+
+
 def tests() -> list[dict]:
-    out = []
+    out, masses = [], units.masses()
     for folder in sorted((ROOT / "ai4l-biomarkers/creation").iterdir()):
         done = [p.parent for p in folder.glob("*_full_*/log.json") if "passed" in load(p)]
         if not done:
@@ -41,9 +50,9 @@ def tests() -> list[dict]:
             if c.get("quotation_in_document") != "yes" or not c.get("numbers_in_quotation") or c.get("fields"):
                 left += 1
                 continue
-            rows.append({k: r.get(k) for k in KEEP if r.get(k) is not None} | {"region": r["region"], "said_by": r["said_by"], "year": r.get("year") if isinstance(r.get("year"), int) else None, "W": c["W"], "E": c["E"]})
+            rows.append({k: r.get(k) for k in KEEP if r.get(k) is not None} | {"region": r["region"], "said_by": r["said_by"], "year": r.get("year") if isinstance(r.get("year"), int) else None, "W": c["W"], "E": c["E"]} | same_unit(folder.name, r, masses))
         rows.sort(key=order)
-        out.append({"id": folder.name, "name": review["test"], "day": log["day"], "model": log["model"], "passed": log.get("passed", False), "folder": str(last.relative_to(ROOT)), "left_out": left, "rows": rows})
+        out.append({"id": folder.name, "name": TESTS[folder.name], "day": log["day"], "model": log["model"], "passed": log.get("passed", False), "folder": str(last.relative_to(ROOT)), "left_out": left, "rows": rows})
     return out
 
 

@@ -90,7 +90,7 @@ The table is built from the documents read so far, only with public bodies, medi
 | Total cholesterol | United States | NHLBI Expert Panel on children and adolescents, 2011 | < 190 mg/dL | 190–224 mg/dL | ≥ 225 mg/dL | — | Lipid Research Clinics Prevalence Study |
 | Total cholesterol | United States | National Center for Health Statistics (CDC), 2024 | — | — | ≥ 240 mg/dL | — | — |
 | Total cholesterol | United States | National Cholesterol Education Program, Adult Treatment Panel III (NHLBI), 2001 | < 200 mg/dL | 200–239 mg/dL | ≥ 240 mg/dL | — | — |
-| Total cholesterol | China | Joint Committee on the 2023 Chinese guideline for lipid management, 2023 | < 5.2 mmol/L | 5.2–<6.2 mmol/L | ≥ 6.2 mmol/L; ≥ 7.2 mmol/L | — | — |
+| Total cholesterol | China | Joint Committee on the 2023 Chinese guideline for lipid management | < 5.2 mmol/L | 5.2–<6.2 mmol/L | ≥ 6.2 mmol/L; ≥ 7.2 mmol/L | — | — |
 | Total cholesterol | United Kingdom | National Health Service (NHS), 2026 | < 5 mmol/L | — | — | — | — |
 | Total cholesterol | United Kingdom | National Institute for Health and Care Excellence (NICE), 2023 | — | — | > 7.5 mmol/l; > 9.0 mmol/l; > 9.0 mmol per litre | — | — |
 | LDL cholesterol | Europe | ESC/EAS, 2019 | — | — | > 190 mg/dl | — | — |
@@ -101,7 +101,7 @@ The table is built from the documents read so far, only with public bodies, medi
 | LDL cholesterol | China | Chinese Society of Cardiology (atherosclerosis and coronary heart disease group), 2018 | — | — | ≥ 3.8 mmol/L | ≥ 4.7 mmol/L | — |
 | LDL cholesterol | China | Joint Committee on the Chinese Guidelines for Lipid Management, 2023 | < 3.4 mmol/L | 3.4–<4.1 mmol/L | ≥ 4.1 mmol/L; ≥ 4.9 mmol/L | — | — |
 | LDL cholesterol | United Kingdom | National Institute for Health and Care Excellence (NICE), 2008 | — | — | — | > 13 mmol/l | — |
-| HDL cholesterol | World | Harmonized Definition (joint interim statement of 2009), 2009 | — | — | < 40 mg/dL; < 50 mg/dL | — | — |
+| HDL cholesterol | World | Harmonized Definition (joint interim statement of 2009) | — | — | < 40 mg/dL; < 50 mg/dL | — | — |
 | HDL cholesterol | World | International Diabetes Federation, 2021 | — | — | < 1.04 mmol/L; < 1.29 mmol/L | — | — |
 | HDL cholesterol | World | World Health Organization, 2018 | — | — | < 35 mg/dL; < 39 mg/dL | — | — |
 | HDL cholesterol | Europe | European Group for the Study of Insulin Resistance (EGIR), 2018 | — | — | < 39 mg/dL | — | — |
@@ -153,7 +153,7 @@ The table is built from the documents read so far, only with public bodies, medi
 | Albumin in urine | United States | AHA/ACC/ADA/ASN, 2026 | — | — | — | ≥ 30 mg/g | — |
 | Albumin in urine | United States | American Diabetes Association, 2026 | < 30 mg/g | 30–<300 mg/g | — | ≥ 300 mg/g; > 30 mg/g | — |
 | Albumin in urine | United States | National Kidney Foundation, 2023 | — | 30–299 mg/g | — | — | — |
-| Albumin in urine | China | Chinese clinical practice guideline on chronic kidney disease 2026, 2026 | — | 30–300 mg/g | — | ≥ 30 mg/g | — |
+| Albumin in urine | China | Chinese clinical practice guideline on chronic kidney disease 2026 | — | 30–300 mg/g | — | ≥ 30 mg/g | — |
 | Albumin in urine | China | Chinese expert consensus on diabetic kidney disease in primary care, 2024 | — | — | — | ≥ 30 mg/g | — |
 | Albumin in urine | China | Guideline for the Management of Diabetes Mellitus in the Elderly in China, 2024 | — | — | — | > 30 mg/g | — |
 | Albumin in urine | United Kingdom | NICE, 2021 | < 3 mg/mmol | 3–30 mg/mmol | — | > 30 mg/mmol; ≥ 3 mg/mmol | KDIGO 2012 |
@@ -188,7 +188,7 @@ The table is built from the documents read so far, only with public bodies, medi
 | TSH | China | Chinese Society of Endocrinology, 2017 | — | < 10 mIU/L; ≥ 10 mIU/L | — | — | — |
 | TSH | United Kingdom | NICE, 2019 | — | ≥ 10 mlU/litre; < 0.1 Miu/litre; < 10 mlU/litre | — | — | — |
 | Vitamin D | Europe | Central and Eastern European expert consensus (Pludowski et al.), 2022 | 30–50 ng/mL | 20–<30 ng/mL | — | < 20 ng/mL | — |
-| Vitamin D | United States | Endocrine Society 2011, withdrawn in 2024, 2011 | — | — | — | < 50 nmol/L | — |
+| Vitamin D | United States | Endocrine Society 2011, withdrawn in 2024 | — | — | — | < 50 nmol/L | — |
 | Vitamin D | United States | Institute of Medicine, written by its committee members (Ross et al.), 2011 | ≥ 20 ng/ml | — | — | — | — |
 | Vitamin D | United States | The clinician's guide to prevention and treatment of osteoporosis (LeBoff et al.), 2022 | ≥ 20 ng/mL | — | — | — | — |
 | Vitamin D | China | 2025 consensus of the Chinese Medical Association, 2026 | > 30 ng/ml | 20–30 ng/ml | — | < 20 ng/ml | — |
@@ -201,7 +201,7 @@ The table is built from the documents read so far, only with public bodies, medi
 | hs-CRP | Europe | European Society of Cardiology / European Atherosclerosis Society, 2025 | — | — | > 2 mg/L | — | — |
 | hs-CRP | United States | ACC/AHA and partner societies, 2026 | — | — | ≥ 2 mg/L | — | — |
 | hs-CRP | United States | American College of Cardiology / American Heart Association, 2019 | — | — | ≥ 2.0 mg/L | — | 2018 AHA/ACC cholesterol guideline |
-| hs-CRP | United States | CDC and AHA (statement of 2003), 2003 | < 1.0 mg/L | — | > 3.0 mg/L | — | — |
+| hs-CRP | United States | CDC and AHA (statement of 2003) | < 1.0 mg/L | — | > 3.0 mg/L | — | — |
 | hs-CRP | China | Committees of the Chinese Medical Doctor Association (中国医师协会) and the evidence-based medicine branch of 中国医疗保健国际交流促进会, with others, 2026 | < 1.0 mg/L | — | > 3.0 mg/L | — | — |
 | hs-CRP | China | Joint committee of the Chinese guideline for lipid management, 2023 | — | — | ≥ 2.0 mg/L | — | — |
 | hs-CRP | Canada | Canadian Cardiovascular Society, 2021 | — | — | ≥ 2.0 mg/L | — | — |
@@ -227,13 +227,13 @@ The table is built from the documents read so far, only with public bodies, medi
 | ALT | United Kingdom | British Society of Gastroenterology (BSG), McPherson et al., 2026 | — | < 5 × ULN | — | — | — |
 | Potassium | World | Lindner et al., summary of a KDIGO conference, 2020 | — | — | — | ≥ 5.5 mmol/l | European Resuscitation Council 2015 |
 | Potassium | Europe | Working Group on Cardiovascular Pharmacotherapy of the European Society of Cardiology, 2018 | — | 5.0–<5.5 mEq/L | — | > 5 mmol/L; 5.5–6.0 mEq/L | — |
-| Potassium | United States | American Heart Association, 2005, 2005 | — | 5.1–5.9 mmol/L | — | 6.0–7.0 mmol/L | — |
-| Potassium | United States | US National Kidney Foundation, 2014, 2014 | — | 5.1–5.5 mmol/L | — | 5.6–6.0 mmol/L | — |
+| Potassium | United States | American Heart Association, 2005 | — | 5.1–5.9 mmol/L | — | 6.0–7.0 mmol/L | — |
+| Potassium | United States | US National Kidney Foundation, 2014 | — | 5.1–5.5 mmol/L | — | 5.6–6.0 mmol/L | — |
 | Potassium | China | Chinese multidisciplinary expert consensus on hyperkalaemia, 2026 | — | 5.0–5.5 mmol/L | — | > 5.0 mmol/L; 5.5–<6.5 mmol/L | — |
 | Potassium | United Kingdom | NHS Specialist Pharmacy Service, 2026 | — | 3.0–3.5 mmol/L | — | < 3.5 mmol/L; 2.5–2.9 mmol/L | — |
 | Potassium | United Kingdom | Resuscitation Council UK, 2025 | — | — | — | 6.0–6.4 mmol L-1 | European Resuscitation Council 2025 |
 | Potassium | United Kingdom | UK Kidney Association, 2026 | — | 5.5–5.9 mmol/l | — | ≥ 5.5 mmol/l; 6.0–6.4 mmol/l | European Resuscitation Council |
-| Potassium | Canada | Canadian Cardiovascular Society, 2016, 2016 | — | 5.0–5.5 mmol/L | — | 5.6–5.9 mmol/L | — |
+| Potassium | Canada | Canadian Cardiovascular Society, 2016 | — | 5.0–5.5 mmol/L | — | 5.6–5.9 mmol/L | — |
 | Calcium | United Kingdom | NHS Lothian, 2021 | — | — | — | > 2.6 mmol/L | — |
 | Calcium | United Kingdom | NICE, 2019 | — | — | — | ≥ 2.6 mmol/litre | — |
 | Calcium | United Kingdom | Society for Endocrinology, 2016 | — | < 3.0 mmol/L; > 1.9 mmol/L | — | 3.0–3.5 mmol/L | — |
@@ -254,10 +254,7 @@ The table is built from the documents read so far, only with public bodies, medi
 | PSA | United Kingdom | National Institute for Health and Care Excellence, 2026 | — | — | > 2.5 micrograms/litre; > 3.5 micrograms/litre; > 4.5 micrograms/litre; > 6.5 micrograms/litre | — | studies of people with symptoms |
 | PSA | Germany | German S3 guideline on prostate cancer, 2025 | < 1.5 ng/ml | 1.5–2.99 ng/ml | ≥ 3 ng/ml | — | — |
 | IGF-1 | World | Acromegaly Consensus Group (14th conference), 2024 | — | — | — | > 1.3 times the upper limit of normal (ULN) for age | — |
-| IGF-1 | World | GH Research Society, with European, Japanese, Australian and paediatric endocrine societies, 2007 | — | — | — | < None low; no figure given | — |
-| IGF-1 | World | Growth Hormone Research Society, Delphi survey (Arlien-Søborg et al.), 2025 | — | — | — | < None subnormal; no figure given in the abstract | — |
-| IGF-1 | United States | American Association of Clinical Endocrinologists and American College of Endocrinology, 2019 (read through Aversa et al. 2024), 2024 | — | — | — | < −2 SDS | — |
-| IGF-1 | United States | Endocrine Society (read through the Acromegaly Consensus Group, 2024), 2014 | — | — | — | < None above normal for age; no figure given | — |
+| IGF-1 | United States | American Association of Clinical Endocrinologists and American College of Endocrinology, 2019 (read through Aversa et al. 2024) | — | — | — | < −2 SDS | — |
 | Total testosterone | World | Fifth International Consultation on Sexual Medicine (ICSM 2024), 2025 | — | — | — | < 12 nmol/L | — |
 | Total testosterone | World | International Society for Sexual Medicine, 2025 | — | — | — | < 350 ng/dL | — |
 | Total testosterone | World | International Society for the Study of the Aging Male, 2025 | — | — | — | < 350 ng/dL | — |
@@ -265,11 +262,11 @@ The table is built from the documents read so far, only with public bodies, medi
 | Total testosterone | Europe | European Academy of Andrology, 2025 | > 12 nmol/L | 8–12 nmol/L | — | < 8 nmol/L | — |
 | Total testosterone | Europe | European Association of Urology, 2026 | — | < 12 nmol/L | — | ≤ 12 nmol/L; < 8 nmol/L | — |
 | Total testosterone | United States | American Association of Clinical Endocrinology, 2025 | — | — | — | < 200 ng/dL | — |
-| Total testosterone | United States | American Urological Association 2018, 2018 | — | — | — | < 300 ng/dL | — |
+| Total testosterone | United States | American Urological Association 2018 | — | — | — | < 300 ng/dL | — |
 | Total testosterone | United States | Endocrine Society, 2026 | — | 200–400 ng/dL | — | < 264 ng/dL; < 300 ng/dL | Travison et al. 2017 |
 | Total testosterone | China | China Association for Health Care of the Elderly, committee on growth and gonadal disease (中国老年保健协会生长发育和性腺疾病专业委员会), 2025 | — | — | — | ≤ 3.5 ng/ml | — |
 | Total testosterone | United Kingdom | British Society for Sexual Medicine, 2023 | — | 8–14 nmol/L; 8–12 nmol/L | — | < 12 nmol/L | — |
-| Total testosterone | United Kingdom | Society for Endocrinology 2022, 2022 | > 12 nmol/L | — | — | < 8 nmol/L | — |
+| Total testosterone | United Kingdom | Society for Endocrinology 2022 | > 12 nmol/L | — | — | < 8 nmol/L | — |
 
 A dash means that we did not find it, not that it does not exist. Some documents were read through others: the review of each test says which.
 
