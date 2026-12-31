@@ -1,0 +1,774 @@
+{
+ "rows": [
+  {
+   "id": "ri_kr_m",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "ri_kr_f",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "ri_fi_m",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "ri_fi_f",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "ri_cn",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "ri_us",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "pct_us_f",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W5",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "pct_us_m",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W5",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "pct_us_f18",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W5",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "pct_us_f50",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W5",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "pct_us_m18",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W5",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "pct_us_m40",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W5",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "us_enh",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "endo_enh",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "document not reachable",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "cn_enh",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "eas_flag",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "ccs_start",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "ccs_more",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "fch",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "eas_low",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "jp_abl",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "esc_vh",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "document not reachable",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "esc_h",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "document not reachable",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "esc_m",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "document not reachable",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "us_vh",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "us_ascvd",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "us_hi",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "us_lo",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "us_dm_hi",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "us_dm_lo",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "nla_vh",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "nla_h",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "nla_m",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "opt_attia",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W4",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "opt_lamkin",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W4",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "opt_nhanes",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "low_malnut",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "preg_1",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "preg_2",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "preg_3",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "preg_4",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "thy_low",
+   "fields": [],
+   "numbers_in_quotation": false,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "thy_high",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "nephrotic",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "obesity",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "sepsis",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "statin",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E1",
+   "cited_in_text": true
+  },
+  {
+   "id": "pcsk9",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E1",
+   "cited_in_text": true
+  },
+  {
+   "id": "estradiol",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "omav",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "psyllium",
+   "fields": [],
+   "numbers_in_quotation": false,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E1",
+   "cited_in_text": true
+  },
+  {
+   "id": "exercise",
+   "fields": [],
+   "numbers_in_quotation": false,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E1",
+   "cited_in_text": true
+  },
+  {
+   "id": "anc_us",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "anc_sg",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "fasting",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "type3",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "assay_bias",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "assay_harm",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "pct_us_12",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W5",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "us_2018",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "nla_fch",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "nla_fh",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "us_tg_hi",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "us_tg_ascvd",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "us_tg_vh",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "lab_des",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W5",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "lab_mild",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W5",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "lab_high",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W5",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "harvard_mild",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W4",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "quest_mod",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W5",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "opt_quest",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W5",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "diabetes",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "tg_ir",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "kidney",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "fatty_liver",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "cirrhosis",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "cirrhosis_2",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "horm_us",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "lamkin_mild",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W4",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "jp_fhbl",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "fhbl_pct",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "aace_ext",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "aace_vh",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "aace_h",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  }
+ ],
+ "numbers_in_text_without_a_row": [
+  "105 mg/dL"
+ ],
+ "citations_without_a_row": [],
+ "layout": [],
+ "summary": {
+  "rows": 84,
+  "proved_by_program": 77,
+  "quotation_not_found": 0,
+  "document_not_reachable": 4,
+  "number_not_in_quotation": 3,
+  "fields_wrong": 0,
+  "words": 1558
+ }
+}

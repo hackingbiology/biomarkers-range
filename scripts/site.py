@@ -29,7 +29,7 @@ def main() -> int:
         ("Catalog of values", f"{REPO}/blob/main/catalog/README.md", "Growing", f"{len(rows)} values for {len({r['measure'] for r in rows})} tests, each with who says it and for whom.", "Open the catalog"),
         ("Sources", f"{REPO}/blob/main/inventory/README.md", "Growing", f"{len(inventory)} sources and projects found, {used} in use, each with its limits.", "Open the inventory"),
         ("Optimal values for longevity", f"{REPO}/issues/7", "Being prepared", "What scientists, doctors and well-known voices call optimal, with their exact words, beside the official values.", "Follow the work"),
-        ("AI for Longevity Biomarkers", f"{REPO}/tree/main/ai4l-biomarkers/creation/hba1c", "First trial", "A review of one test, written by an AI, checked by a program and audited by another AI, after the open method AI4L of Forever Healthy. First test: HbA1c. No person has read it yet. Our proposal, not their product.", "Read the first review"),
+        ("AI for Longevity Biomarkers", f"{REPO}/tree/main/ai4l-biomarkers/creation", "First trials", "A review of one test, written by an AI, checked by a program and audited by another AI, after the open method AI4L of Forever Healthy. First tests: HbA1c and ApoB. No person has read them yet. Our proposal, not their product.", "Read the reviews"),
         ("United States, Europe, China", f"{REPO}/issues/3", "Planned", "The same tests compared between the three regions.", "Follow the work"),
         ("How we search", f"{REPO}/tree/main/method", "In use", "The questions we give to search engines and AIs, kept so that anyone can repeat them.", "Open the method"),
     ]

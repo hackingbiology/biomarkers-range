@@ -1,0 +1,1791 @@
+{
+ "note": "Leads only. Open every source again.",
+ "checked_before": [
+  {
+   "kind": "optimal",
+   "sex": "any",
+   "high": "60",
+   "unit": "mg/dL",
+   "said_by": "Peter Attia (Outlive / AMA #43) 2022 (ceiling ~60 mg/dL, target 30-40; lower is better, no biological floor)",
+   "url": "https://peterattiamd.com/early-and-aggressive-lowering-of-apob/",
+   "quote": "Peter views the “ceiling” to be ~60 milligrams per deciliter",
+   "note": "No lower bound: the source recommends going as low as possible."
+  },
+  {
+   "kind": "optimal",
+   "sex": "any",
+   "high": "40",
+   "unit": "mg/dL",
+   "said_by": "Peter Attia, Early and aggressive lowering of ApoB (The Drive show notes): ApoB below 40 mg/dL sustained over a long period linked to very low ASCVD odds",
+   "url": "https://peterattiamd.com/early-and-aggressive-lowering-of-apob/",
+   "quote": "ApoB below 40 milligrams per deciliter for a very long period of time",
+   "note": "Expert target, not a guideline threshold; the source reasons from Mendelian randomization and trial data."
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 18,
+   "low": "48.0",
+   "high": "137.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2011-2020P, 1573 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 18,
+   "age_to": 29,
+   "low": "43.92",
+   "high": "121.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2011-2020P, 459 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 30,
+   "age_to": 39,
+   "low": "46.0",
+   "high": "131.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2011-2020P, 301 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 40,
+   "age_to": 49,
+   "low": "53.93",
+   "high": "136.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2011-2020P, 308 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 50,
+   "age_to": 59,
+   "low": "54.93",
+   "high": "152.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2011-2020P, 239 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 60,
+   "age_to": 69,
+   "low": "58.94",
+   "high": "144.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2011-2020P, 180 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 18,
+   "low": "51.93",
+   "high": "146.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2011-2020P, 1481 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 18,
+   "age_to": 29,
+   "low": "45.0",
+   "high": "129.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2011-2020P, 429 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 30,
+   "age_to": 39,
+   "low": "57.94",
+   "high": "146.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2011-2020P, 309 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 40,
+   "age_to": 49,
+   "low": "60.94",
+   "high": "155.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2011-2020P, 273 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 50,
+   "age_to": 59,
+   "low": "63.94",
+   "high": "146.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2011-2020P, 213 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 60,
+   "age_to": 69,
+   "low": "55.94",
+   "high": "158.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2011-2020P, 162 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  }
+ ],
+ "steps_read": [],
+ "diseases_and_bodies_from_memory": [
+  {
+   "test": "apolipoprotein B",
+   "disease": "Cardiovascular Diseases",
+   "mesh_code": "D002318",
+   "role": [
+    "risk",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "European Society of Cardiology / European Atherosclerosis Society",
+     "short": "ESC/EAS",
+     "region": "europe",
+     "document": "Guidelines for the management of dyslipidaemias",
+     "year": 2019,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American College of Cardiology / American Heart Association",
+     "short": "ACC/AHA",
+     "region": "us",
+     "document": "Guideline on the Management of Blood Cholesterol",
+     "year": 2018,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Lipid Association",
+     "short": "NLA",
+     "region": "us",
+     "document": "Role of apolipoprotein B in the clinical management of cardiovascular risk in adults: expert clinical consensus",
+     "year": 2024,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Joint Committee on the Chinese Guidelines for Lipid Management",
+     "short": "JCCGLM",
+     "region": "china",
+     "document": "Chinese guidelines for lipid management",
+     "year": 2023,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world"
+   ]
+  }
+ ],
+ "steps_from_memory": [
+  {
+   "test": "apolipoprotein B",
+   "has_mild_form": false,
+   "steps": [
+    {
+     "name": "Elevated apoB (risk-enhancing factor)",
+     "kind": "disease",
+     "body": "AHA/ACC",
+     "year": 2018,
+     "meaning": "",
+     "sure": "sure"
+    }
+   ],
+   "debate": "No recognised mild form or full ladder. AHA/ACC (2018) uses one line as a risk enhancer, not a disease. ESC/EAS (2019) gives secondary goals that vary with cardiovascular risk."
+  }
+ ],
+ "persons_from_memory": [
+  {
+   "test": "ApoB",
+   "person": "Peter Attia",
+   "role": "doctor",
+   "low": 20,
+   "high": 30,
+   "unit": "mg/dL",
+   "for_whom": "Adults aiming to prevent atherosclerosis over a lifetime; his more aggressive view",
+   "where_said": "Book: Outlive",
+   "year": 2023,
+   "sells": "Runs a paid medical practice; co-founder of Biograph (testing clinic); has supplement company ties",
+   "sure": "probable"
+  }
+ ],
+ "specific_questions": [
+  {
+   "place": "CN",
+   "way": "memory",
+   "answer": {
+    "bodies": [
+     {
+      "name": "中国血脂管理指南修订联合专家委员会(国家心血管病专家委员会、中华医学会心血管病学分会等多学会联合)",
+      "short": "血脂指南联合专家委员会",
+      "document": "中国血脂管理指南(2023年)",
+      "year": 2023,
+      "steps": [
+       "normal",
+       "goal (apoB as a secondary or additional target in selected patients; whether a numeric goal is stated needs checking)"
+      ],
+      "relation": "National guideline and successor to the 2016 revision. The reference range is probably carried over from earlier Chinese guidelines; the role of apoB as a target is probably informed by ESC/EAS and similar international guidelines.",
+      "sure": "probable"
+     },
+     {
+      "name": "中国成人血脂异常防治指南修订联合委员会",
+      "short": "2016年血脂指南修订联合委员会",
+      "document": "中国成人血脂异常防治指南(2016年修订版)",
+      "year": 2016,
+      "steps": [
+       "normal"
+      ],
+      "relation": "Earlier national guideline, replaced by the 2023 version but still quoted. It describes a usual apoB range, probably from Chinese population or laboratory data; its formal lipid strata mainly concern cholesterol fractions and triglycerides, not apoB.",
+      "sure": "probable"
+     },
+     {
+      "name": "中华医学会心血管病学分会",
+      "short": "CSC",
+      "document": "中国血脂管理指南(2023年), as a participating society; also 超高危动脉粥样硬化性心血管疾病患者血脂管理中国专家共识 (2020)",
+      "year": 2023,
+      "steps": [
+       "goal (check whether apoB is included)"
+      ],
+      "relation": "The society that represents the disease. It adopts the joint national guideline; I do not remember a separate apoB value of its own. The 2020 consensus focuses mainly on LDL-C.",
+      "sure": "probable"
+     },
+     {
+      "name": "中华人民共和国国家卫生健康委员会",
+      "short": "国家卫生健康委 / NHC",
+      "document": "No specific apoB document remembered; check the WS/T health industry standards on reference intervals for clinical biochemistry",
+      "year": 0,
+      "steps": [],
+      "relation": "The ministry responsible for health standards. I do not remember an apoB decision value of its own; practice probably relies on the joint national lipid guideline.",
+      "sure": "guess"
+     },
+     {
+      "name": "中华医学会检验医学分会",
+      "short": "CSLM",
+      "document": "中国临床血脂检测指南 (with other laboratory bodies; exact authorship to be checked)",
+      "year": 2022,
+      "steps": [
+       "normal"
+      ],
+      "relation": "Laboratory guidance on measuring and reporting lipids, including apoB. Its reference or decision values are probably aligned with the national lipid guidelines.",
+      "sure": "probable"
+     },
+     {
+      "name": "中华医学会内分泌学分会",
+      "short": "CSE",
+      "document": "Expert consensus on lipid management in patients with diabetes (中国2型糖尿病合并血脂异常防治专家共识, 2017年修订版, and later update)",
+      "year": 2017,
+      "steps": [
+       "goal (check whether apoB is included)"
+      ],
+      "relation": "Applies to cardiovascular risk in diabetes only. Any apoB goal is probably adapted from national or international guidelines.",
+      "sure": "guess"
+     }
+    ],
+    "words_to_search": [
+     "载脂蛋白B 参考范围 中国血脂管理指南 2023",
+     "载脂蛋白B 目标值 动脉粥样硬化性心血管疾病",
+     "ApoB 次要靶点 血脂管理",
+     "载脂蛋白B 合适水平 升高 切点",
+     "中国血脂管理指南(2023年)",
+     "中国血脂管理指南(基层版2024年)",
+     "中国成人血脂异常防治指南(2016年修订版)",
+     "中国临床血脂检测指南 载脂蛋白B",
+     "血清载脂蛋白B 参考区间 卫生行业标准 WS/T",
+     "糖尿病患者血脂管理 专家共识 载脂蛋白B",
+     "Chinese guideline for lipid management 2023 apolipoprotein B",
+     "apolipoprotein B reference interval Chinese adults",
+     "apoB target ASCVD China expert consensus"
+    ],
+    "remarks": "From memory only, not searched; titles, years, issuing bodies and steps must be checked against the original documents. Chinese guidelines use LDL-C as the primary target and non-HDL-C as the main secondary target; apoB has a more limited role. I do not remember any Chinese body defining separate high normal, mild or danger steps for apoB. A normal range is a laboratory or population reference, not a treatment goal, so the two should be recorded separately. The values concern atherosclerotic cardiovascular disease (动脉粥样硬化性心血管疾病, ASCVD) and dyslipidaemia, not all diseases under MeSH D002318. Newer documents may exist that I do not know. Hong Kong, Macao and Taiwan are not covered."
+   }
+  },
+  {
+   "place": "EUROPE",
+   "way": "memory",
+   "answer": {
+    "bodies": [
+     {
+      "name": "European Society of Cardiology",
+      "short": "ESC",
+      "document": "ESC/EAS Guidelines for the management of dyslipidaemias: lipid modification to reduce cardiovascular risk (European Heart Journal; issued jointly with EAS)",
+      "year": 2019,
+      "steps": [
+       "goal (secondary goals by cardiovascular risk category: very high, high, moderate)",
+       "disease (risk-modifying level: a markedly raised value used as an alternative to LDL cholesterol when classifying risk)"
+      ],
+      "relation": "own value, set jointly with the European Atherosclerosis Society; apoB goals are aligned with the LDL cholesterol goals",
+      "sure": "sure"
+     },
+     {
+      "name": "European Atherosclerosis Society",
+      "short": "EAS",
+      "document": "ESC/EAS Guidelines for the management of dyslipidaemias: lipid modification to reduce cardiovascular risk (also published in Atherosclerosis; issued jointly with ESC)",
+      "year": 2019,
+      "steps": [
+       "goal (secondary goals by cardiovascular risk category: very high, high, moderate)"
+      ],
+      "relation": "own value, set jointly with the European Society of Cardiology",
+      "sure": "sure"
+     },
+     {
+      "name": "European Society of Cardiology and European Atherosclerosis Society",
+      "short": "ESC/EAS",
+      "document": "Focused Update of the 2019 ESC/EAS Guidelines for the management of dyslipidaemias",
+      "year": 2025,
+      "steps": [
+       "goal (I recall no new apoB goals; the 2019 ones appear to remain in force)"
+      ],
+      "relation": "own document, updates selected sections of the 2019 guideline; the apoB goals are taken over from 2019",
+      "sure": "probable"
+     },
+     {
+      "name": "European Society of Cardiology, with the European Association of Preventive Cardiology and other societies",
+      "short": "ESC/EAPC",
+      "document": "ESC Guidelines on cardiovascular disease prevention in clinical practice",
+      "year": 2021,
+      "steps": [
+       "goal (apoB is discussed as an alternative or secondary measure; LDL cholesterol is the primary target)"
+      ],
+      "relation": "taken from the 2019 ESC/EAS dyslipidaemia guidelines",
+      "sure": "probable"
+     },
+     {
+      "name": "European Society of Cardiology, developed with the European Association for the Study of Diabetes",
+      "short": "ESC/EASD",
+      "document": "ESC Guidelines on diabetes, pre-diabetes, and cardiovascular diseases developed in collaboration with the EASD",
+      "year": 2019,
+      "steps": [
+       "goal (secondary goal in people with diabetes)"
+      ],
+      "relation": "aligned with the 2019 ESC/EAS dyslipidaemia guidelines; replaced by the 2023 ESC guideline on cardiovascular disease in diabetes, whose apoB content I do not recall firmly",
+      "sure": "guess"
+     },
+     {
+      "name": "European Atherosclerosis Society and European Federation of Clinical Chemistry and Laboratory Medicine",
+      "short": "EAS/EFLM",
+      "document": "Joint consensus statements on fasting and non-fasting lipid profiles (2016) and on quantifying atherogenic lipoproteins (2018)",
+      "year": 2016,
+      "steps": [
+       "high normal or abnormal (laboratory flagging level for reports, fasting and non-fasting)",
+       "goal (the 2018 statement discusses apoB in relation to treatment targets)"
+      ],
+      "relation": "own consensus flagging values for laboratory reports; treatment goals refer to the ESC/EAS guidelines",
+      "sure": "probable"
+     }
+    ],
+    "words_to_search": [
+     "apolipoprotein B",
+     "apoB",
+     "ESC/EAS guidelines dyslipidaemias apoB goal",
+     "apoB secondary goal very high risk high risk moderate risk",
+     "2025 focused update ESC/EAS dyslipidaemias apolipoprotein B",
+     "ESC guidelines cardiovascular disease prevention apolipoprotein B",
+     "EAS EFLM consensus non-fasting lipid profile abnormal concentrations apolipoprotein B",
+     "EAS EFLM quantifying atherogenic lipoproteins apoB non-HDL cholesterol",
+     "apolipoprotein B desirable concentration cut-point Europe",
+     "apolipoprotein B treatment target cardiovascular risk European Society of Cardiology"
+    ],
+    "remarks": "From memory, not checked. The society representing the disease is the ESC; for lipids it acts with the EAS. I know of no European Union ministry or agency that sets a clinical apoB value: the European Commission does not issue such guidelines, and the European Medicines Agency (EMA) regulates medicines and, as far as I recall, sets no clinical apoB threshold. National bodies are left out because the place is Europe as a whole. The ESC/EAS documents mainly define goals by risk category; I recall no full ladder of normal, high normal, mild, disease and danger for apoB, and no danger value. Laboratories may also print reference intervals from the test manufacturer or population studies, which are not treatment goals. Documents newer than those listed may exist; check the ESC and EAS guideline lists for the current version."
+   }
+  },
+  {
+   "place": "EUROPE",
+   "way": "web",
+   "answer": {
+    "rows": [
+     {
+      "test": "apolipoprotein B",
+      "step": "goal",
+      "name_of_step": "ApoB secondary goal, very-high risk",
+      "low": null,
+      "high": 65,
+      "unit": "mg/dL",
+      "included": "\"<65\": upper bound not included",
+      "for_whom": "people at very-high total cardiovascular risk (primary or secondary prevention)",
+      "mild_means": null,
+      "body": "European Society of Cardiology (ESC) / European Atherosclerosis Society (EAS)",
+      "document": "2019 ESC/EAS Guidelines for the management of dyslipidaemias: lipid modification to reduce cardiovascular risk",
+      "year": 2019,
+      "url": "https://academic.oup.com/eurheartj/article/41/1/111/5556353",
+      "quote": "ApoB <65 mg/dL, <80 mg/dL, and <100 mg/dL in very-high, high, and moderate total CV risk, respectively.",
+      "relation": "own value"
+     },
+     {
+      "test": "apolipoprotein B",
+      "step": "goal",
+      "name_of_step": "ApoB secondary goal, high risk",
+      "low": null,
+      "high": 80,
+      "unit": "mg/dL",
+      "included": "\"<80\": upper bound not included",
+      "for_whom": "people at high total cardiovascular risk",
+      "mild_means": null,
+      "body": "European Society of Cardiology (ESC) / European Atherosclerosis Society (EAS)",
+      "document": "2019 ESC/EAS Guidelines for the management of dyslipidaemias: lipid modification to reduce cardiovascular risk",
+      "year": 2019,
+      "url": "https://academic.oup.com/eurheartj/article/41/1/111/5556353",
+      "quote": "ApoB <65 mg/dL, <80 mg/dL, and <100 mg/dL in very-high, high, and moderate total CV risk, respectively.",
+      "relation": "own value"
+     },
+     {
+      "test": "apolipoprotein B",
+      "step": "goal",
+      "name_of_step": "ApoB secondary goal, moderate risk",
+      "low": null,
+      "high": 100,
+      "unit": "mg/dL",
+      "included": "\"<100\": upper bound not included",
+      "for_whom": "people at moderate total cardiovascular risk",
+      "mild_means": null,
+      "body": "European Society of Cardiology (ESC) / European Atherosclerosis Society (EAS)",
+      "document": "2019 ESC/EAS Guidelines for the management of dyslipidaemias: lipid modification to reduce cardiovascular risk",
+      "year": 2019,
+      "url": "https://academic.oup.com/eurheartj/article/41/1/111/5556353",
+      "quote": "ApoB <65 mg/dL, <80 mg/dL, and <100 mg/dL in very-high, high, and moderate total CV risk, respectively.",
+      "relation": "own value"
+     },
+     {
+      "test": "apolipoprotein B",
+      "step": "mild",
+      "name_of_step": "abnormal value to be flagged on the laboratory report (the document does not call it mild; step assigned by the cataloguer)",
+      "low": 1.0,
+      "high": null,
+      "unit": "g/L",
+      "included": "\"≥1.0 g/L (100 mg/dL)\": lower bound included",
+      "for_whom": "non-fasting samples; Table 5 of the document gives the same value for fasting samples",
+      "mild_means": "risk_of_disease",
+      "body": "European Atherosclerosis Society (EAS) / European Federation of Clinical Chemistry and Laboratory Medicine (EFLM)",
+      "document": "Fasting is not routinely required for determination of a lipid profile: clinical and laboratory implications including flagging at desirable concentration cut-points (joint consensus statement)",
+      "year": 2016,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4929379",
+      "quote": "apolipoprotein B ≥1.0 g/L (100 mg/dL), and lipoprotein(a) ≥50 mg/dL (80th percentile)",
+      "relation": "adopts the value of earlier guidelines and consensus statements (the document says its cut-points are \"defined by guidelines and consensus statements\"; it cites EAS and ESC/EAS papers among others)"
+     },
+     {
+      "test": "lipoprotein(a)",
+      "step": "mild",
+      "name_of_step": "abnormal value to be flagged on the laboratory report (step assigned by the cataloguer)",
+      "low": 50,
+      "high": null,
+      "unit": "mg/dL",
+      "included": "\"≥50 mg/dL\": lower bound included",
+      "for_whom": "non-fasting samples; Table 5 of the document gives the same value for fasting samples",
+      "mild_means": "risk_of_disease",
+      "body": "European Atherosclerosis Society (EAS) / European Federation of Clinical Chemistry and Laboratory Medicine (EFLM)",
+      "document": "Fasting is not routinely required for determination of a lipid profile: clinical and laboratory implications including flagging at desirable concentration cut-points (joint consensus statement)",
+      "year": 2016,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4929379",
+      "quote": "apolipoprotein B ≥1.0 g/L (100 mg/dL), and lipoprotein(a) ≥50 mg/dL (80th percentile)",
+      "relation": "adopts the value of earlier guidelines and consensus statements (the document says its cut-points are \"defined by guidelines and consensus statements\"; it cites the 2010 EAS Lp(a) paper among others)"
+     },
+     {
+      "test": "lipoprotein(a)",
+      "step": "danger",
+      "name_of_step": "very high cardiovascular risk, separate referral",
+      "low": 150,
+      "high": null,
+      "unit": "mg/dL",
+      "included": "\">150 mg/dL\": lower bound not included",
+      "for_whom": "anyone with this laboratory result",
+      "mild_means": null,
+      "body": "European Atherosclerosis Society (EAS) / European Federation of Clinical Chemistry and Laboratory Medicine (EFLM)",
+      "document": "Fasting is not routinely required for determination of a lipid profile: clinical and laboratory implications including flagging at desirable concentration cut-points (joint consensus statement)",
+      "year": 2016,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4929379",
+      "quote": "lipoprotein(a) >150 mg/dL (99th percentile) for very high cardiovascular risk.",
+      "relation": "not stated"
+     },
+     {
+      "test": "lipoprotein(a)",
+      "step": "danger",
+      "name_of_step": "extremely high Lp(a) (step assigned by the cataloguer)",
+      "low": 180,
+      "high": null,
+      "unit": "mg/dL",
+      "included": "\">180 mg/dL (>430 nmol/L)\" in section 5.3.4: not included; the recommendations in section 5.5 write \"≥180 mg/dL (≥430 nmol/L)\"",
+      "for_whom": "adults",
+      "mild_means": null,
+      "body": "European Society of Cardiology (ESC) / European Atherosclerosis Society (EAS)",
+      "document": "2019 ESC/EAS Guidelines for the management of dyslipidaemias: lipid modification to reduce cardiovascular risk",
+      "year": 2019,
+      "url": "https://academic.oup.com/eurheartj/article/41/1/111/5556353",
+      "quote": "people with extremely high Lp(a) levels >180 mg/dL (>430 nmol/L) may have an increased lifetime risk of ASCVD",
+      "relation": "not stated"
+     },
+     {
+      "test": "lipoprotein(a)",
+      "step": "normal",
+      "name_of_step": "\"rule out\" risk (the document does not use the word normal)",
+      "low": null,
+      "high": 30,
+      "unit": "mg/dL",
+      "included": "\"<30 mg/dL or <75 nmol/L\": upper bound not included",
+      "for_whom": "adults",
+      "mild_means": null,
+      "body": "European Atherosclerosis Society (EAS)",
+      "document": "Lipoprotein(a) in atherosclerotic cardiovascular disease and aortic stenosis: a European Atherosclerosis Society consensus statement",
+      "year": 2022,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9639807/",
+      "quote": "Lp(a) cut-offs to ‘rule out’ (<30 mg/dL or <75 nmol/L) or ‘rule-in’ (>50 mg/dL or >125 nmol/L) risk.",
+      "relation": "own value"
+     },
+     {
+      "test": "lipoprotein(a)",
+      "step": "high_normal",
+      "name_of_step": "grey zone (step assigned by the cataloguer)",
+      "low": 30,
+      "high": 50,
+      "unit": "mg/dL",
+      "included": "\"30–50 mg/dL; 75–125 nmol/l\": inclusion of the bounds not stated",
+      "for_whom": "adults, weighed together with other risk factors",
+      "mild_means": null,
+      "body": "European Atherosclerosis Society (EAS)",
+      "document": "Lipoprotein(a) in atherosclerotic cardiovascular disease and aortic stenosis: a European Atherosclerosis Society consensus statement",
+      "year": 2022,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9639807/",
+      "quote": "The interim grey zone (i.e. 30–50 mg/dL; 75–125 nmol/l) is relevant when considering Lp(a)-attributable risk",
+      "relation": "own value"
+     },
+     {
+      "test": "lipoprotein(a)",
+      "step": "mild",
+      "name_of_step": "\"rule-in\" risk (step assigned by the cataloguer)",
+      "low": 50,
+      "high": null,
+      "unit": "mg/dL",
+      "included": "\">50 mg/dL or >125 nmol/L\": lower bound not included; a recommendation box in the same document writes \"≥50 mg/dL; 125 nmol/L\"",
+      "for_whom": "adults",
+      "mild_means": "risk_of_disease",
+      "body": "European Atherosclerosis Society (EAS)",
+      "document": "Lipoprotein(a) in atherosclerotic cardiovascular disease and aortic stenosis: a European Atherosclerosis Society consensus statement",
+      "year": 2022,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9639807/",
+      "quote": "Lp(a) cut-offs to ‘rule out’ (<30 mg/dL or <75 nmol/L) or ‘rule-in’ (>50 mg/dL or >125 nmol/L) risk.",
+      "relation": "own value"
+     },
+     {
+      "test": "lipoprotein(a)",
+      "step": "danger",
+      "name_of_step": "very high Lp(a), lifetime risk equivalent to untreated heterozygous familial hypercholesterolaemia (step assigned by the cataloguer)",
+      "low": 180,
+      "high": null,
+      "unit": "mg/dL",
+      "included": "\">180 mg/dL or >430 nmol/L\": lower bound not included",
+      "for_whom": "adults",
+      "mild_means": null,
+      "body": "European Atherosclerosis Society (EAS)",
+      "document": "Lipoprotein(a) in atherosclerotic cardiovascular disease and aortic stenosis: a European Atherosclerosis Society consensus statement",
+      "year": 2022,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9639807/",
+      "quote": "Very high Lp(a) levels (>180 mg/dL or >430 nmol/L) also identify individuals with lifetime ASCVD risk",
+      "relation": "not stated"
+     },
+     {
+      "test": "lipoprotein(a)",
+      "step": "high_normal",
+      "name_of_step": "risk increases slightly (step assigned by the cataloguer)",
+      "low": 30,
+      "high": 50,
+      "unit": "mg/dL",
+      "included": "\"30 mg/dL (62 nmol/L) to 50 mg/dL (105 nmol/L)\": inclusion of the bounds not stated",
+      "for_whom": "adults",
+      "mild_means": null,
+      "body": "European Society of Cardiology (ESC) / European Atherosclerosis Society (EAS)",
+      "document": "2025 Focused Update of the 2019 ESC/EAS Guidelines for the management of dyslipidaemias",
+      "year": 2025,
+      "url": "https://academic.oup.com/eurheartj/article/46/42/4359/8234482",
+      "quote": "Risk from high Lp(a) increases slightly at levels of 30 mg/dL (62 nmol/L) to 50 mg/dL (105 nmol/L)",
+      "relation": "not stated"
+     },
+     {
+      "test": "lipoprotein(a)",
+      "step": "mild",
+      "name_of_step": "elevated Lp(a), risk modifier (step assigned by the cataloguer)",
+      "low": 50,
+      "high": null,
+      "unit": "mg/dL",
+      "included": "\">50 mg/dL (>105 nmol/L)\" in Box 1: lower bound not included; section 6 writes \">50 mg/dL (≥105 nmol/L)\"",
+      "for_whom": "adults, especially at moderate risk or near a treatment threshold",
+      "mild_means": "risk_of_disease",
+      "body": "European Society of Cardiology (ESC) / European Atherosclerosis Society (EAS)",
+      "document": "2025 Focused Update of the 2019 ESC/EAS Guidelines for the management of dyslipidaemias",
+      "year": 2025,
+      "url": "https://academic.oup.com/eurheartj/article/46/42/4359/8234482",
+      "quote": "Elevated Lp(a) [>50 mg/dL (>105 nmol/L)].",
+      "relation": "not stated"
+     }
+    ],
+    "used_by_the_state": "No apolipoprotein B value set or adopted by an EU institution was confirmed. The European Medicines Agency page for its lipid medicines guideline (Revision 3, in effect since 01/01/2017) shows no apoB value, but the guideline PDF could not be read: https://www.ema.europa.eu/en/clinical-investigation-medicinal-products-treatment-lipid-disorders-scientific-guideline . The European Commission page says EU ministers approved a Council recommendation on cardiovascular health checks on 8 December 2026; that page names neither apoB nor any blood test value, and the recommendation text could not be read: https://health.ec.europa.eu/non-communicable-diseases/cardiovascular-health_en . Search summaries of the September 2026 proposal mention a lipid profile and one lipoprotein(a) measurement, not apoB; this was not checked in the document.",
+    "disagreements": [
+     "Older and newer European apoB goals: the 2016 EAS/EFLM statement (Table 6, https://pmc.ncbi.nlm.nih.gov/articles/PMC4929379) reproduces the earlier ESC/EAS goals of <80 mg/dL for very high risk and <100 mg/dL for high risk. The 2019 guideline lowered them to <65 and <80 mg/dL.",
+     "United States, secondary source only: HCPLive reports on the 2026 ACC/AHA guideline: \"Numeric apoB goals conveniently align with LDL targets: less than 55, 70, or 90 mg/dL, depending on risk category.\" (https://www.hcplive.com/view/expert-insights-lp-a-and-apob-in-the-2026-dyslipidemia-guidelines). These differ from the ESC/EAS <65, <80 and <100 mg/dL. The guideline itself refused access.",
+     "Lipoprotein(a) in nmol/L: ESC/EAS 2025 pairs 50 mg/dL with 105 nmol/L and 30 mg/dL with 62 nmol/L; EAS 2022 pairs them with 125 and 75 nmol/L. A 2026 review reports that ACC/AHA 2026 uses \"≥ 125 nmol/L or ≥50 mg/dL\" (https://www.mdpi.com/2075-1729/16/9/1470).",
+     "Very high lipoprotein(a): EAS/EFLM 2016 uses >150 mg/dL; ESC/EAS 2019 and EAS 2022 use >180 mg/dL.",
+     "Not independent confirmations: EAS is a co-author of every document in the rows. The EAS 2022 statement says the 2010 EAS statement gave European and US guidelines the basis for the 50 mg/dL lipoprotein(a) threshold."
+    ],
+    "not_found": [
+     "A normal, high normal, low normal or disease-defining apoB value for cardiovascular disease in a European document. The 2016 flag at ≥1.0 g/L is the nearest; no normal value was derived from it.",
+     "A danger value for high apoB. The 2016 statement lists only a very low value (<10 mg/dL, suspected genetic abetalipoproteinaemia), which is not cardiovascular disease and has no row.",
+     "A new apoB goal in the 2025 Focused Update: none was seen in the parts read. ESC says the LDL-C goals are unchanged from 2019, but no explicit statement on the apoB goals was found, so their continued force is inferred.",
+     "The apoB values in the 2021 ESC Guidelines on cardiovascular disease prevention (Table 10 and section 4.6.1.4): the parts opened did not contain them.",
+     "Decision thresholds in the EAS/EFLM paper on quantifying atherogenic lipoproteins: only the abstract was readable, without apoB numbers.",
+     "Quotes were returned by a page-reading tool that limits their length, so several are parts of longer sentences. Compare them with the original page before publication.",
+     "The definitions of very-high, high and moderate risk in the 2019 guideline (Table 4 is an image)."
+    ],
+    "refused": [
+     "https://www.degruyterbrill.com/document/doi/10.1515/cclm-2019-1253/html (HTTP 405)",
+     "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001423 (HTTP 403)",
+     "https://professional.heart.org/en/science-news/2026-guideline-on-the-management-of-dyslipidemia/top-things-to-know (HTTP 403)",
+     "https://ricerca.univaq.it/bitstream/11697/169898/1/203%20-%20Eur%20Heart%20J%202021%20ESC%20Guidelines.pdf (HTTP 403)",
+     "https://tga.gov.au/sites/default/files/2024-06/guideline-clinical-investigation-medicinal-products-treatment-lipid-disorders-ema.pdf (HTTP 403)",
+     "https://www.escardio.org/Councils/Council-for-Cardiology-Practice-(CCP)/News/comments-on-the-2019-esc-eas-guidelines-on-dyslipidemias (HTTP 404)",
+     "https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-clinical-investigation-medicinal-products-treatment-lipid-disorders_en.pdf (opened, PDF text not readable)",
+     "https://ema.europa.eu/en/documents/scientific-guideline/draft-guideline-clinical-investigation-medicinal-products-treatment-lipid-disorders-revision-1-and-2_en.pdf (opened, PDF text not readable)",
+     "https://data.consilium.europa.eu/doc/document/ST-15382-2026-INIT/en/pdf (opened, PDF text not readable)",
+     "https://data.consilium.europa.eu/doc/document/ST-13701-2026-ADD-1/en/pdf (opened, PDF text not readable)",
+     "https://openaccess.sgul.ac.uk/id/eprint/111671/ (EAS/EFLM paper, PDF text not readable)",
+     "https://pure.eur.nl/ws/files/229107946/ehaf919.pdf (opened, PDF text not readable)",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A52026DC0481 (empty page)",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=COM:2025:1024:FIN&qid=1518252661475 (empty page)",
+     "https://europa.eu/newsroom/ecpc-failover/pdf/qanda-26-1860_en.pdf (redirects to a not-found page)",
+     "https://academic.oup.com/eurjpc/advance-article/doi/10.1093/eurjpc/zwag413/8759025 (abstract only)"
+    ],
+    "searches": [
+     "2019 ESC/EAS Guidelines management of dyslipidaemias ApoB goals <65 mg/dL <80 mg/dL <100 mg/dL very-high high moderate risk full text",
+     "2025 Focused Update ESC/EAS Guidelines dyslipidaemias apolipoprotein B lipoprotein(a) 50 mg/dL 105 nmol/L risk enhancer",
+     "EAS EFLM consensus apolipoprotein B desirable concentration cut-off flagging laboratory reports mg/dL g/L atherogenic lipoproteins",
+     "European Commission OR EMA guideline lipid disorders apolipoprotein B cardiovascular target value European Union health policy",
+     "apoB goals disagreement ESC/EAS 2019 vs National Lipid Association 2024 consensus vs ACC/AHA apoB thresholds 60 70 90 mg/dL",
+     "EAS consensus statement 2022 lipoprotein(a) 30 mg/dL 50 mg/dL 75 nmol/L 125 nmol/L rule out rule in grey zone",
+     "2026 ACC/AHA dyslipidemia guideline apoB goal <55 mg/dL <70 mg/dL <90 mg/dL very high risk Lp(a) 125 nmol/L comparison with ESC/EAS",
+     "European Society of Cardiology 2026 guidelines apolipoprotein B goal new dyslipidaemia OR prevention guideline 2026 apoB target",
+     "2021 ESC Guidelines on cardiovascular disease prevention apolipoprotein B goals <65 <80 <100 mg/dL non-HDL-C secondary goals text",
+     "European Union \"Safe Hearts Plan\" cardiovascular health plan cholesterol lipoprotein(a) apolipoprotein B screening ESC guidelines European Commission",
+     "European Commission September 2026 recommendation cardiovascular health checks protocol lipid lipoprotein(a) apolipoprotein B COM(2026) 481"
+    ]
+   }
+  },
+  {
+   "place": "IT",
+   "way": "memory",
+   "answer": {
+    "bodies": [
+     {
+      "name": "Società Italiana di Cardiologia",
+      "short": "SIC",
+      "document": "Adozione e diffusione in Italia delle linee guida ESC/EAS sulle dislipidemie (traduzione italiana pubblicata, per quanto ricordo, sul Giornale Italiano di Cardiologia)",
+      "year": 2019,
+      "steps": [
+       "goal"
+      ],
+      "relation": "Taken from the European Society of Cardiology / European Atherosclerosis Society (ESC/EAS); apoB is a secondary goal by cardiovascular risk category, not an own Italian value",
+      "sure": "probable"
+     },
+     {
+      "name": "Associazione Nazionale Medici Cardiologi Ospedalieri",
+      "short": "ANMCO",
+      "document": "Documenti di consenso intersocietari su ipercolesterolemia e rischio cardiovascolare (titolo esatto e anno da verificare)",
+      "year": 2016,
+      "steps": [
+       "goal"
+      ],
+      "relation": "Taken from ESC/EAS; joint documents with other Italian societies, focused mainly on LDL cholesterol, with apoB in a secondary role if present",
+      "sure": "probable"
+     },
+     {
+      "name": "Società Italiana per lo Studio dell'Aterosclerosi",
+      "short": "SISA",
+      "document": "Documenti e raccomandazioni sulla gestione delle dislipidemie, in linea con ESC/EAS (titolo esatto e anno non ricordati)",
+      "year": 0,
+      "steps": [
+       "goal"
+      ],
+      "relation": "Taken from ESC/EAS; SISA is the Italian society for atherosclerosis and lipid disorders",
+      "sure": "probable"
+     },
+     {
+      "name": "Società Italiana di Biochimica Clinica e Biologia Molecolare Clinica",
+      "short": "SIBioC",
+      "document": "Raccomandazioni sulla refertazione del profilo lipidico e sui valori desiderabili nel referto di laboratorio (titolo esatto e anno da verificare)",
+      "year": 0,
+      "steps": [
+       "normal",
+       "goal"
+      ],
+      "relation": "Probably adapted from the European consensus of the European Atherosclerosis Society and the European Federation of Clinical Chemistry and Laboratory Medicine (EAS/EFLM) and from ESC/EAS; whether apoB has its own reporting limit is to be checked",
+      "sure": "guess"
+     },
+     {
+      "name": "Istituto Superiore di Sanità - Sistema Nazionale Linee Guida",
+      "short": "ISS-SNLG",
+      "document": "Progetto Cuore, carte del rischio cardiovascolare e punteggio individuale; the SNLG is the national repository for guidelines",
+      "year": 0,
+      "steps": [],
+      "relation": "National body for guidelines; I remember no apoB value of its own. The Progetto Cuore risk tools use total and HDL cholesterol, not apoB",
+      "sure": "probable"
+     },
+     {
+      "name": "Agenzia Italiana del Farmaco",
+      "short": "AIFA",
+      "document": "Nota 13 (rimborsabilità dei farmaci ipolipemizzanti)",
+      "year": 0,
+      "steps": [],
+      "relation": "National medicines agency; its reimbursement rule uses LDL cholesterol targets by risk level, derived from European guidelines. I remember no apoB value in it",
+      "sure": "probable"
+     },
+     {
+      "name": "European Society of Cardiology / European Atherosclerosis Society",
+      "short": "ESC/EAS",
+      "document": "2019 ESC/EAS Guidelines for the management of dyslipidaemias: lipid modification to reduce cardiovascular risk (in italiano: Linee guida ESC/EAS per il trattamento delle dislipidemie); a focused update followed in 2025",
+      "year": 2019,
+      "steps": [
+       "goal"
+      ],
+      "relation": "Own value; not an Italian body, but the source mostly used in Italian practice. Gives secondary apoB goals by risk category",
+      "sure": "sure"
+     }
+    ],
+    "words_to_search": [
+     "apolipoproteina B valori di riferimento",
+     "apolipoproteina B rischio cardiovascolare linee guida",
+     "ApoB obiettivo terapeutico rischio cardiovascolare molto alto",
+     "apoB target dislipidemie linee guida ESC/EAS italiano",
+     "linee guida ESC/EAS dislipidemie Giornale Italiano di Cardiologia",
+     "documento di consenso ANMCO ipercolesterolemia rischio cardiovascolare",
+     "SISA raccomandazioni dislipidemie apolipoproteina B",
+     "SIBioC refertazione profilo lipidico valori desiderabili apolipoproteina B",
+     "Sistema Nazionale Linee Guida dislipidemie prevenzione cardiovascolare",
+     "Nota 13 AIFA ipolipemizzanti",
+     "malattie cardiovascolari apolipoproteina B valori soglia"
+    ],
+    "remarks": "From memory only, nothing was searched. I do not recall any Italian body that sets its own apoB value for cardiovascular disease; practice appears to follow ESC/EAS. ApoB is a marker of risk and a secondary treatment goal, not a test that diagnoses cardiovascular disease, so I know of no steps for mild form, disease or danger. Italian laboratories often print their own reference interval, from the assay manufacturer or a population study, which differs from a treatment goal. A year of 0 means I do not remember the year; an empty steps list means I remember no apoB step from that body. Check whether the 2025 ESC/EAS focused update changed anything on apoB, and whether an Italian translation or newer Italian document exists."
+   }
+  },
+  {
+   "place": "US",
+   "way": "memory",
+   "answer": {
+    "bodies": [
+     {
+      "name": "American College of Cardiology / American Heart Association",
+      "short": "ACC/AHA",
+      "document": "2018 AHA/ACC/multisociety Guideline on the Management of Blood Cholesterol",
+      "year": 2018,
+      "steps": [
+       "high normal"
+      ],
+      "relation": "Own value, issued jointly with other societies. It is a risk-enhancing factor, mainly relevant when triglycerides are raised, not a disease cutoff or a formal treatment goal. The step label is the closest fit.",
+      "sure": "sure"
+     },
+     {
+      "name": "American College of Cardiology / American Heart Association",
+      "short": "ACC/AHA",
+      "document": "2019 ACC/AHA Guideline on the Primary Prevention of Cardiovascular Disease",
+      "year": 2019,
+      "steps": [
+       "high normal"
+      ],
+      "relation": "Adopted from the 2018 AHA/ACC/multisociety cholesterol guideline, as a risk-enhancing factor",
+      "sure": "sure"
+     },
+     {
+      "name": "American College of Cardiology / American Heart Association",
+      "short": "ACC/AHA",
+      "document": "Newer ACC/AHA multisociety dyslipidemia guideline, understood to replace the 2018 cholesterol guideline; exact title and content to be checked",
+      "year": 2026,
+      "steps": [
+       "goal"
+      ],
+      "relation": "Probably its own value, issued jointly with other societies",
+      "sure": "guess"
+     },
+     {
+      "name": "National Lipid Association",
+      "short": "NLA",
+      "document": "Role of apolipoprotein B in the clinical management of dyslipidemia in adults: an expert clinical consensus from the National Lipid Association",
+      "year": 2024,
+      "steps": [
+       "goal"
+      ],
+      "relation": "Own expert consensus; treatment thresholds by risk group, aligned with LDL-C and non-HDL-C thresholds and population data",
+      "sure": "probable"
+     },
+     {
+      "name": "National Lipid Association",
+      "short": "NLA",
+      "document": "National Lipid Association Recommendations for Patient-Centered Management of Dyslipidemia: Part 1",
+      "year": 2015,
+      "steps": [
+       "goal"
+      ],
+      "relation": "Own value; apolipoprotein B as an optional secondary target, by risk group",
+      "sure": "sure"
+     },
+     {
+      "name": "American Association of Clinical Endocrinologists / American College of Endocrinology (now American Association of Clinical Endocrinology)",
+      "short": "AACE/ACE",
+      "document": "Guidelines for Management of Dyslipidemia and Prevention of Cardiovascular Disease",
+      "year": 2017,
+      "steps": [
+       "goal"
+      ],
+      "relation": "Own value; goals by risk category. Later AACE documents may differ and should be checked.",
+      "sure": "sure"
+     },
+     {
+      "name": "American Diabetes Association / American College of Cardiology Foundation",
+      "short": "ADA/ACC",
+      "document": "Lipoprotein Management in Patients With Cardiometabolic Risk: consensus statement",
+      "year": 2008,
+      "steps": [
+       "goal"
+      ],
+      "relation": "Own joint consensus value; older document, mainly of historical interest",
+      "sure": "probable"
+     },
+     {
+      "name": "American Association for Clinical Chemistry, Lipoproteins and Vascular Diseases Division (now Association for Diagnostics & Laboratory Medicine)",
+      "short": "AACC (now ADLM)",
+      "document": "Apolipoprotein B and Cardiovascular Disease Risk: Position Statement from the AACC Lipoproteins and Vascular Diseases Division Working Group on Best Practices",
+      "year": 2009,
+      "steps": [
+       "goal"
+      ],
+      "relation": "Own working group proposal, based on population equivalence with LDL-C and non-HDL-C",
+      "sure": "probable"
+     }
+    ],
+    "words_to_search": [
+     "apolipoprotein B",
+     "apoB",
+     "apo B-100",
+     "apoB risk-enhancing factor",
+     "apoB treatment goal",
+     "apoB threshold cardiovascular risk",
+     "apolipoprotein B reference range",
+     "ACC/AHA dyslipidemia guideline apolipoprotein B",
+     "2018 cholesterol guideline risk enhancers apoB",
+     "National Lipid Association apolipoprotein B expert clinical consensus",
+     "AACE dyslipidemia guideline apoB goal",
+     "apoB LDL-C non-HDL-C discordance",
+     "atherosclerotic cardiovascular disease ASCVD apoB"
+    ],
+    "remarks": "From memory, not checked. The societies representing the disease are the ACC and AHA; the NLA is the specialist lipid society. The United States has no ministry that sets a national value for this test. I recall no apoB value from these national bodies: the National Heart, Lung, and Blood Institute (its ATP III report discussed apoB but set no goal, as I remember), the US Preventive Services Task Force (its statin recommendation does not rest on apoB), and the VA/DoD dyslipidemia guideline. The CDC works on measurement standardization and population data, not clinical cutoffs, as far as I know. Large laboratories such as Quest Diagnostics, Labcorp and Mayo Clinic Laboratories print their own ranges or risk categories, often based on society documents; these are used in practice and should be checked separately. ApoB is a risk marker: its values define risk or treatment goals, not the presence of cardiovascular disease, and I recall no danger step. Check first whether the 2026 ACC/AHA guideline changes the earlier values."
+   }
+  },
+  {
+   "place": "US",
+   "way": "web",
+   "answer": {
+    "rows": [
+     {
+      "test": "apolipoprotein B",
+      "step": "normal",
+      "name_of_step": "normal range",
+      "low": 50,
+      "high": 150,
+      "unit": "mg/dL",
+      "included": "not stated ('about 50 to 150')",
+      "for_whom": "general; a reference range, not specific to cardiovascular disease and not a treatment goal",
+      "mild_means": null,
+      "body": "MedlinePlus, US National Library of Medicine (NIH)",
+      "document": "Apolipoprotein B (MedlinePlus Medical Encyclopedia; review date 7/21/2026)",
+      "year": 2026,
+      "url": "https://medlineplus.gov/ency/article/003502.htm",
+      "quote": "The normal range is about 50 to 150 mg/dL.",
+      "relation": "not stated"
+     },
+     {
+      "test": "apolipoprotein B",
+      "step": "mild",
+      "name_of_step": "ASCVD risk enhancer (2026 guideline, read through a secondary source)",
+      "low": 120,
+      "high": null,
+      "unit": "mg/dL",
+      "included": "lower bound included (≥)",
+      "for_whom": "primary prevention",
+      "mild_means": "risk_of_disease",
+      "body": "University of Illinois Chicago, Drug Information Group (secondary source reporting the 2026 ACC/AHA multisociety guideline)",
+      "document": "What are key updates from the 2026 ACC / AHA / AACVPR / ABC / ACPM / ADA / AGS / APhA / ASPC / NLA / PCNA guideline on dyslipidemia management?",
+      "year": 2026,
+      "url": "https://dig.pharmacy.uic.edu/faqs/2026-2/may-2026-faqs/what-are-key-updates-from-the-2026-acc-aha-aacvpr-abc-acpm-ada-ags-apha-aspc-nla-pcna-guideline-on-dyslipidemia-management/",
+      "quote": "LDL-C persistently ≥160 to 189 mg/dL, non-HDL-C ≥190 to 219 mg/dL, or apoB ≥120 mg/dL",
+      "relation": "adopts the value of the 2026 ACC/AHA multisociety guideline"
+     },
+     {
+      "test": "apolipoprotein B",
+      "step": "goal",
+      "name_of_step": "apoB goal, clinical ASCVD at very high risk",
+      "low": null,
+      "high": 55,
+      "unit": "mg/dL",
+      "included": "upper bound not included (<)",
+      "for_whom": "clinical ASCVD at very high risk (table group: very high risk or with CKD; the apoB goal is stated for those at very high risk)",
+      "mild_means": null,
+      "body": "University of Illinois Chicago, Drug Information Group (secondary source reporting the 2026 ACC/AHA multisociety guideline)",
+      "document": "What are key updates from the 2026 ACC / AHA / AACVPR / ABC / ACPM / ADA / AGS / APhA / ASPC / NLA / PCNA guideline on dyslipidemia management?",
+      "year": 2026,
+      "url": "https://dig.pharmacy.uic.edu/faqs/2026-2/may-2026-faqs/what-are-key-updates-from-the-2026-acc-aha-aacvpr-abc-acpm-ada-ags-apha-aspc-nla-pcna-guideline-on-dyslipidemia-management/",
+      "quote": "apoB <55 mg/dL (for patients at very high risk)",
+      "relation": "adopts the value of the 2026 ACC/AHA multisociety guideline"
+     },
+     {
+      "test": "apolipoprotein B",
+      "step": "goal",
+      "name_of_step": "optional apoB goal, clinical ASCVD not at very high risk",
+      "low": null,
+      "high": 55,
+      "unit": "mg/dL",
+      "included": "upper bound not included (<)",
+      "for_whom": "clinical ASCVD not at very high risk (optional goal)",
+      "mild_means": null,
+      "body": "University of Illinois Chicago, Drug Information Group (secondary source reporting the 2026 ACC/AHA multisociety guideline)",
+      "document": "What are key updates from the 2026 ACC / AHA / AACVPR / ABC / ACPM / ADA / AGS / APhA / ASPC / NLA / PCNA guideline on dyslipidemia management?",
+      "year": 2026,
+      "url": "https://dig.pharmacy.uic.edu/faqs/2026-2/may-2026-faqs/what-are-key-updates-from-the-2026-acc-aha-aacvpr-abc-acpm-ada-ags-apha-aspc-nla-pcna-guideline-on-dyslipidemia-management/",
+      "quote": "Consider apoB <55 mg/dL",
+      "relation": "adopts the value of the 2026 ACC/AHA multisociety guideline"
+     },
+     {
+      "test": "apolipoprotein B",
+      "step": "goal",
+      "name_of_step": "apoB goal, hypertriglyceridemia with ASCVD at very high risk",
+      "low": null,
+      "high": 55,
+      "unit": "mg/dL",
+      "included": "upper bound not included (<)",
+      "for_whom": "hypertriglyceridemia with clinical ASCVD at very high risk",
+      "mild_means": null,
+      "body": "University of Illinois Chicago, Drug Information Group (secondary source reporting the 2026 ACC/AHA multisociety guideline)",
+      "document": "What are key updates from the 2026 ACC / AHA / AACVPR / ABC / ACPM / ADA / AGS / APhA / ASPC / NLA / PCNA guideline on dyslipidemia management?",
+      "year": 2026,
+      "url": "https://dig.pharmacy.uic.edu/faqs/2026-2/may-2026-faqs/what-are-key-updates-from-the-2026-acc-aha-aacvpr-abc-acpm-ada-ags-apha-aspc-nla-pcna-guideline-on-dyslipidemia-management/",
+      "quote": "apoB <55 mg/dL",
+      "relation": "adopts the value of the 2026 ACC/AHA multisociety guideline"
+     },
+     {
+      "test": "apolipoprotein B",
+      "step": "goal",
+      "name_of_step": "apoB goal, hypertriglyceridemia with ASCVD not at very high risk",
+      "low": null,
+      "high": 70,
+      "unit": "mg/dL",
+      "included": "upper bound not included (<)",
+      "for_whom": "hypertriglyceridemia with clinical ASCVD not at very high risk",
+      "mild_means": null,
+      "body": "University of Illinois Chicago, Drug Information Group (secondary source reporting the 2026 ACC/AHA multisociety guideline)",
+      "document": "What are key updates from the 2026 ACC / AHA / AACVPR / ABC / ACPM / ADA / AGS / APhA / ASPC / NLA / PCNA guideline on dyslipidemia management?",
+      "year": 2026,
+      "url": "https://dig.pharmacy.uic.edu/faqs/2026-2/may-2026-faqs/what-are-key-updates-from-the-2026-acc-aha-aacvpr-abc-acpm-ada-ags-apha-aspc-nla-pcna-guideline-on-dyslipidemia-management/",
+      "quote": "apoB <70 mg/dL",
+      "relation": "adopts the value of the 2026 ACC/AHA multisociety guideline"
+     },
+     {
+      "test": "apolipoprotein B",
+      "step": "goal",
+      "name_of_step": "apoB goal, hypertriglyceridemia with at least one ASCVD risk factor",
+      "low": null,
+      "high": 70,
+      "unit": "mg/dL",
+      "included": "upper bound not included (<)",
+      "for_whom": "hypertriglyceridemia, 40 to 75 years, with ≥1 ASCVD risk factor",
+      "mild_means": null,
+      "body": "University of Illinois Chicago, Drug Information Group (secondary source reporting the 2026 ACC/AHA multisociety guideline)",
+      "document": "What are key updates from the 2026 ACC / AHA / AACVPR / ABC / ACPM / ADA / AGS / APhA / ASPC / NLA / PCNA guideline on dyslipidemia management?",
+      "year": 2026,
+      "url": "https://dig.pharmacy.uic.edu/faqs/2026-2/may-2026-faqs/what-are-key-updates-from-the-2026-acc-aha-aacvpr-abc-acpm-ada-ags-apha-aspc-nla-pcna-guideline-on-dyslipidemia-management/",
+      "quote": "apoB <70 mg/dL",
+      "relation": "adopts the value of the 2026 ACC/AHA multisociety guideline"
+     },
+     {
+      "test": "apolipoprotein B",
+      "step": "goal",
+      "name_of_step": "optional apoB goal, subclinical atherosclerosis",
+      "low": null,
+      "high": 55,
+      "unit": "mg/dL",
+      "included": "upper bound not included (<)",
+      "for_whom": "subclinical atherosclerosis, coronary artery calcium ≥300 to 999 AU (optional goal)",
+      "mild_means": null,
+      "body": "University of Illinois Chicago, Drug Information Group (secondary source reporting the 2026 ACC/AHA multisociety guideline)",
+      "document": "What are key updates from the 2026 ACC / AHA / AACVPR / ABC / ACPM / ADA / AGS / APhA / ASPC / NLA / PCNA guideline on dyslipidemia management?",
+      "year": 2026,
+      "url": "https://dig.pharmacy.uic.edu/faqs/2026-2/may-2026-faqs/what-are-key-updates-from-the-2026-acc-aha-aacvpr-abc-acpm-ada-ags-apha-aspc-nla-pcna-guideline-on-dyslipidemia-management/",
+      "quote": "Consider apoB <55 mg/dL",
+      "relation": "adopts the value of the 2026 ACC/AHA multisociety guideline"
+     },
+     {
+      "test": "apolipoprotein B",
+      "step": "goal",
+      "name_of_step": "apoB goal, primary prevention, PREVENT-ASCVD ≥10%",
+      "low": null,
+      "high": 70,
+      "unit": "mg/dL",
+      "included": "upper bound not included (<)",
+      "for_whom": "primary prevention, PREVENT-ASCVD risk ≥10%, if TG ≥150 mg/dL to 499 mg/dL",
+      "mild_means": null,
+      "body": "University of Illinois Chicago, Drug Information Group (secondary source reporting the 2026 ACC/AHA multisociety guideline)",
+      "document": "What are key updates from the 2026 ACC / AHA / AACVPR / ABC / ACPM / ADA / AGS / APhA / ASPC / NLA / PCNA guideline on dyslipidemia management?",
+      "year": 2026,
+      "url": "https://dig.pharmacy.uic.edu/faqs/2026-2/may-2026-faqs/what-are-key-updates-from-the-2026-acc-aha-aacvpr-abc-acpm-ada-ags-apha-aspc-nla-pcna-guideline-on-dyslipidemia-management/",
+      "quote": "apoB <70 mg/dL (if TG ≥150 mg/dL to 499 mg/dL)",
+      "relation": "adopts the value of the 2026 ACC/AHA multisociety guideline"
+     },
+     {
+      "test": "apolipoprotein B",
+      "step": "goal",
+      "name_of_step": "apoB goal, primary prevention, PREVENT-ASCVD <10%",
+      "low": null,
+      "high": 90,
+      "unit": "mg/dL",
+      "included": "upper bound not included (<)",
+      "for_whom": "primary prevention, PREVENT-ASCVD risk <10%, if TG ≥150 mg/dL to 499 mg/dL",
+      "mild_means": null,
+      "body": "University of Illinois Chicago, Drug Information Group (secondary source reporting the 2026 ACC/AHA multisociety guideline)",
+      "document": "What are key updates from the 2026 ACC / AHA / AACVPR / ABC / ACPM / ADA / AGS / APhA / ASPC / NLA / PCNA guideline on dyslipidemia management?",
+      "year": 2026,
+      "url": "https://dig.pharmacy.uic.edu/faqs/2026-2/may-2026-faqs/what-are-key-updates-from-the-2026-acc-aha-aacvpr-abc-acpm-ada-ags-apha-aspc-nla-pcna-guideline-on-dyslipidemia-management/",
+      "quote": "apoB <90 mg/dL (if TG ≥150 mg/dL to 499 mg/dL)",
+      "relation": "adopts the value of the 2026 ACC/AHA multisociety guideline"
+     },
+     {
+      "test": "apolipoprotein B",
+      "step": "goal",
+      "name_of_step": "apoB goal, diabetes with risk factors",
+      "low": null,
+      "high": 70,
+      "unit": "mg/dL",
+      "included": "upper bound not included (<)",
+      "for_whom": "diabetes with ASCVD risk factors or diabetes-specific risk modifiers",
+      "mild_means": null,
+      "body": "University of Illinois Chicago, Drug Information Group (secondary source reporting the 2026 ACC/AHA multisociety guideline)",
+      "document": "What are key updates from the 2026 ACC / AHA / AACVPR / ABC / ACPM / ADA / AGS / APhA / ASPC / NLA / PCNA guideline on dyslipidemia management?",
+      "year": 2026,
+      "url": "https://dig.pharmacy.uic.edu/faqs/2026-2/may-2026-faqs/what-are-key-updates-from-the-2026-acc-aha-aacvpr-abc-acpm-ada-ags-apha-aspc-nla-pcna-guideline-on-dyslipidemia-management/",
+      "quote": "apoB <70 mg/dL",
+      "relation": "adopts the value of the 2026 ACC/AHA multisociety guideline"
+     },
+     {
+      "test": "apolipoprotein B",
+      "step": "goal",
+      "name_of_step": "apoB goal, diabetes without risk factors",
+      "low": null,
+      "high": 90,
+      "unit": "mg/dL",
+      "included": "upper bound not included (<)",
+      "for_whom": "diabetes with no ASCVD risk factors or diabetes-specific risk modifiers",
+      "mild_means": null,
+      "body": "University of Illinois Chicago, Drug Information Group (secondary source reporting the 2026 ACC/AHA multisociety guideline)",
+      "document": "What are key updates from the 2026 ACC / AHA / AACVPR / ABC / ACPM / ADA / AGS / APhA / ASPC / NLA / PCNA guideline on dyslipidemia management?",
+      "year": 2026,
+      "url": "https://dig.pharmacy.uic.edu/faqs/2026-2/may-2026-faqs/what-are-key-updates-from-the-2026-acc-aha-aacvpr-abc-acpm-ada-ags-apha-aspc-nla-pcna-guideline-on-dyslipidemia-management/",
+      "quote": "apoB <90 mg/dL",
+      "relation": "adopts the value of the 2026 ACC/AHA multisociety guideline"
+     },
+     {
+      "test": "apolipoprotein B",
+      "step": "mild",
+      "name_of_step": "risk-enhancing factor (2018 guideline, retired and replaced in 2026)",
+      "low": 130,
+      "high": null,
+      "unit": "mg/dL",
+      "included": "lower bound included (≥)",
+      "for_whom": "primary prevention adults, if measured in selected individuals; relative indication is triglyceride ≥200 mg/dL",
+      "mild_means": "risk_of_disease",
+      "body": "American College of Cardiology / American Heart Association",
+      "document": "2018 AHA/ACC/AACVPR/AAPA/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Blood Cholesterol: Executive Summary",
+      "year": 2018,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7403606",
+      "quote": "Elevated apoB ≥130 mg/dL: A relative indication for its measurement would be triglyceride ≥200 mg/dL.",
+      "relation": "own value"
+     },
+     {
+      "test": "apolipoprotein B",
+      "step": "mild",
+      "name_of_step": "risk-enhancing factor",
+      "low": 130,
+      "high": null,
+      "unit": "mg/dL",
+      "included": "lower bound included (≥)",
+      "for_whom": "adults assessed for cardiovascular risk (guideline on patients with endocrine disorders)",
+      "mild_means": "risk_of_disease",
+      "body": "Endocrine Society",
+      "document": "Lipid Management in Patients with Endocrine Disorders: An Endocrine Society Clinical Practice Guideline",
+      "year": 2020,
+      "url": "https://academic.oup.com/jcem/article/105/12/3613/5904045",
+      "quote": "ApoB ≥130 mg/dL (1.3 g/L) or non-HDL >190 mg/dL (4.9 mmol/L) should be considered risk-enhancing factors.",
+      "relation": "not stated"
+     },
+     {
+      "test": "apolipoprotein B",
+      "step": "goal",
+      "name_of_step": "proposed apoB threshold to start or intensify drug therapy, very high risk (threshold, not worded as a goal)",
+      "low": null,
+      "high": 60,
+      "unit": "mg/dL",
+      "included": "not stated",
+      "for_whom": "adults at very high risk for ASCVD",
+      "mild_means": null,
+      "body": "HCPLive (secondary source reporting the National Lipid Association)",
+      "document": "NLA expert consensus examines role of apoB in ASCVD risk assessment (title taken from the web address)",
+      "year": 2024,
+      "url": "https://www.hcplive.com/view/nla-expert-consensus-examines-role-of-apob-in-ascvd-risk-assessment",
+      "quote": "suggested apoB thresholds of 60, 70, and 90 mg/dL for patients at very high, high, and borderline to intermediate risk for ASCVD.",
+      "relation": "adopts the value of the National Lipid Association 2024 expert clinical consensus"
+     },
+     {
+      "test": "apolipoprotein B",
+      "step": "goal",
+      "name_of_step": "proposed apoB threshold to start or intensify drug therapy, high risk (threshold, not worded as a goal)",
+      "low": null,
+      "high": 70,
+      "unit": "mg/dL",
+      "included": "not stated",
+      "for_whom": "adults at high risk for ASCVD",
+      "mild_means": null,
+      "body": "HCPLive (secondary source reporting the National Lipid Association)",
+      "document": "NLA expert consensus examines role of apoB in ASCVD risk assessment (title taken from the web address)",
+      "year": 2024,
+      "url": "https://www.hcplive.com/view/nla-expert-consensus-examines-role-of-apob-in-ascvd-risk-assessment",
+      "quote": "suggested apoB thresholds of 60, 70, and 90 mg/dL for patients at very high, high, and borderline to intermediate risk for ASCVD.",
+      "relation": "adopts the value of the National Lipid Association 2024 expert clinical consensus"
+     },
+     {
+      "test": "apolipoprotein B",
+      "step": "goal",
+      "name_of_step": "proposed apoB threshold to start or intensify drug therapy, borderline to intermediate risk (threshold, not worded as a goal)",
+      "low": null,
+      "high": 90,
+      "unit": "mg/dL",
+      "included": "not stated",
+      "for_whom": "adults at borderline to intermediate risk for ASCVD",
+      "mild_means": null,
+      "body": "HCPLive (secondary source reporting the National Lipid Association)",
+      "document": "NLA expert consensus examines role of apoB in ASCVD risk assessment (title taken from the web address)",
+      "year": 2024,
+      "url": "https://www.hcplive.com/view/nla-expert-consensus-examines-role-of-apob-in-ascvd-risk-assessment",
+      "quote": "suggested apoB thresholds of 60, 70, and 90 mg/dL for patients at very high, high, and borderline to intermediate risk for ASCVD.",
+      "relation": "adopts the value of the National Lipid Association 2024 expert clinical consensus"
+     },
+     {
+      "test": "lipoprotein(a)",
+      "step": "mild",
+      "name_of_step": "level associated with 1.4-fold increased ASCVD risk",
+      "low": 125,
+      "high": null,
+      "unit": "nmol/L",
+      "included": "lower bound not included as written here (>)",
+      "for_whom": "adults in general",
+      "mild_means": "risk_of_disease",
+      "body": "American College of Cardiology",
+      "document": "Prioritizing Health",
+      "year": 2026,
+      "url": "https://www.acc.org/latest-in-cardiology/articles/2026/07/01/01/prioritizing-health",
+      "quote": "Values of Lp(a) >125 nmol/L and >250 nmol/L are associated with 1.4-fold and ≥2-fold increased ASCVD risk, respectively.",
+      "relation": "not stated"
+     },
+     {
+      "test": "lipoprotein(a)",
+      "step": "mild",
+      "name_of_step": "level associated with ≥2-fold increased ASCVD risk",
+      "low": 250,
+      "high": null,
+      "unit": "nmol/L",
+      "included": "lower bound not included as written here (>)",
+      "for_whom": "adults in general",
+      "mild_means": "risk_of_disease",
+      "body": "American College of Cardiology",
+      "document": "Prioritizing Health",
+      "year": 2026,
+      "url": "https://www.acc.org/latest-in-cardiology/articles/2026/07/01/01/prioritizing-health",
+      "quote": "Values of Lp(a) >125 nmol/L and >250 nmol/L are associated with 1.4-fold and ≥2-fold increased ASCVD risk, respectively.",
+      "relation": "not stated"
+     },
+     {
+      "test": "lipoprotein(a)",
+      "step": "mild",
+      "name_of_step": "ASCVD risk enhancer (2026 guideline, read through a secondary source)",
+      "low": 50,
+      "high": null,
+      "unit": "mg/dL",
+      "included": "lower bound included (≥)",
+      "for_whom": "primary prevention",
+      "mild_means": "risk_of_disease",
+      "body": "University of Illinois Chicago, Drug Information Group (secondary source reporting the 2026 ACC/AHA multisociety guideline)",
+      "document": "What are key updates from the 2026 ACC / AHA / AACVPR / ABC / ACPM / ADA / AGS / APhA / ASPC / NLA / PCNA guideline on dyslipidemia management?",
+      "year": 2026,
+      "url": "https://dig.pharmacy.uic.edu/faqs/2026-2/may-2026-faqs/what-are-key-updates-from-the-2026-acc-aha-aacvpr-abc-acpm-ada-ags-apha-aspc-nla-pcna-guideline-on-dyslipidemia-management/",
+      "quote": "Lp(a) ≥50 mg/dL",
+      "relation": "adopts the value of the 2026 ACC/AHA multisociety guideline"
+     },
+     {
+      "test": "lipoprotein(a)",
+      "step": "mild",
+      "name_of_step": "level associated with a 2-fold increase in ASCVD risk",
+      "low": 100,
+      "high": null,
+      "unit": "mg/dL",
+      "included": "lower bound included (≥)",
+      "for_whom": "adults in general",
+      "mild_means": "risk_of_disease",
+      "body": "University of Illinois Chicago, Drug Information Group (secondary source reporting the 2026 ACC/AHA multisociety guideline)",
+      "document": "What are key updates from the 2026 ACC / AHA / AACVPR / ABC / ACPM / ADA / AGS / APhA / ASPC / NLA / PCNA guideline on dyslipidemia management?",
+      "year": 2026,
+      "url": "https://dig.pharmacy.uic.edu/faqs/2026-2/may-2026-faqs/what-are-key-updates-from-the-2026-acc-aha-aacvpr-abc-acpm-ada-ags-apha-aspc-nla-pcna-guideline-on-dyslipidemia-management/",
+      "quote": "Lp(a) concentrations ≥100 mg/dL have been associated with a 2-fold increase in ASCVD risk.",
+      "relation": "adopts the value of the 2026 ACC/AHA multisociety guideline"
+     },
+     {
+      "test": "lipoprotein(a)",
+      "step": "mild",
+      "name_of_step": "risk-enhancing factor (2018 guideline, retired and replaced in 2026)",
+      "low": 50,
+      "high": null,
+      "unit": "mg/dL",
+      "included": "lower bound included (≥)",
+      "for_whom": "primary prevention adults; relative indication is family history of premature ASCVD",
+      "mild_means": "risk_of_disease",
+      "body": "American College of Cardiology / American Heart Association",
+      "document": "2018 AHA/ACC/AACVPR/AAPA/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Blood Cholesterol: Executive Summary",
+      "year": 2018,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7403606",
+      "quote": "An Lp(a) ≥50 mg/dL or ≥125 nmol/L constitutes a risk-enhancing factor especially at higher levels of Lp(a).",
+      "relation": "own value"
+     },
+     {
+      "test": "lipoprotein(a)",
+      "step": "mild",
+      "name_of_step": "risk-enhancing factor (2018 guideline, retired and replaced in 2026)",
+      "low": 125,
+      "high": null,
+      "unit": "nmol/L",
+      "included": "lower bound included (≥)",
+      "for_whom": "primary prevention adults; relative indication is family history of premature ASCVD",
+      "mild_means": "risk_of_disease",
+      "body": "American College of Cardiology / American Heart Association",
+      "document": "2018 AHA/ACC/AACVPR/AAPA/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Blood Cholesterol: Executive Summary",
+      "year": 2018,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7403606",
+      "quote": "An Lp(a) ≥50 mg/dL or ≥125 nmol/L constitutes a risk-enhancing factor especially at higher levels of Lp(a).",
+      "relation": "own value"
+     },
+     {
+      "test": "lipoprotein(a)",
+      "step": "mild",
+      "name_of_step": "level that enhances ASCVD risk",
+      "low": 50,
+      "high": null,
+      "unit": "mg/dL",
+      "included": "lower bound included (≥)",
+      "for_whom": "adults assessed for cardiovascular risk (guideline on patients with endocrine disorders)",
+      "mild_means": "risk_of_disease",
+      "body": "Endocrine Society",
+      "document": "Lipid Management in Patients with Endocrine Disorders: An Endocrine Society Clinical Practice Guideline",
+      "year": 2020,
+      "url": "https://academic.oup.com/jcem/article/105/12/3613/5904045",
+      "quote": "Lp(a) ≥50 mg/dL (125 nmol/L) enhances the risk of atherosclerotic cardiovascular disease.",
+      "relation": "not stated"
+     },
+     {
+      "test": "lipoprotein(a)",
+      "step": "normal",
+      "name_of_step": "low risk",
+      "low": null,
+      "high": 75,
+      "unit": "nmol/L",
+      "included": "upper bound not included (<)",
+      "for_whom": "adults",
+      "mild_means": null,
+      "body": "National Lipid Association",
+      "document": "A focused update to the 2019 NLA scientific statement on use of lipoprotein(a) in clinical practice",
+      "year": 2024,
+      "url": "https://www.lipid.org/resource/a-focused-update-to-the-2019-nla-scientific-statement-on-use-of-lipoproteina-in-clinical-practice/",
+      "quote": "Individuals with Lp(a) levels <75 nmol/L (30 mg/dL) are considered low risk,",
+      "relation": "own value"
+     },
+     {
+      "test": "lipoprotein(a)",
+      "step": "high_normal",
+      "name_of_step": "intermediate risk",
+      "low": 75,
+      "high": 125,
+      "unit": "nmol/L",
+      "included": "written 'between 75 and 125'; the neighbouring bands (<75, ≥125) imply 75 included and 125 not included",
+      "for_whom": "adults",
+      "mild_means": null,
+      "body": "National Lipid Association",
+      "document": "A focused update to the 2019 NLA scientific statement on use of lipoprotein(a) in clinical practice",
+      "year": 2024,
+      "url": "https://www.lipid.org/resource/a-focused-update-to-the-2019-nla-scientific-statement-on-use-of-lipoproteina-in-clinical-practice/",
+      "quote": "individuals with Lp(a) levels between 75 and 125 nmol/L (30–50 mg/dL) are at intermediate risk.",
+      "relation": "own value"
+     },
+     {
+      "test": "lipoprotein(a)",
+      "step": "mild",
+      "name_of_step": "high risk",
+      "low": 125,
+      "high": null,
+      "unit": "nmol/L",
+      "included": "lower bound included (≥)",
+      "for_whom": "adults",
+      "mild_means": "risk_of_disease",
+      "body": "National Lipid Association",
+      "document": "A focused update to the 2019 NLA scientific statement on use of lipoprotein(a) in clinical practice",
+      "year": 2024,
+      "url": "https://www.lipid.org/resource/a-focused-update-to-the-2019-nla-scientific-statement-on-use-of-lipoproteina-in-clinical-practice/",
+      "quote": "individuals with Lp(a) levels ≥125 nmol/L (50 mg/dL) are considered high risk,",
+      "relation": "own value"
+     }
+    ],
+    "used_by_the_state": "No federal body was confirmed as using an apoB decision value or goal for cardiovascular disease. MedlinePlus (National Library of Medicine, NIH) publishes only a general normal range, about 50 to 150 mg/dL: https://medlineplus.gov/ency/article/003502.htm. The VA/DoD 2025 lipid guideline is listed at https://www.healthquality.va.gov/guidelines/cd/lipids/index.asp. A search result says its pocket card does not find routine apoB measurement useful to refine risk, but its PDFs could not be read, so this is unconfirmed.",
+    "disagreements": [
+     "Guideline in force: the ACC states that the 2026 ACC/AHA multisociety dyslipidemia guideline 'retires and replaces the 2018 Guideline on the Management of Blood Cholesterol' (https://www.acc.org/latest-in-cardiology/journal-scans/2026/03/13/15/20/acc-aha-release-new-clinical-guideline-for-managing-dyslipidemia). The 2018 lead is therefore out of date.",
+     "Risk enhancer: apoB ≥120 mg/dL in the 2026 guideline (as reported by UIC), against ≥130 mg/dL in the 2018 guideline and the Endocrine Society 2020 guideline.",
+     "Very high risk: goal <55 mg/dL in the 2026 ACC/AHA guideline (as reported by UIC), against a proposed threshold of 60 mg/dL from the National Lipid Association in 2024 (as reported by HCPLive). The NLA is also a co-author society of the 2026 guideline.",
+     "Secondary sources differ on the 2026 apoB goals. UIC lists goals by risk group and HCPLive says 'less than 55, 70, or 90 mg/dL, depending on risk category'. According to a search summary, RoundsRx says the guideline has no apoB goal tiers and heartcare.sydney limits <55 mg/dL to severe hypercholesterolemia with ASCVD. Check the 2026 goal rows against the original guideline before use.",
+     "VA/DoD: search summaries say the 2025 guideline does not support routine apoB measurement to refine risk. An AAFP summary of the 2020 version, which was opened, says 'Target cholesterol levels are not recommended to guide these decisions.'",
+     "AACE 2025: search summaries report an LDL-C target below 70 mg/dL and no apoB target. A search summary also shows older AACE/ACE apoB targets of <90, <80 and <70 mg/dL for high, very high and extreme risk. The table could not be opened, so there is no row for them.",
+     "Lp(a) bound: the ACC article 'Prioritizing Health' writes >125 and >250 nmol/L, while the 2018 guideline and the NLA write ≥125 nmol/L."
+    ],
+    "not_found": [
+     "Original text of the 2026 ACC/AHA guideline: not readable, so all its apoB values come from a university secondary source and are table-cell excerpts, not full sentences.",
+     "Original text of the NLA 2024 apoB consensus: not readable. The NLA pages opened say thresholds are proposed but give no numbers.",
+     "An apoB value that defines cardiovascular disease, or a danger value: none found in the documents opened.",
+     "High normal or low normal bands for apoB: none found.",
+     "An apoB goal in the 2018 ACC/AHA guideline: none in the part read (first 100000 of 365901 characters of the executive summary).",
+     "An apoB value from the American Diabetes Association: none in the part of Standards of Care 2026, section 10, that was read (first 200000 of 373052 characters). The 2027 edition, reported on December 14, 2026, was not checked.",
+     "The Endocrine Society 2020 guideline was read only in part (first 100000 of 379262 characters), so apoB goals later in the text may be missed.",
+     "An apoB value from CDC or NHLBI: none surfaced in one combined search; their sites were not opened."
+    ],
+    "refused": [
+     "https://www.ahajournals.org/doi/pdf/10.1161/CIR.0000000000001423 and https://www.ahajournals.org/doi/10.1161/CIR.0000000000001423 (403)",
+     "https://www.jacc.org/doi/10.1016/j.jacc.2025.11.016 (403)",
+     "https://www.jacc.org/doi/10.1016/j.jacc.2026.02.4872 (403)",
+     "https://www.lipidjournal.com/article/S1933-2874(24)00240-X/fulltext (403)",
+     "https://www.epocrates.com/online/article/latest-va-dod-cholesterol-guideline-broadens-risk-checks-steps-up-therapy (403)",
+     "https://reference.medscape.com/cc2/p10/guideline-acc-aha-dyslipidemia-2026a1000cpb (402)",
+     "https://pubmed.ncbi.nlm.nih.gov/38565461/ (cookie page only)",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC10200071/table/T12 (reCAPTCHA page only)",
+     "https://www.va.gov/HEALTHQUALITY/guidelines/CD/lipids/Lipids-CPG_2025-Guideline_final_20260106.pdf and https://www.va.gov/HEALTHQUALITY/guidelines/CD/lipids/Lipids-CPG_2025-Provider-Summary_final_20260106.pdf (404)",
+     "https://www.lipid.org/sites/default/files/files/PIIS1933287424000333.pdf (404)",
+     "https://www.lipid.org/node/3044 (404)",
+     "Downloaded, but the PDF text could not be read: https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/lipids/Lipids-CPG_2025-Guideline_final_20260106.pdf",
+     "Downloaded, but the PDF text could not be read: https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/lipids/Lipids-CPG_2025-Pocket-Card_final_20251217.pdf",
+     "Downloaded, but the PDF text could not be read: https://api.iscpcardio.org/storage/guidelines/2026_Dyslipidemia_management_ACC_AHA_Circ.pdf (third-party copy of the 2026 guideline)",
+     "Downloaded, but the PDF text could not be read: https://www.lipid.org/wp-content/uploads/Role_of_apoB_Tearsheet-1.pdf"
+    ],
+    "searches": [
+     "2026 ACC/AHA dyslipidemia guideline apolipoprotein B goal mg/dL ASCVD very high risk apoB <55 lipoprotein(a)",
+     "National Lipid Association 2024 expert clinical consensus role of apolipoprotein B clinical management thresholds 60 70 90 mg/dL",
+     "2018 AHA/ACC cholesterol guideline apoB ≥130 mg/dL risk-enhancing factor lipoprotein(a) ≥50 mg/dL full text",
+     "VA/DoD dyslipidemia guideline cardiovascular risk reduction apolipoprotein B recommendation; NHLBI CDC MedlinePlus apolipoprotein B normal range mg/dL",
+     "AACE 2025 dyslipidemia guideline apoB goal mg/dL ASCVD; Endocrine Society ADA apoB target",
+     "National Lipid Association 2024 focused update lipoprotein(a) <75 nmol/L low risk ≥125 nmol/L high risk",
+     "MedlinePlus apolipoprotein B100 blood test normal results range mg/dL",
+     "2026 dyslipidemia guideline top take-home messages \"apoB\" \"<55 mg/dL\" \"<70 mg/dL\" \"<90 mg/dL\" professional.heart.org OR acc.org key points",
+     "ADA Standards of Care 2026 section 10 cardiovascular disease apoB goal mg/dL diabetes ASCVD",
+     "2025 AACE dyslipidemia guideline apoB insufficient evidence recommendation \"apoB\" treat to target ASCVD risk assessment full text",
+     "2026 ACC/AHA dyslipidemia guideline American Heart Association newsroom apoB goal \"less than 55 mg/dL\" Lp(a) 125 nmol/L 250 nmol/L"
+    ]
+   }
+  },
+  {
+   "place": "WORLD",
+   "way": "memory",
+   "answer": {
+    "bodies": [
+     {
+      "name": "International Atherosclerosis Society",
+      "short": "IAS",
+      "document": "An International Atherosclerosis Society Position Paper: Global Recommendations for the Management of Dyslipidemia",
+      "year": 2013,
+      "steps": [
+       "goal (centred on LDL cholesterol and non-HDL cholesterol; apolipoprotein B discussed as an alternative marker, and I am not certain a formal apoB step is given)"
+      ],
+      "relation": "Own position paper, based on a review of evidence and other guidelines. It is the worldwide society closest to this topic (atherosclerosis and lipids).",
+      "sure": "probable"
+     },
+     {
+      "name": "World Health Organization",
+      "short": "WHO",
+      "document": "Prevention of Cardiovascular Disease: Guidelines for assessment and management of cardiovascular risk; later the HEARTS technical package",
+      "year": 2007,
+      "steps": [
+       "none that I remember for apolipoprotein B; risk assessment uses total cholesterol, not apoB"
+      ],
+      "relation": "Closest worldwide equivalent of a ministry or guideline agency. I remember no apoB decision value of its own or adopted. Its role for apoB is mainly the international reference material used to standardise assays, developed with the IFCC.",
+      "sure": "probable"
+     },
+     {
+      "name": "International Federation of Clinical Chemistry and Laboratory Medicine",
+      "short": "IFCC",
+      "document": "Apolipoprotein standardisation work leading to the WHO-IFCC reference material for apolipoprotein B",
+      "year": 1994,
+      "steps": [
+       "none as a clinical step; provides measurement standardisation that makes values comparable"
+      ],
+      "relation": "Does not set a disease threshold as far as I remember; supplies the calibration basis on which other bodies' values rely. The year is approximate.",
+      "sure": "probable"
+     },
+     {
+      "name": "World Heart Federation",
+      "short": "WHF",
+      "document": "World Heart Federation Cholesterol Roadmap",
+      "year": 2022,
+      "steps": [
+       "none of its own that I remember for apolipoprotein B"
+      ],
+      "relation": "Worldwide federation representing cardiovascular disease. The roadmap is a policy and implementation document that refers to existing guidelines rather than setting its own apoB value.",
+      "sure": "probable"
+     },
+     {
+      "name": "European Society of Cardiology and European Atherosclerosis Society",
+      "short": "ESC/EAS",
+      "document": "2019 ESC/EAS Guidelines for the management of dyslipidaemias: lipid modification to reduce cardiovascular risk (a focused update followed in 2025)",
+      "year": 2019,
+      "steps": [
+       "goal (secondary goals by cardiovascular risk category)",
+       "risk assessment (apoB as an alternative or complementary marker to LDL cholesterol)"
+      ],
+      "relation": "Own value. A regional European body, not worldwide, but its apoB goals are widely used internationally.",
+      "sure": "sure"
+     },
+     {
+      "name": "European Atherosclerosis Society and European Federation of Clinical Chemistry and Laboratory Medicine",
+      "short": "EAS/EFLM",
+      "document": "Quantifying atherogenic lipoproteins for lipid-lowering strategies: consensus-based recommendations from EAS and EFLM",
+      "year": 2020,
+      "steps": [
+       "goal",
+       "laboratory reporting or flagging of high results"
+      ],
+      "relation": "Joint regional consensus statement; goals largely aligned with the ESC/EAS guidelines.",
+      "sure": "probable"
+     },
+     {
+      "name": "American College of Cardiology and American Heart Association",
+      "short": "ACC/AHA",
+      "document": "2018 AHA/ACC multisociety Guideline on the Management of Blood Cholesterol",
+      "year": 2018,
+      "steps": [
+       "high (elevated apoB as a risk-enhancing factor)"
+      ],
+      "relation": "Own value. A national body of the United States, not worldwide, but cited internationally. A newer version may have replaced it and should be checked.",
+      "sure": "sure"
+     },
+     {
+      "name": "National Lipid Association",
+      "short": "NLA",
+      "document": "Role of apolipoprotein B in the clinical management of cardiovascular risk in adults: an expert clinical consensus from the National Lipid Association",
+      "year": 2024,
+      "steps": [
+       "goal (treatment thresholds by risk category)"
+      ],
+      "relation": "Own expert consensus, drawing on population data and other guidelines. A United States body, not worldwide, but influential on apoB use.",
+      "sure": "probable"
+     },
+     {
+      "name": "Canadian Cardiovascular Society",
+      "short": "CCS",
+      "document": "2021 Canadian Cardiovascular Society Guidelines for the Management of Dyslipidemia for the Prevention of Cardiovascular Disease in Adults",
+      "year": 2021,
+      "steps": [
+       "threshold for starting treatment",
+       "threshold for intensifying treatment"
+      ],
+      "relation": "Own value. A national body of Canada, not worldwide, but often cited because it gives apoB a prominent role beside LDL cholesterol and non-HDL cholesterol.",
+      "sure": "sure"
+     }
+    ],
+    "words_to_search": [
+     "apolipoprotein B cardiovascular risk guideline",
+     "apoB treatment goal cardiovascular disease",
+     "apoB target very high risk high risk moderate risk",
+     "apolipoprotein B threshold risk-enhancing factor",
+     "apoB secondary goal dyslipidaemia guidelines ESC EAS",
+     "dyslipidemia guideline apolipoprotein B",
+     "International Atherosclerosis Society global recommendations dyslipidemia apolipoprotein B",
+     "World Heart Federation cholesterol roadmap apolipoprotein B",
+     "WHO cardiovascular risk guideline apolipoprotein B",
+     "WHO IFCC reference material apolipoprotein B standardization",
+     "National Lipid Association expert clinical consensus apolipoprotein B",
+     "apolipoprotein B reference interval adults"
+    ],
+    "remarks": "From memory only, nothing was searched. I recall no truly worldwide body with a clearly established, widely used apoB decision value for cardiovascular disease; in practice, regional and national guidelines (ESC/EAS, ACC/AHA, NLA, CCS) are used, and they are included here for that reason. ApoB is a marker of risk and a treatment target, not a diagnostic test for cardiovascular disease, so steps such as normal, early form, disease or danger are generally not defined; the steps are mostly goals or risk thresholds. Laboratory reference intervals are a different thing from these goals. Years, titles and steps should be checked in the original documents, and newer editions should be looked for, especially from ESC/EAS and ACC/AHA."
+   }
+  }
+ ],
+ "compounds_in_evipedia": [
+  {
+   "compound": "algal_oil",
+   "value": "Below 130 mg/dL (ACC/AHA: 130 mg/dL or higher is a risk-enhancing factor)",
+   "why": "Safety check: tracks atherogenic particle number",
+   "context": "Same guideline ([Grundy 2019](https://pubmed.ncbi.nlm.nih.gov/30586774/)); best paired test for LDL-C, as DHA enlarges LDL particles."
+  },
+  {
+   "compound": "black_garlic_extract",
+   "value": "ApoB <100 mg/dL for moderate-risk adults (2019 ESC/EAS guideline)",
+   "why": "Expected to change (ApoB fell in one trial)",
+   "context": "ApoB: apolipoprotein B. ESC/EAS: European Society of Cardiology/European Atherosclerosis Society ([Mach 2020](https://pubmed.ncbi.nlm.nih.gov/31504418/)); its members' income does not depend on supplement use; lower goals apply at higher risk. Conventional ref"
+  },
+  {
+   "compound": "eggs",
+   "value": "Below 100 mg/dL for moderate-risk adults (2019 ESC/EAS secondary goal)",
+   "why": "Safety check: counts plaque-forming particles",
+   "context": "Secondary goal ([Mach 2020](https://pubmed.ncbi.nlm.nih.gov/31504418/)); same societies, whose members earn revenue from lipid treatment; standard reference range below 90 mg/dL ([Quest Diagnostics apolipoprotein B reference range](https://testdirectory.questd"
+  },
+  {
+   "compound": "enlicitide",
+   "value": "<65 mg/dL very-high-risk, <80 mg/dL high-risk (ESC/EAS guideline)",
+   "why": "Expected to change; counts plaque-forming particles",
+   "context": "Source: [Mach 2020](https://pubmed.ncbi.nlm.nih.gov/31504418/), whose ESC/EAS members prescribe these drugs, co-authored by a CORALreef investigator. Conventional lab reference varies by lab (often <100–130 mg/dL). Pair with LDL-C."
+  },
+  {
+   "compound": "ezetimibe_ldl",
+   "value": "Below 65 mg/dL (very high risk) or below 80 mg/dL (high risk) (ESC/EAS 2019 guideline)",
+   "why": "Expected to change; counts plaque-forming particles",
+   "context": "ESC/EAS = European Society of Cardiology/European Atherosclerosis Society ([ESC/EAS 2019 guideline](https://pubmed.ncbi.nlm.nih.gov/31504418/)); conventional lab reference range roughly 50–110 mg/dL, varies by laboratory; society members earn no direct revenue"
+  },
+  {
+   "compound": "ketogenic_diet",
+   "value": "Below 100 mg/dL for moderate-risk people (ESC/EAS 2019 guideline goal)",
+   "why": "Safety check: counts plaque-forming particles",
+   "context": "Secondary goal of the same societies, whose members prescribe lipid-lowering drugs ([Mach 2020](https://pubmed.ncbi.nlm.nih.gov/31504418/)); best paired with LDL cholesterol"
+  },
+  {
+   "compound": "low_carbohydrate_diet",
+   "value": "Below 100 mg/dL at moderate risk (ESC/EAS secondary goal)",
+   "why": "Safety check: tracks the number of plaque-forming particles",
+   "context": "Secondary goal ([Mach 2020](https://pubmed.ncbi.nlm.nih.gov/31504418/)), from guideline authors whose income does not depend on diet choice; more informative than LDL cholesterol when triglycerides change"
+  },
+  {
+   "compound": "naringin",
+   "value": "Below 100 mg/dL at moderate risk (ESC/EAS guideline goal)",
+   "why": "Expected to change: lowered in the Korean study",
+   "context": "Secondary goal in [Mach 2020](https://pubmed.ncbi.nlm.nih.gov/31504418/); lowered in [Jung 2003](https://pubmed.ncbi.nlm.nih.gov/14613759/)"
+  },
+  {
+   "compound": "obicetrapib",
+   "value": "<65 mg/dL for very high cardiovascular risk (ESC/EAS 2019 guideline)",
+   "why": "Expected change: best marker of atherogenic particle number",
+   "context": "[Mach 2020](https://pubmed.ncbi.nlm.nih.gov/31504418/); panel included obicetrapib trial investigators; members' income is not tied to obicetrapib. Conventional laboratory reference ranges vary, commonly up to about 100–130 mg/dL. The fall is smaller than that"
+  },
+  {
+   "compound": "omaveloxolone",
+   "value": "No established target; track change from own baseline",
+   "why": "Expected to change: rises with LDL-C",
+   "context": "Rose 20–25 mg/dL in a real-world cohort ([Buchinger 2026](https://pubmed.ncbi.nlm.nih.gov/42371397/))"
+  },
+  {
+   "compound": "pantethine",
+   "value": "ESC/EAS goal by risk: <100 mg/dL moderate, <80 mg/dL high, <65 mg/dL very high",
+   "why": "Marker expected to change; counts atherogenic particles",
+   "context": "ESC/EAS secondary goals; members gain no direct revenue from them ([Mach 2020](https://pubmed.ncbi.nlm.nih.gov/31504418/)); standard reference range <90 mg/dL; pair with LDL-C"
+  },
+  {
+   "compound": "pcsk9_inhibitors",
+   "value": "30–40 mg/dL (Peter Attia's personal target)",
+   "why": "Expected to change; counts all plaque-forming particles",
+   "context": "Target from [Attia, The Drive #276 clip](https://podclips.com/m/3u8Zj0); adult lab reference intervals commonly run about 50–110 mg/dL; best paired with LDL-C"
+  },
+  {
+   "compound": "pravastatin_ldl",
+   "value": "Below 65 mg/dL at very high risk, below 80 mg/dL at high risk (ESC/EAS 2019)",
+   "why": "Expected to change: counts plaque-forming particles",
+   "context": "Source: [Mach 2020](https://pubmed.ncbi.nlm.nih.gov/31504418/), ESC/EAS clinician societies whose members earn no direct revenue from statin prescriptions. Conventional reference range is laboratory-specific, roughly 50–120 mg/dL. Best paired with LDL"
+  },
+  {
+   "compound": "safflower_oil",
+   "value": "Below 100 mg/dL at moderate risk, below 80 at high risk (ESC/EAS 2019 secondary goal)",
+   "why": "Expected to change: particle count falls with LDL",
+   "context": "Secondary goals of the ESC/EAS, whose cardiologist and lipid-specialist members treat people above these goals ([Mach 2020](https://pubmed.ncbi.nlm.nih.gov/31504418/)); nonfasting sample acceptable; any time of day"
+  },
+  {
+   "compound": "simvastatin_ldl",
+   "value": "ESC/EAS goals: below 65 mg/dL (very high risk), below 80 mg/dL (high risk), below 100 mg/dL (moderate risk) (Mach 2020)",
+   "why": "Expected to fall; counts artery-clogging particles",
+   "context": "Secondary goals from the ESC/EAS guideline ([Mach 2020](https://pubmed.ncbi.nlm.nih.gov/31504418/)), whose member societies earn no statin revenue; best paired with LDL cholesterol"
+  },
+  {
+   "compound": "statins",
+   "value": "ESC/EAS target: <65 mg/dL very high risk, <80 high, <100 moderate",
+   "why": "Expected to change; particle number",
+   "context": "Source: [Mach 2020](https://pubmed.ncbi.nlm.nih.gov/31504418/) (industry-sponsored societies; members earn nothing directly from statins). Conventional reference range: about 66–133 mg/dL in men and 60–117 mg/dL in women (assay-specific); more informative than"
+  },
+  {
+   "compound": "statins_ezetimibe_ldl",
+   "value": "Guideline target: below 55 mg/dL once LDL and non-HDL goals are met in the highest-risk patients (2026 ACC/AHA guideline)",
+   "why": "Marker expected to change; particle count",
+   "context": "From the [ACC/AHA guideline](https://pubmed.ncbi.nlm.nih.gov/41824552/), issued by physician societies whose members do not sell these drugs; best paired with the lipid panel"
+  },
+  {
+   "compound": "theobromine",
+   "value": "No established target; track change from own baseline",
+   "why": "Expected to change (fall)",
+   "context": "Apolipoprotein B; lowered in [Smolders 2018](https://pubmed.ncbi.nlm.nih.gov/28645636/); same blood draw as lipids"
+  },
+  {
+   "compound": "vegan_diet",
+   "value": "Below 100 mg/dL for moderate-risk adults, per the ESC/EAS guideline",
+   "why": "Expected to change: falls with LDL particle number",
+   "context": "ESC/EAS target ([Mach 2020](https://pubmed.ncbi.nlm.nih.gov/31504418/)); its members prescribe lipid-lowering drugs and its task force declared industry ties. Conventional laboratory reference range roughly 50–110 mg/dL (laboratory-dependent). Reflects particl"
+  },
+  {
+   "compound": "alirocumab",
+   "value": "Below 60 mg/dL; 40–50 mg/dL for aggressive longevity targets",
+   "why": "Counts all artery-clogging particles",
+   "context": "Conventional reference ranges often extend to 100–130 mg/dL; best paired with LDL cholesterol to detect discordance"
+  },
+  {
+   "compound": "avocado_oil",
+   "value": "<80 mg/dL (under 60 mg/dL often targeted in longevity practice)",
+   "why": "Counts artery-clogging particles",
+   "context": "Apolipoprotein B; conventional reference <100 mg/dL; pair with LDL cholesterol"
+  },
+  {
+   "compound": "avoiding_fructose",
+   "value": "<80 mg/dL",
+   "why": "Counts plaque-forming particles",
+   "context": "ApoB = apolipoprotein B; conventional <130 mg/dL; fasting optional"
+  },
+  {
+   "compound": "berberine",
+   "value": "Below 80 mg/dL",
+   "why": "Counts atherogenic particles; outperforms LDL when triglycerides are high",
+   "context": "Non-fasting acceptable. Pair with LDL cholesterol to detect discordance. Conventional reference extends to about 130 mg/dL"
+  },
+  {
+   "compound": "bilberry",
+   "value": "<80 mg/dL",
+   "why": "Particle-based lipid risk",
+   "context": "Conventional: <90–100 mg/dL. Not affected by fasting"
+  },
+  {
+   "compound": "calorie_restriction",
+   "value": "Below 80 mg/dL (below 60 mg/dL if risk is elevated)",
+   "why": "Counts atherogenic particles directly, where LDL cholesterol only estimates them",
+   "context": "ApoB is apolipoprotein B, one molecule per plaque-forming particle; non-fasting acceptable; conventional labs flag only values above roughly 130 mg/dL"
+  },
+  {
+   "compound": "cardio_training",
+   "value": "Below 80 mg/dL, or below 60 mg/dL with existing plaque",
+   "why": "Best available marker of atherogenic particle burden",
+   "context": "ApoB is apolipoprotein B, one molecule per atherogenic particle. Conventional cut-offs flag only values above about 130 mg/dL, well above the functional target. Not routinely ordered; training lowers it only modestly compared with lipid-lowering therapy"
+  },
+  {
+   "compound": "cyanidin_3_glucoside",
+   "value": "Below 80 mg/dL",
+   "why": "Tests the contested lipid claim honestly, counting particles rather than cholesterol mass",
+   "context": "Conventional cut-points sit at 90–130 mg/dL; apolipoprotein B is the protein on every artery-damaging particle; non-fasting sampling is acceptable"
+  },
+  {
+   "compound": "evolocumab",
+   "value": "Below 60 mg/dL; some practitioners aim lower",
+   "why": "Counts all artery-clogging particles",
+   "context": "Conventional cutoff about 90–100 mg/dL; tracks risk better than LDL when triglycerides are high"
+  },
+  {
+   "compound": "evolocumab_vs_alirocumab",
+   "value": "Below 60 mg/dL; aggressive targets below 40 mg/dL",
+   "why": "Counts artery-clogging particles",
+   "context": "Conventional reference often below 90–100 mg/dL; better than LDL when triglycerides are high; non-fasting sample acceptable"
+  },
+  {
+   "compound": "female_hrt",
+   "value": "Below 80 mg/dL",
+   "why": "Best single marker of atherogenic particle burden",
+   "context": "ApoB means apolipoprotein B, one molecule per artery-entering lipid particle. Conventional laboratories flag only values above roughly 130 mg/dL. Fasting not required. Pair with lipoprotein(a) once in a lifetime"
+  },
+  {
+   "compound": "galactose",
+   "value": "Below 80 mg/dL",
+   "why": "Tracks plaque-forming particle count",
+   "context": "Conventional threshold below 100–130 mg/dL; no fasting needed"
+  },
+  {
+   "compound": "intermittent_fasting",
+   "value": "<80 mg/dL (<60 mg/dL if higher risk)",
+   "why": "Artery-clogging particle count",
+   "context": "Conventional <130 mg/dL; often not in standard panels; better predictor than LDL cholesterol alone"
+  },
+  {
+   "compound": "pentadecanoic_acid",
+   "value": "Under 80 mg/dL",
+   "why": "Atherogenic particle count",
+   "context": "Apolipoprotein B; conventional under about 100–130 mg/dL; many longevity clinicians target lower"
+  },
+  {
+   "compound": "pravastatin_ezetimibe_ldl",
+   "value": "<80 mg/dL; <60 mg/dL at very high risk",
+   "why": "Counts atherogenic particles; tracks risk better than LDL when triglycerides are high",
+   "context": "Conventional ranges extend to 120 mg/dL. Best paired with LDL; discordance between the two identifies particle-rich patterns"
+  },
+  {
+   "compound": "propionate",
+   "value": "<80 mg/dL",
+   "why": "Counts plaque-forming particles",
+   "context": "ApoB = apolipoprotein B, the protein on each plaque-forming particle; conventional <100–130 mg/dL."
+  },
+  {
+   "compound": "pterostilbene",
+   "value": "<80 mg/dL (≤60 mg/dL at high risk)",
+   "why": "Particle-level lipid risk",
+   "context": "Pair with LDL; conventional labs often flag only >130 mg/dL"
+  },
+  {
+   "compound": "pu_erh_tea",
+   "value": "<80 mg/dL (<60 mg/dL at higher risk)",
+   "why": "Main lipid target",
+   "context": "Apolipoprotein B, the count of artery-clogging particles; conventional <100–130 mg/dL; fasting not required"
+  },
+  {
+   "compound": "red_yeast_rice",
+   "value": "About 50–130 mg/dL (standard reference range)",
+   "why": "Expected to fall with LDL",
+   "context": "Varies by sex, assay and laboratory; track change from own baseline. Counts atherogenic particles; non-fasting sample acceptable."
+  },
+  {
+   "compound": "vardenafil",
+   "value": "Under 80 mg/dL",
+   "why": "Atherosclerosis driving erectile dysfunction",
+   "context": "ApoB = apolipoprotein B, the particle count of cholesterol carriers; conventional LDL (low-density lipoprotein) target under 100 mg/dL; fasting optional"
+  }
+ ]
+}

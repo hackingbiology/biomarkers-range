@@ -227,3 +227,5 @@ AI4L asks to start from its GitHub Discussions. We would offer, in this order: (
 - One test, one AI, one day: it says that the way works, not how well it works in general.
 
 **Version 0.2** adds `optimal_basis`, `risk_factor`, `same_in`, the cases in which a test must not be used, and a check of the layout. Next: ApoB; then two drafts joined before the audit.
+
+**ApoB, version 0.2, with the dossier, 2026-12-31.** Three rounds, 29 minutes, 8.20 dollars of consumption: 58, 78, 84 rows; 77 proved by the program; points passed 46, 48, **53 of 56**; false rows at the end 0. Open: limits for two rare inherited disorders, medicines that move ApoB, pairs of values that disagree and are not named. The American goals of 2026 are read through a university page, because the guideline does not open. No person has read it.
