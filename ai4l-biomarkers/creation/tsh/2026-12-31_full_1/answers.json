@@ -1,0 +1,5 @@
+[
+{"id": "pct_us_f", "kept_because": "The audit is right that basis 'healthy_people_measured' does not fit a whole population, but BR.md allows only four values (trials, cohort_or_one_trial, healthy_people_measured, opinion_or_not_stated) and none means 'whole population measured'. The nearest value is kept; kind is population_percentiles, and the fields for_whom and document say that ill people are included. The numbers are those of the source: https://raw.githubusercontent.com/caraulani/nhanes-lab-percentiles/main/web/markers/tsh.json (as quoted in the row; the audit confirms them). A fifth value in BR.md would solve this."},
+{"id": "pct_us_m", "kept_because": "As pct_us_f: no allowed value of basis fits a whole population. Same source: https://raw.githubusercontent.com/caraulani/nhanes-lab-percentiles/main/web/markers/tsh.json"},
+{"id": "opt_xu", "kept_because": "check.json flags 'number_not_in_quotation' only because the source prints a raised decimal point (1·90 and 2·90). BR.md asks for a point in low and high and a word-for-word quotation, so both stay as they are; the audit (3.4) agrees. Source: https://pubmed.ncbi.nlm.nih.gov/37696273/"}
+]

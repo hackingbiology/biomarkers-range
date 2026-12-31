@@ -30,7 +30,7 @@ def order(row: dict) -> tuple:
 def tests() -> list[dict]:
     out = []
     for folder in sorted((ROOT / "ai4l-biomarkers/creation").iterdir()):
-        done = [p.parent for p in folder.glob("*_full_*/log.json") if "best_round" in load(p) or "passed" in load(p)]
+        done = [p.parent for p in folder.glob("*_full_*/log.json") if "passed" in load(p)]
         if not done:
             continue
         last = max(done, key=lambda p: (p.name.split("_")[0], int(p.name.rsplit("_", 1)[1])))

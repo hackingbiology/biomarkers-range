@@ -1,0 +1,138 @@
+{
+ "test": "creatinine",
+ "way": "full",
+ "day": "2026-12-31",
+ "model": "claude-opus-5-6",
+ "effort": "low",
+ "version": "0.3.0",
+ "prompt_sha256": "50f0d77ae3f763e358cee556b6664f8a1e858d523b5b74274a596b6e10dcb31d",
+ "agents_sha256": {
+  "creator": "2e5ac72a37a935d47c32665f94e11d1705ecfa00205681909fdf70339e581b03",
+  "auditor": "dcf545f422a7b006b95c7fc25dc2ce54b30f15ba91470d9b56d5eb0a770be948",
+  "fixer": "f6b26ad208e61d29a18c1cc5b5f4d8e14334353c5e94a2168abee63538b45980"
+ },
+ "read_by_a_person": false,
+ "steps": [
+  {
+   "role": "creator",
+   "turns": 192,
+   "usd": 2.73,
+   "minutes": 11.0,
+   "said": "injury:** the new guideline is still a draft, so the 2012 limits are used.\n\nAll of these gaps are listed in `not_found`, except the KDIGO draft's content, which is in the review text.\n\nCREATED 63 rows"
+  },
+  {
+   "role": "auditor",
+   "turns": 71,
+   "usd": 1.07,
+   "minutes": 3.0,
+   "said": " is unconfirmed.\n\nTwo entries in the `missing` list, ISSHP 2021 and Mayo Clinic, come from web search summaries because their pages did not open. They are marked that way in the file.\n\nAUDITED 8 fails"
+  },
+  {
+   "role": "fixer",
+   "turns": 68,
+   "usd": 0.8,
+   "minutes": 3.2,
+   "said": "of the three allowed values fits those pages.\n- **Not checked:** I could not count the words. I moved text into tables to stay under 1,600, so the length needs a run of the checking program.\n\nFIXED 11"
+  },
+  {
+   "role": "auditor",
+   "turns": 73,
+   "usd": 1.18,
+   "minutes": 2.8,
+   "said": "AUDITED 5 fails"
+  },
+  {
+   "role": "fixer",
+   "turns": 71,
+   "usd": 1.23,
+   "minutes": 3.7,
+   "said": "limit for pre-eclampsia:** it stays in `not_found`, because no ISSHP document with the value could be opened.\n- **`opt_hone`:** the row was already right; the program's flag is a false alarm.\n\nFIXED 7"
+  },
+  {
+   "role": "auditor",
+   "turns": 83,
+   "usd": 1.43,
+   "minutes": 3.4,
+   "said": "ts four missing items: the alarm value, NICE's 30% creatinine limit after starting blood pressure medicines of the ACE inhibitor type, and the effects of dolutegravir and fenofibrate.\n\nAUDITED 4 fails"
+  }
+ ],
+ "rounds": [
+  {
+   "round": 1,
+   "check": {
+    "rows": 63,
+    "proved_by_program": 61,
+    "quotation_not_found": 0,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 1,
+    "fields_wrong": 1,
+    "words": 1580
+   },
+   "pass": 48,
+   "na": 1,
+   "fail": [
+    "3.6",
+    "3.8",
+    "3.9",
+    "3.10",
+    "7.5",
+    "9.1",
+    "10.1",
+    "10.5"
+   ],
+   "left_out": [],
+   "false_rows": 6,
+   "missing": 6
+  },
+  {
+   "round": 2,
+   "check": {
+    "rows": 69,
+    "proved_by_program": 65,
+    "quotation_not_found": 0,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 1,
+    "fields_wrong": 3,
+    "words": 1545
+   },
+   "pass": 51,
+   "na": 1,
+   "fail": [
+    "3.7",
+    "4.2",
+    "4.4",
+    "7.5",
+    "9.1"
+   ],
+   "left_out": [],
+   "false_rows": 5,
+   "missing": 4
+  },
+  {
+   "round": 3,
+   "check": {
+    "rows": 76,
+    "proved_by_program": 75,
+    "quotation_not_found": 0,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 1,
+    "fields_wrong": 0,
+    "words": 1586
+   },
+   "pass": 52,
+   "na": 1,
+   "fail": [
+    "3.7",
+    "5.5",
+    "7.3",
+    "9.3"
+   ],
+   "left_out": [],
+   "false_rows": 1,
+   "missing": 4
+  }
+ ],
+ "usd": 8.44,
+ "best_round": 3,
+ "passed": false
+}

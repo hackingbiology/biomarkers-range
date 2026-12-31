@@ -1,0 +1,4 @@
+[
+{"id": "4.4", "kept_because": "Accepted for Burkina Faso (five rows added). For China the ranges by sex, age and north/south were not added as rows: the study itself judged that total cholesterol needs no separate ranges (Table 3: SDR 0.17 for sex, 0.19 for age, 0.28 for region, all below its limit of 0.3) and gives one final range for everyone in Table 6. The text now says so. Source: https://cdt.amegroups.org/article/view/121353/html"},
+{"id": "fx-meal", "kept_because": "check.json says a number is not in the quotation. The abstract prints it with a typographic minus sign, '−0.2 mmol/L (8 mg/dL) for total cholesterol', as the audit also found under 3.4; the row holds the same number. Source: https://pubmed.ncbi.nlm.nih.gov/27122601/"}
+]

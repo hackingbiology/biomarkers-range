@@ -1,0 +1,606 @@
+{
+ "note": "Leads only. Open every source again.",
+ "checked_before": [
+  {
+   "kind": "reference_interval",
+   "sex": "male",
+   "age_from": 18,
+   "age_to": 64,
+   "low": "13.2",
+   "high": "16.6",
+   "unit": "g/dL",
+   "said_by": "Mayo Clinic Laboratories, Complete Blood Cell Count (CBC) with Differential, Blood (adult reference values)",
+   "url": "https://www.mayocliniclabs.com/test-catalog/overview/9109",
+   "quote": "> or =18 years: 13.2-16.6 g/dL"
+  },
+  {
+   "kind": "optimal",
+   "sex": "male",
+   "age_from": 65,
+   "low": "14",
+   "unit": "g/dL",
+   "said_by": "Ni et al. 2024, Front Public Health: hemoglobin levels and cause-specific and all-cause mortality among older adults (Shenzhen Healthy Ageing Research)",
+   "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2024.1435283/full",
+   "quote": "we recommended ≥14.0 g/dL and 12–14.9 g/dL as the optimal range of Hb among Chinese male and female older adults, respectively.",
+   "note": "Chinese adults aged 65 and older; mortality was higher below 14.0 g/dL in men and outside 12.0-14.9 g/dL in women."
+  },
+  {
+   "kind": "reference_interval",
+   "sex": "female",
+   "age_from": 18,
+   "age_to": 64,
+   "low": "11.6",
+   "high": "15",
+   "unit": "g/dL",
+   "said_by": "Mayo Clinic Laboratories, Complete Blood Cell Count (CBC) with Differential, Blood (adult reference values)",
+   "url": "https://www.mayocliniclabs.com/test-catalog/overview/9109",
+   "quote": "> or =18 years: 11.6-15.0 g/dL"
+  },
+  {
+   "kind": "optimal",
+   "sex": "female",
+   "age_from": 65,
+   "low": "12",
+   "high": "14.9",
+   "unit": "g/dL",
+   "said_by": "Ni et al. 2024, Front Public Health: hemoglobin levels and cause-specific and all-cause mortality among older adults (Shenzhen Healthy Ageing Research)",
+   "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2024.1435283/full",
+   "quote": "we recommended ≥14.0 g/dL and 12–14.9 g/dL as the optimal range of Hb among Chinese male and female older adults, respectively.",
+   "note": "Chinese adults aged 65 and older; mortality was higher below 14.0 g/dL in men and outside 12.0-14.9 g/dL in women."
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 18,
+   "low": "10.6",
+   "high": "15.0",
+   "unit": "g/dL",
+   "said_by": "NHANES 2021-2023, 1277 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 18,
+   "age_to": 29,
+   "low": "10.0",
+   "high": "15.0",
+   "unit": "g/dL",
+   "said_by": "NHANES 2021-2023, 265 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 30,
+   "age_to": 39,
+   "low": "10.7",
+   "high": "14.8",
+   "unit": "g/dL",
+   "said_by": "NHANES 2021-2023, 253 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 40,
+   "age_to": 49,
+   "low": "9.7",
+   "high": "14.9",
+   "unit": "g/dL",
+   "said_by": "NHANES 2021-2023, 202 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 50,
+   "age_to": 59,
+   "low": "11.1",
+   "high": "15.1",
+   "unit": "g/dL",
+   "said_by": "NHANES 2021-2023, 185 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 60,
+   "age_to": 69,
+   "low": "11.4",
+   "high": "15.2",
+   "unit": "g/dL",
+   "said_by": "NHANES 2021-2023, 244 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 70,
+   "age_to": 79,
+   "low": "11.8",
+   "high": "15.7",
+   "unit": "g/dL",
+   "said_by": "NHANES 2011-2020P, 179 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 18,
+   "low": "12.8",
+   "high": "16.8",
+   "unit": "g/dL",
+   "said_by": "NHANES 2021-2023, 1053 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 18,
+   "age_to": 29,
+   "low": "13.0",
+   "high": "16.8",
+   "unit": "g/dL",
+   "said_by": "NHANES 2021-2023, 238 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 30,
+   "age_to": 39,
+   "low": "13.4",
+   "high": "16.8",
+   "unit": "g/dL",
+   "said_by": "NHANES 2021-2023, 204 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 40,
+   "age_to": 49,
+   "low": "11.9",
+   "high": "16.8",
+   "unit": "g/dL",
+   "said_by": "NHANES 2021-2023, 186 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 50,
+   "age_to": 59,
+   "low": "12.7",
+   "high": "16.8",
+   "unit": "g/dL",
+   "said_by": "NHANES 2021-2023, 129 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 60,
+   "age_to": 69,
+   "low": "12.9",
+   "high": "17.0",
+   "unit": "g/dL",
+   "said_by": "NHANES 2021-2023, 183 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 70,
+   "age_to": 79,
+   "low": "12.2",
+   "high": "16.4",
+   "unit": "g/dL",
+   "said_by": "NHANES 2011-2020P, 160 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  }
+ ],
+ "steps_read": [],
+ "diseases_and_bodies_from_memory": [
+  {
+   "test": "haemoglobin",
+   "disease": "Anemia",
+   "mesh_code": "D000740",
+   "role": [
+    "diagnosis",
+    "danger",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "World Health Organization",
+     "short": "WHO",
+     "region": "world",
+     "document": "Guideline on haemoglobin cutoffs to define anaemia in individuals and populations",
+     "year": 2024,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Crohn's and Colitis Organisation",
+     "short": "ECCO",
+     "region": "europe",
+     "document": "European consensus on the diagnosis and management of iron deficiency and anaemia in inflammatory bowel diseases",
+     "year": 2015,
+     "relation": "adopts the value of WHO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Centers for Disease Control and Prevention",
+     "short": "CDC",
+     "region": "us",
+     "document": "Recommendations to prevent and control iron deficiency in the United States",
+     "year": 1998,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Health Commission of China (then National Health and Family Planning Commission)",
+     "short": "NHC",
+     "region": "china",
+     "document": "WS/T 441 Method for anemia screening of population",
+     "year": 2013,
+     "relation": "adopts the value of WHO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "NG24 Blood transfusion",
+     "year": 2015,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": []
+  },
+  {
+   "test": "haemoglobin",
+   "disease": "Polycythemia Vera",
+   "mesh_code": "D011087",
+   "role": [
+    "diagnosis"
+   ],
+   "bodies": [
+    {
+     "name": "World Health Organization / International Agency for Research on Cancer",
+     "short": "WHO/IARC",
+     "region": "world",
+     "document": "WHO Classification of Haematolymphoid Tumours, 5th edition",
+     "year": 2022,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Comprehensive Cancer Network",
+     "short": "NCCN",
+     "region": "us",
+     "document": "Clinical Practice Guidelines in Oncology: Myeloproliferative Neoplasms",
+     "year": 2024,
+     "relation": "adopts the value of WHO and the International Consensus Classification",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Society of Hematology, Chinese Medical Association",
+     "short": "CSH",
+     "region": "china",
+     "document": "Chinese guideline for the diagnosis and treatment of polycythemia vera",
+     "year": 2022,
+     "relation": "adopts the value of WHO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "europe"
+   ]
+  }
+ ],
+ "steps_from_memory": [
+  {
+   "test": "haemoglobin",
+   "has_mild_form": true,
+   "steps": [
+    {
+     "name": "No anaemia",
+     "kind": "normal",
+     "body": "WHO",
+     "year": 2024,
+     "meaning": "",
+     "sure": "sure"
+    },
+    {
+     "name": "Mild anaemia",
+     "kind": "early or mild form",
+     "body": "WHO",
+     "year": 2024,
+     "meaning": "disease without symptoms",
+     "sure": "probable"
+    },
+    {
+     "name": "Moderate anaemia",
+     "kind": "disease",
+     "body": "WHO",
+     "year": 2024,
+     "meaning": "",
+     "sure": "sure"
+    },
+    {
+     "name": "Severe anaemia",
+     "kind": "severe or danger",
+     "body": "WHO",
+     "year": 2024,
+     "meaning": "",
+     "sure": "sure"
+    }
+   ],
+   "debate": "Mild anaemia is already anaemia, not a pre-disease; WHO has called 'mild' a misnomer because iron deficiency is already advanced, and symptoms can occur. Lines differ by age, sex, pregnancy, altitude and smoking. Some researchers argue for the same line in non-pregnant women as in men. The US National Cancer Institute's CTCAE grades differently."
+  }
+ ],
+ "persons_from_memory": [],
+ "specific_questions": [],
+ "compounds_in_evipedia": [
+  {
+   "compound": "angelica_sinensis",
+   "value": "Women 12.0–15.5 g/dL; men 13.5–17.5 g/dL (standard reference range)",
+   "why": "Expected change: blood-building claim",
+   "context": "Pair with serum iron; morning sample; formula data from a meta-analysis in kidney-related anemia ([Zhao 2017](https://pubmed.ncbi.nlm.nih.gov/28462216/))"
+  },
+  {
+   "compound": "cannabidiol",
+   "value": "Men about 13.5 to 17.5 g/dL, women about 12.0 to 15.5 g/dL (standard reference range)",
+   "why": "Safety check: CBD lowered hemoglobin in trials",
+   "context": "Fall of 0.42 g/dL on CBD in seizure trials ([Epidiolex label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8bf27097-4870-43fb-94f0-f3d0871d1eec)); part of a complete blood count"
+  },
+  {
+   "compound": "colloidal_silver",
+   "value": "Men 13.2–16.6 g/dL; women 11.6–15 g/dL (standard reference range)",
+   "why": "Safety check: anemia",
+   "context": "Part of a complete blood count (CBC, a standard blood-cell panel), ranges per [Mayo Clinic CBC](https://www.mayoclinic.org/tests-procedures/complete-blood-count/about/pac-20384919); no fasting needed"
+  },
+  {
+   "compound": "cryotherapy",
+   "value": "Women 120–160 g/L; men 135–175 g/L (standard reference range)",
+   "why": "Safety check: ≤80 g/L excludes chamber use",
+   "context": "Part of a complete blood count; no fasting needed; threshold from the practitioner-led panel ([Capodaglio et al., 2025](https://pubmed.ncbi.nlm.nih.gov/40303546/))"
+  },
+  {
+   "compound": "daraxonrasib_afatinib_sd_36_cancer",
+   "value": "13.5–17.5 g/dL in men, 12.0–15.5 g/dL in women (standard reference range)",
+   "why": "Safety check: falls with treatment and with bleeding",
+   "context": "Fell in 52% versus 68% on chemotherapy ([Rasonque label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=13a65923-d072-4dac-8620-8eabbf8c3641)); relevant to the bleeding signal"
+  },
+  {
+   "compound": "dfpp_vs_tpe",
+   "value": "13.5–17.5 g/dL men, 12.0–15.5 g/dL women (standard reference range)",
+   "why": "Safety check: hemolysis and blood loss",
+   "context": "Hemolysis is a DFPP complication ([Yeh 2004](https://pubmed.ncbi.nlm.nih.gov/15504168/))"
+  },
+  {
+   "compound": "iron",
+   "value": "12.0–15.5 g/dL women, 13.5–17.5 g/dL men (standard reference range)",
+   "why": "Marker iron is expected to change in anemia",
+   "context": "Rises within 2 weeks of treatment ([Li 2020](https://pubmed.ncbi.nlm.nih.gov/33136134/)); a flat response suggests non-iron causes or poor absorption."
+  },
+  {
+   "compound": "kudzu",
+   "value": "13.5–17.5 g/dL in men, 12.0–15.5 g/dL in women (standard reference range)",
+   "why": "Safety check: hemolysis linked to puerarin",
+   "context": "Mainly for those with prior puerarin-injection reactions ([Chen 2013](https://pubmed.ncbi.nlm.nih.gov/23661032/)); pair with bilirubin if dark urine appears"
+  },
+  {
+   "compound": "lactoferrin_cancer",
+   "value": "12 g/dL or higher, the correction target of the Macciò 2010 trial",
+   "why": "Expected to change: anemia correction",
+   "context": "Target from [Macciò 2010](https://pubmed.ncbi.nlm.nih.gov/20647390/); standard reference range about 12.0–15.5 g/dL in women and 13.5–17.5 g/dL in men; part of the complete blood count; no fasting needed"
+  },
+  {
+   "compound": "low_dose_aspirin",
+   "value": "13.5–17.5 g/dL (men); 12.0–15.5 g/dL (women) (standard reference range)",
+   "why": "Safety check: detects aspirin-related anemia",
+   "context": "Part of complete blood count; no fasting needed; anemia rose with aspirin in older adults ([McQuilten 2023](https://pubmed.ncbi.nlm.nih.gov/37335992/))"
+  },
+  {
+   "compound": "methylene_blue",
+   "value": "Men 13.5–17.5 g/dL; women 12.0–15.5 g/dL (standard reference range)",
+   "why": "Safety check: a fall signals hemolysis",
+   "context": "Part of the complete blood count; no fasting needed; anemia may appear a day or more after dosing per [FDA label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4f6848e5-35ed-4046-b13c-3032b5ba3232)"
+  },
+  {
+   "compound": "moringa",
+   "value": "Men 13.2–16.6 g/dL, women 11.6–15.0 g/dL (standard reference range)",
+   "why": "Expected to change only in nutrient deficiency",
+   "context": "Range per the [Mayo Clinic hemoglobin test page](https://www.mayoclinic.org/tests-procedures/hemoglobin-test/about/pac-20385075), which may differ slightly by laboratory; pair with ferritin; relevant only for people with anemia or poor diets"
+  },
+  {
+   "compound": "navitoclax_senolytic",
+   "value": "13.5-17.5 g/dL in men, 12.0-15.5 g/dL in women (standard reference range)",
+   "why": "Safety check: anemia is frequent, and a falling value changes dosing",
+   "context": "Same blood draw as the platelet count. In myelofibrosis it can also rise on treatment ([Harrison 2022](https://pubmed.ncbi.nlm.nih.gov/35180010/))"
+  },
+  {
+   "compound": "oregano_oil",
+   "value": "Men 13.5–17.5 g/dL; women 12.0–15.5 g/dL (standard reference range)",
+   "why": "Safety check: carvacrol lowered red-cell indices",
+   "context": "Part of a complete blood count; no fasting needed ([Ghorani 2021](https://pubmed.ncbi.nlm.nih.gov/30486682/))"
+  },
+  {
+   "compound": "periodic_phlebotomy",
+   "value": "At least 13.0 g/dL (men) or 12.5 g/dL (women) before each session (FDA donor threshold)",
+   "why": "Safety check",
+   "context": "Threshold from [FDA 21 CFR 630.10](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-F/part-630/subpart-B/section-630.10); standard reference range about 13.5–17.5 g/dL in men and 12.0–15.5 g/dL in women; fingerstick acceptable, earlobe not"
+  },
+  {
+   "compound": "sarcosine",
+   "value": "Men 13.5–17.5 g/dL; women 12.0–15.5 g/dL (standard reference range)",
+   "why": "Safety check: GlyT1-inhibitor class lowers hemoglobin",
+   "context": "Part of a complete blood count; no fasting needed; class data from iclepertin ([Nagy 2026](https://pubmed.ncbi.nlm.nih.gov/42053463/)); ranges vary by laboratory"
+  },
+  {
+   "compound": "spirulina",
+   "value": "Men 13.5–17.5 g/dL; women 12.0–15.5 g/dL (standard reference range)",
+   "why": "Expected to change (rose in one trial)",
+   "context": "Part of complete blood count; pair with ferritin because plasma iron fell in one trial ([Suliburska 2016](https://pubmed.ncbi.nlm.nih.gov/26779620/))"
+  },
+  {
+   "compound": "topical_ascorbic_acid_dmso_cancer",
+   "value": "12.0–17.5 g/dL (standard reference range)",
+   "why": "Safety check: blood-count screening advised on DMSO",
+   "context": "Laboratory and sex-specific ranges vary; every 6 months on prolonged use per [Rimso-50 label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=58b25d79-78f2-4953-b0c6-61658dc4ef0d)"
+  },
+  {
+   "compound": "vitamin_b12",
+   "value": "Women 12.0–15.5 g/dL; men 13.5–17.5 g/dL (standard reference range)",
+   "why": "Expected to change in deficiency; confirms correction of anemia",
+   "context": "Part of a complete blood count, paired with red-cell size (mean corpuscular volume); the label requires counts before treatment ([cyanocobalamin injection label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=92f08572-cfd9-4a99-bb49-937ab94eeb62))"
+  },
+  {
+   "compound": "ace_031_muscle",
+   "value": "13.5–17.5 g/dL (men), 12.0–15.5 g/dL (women) (standard reference range)",
+   "why": "Safety check: detects cumulative blood loss from nosebleeds and gum bleeding",
+   "context": "Non-fasting. Best paired with ferritin, which falls before haemoglobin does. Draw at a consistent time of day, as posture and hydration shift the value"
+  },
+  {
+   "compound": "butea_monosperma",
+   "value": "Men 13.5–17.5 g/dL, women 12.0–15.5 g/dL (standard reference range)",
+   "why": "Safety check",
+   "context": "Part of a complete blood count; a fall would echo the anemia seen with seed powder in rats"
+  },
+  {
+   "compound": "cepharanthine_senolytic",
+   "value": "13.2–16.6 g/dL men; 11.6–15.0 g/dL women (standard reference range)",
+   "why": "Safety check: possible red-cell toxicity",
+   "context": "Part of a complete blood count; pair with reticulocyte count if it falls"
+  },
+  {
+   "compound": "dasatinib_quercetin_senolytic",
+   "value": "13.5–15.0 g/dL (men), 12.5–14.5 g/dL (women)",
+   "why": "Anaemia is a ranked dasatinib toxicity",
+   "context": "Conventional lower limits are 13.5 and 12.0 g/dL; the functional floor is higher"
+  },
+  {
+   "compound": "devils_claw",
+   "value": "13.5–17.5 g/dL men; 12.0–15.5 g/dL women (standard reference range)",
+   "why": "Safety check: a fall may signal hidden bleeding",
+   "context": "Pair with a stool occult-blood test if falling; no fasting needed"
+  },
+  {
+   "compound": "dmso",
+   "value": "Men 14–15.5 g/dL; women 13–14.5 g/dL",
+   "why": "Detects hemolysis or bleeding",
+   "context": "Conventional range roughly 13.2–16.6 (men) and 11.6–15 (women) g/dL; no fasting needed"
+  },
+  {
+   "compound": "eca",
+   "value": "13.5–17.5 g/dL men, 12.0–15.5 g/dL women (standard reference range)",
+   "why": "Safety check: falls with aspirin-related bleeding",
+   "context": "Pair with stool color history; a falling trend matters even within range"
+  },
+  {
+   "compound": "ferrous_bisglycinate",
+   "value": "13.5–17.5 g/dL (men); 12.0–15.5 g/dL (women) (standard reference range)",
+   "why": "Marker the intervention is expected to change",
+   "context": "Part of the complete blood count; pair with MCV (mean corpuscular volume, red cell size), which normalizes as deficiency resolves"
+  },
+  {
+   "compound": "ferrous_lactate",
+   "value": "120–155 g/L in women, 135–175 g/L in men (standard reference range)",
+   "why": "Expected to rise if anemic",
+   "context": "No fasting needed; part of the complete blood count"
+  },
+  {
+   "compound": "grape_seed_extract",
+   "value": "13.5–14.5 g/dL (women), 14.5–15.5 g/dL (men)",
+   "why": "Confirms that any iron change has not progressed to anemia",
+   "context": "Part of the complete blood count. Conventional reference extends down to 12.0 g/dL in women and 13.5 g/dL in men. Lags ferritin by months, so ferritin is the earlier warning"
+  },
+  {
+   "compound": "intermittent_hypoxia_hyperoxia",
+   "value": "13.5–17.5 g/dL men; 12.0–15.5 g/dL women (standard reference range)",
+   "why": "Safety check: anemia deepens hypoxia",
+   "context": "Paired with ferritin; ranges are laboratory-specific"
+  },
+  {
+   "compound": "lactobacillus_plantarum",
+   "value": "13.5–17.5 g/dL in men, 12.0–15.5 g/dL in women (standard reference range)",
+   "why": "Expected to change in iron deficiency",
+   "context": "Part of a complete blood count; no fasting needed"
+  },
+  {
+   "compound": "lactoferrin",
+   "value": "13.2–16.6 g/dL men; 11.6–15.0 g/dL women (standard reference range)",
+   "why": "Marker expected to change: response in iron deficiency",
+   "context": "Part of the complete blood count; no fasting needed; pair with ferritin; a rise in deficient people indicates response"
+  },
+  {
+   "compound": "meteoreisen",
+   "value": "Men 13.5–17.5 g/dL; women 12.0–15.5 g/dL (standard reference range)",
+   "why": "Safety check: anemia redirects care to its cause",
+   "context": "No fasting needed; pair with ferritin; ranges vary by laboratory"
+  },
+  {
+   "compound": "neem",
+   "value": "Men 13.5–17.5 g/dL; women 12.0–15.5 g/dL (standard reference range)",
+   "why": "Safety check; a fall stops use",
+   "context": "Part of a CBC (complete blood count); a drop suggests hemolysis"
+  },
+  {
+   "compound": "ozone_autohemotherapy",
+   "value": "Men 14–16 g/dL; women 13–15 g/dL",
+   "why": "Detects red-cell loss or hemolysis",
+   "context": "Conventional range about 12–17.5 g/dL; pair with lactate dehydrogenase and haptoglobin (markers of red-cell breakdown) if hemoglobin falls"
+  },
+  {
+   "compound": "pentadecanoic_acid",
+   "value": "Men 14–16 g/dL; women 13–15 g/dL",
+   "why": "Red-cell signal",
+   "context": "Conventional men 13.5–17.5 g/dL, women 12–15.5 g/dL; pair with RDW and ferritin"
+  },
+  {
+   "compound": "phytic_acid",
+   "value": "12.0–15.5 g/dL in women, 13.5–17.5 g/dL in men (standard reference range)",
+   "why": "Safety check: anemia",
+   "context": "Falls only after iron stores are depleted; pair with ferritin"
+  },
+  {
+   "compound": "pinealon",
+   "value": "Men 13.2–16.6 g/dL; women 11.6–15.0 g/dL (standard reference range)",
+   "why": "Safety check: falling values stop use",
+   "context": "Drawn with the white-cell count; hydration and altitude shift values"
+  },
+  {
+   "compound": "platelet_rich_plasma_skin",
+   "value": "Women 13.5–15.0 g/dL; men 14.5–16.5 g/dL",
+   "why": "Screens for anemia",
+   "context": "Conventional lower limits about 12.0 (women) and 13.5 g/dL (men); pair with ferritin"
+  },
+  {
+   "compound": "pu_erh_tea",
+   "value": "13.5–15.5 g/dL (women), 14–17 g/dL (men)",
+   "why": "Iron deficiency check",
+   "context": "Conventional lower limits about 12 (women) and 13.5 (men) g/dL"
+  }
+ ]
+}

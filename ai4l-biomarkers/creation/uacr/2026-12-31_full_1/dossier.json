@@ -1,0 +1,217 @@
+{
+ "note": "Leads only. Open every source again.",
+ "checked_before": [
+  {
+   "kind": "optimal",
+   "sex": "any",
+   "high": "10",
+   "unit": "mg/g",
+   "said_by": "Chronic Kidney Disease Prognosis Consortium 2010, Lancet (ACR and mortality)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20483451/",
+   "quote": "ACR 1.1 mg/mmol (10 mg/g) or more are independent predictors of mortality risk in the general population.",
+   "note": "1.1 mg/mmol = 10 mg/g. The 30 mg/g microalbuminuria threshold is a clinical cutoff, not the risk-minimizing level; risk rises continuously. Spot urine test; transient elevation can occur with exercise, fever or urinary infection. Confirm abnormal results on repeat testing."
+  },
+  {
+   "kind": "decision_limit",
+   "sex": "any",
+   "low": "30",
+   "unit": "mg/g",
+   "said_by": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD (albuminuria categories)",
+   "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf",
+   "quote": "A2 30–300 3–30 30–300 Moderately increased",
+   "note": "Albuminuria category A2 or A3 when persistent for more than 3 months."
+  }
+ ],
+ "steps_read": [
+  {
+   "source": {
+    "body": "KDIGO",
+    "region": "INT",
+    "document": "KDIGO 2024 guideline on chronic kidney disease",
+    "year": 2024,
+    "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf",
+    "text": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf"
+   },
+   "test": "uacr",
+   "step": "A2, moderately increased",
+   "kind": "mild",
+   "limit": "30 to 300 (3 to 30 mg/mmol)",
+   "unit": "mg/g",
+   "for_whom": null,
+   "quote": "Moderately increased",
+   "note": "if it lasts three months it is enough to speak of kidney disease"
+  }
+ ],
+ "diseases_and_bodies_from_memory": [
+  {
+   "test": "urine albumin/creatinine",
+   "disease": "Renal Insufficiency, Chronic",
+   "mesh_code": "D051436",
+   "role": [
+    "diagnosis",
+    "risk",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "Kidney Disease: Improving Global Outcomes",
+     "short": "KDIGO",
+     "region": "world",
+     "document": "Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+     "year": 2024,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Society of Hypertension",
+     "short": "ESH",
+     "region": "europe",
+     "document": "Guidelines for the management of arterial hypertension",
+     "year": 2023,
+     "relation": "adopts the value of KDIGO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Kidney Foundation, Kidney Disease Outcomes Quality Initiative",
+     "short": "NKF-KDOQI",
+     "region": "us",
+     "document": "US Commentary on the 2012 KDIGO Clinical Practice Guideline for the Evaluation and Management of CKD",
+     "year": 2014,
+     "relation": "adopts the value of KDIGO",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "NG203 Chronic kidney disease: assessment and management",
+     "year": 2021,
+     "relation": "adopts the value of KDIGO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "china"
+   ]
+  },
+  {
+   "test": "urine albumin/creatinine",
+   "disease": "Diabetic Nephropathies",
+   "mesh_code": "D003928",
+   "role": [
+    "diagnosis",
+    "follow_up",
+    "risk"
+   ],
+   "bodies": [
+    {
+     "name": "Kidney Disease: Improving Global Outcomes",
+     "short": "KDIGO",
+     "region": "world",
+     "document": "Clinical Practice Guideline for Diabetes Management in Chronic Kidney Disease",
+     "year": 2022,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Society of Cardiology",
+     "short": "ESC",
+     "region": "europe",
+     "document": "Guidelines for the management of cardiovascular disease in patients with diabetes",
+     "year": 2023,
+     "relation": "adopts the value of KDIGO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Diabetes Association",
+     "short": "ADA",
+     "region": "us",
+     "document": "Standards of Care in Diabetes",
+     "year": 2025,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Diabetes Society",
+     "short": "CDS",
+     "region": "china",
+     "document": "Clinical guideline for the prevention and treatment of diabetic kidney disease in China",
+     "year": 2021,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "NG203 Chronic kidney disease: assessment and management",
+     "year": 2021,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": []
+  }
+ ],
+ "steps_from_memory": [
+  {
+   "test": "urine albumin/creatinine",
+   "has_mild_form": true,
+   "steps": [
+    {
+     "name": "A1: Normal to mildly increased",
+     "kind": "normal",
+     "body": "KDIGO",
+     "year": 2024,
+     "meaning": "",
+     "sure": "sure"
+    },
+    {
+     "name": "A2: Moderately increased (formerly microalbuminuria)",
+     "kind": "early or mild form",
+     "body": "KDIGO",
+     "year": 2024,
+     "meaning": "disease without symptoms",
+     "sure": "sure"
+    },
+    {
+     "name": "A3: Severely increased (formerly macroalbuminuria)",
+     "kind": "severe or danger",
+     "body": "KDIGO",
+     "year": 2024,
+     "meaning": "",
+     "sure": "sure"
+    }
+   ],
+   "debate": "KDIGO discourages the term 'microalbuminuria', though it is still widely used. Persistent A2 is enough for chronic kidney disease under KDIGO, and it is also a marker of cardiovascular risk. Some older guidance used sex-specific lines."
+  }
+ ],
+ "persons_from_memory": [],
+ "specific_questions": [],
+ "compounds_in_evipedia": [
+  {
+   "compound": "cordyceps",
+   "value": "Below 30 mg/g (KDIGO 2024 albuminuria category A1)",
+   "why": "Expected to change: proteinuria fell in CKD trials",
+   "context": "Category from the [KDIGO 2024 CKD guideline](https://kdigo.org/guidelines/ckd-evaluation-and-management/); first-morning urine sample preferred; pair with eGFR"
+  }
+ ]
+}

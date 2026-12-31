@@ -1,0 +1,8 @@
+[
+{"id": "risch-def", "kept_because": "check.json did not find the quotation. It is in the source: Table 2, line Vitamin B12 (pmol/L), prints '<131'. https://pmc.ncbi.nlm.nih.gov/articles/PMC4499201/"},
+{"id": "risch-ok", "kept_because": "check.json did not find the quotation. It is in the source: Table 2, line Vitamin B12 (pmol/L), prints '≥316'. https://pmc.ncbi.nlm.nih.gov/articles/PMC4499201/"},
+{"id": "bond-ok-table", "kept_because": "check.json could not reach the document. It opened now: Table 6, line Adults, column Adequate/normal, prints '>221'. https://pmc.ncbi.nlm.nih.gov/articles/PMC6297555/"},
+{"id": "eff-metformin", "kept_because": "check.json says the number is not in the quotation. The abstract prints '−19%' with a typographic minus sign; the row holds the same number with a plain hyphen. https://pubmed.ncbi.nlm.nih.gov/20488910/"},
+{"id": "cn-anaemia", "kept_because": "check.json says that high is not a number. The source prints the limit itself as a span, '＜74-103pmol/L（100-140ng/ml）'; choosing one of the two numbers would change the source. https://www.okaybio.com/topics/folate/Clinical-pathway-of-nutritional-anemia2016"},
+{"id": "missing: NIH Office of Dietary Supplements, 200 or 250 pg/mL", "kept_because": "No row was added. The page refused access again (403) on 2026-12-31, and the value was seen only in a search summary, so it cannot be quoted from the source. It stays in not_found. https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/"}
+]

@@ -1,0 +1,567 @@
+{
+ "rows": [
+  {
+   "id": "cn-healthy-men",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "cn-healthy-women",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "cn-hebei-men",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "cn-hebei-women",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "pl-healthy-men",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "pl-healthy-women",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "pl-healthy-all",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "lab-normal",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W5",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "kdigo-normal",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "kdigo-a2",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "kdigo-a3",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "kdigo-ckd",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "nice-a1",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "nice-a2",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "nice-a3",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "nice-important",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "nice-repeat",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "nice-refer",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "esh-a1",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "esh-a2",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "esh-ckd",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "ada-normal",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "ada-moderate",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "ada-severe",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "ada-ckd",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "ada-goal",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "us-ckm-ckd",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "nkf-moderate",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "cn-ckd",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "cn-a2",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "cn-goal",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "cn-dkd",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "cn-elderly",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "nice-preeclampsia",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W1",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "esc-finerenone",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E1",
+   "cited_in_text": true
+  },
+  {
+   "id": "esc-sglt2",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E1",
+   "cited_in_text": true
+  },
+  {
+   "id": "us-men-17",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "us-women-25",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "opt-ckdpc",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "opt-meta5",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "opt-meta10",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "opt-us-healthy",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "opt-us-inoue",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "opt-beijing",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "opt-nkf",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "opt-peakhuman",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W5",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "opt-szabo",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W4",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-conditions",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-variation",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-lab",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-exercise",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-uti",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-muscle",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-us-groups",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-us-albumin",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-pregnancy",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E3",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-altitude",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-dapagliflozin",
+   "fields": [],
+   "numbers_in_quotation": false,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-ras",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W2",
+   "E": "E4",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-hormones",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E2",
+   "cited_in_text": true
+  },
+  {
+   "id": "fx-vitamind",
+   "fields": [],
+   "numbers_in_quotation": true,
+   "quotation_in_document": "yes",
+   "W": "W3",
+   "E": "E1",
+   "cited_in_text": true
+  }
+ ],
+ "numbers_in_text_without_a_row": [],
+ "citations_without_a_row": [],
+ "layout": [
+  "1628 words without tables, 900 to 1,600 asked"
+ ],
+ "summary": {
+  "rows": 61,
+  "proved_by_program": 60,
+  "quotation_not_found": 0,
+  "document_not_reachable": 0,
+  "number_not_in_quotation": 1,
+  "fields_wrong": 0,
+  "words": 1628
+ }
+}

@@ -1,0 +1,536 @@
+{
+ "note": "Leads only. Open every source again.",
+ "checked_before": [
+  {
+   "kind": "optimal",
+   "sex": "any",
+   "low": "1.9",
+   "high": "2.9",
+   "unit": "mIU/L",
+   "said_by": "Xu et al. 2023, Lancet Diabetes Endocrinol (individual participant data meta-analysis, 134,346 adults)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37696273/",
+   "quote": "Non-linear associations were identified for TSH, with the 60th (median 1·90 mIU/L [IQR 1·68-2·25]) to 80th percentiles (2·90 mIU/L [2·41-3·32]) associated with the lowest risk of cardiovascular disease and mortality.",
+   "note": "The 60th–80th percentile band carried the lowest risk of cardiovascular events and all-cause mortality; low TSH (0–20th percentile) was associated with higher all-cause mortality. Median age of participants was 59 years; TSH distribution shifts with age."
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 18,
+   "low": "0.48",
+   "high": "4.84",
+   "unit": "uIU/mL",
+   "said_by": "NHANES 2011-2020P, 377 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 18,
+   "low": "0.67",
+   "high": "5.3",
+   "unit": "uIU/mL",
+   "said_by": "NHANES 2011-2020P, 365 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 18,
+   "age_to": 29,
+   "low": "0.64",
+   "high": "7.55",
+   "unit": "uIU/mL",
+   "said_by": "NHANES 2011-2020P, 123 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  }
+ ],
+ "steps_read": [],
+ "diseases_and_bodies_from_memory": [
+  {
+   "test": "TSH",
+   "disease": "Hypothyroidism",
+   "mesh_code": "D007037",
+   "role": [
+    "diagnosis",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "European Thyroid Association",
+     "short": "ETA",
+     "region": "europe",
+     "document": "Guideline: Management of Subclinical Hypothyroidism",
+     "year": 2013,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Association of Clinical Endocrinologists / American Thyroid Association",
+     "short": "AACE/ATA",
+     "region": "us",
+     "document": "Clinical Practice Guidelines for Hypothyroidism in Adults",
+     "year": 2012,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Society of Endocrinology",
+     "short": "CSE",
+     "region": "china",
+     "document": "Guideline for the diagnosis and management of hypothyroidism in adults",
+     "year": 2017,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "NG145 Thyroid disease: assessment and management",
+     "year": 2019,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Haute Autorité de Santé",
+     "short": "HAS",
+     "region": "FR",
+     "document": "Prise en charge des hypothyroïdies chez l'adulte",
+     "year": 2023,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world"
+   ]
+  },
+  {
+   "test": "TSH",
+   "disease": "Hyperthyroidism",
+   "mesh_code": "D006980",
+   "role": [
+    "diagnosis",
+    "follow_up",
+    "risk"
+   ],
+   "bodies": [
+    {
+     "name": "European Thyroid Association",
+     "short": "ETA",
+     "region": "europe",
+     "document": "Guidelines on Diagnosis and Treatment of Endogenous Subclinical Hyperthyroidism",
+     "year": 2015,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Thyroid Association",
+     "short": "ATA",
+     "region": "us",
+     "document": "Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis",
+     "year": 2016,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Society of Endocrinology",
+     "short": "CSE",
+     "region": "china",
+     "document": "Chinese guideline for the diagnosis and treatment of hyperthyroidism and other causes of thyrotoxicosis",
+     "year": 2022,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "NG145 Thyroid disease: assessment and management",
+     "year": 2019,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world"
+   ]
+  },
+  {
+   "test": "TSH",
+   "disease": "Congenital Hypothyroidism",
+   "mesh_code": "D003409",
+   "role": [
+    "diagnosis",
+    "danger",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "European Society for Paediatric Endocrinology / European Reference Network on Rare Endocrine Conditions",
+     "short": "ESPE/Endo-ERN",
+     "region": "europe",
+     "document": "Congenital Hypothyroidism: consensus guidelines update",
+     "year": 2021,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Academy of Pediatrics",
+     "short": "AAP",
+     "region": "us",
+     "document": "Congenital Hypothyroidism: Screening and Management",
+     "year": 2023,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world",
+    "china"
+   ]
+  }
+ ],
+ "steps_from_memory": [
+  {
+   "test": "TSH",
+   "has_mild_form": true,
+   "steps": [
+    {
+     "name": "Euthyroid (normal)",
+     "kind": "normal",
+     "body": "ATA/AACE",
+     "year": 2012,
+     "meaning": "",
+     "sure": "probable"
+    },
+    {
+     "name": "Subclinical hypothyroidism",
+     "kind": "early or mild form",
+     "body": "ATA/AACE; ETA",
+     "year": 2013,
+     "meaning": "disease without symptoms",
+     "sure": "sure"
+    },
+    {
+     "name": "Overt hypothyroidism",
+     "kind": "disease",
+     "body": "ATA/AACE",
+     "year": 2012,
+     "meaning": "",
+     "sure": "sure"
+    },
+    {
+     "name": "Subclinical hyperthyroidism (ETA: grade 1 and grade 2)",
+     "kind": "early or mild form",
+     "body": "ETA; ATA",
+     "year": 2015,
+     "meaning": "disease without symptoms",
+     "sure": "sure"
+    },
+    {
+     "name": "Overt hyperthyroidism",
+     "kind": "disease",
+     "body": "ATA",
+     "year": 2016,
+     "meaning": "",
+     "sure": "sure"
+    }
+   ],
+   "debate": "The ladder runs in both directions. TSH alone does not separate subclinical from overt disease; free thyroid hormone levels do. ETA (2013) also splits subclinical hypothyroidism into milder and more severe groups. The upper limit of normal is disputed, especially in older people, in whom TSH tends to rise. Subclinical states also carry a risk of progression, but many revert to normal."
+  }
+ ],
+ "persons_from_memory": [
+  {
+   "test": "TSH",
+   "person": "Leonard Wartofsky",
+   "role": "doctor",
+   "low": null,
+   "high": 2.5,
+   "unit": "mIU/L",
+   "for_whom": "Adults; argued as a narrower upper reference limit, not a longevity target",
+   "where_said": "Article with Richard Dickey in J Clin Endocrinol Metab: 'The evidence for a narrower thyrotropin reference range is compelling'",
+   "year": 2005,
+   "sells": "None known to me",
+   "sure": "sure"
+  },
+  {
+   "test": "TSH",
+   "person": "Dale Bredesen",
+   "role": "scientist",
+   "low": null,
+   "high": 2.0,
+   "unit": "mIU/L",
+   "for_whom": "People preventing or addressing cognitive decline",
+   "where_said": "Book: The End of Alzheimer's",
+   "year": 2017,
+   "sells": "Linked to Apollo Health (paid protocol and testing)",
+   "sure": "probable"
+  }
+ ],
+ "specific_questions": [],
+ "compounds_in_evipedia": [
+  {
+   "compound": "aitc",
+   "value": "0.4–4.0 mIU/L (standard reference range)",
+   "why": "Safety check: thyroid function",
+   "context": "Morning draw; pair with free T4 (thyroxine) if abnormal; AITC lowered thyroid hormones in rats ([Okulicz 2021](https://pubmed.ncbi.nlm.nih.gov/35050980/))"
+  },
+  {
+   "compound": "alpha_gpc",
+   "value": "0.4–4.0 mIU/L (standard reference range)",
+   "why": "Safety check: fell acutely after 500 mg",
+   "context": "Morning draw, before dosing; finding from [Marcus 2017](https://pubmed.ncbi.nlm.nih.gov/29042830/)"
+  },
+  {
+   "compound": "avoiding_fluoride",
+   "value": "0.55–4.78 mIU/L (standard reference range)",
+   "why": "Marker expected to change: thyroid response to fluoride",
+   "context": "Assay reference interval in [Malin 2018](https://pubmed.ncbi.nlm.nih.gov/30316182/); pair with urinary iodine; morning draw"
+  },
+  {
+   "compound": "avoiding_gluten",
+   "value": "About 0.4–4.0 mIU/L, laboratory-specific (standard reference range)",
+   "why": "Safety check: over-replacement as absorption improves",
+   "context": "Measured 6–8 weeks after starting; dose changes in celiac disease per [Virili 2012](https://pubmed.ncbi.nlm.nih.gov/22238404/)."
+  },
+  {
+   "compound": "bacopa_monnieri",
+   "value": "0.4–4.0 mIU/L (standard reference range)",
+   "why": "Safety check: thyroid shift",
+   "context": "Mouse data show a thyroxine rise ([Kar 2002](https://pubmed.ncbi.nlm.nih.gov/12065164/)); range varies by laboratory; no fasting needed; pair with free T4"
+  },
+  {
+   "compound": "biotin",
+   "value": "0.4–4.0 mIU/L (standard reference range)",
+   "why": "Safety check: biotin can falsely lower it",
+   "context": "TSH: thyroid-stimulating hormone. Biotin interference affected TSH assays on some platforms ([Li 2017](https://pubmed.ncbi.nlm.nih.gov/28973622/)); draw after the biotin pause, morning preferred"
+  },
+  {
+   "compound": "elderberry",
+   "value": "0.4–4.0 mIU/L (standard reference range)",
+   "why": "Safety check; also a marker elderberry may change",
+   "context": "Thyroid-stimulating hormone rose with elderberry juice ([Jarrett 2025](https://pubmed.ncbi.nlm.nih.gov/40004941/)); draw in the morning; pair with free T4"
+  },
+  {
+   "compound": "estrogen",
+   "value": "0.4–4.8 µU/mL (standard reference range)",
+   "why": "Safety check: estrogen raises thyroid hormone needs",
+   "context": "Morning draw preferred ([MedlinePlus TSH test](https://medlineplus.gov/ency/article/003684.htm)); recheck after starting ([Arafah 2001](https://pubmed.ncbi.nlm.nih.gov/11396440/))"
+  },
+  {
+   "compound": "ferrous_bisglycinate",
+   "value": "0.4–4.0 mU/L (standard reference range)",
+   "why": "Safety check: a rise signals the iron–levothyroxine interaction",
+   "context": "Recheck 6–8 weeks after starting iron; rising TSH prompts wider dose separation ([Campbell 1992](https://pubmed.ncbi.nlm.nih.gov/1443969/))"
+  },
+  {
+   "compound": "iodine",
+   "value": "1.0–1.9 mIU/L (Teng 2006 cohort)",
+   "why": "Safety check: rises with iodine-induced hypothyroidism, falls with hyperthyroidism",
+   "context": "Lowest later incidence of abnormal thyroid function at this baseline range ([Teng 2006](https://pubmed.ncbi.nlm.nih.gov/16807415/)); standard reference range about 0.4–4.0 mIU/L; no fasting needed; draw at a consistent time of day"
+  },
+  {
+   "compound": "kelp",
+   "value": "0.4–4.0 mIU/L (standard reference range)",
+   "why": "Safety check: a rise signals iodine excess",
+   "context": "Thyroid-stimulating hormone; no fasting needed; morning draw; pair with free T4; changes appear within 4 weeks ([Clark 2003](https://pubmed.ncbi.nlm.nih.gov/14583417/))"
+  },
+  {
+   "compound": "ketoglutaric_acid_hair",
+   "value": "0.4–4.0 mIU/L (standard reference range)",
+   "why": "Safety check: calcium can reduce levothyroxine absorption",
+   "context": "Morning draw; retest 6–8 weeks after changes ([Synthroid label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e11ad30-1041-4520-10b0-8f9d30d30fcc))"
+  },
+  {
+   "compound": "lemon_balm",
+   "value": "0.5–2.0 mU/L (Chris Kresser functional range)",
+   "why": "Safety check for people on thyroid medicine or with thyroid disease",
+   "context": "Functional range from the [Kresser hyperthyroidism article](https://chriskresser.com/hyperthyroidism-causes-symptoms-and-treatment/); the standard adult reference range is 0.27–4.2 mU/L and varies by laboratory ([Cleveland Clinic TSH levels page](https://my.cl"
+  },
+  {
+   "compound": "levothyroxine",
+   "value": "0.04–4.0 mIU/L on replacement, with no excess cardiovascular, arrhythmia or fracture risk in this band and harms at ≤0.03 and >4.0 mIU/L (Flynn 2010)",
+   "why": "Safety check and dose guide; the marker levothyroxine changes",
+   "context": "Source: [Flynn 2010](https://pubmed.ncbi.nlm.nih.gov/19906785/). Conventional reference range about 0.4–4.5 mIU/L (laboratory-specific); 97.5th centile 7.49 mIU/L at 80+ ([Surks 2007](https://pubmed.ncbi.nlm.nih.gov/17911171/)). No fasting needed; biotin is st"
+  },
+  {
+   "compound": "liothyronine",
+   "value": "0.5–1.5 mU/L (Celi trial target)",
+   "why": "Safety check: suppression signals overdose",
+   "context": "Target used by [Celi 2011](https://pubmed.ncbi.nlm.nih.gov/21865366/); standard reference range about 0.4–4.0 mU/L; [NICE NG145 guideline](https://www.nice.org.uk/guidance/ng145/chapter/recommendations) (NICE advises the NHS payer) aims for TSH within the refe"
+  },
+  {
+   "compound": "lithium",
+   "value": "0.4–4.0 mIU/L (standard reference range)",
+   "why": "Safety check: a rise signals lithium-induced hypothyroidism",
+   "context": "Before starting, at three months, then every 6–12 months ([FDA label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b839ff4b-f62d-41ab-a823-550a756d58ec)); paired with free T4 (free thyroxine)"
+  },
+  {
+   "compound": "low_level_light_therapy",
+   "value": "0.4–4.0 mIU/L (standard reference range)",
+   "why": "Safety check: over-replacement if neck light lowers hormone needs",
+   "context": "Levothyroxine users exposing the neck ([Höfling 2013](https://pubmed.ncbi.nlm.nih.gov/22718472/)); morning draw before the daily dose; pair with free T4 (thyroxine)"
+  },
+  {
+   "compound": "luteolin",
+   "value": "0.4–4.0 mIU/L (standard reference range)",
+   "why": "Safety check: a shift out of range changes use",
+   "context": "Morning sample; relevant for thyroid disease or levothyroxine use, based on cell data ([Schröder-van der Elst 2004](https://pubmed.ncbi.nlm.nih.gov/15080787/))"
+  },
+  {
+   "compound": "maca",
+   "value": "0.4–4.8 µU/mL (standard reference range)",
+   "why": "Safety check: possible effect of maca on thyroid hormones",
+   "context": "Range from [MedlinePlus TSH test](https://medlineplus.gov/ency/article/003684.htm); best drawn early morning; biotin supplements can distort results"
+  },
+  {
+   "compound": "mistletoe_cancer",
+   "value": "0.4–4.0 mIU/L (standard reference range)",
+   "why": "Safety check: hyperthyroidism with tachycardia is a contraindication",
+   "context": "TSH is thyroid-stimulating hormone; baseline only unless symptoms; morning sample; contraindication per the [German SmPC Iscador M](https://www.fachinfo.de/fi/detail/020895/iscador-m)"
+  },
+  {
+   "compound": "rosmarinic_acid",
+   "value": "About 0.4–4.0 mIU/L (standard reference range)",
+   "why": "Safety check: thyroid interference",
+   "context": "Laboratory assays show antithyrotropic activity of lemon balm extracts ([Auf'mkolk 1985](https://pubmed.ncbi.nlm.nih.gov/2985357/)); no fasting needed; morning draw; free T4 (thyroxine) is the usual paired test in treated thyroid disease"
+  },
+  {
+   "compound": "thioctic_acid_hair",
+   "value": "0.4–4.0 mIU/L (standard reference range)",
+   "why": "Safety check for those on thyroid hormone",
+   "context": "TSH (thyroid-stimulating hormone); concern inferred from rat data ([Segermann 1991](https://pubmed.ncbi.nlm.nih.gov/1815532/)); morning draw; pair with free T3"
+  },
+  {
+   "compound": "vitexin",
+   "value": "0.4–4.0 mIU/L (standard reference range)",
+   "why": "Safety check: a rise signals suppressed thyroid hormone output",
+   "context": "Morning draw; pair with free T4; laboratory ranges vary; TPO inhibition shown by [Gaitan 1989](https://pubmed.ncbi.nlm.nih.gov/2921306/)"
+  },
+  {
+   "compound": "adenosine_hair",
+   "value": "0.5–2.5 mIU/L",
+   "why": "Thyroid imbalance causes diffuse loss",
+   "context": "TSH (thyroid-stimulating hormone, the pituitary's thyroid signal); conventional range 0.4–4.5 mIU/L; pair with free T4 (thyroxine, the main thyroid hormone); morning draw"
+  },
+  {
+   "compound": "arjuna",
+   "value": "0.4–4.0 mIU/L (standard reference range)",
+   "why": "Safety check (animal thyroid suppression)",
+   "context": "TSH: thyroid-stimulating hormone; morning draw, pair with free T4 (thyroid hormone); laboratory ranges vary"
+  },
+  {
+   "compound": "broccoli_seed",
+   "value": "0.4–4.0 mIU/L (standard reference range)",
+   "why": "Safety check: possible goitrogenic effect",
+   "context": "Thyroid-stimulating hormone; morning draw; pair with free thyroxine if abnormal; laboratory ranges vary"
+  },
+  {
+   "compound": "cagrilintide_semaglutide",
+   "value": "About 0.4–4.0 mIU/L (standard reference range)",
+   "why": "Safety check if on levothyroxine",
+   "context": "Typically rechecked 6–8 weeks after starting; morning draw before the levothyroxine dose"
+  },
+  {
+   "compound": "convolvulus_pluricaulis",
+   "value": "0.4–4.0 mIU/L (standard reference range)",
+   "why": "Safety check: the herb altered thyroid hormone conversion in mice",
+   "context": "Thyroid-stimulating hormone; morning draw; pair with free T3 and free T4; ranges vary by laboratory"
+  },
+  {
+   "compound": "copper_tripeptide_1_hair",
+   "value": "0.5–2.5 mIU/L",
+   "why": "Thyroid function",
+   "context": "TSH (thyroid-stimulating hormone); conventional range 0.4–4.5 mIU/L; pair with free T4 (thyroxine, the main thyroid hormone) if abnormal; morning draw"
+  },
+  {
+   "compound": "cruciferous_vegetables",
+   "value": "0.4–4.0 mIU/L (standard reference range)",
+   "why": "Safety check: rising TSH prompts less raw intake",
+   "context": "Laboratory ranges vary slightly; pair with free thyroxine; morning draw gives more consistent values"
+  },
+  {
+   "compound": "dry_fasting",
+   "value": "0.5–2.5 mIU/L",
+   "why": "Thyroid dose adequacy",
+   "context": "TSH = thyroid-stimulating hormone; conventional 0.4–4.5 mIU/L; recheck about six weeks after the fasting month"
+  },
+  {
+   "compound": "ecklonia_cava",
+   "value": "0.4–4.0 mIU/L (standard reference range)",
+   "why": "Safety check: detects iodine-induced thyroid dysfunction",
+   "context": "Morning draw; pair with free T4; laboratory ranges vary slightly"
+  },
+  {
+   "compound": "female_hrt",
+   "value": "0.5–2.5 mIU/L",
+   "why": "Oral estrogen raises thyroid hormone requirement",
+   "context": "TSH means thyroid stimulating hormone. Conventional reference extends to about 4.5 mIU/L. Recheck 6–8 weeks after starting or changing oral estrogen, before 9 am, and pair with free thyroxine"
+  },
+  {
+   "compound": "flaxseed",
+   "value": "1.0–2.5 mIU/L",
+   "why": "Thyroid check with cyanide-derived thiocyanate",
+   "context": "TSH = thyroid-stimulating hormone; conventional reference 0.4–4.5 mIU/L; only with thyroid disease or low iodine intake"
+  },
+  {
+   "compound": "fucoidan",
+   "value": "0.4–4.0 mIU/L (standard reference range)",
+   "why": "Safety check: iodine from seaweed-derived products",
+   "context": "Ranges vary by laboratory; add free T4 (thyroxine) if abnormal; any time of day, ideally consistent"
+  },
+  {
+   "compound": "gamma_oryzanol",
+   "value": "0.4–4.0 mIU/L (standard reference range)",
+   "why": "Safety check (γ-oryzanol can lower TSH in hypothyroidism)",
+   "context": "Only for people with thyroid disease; pair with free thyroxine; draw at a consistent morning time"
+  },
+  {
+   "compound": "glucoraphanin",
+   "value": "About 0.4–4.0 mIU/L (standard reference range)",
+   "why": "Safety check: thyroid, only in higher-risk groups",
+   "context": "Only for known thyroid disease or iodine-poor diets; morning draw; pair with free thyroxine if abnormal; ranges vary by lab"
+  },
+  {
+   "compound": "guggul",
+   "value": "0.4–4.0 mIU/L (standard reference range)",
+   "why": "Safety check: change prompts review",
+   "context": "Ranges vary by laboratory; morning sample, as TSH varies through the day; pair with free T4 (thyroxine) if abnormal"
+  },
+  {
+   "compound": "holy_basil",
+   "value": "0.4–4.0 mIU/L (standard reference range)",
+   "why": "Safety check for levothyroxine users (animal T4-lowering signal)",
+   "context": "Morning draw; pair with free T4; laboratory ranges vary"
+  },
+  {
+   "compound": "inositol",
+   "value": "0.4–4.0 mIU/L (standard reference range)",
+   "why": "Safety check: an additive fall may require a levothyroxine change",
+   "context": "Morning draw before the levothyroxine dose"
+  }
+ ]
+}

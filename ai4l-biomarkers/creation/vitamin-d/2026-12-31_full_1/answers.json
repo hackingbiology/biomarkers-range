@@ -1,0 +1,5 @@
+[
+{"id": "3.9 / iom-30 (basis only)", "kept_because": "The issuer was corrected to society. The basis stays opinion_or_not_stated, which the audit did not contest for this row: Table 1 of PMC10948504, through which the value was read, does not give the evidence behind this figure."},
+{"id": "4.4 (Chinese range by sex and age)", "kept_because": "The combined range 7.9-32.6 ng/mL stays as the only Chinese reference interval, because the text of PMC4554140 prints no central 95% by sex or by age. The differences it does state were added as rows fx-cn-sex and fx-cn-age, and the gap is named in not_found."},
+{"id": "9.2 (same_in)", "kept_because": "The missing second units were added in the text and marked as our conversion, factor 2.5 (PMC7377789). They were not put in same_in of bhof-bone, cma-bone, cma-best, opt-hyman or bredesen, because BR.md allows same_in only when the source prints the other unit, and the passages quoted in these rows print ng/mL only."}
+]

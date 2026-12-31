@@ -1,0 +1,651 @@
+{
+ "note": "Leads only. Open every source again.",
+ "checked_before": [
+  {
+   "kind": "reference_interval",
+   "sex": "male",
+   "age_from": 18,
+   "low": "60",
+   "high": "100",
+   "low_included": true,
+   "high_included": true,
+   "unit": "umol/L",
+   "said_by": "Nordic societies of clinical chemistry (five countries), 2004",
+   "url": "http://nyenga.net/norip/SJCLI/final/main.pdf",
+   "quote": "Creatininium µmol/L M ≥18 … 60 100",
+   "note": "Column \"Suggestions, serum\" of the table. Unit read from the page image: the text layer loses the µ."
+  },
+  {
+   "kind": "reference_interval",
+   "sex": "female",
+   "age_from": 18,
+   "low": "50",
+   "high": "90",
+   "low_included": true,
+   "high_included": true,
+   "unit": "umol/L",
+   "said_by": "Nordic societies of clinical chemistry (five countries), 2004",
+   "url": "http://nyenga.net/norip/SJCLI/final/main.pdf",
+   "quote": "Creatininium µmol/L F ≥18 … 50 90",
+   "note": "Column \"Suggestions, serum\" of the table. Unit read from the page image: the text layer loses the µ."
+  },
+  {
+   "kind": "reference_interval",
+   "sex": "male",
+   "age_from": 20,
+   "age_to": 59,
+   "low": "57",
+   "high": "97",
+   "low_included": true,
+   "high_included": true,
+   "unit": "umol/L",
+   "said_by": "National Health Commission of China, 2015",
+   "url": "https://www.nhc.gov.cn/ewebeditor/uploadfile/2015/05/20150504152412571.pdf",
+   "quote": "血清肌酐(Cr) μmol/L 男(20~59岁) 57~97",
+   "note": "For methods traceable to ID-MS."
+  },
+  {
+   "kind": "reference_interval",
+   "sex": "male",
+   "age_from": 60,
+   "age_to": 79,
+   "low": "57",
+   "high": "111",
+   "low_included": true,
+   "high_included": true,
+   "unit": "umol/L",
+   "said_by": "National Health Commission of China, 2015",
+   "url": "https://www.nhc.gov.cn/ewebeditor/uploadfile/2015/05/20150504152412571.pdf",
+   "quote": "血清肌酐(Cr) μmol/L 男(60~79岁) 57~111",
+   "note": "For methods traceable to ID-MS."
+  },
+  {
+   "kind": "reference_interval",
+   "sex": "female",
+   "age_from": 20,
+   "age_to": 59,
+   "low": "41",
+   "high": "73",
+   "low_included": true,
+   "high_included": true,
+   "unit": "umol/L",
+   "said_by": "National Health Commission of China, 2015",
+   "url": "https://www.nhc.gov.cn/ewebeditor/uploadfile/2015/05/20150504152412571.pdf",
+   "quote": "血清肌酐(Cr) μmol/L 女(20~59岁) 41~73",
+   "note": "For methods traceable to ID-MS."
+  },
+  {
+   "kind": "reference_interval",
+   "sex": "female",
+   "age_from": 60,
+   "age_to": 79,
+   "low": "41",
+   "high": "81",
+   "low_included": true,
+   "high_included": true,
+   "unit": "umol/L",
+   "said_by": "National Health Commission of China, 2015",
+   "url": "https://www.nhc.gov.cn/ewebeditor/uploadfile/2015/05/20150504152412571.pdf",
+   "quote": "血清肌酐(Cr) μmol/L 女(60~79岁) 41~81",
+   "note": "For methods traceable to ID-MS."
+  },
+  {
+   "kind": "optimal",
+   "sex": "male",
+   "low": "0.8",
+   "high": "1.1",
+   "unit": "mg/dL",
+   "said_by": "Lamkin Clinic, Lab Reference Library: Creatinine (functional medicine optimal range)",
+   "url": "https://lamkinclinic.com/creatinine/",
+   "quote": "FM Optimal (M) 0.8 to 1.1 mg/dL"
+  },
+  {
+   "kind": "reference_interval",
+   "sex": "female",
+   "low": "0.59",
+   "high": "1.04",
+   "unit": "mg/dL",
+   "said_by": "Mayo Clinic Laboratories, Creatinine with eGFR, Serum (adult reference values)",
+   "url": "https://www.mayocliniclabs.com/test-catalog/overview/48216/creatinine-with-estimated-glomerular-filtration-rate-egfr-serum",
+   "quote": "> or =16 years: 0.59-1.04 mg/dL",
+   "note": "The source gives no functional optimal range for women."
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 18,
+   "low": "0.51",
+   "high": "0.99",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 1187 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 18,
+   "age_to": 29,
+   "low": "0.49",
+   "high": "0.95",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 241 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 30,
+   "age_to": 39,
+   "low": "0.53",
+   "high": "0.98",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 241 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 40,
+   "age_to": 49,
+   "low": "0.53",
+   "high": "1.01",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 192 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 50,
+   "age_to": 59,
+   "low": "0.48",
+   "high": "1.01",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 171 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 60,
+   "age_to": 69,
+   "low": "0.56",
+   "high": "1.03",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 230 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 70,
+   "age_to": 79,
+   "low": "0.58",
+   "high": "0.9605",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2011-2020P, 207 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 18,
+   "low": "0.7",
+   "high": "1.27",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 980 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 18,
+   "age_to": 29,
+   "low": "0.71",
+   "high": "1.22",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 213 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 30,
+   "age_to": 39,
+   "low": "0.73",
+   "high": "1.25",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 186 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 40,
+   "age_to": 49,
+   "low": "0.67",
+   "high": "1.29",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 178 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 50,
+   "age_to": 59,
+   "low": "0.6941",
+   "high": "1.274",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2011-2020P, 687 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 60,
+   "age_to": 69,
+   "low": "0.72",
+   "high": "1.25",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 175 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 70,
+   "age_to": 79,
+   "low": "0.6465",
+   "high": "1.236",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2011-2020P, 195 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  }
+ ],
+ "steps_read": [],
+ "diseases_and_bodies_from_memory": [
+  {
+   "test": "creatinine with eGFR",
+   "disease": "Renal Insufficiency, Chronic",
+   "mesh_code": "D051436",
+   "role": [
+    "diagnosis",
+    "follow_up",
+    "risk"
+   ],
+   "bodies": [
+    {
+     "name": "Kidney Disease: Improving Global Outcomes",
+     "short": "KDIGO",
+     "region": "world",
+     "document": "Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+     "year": 2024,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Society of Cardiology",
+     "short": "ESC",
+     "region": "europe",
+     "document": "Guidelines for the management of cardiovascular disease in patients with diabetes",
+     "year": 2023,
+     "relation": "adopts the value of KDIGO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Kidney Foundation, Kidney Disease Outcomes Quality Initiative",
+     "short": "NKF-KDOQI",
+     "region": "us",
+     "document": "US Commentary on the 2012 KDIGO Clinical Practice Guideline for the Evaluation and Management of CKD",
+     "year": 2014,
+     "relation": "adopts the value of KDIGO",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Society of Nephrology",
+     "short": "CSN",
+     "region": "china",
+     "document": "Guidelines for early evaluation and management of chronic kidney disease",
+     "year": 2023,
+     "relation": "adopts the value of KDIGO",
+     "sure": "guess",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "NG203 Chronic kidney disease: assessment and management",
+     "year": 2021,
+     "relation": "adopts the value of KDIGO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Haute Autorité de Santé",
+     "short": "HAS",
+     "region": "FR",
+     "document": "Guide du parcours de soins: maladie rénale chronique de l'adulte",
+     "year": 2021,
+     "relation": "adopts the value of KDIGO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": []
+  },
+  {
+   "test": "creatinine with eGFR",
+   "disease": "Acute Kidney Injury",
+   "mesh_code": "D058186",
+   "role": [
+    "diagnosis",
+    "danger"
+   ],
+   "bodies": [
+    {
+     "name": "Kidney Disease: Improving Global Outcomes",
+     "short": "KDIGO",
+     "region": "world",
+     "document": "Clinical Practice Guideline for Acute Kidney Injury",
+     "year": 2012,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Renal Best Practice",
+     "short": "ERBP",
+     "region": "europe",
+     "document": "Position statement on the KDIGO clinical practice guidelines on acute kidney injury",
+     "year": 2012,
+     "relation": "adopts the value of KDIGO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Kidney Foundation, Kidney Disease Outcomes Quality Initiative",
+     "short": "NKF-KDOQI",
+     "region": "us",
+     "document": "US Commentary on the 2012 KDIGO Clinical Practice Guideline for Acute Kidney Injury",
+     "year": 2013,
+     "relation": "adopts the value of KDIGO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "NG148 Acute kidney injury: prevention, detection and management",
+     "year": 2019,
+     "relation": "adopts the value of KDIGO, RIFLE and AKIN",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "china"
+   ]
+  }
+ ],
+ "steps_from_memory": [],
+ "persons_from_memory": [],
+ "specific_questions": [],
+ "compounds_in_evipedia": [
+  {
+   "compound": "17_dmag",
+   "value": "0.7–1.3 mg/dL in men; 0.6–1.1 mg/dL in women (standard reference range)",
+   "why": "Safety check: a rise stops exposure",
+   "context": "Renal dysfunction was dose-limiting ([Kummar 2010](https://pubmed.ncbi.nlm.nih.gov/19945858/)) and anuric renal failure preceded a treatment-related death ([Pacey 2011](https://pubmed.ncbi.nlm.nih.gov/21278242/)). Take well hydrated, before dosing"
+  },
+  {
+   "compound": "5_htp",
+   "value": "0.6–1.3 mg/dL (standard reference range)",
+   "why": "Safety check: severe kidney failure excludes use",
+   "context": "Contraindication per [ANSM SmPC Levotonine](https://base-donnees-publique.medicaments.gouv.fr/medicament/62469022/extrait); interpret with age and muscle mass"
+  },
+  {
+   "compound": "abaloparatide",
+   "value": "≥60 mL/min/1.73 m² (standard reference range)",
+   "why": "Safety check: severe impairment changes use",
+   "context": "Severe impairment (creatinine clearance 15–29 mL/min) doubles exposure ([FDA label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=712143d9-e21e-4013-bb3b-3426a21060a8))"
+  },
+  {
+   "compound": "andrographis",
+   "value": "0.7–1.3 mg/dL men; 0.6–1.1 mg/dL women (standard reference range)",
+   "why": "Safety check: a rise prompts stopping",
+   "context": "Kidney injury reported with intravenous andrographolide ([Zhang 2014](https://pubmed.ncbi.nlm.nih.gov/24148088/)); pair with estimated kidney filtration"
+  },
+  {
+   "compound": "aniracetam",
+   "value": "About 0.6–1.3 mg/dL, laboratory- and sex-specific (standard reference range)",
+   "why": "Safety check: reduced kidney clearance prolongs metabolite half-life and changes dosing",
+   "context": "Metabolite half-lives rose 4- to 7-fold at creatinine clearance 20–30 mL/min ([Endo 1997](https://pubmed.ncbi.nlm.nih.gov/9062694/)); best paired with estimated clearance; measure when well hydrated"
+  },
+  {
+   "compound": "anktiva_cancer",
+   "value": "Men 0.74–1.35 mg/dL; women 0.59–1.04 mg/dL (standard reference range)",
+   "why": "Safety check; rose in most patients",
+   "context": "Rise reported in the label ([Anktiva label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eae31db8-3e7a-d9e0-708d-74419d1b50ff)); pair with potassium; no fasting needed; avoid testing right after dehydration"
+  },
+  {
+   "compound": "atractylodis_macrocephalae",
+   "value": "0.7–1.3 mg/dL (standard reference range)",
+   "why": "Safety check: detects the kidney injury reported after use of this herb",
+   "context": "Creatinine is a muscle waste product the kidneys clear, so a rise signals falling filtration. Drawn in the same basic metabolic panel as potassium and sodium. Rationale is the case of biopsy-proven tubulointerstitial nephritis requiring dialysis after single-h"
+  },
+  {
+   "compound": "benfotiamine",
+   "value": "Men 0.74–1.35 mg/dL, women 0.59–1.04 mg/dL (standard reference range)",
+   "why": "Safety check: borderline rise at 900 mg/day",
+   "context": "[Mayo Clinic Laboratories CRTS1 test](https://mml.testcatalog.org/show/CRTS1); reported with eGFR"
+  },
+  {
+   "compound": "bulbine_natalensis_testosterone",
+   "value": "0.6–1.3 mg/dL for men (standard reference range)",
+   "why": "Safety check: the rodent findings included kidney tubules",
+   "context": "The range cited is that reported for men in the human trial ([Hofheins 2012](https://doi.org/10.1186/1550-2783-9-S1-P33)); heavy exercise and creatine loading in the 48 hours before the draw raise it"
+  },
+  {
+   "compound": "cannabidiol",
+   "value": "Laboratory range for age and sex (standard reference range)",
+   "why": "Marker expected to change: about 10% rise",
+   "context": "Rise does not reflect reduced kidney filtration ([Epidiolex label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8bf27097-4870-43fb-94f0-f3d0871d1eec)); interpret against own baseline"
+  },
+  {
+   "compound": "captopril",
+   "value": "0.6–1.3 mg/dL (standard reference range)",
+   "why": "Safety check: a rise signals kidney stress",
+   "context": "Creatinine of 1.6 mg/dL or more marks higher neutropenia risk ([Hikma captopril label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=607687f4-63cf-411c-a20b-21d238a6b7a7)); pair with potassium; avoid hard exercise in the prior 24 hours"
+  },
+  {
+   "compound": "chemical_peel_skin",
+   "value": "0.7–1.3 mg/dL in men, 0.6–1.1 mg/dL in women (standard reference range)",
+   "why": "Safety check: kidney clearance of phenol",
+   "context": "Kidney dysfunction excludes phenol peeling ([Soleymani 2018](https://pubmed.ncbi.nlm.nih.gov/30214663/)); no fasting needed"
+  },
+  {
+   "compound": "chromium",
+   "value": "About 0.6–1.3 mg/dL (standard reference range)",
+   "why": "Safety check: kidney injury",
+   "context": "Reported with eGFR (estimated glomerular filtration rate, kidney filtering capacity); a rising value signals possible kidney injury; case data in [Cerulli 1998](https://pubmed.ncbi.nlm.nih.gov/9562138/)"
+  },
+  {
+   "compound": "cnidium_monnieri",
+   "value": "0.7–1.3 mg/dL in men, 0.5–0.95 mg/dL in women (standard reference range)",
+   "why": "Safety check: kidney-marker rise seen in animals",
+   "context": "Range from [MedlinePlus creatinine test](https://medlineplus.gov/ency/article/003475.htm); varies with muscle mass; pair with eGFR (estimated glomerular filtration rate, a kidney filtering estimate)"
+  },
+  {
+   "compound": "creatine",
+   "value": "Men 0.7–1.3 mg/dL; women 0.6–1.1 mg/dL (standard reference range)",
+   "why": "Safety check; also expected to rise on creatine",
+   "context": "Fasting not required; avoid heavy meat meals and intense exercise for 24 hours before; rises with creatine without kidney injury ([Bender 2008](https://pubmed.ncbi.nlm.nih.gov/19083405/))"
+  },
+  {
+   "compound": "d_serine",
+   "value": "0.6–1.2 mg/dL (standard reference range)",
+   "why": "Safety check: a rise signals tubular injury and stops use",
+   "context": "Trial protocol stops D-serine for an unexplained rise above 0.3 mg/dL over the pre-treatment value (safety review, [Meftah 2021](https://pubmed.ncbi.nlm.nih.gov/34447324/)). Affected by muscle mass and meat intake the day before."
+  },
+  {
+   "compound": "eca",
+   "value": "0.7–1.3 mg/dL men, 0.6–1.1 mg/dL women (standard reference range)",
+   "why": "Safety check: ephedrine is cleared by the kidneys",
+   "context": "Impaired kidneys prolong ephedrine's action ([Akovaz label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e92f3eda-33eb-4b34-9e8b-db8d32a5dbd9)); avoid heavy exercise 24 hours before"
+  },
+  {
+   "compound": "ecdysteroids",
+   "value": "0.7–1.3 mg/dL men, 0.6–1.1 mg/dL women (standard reference range)",
+   "why": "Safety check: kidney clearance",
+   "context": "Usually paired with eGFR (estimated glomerular filtration rate, a kidney-filtration estimate); 20-hydroxyecdysone is cleared partly by the kidneys ([Dioh 2023](https://pubmed.ncbi.nlm.nih.gov/37057316/))"
+  },
+  {
+   "compound": "electrical_muscle_stimulation_muscle",
+   "value": "About 0.7–1.3 mg/dL in men and 0.6–1.1 mg/dL in women (standard reference range)",
+   "why": "Safety check: kidney function before and during whole-body use",
+   "context": "Used to calculate eGFR (estimated glomerular filtration rate, kidney filtering capacity), which was unchanged after 16 weeks of whole-body stimulation in older men ([Kemmler 2020](https://pubmed.ncbi.nlm.nih.gov/32612355/))"
+  },
+  {
+   "compound": "full_fasting",
+   "value": "0.6–1.3 mg/dL (standard reference range)",
+   "why": "Safety: kidney function",
+   "context": "A slight kidney-function decrease occurred during a 10-day fast ([Dai 2022](https://pubmed.ncbi.nlm.nih.gov/36145236/))"
+  },
+  {
+   "compound": "glutamine_cancer",
+   "value": "0.6–1.3 mg/dL (standard reference range)",
+   "why": "Safety check: kidney injury reported",
+   "context": "Pair with eGFR (estimated glomerular filtration rate, a calculated kidney-filtration measure); case report at 18 g daily ([Bhoelan 2026](https://pubmed.ncbi.nlm.nih.gov/41021436/))"
+  },
+  {
+   "compound": "guanidinoacetic_acid",
+   "value": "About 62–115 µmol/L for men and 53–97 µmol/L for women (standard reference range; laboratory ranges vary); GAA trials treat a rise above 114.9 µmol/L (men) or 9",
+   "why": "Safety check; GAA is expected to raise it",
+   "context": "Cutoff from [Seper 2021](https://pubmed.ncbi.nlm.nih.gov/34515048/); pair with cystatin C–based eGFR (estimated glomerular filtration rate, a kidney-filtration estimate) to separate creatine turnover from kidney harm"
+  },
+  {
+   "compound": "high_dose_vitamin_c_cancer",
+   "value": "About 0.6–1.2 mg/dL (standard reference range)",
+   "why": "Safety check: rising values pause use",
+   "context": "A scoping review names prior kidney dysfunction a key risk factor for oxalate injury ([Carr 2026](https://pubmed.ncbi.nlm.nih.gov/42925834/)); drawn before infusion, not only after"
+  },
+  {
+   "compound": "huperzine_a",
+   "value": "0.7–1.3 mg/dL men, 0.6–1.1 mg/dL women (standard reference range)",
+   "why": "Safety check: kidneys clear much of the dose unchanged",
+   "context": "Renal excretion of unchanged drug ([Lin 2016](https://pubmed.ncbi.nlm.nih.gov/27751854/)); pair with estimated glomerular filtration rate (kidney filtering capacity); avoid heavy exercise 24 hours before"
+  },
+  {
+   "compound": "hydroxocobalamin",
+   "value": "0.6–1.3 mg/dL (standard reference range)",
+   "why": "Safety check: kidney injury after gram doses",
+   "context": "Monitored for 7 days after Cyanokit ([Cyanokit label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d56fcc8d-bd64-46ab-b0c0-2124bd745a6b)); hydroxocobalamin falsely raises creatinine readings for about 24 hours ([Cyanokit label](https://dailymed.nlm"
+  },
+  {
+   "compound": "juice_cleanse",
+   "value": "0.6–1.3 mg/dL (standard reference range)",
+   "why": "Safety check: a rise stops the cleanse (oxalate kidney injury)",
+   "context": "Used to calculate eGFR (estimated glomerular filtration rate, the kidneys' filtering capacity); limits vary by laboratory and sex; creatinine rose during clinic fasting ([Wilhelmi de Toledo 2019](https://pubmed.ncbi.nlm.nih.gov/30601864/))"
+  },
+  {
+   "compound": "kambo",
+   "value": "About 0.6–1.2 mg/dL (standard reference range; sex- and laboratory-specific)",
+   "why": "Safety check: a rise stops use",
+   "context": "Pair with eGFR (estimated glomerular filtration rate, a calculated kidney-filtration measure); kidney injury case ([Alvarez-Boizo 2025](https://pubmed.ncbi.nlm.nih.gov/40767876/))"
+  },
+  {
+   "compound": "kratom",
+   "value": "About 0.7–1.3 mg/dL in men, 0.6–1.1 mg/dL in women (standard reference range)",
+   "why": "Safety check: kidney injury",
+   "context": "Kidney injury reported after overdose ([Sangani 2021](https://pubmed.ncbi.nlm.nih.gov/33764201/)); report with eGFR (estimated glomerular filtration rate, kidney filtering capacity)"
+  },
+  {
+   "compound": "l_cysteine",
+   "value": "0.6–1.3 mg/dL (standard reference range)",
+   "why": "Safety check: kidney injury",
+   "context": "Animal data show kidney tubule damage at high doses ([Shibui 2017](https://pubmed.ncbi.nlm.nih.gov/28798529/))"
+  },
+  {
+   "compound": "l_ergothioneine",
+   "value": "0.74–1.35 mg/dL in men, 0.59–1.04 mg/dL in women (standard reference range)",
+   "why": "Safety check (kidney)",
+   "context": "Kidney disease lowers ergothioneine and dialysis removes it ([Keo 2026](https://pubmed.ncbi.nlm.nih.gov/41411056/)); pair with eGFR (estimated glomerular filtration rate, a kidney-function estimate)"
+  },
+  {
+   "compound": "l_lysinate",
+   "value": "About 0.6–1.2 mg/dL, lab-specific (standard reference range)",
+   "why": "Safety check: a rise stops use",
+   "context": "Kidney failure followed long-term lysine in [Lo 1996](https://pubmed.ncbi.nlm.nih.gov/8840955/); pair with eGFR (estimated glomerular filtration rate, kidney filtering capacity); no fasting needed"
+  },
+  {
+   "compound": "l_threonine",
+   "value": "Men 0.74–1.35 mg/dL; women 0.59–1.04 mg/dL (standard reference range)",
+   "why": "Safety check: kidney handling of extra amino acid nitrogen",
+   "context": "Unchanged up to 12 g/day over 4 weeks ([Matsumoto 2025](https://pubmed.ncbi.nlm.nih.gov/40419835/)); usually paired with blood urea nitrogen"
+  },
+  {
+   "compound": "l_tryptophan",
+   "value": "Men 0.7–1.3 mg/dL; women 0.6–1.1 mg/dL (standard reference range)",
+   "why": "Safety check: kidney impairment lowers dose",
+   "context": "Pair with eGFR (estimated glomerular filtration rate, a kidney-function estimate); the label notes a lower dose may be appropriate in older adults with kidney impairment ([UK SmPC Optimax](https://www.medicines.org.uk/emc/product/14893/smpc))"
+  },
+  {
+   "compound": "lithium",
+   "value": "0.6–1.2 mg/dL (standard reference range)",
+   "why": "Safety check: a rise reduces or stops use",
+   "context": "eGFR trend tracked; progressive change even within normal prompts reassessment; use is avoided below 30 mL/min clearance ([FDA label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b839ff4b-f62d-41ab-a823-550a756d58ec)); upper-third baseline values p"
+  },
+  {
+   "compound": "losartan",
+   "value": "About 0.6–1.3 mg/dL (standard reference range; laboratory- and sex-specific)",
+   "why": "Safety check",
+   "context": "In a review of ACE-inhibitor trials, a rise up to 30% that stabilized within 2 months was acceptable; a larger rise warranted stopping ([Bakris 2000](https://pubmed.ncbi.nlm.nih.gov/10724055/)). Results compare best from the same laboratory; heavy exercise or "
+  },
+  {
+   "compound": "lysine",
+   "value": "About 0.6–1.3 mg/dL, laboratory-specific (standard reference range)",
+   "why": "Safety check: kidney injury",
+   "context": "Fasting not required; track change from own baseline; pair with urinalysis ([Lo 1996](https://pubmed.ncbi.nlm.nih.gov/8840955/))"
+  },
+  {
+   "compound": "mid_35_muscle",
+   "value": "Laboratory's own reference interval (standard reference range)",
+   "why": "Safety check: more muscle raises creatinine and can imitate declining kidney function",
+   "context": "A myostatin variant that raises lean mass also associates with higher creatinine ([Larusdottir 2026](https://pubmed.ncbi.nlm.nih.gov/43064726/)); pair with cystatin C (a second kidney filtration marker that muscle mass does not affect) before concluding anythi"
+  },
+  {
+   "compound": "msm",
+   "value": "0.7–1.3 mg/dL in men; 0.6–1.1 mg/dL in women (standard reference range)",
+   "why": "Safety check: MSM is cleared in urine",
+   "context": "No fasting needed; pair with eGFR; unchanged at 6 g/day for 16 weeks ([Crawford 2019](https://pubmed.ncbi.nlm.nih.gov/31331587/))"
+  },
+  {
+   "compound": "mucuna_pruriens",
+   "value": "0.7–1.3 mg/dL in men, 0.6–1.1 mg/dL in women (standard reference range)",
+   "why": "Safety check: kidney concern raised by RIVM",
+   "context": "Pair with estimated glomerular filtration rate (eGFR, a calculated measure of kidney filtering); increased serum creatinine has been reported with levodopa formulations ([Sinemet label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9b17b028-964a-473"
+  },
+  {
+   "compound": "nefiracetam",
+   "value": "0.74–1.35 mg/dL (men), 0.59–1.04 mg/dL (women) (standard reference range)",
+   "why": "Safety check: the kidney was an animal target organ",
+   "context": "Fasting not required; pair with estimated filtration rate and urine protein. In dogs, urea nitrogen and creatinine rose at the toxic dose ([Hooks 1994](https://pubmed.ncbi.nlm.nih.gov/8018095/))"
+  }
+ ]
+}

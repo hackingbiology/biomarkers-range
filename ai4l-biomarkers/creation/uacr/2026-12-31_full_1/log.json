@@ -1,0 +1,144 @@
+{
+ "test": "uacr",
+ "way": "full",
+ "day": "2026-12-31",
+ "model": "claude-opus-5-6",
+ "effort": "low",
+ "version": "0.3.0",
+ "prompt_sha256": "50f0d77ae3f763e358cee556b6664f8a1e858d523b5b74274a596b6e10dcb31d",
+ "agents_sha256": {
+  "creator": "2e5ac72a37a935d47c32665f94e11d1705ecfa00205681909fdf70339e581b03",
+  "auditor": "dcf545f422a7b006b95c7fc25dc2ce54b30f15ba91470d9b56d5eb0a770be948",
+  "fixer": "f6b26ad208e61d29a18c1cc5b5f4d8e14334353c5e94a2168abee63538b45980"
+ },
+ "read_by_a_person": false,
+ "steps": [
+  {
+   "role": "creator",
+   "turns": 159,
+   "usd": 1.99,
+   "minutes": 7.2,
+   "said": "d any statement by Peter Attia or Bryan Johnson on an optimal ratio.\n- **Dossier lead that failed:** the 2010 Lancet consortium does not call 10 mg/g optimal. It calls 5 mg/g optimal.\n\nCREATED 54 rows"
+  },
+  {
+   "role": "auditor",
+   "turns": 84,
+   "usd": 1.0,
+   "minutes": 3.2,
+   "said": "t 20 mg/g). The figures themselves are right, and the fail stands.\n\n**Not checked:** I could not read the KDIGO 2024 guideline or the ISSHP pregnancy recommendations in the original.\n\nAUDITED 10 fails"
+  },
+  {
+   "role": "fixer",
+   "turns": 68,
+   "usd": 0.94,
+   "minutes": 4.1,
+   "said": "ints 29·3% with a raised dot.\n- **Length, not confirmed:** I shortened the review to get under 1,600 words, but I could only estimate the count. Run the checking program again to confirm it.\n\nFIXED 10"
+  },
+  {
+   "role": "auditor",
+   "turns": 71,
+   "usd": 0.98,
+   "minutes": 2.8,
+   "said": "AUDITED 7 fails"
+  },
+  {
+   "role": "fixer",
+   "turns": 55,
+   "usd": 0.9,
+   "minutes": 3.1,
+   "said": " open:** The audit remarked that the search list and `not_found` name the 2026 ADA edition, while the rows cite 2027. I left this as it was, because the list must show the words really used.\n\nFIXED 10"
+  },
+  {
+   "role": "auditor",
+   "turns": 80,
+   "usd": 1.12,
+   "minutes": 3.1,
+   "said": "sources and relied on `check.json` for them.\n- **KDIGO guideline:** the PDF could not be read with the tools here, so those rows were checked only against the summary the review used.\n\nAUDITED 6 fails"
+  }
+ ],
+ "rounds": [
+  {
+   "round": 1,
+   "check": {
+    "rows": 54,
+    "proved_by_program": 52,
+    "quotation_not_found": 0,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 1,
+    "fields_wrong": 1,
+    "words": 1703
+   },
+   "pass": 46,
+   "na": 1,
+   "fail": [
+    "2.5",
+    "3.6",
+    "3.8",
+    "3.10",
+    "4.4",
+    "6.1",
+    "7.3",
+    "8.3",
+    "10.3",
+    "10.8"
+   ],
+   "left_out": [],
+   "false_rows": 5,
+   "missing": 4
+  },
+  {
+   "round": 2,
+   "check": {
+    "rows": 61,
+    "proved_by_program": 60,
+    "quotation_not_found": 0,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 1,
+    "fields_wrong": 0,
+    "words": 1628
+   },
+   "pass": 50,
+   "na": 0,
+   "fail": [
+    "3.4",
+    "3.10",
+    "4.2",
+    "5.3",
+    "9.1",
+    "10.3",
+    "10.8"
+   ],
+   "left_out": [],
+   "false_rows": 0,
+   "missing": 3
+  },
+  {
+   "round": 3,
+   "check": {
+    "rows": 67,
+    "proved_by_program": 66,
+    "quotation_not_found": 0,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 1,
+    "fields_wrong": 0,
+    "words": 1438
+   },
+   "pass": 51,
+   "na": 0,
+   "fail": [
+    "4.4",
+    "7.3",
+    "7.4",
+    "8.3",
+    "9.1",
+    "10.1"
+   ],
+   "left_out": [],
+   "false_rows": 2,
+   "missing": 6
+  }
+ ],
+ "usd": 6.93,
+ "best_round": 2,
+ "passed": false
+}

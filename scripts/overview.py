@@ -33,7 +33,11 @@ def load(name: str) -> object:
 
 def reviews() -> dict[str, Path]:
     """The last full review of each test."""
-    return {p.name: sorted(p.glob("*_full_*"))[-1] for p in sorted((ROOT / "ai4l-biomarkers/creation").iterdir()) if any(p.glob("*_full_*/log.json"))}
+    found: dict[str, Path] = {}
+    for log in sorted((ROOT / "ai4l-biomarkers/creation").glob("*/*_full_*/log.json")):
+        if "passed" in json.loads(log.read_text(encoding="utf-8")):  # a review still being written has no result yet
+            found[log.parent.parent.name] = log.parent
+    return found
 
 
 def limit(row: dict) -> str:

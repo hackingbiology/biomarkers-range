@@ -1,0 +1,3 @@
+[
+{"id": "fx-dapagliflozin", "kept_because": "check.json flags the number as not in the quotation. The abstract (https://pubmed.ncbi.nlm.nih.gov/34619106/, Findings) prints '29·3%' with a raised point; the row gives 29.3 with a normal point, as the guideline asks, and the quotation stays word for word. The audit (3.4) also calls this no error."}
+]

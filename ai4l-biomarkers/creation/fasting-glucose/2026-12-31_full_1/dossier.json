@@ -1,0 +1,594 @@
+{
+ "note": "Leads only. Open every source again.",
+ "checked_before": [
+  {
+   "kind": "optimal",
+   "sex": "any",
+   "low": "72",
+   "high": "85",
+   "unit": "mg/dL",
+   "said_by": "Bjørnholt et al. 1999, Diabetes Care: fasting blood glucose and cardiovascular death over 22 years in 1,973 healthy nondiabetic men (upper bound); Lamkin Clinic functional range (lower bound)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10333902/",
+   "quote": "men in the highest glucose quartile (fasting blood glucose > 85 mg/dl) had a significantly higher mortality rate from cardiovascular diseases / FM Optimal 72 to 85 mg/dL",
+   "note": "Upper bound from outcome data: above 85 mg/dL, cardiovascular death rose (adjusted RR 1.4) in middle-aged men. Consistent with Tirosh et al. 2005 (NEJM, 13,163 young men), where type 2 diabetes risk rose progressively from 87 mg/dL. The 72 mg/dL floor is a functional-medicine bound, not outcome data."
+  },
+  {
+   "kind": "decision_limit",
+   "sex": "any",
+   "low": "126",
+   "unit": "mg/dL",
+   "said_by": "American Diabetes Association, Diabetes Diagnosis (fasting plasma glucose)",
+   "url": "https://diabetes.org/about-diabetes/diagnosis",
+   "quote": "Diabetes is diagnosed at fasting blood glucose of greater than or equal to 126 mg/dl",
+   "note": "Diabetes threshold (ADA); 100 to 125 mg/dL is prediabetes."
+  }
+ ],
+ "steps_read": [
+  {
+   "source": {
+    "body": "ADA",
+    "region": "US",
+    "document": "Diagnosis and Classification of Diabetes, Standards of Care 2025",
+    "year": 2025,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11635041/",
+    "text": null
+   },
+   "test": "fasting-glucose",
+   "step": "prediabetes (impaired fasting glucose)",
+   "kind": "mild",
+   "limit": "100 to 125 (5.6 to 6.9 mmol/L)",
+   "unit": "mg/dL",
+   "for_whom": null,
+   "quote": "FPG 100 mg/dL (5.6 mmol/L) to 125 mg/dL (6.9 mmol/L) (IFG)",
+   "note": "the World Health Organization starts this step higher, at 6.1 mmol/L: reported by other articles, its own document still to be read"
+  },
+  {
+   "source": {
+    "body": "ADA",
+    "region": "US",
+    "document": "Diagnosis and Classification of Diabetes, Standards of Care 2025",
+    "year": 2025,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11635041/",
+    "text": null
+   },
+   "test": "fasting-glucose",
+   "step": "diabetes",
+   "kind": "disease",
+   "limit": "126 or more (7.0 mmol/L)",
+   "unit": "mg/dL",
+   "for_whom": null,
+   "quote": "FPG ≥126 mg/dL (≥7.0 mmol/L)",
+   "note": "needs two abnormal results, unless the case is clear"
+  }
+ ],
+ "diseases_and_bodies_from_memory": [
+  {
+   "test": "fasting glucose",
+   "disease": "Diabetes Mellitus",
+   "mesh_code": "D003920",
+   "role": [
+    "diagnosis",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "World Health Organization",
+     "short": "WHO",
+     "region": "world",
+     "document": "Definition and diagnosis of diabetes mellitus and intermediate hyperglycaemia",
+     "year": 2006,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Society of Cardiology",
+     "short": "ESC",
+     "region": "europe",
+     "document": "Guidelines for the management of cardiovascular disease in patients with diabetes",
+     "year": 2023,
+     "relation": "adopts the value of WHO and ADA",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Diabetes Association",
+     "short": "ADA",
+     "region": "us",
+     "document": "Standards of Care in Diabetes",
+     "year": 2025,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Diabetes Society",
+     "short": "CDS",
+     "region": "china",
+     "document": "Guideline for the prevention and treatment of type 2 diabetes mellitus in China (2020 edition)",
+     "year": 2021,
+     "relation": "adopts the value of WHO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Deutsche Diabetes Gesellschaft",
+     "short": "DDG",
+     "region": "DE",
+     "document": "Definition, classification and diagnosis of diabetes mellitus (practice recommendations)",
+     "year": 2023,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": []
+  },
+  {
+   "test": "fasting glucose",
+   "disease": "Prediabetic State",
+   "mesh_code": "D011236",
+   "role": [
+    "diagnosis",
+    "risk"
+   ],
+   "bodies": [
+    {
+     "name": "World Health Organization",
+     "short": "WHO",
+     "region": "world",
+     "document": "Definition and diagnosis of diabetes mellitus and intermediate hyperglycaemia",
+     "year": 2006,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Society of Cardiology",
+     "short": "ESC",
+     "region": "europe",
+     "document": "Guidelines for the management of cardiovascular disease in patients with diabetes",
+     "year": 2023,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Diabetes Association",
+     "short": "ADA",
+     "region": "us",
+     "document": "Standards of Care in Diabetes",
+     "year": 2025,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Diabetes Society",
+     "short": "CDS",
+     "region": "china",
+     "document": "Guideline for the prevention and treatment of type 2 diabetes mellitus in China (2020 edition)",
+     "year": 2021,
+     "relation": "adopts the value of WHO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "PH38 Type 2 diabetes: prevention in people at high risk",
+     "year": 2012,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": []
+  },
+  {
+   "test": "fasting glucose",
+   "disease": "Diabetes, Gestational",
+   "mesh_code": "D016640",
+   "role": [
+    "diagnosis",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "World Health Organization",
+     "short": "WHO",
+     "region": "world",
+     "document": "Diagnostic criteria and classification of hyperglycaemia first detected in pregnancy",
+     "year": 2013,
+     "relation": "adopts the value of IADPSG",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "International Association of Diabetes and Pregnancy Study Groups",
+     "short": "IADPSG",
+     "region": "world",
+     "document": "Recommendations on the diagnosis and classification of hyperglycemia in pregnancy",
+     "year": 2010,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Diabetes Association",
+     "short": "ADA",
+     "region": "us",
+     "document": "Standards of Care in Diabetes",
+     "year": 2025,
+     "relation": "adopts the value of IADPSG",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Society of Obstetrics and Gynecology, Chinese Medical Association",
+     "short": "CSOG",
+     "region": "china",
+     "document": "Guideline of diagnosis and treatment of hyperglycemia in pregnancy",
+     "year": 2022,
+     "relation": "adopts the value of IADPSG",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "NG3 Diabetes in pregnancy",
+     "year": 2015,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "europe"
+   ]
+  }
+ ],
+ "steps_from_memory": [
+  {
+   "test": "fasting glucose",
+   "has_mild_form": true,
+   "steps": [
+    {
+     "name": "Normal fasting glucose",
+     "kind": "normal",
+     "body": "ADA",
+     "year": 2003,
+     "meaning": "",
+     "sure": "sure"
+    },
+    {
+     "name": "Impaired fasting glucose (IFG), a form of prediabetes",
+     "kind": "early or mild form",
+     "body": "ADA",
+     "year": 2003,
+     "meaning": "risk of the disease",
+     "sure": "sure"
+    },
+    {
+     "name": "Impaired fasting glucose (intermediate hyperglycaemia)",
+     "kind": "early or mild form",
+     "body": "WHO/IDF",
+     "year": 2006,
+     "meaning": "risk of the disease",
+     "sure": "sure"
+    },
+    {
+     "name": "Diabetes",
+     "kind": "disease",
+     "body": "ADA; WHO",
+     "year": 2006,
+     "meaning": "",
+     "sure": "sure"
+    }
+   ],
+   "debate": "The ADA lowered the start of IFG in 2003; WHO kept the older, higher line in 2006, so fewer people qualify. WHO prefers 'intermediate hyperglycaemia' to 'prediabetes', since many people never progress. The diabetes line itself is shared."
+  }
+ ],
+ "persons_from_memory": [
+  {
+   "test": "Fasting glucose",
+   "person": "Casey Means",
+   "role": "doctor",
+   "low": 70,
+   "high": 85,
+   "unit": "mg/dL",
+   "for_whom": "Adults generally",
+   "where_said": "Book: Good Energy; also Levels articles",
+   "year": 2024,
+   "sells": "Co-founder of Levels (glucose monitoring and lab tests)",
+   "sure": "sure"
+  },
+  {
+   "test": "Fasting glucose",
+   "person": "Mark Hyman",
+   "role": "doctor",
+   "low": 70,
+   "high": 80,
+   "unit": "mg/dL",
+   "for_whom": "Adults generally",
+   "where_said": "Book: The Blood Sugar Solution",
+   "year": 2012,
+   "sells": "Co-founder of Function Health (lab tests); sells supplements",
+   "sure": "probable"
+  },
+  {
+   "test": "Fasting glucose",
+   "person": "Dale Bredesen",
+   "role": "scientist",
+   "low": 70,
+   "high": 90,
+   "unit": "mg/dL",
+   "for_whom": "People preventing or addressing cognitive decline",
+   "where_said": "Book: The End of Alzheimer's",
+   "year": 2017,
+   "sells": "Linked to Apollo Health (paid protocol and testing)",
+   "sure": "probable"
+  }
+ ],
+ "specific_questions": [],
+ "compounds_in_evipedia": [
+  {
+   "compound": "acetate",
+   "value": "Below 100 mg/dL (American Diabetes Association normal category)",
+   "why": "Expected to change: fasting glucose control",
+   "context": "Cutoff from the [ADA diagnosis page](https://diabetes.org/about-diabetes/diagnosis); 8-hour fast, morning draw; pair with HbA1c"
+  },
+  {
+   "compound": "akarkara",
+   "value": "70–99 mg/dL (standard reference range)",
+   "why": "Safety check for people on glucose-lowering drugs",
+   "context": "Glucose fell in high-fat-fed mice ([Yang 2026](https://pubmed.ncbi.nlm.nih.gov/42196377/)); 8-hour fast; pair with HbA1c (glycated hemoglobin, a three-month glucose average) if abnormal"
+  },
+  {
+   "compound": "amla",
+   "value": "Below 100 mg/dL, the ADA normal range; 100–125 mg/dL is prediabetes",
+   "why": "Expected to change; safety check for hypoglycemia with diabetes drugs",
+   "context": "ADA: American Diabetes Association, a professional and patient society with no revenue from amla ([ADA 2025](https://pubmed.ncbi.nlm.nih.gov/39651986/)); standard reference range 70–99 mg/dL; 8-hour fast; morning sample"
+  },
+  {
+   "compound": "anthocyanins",
+   "value": "Below 100 mg/dL (ADA prediabetes cutoff)",
+   "why": "Safety check and expected to change",
+   "context": "ADA criteria define prediabetes as fasting glucose 100–125 mg/dL ([ADA Standards of Care 2026](https://pubmed.ncbi.nlm.nih.gov/41358893/)), a clinician society with no revenue tied to anthocyanins; standard reference range 70–99 mg/dL; 8-hour fast, morning dra"
+  },
+  {
+   "compound": "artichoke_extract",
+   "value": "Below 100 mg/dL (ADA normal; 100–125 mg/dL is prediabetes)",
+   "why": "Expected to change",
+   "context": "Diagnostic cutoff from [ADA 2025](https://pubmed.ncbi.nlm.nih.gov/39651986/) (ADA: American Diabetes Association); 8–12 hour fast; pair with fasting insulin; standard reference range about 70–99 mg/dL"
+  },
+  {
+   "compound": "baikal_skullcap",
+   "value": "70–99 mg/dL (standard reference range)",
+   "why": "Safety check: added glucose lowering with diabetes drugs",
+   "context": "8-hour fast; for people taking metformin or other glucose-lowering drugs, as the root added to metformin lowered glucose tolerance values ([Shin 2020](https://pubmed.ncbi.nlm.nih.gov/31770016/)); pair with home glucose readings"
+  },
+  {
+   "compound": "banaba_leaf",
+   "value": "99 mg/dL or below (CDC \"normal\")",
+   "why": "Expected to change",
+   "context": "Fast 8 or more hours; CDC fasting ranges ([CDC Diabetes Testing](https://www.cdc.gov/diabetes/diabetes-testing/index.html)); conventional reference range 70–99 mg/dL"
+  },
+  {
+   "compound": "beta_alanine",
+   "value": "Below 100 mg/dL (ADA normal cutoff)",
+   "why": "Marker expected to change: possible small fall in prediabetes or diabetes",
+   "context": "ADA cutoff, 100–125 mg/dL is prediabetes ([ADA 2026](https://pubmed.ncbi.nlm.nih.gov/41358893/)); ADA members derive no direct revenue from this cutoff; requires an 8-hour fast; morning draw"
+  },
+  {
+   "compound": "betalains",
+   "value": "Below 100 mg/dL (normal), ADA diagnostic cutoff",
+   "why": "Expected to change: fell with betalain supplements",
+   "context": "ADA (American Diabetes Association) cutoff ([ADA Standards of Care 2025](https://pubmed.ncbi.nlm.nih.gov/39651986/)), a professional body with no betalain revenue; 8-hour fast; pair with HbA1c (3-month average glucose)"
+  },
+  {
+   "compound": "black_pepper",
+   "value": "70 to 99 mg/dL (standard reference range)",
+   "why": "Marker the intervention is expected to change: fasting glucose separated from placebo in the piperine trial ([Nouri-Vaskeh 2024](https://pubmed.ncbi.nlm.nih.gov/38200253/))",
+   "context": "Source: [MedlinePlus blood sugar test](https://medlineplus.gov/ency/article/003482.htm). At least 8 hours without food; pooled trials of the curcumin-piperine combination found no significant effect on blood sugar ([Widjanarko 2024](https://pubmed.ncbi.nlm.nih"
+  },
+  {
+   "compound": "bpc_157",
+   "value": "75–90 mg/dL",
+   "why": "Metabolic baseline",
+   "context": "Conventional 70–99 mg/dL; 8–12 hour fast; the [intravenous pilot](https://pubmed.ncbi.nlm.nih.gov/40131143/) showed no change"
+  },
+  {
+   "compound": "bumetanide",
+   "value": "70–99 mg/dL (standard reference range)",
+   "why": "Safety check; a rise changes use in diabetes",
+   "context": "Label advises periodic glucose checks, especially in diabetes ([Bumex label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=32dfbea3-eb2b-4070-8605-57ce3e6d5a2f)); 8–12 hour fast; HbA1c (glycated hemoglobin, a three-month sugar average) can be paired"
+  },
+  {
+   "compound": "canagliflozin",
+   "value": "70–99 mg/dL (standard reference range)",
+   "why": "Expected to change: small fall in people without diabetes",
+   "context": "Fell 4.1 mg/dL in healthy volunteers ([Taylor 2023](https://pubmed.ncbi.nlm.nih.gov/37608471/)); 8–12 hour fast; a continuous glucose monitor adds post-meal peaks"
+  },
+  {
+   "compound": "celery_seed_extract",
+   "value": "Below 100 mg/dL (ADA normal cutoff)",
+   "why": "Expected to change",
+   "context": "ADA (American Diabetes Association) diagnostic cutoff ([ADA 2025](https://pubmed.ncbi.nlm.nih.gov/39651986/)); member clinicians derive revenue from treating the conditions this cutoff defines; standard reference range about 70–99 mg/dL; 8-hour fast, morning d"
+  },
+  {
+   "compound": "chlorella",
+   "value": "Below 100 mg/dL; 100–125 mg/dL defines prediabetes (ADA 2026 criteria)",
+   "why": "Expected to change: reductions inconsistent across meta-analyses",
+   "context": "Cutoffs from [ADA 2026](https://pubmed.ncbi.nlm.nih.gov/41358893/); ADA: American Diabetes Association, whose members derive no direct revenue from these cutoffs; 8-hour fast; pair with HbA1c (glycated hemoglobin, a 3-month blood sugar average)"
+  },
+  {
+   "compound": "chlorogenic_acid",
+   "value": "Below 100 mg/dL (ADA normal fasting glucose cutoff)",
+   "why": "Expected to change",
+   "context": "ADA: American Diabetes Association; 100–125 mg/dL indicates prediabetes ([ADA Standards of Care 2025](https://pubmed.ncbi.nlm.nih.gov/39651986/)); ADA members are clinicians who treat the diabetes and prediabetes these cutoffs define, a potential interest; sta"
+  },
+  {
+   "compound": "cinnamon",
+   "value": "Below 100 mg/dL (ADA diagnostic cutoff; 100–125 mg/dL is impaired fasting glucose)",
+   "why": "Expected to change: main glucose outcome",
+   "context": "8-hour fast, morning draw; cutoff from [ADA Standards 2025, Diagnosis](https://pubmed.ncbi.nlm.nih.gov/39651986/) (ADA members earn nothing from cinnamon)"
+  },
+  {
+   "compound": "cla",
+   "value": "Below 100 mg/dL (below the ADA impaired-fasting-glucose range of 100–125 mg/dL)",
+   "why": "Safety check: CLA can raise glucose",
+   "context": "Cutoff from [ADA 2025](https://pubmed.ncbi.nlm.nih.gov/39651986/) (ADA: American Diabetes Association, whose membership earns no direct revenue from this cutoff); 8-hour fast, morning draw; pair with fasting insulin"
+  },
+  {
+   "compound": "cryotherapy",
+   "value": "3.9–5.5 mmol/L (70–99 mg/dL) (standard reference range); track change from own baseline",
+   "why": "Expected to change: fell more than in controls",
+   "context": "Morning sample after an overnight fast; pair with HbA1c (glycated hemoglobin, a 3-month glucose average); effect reported by [Karppinen et al., 2025](https://pubmed.ncbi.nlm.nih.gov/40903800/)"
+  },
+  {
+   "compound": "curcumin",
+   "value": "Below 100 mg/dL; 100–125 mg/dL defines impaired fasting glucose (American Diabetes Association diagnostic cutoff)",
+   "why": "Expected to change: glucose control",
+   "context": "Cutoff from [American Diabetes Association 2025](https://pubmed.ncbi.nlm.nih.gov/39651986/), whose members earn no curcumin revenue but treat the conditions it defines; 8-hour fast required"
+  },
+  {
+   "compound": "d_serine",
+   "value": "70–99 mg/dL (standard reference range)",
+   "why": "Safety check: the animal hazard is blunted insulin release",
+   "context": "Signal is from mice given 1% D-serine in drinking water ([Suwandhi 2018](https://pubmed.ncbi.nlm.nih.gov/30093356/)), roughly 2,000 mg/kg daily (safety review, [Meftah 2021](https://pubmed.ncbi.nlm.nih.gov/34447324/)). Requires an 8–12 hour fast; best paired w"
+  },
+  {
+   "compound": "damiana_leaf",
+   "value": "70–99 mg/dL (standard reference range)",
+   "why": "Safety check: theoretical glucose lowering",
+   "context": "Only for people with diabetes or on glucose-lowering drugs; 8-hour fast; pair with home fingerstick readings; below 70 mg/dL is level 1 hypoglycemia ([ADA Standards of Care 2026](https://pubmed.ncbi.nlm.nih.gov/41358894/)), a definition from which ADA members "
+  },
+  {
+   "compound": "dendrobium",
+   "value": "70–99 mg/dL (standard reference range)",
+   "why": "Expected to change; safety check with diabetes drugs",
+   "context": "Fasting 8+ hours, morning draw; fall reported in metabolic syndrome ([Wang 2026](https://pubmed.ncbi.nlm.nih.gov/41546589/))"
+  },
+  {
+   "compound": "eca",
+   "value": "70–99 mg/dL (standard reference range)",
+   "why": "Safety check: ephedrine plus caffeine acutely raises glucose",
+   "context": "8–12 hour fast, drawn before the first daily dose; rise seen in [Haller 2004](https://pubmed.ncbi.nlm.nih.gov/15060505/)"
+  },
+  {
+   "compound": "eleostearic_acid_senolytic",
+   "value": "70–99 mg/dL (standard reference range)",
+   "why": "Safety check: rose in conjugated linoleic acid trials ([Ghodoosi 2023](https://pubmed.ncbi.nlm.nih.gov/37794481/))",
+   "context": "Eight-hour fast. The metabolite also lowered clamp-measured insulin sensitivity ([Risérus 2004](https://pubmed.ncbi.nlm.nih.gov/15277146/)). Diagnostic and treatment cutoffs for diabetes are not reference ranges and are not used here"
+  },
+  {
+   "compound": "ellagic_acid",
+   "value": "Below 100 mg/dL; 100–125 mg/dL defines prediabetes (ADA diagnostic cutoff)",
+   "why": "Expected to change (inconsistently) and safety check with glucose-lowering drugs",
+   "context": "American Diabetes Association (ADA) cutoffs ([ADA Standards of Care 2026](https://pubmed.ncbi.nlm.nih.gov/41358893/)), a professional association whose members derive no direct revenue from these cutoffs; 8-hour fast; morning draw"
+  },
+  {
+   "compound": "empagliflozin",
+   "value": "70–99 mg/dL (standard reference range)",
+   "why": "Marker expected to change; safety check with insulin or sulfonylureas",
+   "context": "Morning sample after an 8-hour fast; pair with HbA1c; urine glucose tests are invalid on this drug ([Jardiance label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=faf3dd6a-9cd0-39c2-0d2e-232cb3f67565))"
+  },
+  {
+   "compound": "ephedrine",
+   "value": "70–99 mg/dL (standard reference range)",
+   "why": "Marker expected to change — single doses raise glucose and insulin",
+   "context": "Fast 8–12 hours; draw before the day's first dose, since the rise is acute ([Haller 2004](https://pubmed.ncbi.nlm.nih.gov/15060505/))"
+  },
+  {
+   "compound": "fenugreek",
+   "value": "Below 100 mg/dL (American Diabetes Association normal cutoff)",
+   "why": "Expected to change; also a safety check for hypoglycemia with diabetes drugs",
+   "context": "[ADA diagnosis criteria](https://diabetes.org/about-diabetes/diagnosis), from an association whose clinician members treat diabetes; 8-hour fast required; best paired with HbA1c"
+  },
+  {
+   "compound": "flgr_242_muscle",
+   "value": "70–99 mg/dL (standard reference range)",
+   "why": "Safety check: receptor blockade caused glucose intolerance in mice ([Carlsson 2025](https://pubmed.ncbi.nlm.nih.gov/41022302/))",
+   "context": "Requires 8 or more hours without food; the human signal from this drug class points the opposite way ([Heymsfield 2021](https://pubmed.ncbi.nlm.nih.gov/33439265/)), so a rise is unexpected and worth repeating"
+  },
+  {
+   "compound": "ginger",
+   "value": "Below 100 mg/dL (ADA cutoff below impaired fasting glucose)",
+   "why": "Expected to change; safety check for hypoglycemia",
+   "context": "ADA cutoff ([ADA Standards of Care 2026](https://pubmed.ncbi.nlm.nih.gov/41358893/)); ADA members derive no revenue from ginger; 8-hour fast; pair with HbA1c"
+  },
+  {
+   "compound": "ginsenoside_rg1",
+   "value": "70–99 mg/dL (standard reference range)",
+   "why": "Safety check on glucose-lowering drugs; also expected to change (lower post-meal glucose)",
+   "context": "Fast 8 hours before testing; pair with a symptom log ([Hou 2015](https://pubmed.ncbi.nlm.nih.gov/25617625/))"
+  },
+  {
+   "compound": "green_coffee_extract",
+   "value": "70–99 mg/dL (standard reference range)",
+   "why": "Expected to change: slight fall",
+   "context": "8–12 hour fast; best paired with HbA1c, which a trial found unchanged ([Roshan 2018](https://pubmed.ncbi.nlm.nih.gov/29307310/))"
+  },
+  {
+   "compound": "green_tea",
+   "value": "About 70–99 mg/dL (standard reference range)",
+   "why": "Expected to change: slight fall",
+   "context": "8–12 hour fast; HbA1c response is conflicting ([Xu 2020](https://pubmed.ncbi.nlm.nih.gov/32670385/))"
+  },
+  {
+   "compound": "guduchi",
+   "value": "Below 100 mg/dL (ADA normal cutoff)",
+   "why": "Marker expected to change; safety check for hypoglycemia on diabetes drugs",
+   "context": "Cutoff from the ADA, whose clinician members treat the conditions it defines, [American Diabetes Association 2025](https://pubmed.ncbi.nlm.nih.gov/39651986/); 8-hour fast; morning draw"
+  },
+  {
+   "compound": "high_intensity_interval_training",
+   "value": "Below 100 mg/dL, the ADA cutoff below the prediabetes range (diagnostic cutoff)",
+   "why": "Expected to change",
+   "context": "ADA, whose clinician members treat the conditions these cutoffs define ([ADA Standards of Care 2025](https://pubmed.ncbi.nlm.nih.gov/39651986/)); 8-hour fast; not the morning after a hard session"
+  },
+  {
+   "compound": "ibutamoren",
+   "value": "Below 100 mg/dL (5.6 mmol/L), ADA prediabetes cutoff",
+   "why": "Safety check: rises with ibutamoren",
+   "context": "Fasting 8+ hours, morning draw; cutoff from [ADA guideline 2026](https://pubmed.ncbi.nlm.nih.gov/41358893/), an industry-funded body whose members earn from diabetes care"
+  },
+  {
+   "compound": "ibutamoren_mesylate",
+   "value": "Below 5.6 mmol/L (100 mg/dL), the Nass 2008 flag threshold",
+   "why": "Safety check; a rise reduces or stops use",
+   "context": "The 5.6 mmol/L threshold is the one the two-year trial used to flag participants ([Nass 2008](https://pubmed.ncbi.nlm.nih.gov/18981485/)). Standard reference range 3.9-5.5 mmol/L (70-99 mg/dL). Requires an 8-hour fast; drawn together with fasting insulin"
+  },
+  {
+   "compound": "inulin",
+   "value": "Below 100 mg/dL (ADA prediabetes cutoff)",
+   "why": "Expected to change: falls with inulin in raised glucose",
+   "context": "ADA cutoff ([ADA Standards of Care 2026](https://pubmed.ncbi.nlm.nih.gov/41358893/)); its members earn no revenue from inulin. Standard reference range 70–99 mg/dL. 8–12 hour fast; morning draw; pair with HbA1c"
+  },
+  {
+   "compound": "inulin_type_fructans",
+   "value": "Below 100 mg/dL (ADA impaired fasting glucose cutoff)",
+   "why": "Expected to change: may fall in prediabetes and diabetes",
+   "context": "ADA: American Diabetes Association ([ADA 2025](https://pubmed.ncbi.nlm.nih.gov/39651986/)), a professional association whose members do not earn revenue from fiber supplements; 8–12 h fast; pair with HbA1c"
+  }
+ ]
+}

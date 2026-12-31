@@ -1,0 +1,609 @@
+{
+ "note": "Leads only. Open every source again.",
+ "checked_before": [
+  {
+   "kind": "optimal",
+   "sex": "male",
+   "low": "45",
+   "high": "193",
+   "unit": "ng/mL",
+   "said_by": "AGA 2020 guideline on the gastrointestinal evaluation of iron deficiency anemia (Ko et al., Gastroenterology), lower bound; Kadoglou et al. 2017, PLoS One: ferritin and mortality in 5,471 adults aged 52 and over (English Longitudinal Study of Ageing), upper bound",
+   "url": "https://gastro.org/clinical-guidance/gastrointestinal-evaluation-of-iron-deficiency-anemia/",
+   "quote": "AGA recommends using a cutoff of 45 ng/mL over 15 ng/mL when using ferritin to diagnose iron deficiency / second highest (reference category) (119-193ng/ml) and highest (194-598ng/ml) ferritin quartiles",
+   "note": "Below 45 ng/mL suggests iron deficiency (AGA, in patients with anemia). In men, all-cause mortality was higher in the top quartile (194 ng/mL and above, HR 1.49 in men without major chronic disease); the lowest quartile (2-69 ng/mL) carried no excess risk, so no higher floor is set. Ferritin rises with inflammation."
+  },
+  {
+   "kind": "decision_limit",
+   "sex": "male",
+   "high": "15",
+   "unit": "ng/mL",
+   "said_by": "WHO 2020, Guideline on use of ferritin concentrations to assess iron status in individuals and populations (Table 1)",
+   "url": "https://www.who.int/publications/i/item/9789240000124",
+   "quote": "Adults (20–59 years) <15 <70 >150 females >200 males >500",
+   "note": "Iron deficiency below 15 µg/L; risk of iron overload above 200 µg/L in apparently healthy men (1 ng/mL = 1 µg/L). Ferritin rises with inflammation."
+  },
+  {
+   "kind": "decision_limit",
+   "sex": "male",
+   "low": "200",
+   "unit": "ng/mL",
+   "said_by": "WHO 2020, Guideline on use of ferritin concentrations to assess iron status in individuals and populations (Table 1)",
+   "url": "https://www.who.int/publications/i/item/9789240000124",
+   "quote": "Adults (20–59 years) <15 <70 >150 females >200 males >500",
+   "note": "Iron deficiency below 15 µg/L; risk of iron overload above 200 µg/L in apparently healthy men (1 ng/mL = 1 µg/L). Ferritin rises with inflammation."
+  },
+  {
+   "kind": "optimal",
+   "sex": "female",
+   "low": "45",
+   "high": "115",
+   "unit": "ng/mL",
+   "said_by": "AGA 2020 guideline on the gastrointestinal evaluation of iron deficiency anemia (Ko et al., Gastroenterology), lower bound; Kadoglou et al. 2017, PLoS One: ferritin and mortality in 5,471 adults aged 52 and over (English Longitudinal Study of Ageing), upper bound",
+   "url": "https://gastro.org/clinical-guidance/gastrointestinal-evaluation-of-iron-deficiency-anemia/",
+   "quote": "AGA recommends using a cutoff of 45 ng/mL over 15 ng/mL when using ferritin to diagnose iron deficiency / lowest (2-44ng/ml), second lowest (45-73ng/ml), second highest (reference category) (74-115ng/ml) and highest (116-341ng/ml) ferritin quartiles",
+   "note": "Below 45 ng/mL suggests iron deficiency (AGA, in patients with anemia), and women in the lowest quartile (2-44 ng/mL) had higher all-cause mortality (HR 1.59). Upper bound is the top of the reference quartile in women aged 52 and over; all-cause mortality was not significantly higher above it (116-341 ng/mL, HR 1.23, 95% CI 0.91-1.66); premenopausal women usually run lower. Ferritin rises with inflammation."
+  },
+  {
+   "kind": "decision_limit",
+   "sex": "female",
+   "high": "15",
+   "unit": "ng/mL",
+   "said_by": "WHO 2020, Guideline on use of ferritin concentrations to assess iron status in individuals and populations (Table 1)",
+   "url": "https://www.who.int/publications/i/item/9789240000124",
+   "quote": "Adults (20–59 years) <15 <70 >150 females >200 males >500",
+   "note": "Iron deficiency below 15 µg/L; risk of iron overload above 150 µg/L in apparently healthy menstruating women (1 ng/mL = 1 µg/L). Ferritin rises with inflammation."
+  },
+  {
+   "kind": "decision_limit",
+   "sex": "female",
+   "low": "150",
+   "unit": "ng/mL",
+   "said_by": "WHO 2020, Guideline on use of ferritin concentrations to assess iron status in individuals and populations (Table 1)",
+   "url": "https://www.who.int/publications/i/item/9789240000124",
+   "quote": "Adults (20–59 years) <15 <70 >150 females >200 males >500",
+   "note": "Iron deficiency below 15 µg/L; risk of iron overload above 150 µg/L in apparently healthy menstruating women (1 ng/mL = 1 µg/L). Ferritin rises with inflammation."
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 18,
+   "low": "5.95",
+   "high": "288.0",
+   "unit": "ng/mL",
+   "said_by": "NHANES 2011-2020P, 2433 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 18,
+   "age_to": 29,
+   "low": "5.61",
+   "high": "146.0",
+   "unit": "ng/mL",
+   "said_by": "NHANES 2021-2023, 255 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 30,
+   "age_to": 39,
+   "low": "8.33",
+   "high": "200.0",
+   "unit": "ng/mL",
+   "said_by": "NHANES 2021-2023, 244 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 40,
+   "age_to": 49,
+   "low": "5.69",
+   "high": "259.0",
+   "unit": "ng/mL",
+   "said_by": "NHANES 2021-2023, 200 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 50,
+   "age_to": 59,
+   "low": "3.84",
+   "high": "449.0",
+   "unit": "ng/mL",
+   "said_by": "NHANES 2011-2020P, 254 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 60,
+   "age_to": 69,
+   "low": "14.9",
+   "high": "390.0",
+   "unit": "ng/mL",
+   "said_by": "NHANES 2011-2020P, 216 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 18,
+   "low": "27.5",
+   "high": "604.0",
+   "unit": "ng/mL",
+   "said_by": "NHANES 2011-2020P, 1477 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 18,
+   "age_to": 29,
+   "low": "29.0",
+   "high": "434.0",
+   "unit": "ng/mL",
+   "said_by": "NHANES 2011-2020P, 423 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 30,
+   "age_to": 39,
+   "low": "14.9",
+   "high": "552.0",
+   "unit": "ng/mL",
+   "said_by": "NHANES 2011-2020P, 259 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 40,
+   "age_to": 49,
+   "low": "30.0",
+   "high": "601.0",
+   "unit": "ng/mL",
+   "said_by": "NHANES 2011-2020P, 279 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 50,
+   "age_to": 59,
+   "low": "44.8",
+   "high": "779.0",
+   "unit": "ng/mL",
+   "said_by": "NHANES 2011-2020P, 237 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 60,
+   "age_to": 69,
+   "low": "35.2",
+   "high": "660.0",
+   "unit": "ng/mL",
+   "said_by": "NHANES 2011-2020P, 193 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  }
+ ],
+ "steps_read": [],
+ "diseases_and_bodies_from_memory": [
+  {
+   "test": "ferritin",
+   "disease": "Anemia, Iron-Deficiency",
+   "mesh_code": "D018798",
+   "role": [
+    "diagnosis",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "World Health Organization",
+     "short": "WHO",
+     "region": "world",
+     "document": "Guideline on use of ferritin concentrations to assess iron status in individuals and populations",
+     "year": 2020,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Crohn's and Colitis Organisation",
+     "short": "ECCO",
+     "region": "europe",
+     "document": "European consensus on the diagnosis and management of iron deficiency and anaemia in inflammatory bowel diseases",
+     "year": 2015,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Gastroenterological Association",
+     "short": "AGA",
+     "region": "us",
+     "document": "Clinical Practice Guidelines on the Gastrointestinal Evaluation of Iron Deficiency Anemia",
+     "year": 2020,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Society of Hematology, Chinese Medical Association",
+     "short": "CSH",
+     "region": "china",
+     "document": "Multidisciplinary expert consensus on the diagnosis, treatment and prevention of iron deficiency and iron deficiency anemia",
+     "year": 2022,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "British Society of Gastroenterology",
+     "short": "BSG",
+     "region": "GB",
+     "document": "Guidelines for the management of iron deficiency anaemia in adults",
+     "year": 2021,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": []
+  },
+  {
+   "test": "ferritin",
+   "disease": "Hemochromatosis",
+   "mesh_code": "D006432",
+   "role": [
+    "diagnosis",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "European Association for the Study of the Liver",
+     "short": "EASL",
+     "region": "europe",
+     "document": "Clinical Practice Guidelines on haemochromatosis",
+     "year": 2022,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American College of Gastroenterology",
+     "short": "ACG",
+     "region": "us",
+     "document": "Clinical Guideline: Hereditary Hemochromatosis",
+     "year": 2019,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "British Society for Haematology",
+     "short": "BSH",
+     "region": "GB",
+     "document": "Diagnosis and therapy of genetic haemochromatosis",
+     "year": 2018,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Haute Autorité de Santé",
+     "short": "HAS",
+     "region": "FR",
+     "document": "Prise en charge de l'hémochromatose liée au gène HFE",
+     "year": 2005,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world",
+    "china"
+   ]
+  }
+ ],
+ "steps_from_memory": [
+  {
+   "test": "ferritin",
+   "has_mild_form": false,
+   "steps": [
+    {
+     "name": "Iron deficiency",
+     "kind": "disease",
+     "body": "WHO",
+     "year": 2020,
+     "meaning": "",
+     "sure": "sure"
+    },
+    {
+     "name": "Risk of iron overload",
+     "kind": "severe or danger",
+     "body": "WHO",
+     "year": 2020,
+     "meaning": "",
+     "sure": "probable"
+    }
+   ],
+   "debate": "No recognised mild band on ferritin itself. Iron deficiency without anaemia is often treated as the earlier form of iron deficiency anaemia, but haemoglobin separates the two. The American Gastroenterological Association (2020) draws the deficiency line higher than WHO in people with anaemia. WHO uses a higher line when infection or inflammation is present."
+  }
+ ],
+ "persons_from_memory": [
+  {
+   "test": "Ferritin",
+   "person": "Joseph Mercola",
+   "role": "influencer",
+   "low": 40,
+   "high": 60,
+   "unit": "ng/mL",
+   "for_whom": "Adults generally",
+   "where_said": "Mercola.com articles on excess iron; year not remembered",
+   "year": null,
+   "sells": "Sells supplements and has sold tests",
+   "sure": "probable"
+  }
+ ],
+ "specific_questions": [],
+ "compounds_in_evipedia": [
+  {
+   "compound": "blueberry",
+   "value": "Male 30–400 ng/mL; female 13–150 ng/mL (standard reference range)",
+   "why": "Safety check; blueberries reduce iron absorption",
+   "context": "Reference range from MedlinePlus ([MedlinePlus ferritin test](https://medlineplus.gov/ency/article/003490.htm)); fasting may be requested; pair with hemoglobin"
+  },
+  {
+   "compound": "coffee",
+   "value": "Male 30–400 ng/mL; female 13–150 ng/mL (standard reference range)",
+   "why": "Safety check: coffee inhibits iron absorption",
+   "context": "Ranges vary by laboratory; morning draw; low values within range can still mean low iron stores; source: [MedlinePlus ferritin page](https://medlineplus.gov/ency/article/003490.htm)"
+  },
+  {
+   "compound": "egcg",
+   "value": "Women 12–150 ng/mL, men 12–300 ng/mL (standard reference range)",
+   "why": "Safety check: EGCG lowers plant-iron absorption",
+   "context": "Absorption effect shown in women with low stores ([Ullmann 2005](https://pubmed.ncbi.nlm.nih.gov/16008116/)); inflammation raises ferritin"
+  },
+  {
+   "compound": "ferrous_bisglycinate",
+   "value": "Above 45 µg/L to exclude deficiency (AGA guideline cutoff); below 200 µg/L (premenopausal women) or 300 µg/L (men, postmenopausal women) per EASL overload thres",
+   "why": "Marker the intervention is expected to change; also a safety check (stop if above the upper threshold)",
+   "context": "AGA = American Gastroenterological Association, whose members perform the endoscopies its guideline recommends ([Ko 2020](https://pubmed.ncbi.nlm.nih.gov/32810434/)); [EASL 2022](https://pubmed.ncbi.nlm.nih.gov/35662478/), whose hepatologist members derive no "
+  },
+  {
+   "compound": "ferrous_lactate",
+   "value": "50 µg/L or higher; Vaucher 2012 treated fatigue below this level",
+   "why": "Expected to rise; confirms stores refilling",
+   "context": "Conventional reference range about 15–150 µg/L in women and 30–400 µg/L in men, varying by laboratory; rises with inflammation, so pair with C-reactive protein ([Vaucher 2012](https://pubmed.ncbi.nlm.nih.gov/22777991/))"
+  },
+  {
+   "compound": "histidine",
+   "value": "Roughly 24–336 ng/mL in men, 11–307 ng/mL in women (standard reference range)",
+   "why": "Safety check: lower at 12 g/day",
+   "context": "Pair with complete blood count; laboratory-specific ([Gheller 2020](https://pubmed.ncbi.nlm.nih.gov/32766885/))"
+  },
+  {
+   "compound": "intermittent_hypoxia_hyperoxia",
+   "value": "About 30–400 ng/mL men; 15–150 ng/mL women (standard reference range)",
+   "why": "Safety check: low stores prompt iron correction before a course",
+   "context": "Low iron limits hemoglobin-mass adaptation to hypoxia ([Govus 2015](https://pubmed.ncbi.nlm.nih.gov/26263553/)); acute illness raises ferritin, so it is not tested then"
+  },
+  {
+   "compound": "lactobacillus_plantarum",
+   "value": "30–300 µg/L in men, 15–200 µg/L in women (standard reference range)",
+   "why": "Expected to change with 299v plus iron; safety check for overload",
+   "context": "Rises with inflammation, so pair with CRP; values below 30 µg/L defined low stores in a 299v trial ([Axling 2020](https://pubmed.ncbi.nlm.nih.gov/32365981/))"
+  },
+  {
+   "compound": "lactoferrin_cancer",
+   "value": "About 11–307 ng/mL in women and 24–336 ng/mL in men (standard reference range)",
+   "why": "Expected to change: fell with lactoferrin in the anemia trial; also a safety check for iron excess",
+   "context": "Fall with lactoferrin from [Macciò 2010](https://pubmed.ncbi.nlm.nih.gov/20647390/); ranges vary by laboratory; inflammation raises ferritin; pair with transferrin saturation"
+  },
+  {
+   "compound": "low_dose_aspirin",
+   "value": "Above 45 µg/L, the low-iron cutoff used in McQuilten 2023",
+   "why": "Safety check: detects falling iron stores",
+   "context": "Diagnostic cutoff from ASPREE analysis ([McQuilten 2023](https://pubmed.ncbi.nlm.nih.gov/37335992/)); standard reference range roughly 30–400 µg/L, lab-dependent; inflammation raises ferritin, so pair with C-reactive protein"
+  },
+  {
+   "compound": "matcha",
+   "value": "Men 30–400 ng/mL, women 13–150 ng/mL (standard reference range)",
+   "why": "Safety check: tea polyphenols lower non-heme iron absorption",
+   "context": "Morning, fasting sample may be requested; pair with hemoglobin. Range from [MedlinePlus ferritin test](https://medlineplus.gov/ency/article/003490.htm)"
+  },
+  {
+   "compound": "periodic_phlebotomy",
+   "value": "50–100 µg/L in hemochromatosis maintenance (EASL guideline target)",
+   "why": "Expected to change; also a safety check",
+   "context": "Target from [EASL 2022](https://pubmed.ncbi.nlm.nih.gov/35662478/) (a hepatology society with little revenue tied to phlebotomy); standard reference range roughly 30–400 µg/L (laboratory-dependent); below 15 µg/L defines iron depletion ([Di Angelantonio 2017]("
+  },
+  {
+   "compound": "rooibos",
+   "value": "24–336 ng/mL men, 11–307 ng/mL women (standard reference range)",
+   "why": "Safety check: iron status",
+   "context": "Iron-status concern raised by a review ([Afrifa 2023](https://pubmed.ncbi.nlm.nih.gov/38204815/)); morning draw; inflammation raises it"
+  },
+  {
+   "compound": "tea_catechins",
+   "value": "About 24–336 ng/mL in men, 11–307 ng/mL in women (standard reference range)",
+   "why": "Safety check: iron stores",
+   "context": "Catechins reduce nonheme iron absorption ([Ullmann 2005](https://pubmed.ncbi.nlm.nih.gov/16008116/)); inflammation raises ferritin"
+  },
+  {
+   "compound": "vegetarian_diet",
+   "value": "15 µg/L or above (WHO iron deficiency cutoff for adults)",
+   "why": "Safety check: iron stores",
+   "context": "Cutoff from [WHO ferritin guideline](https://www.who.int/publications/i/item/9789240000124); ferritin rises with inflammation, so pair with CRP"
+  },
+  {
+   "compound": "adenosine_hair",
+   "value": "70–150 ng/mL",
+   "why": "Low iron stores drive shedding",
+   "context": "Conventional lower limit is about 15 ng/mL in women; pair with CRP (C-reactive protein, an inflammation marker) because inflammation falsely raises ferritin; fasting not required"
+  },
+  {
+   "compound": "avoiding_gluten",
+   "value": "Roughly 15–150 ng/mL in women and 30–400 ng/mL in men, laboratory-specific (standard reference range)",
+   "why": "Safety check: iron shortfall on unfortified diets",
+   "context": "Pair with a complete blood count; inflammation raises ferritin."
+  },
+  {
+   "compound": "bilberry",
+   "value": "50–150 ng/mL",
+   "why": "Iron-absorption concern",
+   "context": "Conventional: ~15–300 ng/mL. Inflammation falsely raises ferritin; pair with hs-CRP"
+  },
+  {
+   "compound": "black_chokeberry",
+   "value": "Men 30–400 ng/mL; women 13–150 ng/mL (standard reference range)",
+   "why": "Safety check for iron absorption",
+   "context": "Ranges vary by laboratory; morning fasting draw"
+  },
+  {
+   "compound": "black_tea_extract",
+   "value": "About 24–336 ng/mL in men, 11–307 ng/mL in women (standard reference range)",
+   "why": "Safety check: iron depletion",
+   "context": "Ranges vary by laboratory; inflammation raises ferritin, so pair with C-reactive protein (an inflammation marker) and hemoglobin; morning draw"
+  },
+  {
+   "compound": "calcium",
+   "value": "50–150 ng/mL",
+   "why": "Detects the iron depletion that calcium can aggravate",
+   "context": "Conventional floor is 15–30 ng/mL. Rises with inflammation, so pair with C-reactive protein (a general marker of inflammation)"
+  },
+  {
+   "compound": "cardio_training",
+   "value": "50–150 ng/mL",
+   "why": "Detects iron deficiency that caps aerobic adaptation",
+   "context": "Ferritin is the stored-iron protein. Conventional lower limit is 15–30 ng/mL, well below the functional floor for endurance trainees. An acute-phase reactant, so it is paired with transferrin saturation"
+  },
+  {
+   "compound": "chamomile",
+   "value": "About 15–150 ng/mL in women and 30–400 ng/mL in men (standard reference range)",
+   "why": "Safety check: iron stores, given reduced iron absorption with tea",
+   "context": "Laboratory-specific range; best paired with hemoglobin; avoid testing during acute illness, which raises ferritin"
+  },
+  {
+   "compound": "chlorella",
+   "value": "About 15–150 µg/L in women, 30–400 µg/L in men (standard reference range)",
+   "why": "Safety check: fell at high chlorella intake",
+   "context": "Iron-store protein; laboratory-specific range; morning sample, pair with transferrin saturation"
+  },
+  {
+   "compound": "chlorogenic_acid",
+   "value": "About 24–336 ng/mL in men, 11–307 ng/mL in women (standard reference range)",
+   "why": "Safety check: reduced iron absorption",
+   "context": "Ranges vary by laboratory; inflammation raises ferritin, so pair with a complete blood count"
+  },
+  {
+   "compound": "copper_tripeptide_1_hair",
+   "value": "50–100 ng/mL",
+   "why": "Iron stores; deficiency drives shedding",
+   "context": "Conventional range about 15–150 ng/mL (women); hair clinicians target ≥50; avoid testing during acute illness"
+  },
+  {
+   "compound": "curcumin",
+   "value": "About 24–336 ng/mL (men), 11–307 ng/mL (women) (standard reference range)",
+   "why": "Safety check: iron depletion",
+   "context": "Iron-storage protein; pair with hemoglobin; inflammation raises ferritin, so interpret with CRP; morning sample preferred"
+  },
+  {
+   "compound": "cyanidin_3_glucoside",
+   "value": "30–100 ng/mL",
+   "why": "Guards against the iron-binding interaction",
+   "context": "Conventional ranges extend to roughly 300 ng/mL; an acute-phase reactant, so pair with high-sensitivity C-reactive protein to interpret a high value"
+  },
+  {
+   "compound": "desoxyn",
+   "value": "50–150 ng/mL",
+   "why": "Iron is a cofactor for dopamine synthesis; low stores blunt response",
+   "context": "Conventional laboratory ranges start as low as 15–30 ng/mL, so a \"normal\" result can sit well below this target; fasting sample; paired with C-reactive protein, since inflammation falsely raises ferritin"
+  },
+  {
+   "compound": "echinacea",
+   "value": "Women about 12–150 ng/mL, men about 12–300 ng/mL (standard reference range)",
+   "why": "Expected to change: iron stores fell in one trial",
+   "context": "Measure in the morning; pair with complete blood count; infection raises ferritin, so test when well"
+  },
+  {
+   "compound": "glp_1_receptor_agonists",
+   "value": "Men about 31–409 ng/mL; women aged 18–50 about 6–175 ng/mL (standard reference range)",
+   "why": "Safety check (iron deficiency from lower intake and absorption)",
+   "context": "Ranges vary by laboratory, sex and assay; paired with complete blood count; morning sample preferred"
+  },
+  {
+   "compound": "grape_seed_extract",
+   "value": "50–150 ng/mL (women), 75–200 ng/mL (men)",
+   "why": "Core safety measure; detects tannin-mediated iron depletion",
+   "context": "Ferritin rises with inflammation, so it is read alongside hs-CRP. Conventional lower limit of 15 ng/mL is far below the functional floor"
+  },
+  {
+   "compound": "green_coffee_extract",
+   "value": "About 24–336 ng/mL in men and 11–307 ng/mL in women (standard reference range)",
+   "why": "Safety check: reduced iron absorption",
+   "context": "Inflammation raises ferritin; best paired with hemoglobin"
+  },
+  {
+   "compound": "green_tea",
+   "value": "About 24–336 ng/mL in men and 11–307 ng/mL in women (standard reference range)",
+   "why": "Safety check: a fall signals the iron-absorption effect",
+   "context": "Ferritin is the blood marker of iron stores; morning sample; inflammation can falsely raise it; pair with hemoglobin"
+  },
+  {
+   "compound": "green_tea_extract",
+   "value": "About 15–150 ng/mL in women, 30–400 ng/mL in men (standard reference range)",
+   "why": "Safety check: iron stores",
+   "context": "Paired with hemoglobin; inflammation raises ferritin"
+  },
+  {
+   "compound": "guarana",
+   "value": "50–150 ng/mL",
+   "why": "Monitors iron stores given theoretical tannin-iron binding",
+   "context": "Conventional range roughly 15–300 ng/mL (men), 15–150 ng/mL (women). Inflammation raises ferritin; pair with transferrin saturation (share of the iron-carrying protein loaded with iron)."
+  },
+  {
+   "compound": "lactoferrin",
+   "value": "24–336 ng/mL men; 11–307 ng/mL women (standard reference range)",
+   "why": "Marker expected to change, and safety check for iron overload",
+   "context": "Ferritin also rises with inflammation; pair with CRP; morning sample preferred"
+  },
+  {
+   "compound": "lemon_verbena",
+   "value": "About 24–336 ng/mL in men and 11–307 ng/mL in women (standard reference range)",
+   "why": "Safety check: polyphenol tea may reduce non-heme iron absorption",
+   "context": "No fasting needed; pair with a complete blood count; ranges vary by laboratory"
+  },
+  {
+   "compound": "meteoreisen",
+   "value": "Men about 24–336 ng/mL; women about 11–307 ng/mL (standard reference range)",
+   "why": "Safety check: a low value means iron deficiency Meteoreisen cannot correct",
+   "context": "Iron-storage protein; rises with inflammation, so test after acute infection resolves; morning sample"
+  },
+  {
+   "compound": "microdosing_glp_1",
+   "value": "About 24–336 ng/mL men, 11–307 ng/mL women (standard reference range)",
+   "why": "Safety check",
+   "context": "Iron absorption may fall on semaglutide; pair with hemoglobin; inflammation raises ferritin"
+  }
+ ]
+}

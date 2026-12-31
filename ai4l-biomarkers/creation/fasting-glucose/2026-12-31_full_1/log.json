@@ -1,0 +1,146 @@
+{
+ "test": "fasting-glucose",
+ "way": "full",
+ "day": "2026-12-31",
+ "model": "claude-opus-5-6",
+ "effort": "low",
+ "version": "0.3.0",
+ "prompt_sha256": "50f0d77ae3f763e358cee556b6664f8a1e858d523b5b74274a596b6e10dcb31d",
+ "agents_sha256": {
+  "creator": "2e5ac72a37a935d47c32665f94e11d1705ecfa00205681909fdf70339e581b03",
+  "auditor": "dcf545f422a7b006b95c7fc25dc2ce54b30f15ba91470d9b56d5eb0a770be948",
+  "fixer": "f6b26ad208e61d29a18c1cc5b5f4d8e14334353c5e94a2168abee63538b45980"
+ },
+ "read_by_a_person": false,
+ "steps": [
+  {
+   "role": "creator",
+   "turns": 176,
+   "usd": 2.41,
+   "minutes": 9.9,
+   "said": "…\" so that every number is covered. An exact-match check may flag them.\n\nAll of these are listed in `not_found` or noted in the rows, except the last point, which is only stated here.\n\nCREATED 60 rows"
+  },
+  {
+   "role": "auditor",
+   "turns": 62,
+   "usd": 1.25,
+   "minutes": 3.0,
+   "said": "AUDITED 12 fails"
+  },
+  {
+   "role": "fixer",
+   "turns": 109,
+   "usd": 1.45,
+   "minutes": 4.7,
+   "said": "view now names the different exclusion rules of the two Iranian studies. It still says it is not known whether they explain the gap.\n\nThese points, with their sources, are in `answers.json`.\n\nFIXED 22"
+  },
+  {
+   "role": "auditor",
+   "turns": 84,
+   "usd": 1.58,
+   "minutes": 3.0,
+   "said": "compares mg/dL with mmol/L values without giving both.\n\nI could not open the World Health Organization report of 2006 either, so the review's use of the 1999 text stands as disclosed.\n\nAUDITED 9 fails"
+  },
+  {
+   "role": "fixer",
+   "turns": 59,
+   "usd": 1.0,
+   "minutes": 3.6,
+   "said": " mg/dL beside it only where a source prints both.\n- **Conversion not printed:** I found no source that converts 85 mg/dL, so the text places it between two values that a source does convert.\n\nFIXED 16"
+  },
+  {
+   "role": "auditor",
+   "turns": 74,
+   "usd": 1.74,
+   "minutes": 3.0,
+   "said": " the web page. The two PDF copies of the 2006 World Health Organization report that I tried could not be read.\n\n`audit.json` also lists five missing sources or values, with addresses.\n\nAUDITED 4 fails"
+  }
+ ],
+ "rounds": [
+  {
+   "round": 1,
+   "check": {
+    "rows": 61,
+    "proved_by_program": 61,
+    "quotation_not_found": 0,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 0,
+    "fields_wrong": 0,
+    "words": 1352
+   },
+   "pass": 45,
+   "na": 0,
+   "fail": [
+    "3.7",
+    "4.2",
+    "5.3",
+    "5.4",
+    "6.1",
+    "6.2",
+    "6.3",
+    "8.3",
+    "8.4",
+    "9.1",
+    "9.3",
+    "10.2"
+   ],
+   "left_out": [],
+   "false_rows": 5,
+   "missing": 6
+  },
+  {
+   "round": 2,
+   "check": {
+    "rows": 67,
+    "proved_by_program": 67,
+    "quotation_not_found": 0,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 0,
+    "fields_wrong": 0,
+    "words": 1583
+   },
+   "pass": 47,
+   "na": 1,
+   "fail": [
+    "2.5",
+    "3.7",
+    "3.9",
+    "3.10",
+    "4.2",
+    "4.4",
+    "7.3",
+    "9.1",
+    "9.2"
+   ],
+   "left_out": [],
+   "false_rows": 4,
+   "missing": 3
+  },
+  {
+   "round": 3,
+   "check": {
+    "rows": 75,
+    "proved_by_program": 75,
+    "quotation_not_found": 0,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 0,
+    "fields_wrong": 0,
+    "words": 1521
+   },
+   "pass": 53,
+   "na": 0,
+   "fail": [
+    "2.6",
+    "3.7",
+    "8.3",
+    "9.1"
+   ],
+   "left_out": [],
+   "false_rows": 0,
+   "missing": 5
+  }
+ ],
+ "usd": 9.43,
+ "best_round": 3,
+ "passed": false
+}

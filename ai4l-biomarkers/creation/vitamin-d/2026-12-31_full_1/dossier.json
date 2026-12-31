@@ -1,0 +1,589 @@
+{
+ "note": "Leads only. Open every source again.",
+ "checked_before": [
+  {
+   "kind": "optimal",
+   "sex": "any",
+   "low": "30",
+   "high": "50",
+   "unit": "ng/mL",
+   "said_by": "Gaksch et al. 2017, PLoS One (individual participant data meta-analysis, 26,916 participants)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28207791/",
+   "quote": "Compared to participants with 25(OH)D concentrations of 75 to 99.99 nmol/L, the adjusted hazard ratios (with 95% confidence interval) for mortality in the 25(OH)D groups with 40 to 49.99, 30 to 39.99, and <30 nmol/L were 1.15 (1.00-1.29), 1.33 (1.16-1.51), and 1.67 (1.44-1.89), respectively. We observed similar results for cardiovascular mortality, but there was no significant linear association between 25(OH)D and cancer mortality. There was also no significantly increased mortality risk at high 25(OH)D levels up to 125 nmol/L.",
+   "note": "The source's reference group is 75–99.99 nmol/L and no significantly increased mortality risk was seen up to 125 nmol/L; converted at 2.5 nmol/L per ng/mL (75–125 nmol/L = 30–50 ng/mL)."
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 18,
+   "low": "23.9",
+   "high": "164.0",
+   "unit": "nmol/L",
+   "said_by": "NHANES 2021-2023, 1231 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 18,
+   "age_to": 29,
+   "low": "20.2",
+   "high": "131.0",
+   "unit": "nmol/L",
+   "said_by": "NHANES 2021-2023, 254 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 30,
+   "age_to": 39,
+   "low": "28.1",
+   "high": "125.0",
+   "unit": "nmol/L",
+   "said_by": "NHANES 2021-2023, 242 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 40,
+   "age_to": 49,
+   "low": "25.7",
+   "high": "161.0",
+   "unit": "nmol/L",
+   "said_by": "NHANES 2021-2023, 200 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 50,
+   "age_to": 59,
+   "low": "28.9",
+   "high": "170.0",
+   "unit": "nmol/L",
+   "said_by": "NHANES 2021-2023, 178 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 60,
+   "age_to": 69,
+   "low": "31.1",
+   "high": "187.0",
+   "unit": "nmol/L",
+   "said_by": "NHANES 2021-2023, 239 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 70,
+   "age_to": 79,
+   "low": "36.9",
+   "high": "184.0",
+   "unit": "nmol/L",
+   "said_by": "NHANES 2011-2020P, 188 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 18,
+   "low": "23.0",
+   "high": "139.0",
+   "unit": "nmol/L",
+   "said_by": "NHANES 2021-2023, 1023 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 18,
+   "age_to": 29,
+   "low": "20.5",
+   "high": "136.0",
+   "unit": "nmol/L",
+   "said_by": "NHANES 2021-2023, 229 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 30,
+   "age_to": 39,
+   "low": "26.9",
+   "high": "121.0",
+   "unit": "nmol/L",
+   "said_by": "NHANES 2021-2023, 196 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 40,
+   "age_to": 49,
+   "low": "24.3",
+   "high": "126.0",
+   "unit": "nmol/L",
+   "said_by": "NHANES 2021-2023, 181 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 50,
+   "age_to": 59,
+   "low": "30.9",
+   "high": "142.0",
+   "unit": "nmol/L",
+   "said_by": "NHANES 2021-2023, 123 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 60,
+   "age_to": 69,
+   "low": "34.0",
+   "high": "166.0",
+   "unit": "nmol/L",
+   "said_by": "NHANES 2021-2023, 182 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 70,
+   "age_to": 79,
+   "low": "34.8",
+   "high": "141.0",
+   "unit": "nmol/L",
+   "said_by": "NHANES 2011-2020P, 174 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  }
+ ],
+ "steps_read": [],
+ "diseases_and_bodies_from_memory": [
+  {
+   "test": "vitamin D (25-OH)",
+   "disease": "Vitamin D Deficiency",
+   "mesh_code": "D014808",
+   "role": [
+    "diagnosis",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "European Food Safety Authority",
+     "short": "EFSA",
+     "region": "europe",
+     "document": "Scientific opinion on dietary reference values for vitamin D",
+     "year": 2016,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Institute of Medicine (now National Academy of Medicine)",
+     "short": "IOM",
+     "region": "us",
+     "document": "Dietary Reference Intakes for Calcium and Vitamin D",
+     "year": 2011,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Endocrine Society",
+     "short": "ES",
+     "region": "us",
+     "document": "Evaluation, Treatment, and Prevention of Vitamin D Deficiency (cut-offs no longer endorsed in the 2024 guideline)",
+     "year": 2011,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Health Commission of China",
+     "short": "NHC",
+     "region": "china",
+     "document": "WS/T 677 Method for vitamin D deficiency screening",
+     "year": 2020,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Scientific Advisory Committee on Nutrition",
+     "short": "SACN",
+     "region": "GB",
+     "document": "Vitamin D and Health",
+     "year": 2016,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Royal Osteoporosis Society",
+     "short": "ROS",
+     "region": "GB",
+     "document": "Vitamin D and Bone Health: a practical clinical guideline for patient management",
+     "year": 2018,
+     "relation": "adopts the value of IOM",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world"
+   ]
+  },
+  {
+   "test": "vitamin D (25-OH)",
+   "disease": "Rickets",
+   "mesh_code": "D012279",
+   "role": [
+    "risk",
+    "diagnosis"
+   ],
+   "bodies": [
+    {
+     "name": "Global Consensus group on nutritional rickets",
+     "short": "Global Consensus",
+     "region": "world",
+     "document": "Global Consensus Recommendations on Prevention and Management of Nutritional Rickets",
+     "year": 2016,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Society for Paediatric Gastroenterology, Hepatology and Nutrition",
+     "short": "ESPGHAN",
+     "region": "europe",
+     "document": "Vitamin D in the healthy European paediatric population: position paper",
+     "year": 2013,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "us",
+    "china"
+   ]
+  }
+ ],
+ "steps_from_memory": [
+  {
+   "test": "vitamin D (25-OH)",
+   "has_mild_form": true,
+   "steps": [
+    {
+     "name": "Sufficiency",
+     "kind": "normal",
+     "body": "Endocrine Society",
+     "year": 2011,
+     "meaning": "",
+     "sure": "sure"
+    },
+    {
+     "name": "Insufficiency",
+     "kind": "early or mild form",
+     "body": "Endocrine Society",
+     "year": 2011,
+     "meaning": "risk of the disease",
+     "sure": "sure"
+    },
+    {
+     "name": "Deficiency",
+     "kind": "disease",
+     "body": "Endocrine Society",
+     "year": 2011,
+     "meaning": "",
+     "sure": "sure"
+    },
+    {
+     "name": "Sufficient",
+     "kind": "normal",
+     "body": "Institute of Medicine (US)",
+     "year": 2011,
+     "meaning": "",
+     "sure": "probable"
+    },
+    {
+     "name": "At risk of inadequacy",
+     "kind": "early or mild form",
+     "body": "Institute of Medicine (US)",
+     "year": 2011,
+     "meaning": "risk of the disease",
+     "sure": "probable"
+    },
+    {
+     "name": "At risk of deficiency",
+     "kind": "disease",
+     "body": "Institute of Medicine (US)",
+     "year": 2011,
+     "meaning": "",
+     "sure": "probable"
+    }
+   ],
+   "debate": "Strongly debated. The Institute of Medicine drew its lines lower than the Endocrine Society. In 2024 the Endocrine Society stopped endorsing its own 2011 lines for sufficiency, insufficiency and deficiency. The UK's SACN (2016) uses a single, lower population protective level with no insufficiency band."
+  }
+ ],
+ "persons_from_memory": [
+  {
+   "test": "Vitamin D (25-OH)",
+   "person": "Michael Holick",
+   "role": "scientist",
+   "low": 40,
+   "high": 60,
+   "unit": "ng/mL",
+   "for_whom": "Children and adults; his preferred range, with above 30 as sufficient",
+   "where_said": "Book: The Vitamin D Solution; interviews and articles",
+   "year": 2010,
+   "sells": "Has reported industry consulting; no own supplement line known to me",
+   "sure": "sure"
+  },
+  {
+   "test": "Vitamin D (25-OH)",
+   "person": "Rhonda Patrick",
+   "role": "scientist",
+   "low": 40,
+   "high": 60,
+   "unit": "ng/mL",
+   "for_whom": "Adults generally",
+   "where_said": "FoundMyFitness podcast and guest interviews; year not remembered",
+   "year": null,
+   "sells": "Paid membership; no own supplement line known to me",
+   "sure": "sure"
+  },
+  {
+   "test": "Vitamin D (25-OH)",
+   "person": "JoAnn Manson",
+   "role": "scientist",
+   "low": 20,
+   "high": null,
+   "unit": "ng/mL",
+   "for_whom": "Most healthy adults; a level she calls adequate, not optimal for longevity",
+   "where_said": "New England Journal of Medicine perspective: 'Vitamin D Deficiency - Is There Really a Pandemic?'",
+   "year": 2016,
+   "sells": "None known to me",
+   "sure": "probable"
+  },
+  {
+   "test": "Vitamin D (25-OH)",
+   "person": "Dale Bredesen",
+   "role": "scientist",
+   "low": 50,
+   "high": 80,
+   "unit": "ng/mL",
+   "for_whom": "People preventing or addressing cognitive decline",
+   "where_said": "Book: The End of Alzheimer's",
+   "year": 2017,
+   "sells": "Linked to Apollo Health (paid protocol and testing)",
+   "sure": "probable"
+  },
+  {
+   "test": "Vitamin D (25-OH)",
+   "person": "Joel Fuhrman",
+   "role": "doctor",
+   "low": 30,
+   "high": 45,
+   "unit": "ng/mL",
+   "for_whom": "Adults generally",
+   "where_said": "DrFuhrman.com articles; year not remembered",
+   "year": null,
+   "sells": "Sells supplements",
+   "sure": "probable"
+  }
+ ],
+ "specific_questions": [],
+ "compounds_in_evipedia": [
+  {
+   "compound": "abaloparatide",
+   "value": "≥30 ng/mL (AACE guideline target, Camacho 2020)",
+   "why": "Safety check: corrects deficiency before treatment",
+   "context": "AACE is the American Association of Clinical Endocrinologists ([Camacho 2020](https://pubmed.ncbi.nlm.nih.gov/32427503/)), whose members earn no direct revenue from this target; conventional laboratory reference range commonly 30–100 ng/mL"
+  },
+  {
+   "compound": "boron",
+   "value": "≥20 ng/mL (Institute of Medicine level covering 97.5% of people)",
+   "why": "Expected change: boron raised vitamin D in one study",
+   "context": "Level from the 2011 Institute of Medicine report, as summarized by its committee members ([Ross 2011](https://pubmed.ncbi.nlm.nih.gov/21118827/)); best paired with calcium"
+  },
+  {
+   "compound": "canagliflozin",
+   "value": "30 ng/mL or higher (repletion target in Shahidzadeh Yazdi 2024)",
+   "why": "Safety check: deficiency amplifies bone-hormone shifts",
+   "context": "Target from [Shahidzadeh Yazdi 2024](https://pubmed.ncbi.nlm.nih.gov/37738423/); standard reference range about 30–100 ng/mL; any time of day"
+  },
+  {
+   "compound": "chitosan",
+   "value": "30–100 ng/mL (standard reference range); below 20 ng/mL deficiency (Endocrine Society guideline)",
+   "why": "Safety check for fat-soluble vitamin binding",
+   "context": "([Endocrine Society guideline](https://pubmed.ncbi.nlm.nih.gov/21646368/)); Endocrine Society members include clinicians who test for and treat vitamin D deficiency. Best paired with diet and supplement history; seasonal variation applies"
+  },
+  {
+   "compound": "empagliflozin_vs_canagliflozin",
+   "value": "30 ng/mL or higher (repletion target in Shahidzadeh Yazdi 2024)",
+   "why": "Safety check for bone effects",
+   "context": "Cited from [Shahidzadeh Yazdi 2024](https://pubmed.ncbi.nlm.nih.gov/37738423/); standard reference range about 30–100 ng/mL, varying by laboratory; no fasting needed"
+  },
+  {
+   "compound": "therapeutic_plasma_exchange",
+   "value": "At least 20 ng/mL (50 nmol/L), the Institute of Medicine adequacy cutoff ([Ross 2011](https://pubmed.ncbi.nlm.nih.gov/21118827/))",
+   "why": "Expected to fall: removed with its binding protein",
+   "context": "Cutoff from [Ross 2011](https://pubmed.ncbi.nlm.nih.gov/21118827/); remained low 28 days after exchange ([Hiemstra 2014](https://pubmed.ncbi.nlm.nih.gov/24131546/)); fasting not required"
+  },
+  {
+   "compound": "thylakoids",
+   "value": "At least 20 ng/mL (IOM adequacy level)",
+   "why": "Safety check: tracks possible loss of fat-soluble vitamins",
+   "context": "IOM: Institute of Medicine, whose members draw no direct revenue from this level; level from the [IOM 2011 report](https://pubmed.ncbi.nlm.nih.gov/21796828/); any time of day"
+  },
+  {
+   "compound": "zoledronate",
+   "value": "At least 30 ng/mL (Crotti 2018)",
+   "why": "Safety check: low levels raise reaction and hypocalcemia risk",
+   "context": "Lower levels raised acute-phase reaction risk ([Crotti 2018](https://pubmed.ncbi.nlm.nih.gov/29498910/)); standard reference range 30–100 ng/mL"
+  },
+  {
+   "compound": "calcium",
+   "value": "40–60 ng/mL",
+   "why": "Governs how much calcium is absorbed at all",
+   "context": "Conventional sufficiency is set at 30 ng/mL. Not fasting-dependent; check after 8–12 weeks of any dose change"
+  },
+  {
+   "compound": "calorie_restriction",
+   "value": "40–60 ng/mL",
+   "why": "Supports the calcium handling that offsets diet-induced bone loss",
+   "context": "Conventional labs call 20 ng/mL sufficient; functional practice targets higher for bone"
+  },
+  {
+   "compound": "cissus_quadrangularis",
+   "value": "40–60 ng/mL",
+   "why": "Low vitamin D raises parathyroid hormone",
+   "context": "Conventional 30–100 ng/mL; correct before interpreting parathyroid hormone"
+  },
+  {
+   "compound": "copper_tripeptide_1_hair",
+   "value": "40–60 ng/mL",
+   "why": "Vitamin D status linked to follicle cycling",
+   "context": "Conventional sufficiency ≥30 ng/mL; retest 3 months after correction"
+  },
+  {
+   "compound": "female_hrt",
+   "value": "40–60 ng/mL",
+   "why": "Required for the fracture benefit to be realised",
+   "context": "Conventional sufficiency threshold is only 30 ng/mL. Pair with calcium and parathyroid hormone if bone loss continues"
+  },
+  {
+   "compound": "hmb",
+   "value": "40–60 ng/mL",
+   "why": "Identifies the deficiency that was corrected alongside HMB in the longest trial",
+   "context": "Conventional sufficiency starts at 30 ng/mL. Season-dependent, so measured at the same time of year"
+  },
+  {
+   "compound": "hydroxyapatite",
+   "value": "40–60 ng/mL",
+   "why": "Governs calcium absorption",
+   "context": "Conventional sufficiency 30–100 ng/mL; retest 3 months after dose changes"
+  },
+  {
+   "compound": "pdrn_hair",
+   "value": "40–60 ng/mL",
+   "why": "Low levels are linked to hair loss",
+   "context": "Conventional sufficiency threshold 30 ng/mL; recheck 3 months after correction"
+  },
+  {
+   "compound": "phosphorus",
+   "value": "40–60 ng/mL",
+   "why": "Drives phosphate absorption",
+   "context": "Conventional 30–100 ng/mL; high levels increase phosphate uptake"
+  },
+  {
+   "compound": "pirfenidone_cancer",
+   "value": "40–60 ng/mL",
+   "why": "Enforced sun avoidance depletes it predictably",
+   "context": "Conventional laboratories call 30 ng/mL sufficient. Measured at baseline and every six months; supplements are absorbed best with the largest fat-containing meal"
+  },
+  {
+   "compound": "sh_oligopeptide_1_hair",
+   "value": "40–60 ng/mL",
+   "why": "Deficiency linked to hair loss",
+   "context": "Conventional range 30–100 ng/mL; retest 3 months after correction"
+  },
+  {
+   "compound": "sh_polypeptide_11_hair",
+   "value": "40–60 ng/mL",
+   "why": "Deficiency is linked to hair loss",
+   "context": "Conventional sufficiency cutoff 30 ng/mL; any time of day"
+  },
+  {
+   "compound": "sh_polypeptide_1_hair",
+   "value": "40–60 ng/mL",
+   "why": "Low levels are linked to hair loss",
+   "context": "Conventional sufficiency cutoff 30 ng/mL; lowest in late winter; no fasting needed"
+  },
+  {
+   "compound": "sh_polypeptide_7_hair",
+   "value": "40–60 ng/mL",
+   "why": "Deficiency is linked to hair loss",
+   "context": "Conventional sufficiency threshold 30 ng/mL; no fasting needed"
+  },
+  {
+   "compound": "sh_polypeptide_86_hair",
+   "value": "40–60 ng/mL",
+   "why": "Deficiency is linked to hair loss",
+   "context": "Conventional sufficiency threshold 20–30 ng/mL; retest 3 months after supplementation"
+  },
+  {
+   "compound": "sh_polypeptide_9_hair",
+   "value": "40–60 ng/mL",
+   "why": "Deficiency linked to hair loss",
+   "context": "Conventional sufficiency starts at 30 ng/mL; no fasting needed"
+  },
+  {
+   "compound": "sunscreen",
+   "value": "40–60 ng/mL (100–150 nmol/L)",
+   "why": "Detects reduced skin vitamin D synthesis",
+   "context": "Conventional sufficiency is 20 ng/mL (Institute of Medicine, an independent academy without member revenue stake) or 30 ng/mL (Endocrine Society, whose members diagnose and treat deficiency); no fasting needed; best drawn at end of winter; pair with calcium"
+  },
+  {
+   "compound": "tai_chi",
+   "value": "40–60 ng/mL (100–150 nmol/L)",
+   "why": "Governs whether bone and fall benefits can be realized",
+   "context": "Conventional sufficiency starts at 30 ng/mL; time-of-day independent; interpret with calcium and parathyroid hormone"
+  },
+  {
+   "compound": "topical_minoxidil_hair",
+   "value": "40–60 ng/mL",
+   "why": "Deficiency linked to hair loss",
+   "context": "Conventional sufficiency threshold 20–30 ng/mL; no fasting needed"
+  },
+  {
+   "compound": "vegan_diet",
+   "value": "30–100 ng/mL (standard reference range)",
+   "why": "Safety check: low levels change supplementation and bone risk",
+   "context": "Seasonal variation; test at the same time of year"
+  },
+  {
+   "compound": "vitamin_a",
+   "value": "40–60 ng/mL",
+   "why": "Offsets vitamin A antagonism",
+   "context": "Conventional sufficiency 20–30 ng/mL or higher; any time of day."
+  }
+ ]
+}

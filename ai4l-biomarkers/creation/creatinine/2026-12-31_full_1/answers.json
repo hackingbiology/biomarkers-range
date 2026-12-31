@@ -1,0 +1,4 @@
+[
+{"id": "opt_hone", "kept_because": "check.json says a number is not in the quotation. The page prints 'Optimal Range: .6 – 1.2 mg/dL' and the row has '.6' and '1.2', as printed. Opened again: https://honehealth.com/biomarkers/creatinine/ . The audit (3.4) also calls this a false alarm."},
+{"id": "missing: ISSHP 2021, creatinine for pre-eclampsia", "kept_because": "No row was added, because the value could not be read in an ISSHP document. PMID 35066406, 29803330 and 29899139 give only abstracts; the copies at duo.uio.no and scribd.com did not open. A review of 2019 (https://doi.org/10.1177/2050312119843700, section Terminology) prints 90 µmol/L; 1 mg/dL, but for international guidelines together, not for ISSHP. The lead stays in not_found."}
+]

@@ -1,0 +1,6 @@
+[
+{"id": "us_lab", "kept_because": "check.json did not find the quotation. The page https://dlmp.uw.edu/test-guide/view/EGFRR was opened again: its Reference Range table prints >59 from 18 years for female, male and unknown, in mL/min/1.73_m2, effective 07/05/2022."},
+{"id": "kdigo_g1", "kept_because": "check.json could not reach the document. The full text of Awdishu et al. (PMID 40197825, Evaluation of CKD) was opened and holds the table line '| G1 | ≥90 |'."},
+{"id": "kdigo_g5", "kept_because": "check.json could not reach the document. The full text of Awdishu et al. (PMID 40197825, Evaluation of CKD) was opened and holds the table line '| G5 | <15 |'."},
+{"id": "cn_g5", "kept_because": "check.json did not find the quotation. Table 3 on p. 497 of the Goldsite PDF, read as text through r.jina.ai, holds '<15' as the last eGFR value and '肾衰竭' as the last description, for stage 5. The quotation joins two cells of that table; the text copy lists the cells apart, so the printed line itself was not seen."}
+]

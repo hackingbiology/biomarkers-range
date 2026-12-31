@@ -1,0 +1,282 @@
+{
+ "note": "Leads only. Open every source again.",
+ "checked_before": [
+  {
+   "kind": "optimal",
+   "sex": "any",
+   "high": "200",
+   "unit": "mg/dL",
+   "said_by": "NCEP Adult Treatment Panel III (NHLBI), At-a-Glance Quick Desk Reference, 2001",
+   "url": "https://www.nhlbi.nih.gov/files/docs/guidelines/atglance.pdf",
+   "quote": "Total Cholesterol <200 Desirable"
+  },
+  {
+   "kind": "decision_limit",
+   "sex": "any",
+   "low": "240",
+   "unit": "mg/dL",
+   "said_by": "NCEP Adult Treatment Panel III (NHLBI), At-a-Glance Quick Desk Reference, 2001",
+   "url": "https://www.nhlbi.nih.gov/files/docs/guidelines/atglance.pdf",
+   "quote": "Total Cholesterol <200 Desirable 200-239 Borderline high",
+   "note": "ATP III: 240 mg/dL and above is high."
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 18,
+   "low": "126.0",
+   "high": "276.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 1204 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 18,
+   "age_to": 29,
+   "low": "116.0",
+   "high": "234.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 246 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 30,
+   "age_to": 39,
+   "low": "126.0",
+   "high": "244.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 241 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 40,
+   "age_to": 49,
+   "low": "128.0",
+   "high": "252.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 196 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 50,
+   "age_to": 59,
+   "low": "142.0",
+   "high": "313.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 174 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 60,
+   "age_to": 69,
+   "low": "136.0",
+   "high": "304.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 234 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 70,
+   "age_to": 79,
+   "low": "128.0",
+   "high": "303.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2011-2020P, 208 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 18,
+   "low": "120.0",
+   "high": "268.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 993 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 18,
+   "age_to": 29,
+   "low": "119.0",
+   "high": "248.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 216 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 30,
+   "age_to": 39,
+   "low": "125.0",
+   "high": "272.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 188 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 40,
+   "age_to": 49,
+   "low": "127.0",
+   "high": "276.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 179 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 50,
+   "age_to": 59,
+   "low": "137.0",
+   "high": "303.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 121 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 60,
+   "age_to": 69,
+   "low": "121.0",
+   "high": "264.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 179 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 70,
+   "age_to": 79,
+   "low": "126.0",
+   "high": "255.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2011-2020P, 196 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  }
+ ],
+ "steps_read": [
+  {
+   "source": {
+    "body": "Chinese lipid guideline committee",
+    "region": "CN",
+    "document": "2023 Chinese guideline for lipid management",
+    "year": 2023,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10498001/",
+    "text": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10498001&retmode=xml"
+   },
+   "test": "total-cholesterol",
+   "step": "slight elevation",
+   "kind": "mild",
+   "limit": "5.2 to below 6.2",
+   "unit": "mmol/L",
+   "for_whom": "people at low risk, before any treatment, fasting",
+   "quote": "Slight elevation ≥5.2&<6.2 ≥3.4&<4.1 - ≥1.7&<2.3 ≥4.1&<4.9 -",
+   "note": null
+  },
+  {
+   "source": {
+    "body": "Chinese lipid guideline committee",
+    "region": "CN",
+    "document": "2023 Chinese guideline for lipid management",
+    "year": 2023,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10498001/",
+    "text": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10498001&retmode=xml"
+   },
+   "test": "total-cholesterol",
+   "step": "elevation",
+   "kind": "high",
+   "limit": "6.2 or more",
+   "unit": "mmol/L",
+   "for_whom": "people at low risk, before any treatment, fasting",
+   "quote": "Elevation ≥6.2 ≥4.1 - ≥2.3 ≥4.9 ≥300",
+   "note": null
+  }
+ ],
+ "diseases_and_bodies_from_memory": [],
+ "steps_from_memory": [
+  {
+   "test": "total cholesterol",
+   "has_mild_form": true,
+   "steps": [
+    {
+     "name": "Desirable",
+     "kind": "normal",
+     "body": "NCEP ATP III",
+     "year": 2001,
+     "meaning": "",
+     "sure": "sure"
+    },
+    {
+     "name": "Borderline high",
+     "kind": "early or mild form",
+     "body": "NCEP ATP III",
+     "year": 2001,
+     "meaning": "risk of the disease",
+     "sure": "sure"
+    },
+    {
+     "name": "High",
+     "kind": "disease",
+     "body": "NCEP ATP III",
+     "year": 2001,
+     "meaning": "",
+     "sure": "sure"
+    }
+   ],
+   "debate": "'High' is a risk factor category rather than a disease. ACC/AHA (2018) and ESC/EAS (2019) base treatment mainly on overall risk and LDL cholesterol, not on this ladder."
+  }
+ ],
+ "persons_from_memory": [],
+ "specific_questions": [],
+ "compounds_in_evipedia": [
+  {
+   "compound": "arabinoxylan",
+   "value": "Below 200 mg/dL (MedlinePlus healthy level for adults)",
+   "why": "Expected to change: fell slightly in pooled trials",
+   "context": "Same draw as LDL ([MedlinePlus cholesterol levels](https://medlineplus.gov/cholesterollevelswhatyouneedtoknow.html))"
+  },
+  {
+   "compound": "betaine",
+   "value": "Below 200 mg/dL (NCEP ATP III \"desirable\" category)",
+   "why": "Safety check: the most consistent lipid rise",
+   "context": "[NHLBI ATP III report](https://www.nhlbi.nih.gov/resources/third-report-expert-panel-detection-evaluation-and-treatment-high-blood-cholesterol-0); part of the standard lipid panel"
+  },
+  {
+   "compound": "idebenone",
+   "value": "Below 200 mg/dL (NCEP ATP III desirable category)",
+   "why": "Safety check: label lists cholesterol rise",
+   "context": "Category from the [NCEP ATP III report](https://www.nhlbi.nih.gov/resources/third-report-expert-panel-detection-evaluation-and-treatment-high-blood-cholesterol-0); same fasting draw as triglycerides"
+  },
+  {
+   "compound": "mastic_gum",
+   "value": "No established target; track change from own baseline",
+   "why": "Expected to change (may fall)",
+   "context": "Fasting not required in most labs; repeat at 8–12 weeks; LDL was unchanged at 1 g/day in one trial ([Kartalis et al., 2016](https://pubmed.ncbi.nlm.nih.gov/26311707/))"
+  },
+  {
+   "compound": "akkermansia_muciniphila",
+   "value": "160–200 mg/dL",
+   "why": "Fell by roughly 9% in the three-month trial",
+   "context": "Fasting preferred; apolipoprotein B, omitted from conventional panels, is the natural paired test"
+  }
+ ]
+}

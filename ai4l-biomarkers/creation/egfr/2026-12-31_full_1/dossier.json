@@ -1,0 +1,503 @@
+{
+ "note": "Leads only. Open every source again.",
+ "checked_before": [
+  {
+   "kind": "optimal",
+   "sex": "any",
+   "low": "90",
+   "unit": "mL/min/1.73m²",
+   "said_by": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD (GFR category G1)",
+   "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf",
+   "quote": "G1 ≥90",
+   "note": "No upper bound: 120 is a reporting cap used by some labs, not a risk threshold. CKD-EPI 2021 is race-free; no ancestry-specific adjustment is applied."
+  },
+  {
+   "kind": "decision_limit",
+   "sex": "any",
+   "high": "60",
+   "unit": "mL/min/1.73m²",
+   "said_by": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD",
+   "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf",
+   "quote": "the threshold GFR <60 ml/min per 1.73 m2 (GFR categories G3a–G5) for >3 months to indicate a diagnosis of CKD",
+   "note": "CKD when persistent for more than 3 months."
+  }
+ ],
+ "steps_read": [
+  {
+   "source": {
+    "body": "KDIGO",
+    "region": "INT",
+    "document": "KDIGO 2024 guideline on chronic kidney disease",
+    "year": 2024,
+    "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf",
+    "text": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf"
+   },
+   "test": "egfr",
+   "step": "G2, mildly decreased",
+   "kind": "mild",
+   "limit": "60 to 89",
+   "unit": "mL/min/1.73 m²",
+   "for_whom": null,
+   "quote": "neither G1 nor G2 fulﬁlls the criteria for CKD",
+   "note": "by itself it is not a disease: it is only with other signs of kidney damage"
+  },
+  {
+   "source": {
+    "body": "KDIGO",
+    "region": "INT",
+    "document": "KDIGO 2024 guideline on chronic kidney disease",
+    "year": 2024,
+    "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf",
+    "text": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf"
+   },
+   "test": "egfr",
+   "step": "G3a, mildly to moderately decreased",
+   "kind": "disease",
+   "limit": "45 to 59",
+   "unit": "mL/min/1.73 m²",
+   "for_whom": null,
+   "quote": "Mildly to moderately decreased",
+   "note": "must last at least three months"
+  }
+ ],
+ "diseases_and_bodies_from_memory": [
+  {
+   "test": "creatinine with eGFR",
+   "disease": "Renal Insufficiency, Chronic",
+   "mesh_code": "D051436",
+   "role": [
+    "diagnosis",
+    "follow_up",
+    "risk"
+   ],
+   "bodies": [
+    {
+     "name": "Kidney Disease: Improving Global Outcomes",
+     "short": "KDIGO",
+     "region": "world",
+     "document": "Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+     "year": 2024,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Society of Cardiology",
+     "short": "ESC",
+     "region": "europe",
+     "document": "Guidelines for the management of cardiovascular disease in patients with diabetes",
+     "year": 2023,
+     "relation": "adopts the value of KDIGO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Kidney Foundation, Kidney Disease Outcomes Quality Initiative",
+     "short": "NKF-KDOQI",
+     "region": "us",
+     "document": "US Commentary on the 2012 KDIGO Clinical Practice Guideline for the Evaluation and Management of CKD",
+     "year": 2014,
+     "relation": "adopts the value of KDIGO",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Society of Nephrology",
+     "short": "CSN",
+     "region": "china",
+     "document": "Guidelines for early evaluation and management of chronic kidney disease",
+     "year": 2023,
+     "relation": "adopts the value of KDIGO",
+     "sure": "guess",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "NG203 Chronic kidney disease: assessment and management",
+     "year": 2021,
+     "relation": "adopts the value of KDIGO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Haute Autorité de Santé",
+     "short": "HAS",
+     "region": "FR",
+     "document": "Guide du parcours de soins: maladie rénale chronique de l'adulte",
+     "year": 2021,
+     "relation": "adopts the value of KDIGO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": []
+  },
+  {
+   "test": "creatinine with eGFR",
+   "disease": "Acute Kidney Injury",
+   "mesh_code": "D058186",
+   "role": [
+    "diagnosis",
+    "danger"
+   ],
+   "bodies": [
+    {
+     "name": "Kidney Disease: Improving Global Outcomes",
+     "short": "KDIGO",
+     "region": "world",
+     "document": "Clinical Practice Guideline for Acute Kidney Injury",
+     "year": 2012,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Renal Best Practice",
+     "short": "ERBP",
+     "region": "europe",
+     "document": "Position statement on the KDIGO clinical practice guidelines on acute kidney injury",
+     "year": 2012,
+     "relation": "adopts the value of KDIGO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Kidney Foundation, Kidney Disease Outcomes Quality Initiative",
+     "short": "NKF-KDOQI",
+     "region": "us",
+     "document": "US Commentary on the 2012 KDIGO Clinical Practice Guideline for Acute Kidney Injury",
+     "year": 2013,
+     "relation": "adopts the value of KDIGO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "NG148 Acute kidney injury: prevention, detection and management",
+     "year": 2019,
+     "relation": "adopts the value of KDIGO, RIFLE and AKIN",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "china"
+   ]
+  }
+ ],
+ "steps_from_memory": [
+  {
+   "test": "eGFR",
+   "has_mild_form": true,
+   "steps": [
+    {
+     "name": "G1: Normal or high",
+     "kind": "normal",
+     "body": "KDIGO",
+     "year": 2024,
+     "meaning": "",
+     "sure": "sure"
+    },
+    {
+     "name": "G2: Mildly decreased",
+     "kind": "high normal or low normal",
+     "body": "KDIGO",
+     "year": 2024,
+     "meaning": "statistical band only",
+     "sure": "sure"
+    },
+    {
+     "name": "G3a: Mildly to moderately decreased",
+     "kind": "early or mild form",
+     "body": "KDIGO",
+     "year": 2024,
+     "meaning": "disease without symptoms",
+     "sure": "sure"
+    },
+    {
+     "name": "G3b: Moderately to severely decreased",
+     "kind": "disease",
+     "body": "KDIGO",
+     "year": 2024,
+     "meaning": "",
+     "sure": "sure"
+    },
+    {
+     "name": "G4: Severely decreased",
+     "kind": "severe or danger",
+     "body": "KDIGO",
+     "year": 2024,
+     "meaning": "",
+     "sure": "sure"
+    },
+    {
+     "name": "G5: Kidney failure",
+     "kind": "severe or danger",
+     "body": "KDIGO",
+     "year": 2024,
+     "meaning": "",
+     "sure": "sure"
+    }
+   ],
+   "debate": "G1 and G2 count as chronic kidney disease only with other evidence of kidney damage, and the change must persist. KDIGO uses the same line at all ages; some nephrologists argue for an age-adapted line, saying G3a without albuminuria in older people is often normal ageing."
+  }
+ ],
+ "persons_from_memory": [],
+ "specific_questions": [],
+ "compounds_in_evipedia": [
+  {
+   "compound": "abaloparatide",
+   "value": "≥60 mL/min/1.73 m² (standard reference range)",
+   "why": "Safety check: severe impairment changes use",
+   "context": "Severe impairment (creatinine clearance 15–29 mL/min) doubles exposure ([FDA label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=712143d9-e21e-4013-bb3b-3426a21060a8))"
+  },
+  {
+   "compound": "ampelotherapy",
+   "value": "90 or higher (National Kidney Foundation normal range)",
+   "why": "Safety check: identifies hyperkalemia risk",
+   "context": "Declines with age; pair with potassium ([National Kidney Foundation eGFR page](https://www.kidney.org/kidney-topics/estimated-glomerular-filtration-rate-egfr)); a patient nonprofit with no revenue stake in grapes"
+  },
+  {
+   "compound": "angelica_sinensis",
+   "value": "No established target; track change from the individual's own baseline",
+   "why": "Expected change: kidney-protection claim",
+   "context": "Creatinine-based; the CKD cohort measured kidney failure, not eGFR ([Chen 2023](https://pubmed.ncbi.nlm.nih.gov/37180720/)); serum creatinine fell with Danggui Buxue Decoction in a meta-analysis in diabetic kidney disease ([Zhang 2023](https://pubmed.ncbi.nlm."
+  },
+  {
+   "compound": "boron",
+   "value": "≥60 mL/min/1.73 m² (KDIGO kidney guideline cutoff for chronic kidney disease)",
+   "why": "Safety check: boron is cleared by the kidneys",
+   "context": "Cutoff from the KDIGO (Kidney Disease: Improving Global Outcomes) guideline, as summarized in its published synopsis ([Stevens 2013](https://pubmed.ncbi.nlm.nih.gov/23732715/)); calculated from serum creatinine; repeat yearly in older adults"
+  },
+  {
+   "compound": "boron_testosterone",
+   "value": "≥60 mL/min per body surface area, adults (standard reference range)",
+   "why": "Safety check: boron is cleared by the kidneys",
+   "context": "Calculated from serum creatinine; range from [Mayo Clinic Laboratories creatinine reference](https://mml.testcatalog.org/show/CRTS1)"
+  },
+  {
+   "compound": "bpn14770",
+   "value": "60 mL/min/1.73 m² or higher (KDIGO 2024 CKD guideline cutoff); track change from own baseline",
+   "why": "Safety check: kidney impairment would change use",
+   "context": "eGFR: estimated glomerular filtration rate (kidney filtering capacity); below 60 for over 3 months defines chronic kidney disease (CKD) ([KDIGO 2024 CKD guideline](https://kdigo.org/guidelines/ckd-evaluation-and-management/)); KDIGO: Kidney Disease: Improving "
+  },
+  {
+   "compound": "calcium_alpha_ketoglutarate",
+   "value": "60 mL/min/1.73 m² or higher, the KDIGO threshold below which reduced function counts toward chronic kidney disease",
+   "why": "Safety check: kidney handling of calcium",
+   "context": "KDIGO (Kidney Disease: Improving Global Outcomes, a nonprofit guideline foundation whose nephrologist authors treat the patients this cutoff classifies), executive summary of its 2024 CKD guideline ([Levin 2024](https://pubmed.ncbi.nlm.nih.gov/38519239/)); cre"
+  },
+  {
+   "compound": "carnivore_diet",
+   "value": "60 mL/min/1.73 m² or higher (KDIGO threshold below which stage G3 CKD begins)",
+   "why": "Safety check: high protein load",
+   "context": "Threshold from the [KDIGO 2024 CKD guideline](https://kdigo.org/guidelines/ckd-evaluation-and-management/), whose members earn nothing from this threshold; creatinine-based eGFR can read low in muscular people, so cystatin C (a muscle-independent filtration ma"
+  },
+  {
+   "compound": "casein",
+   "value": "Above 60 mL/min/1.73 m²; 60 or below marks chronic kidney disease stages 3–5 (KDOQI 2020)",
+   "why": "Safety check: low values cap protein intake",
+   "context": "Kidney Disease Outcomes Quality Initiative guideline ([Ikizler 2020](https://pubmed.ncbi.nlm.nih.gov/32829751/)), co-written by the Academy of Nutrition and Dietetics, whose members deliver kidney nutrition therapy; hard exercise or a large meat meal in the pr"
+  },
+  {
+   "compound": "cerebrolysin",
+   "value": "Above 30 mL/min/1.73 m² (KDIGO: 15–29 is severely decreased)",
+   "why": "Safety check: severe renal impairment is a contraindication",
+   "context": "Kidney Disease: Improving Global Outcomes (KDIGO) classification for chronic kidney disease ([KDIGO chronic kidney disease guideline](https://kdigo.org/guidelines/ckd-evaluation-and-management/)), a nonprofit guideline foundation with no membership earning rev"
+  },
+  {
+   "compound": "charcoal",
+   "value": "60 mL/min/1.73 m² or higher without kidney damage, the KDIGO cutoff for not having chronic kidney disease",
+   "why": "Marker expected to change: possible slower decline in kidney disease",
+   "context": "KDIGO = Kidney Disease: Improving Global Outcomes, a nonprofit guideline body whose nephrologist members earn nothing from charcoal; cutoff from [Levey 2005](https://pubmed.ncbi.nlm.nih.gov/15882252/); pair with urine albumin"
+  },
+  {
+   "compound": "citric_acid",
+   "value": "≥60 mL/min/1.73 m² (standard reference range)",
+   "why": "Safety check: low values raise aluminum and electrolyte risk",
+   "context": "Adults 18 and older ([Mayo Clinic Laboratories CRTS1](https://www.mayocliniclabs.com/test-catalog/overview/48216)); calculated from serum creatinine; best measured when well hydrated"
+  },
+  {
+   "compound": "clubmoss",
+   "value": "60 mL/min/1.73 m² or higher (KDIGO categories G1–G2)",
+   "why": "Safety check: renal excretion of the drug",
+   "context": "Categories per the [KDIGO CKD guideline](https://kdigo.org/guidelines/ckd-evaluation-and-management/) (a nonprofit whose members draw no direct revenue from them); a classification, not a reference range; pair with serum creatinine"
+  },
+  {
+   "compound": "colloidal_silver",
+   "value": "90–100: kidney disease unlikely; 60–90 may mean early-stage kidney disease (MedlinePlus categories)",
+   "why": "Safety check: kidney clearance",
+   "context": "eGFR (estimated glomerular filtration rate, kidney filtering capacity), categories per [MedlinePlus eGFR test](https://medlineplus.gov/lab-tests/estimated-glomerular-filtration-rate-egfr-and-gfr-tests/); varies with age and body size"
+  },
+  {
+   "compound": "creatine",
+   "value": "90 mL/min/1.73 m² or higher (KDIGO category G1, KDIGO guideline)",
+   "why": "Safety check",
+   "context": "KDIGO (Kidney Disease: Improving Global Outcomes) categories ([KDIGO chronic kidney disease guideline](https://kdigo.org/guidelines/ckd-evaluation-and-management/)); KDIGO is a sponsor-funded nonprofit that accepts no funding for specific guidelines and has no"
+  },
+  {
+   "compound": "d_serine",
+   "value": "At least 60 mL/min/1.73 m² before starting (trial-entry threshold, safety review [Meftah 2021](https://pubmed.ncbi.nlm.nih.gov/34447324/))",
+   "why": "Safety check: below this, dosing is not undertaken",
+   "context": "eGFR is the calculated measure of kidney filtering capacity. A screening cutoff from the trial entry criteria (safety review, [Meftah 2021](https://pubmed.ncbi.nlm.nih.gov/34447324/)), not a reference range; the standard reference range is 90 mL/min/1.73 m² or"
+  },
+  {
+   "compound": "dash_diet",
+   "value": "No established target; track change from own baseline",
+   "why": "Safety check for potassium handling",
+   "context": "Best paired with serum potassium; values below 60 (chronic kidney disease stages 3–5) call for individualized potassium per KDOQI ([KDOQI 2020 guideline](https://pubmed.ncbi.nlm.nih.gov/32829751/)), co-authored by dietitians who bill for nutrition therapy"
+  },
+  {
+   "compound": "dehydrozingerone",
+   "value": "60 mL/min/1.73 m² or above (KDIGO categories G1–G2)",
+   "why": "Safety check: kidney handling unknown",
+   "context": "KDIGO (Kidney Disease: Improving Global Outcomes, a nonprofit guideline body with no stake in this compound) categories per a pharmacist primer on the 2024 guideline ([Awdishu 2025](https://pubmed.ncbi.nlm.nih.gov/40197825/)); pair with urine albumin-to-creati"
+  },
+  {
+   "compound": "elamipretide",
+   "value": "30 mL/min or higher for the full 40 mg dose (Forzinity label dosing cutoff)",
+   "why": "Safety check: sets the dose",
+   "context": "Calculated from serum creatinine; cutoff from the [Forzinity label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=146bf34c-76f2-48db-ac07-fb29cce2cd75); usual adult reference eGFR is 60 mL/min/1.73 m² or higher; pair with serum creatinine, avoid tes"
+  },
+  {
+   "compound": "empagliflozin",
+   "value": "90 mL/min/1.73 m² or higher (KDIGO category G1, normal or high, as summarized in a pharmacist primer); track change from own baseline (expect a small early dip,",
+   "why": "Safety check; also the marker the drug is expected to protect",
+   "context": "Category per a KDIGO (Kidney Disease: Improving Global Outcomes, an international kidney guideline organization) guideline primer ([Awdishu 2025](https://pubmed.ncbi.nlm.nih.gov/40197825/)); KDIGO is a nonprofit body whose members earn no direct revenue from t"
+  },
+  {
+   "compound": "empagliflozin_vs_canagliflozin",
+   "value": "60 mL/min/1.73 m² or higher for canagliflozin 300 mg (Invokana label); 30 or higher for glucose-lowering use of either drug (Jardiance label; Invokana label)",
+   "why": "Safety check; sets dose and use",
+   "context": "Cited from [Invokana label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b9057d3b-b104-4f09-8a61-c61ef9d4a3f3) and [Jardiance label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=faf3dd6a-9cd0-39c2-0d2e-232cb3f67565); standard reference "
+  },
+  {
+   "compound": "exogenous_ketones",
+   "value": "90–120 mL/min/1.73 m² (standard reference range)",
+   "why": "Safety check: low values rule out salts",
+   "context": "eGFR is estimated glomerular filtration rate, a kidney-filtration estimate; range from [MedlinePlus GFR test](https://medlineplus.gov/ency/article/007305.htm); declines with age"
+  },
+  {
+   "compound": "gamma_hydroxybutyrate",
+   "value": "Above 60 mL/min/1.73 m² (standard reference range)",
+   "why": "Safety check: kidney impairment heightens sodium sensitivity",
+   "context": "eGFR (estimated glomerular filtration rate) gauges kidney filtering capacity; high-sodium caution in renal impairment ([FDA Xyrem label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=926eb076-a4a8-45e4-91ef-411f0aa4f3ca)); pair with serum creatinine"
+  },
+  {
+   "compound": "high_protein_diet",
+   "value": "At or above 60 mL/min/1.73 m² (KDIGO cutoff for decreased GFR)",
+   "why": "Safety check: a fall stops or reduces intake",
+   "context": "Cutoff from KDIGO (Kidney Disease: Improving Global Outcomes, a nephrology guideline foundation whose clinician work-group members are paid to treat the kidney disease its criteria define) ([KDIGO 2024 CKD guideline synopsis](https://pubmed.ncbi.nlm.nih.gov/40"
+  },
+  {
+   "compound": "hydrogen_water",
+   "value": "90 mL/min/1.73 m² or higher (standard reference range); 60–89 may mean early kidney disease (National Kidney Foundation)",
+   "why": "Safety check: low values change product choice",
+   "context": "Calculated from serum creatinine; threshold from [NKF eGFR page](https://www.kidney.org/kidney-topics/estimated-glomerular-filtration-rate-egfr), a patient charity with no revenue tied to it; eGFR (a blood-test estimate of kidney filtering)"
+  },
+  {
+   "compound": "l_citrulline",
+   "value": "90 mL/min/1.73 m² or higher, the National Kidney Foundation normal category",
+   "why": "Safety check: reduced function changes or stops use",
+   "context": "eGFR: estimated glomerular filtration rate; category from the [National Kidney Foundation eGFR page](https://www.kidney.org/kidney-topics/estimated-glomerular-filtration-rate-egfr), a patient organization with no revenue tied to citrulline; pair with urine alb"
+  },
+  {
+   "compound": "magnesium",
+   "value": "Above 55 mL/min (Wakai 2019 hypermagnesemia risk threshold)",
+   "why": "Safety check: low values stop or reduce dosing",
+   "context": "Risk threshold from [Wakai 2019](https://pubmed.ncbi.nlm.nih.gov/30805197/). Pair with creatinine and BUN; fasting not required"
+  },
+  {
+   "compound": "magnesium_bisglycinate",
+   "value": "No established target; track change from own baseline",
+   "why": "Safety check: declining values reduce or stop use",
+   "context": "KDIGO classes eGFR below 60 mL/min/1.73 m² as decreased kidney function ([KDIGO 2024 guideline](https://pubmed.ncbi.nlm.nih.gov/38490803/)); its clinician authors derive no revenue from magnesium sales. Urine albumin is the usual paired test; heavy exercise or"
+  },
+  {
+   "compound": "magnesium_l_threonate",
+   "value": "Below 30 mL/min/1.73 m² is CKD stage 4, the category linked to hypermagnesemia (Mori 2019)",
+   "why": "Safety check; stops use if low",
+   "context": "Category from [Mori 2019](https://pubmed.ncbi.nlm.nih.gov/31379418/); fasting not required; heavy exercise or large meat intake the day before can raise creatinine"
+  },
+  {
+   "compound": "magnesium_taurate",
+   "value": "60 mL/min/1.73 m² or higher (standard reference range)",
+   "why": "Safety check",
+   "context": "Use stops below 30 mL/min/1.73 m² (chronic kidney disease stage 4), where hypermagnesemia clusters ([Mori 2019](https://pubmed.ncbi.nlm.nih.gov/31379418/)); dehydration can lower results transiently; values of 60–89 are common in older adults"
+  },
+  {
+   "compound": "metformin",
+   "value": "Start only if ≥45; stop below 30 mL/min/1.73 m² (FDA label)",
+   "why": "Safety check: sets eligibility and dose",
+   "context": "Source: [FDA label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f86bda10-8b25-4125-8bb1-1b5917969ff0); conventional reference range ≥60 mL/min/1.73 m²; avoid testing after intense exercise or dehydration"
+  },
+  {
+   "compound": "methylene_blue",
+   "value": "≥60 mL/min/1.73 m² (standard reference range)",
+   "why": "Safety check: low values limit dosing",
+   "context": "Creatinine-based; label limits dosing at 15–59 mL/min/1.73 m² ([FDA label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4f6848e5-35ed-4046-b13c-3032b5ba3232))"
+  },
+  {
+   "compound": "mitoq",
+   "value": "≥90 mL/min/1.73 m², GFR category G1 (KDIGO guideline)",
+   "why": "Safety check: kidney-tubule mitochondrial swelling seen in laboratory models",
+   "context": "eGFR: estimated glomerular filtration rate. Category G1 per the KDIGO (Kidney Disease: Improving Global Outcomes) guideline ([KDIGO guideline page](https://kdigo.org/guidelines/ckd-evaluation-and-management/)); KDIGO is an independent, volunteer-led foundation"
+  },
+  {
+   "compound": "norwegian_4x4",
+   "value": "No established target; track yearly change from own baseline",
+   "why": "Expected to decline more slowly",
+   "context": "Cystatin C is a blood protein used to estimate filtration; rapid decline was defined as more than 5 mL/min/1.73 m² per year ([Hallan 2025](https://pubmed.ncbi.nlm.nih.gov/39932787/)); testing is best done more than 24 hours after hard exercise"
+  },
+  {
+   "compound": "oxiracetam",
+   "value": "No established target; track change from own baseline",
+   "why": "Safety check: falling values lengthen half-life",
+   "context": "Calculated from creatinine, age and sex; values below 60 suggest kidney disease ([Mayo Clinic creatinine test page](https://www.mayoclinic.org/tests-procedures/creatinine-test/about/pac-20384646)); track change from own baseline; drug clearance tracks creatini"
+  },
+  {
+   "compound": "phosphatidylcholine",
+   "value": "≥60 mL/min/1.73 m² (KDIGO 2024)",
+   "why": "Safety check: low values lead to avoiding supplemental doses",
+   "context": "Kidney clearance governs TMAO; values below 60 mL/min/1.73 m² meet the chronic kidney disease cutoff of the Kidney Disease: Improving Global Outcomes guideline ([KDIGO 2024 CKD guideline](https://pubmed.ncbi.nlm.nih.gov/38490803/); its authors are mostly nephr"
+  },
+  {
+   "compound": "potassium",
+   "value": "Risk category: below 30 mL/min/1.73 m² marks higher risk requiring intensive potassium monitoring (DECIDE-Salt)",
+   "why": "Safety check: low values impair potassium excretion",
+   "context": "Source: [Yuan 2023](https://pubmed.ncbi.nlm.nih.gov/37055566/). Calculated from serum creatinine; best paired with serum potassium; heavy exercise or large meat meals the day before can distort it."
+  },
+  {
+   "compound": "pt_141",
+   "value": "≥90 mL/min/1.73 m² (standard reference range)",
+   "why": "Safety check: below 30 doubles exposure",
+   "context": "Derived from serum creatinine; no fasting needed; caution threshold from the [FDA label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f1d0c1b5-2f39-4bad-a6a4-0066e3ad5dcf)."
+  },
+  {
+   "compound": "silibinin_cancer",
+   "value": "Above 90 mL/min/1.73 m²",
+   "why": "Baseline before nephrotoxic chemotherapy",
+   "context": "eGFR estimates how much blood the kidneys filter per minute. [Pooled trials](https://pubmed.ncbi.nlm.nih.gov/38475999/) report modestly lower serum creatinine on silymarin, which can mask a chemotherapy-driven fall in filtration"
+  },
+  {
+   "compound": "sodium_bicarbonate",
+   "value": "60 mL/min/1.73 m² or higher (KDIGO 2024 diagnostic cutoff; below 60 for over 3 months defines CKD)",
+   "why": "Marker the intervention is expected to change in CKD",
+   "context": "Cutoff from the [KDIGO 2024 guideline executive summary](https://pubmed.ncbi.nlm.nih.gov/38519239/) (set by nephrologists earning nothing from this salt). Relevant only with CKD; values fall with age, so the yearly change from the individual's own baseline is "
+  }
+ ]
+}

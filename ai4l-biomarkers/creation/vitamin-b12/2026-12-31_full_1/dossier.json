@@ -1,0 +1,248 @@
+{
+ "note": "Leads only. Open every source again.",
+ "checked_before": [
+  {
+   "kind": "optimal",
+   "sex": "any",
+   "low": "407",
+   "high": "949",
+   "unit": "pg/mL",
+   "said_by": "Wolffenbuttel et al. 2020, BMC Medicine (NHANES 1999-2014, n=19,034; normal/reference serum B12 band)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33032595/",
+   "quote": "The group with serum B12 between 300 and 700 pmol/l was set as the reference group.",
+   "note": "Converted from the source's normal/reference band of 300–700 pmol/L (divide by 0.7378). In adjusted models, B12 <140 pmol/L was associated with higher all-cause and cardiovascular mortality, and B12 >700 pmol/L with higher cardiovascular mortality. Total serum B12 is an imperfect marker: MMA or holotranscobalamin are more specific, and very high values can reflect liver disease, malignancy or supplementation."
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 18,
+   "low": "211.0",
+   "high": "1560.0",
+   "unit": "pg/mL",
+   "said_by": "NHANES 2011-2020P, 2188 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 30,
+   "age_to": 39,
+   "low": "213.0",
+   "high": "1350.0",
+   "unit": "pg/mL",
+   "said_by": "NHANES 2011-2020P, 482 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 40,
+   "age_to": 49,
+   "low": "203.0",
+   "high": "1600.0",
+   "unit": "pg/mL",
+   "said_by": "NHANES 2011-2020P, 445 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 50,
+   "age_to": 59,
+   "low": "216.0",
+   "high": "1850.0",
+   "unit": "pg/mL",
+   "said_by": "NHANES 2011-2020P, 344 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 60,
+   "age_to": 69,
+   "low": "192.0",
+   "high": "3070.0",
+   "unit": "pg/mL",
+   "said_by": "NHANES 2011-2020P, 265 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 18,
+   "low": "231.0",
+   "high": "1150.0",
+   "unit": "pg/mL",
+   "said_by": "NHANES 2011-2020P, 2020 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 30,
+   "age_to": 39,
+   "low": "251.0",
+   "high": "1110.0",
+   "unit": "pg/mL",
+   "said_by": "NHANES 2011-2020P, 454 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 40,
+   "age_to": 49,
+   "low": "240.0",
+   "high": "1140.0",
+   "unit": "pg/mL",
+   "said_by": "NHANES 2011-2020P, 405 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 50,
+   "age_to": 59,
+   "low": "231.0",
+   "high": "1240.0",
+   "unit": "pg/mL",
+   "said_by": "NHANES 2011-2020P, 291 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 60,
+   "age_to": 69,
+   "low": "222.0",
+   "high": "1010.0",
+   "unit": "pg/mL",
+   "said_by": "NHANES 2011-2020P, 230 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  }
+ ],
+ "steps_read": [],
+ "diseases_and_bodies_from_memory": [
+  {
+   "test": "vitamin B12",
+   "disease": "Vitamin B 12 Deficiency",
+   "mesh_code": "D014806",
+   "role": [
+    "diagnosis"
+   ],
+   "bodies": [
+    {
+     "name": "World Health Organization",
+     "short": "WHO",
+     "region": "world",
+     "document": "Conclusions of a WHO Technical Consultation on folate and vitamin B12 deficiencies",
+     "year": 2008,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "NG239 Vitamin B12 deficiency in over 16s: diagnosis and management",
+     "year": 2024,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "British Society for Haematology",
+     "short": "BSH",
+     "region": "GB",
+     "document": "Guidelines for the diagnosis and treatment of cobalamin and folate disorders",
+     "year": 2014,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "europe",
+    "us",
+    "china"
+   ]
+  }
+ ],
+ "steps_from_memory": [
+  {
+   "test": "vitamin B12",
+   "has_mild_form": true,
+   "steps": [
+    {
+     "name": "Deficiency unlikely",
+     "kind": "normal",
+     "body": "NICE (NG239)",
+     "year": 2024,
+     "meaning": "",
+     "sure": "probable"
+    },
+    {
+     "name": "Indeterminate result (possible deficiency)",
+     "kind": "early or mild form",
+     "body": "NICE (NG239)",
+     "year": 2024,
+     "meaning": "statistical band only",
+     "sure": "probable"
+    },
+    {
+     "name": "Confirmed deficiency",
+     "kind": "disease",
+     "body": "NICE (NG239)",
+     "year": 2024,
+     "meaning": "",
+     "sure": "probable"
+    }
+   ],
+   "debate": "The middle band means diagnostic uncertainty, usually settled with a further test such as methylmalonic acid. 'Subclinical deficiency' is used in research, but its importance and need for treatment are disputed. Lines vary by laboratory method and differ for total and active B12."
+  }
+ ],
+ "persons_from_memory": [],
+ "specific_questions": [],
+ "compounds_in_evipedia": [
+  {
+   "compound": "cimetidine_cancer",
+   "value": "200 to 900 pg/mL (standard reference range)",
+   "why": "Safety check: deficiency on long use",
+   "context": "Association with 2 or more years of H2 blockers ([Lam 2013](https://pubmed.ncbi.nlm.nih.gov/24327038/)); pair with a complete blood count"
+  },
+  {
+   "compound": "metformin",
+   "value": "Above 220 pmol/L (de Jager 2010 cutoff)",
+   "why": "Safety check: metformin depletes it",
+   "context": "Source: [de Jager 2010](https://pubmed.ncbi.nlm.nih.gov/20488910/); conventional reference range about 150–650 pmol/L; pair with methylmalonic acid"
+  },
+  {
+   "compound": "reverse_osmosis_water_filtration",
+   "value": "200–900 pg/mL (standard reference range)",
+   "why": "Safety check: reported association",
+   "context": "Association from one study ([Gupta 2016](https://pubmed.ncbi.nlm.nih.gov/27437269/)); pair with methylmalonic acid (MMA, a marker that rises in B12 deficiency) if borderline"
+  },
+  {
+   "compound": "avoiding_gluten",
+   "value": "About 200–900 pg/mL, laboratory-specific (standard reference range)",
+   "why": "Safety check: B12 shortfall, especially with metformin or acid suppressants",
+   "context": "Borderline values can be clarified with methylmalonic acid (a functional B12 marker)."
+  },
+  {
+   "compound": "mycoprotein",
+   "value": "About 200–900 pg/mL (standard reference range)",
+   "why": "Safety check: a low value prompts supplementation",
+   "context": "Relevant when mycoprotein replaces most meat; pair with methylmalonic acid if borderline; laboratory ranges vary"
+  },
+  {
+   "compound": "propionate",
+   "value": ">500 pg/mL",
+   "why": "Cofactor for propionate clearance",
+   "context": "Conventional >200 pg/mL; best paired with methylmalonic acid."
+  }
+ ]
+}
