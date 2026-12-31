@@ -149,7 +149,7 @@ def fill(text: str, known: dict) -> str:
 
 def inline(text: str) -> str:
     text = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", html.escape(text, quote=False))
-    return re.sub(r"\[([^\]]+)\]\(([^)]+)\)", lambda m: f'<a href="{m[2] if m[2].startswith("http") else REPO + "/blob/main/" + m[2]}">{m[1]}</a>', text)
+    return re.sub(r"\[([^\]]+)\]\(([^)]+)\)", lambda m: f'<a href="{m[2] if m[2].startswith("http") else "../" + m[2].removesuffix("index.html") if m[2].endswith("index.html") else REPO + "/blob/main/" + m[2]}">{m[1]}</a>', text)
 
 
 def body(sections: list[dict], lang: int, known: dict) -> tuple[str, str]:
