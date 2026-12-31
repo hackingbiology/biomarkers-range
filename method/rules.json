@@ -17,7 +17,7 @@
   "P1": "Sex, age, population and situation are those of the source. A missing one stays missing.",
   "D1": "When sources disagree all stay, side by side. We do not choose, average or rank inside a voice.",
   "D2": "The order on a page is fixed: official, research, experts, laboratories. It is an order of voices, not a verdict.",
-  "R1": "A row is reviewed only after a second, independent reading. A disagreement makes it contested, and it is not used.",
+  "R1": "A row is reviewed only after a second, independent reading by a person. A disagreement makes it contested, and it is not used.",
   "C1": "A rule changes only with a new version of this file, its reason, and the list of rows that change with it."
  }
 }

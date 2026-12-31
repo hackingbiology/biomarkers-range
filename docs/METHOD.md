@@ -24,3 +24,6 @@ Before the first `reviewed` row we compare our rules with these, one by one, and
 
 ## Test of the method
 The method is good if two people, or two programs, that do not know each other reach the same rows. The first trial on three markers measures this: same rows, different rows, and why.
+
+## Boundary with biohack.it
+This project realises theme R1 of the [roadmap of biohack.it](https://github.com/hackingbiology/biohackit/blob/main/docs/ROADMAP.md). **Here**: which values exist, who says so, by which rules. **There**: how a person's result is compared and shown, in its [OpenSpec](https://github.com/hackingbiology/biohackit/tree/main/openspec/changes/r1-optimal-ranges). Neither repeats the other. biohack.it reads `catalog/catalog.json` at a fixed commit: a change of its shape is announced in an issue first.
