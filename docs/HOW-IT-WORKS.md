@@ -35,7 +35,7 @@ Between the search and the final value there are tables that stay public. They s
 | [Compounds and tests](../knowledge/evipedia-spread.md) | 5422 rows from the reviews of Evipedia | imported, as leads |
 | [European countries](../eu/README.md) | 193 values, 31 comparisons | first version |
 | [Answers of the AIs](../method/search/LEADS.md) | 34 searches on the web, 41 from memory, each with the full question | leads |
-| [Complete reviews](../ai4l-biomarkers/creation) | 6 tests, 493 values | 0 passed, 0 read by a person |
+| [Complete reviews](../ai4l-biomarkers/creation) | 16 tests, 1339 values | 0 passed, 0 read by a person |
 
 ## Six kinds of value, never to be mixed
 
@@ -65,7 +65,15 @@ The table is built from the documents read so far, only with public bodies, medi
 
 | Test | Where | Who | Normal | Mild step | Risk factor | Disease | Taken from |
 |---|---|---|---|---|---|---|---|
-| Fasting glucose | United States | ADA, 2025 | — | 100 to 125 mg/dL (5.6 to 6.9 mmol/L) | — | 126 or more mg/dL (7.0 mmol/L) | — |
+| Fasting glucose | World | International Association of Diabetes and Pregnancy Study Groups (IADPSG), 2010 | — | — | — | 5.1–<7.0 mmol/l | — |
+| Fasting glucose | World | World Health Organization, 1999 | < 6.1 mmol/l | 6.1–<7.0 mmol/l | — | ≥ 7.0 mmol/l | — |
+| Fasting glucose | Europe | European Diabetes Epidemiology Group, 2006 | — | 6.1–6.9 mmol/l | — | — | — |
+| Fasting glucose | United States | American Diabetes Association, 2026 | — | 100–125 mg/dL; 110–125 mg/dL | — | ≥ 126 mg/dL; ≥ 92 mg/dL; ≥ 95 mg/dL | IADPSG |
+| Fasting glucose | China | Chinese Diabetes Society and National Office for Primary Diabetes Care, read in a reprint at cn-healthcare.com, 2022 | — | — | — | 5.1–<7.0 mmol/L | — |
+| Fasting glucose | China | Guideline for the Management of Diabetes Mellitus in the Elderly in China (Guo et al.), 2024 | — | — | — | ≥ 7.0 mmol/L | World Health Organization |
+| Fasting glucose | China | Office for Primary Diabetes Care of the National Basic Public Health Service Program and Chinese Diabetes Society (Jia et al.), 2025 | — | 6.1–<7.0 mmol/L; ≥ 5.6 mmol/L; ≥ 6.1 mmol/L | — | ≥ 7.0 mmol/L | World Health Organization |
+| Fasting glucose | United Kingdom | National Institute for Health and Care Excellence (NICE), 2015 | — | 5.5–6.9 mmol/l; < 5.5 mmol/l | — | ≥ 7.0 mmol/l; ≥ 5.6 mmol/litre | — |
+| Fasting glucose | Germany | German Diabetes Association (DDG), 2020 | — | 5.6–6.9 mmol/L | — | ≥ 7.0 mmol/L | — |
 | HbA1c | World | International Diabetes Federation (IDF), 2025 | — | — | — | ≥ 6.5 % | — |
 | HbA1c | World | International Expert Committee, 2009 | — | 6.0–<6.5 % | — | ≥ 6.5 % | — |
 | HbA1c | World | World Health Organization (WHO), 2011 | — | — | — | ≥ 6.5 % | — |
@@ -74,7 +82,19 @@ The table is built from the documents read so far, only with public bodies, medi
 | HbA1c | United Kingdom | Diabetes UK, 2026 | — | 42–47 mmol/mol | — | — | NICE |
 | HbA1c | United Kingdom | National Institute for Health and Care Excellence (NICE), 2017 | — | 42–47 mmol/mol; < 42 mmol/mol; 44–47 mmol/mol | — | ≥ 48 mmol/mol | World Health Organization |
 | HbA1c | Germany | German National Disease Management Guideline for Type 2 Diabetes (NVL), 2023 | < 5.7 % | 5.7–<6.5 % | — | ≥ 6.5 % | American Diabetes Association |
-| Total cholesterol | China | Chinese lipid guideline committee, 2023 | — | 5.2 to below 6.2 mmol/L | 6.2 or more mmol/L | — | — |
+| Total cholesterol | World | World Health Organization, 2021 | — | — | ≥ 5.0 mmol/L | — | — |
+| Total cholesterol | World | World Health Organization, Global Health Observatory | < 5.0 mmol/L | — | — | — | — |
+| Total cholesterol | Europe | European Atherosclerosis Society and European Federation of Clinical Chemistry and Laboratory Medicine, 2016 | — | — | ≥ 5 mmol/L | — | desirable cut-points of guidelines and consensus statements |
+| Total cholesterol | Europe | European Atherosclerosis Society, 2013 | — | — | ≥ 8 mmol/L; ≥ 6 mmol/L | — | — |
+| Total cholesterol | Europe | European Society of Cardiology and European Atherosclerosis Society, 2019, 2020 | — | — | > 8 mmol/L | — | — |
+| Total cholesterol | United States | Centers for Disease Control and Prevention (CDC), 2024 | — | — | > 200 mg/dL | — | — |
+| Total cholesterol | United States | MedlinePlus, National Library of Medicine | < 200 mg/dL; < 170 mg/dL | — | — | — | — |
+| Total cholesterol | United States | NHLBI Expert Panel on children and adolescents, 2011 | < 170 mg/dL; < 190 mg/dL | 170–199 mg/dL; 190–224 mg/dL | ≥ 200 mg/dL; ≥ 225 mg/dL | — | NCEP Expert Panel on Cholesterol Levels in Children |
+| Total cholesterol | United States | National Center for Health Statistics (CDC), 2024 | — | — | ≥ 240 mg/dL | — | — |
+| Total cholesterol | United States | National Cholesterol Education Program, Adult Treatment Panel III (NHLBI), 2001 | < 200 mg/dL | 200–239 mg/dL | ≥ 240 mg/dL | — | — |
+| Total cholesterol | China | Joint Committee on the 2023 Chinese guideline for lipid management, 2023 | < 5.2 mmol/L | 5.2–<6.2 mmol/L | ≥ 6.2 mmol/L; ≥ 7.2 mmol/L | — | — |
+| Total cholesterol | United Kingdom | National Health Service (NHS), 2026 | < 5 mmol/L | — | — | — | — |
+| Total cholesterol | United Kingdom | National Institute for Health and Care Excellence (NICE), 2023 | — | — | > 7.5 mmol/l; > 9.0 mmol/l; > 9.0 mmol per litre | — | — |
 | LDL cholesterol | Europe | ESC/EAS, 2019 | — | — | > 190 mg/dl | — | — |
 | LDL cholesterol | Europe | European Atherosclerosis Society and European Federation of Clinical Chemistry and Laboratory Medicine, joint consensus, 2016 | — | ≥ 3 mmol/L | — | — | earlier guidelines and consensus statements |
 | LDL cholesterol | Europe | European Atherosclerosis Society, 2026 | — | — | — | > 4.5 mmol/L; > 3.5 mmol/L; > 3.0 mmol/L; > 10 mmol/L | — |
@@ -123,8 +143,74 @@ The table is built from the documents read so far, only with public bodies, medi
 | Triglycerides | China | Chinese Diabetes Society, 2013 | — | — | ≥ 1.7 mmol/L | — | — |
 | Triglycerides | China | Chinese lipid guideline committee, 2023 | < 1.7 mmol/L | 1.7–<2.3 mmol/L | ≥ 2.3 mmol/L | — | — |
 | Triglycerides | United Kingdom | National Institute for Health and Care Excellence, 2023 | — | — | 4.5–9.9 mmol per litre | — | — |
-| Kidney function (eGFR) | World | KDIGO, 2024 | — | 60 to 89 mL/min/1.73 m² | — | 45 to 59 mL/min/1.73 m² | — |
-| Albumin in urine | World | KDIGO, 2024 | — | 30 to 300 mg/g (3 to 30 mg/mmol) | — | — | — |
+| Kidney function (eGFR) | World | KDIGO 2024, 2025 | ≥ 90 mL/min per 1.73 m^2 | 60–89 mL/min per 1.73 m^2; < 90 mL/min/1.73 m^2 | — | < 60 mL/min per 1.73 m^2 | — |
+| Kidney function (eGFR) | United States | AHA/ACC/ADA/ASN, 2026 | — | — | — | < 60 mL/min/1.73 m^2 | — |
+| Kidney function (eGFR) | United States | American Diabetes Association, 2026 | — | 60–<90 mL/min/1.73 m2 | — | < 60 mL/min/1.73 m2 | ADA and KDIGO consensus report of 2022 |
+| Kidney function (eGFR) | United States | National Kidney Foundation, 2026 | ≥ 90 not printed beside the value | 60–89 not printed beside the value | — | — | — |
+| Kidney function (eGFR) | China | Clinical practice guidelines working group of the Kidney Disease Dialysis Special Committee of the China Association of Non-Public Medical Institutions (中国非公立医疗机构协会肾脏病透析专委会临床实践指南工作组), 2026 | — | 60–89 ml·min⁻¹·(1.73 m²)⁻¹ | — | < 60 ml·min⁻¹·(1.73 m²)⁻¹ | KDIGO |
+| Kidney function (eGFR) | United Kingdom | NICE, 2021 | ≥ 90 ml/min/1.73 m2 | 60–89 ml/min/1.73 m2 | — | 45–59 ml/min/1.73 m2; 30–44 ml/min/1.73 m2 | KDIGO 2012 |
+| Kidney function (eGFR) | Germany | German societies of general practice (DEGAM) and nephrology (DGfN), 2025 | — | — | — | < 60 mL/min/1.73 m² | KDIGO 2024 and NICE 2021 |
+| Albumin in urine | World | KDIGO, 2024 | < 30 mg/g | 30–300 mg/g | — | > 300 mg/g; ≥ 30 mg/g | — |
+| Albumin in urine | Europe | European Society of Hypertension, 2023 | < 30 mg/g | 30–300 mg/g | — | > 30 mg/g | KDIGO 2012 |
+| Albumin in urine | United States | AHA/ACC/ADA/ASN, 2026 | — | — | — | ≥ 30 mg/g | — |
+| Albumin in urine | United States | American Diabetes Association, 2026 | < 30 mg/g | 30–<300 mg/g | — | ≥ 300 mg/g; > 30 mg/g | — |
+| Albumin in urine | United States | National Kidney Foundation, 2023 | — | 30–299 mg/g | — | — | — |
+| Albumin in urine | China | Chinese clinical practice guideline on chronic kidney disease 2026, 2026 | — | 30–300 mg/g | — | ≥ 30 mg/g | — |
+| Albumin in urine | China | Chinese expert consensus on diabetic kidney disease in primary care, 2024 | — | — | — | ≥ 30 mg/g | — |
+| Albumin in urine | China | Guideline for the Management of Diabetes Mellitus in the Elderly in China, 2024 | — | — | — | > 30 mg/g | — |
+| Albumin in urine | United Kingdom | NICE, 2021 | < 3 mg/mmol | 3–30 mg/mmol | — | > 30 mg/mmol; ≥ 3 mg/mmol; ≥ 8 mg/mmol | KDIGO 2012 |
+| Creatinine | World | Acute Disease Quality Initiative (ADQI) and International Club of Ascites (ICA), 2024 | — | — | — | ≥ 0.3 mg/dl | KDIGO |
+| Creatinine | World | International Myeloma Working Group (IMWG) | — | — | — | > 177 micro mol/L | — |
+| Creatinine | World | Kidney Disease: Improving Global Outcomes (KDIGO), 2024 | — | — | — | ≥ 0.3 mg/dl; ≥ 1.5 times baseline; 1.5–1.9 times baseline; 2.0–2.9 times baseline; < 60 ml/min per 1.73 m2 | RIFLE and AKIN criteria |
+| Creatinine | Europe | European Renal Best Practice (ERBP), 2012 | — | — | — | > 0.3 mg/dl | KDIGO |
+| Creatinine | United States | American College of Obstetricians and Gynecologists (ACOG), 2020 | — | — | — | > 1.1 mg/dL | — |
+| Creatinine | United States | National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK), 2015 | — | — | — | < 60 mL/min/1.73 m2 | — |
+| Creatinine | United Kingdom | National Institute for Health and Care Excellence (NICE), 2024 | — | 60–89 ml/min/1.73 m2 | — | ≥ 26 micromol/litre; ≥ 50 % rise; < 60 ml/min/1.73 m2; > 20 % rise; 45–59 ml/min/1.73 m2; ≥ 90 micromol/litre | KDIGO 2012 |
+| Ferritin | World | World Health Organization, 2024 | — | — | > 150 µg/L; > 200 µg/L | < 15 ng/mL; < 12 ug/L; < 15 ug/L | an earlier WHO recommendation |
+| Ferritin | Europe | European Association for the Study of the Liver, 2022 | — | — | — | > 200 μg/L; > 300 μg/L | — |
+| Ferritin | Europe | Iolascon et al., in collaboration with the European Hematology Association, 2024 | — | — | — | < 30 ug/L; < 12 ug/L | — |
+| Ferritin | United States | American Gastroenterological Association, 2020 | — | — | — | < 45 ng/mL | — |
+| Ferritin | United States | American Society of Hematology, 2026 | — | — | — | ≤ 30 ng/mL; ≤ 50 ng/mL; ≤ 20 ng/mL | — |
+| Ferritin | China | Chinese Society of Hepatology, Chinese Medical Association, 2024 | — | — | — | > 200 ng/ml; > 300 ng/ml | EASL 2022 and ACG 2019 |
+| Ferritin | China | Chinese Society of Perinatal Medicine, Chinese Medical Association, 2014 | — | < 30 μg/L; < 20 μg/L | — | — | — |
+| Ferritin | China | Chinese guideline for iron deficiency in pregnancy (2026), read only through a news article on Sina, 2026 | — | — | — | < 30 μg/L | — |
+| Ferritin | China | Red Blood Cell Diseases (Anemia) Group, Chinese Society of Hematology, Chinese Medical Association, 2019 | — | — | — | < 20 µg/L | — |
+| Ferritin | United Kingdom | British Society of Gastroenterology, 2021 | — | 15–<30 µg/L | — | < 15 µg/L; < 45 µg/L | — |
+| Haemoglobin | World | International Consensus Classification (Gianelli et al.), 2022 | — | — | — | > 16.0 g/dL; > 16.5 g/dL; > 18.5 g/dL | WHO classification of 2017 |
+| Haemoglobin | World | International consensus statement on chronic mountain sickness (read through Zubieta-Calleja et al., who reject a fixed value), 2025 | — | — | — | > 21 gm %; > 19 gm % | — |
+| Haemoglobin | World | KDIGO, 2026 | — | — | — | < 12 g/dL; < 13 g/dL | WHO 1968 |
+| Haemoglobin | World | World Health Organization (read through the Guideline Central summary), 2024 | — | 110–119 g/L; 110–129 g/L; 100–109 g/L; 95–104 g/L | — | < 120 g/L; < 130 g/L; < 110 g/L; < 105 g/L; 80–109 g/L; 70–99 g/L | — |
+| Haemoglobin | Europe | European LeukemiaNet, 2018 | — | — | — | > 16.5 g/dl; > 18.5 g/dl | WHO 2016 diagnostic criteria |
+| Haemoglobin | Europe | Iolascon et al., with the European Hematology Association, 2024 | — | — | — | < 120 g/L; < 130 g/L; < 110 g/L; < 105 g/L | WHO 2011 |
+| Haemoglobin | United States | American Gastroenterological Association (read through American Family Physician), 2021 | — | — | — | < 12 g per dL; < 13 g per dL | — |
+| Haemoglobin | China | Leukemia and Lymphoma Group, Chinese Society of Hematology, 2022 | — | — | — | > 160 g/L; > 165 g/L | WHO 2016 |
+| Haemoglobin | China | Red Blood Cell Diseases (Anemia) Group, Chinese Society of Hematology, 2019 | — | — | — | < 110 g/L; < 120 g/L; < 100 g/L | the "Chinese standard" |
+| Haemoglobin | China | Specialists of the Chinese Medical Association, multidisciplinary consensus of 2018 (read through a reprint on cn-healthcare.com), 2018 | — | 100–110 g/L | — | < 110 g/L; 70–99 g/L | — |
+| Haemoglobin | China | State standard WS/T 441-2013 of China (read through the Hubei health commission), 2025 | — | — | — | < 110 g/L; < 120 g/L; < 130 g/L | — |
+| TSH | Europe | ENDO-European Reference Network, endorsed by ESPE and ESE, 2021 | — | 6–20 mU/L | — | > 20 mU/L | — |
+| TSH | Europe | European Thyroid Association, 2025 | — | 4.0–10.0 mU/l; > 10 mU/l; 0.1–0.39 mIU/l; < 0.1 mIU/l; > 10 mU/L; 7–10 mU/L | — | > 10 mU/l | — |
+| TSH | United States | AACE and ATA, 2012 | — | < 10 mIU/L | — | — | — |
+| TSH | United States | American Academy of Pediatrics, 2023 | — | > 10 mIU/L | — | — | — |
+| TSH | United States | American Thyroid Association, 2016 | — | 0.1–0.4 mIU per L; < 0.1 mIU per L | — | — | — |
+| TSH | China | Chinese Society of Endocrinology and Chinese Society of Perinatal Medicine, 2019 | — | > 4.0 mU/L | — | — | American Thyroid Association |
+| TSH | China | Chinese Society of Endocrinology and partners, 2022 | — | < 0.1 mU/L | — | — | — |
+| TSH | China | Chinese Society of Endocrinology, 2017 | — | < 10 mIU/L; ≥ 10 mIU/L | — | — | — |
+| TSH | United Kingdom | NICE, 2019 | — | ≥ 10 mlU/litre; < 0.1 Miu/litre; ≥ 20 mlU/litre; 10–<20 mlU/litre; 5–<10 mlU/litre; < 10 mlU/litre | — | — | — |
+| Vitamin D | World | Global Consensus on nutritional rickets, 2016 | > 50 nmol/L | 30–50 nmol/L | — | < 30 nmol/L | — |
+| Vitamin D | World | World Health Organization, 2004 | ≥ 27 nmol/L | — | — | — | — |
+| Vitamin D | Europe | Central and Eastern European expert consensus (Pludowski et al.), 2022 | 30–50 ng/mL | 20–<30 ng/mL | — | < 20 ng/mL | — |
+| Vitamin D | Europe | ESPGHAN position paper (Braegger et al.), 2013 | > 50 nmol/L | — | — | < 25 nmol/L | — |
+| Vitamin D | United States | Endocrine Society 2011, withdrawn in 2024, 2011 | — | — | — | < 50 nmol/L | — |
+| Vitamin D | United States | Institute of Medicine, 2011 | ≥ 30 nmol/L | — | — | — | — |
+| Vitamin D | United States | Institute of Medicine, written by its committee members (Ross et al.), 2011 | ≥ 20 ng/ml | — | — | — | — |
+| Vitamin D | United States | The clinician's guide to prevention and treatment of osteoporosis (LeBoff et al.), 2022 | ≥ 20 ng/mL | — | — | — | — |
+| Vitamin D | China | 2025 consensus of the Chinese Medical Association, 2026 | > 30 ng/ml | 20–30 ng/ml | — | < 20 ng/ml | — |
+| Vitamin D | China | National Health Commission of China, 2020 | ≥ 20 ng/mL | 12–<20 ng/mL | — | < 12 ng/mL | — |
+| Vitamin D | United Kingdom | Royal Osteoporosis Society, 2020 | > 50 nmol/L | 25–50 nmol/L | — | < 25 nmol/L | — |
+| Vitamin D | United Kingdom | Scientific Advisory Committee on Nutrition, 2024 | — | — | < 25 nmol/L | — | — |
+| Vitamin B12 | World | World Health Organization, 2016 | > 221 pmol/L | 148–221 pmol/L | — | < 148 pmol/L | — |
+| Vitamin B12 | China | National Health and Family Planning Commission of China, 2016 | — | — | — | < 74-103 pmol/L | 《血液病诊断及疗效标准》 |
+| Vitamin B12 | United Kingdom | NICE, 2024 | > 258 pmol per litre | 133–258 pmol per litre; 25–70 pmol per litre | — | < 133 pmol per litre; < 25 pmol per litre | — |
 
 A dash means that we did not find it, not that it does not exist. Some documents were read through others: the review of each test says which.
 
@@ -175,16 +261,26 @@ Part of the differences comes from different laboratory methods, not from people
 
 ## The first complete reviews
 
-They prove that the path works from beginning to end, with a single AI, Claude. In all 493 values, 477 with the sentence found in the document by a program, for 53 dollars of consumption. **0 of 6 passed every point, and 0 were read by a person.**
+They prove that the path works from beginning to end, with a single AI, Claude. In all 1339 values, 1289 with the sentence found in the document by a program, for 139 dollars of consumption. **0 of 16 passed every point, and 0 were read by a person.**
 
 | Test | Version | Values | Proved by the program | Points passed | Wrong at the end |
 |---|---|---|---|---|---|
 | ApoB | 0.2.0 | 84 | 77 | 53 / 56 | 0 |
+| Creatinine | 0.3.0 | 76 | 75 | 52 / 57 | 1 |
+| Kidney function (eGFR) | 0.3.0 | 73 | 64 | 50 / 57 | 0 |
+| Fasting glucose | 0.3.0 | 75 | 75 | 53 / 57 | 0 |
+| Ferritin | 0.3.0 | 105 | 100 | 51 / 57 | 2 |
 | HbA1c | 0.1.0 | 79 | 77 | 47 / 53 | 2 |
 | HDL cholesterol | 0.2.0 | 76 | 76 | 50 / 56 | 1 |
+| Haemoglobin | 0.3.0 | 115 | 106 | 53 / 57 | 1 |
 | LDL cholesterol | 0.2.0 | 84 | 84 | 50 / 56 | 5 |
 | Lp(a) | 0.2.0 | 67 | 67 | 51 / 56 | 0 |
+| Total cholesterol | 0.3.0 | 85 | 82 | 54 / 57 | 0 |
 | Triglycerides | 0.2.0 | 103 | 96 | 48 / 56 | 0 |
+| TSH | 0.3.0 | 79 | 78 | 52 / 57 | 2 |
+| Albumin in urine | 0.3.0 | 61 | 60 | 50 / 57 | 0 |
+| Vitamin B12 | 0.3.0 | 79 | 74 | 52 / 57 | 0 |
+| Vitamin D | 0.3.0 | 98 | 98 | 51 / 57 | 1 |
 
 A trial without our knowledge in between, on HbA1c, got almost the same score at the first audit, but found partly different documents. So the next version will join two independent searches.
 
