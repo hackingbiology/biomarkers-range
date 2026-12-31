@@ -1,0 +1,192 @@
+{
+ "test": "HbA1c",
+ "disease": "Diabetes Mellitus",
+ "place": "US",
+ "way": "memory",
+ "ai": "claude-opus-5-6 low",
+ "asked_on": "2026-12-31",
+ "usd": 0.034207999999999995,
+ "prompt_sha256": "8cc4736ab4da8677c05832eb5522a51159c43931b4e590686222d8e30aa1afb7",
+ "prompt": "From memory, without searching.\n\nTEST: HbA1c\nDISEASE: Diabetes Mellitus (MeSH D003920)\nPLACE: United States. LANGUAGES: English.\n\nWhich medical bodies of this place set or adopt a value of this test for this disease? Name the society that represents the disease, the ministry or national agency for guidelines, and any other body whose value is used in practice.\n\nFor each: full name in the original language, short name, the document you remember, year, which steps it defines (normal, high normal, mild or early form, disease, danger, goal), whether the value is its own or taken from another body and from which, and how sure you are: \"sure\", \"probable\", \"guess\". Do not write any value and no web address: from memory they are often wrong. If you know nothing for this place, say so.\n\nAdd the exact words, in the languages of the place, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"bodies\": [{\"name\": \"\", \"short\": \"\", \"document\": \"\", \"year\": 0, \"steps\": [\"\"], \"relation\": \"\", \"sure\": \"\"}], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "bodies": [
+   {
+    "name": "American Diabetes Association",
+    "short": "ADA",
+    "document": "Standards of Care in Diabetes (annual; sections on Diagnosis and Classification of Diabetes, on Glycemic Goals and Hypoglycemia, on Older Adults, on Children and Adolescents, and on Diabetes in Pregnancy)",
+    "year": 2026,
+    "steps": [
+     "high normal / early form (prediabetes)",
+     "disease",
+     "goal"
+    ],
+    "relation": "Own value, and the main reference in the country. The diagnostic value goes back to the International Expert Committee report of 2009 and was adopted by ADA in 2010. The value for the early form is ADA's own and differs from that of the International Expert Committee and WHO.",
+    "sure": "sure"
+   },
+   {
+    "name": "International Expert Committee (members appointed by the American Diabetes Association, the European Association for the Study of Diabetes and the International Diabetes Federation)",
+    "short": "IEC",
+    "document": "International Expert Committee Report on the Role of the A1C Assay in the Diagnosis of Diabetes (Diabetes Care)",
+    "year": 2009,
+    "steps": [
+     "high normal / early form (high risk)",
+     "disease"
+    ],
+    "relation": "Own value; international, not a body of the United States alone. Source of the diagnostic value later adopted by ADA and WHO.",
+    "sure": "sure"
+   },
+   {
+    "name": "American Association of Clinical Endocrinology",
+    "short": "AACE",
+    "document": "Clinical Practice Guideline: Developing a Diabetes Mellitus Comprehensive Care Plan (2022 update); also a separate consensus statement with a type 2 diabetes management algorithm (2023, with a later update probable)",
+    "year": 2022,
+    "steps": [
+     "normal",
+     "high normal / early form (prediabetes)",
+     "disease",
+     "goal"
+    ],
+    "relation": "Diagnostic value in line with ADA; the goal is its own and stricter than the general ADA goal. Formerly named American Association of Clinical Endocrinologists, and older documents were issued with the American College of Endocrinology (ACE).",
+    "sure": "sure"
+   },
+   {
+    "name": "National Institute of Diabetes and Digestive and Kidney Diseases (National Institutes of Health)",
+    "short": "NIDDK",
+    "document": "The A1C Test & Diabetes (health information page); also guidance for health professionals on diagnosis",
+    "year": 2018,
+    "steps": [
+     "normal",
+     "high normal / early form (prediabetes)",
+     "disease",
+     "goal"
+    ],
+    "relation": "Taken from ADA. National agency for research and information, not a guideline-setting body. The year is uncertain.",
+    "sure": "probable"
+   },
+   {
+    "name": "Centers for Disease Control and Prevention",
+    "short": "CDC",
+    "document": "Diabetes testing and A1C test pages; National Diabetes Statistics Report; National Diabetes Prevention Program eligibility criteria",
+    "year": 2024,
+    "steps": [
+     "normal",
+     "high normal / early form (prediabetes)",
+     "disease",
+     "goal"
+    ],
+    "relation": "Taken from ADA. Used for public information, surveillance and programme eligibility. The year is uncertain, as the pages are updated often.",
+    "sure": "probable"
+   },
+   {
+    "name": "U.S. Preventive Services Task Force",
+    "short": "USPSTF",
+    "document": "Screening for Prediabetes and Type 2 Diabetes: Recommendation Statement (JAMA)",
+    "year": 2021,
+    "steps": [
+     "high normal / early form (prediabetes)",
+     "disease"
+    ],
+    "relation": "Values taken over in line with ADA; its own part is the recommendation on whom to screen. Independent panel supported by the Agency for Healthcare Research and Quality (AHRQ).",
+    "sure": "sure"
+   },
+   {
+    "name": "U.S. Department of Veterans Affairs and U.S. Department of Defense",
+    "short": "VA/DoD",
+    "document": "VA/DoD Clinical Practice Guideline for the Management of Type 2 Diabetes Mellitus",
+    "year": 2023,
+    "steps": [
+     "high normal / early form (prediabetes)",
+     "disease",
+     "goal"
+    ],
+    "relation": "Goal is its own, given as individualized ranges. Diagnostic criteria are close to ADA, but earlier editions had their own wording about confirmation by a glucose test and about the prediabetes range; check the current edition.",
+    "sure": "probable"
+   },
+   {
+    "name": "American College of Physicians",
+    "short": "ACP",
+    "document": "Hemoglobin A1c Targets for Glycemic Control With Pharmacologic Therapy for Nonpregnant Adults With Type 2 Diabetes Mellitus: A Guidance Statement Update (Annals of Internal Medicine)",
+    "year": 2018,
+    "steps": [
+     "goal"
+    ],
+    "relation": "Own goal, based on a review of guidelines from other bodies; less strict than ADA and AACE. Does not define diagnosis.",
+    "sure": "sure"
+   },
+   {
+    "name": "American Geriatrics Society",
+    "short": "AGS",
+    "document": "Guidelines for Improving the Care of Older Adults with Diabetes Mellitus (update); also the Choosing Wisely list",
+    "year": 2013,
+    "steps": [
+     "goal"
+    ],
+    "relation": "Own goal for older adults, graded by health status; related to the ADA section on older adults.",
+    "sure": "probable"
+   },
+   {
+    "name": "Endocrine Society",
+    "short": "ES",
+    "document": "Treatment of Diabetes in Older Adults: An Endocrine Society Clinical Practice Guideline",
+    "year": 2019,
+    "steps": [
+     "goal"
+    ],
+    "relation": "Own goal framework for older adults by health status; diagnostic criteria follow ADA.",
+    "sure": "probable"
+   },
+   {
+    "name": "National Committee for Quality Assurance",
+    "short": "NCQA",
+    "document": "HEDIS measure: Glycemic Status Assessment for Patients With Diabetes (GSD), formerly Hemoglobin A1c Control for Patients With Diabetes (HBD)",
+    "year": 2024,
+    "steps": [
+     "goal",
+     "danger (poor control, as a quality measure and not a clinical emergency)"
+    ],
+    "relation": "Own thresholds for measuring quality of care, informed by clinical guidelines; widely used by health plans and payers. Not a diagnostic standard.",
+    "sure": "sure"
+   },
+   {
+    "name": "Association for Diagnostics & Laboratory Medicine (formerly American Association for Clinical Chemistry)",
+    "short": "ADLM (formerly AACC)",
+    "document": "Guidelines and Recommendations for Laboratory Analysis in the Diagnosis and Management of Diabetes Mellitus (with ADA)",
+    "year": 2023,
+    "steps": [
+     "disease",
+     "goal"
+    ],
+    "relation": "Clinical values taken from ADA; its own part is the analytical quality requirements for the test.",
+    "sure": "probable"
+   },
+   {
+    "name": "National Glycohemoglobin Standardization Program",
+    "short": "NGSP",
+    "document": "Certification programme and standardization of HbA1c methods to the DCCT reference",
+    "year": 1996,
+    "steps": [],
+    "relation": "Defines no clinical step. Standardizes the measurement on which the ADA values depend. The year is the approximate start of the programme.",
+    "sure": "sure"
+   }
+  ],
+  "words_to_search": [
+   "Standards of Care in Diabetes diagnosis and classification A1C",
+   "Standards of Care in Diabetes glycemic goals A1C",
+   "American Diabetes Association A1C criteria for diagnosis of diabetes",
+   "A1C criteria prediabetes",
+   "hemoglobin A1c diagnostic threshold diabetes United States",
+   "HbA1c cutoff diabetes guideline",
+   "glycated hemoglobin diagnosis diabetes mellitus",
+   "AACE diabetes guideline A1C target",
+   "USPSTF screening prediabetes type 2 diabetes A1C",
+   "VA/DoD clinical practice guideline type 2 diabetes HbA1c target range",
+   "ACP guidance statement hemoglobin A1c targets",
+   "A1C goal older adults diabetes guideline",
+   "A1C goal children adolescents type 1 diabetes",
+   "NIDDK A1C test normal prediabetes diabetes",
+   "HEDIS glycemic status assessment A1C poor control",
+   "NGSP certified A1C method"
+  ],
+  "remarks": "From memory, not checked. ADA is the society that represents the disease and the value most used in practice. The United States has no single ministry that sets a national value: CDC and NIDDK, both under the Department of Health and Human Services, repeat the ADA values, and USPSTF covers screening. ADA revises its Standards every year, usually published in December for the following year, so the edition for 2027 may already be out; look for the newest. The bodies agree broadly on the value for disease, but differ on the early form (ADA against the International Expert Committee and WHO) and on the goal (ADA, AACE, ACP and VA/DoD). I remember no body that sets an HbA1c value for acute danger: emergencies are defined by glucose, ketones and acid-base status. ADA does mention a high HbA1c level at which early insulin should be considered, which is a treatment step and not a danger limit. 'Normal' is often only implied as below the early form. HbA1c can mislead in pregnancy, hemoglobin variants, anemia, recent transfusion and advanced kidney disease, and goals differ for children, older adults and pregnancy. In the United States the usual term is 'A1C' and the unit is percent (NGSP), with mmol/mol (IFCC) sometimes added."
+ }
+}

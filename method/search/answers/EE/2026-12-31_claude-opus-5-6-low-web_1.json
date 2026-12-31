@@ -1,0 +1,67 @@
+{
+ "ai": "claude-opus-5-6 low web",
+ "asked_on": "2026-12-31",
+ "prompt_file": "PROMPT.md",
+ "prompt_sha256": "f0d10e26e8b09edb8c9b678fc310da1c32e49872ba29ead375118113689bb910",
+ "prompt": "You are helping to map which countries of the European Union publish reference values for laboratory tests. Your answer will be checked by a program and by people. A false lead costs time; an honest \"not found\" is useful.\n\nCOUNTRY: Estonia (EE). LANGUAGES: Estonian.\n\nQUESTION: is there, for ADULTS, a document valid beyond one single laboratory that gives reference intervals for blood tests in this country?\n\nSEARCH THE WEB in the languages of the country and in English. Do at least four different searches, one for each of these, and open the pages that look right:\n1. a law, order or standard of the ministry of health that gives the values or makes them mandatory;\n2. a recommendation or a common list of the national society of laboratory medicine, clinical chemistry or haematology;\n3. a national or multicentre study that measured the intervals in the population, including biobanks and national health surveys;\n4. an open data set, or a national catalogue of laboratory tests, that holds the values.\n\nKINDS, choose one for each document: mandatory_list, recommended_list, national_study, regional_study, open_data, survey_of_laboratories.\n\nRULES\n- Only documents that you opened, or whose summary you read in this session. Give the web address exactly.\n- Copy word for word one sentence, in the original language, that shows what the document is. No translation inside the quotation.\n- Say where the values come from: own population, routine data, another country, a handbook, the maker of the instrument, or \"not stated\".\n- A list of one hospital or one private laboratory does not count. If that is all there is, say so in \"remarks\".\n- Studies on children, on pregnancy, on animals do not count.\n- Do not write any reference value. We take the numbers from the document with a program.\n- If you find nothing, leave \"documents\" empty and list what you searched.\n\nANSWER with one JSON object and nothing else:\n{\"country\": \"EE\", \"documents\": [{\"kind\": \"\", \"title\": \"\", \"body\": \"\", \"year\": 0, \"url\": \"\", \"quote\": \"\", \"tests\": \"\", \"people\": \"\", \"origin\": \"\", \"opened\": true}], \"searches\": [\"the exact words of each search\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "country": "EE",
+  "documents": [
+   {
+    "kind": "national_study",
+    "title": "Hematoloogilise automaatuuringu referentsväärtused Eesti täiskasvanutel",
+    "body": "Tomberg K. et al.; laboratory haematology working group of the Estonian Society for Laboratory Medicine (Eesti Laborimeditsiini Ühing, ELMÜ); published in Eesti Arst 2020; 99(5):277–283",
+    "year": 2020,
+    "url": "https://eestiarst.ee/hematoloogilise-automaatuuringu-referentsvaartused-eesti-taiskasvanutel/",
+    "quote": "Uuringu eesmärk oli välja töötada ühtsed hemogrammi populatsioonipõhised referentsväärtused Eesti täiskasvanutele.",
+    "tests": "Complete blood count with differential: RBC, Hb, Hct, MCV, MCH, MCHC, RDW, Plt, MPV, Pct, P-LCR, PDW, IPF, WBC, IG#, Neut#, Lymph#, Mono#, Baso#, Eo# (Sysmex XE and XN analysers)",
+    "people": "314 apparently healthy adults evaluated, 259 included (132 men, 127 women); first-time blood donors and invited volunteers; four collaborating laboratories",
+    "origin": "own population",
+    "opened": true
+   },
+   {
+    "kind": "national_study",
+    "title": "Hematoloogiline analüüs: täiskasvanute referentsvahemikud ja kliiniliselt oluliste muutuste piirid",
+    "body": "Tamm A., Kärtner U., Palo K., Beljaev K., Tomberg K., Topmann M.; published in Eesti Arst 2003; 82(2):452–459",
+    "year": 2003,
+    "url": "https://eestiarst.ee/hematoloogiline-analuus-taiskasvanute-referentsvahemikud-ja-kliiniliselt-oluliste-muutuste-piirid/",
+    "quote": "välja töötatud hematoloogiliste näitajate referentsväärtused ja kliiniliselt olulise muutuse piirid",
+    "tests": "Haematological indicators; full list not seen. Search summaries mention at least leukocytes and haemoglobin",
+    "people": "Healthy adults of the Estonian population; number and ages not seen. A search summary mentions residents of Tartu and Järvamaa, so the recruitment may have been regional",
+    "origin": "own population",
+    "opened": true
+   },
+   {
+    "kind": "national_study",
+    "title": "Laboris mõõdetavate analüütide referentsväärtuste määramine Eesti rahvastiku näitel",
+    "body": "Paula Marie Loopere, master's thesis, Institute of Computer Science, University of Tartu",
+    "year": 2025,
+    "url": "https://dspace.ut.ee/items/c0f69a12-e22d-4344-93df-b13839d8853d",
+    "quote": "to calculate reference values for three clinical chemistry and immunology analytes based on the Estonian population",
+    "tests": "Sodium, creatinine, ferritin",
+    "people": "Described as the Estonian population; data set, sample size and age limits not seen, so restriction to adults is not confirmed",
+    "origin": "routine data",
+    "opened": true
+   }
+  ],
+  "searches": [
+   "sotsiaalministri määrus laboriuuringute referentsväärtused vereanalüüs täiskasvanud Riigi Teataja",
+   "Eesti Laborimeditsiini Ühing referentsvahemikud soovitus ühtsed referentsväärtused hematoloogia kliiniline keemia",
+   "reference intervals Estonian adult population blood tests study Estonian Biobank Tartu",
+   "Eesti laboriuuringute kataloog LOINC referentsväärtused avaandmed TEHIK ELMÜ andmebaas",
+   "hemogrammi referentsvahemikud Eesti täiskasvanud uuring Eesti Arst referentsväärtused",
+   "ELMÜ juhend referentsväärtused täiskasvanud soovituslikud otsustuspiirid lipiidid ferritiin hüübimisuuringud Eesti laborid ühtlustamine elmy.ee",
+   "Estonia reference intervals multicentre study adults serum lymphocyte subsets OR vitamin D OR thyroid OR biochemistry \"Estonian\" reference values healthy adults",
+   "\"referentsväärtused\" määrus \"tervishoiuteenuse osutaja\" labor nõuded referentsvahemik riigiteataja sotsiaalminister hea laboritava meditsiinilabor",
+   "Eesti Arst 2003 82 452–459 hematoloogiliste näitajate referentsväärtused tervetel täiskasvanutel Eestis uuritavad labor",
+   "Loopere \"referentsväärtuste määramine Eesti rahvastiku näitel\" magistritöö naatrium kreatiniin ferritiin andmestik tervise infosüsteem valim",
+   "Eesti Laborimeditsiini Ühing juhend \"referentsväärtuste\" verifitseerimine medlife juhend.pdf ELMÜ juhend sisu",
+   "\"Uuringu eesmärk oli välja töötada\" hemogrammi populatsioonipõhised referentsväärtused Eesti täiskasvanutele Tomberg tsitaat",
+   "ELMÜ ensüümide harmoniseerimise töörühm IFCC referentsvahemikud ALAT ASAT ALP GGT LDH täiskasvanud ühtsed referentsväärtused Eesti laborid",
+   "\"Eesti Arst\" 2003 \"referentsväärtused\" hematoloogilised näitajad \"oma rahvastiku\" terved täiskasvanud kliiniliselt olulise muutuse piirid autorid Tartu Ülikooli Kliinikum ühendlabor",
+   "Paula Marie Loopere magistritöö refineR referentsväärtused andmestik \"10%\" Eesti rahvastiku juhuvalim terviseandmed OMOP laborianalüüsid täiskasvanud",
+   "Karel Tomberg \"Hemogrammi referentsväärtused Eestis\" 2019 ettekanne laborite küsitlus erinevad referentsväärtused Eesti laborites"
+  ],
+  "remarks": "SUMMARY: Yes for the blood count (2020 study, the strongest lead). No national list for clinical chemistry was found; the only wider source is a master's thesis on three analytes. READING LIMITS: 'opened' refers to the article or record pages at the URLs given, not to the full texts. The PDFs could not be read with my tools (unreadable or HTTP 403), so I have not checked the value tables or the PDF text. QUOTES: only the 2020 quotation is a full sentence. The 2003 and 2025 quotations are word-for-word fragments, because the tool would not return the full sentences. The thesis fragment is in English because the record page showed only an English abstract. FULL TEXTS: 2020: https://www.elmy.ee/wp-content/uploads/2022/09/Hematoloogilise-automaatuuringu-referentsvaartused-Eesti-taiskasvanutel.pdf ; 2003: https://ojs.utlib.ee/index.php/EA/article/download/9511/4698/ ; 2025: https://dspace.ut.ee/server/api/core/bitstreams/4772d4be-dd53-4837-b6db-06a40c63a530/content . 1) LAW: no law, order or standard giving values was found. According to a search summary only, the rules on documenting health services require a laboratory reply to include a reference value or decision limit, without setting the numbers (https://www.riigiteataja.ee/et/akt/113072018005; the act's text did not load). 2) SOCIETY: no separate ELMÜ list for adults was found. ELMÜ's haematology documents page links the 2020 study under useful links, and SYNLAB Eesti announced new adult blood count values from 1 July 2020 based on it. ELMÜ's recommendation on harmonising blood count values is for children and was excluded. Per a search summary, a 2025 ELMÜ newsletter says a project on reference values for the Estonian population is planned (https://www.elmy.ee/wp-content/uploads/2025/05/Eesti-Laborimeditsiin-mai-2025.pdf). 3) BIOBANK AND SURVEYS: no reference interval study from the Estonian Biobank or a national health survey was found; I made no separate search for health surveys. 4) OPEN DATA: none found. The ELMÜ page on LOINC-related lists published by TEHIK does not mention reference values; the lists themselves were not opened. SURVEY OF LABORATORIES: per a search summary, Table 1 of the 2020 article compares the 2019 blood count ranges of several Estonian laboratories; not checked in the PDF. EXCLUDED: lists of single hospitals or private laboratories (e.g. Tartu University Hospital, Ida-Tallinna Keskhaigla, Rakvere Haigla, Regionaalhaigla, SYNLAB)."
+ }
+}

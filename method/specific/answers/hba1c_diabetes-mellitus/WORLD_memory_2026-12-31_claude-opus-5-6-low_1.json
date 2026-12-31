@@ -1,0 +1,168 @@
+{
+ "test": "HbA1c",
+ "disease": "Diabetes Mellitus",
+ "place": "WORLD",
+ "way": "memory",
+ "ai": "claude-opus-5-6 low",
+ "asked_on": "2026-12-31",
+ "usd": 0.035806,
+ "prompt_sha256": "90f94d05375dd291d216dabf926ccd0ca49c5759f0a60e302206ae8c6ca6f216",
+ "prompt": "From memory, without searching.\n\nTEST: HbA1c\nDISEASE: Diabetes Mellitus (MeSH D003920)\nPLACE: the whole world: international bodies. LANGUAGES: English.\n\nWhich medical bodies of this place set or adopt a value of this test for this disease? Name the society that represents the disease, the ministry or national agency for guidelines, and any other body whose value is used in practice.\n\nFor each: full name in the original language, short name, the document you remember, year, which steps it defines (normal, high normal, mild or early form, disease, danger, goal), whether the value is its own or taken from another body and from which, and how sure you are: \"sure\", \"probable\", \"guess\". Do not write any value and no web address: from memory they are often wrong. If you know nothing for this place, say so.\n\nAdd the exact words, in the languages of the place, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"bodies\": [{\"name\": \"\", \"short\": \"\", \"document\": \"\", \"year\": 0, \"steps\": [\"\"], \"relation\": \"\", \"sure\": \"\"}], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "bodies": [
+   {
+    "name": "World Health Organization",
+    "short": "WHO",
+    "document": "Use of Glycated Haemoglobin (HbA1c) in the Diagnosis of Diabetes Mellitus: Abbreviated Report of a WHO Consultation",
+    "year": 2011,
+    "steps": [
+     "disease"
+    ],
+    "relation": "Own recommendation, reached by a WHO consultation; same diagnostic cut-off as the International Expert Committee and ADA. As I remember, it did not adopt a formal HbA1c range for the intermediate stage, judging the evidence insufficient.",
+    "sure": "sure"
+   },
+   {
+    "name": "World Health Organization",
+    "short": "WHO",
+    "document": "Classification of Diabetes Mellitus",
+    "year": 2019,
+    "steps": [
+     "disease"
+    ],
+    "relation": "Restates WHO's own earlier diagnostic criteria (2006 for glucose, 2011 for HbA1c)",
+    "sure": "probable"
+   },
+   {
+    "name": "World Health Organization",
+    "short": "WHO",
+    "document": "HEARTS-D: Diagnosis and Management of Type 2 Diabetes",
+    "year": 2020,
+    "steps": [
+     "disease",
+     "goal"
+    ],
+    "relation": "Diagnosis from WHO's own criteria; treatment goal for primary care based on WHO guidance and other published guidelines",
+    "sure": "probable"
+   },
+   {
+    "name": "International Diabetes Federation",
+    "short": "IDF",
+    "document": "IDF Global Clinical Practice Recommendations for Managing Type 2 Diabetes",
+    "year": 2025,
+    "steps": [
+     "disease",
+     "goal",
+     "possibly early form (intermediate hyperglycaemia / prediabetes)"
+    ],
+    "relation": "The global federation representing the disease. Diagnosis is in line with WHO and ADA; goals are its own synthesis of existing guidelines. Replaces earlier IDF recommendations, including those of 2017 for primary care.",
+    "sure": "probable"
+   },
+   {
+    "name": "International Expert Committee (members appointed by ADA, EASD and IDF)",
+    "short": "IEC",
+    "document": "International Expert Committee Report on the Role of the A1C Assay in the Diagnosis of Diabetes",
+    "year": 2009,
+    "steps": [
+     "high normal or early form (high-risk range)",
+     "disease"
+    ],
+    "relation": "Own value, based on the relation between HbA1c and retinopathy; origin of the diagnostic cut-off later adopted by ADA and WHO. Its high-risk range starts at a different point from ADA's prediabetes range.",
+    "sure": "sure"
+   },
+   {
+    "name": "American Diabetes Association",
+    "short": "ADA",
+    "document": "Standards of Care in Diabetes (updated every year)",
+    "year": 2026,
+    "steps": [
+     "normal (implied, below the prediabetes range)",
+     "early form (prediabetes)",
+     "disease",
+     "goal"
+    ],
+    "relation": "National body of the United States, but used in practice worldwide. Diagnostic cut-off adopted from the International Expert Committee in 2010; prediabetes range and goals are its own.",
+    "sure": "sure"
+   },
+   {
+    "name": "European Association for the Study of Diabetes, jointly with the American Diabetes Association",
+    "short": "EASD/ADA",
+    "document": "Management of Hyperglycaemia in Type 2 Diabetes: A Consensus Report by the ADA and the EASD",
+    "year": 2022,
+    "steps": [
+     "goal"
+    ],
+    "relation": "Joint consensus on treatment; general goal shared with the ADA Standards of Care. Does not set diagnostic steps. A newer edition may exist.",
+    "sure": "sure"
+   },
+   {
+    "name": "International Society for Pediatric and Adolescent Diabetes",
+    "short": "ISPAD",
+    "document": "ISPAD Clinical Practice Consensus Guidelines",
+    "year": 2024,
+    "steps": [
+     "disease",
+     "goal"
+    ],
+    "relation": "Goals for children and adolescents are its own; diagnostic criteria are taken from or aligned with ADA and WHO. Earlier full edition in 2022; chapters may be updated separately.",
+    "sure": "probable"
+   },
+   {
+    "name": "Kidney Disease: Improving Global Outcomes",
+    "short": "KDIGO",
+    "document": "KDIGO Clinical Practice Guideline for Diabetes Management in Chronic Kidney Disease",
+    "year": 2022,
+    "steps": [
+     "goal"
+    ],
+    "relation": "Own individualised goal range for people with diabetes and chronic kidney disease not treated with dialysis; does not set diagnostic steps",
+    "sure": "sure"
+   },
+   {
+    "name": "International Association of Diabetes and Pregnancy Study Groups",
+    "short": "IADPSG",
+    "document": "Recommendations on the Diagnosis and Classification of Hyperglycemia in Pregnancy",
+    "year": 2010,
+    "steps": [
+     "disease (overt diabetes found in pregnancy)"
+    ],
+    "relation": "HbA1c cut-off for overt diabetes aligned with the International Expert Committee and ADA; its gestational diabetes criteria use glucose, not HbA1c",
+    "sure": "probable"
+   },
+   {
+    "name": "International Federation of Clinical Chemistry and Laboratory Medicine",
+    "short": "IFCC",
+    "document": "IFCC reference measurement system for HbA1c, and the consensus statements on worldwide standardisation of HbA1c measurement issued with ADA, EASD and IDF",
+    "year": 2007,
+    "steps": [],
+    "relation": "Sets no clinical step. Defines the reference method and the mmol/mol unit; needed to convert to and from NGSP percent units. Consensus statement updated around 2010.",
+    "sure": "sure"
+   },
+   {
+    "name": "NGSP (formerly National Glycohemoglobin Standardization Program)",
+    "short": "NGSP",
+    "document": "NGSP certification programme for HbA1c methods, traceable to the DCCT",
+    "year": 0,
+    "steps": [],
+    "relation": "Sets no clinical step. United States based but used worldwide; defines the percent units in which most cut-offs are expressed. Year 0 means a continuing programme with no single document year.",
+    "sure": "sure"
+   }
+  ],
+  "words_to_search": [
+   "WHO use of glycated haemoglobin HbA1c in the diagnosis of diabetes mellitus",
+   "WHO classification of diabetes mellitus 2019 diagnostic criteria HbA1c",
+   "WHO HEARTS-D diagnosis and management of type 2 diabetes HbA1c",
+   "IDF Global Clinical Practice Recommendations for Managing Type 2 Diabetes 2025 HbA1c target",
+   "International Expert Committee report role of the A1C assay in the diagnosis of diabetes",
+   "ADA Standards of Care in Diabetes diagnosis and classification A1C prediabetes",
+   "ADA Standards of Care glycemic goals A1C",
+   "ADA EASD consensus report management of hyperglycaemia in type 2 diabetes",
+   "ISPAD Clinical Practice Consensus Guidelines glycemic targets HbA1c",
+   "KDIGO diabetes management in chronic kidney disease HbA1c target",
+   "IADPSG overt diabetes in pregnancy HbA1c",
+   "IFCC NGSP HbA1c mmol/mol percent conversion master equation",
+   "glycated haemoglobin diagnostic cut-off diabetes",
+   "glycated hemoglobin A1C threshold intermediate hyperglycaemia prediabetes"
+  ],
+  "remarks": "From memory, not checked; confirm titles, years and latest editions. There is no world ministry: WHO takes the role of the agency, and IDF represents the disease. Main disagreement to check: the lower limit of the early form differs between ADA and the International Expert Committee, and WHO did not formally adopt an HbA1c range for it in 2011. I recall no international body that defines a 'danger' step by HbA1c; acute danger is normally defined by glucose, ketones and clinical state, though some treatment guidelines use a high HbA1c as a trigger for starting insulin or combination therapy. Goals are individualised and differ by age, pregnancy, kidney disease and hypoglycaemia risk. HbA1c can mislead in anaemia, haemoglobin variants, pregnancy, recent blood loss or transfusion, and advanced kidney disease. Always note whether a value is in NGSP percent or IFCC mmol/mol. Search both spellings: haemoglobin/hemoglobin, glycaemic/glycemic, and HbA1c/A1C."
+ }
+}

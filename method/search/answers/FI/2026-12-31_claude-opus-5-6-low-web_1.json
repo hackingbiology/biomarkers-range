@@ -1,0 +1,89 @@
+{
+ "ai": "claude-opus-5-6 low web",
+ "asked_on": "2026-12-31",
+ "prompt_file": "PROMPT.md",
+ "prompt_sha256": "ef7277a0a6f6b113d273fdfcdad359d73a09f2e1c0964033cf0ba7cf6effcb25",
+ "prompt": "You are helping to map which countries of the European Union publish reference values for laboratory tests. Your answer will be checked by a program and by people. A false lead costs time; an honest \"not found\" is useful.\n\nCOUNTRY: Finland (FI). LANGUAGES: Finnish, Swedish.\n\nQUESTION: is there, for ADULTS, a document valid beyond one single laboratory that gives reference intervals for blood tests in this country?\n\nSEARCH THE WEB in the languages of the country and in English. Do at least four different searches, one for each of these, and open the pages that look right:\n1. a law, order or standard of the ministry of health that gives the values or makes them mandatory;\n2. a recommendation or a common list of the national society of laboratory medicine, clinical chemistry or haematology;\n3. a national or multicentre study that measured the intervals in the population, including biobanks and national health surveys;\n4. an open data set, or a national catalogue of laboratory tests, that holds the values.\n\nKINDS, choose one for each document: mandatory_list, recommended_list, national_study, regional_study, open_data, survey_of_laboratories.\n\nRULES\n- Only documents that you opened, or whose summary you read in this session. Give the web address exactly.\n- Copy word for word one sentence, in the original language, that shows what the document is. No translation inside the quotation.\n- Say where the values come from: own population, routine data, another country, a handbook, the maker of the instrument, or \"not stated\".\n- A list of one hospital or one private laboratory does not count. If that is all there is, say so in \"remarks\".\n- Studies on children, on pregnancy, on animals do not count.\n- Do not write any reference value. We take the numbers from the document with a program.\n- If you find nothing, leave \"documents\" empty and list what you searched.\n\nANSWER with one JSON object and nothing else:\n{\"country\": \"FI\", \"documents\": [{\"kind\": \"\", \"title\": \"\", \"body\": \"\", \"year\": 0, \"url\": \"\", \"quote\": \"\", \"tests\": \"\", \"people\": \"\", \"origin\": \"\", \"opened\": true}], \"searches\": [\"the exact words of each search\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "country": "FI",
+  "documents": [
+   {
+    "kind": "recommended_list",
+    "title": "Suositus kliinisen kemian perustutkimusten viiteväleistä",
+    "body": "Ihalainen J, Pulkki K, Linko S, Hämäläinen E, Laitinen M, Huotari V, Loikkanen M, Nordberg U-R, Peltola O, Kairisto V; Suomen Lääkärilehti 15-16/2004, pp. 1647-1650. The page names no issuing society.",
+    "year": 2004,
+    "url": "https://www.laakarilehti.fi/tieteessa/katsausartikkeli/suositus-kliinisen-kemian-perustutkimusten-viitevaleista/",
+    "quote": "Tavallisimpien kliiniskemiallisten tutkimusten viitevälit suositetaan muutettaviksi 1.5.2004 pohjoismaisen viitearvoprojektin tulosten mukaisiksi.",
+    "tests": "Basic clinical chemistry: AFOS (ALP), amylase, LD, albumin, bilirubin, phosphate, glucose, potassium, calcium, cholesterol, creatinine, magnesium, sodium, protein, iron, triglycerides, urate, urea, ALAT, ASAT, GT, CK",
+    "people": "Not stated on the page; the values come from the Nordic reference interval project (see the NORIP entry)",
+    "origin": "Nordic multicentre project (NORIP): healthy adults from five Nordic countries, Finland included",
+    "opened": true
+   },
+   {
+    "kind": "national_study",
+    "title": "Perusverenkuvan uudet suomalaiset viitearvot",
+    "body": "Kairisto V, Grönroos P, Loikkanen M, Savolainen E-R, Punnonen K, Syrjälä M, Rajamäki A; Suomen Lääkärilehti 51-52/2003, pp. 5147-5153. The working group also recommends that Finnish laboratories adopt the values.",
+    "year": 2003,
+    "url": "https://www.laakarilehti.fi/tieteessa/alkuperaistutkimukset/perusverenkuvan-uudet-suomalaiset-viitearvot/",
+    "quote": "Tässä tutkimuksessa tuotettiin kansallisena monikeskustutkimuksena uudet perusverenkuvan viitearvot suomalaiselle aikuisväestölle.",
+    "tests": "Basic blood count: haemoglobin, haematocrit, erythrocytes, leukocytes, thrombocytes, MCV, MCH",
+    "people": "845 adults aged 18 and over who considered themselves healthy (406 men, 439 women), sampled in 1999-2000 at 25 Finnish laboratories",
+    "origin": "own population",
+    "opened": true
+   },
+   {
+    "kind": "national_study",
+    "title": "The Nordic Reference Interval Project 2000: recommended reference intervals for 25 common biochemical properties",
+    "body": "Rustad P, Felding P, Franzson L, Kairisto V, Lahti A, Mårtensson A, Petersen PH, Simonsson P, Steensland H, Uldall A; Scandinavian Journal of Clinical & Laboratory Investigation 64(4), pp. 271-283",
+    "year": 2004,
+    "url": "https://lup.lub.lu.se/record/898862",
+    "quote": "Each of 102 Nordic routine clinical biochemistry laboratories collected blood samples from at least 25 healthy reference individuals evenly distributed for gender and age, and analysed 25 of the most commonly requested serum/plasma components from each reference individual.",
+    "tests": "ALT, albumin, ALP, amylase, pancreatic amylase, AST, bilirubins, calcium, carbamide, cholesterol, CK, creatinine, GGT, glucose, HDL-cholesterol, iron, iron binding capacity, LDH, magnesium, phosphate, potassium, protein, sodium, triglyceride, urate",
+    "people": "About 3000 healthy adults from the five Nordic countries; nearly 900 were Finnish according to a search summary, not checked in the paper",
+    "origin": "Nordic multicentre population, Finland included; not Finland alone",
+    "opened": true
+   },
+   {
+    "kind": "national_study",
+    "title": "Updated Reference Limits for Liver Blood Tests With Validation Against Long-Term Liver-Related Outcomes",
+    "body": "Åberg and colleagues; Liver International; data from the Health 2000 Survey coordinated by the Finnish Institute for Health and Welfare (THL)",
+    "year": 2025,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12628042/",
+    "quote": "The final reference limits selected were those obtained in the most stringent subpopulation",
+    "tests": "ALT, AST, GGT, ALP, total bilirubin",
+    "people": "Health 2000 Survey, adults aged 30 to 80: 5412 in the overall sample; final limits from the most strictly screened 396 (144 men, 252 women)",
+    "origin": "own population",
+    "opened": true
+   }
+  ],
+  "searches": [
+   "sosiaali- ja terveysministeriö asetus laboratoriotutkimusten viitearvot kansallinen yhtenäiset viitevälit",
+   "Suomen Kliinisen Kemian Yhdistys suositus viitearvot aikuiset viitevälit yhtenäistäminen verikokeet",
+   "Nordic Reference Interval Project NORIP recommended reference intervals 25 common biochemical properties adults Finland",
+   "Finnish population reference intervals adults blood biobank FINRISK Health 2000 FinHealth laboratory reference values study",
+   "Kuntaliitto laboratoriotutkimusnimikkeistö viitearvot koodistopalvelu avoin data THL",
+   "referensintervall vuxna Finland laboratorieundersökningar nordiska referensintervall NORIP rekommendation finländska laboratorier",
+   "Nordic reference intervals haematology Nordic Reference Interval Project complete blood count adults Finland Nordin 2004 \"18 haematological\"",
+   "reference intervals Finnish adults study serum plasma \"reference intervals\" Finland healthy blood donors OR population Kairisto OR Kouri OR Lahti multicentre",
+   "suomalaisten aikuisten viitearvot väestötutkimus verenkuva hemoglobiini TSH ferritiini viitevälit Terveys 2000 suomalainen aineisto",
+   "NORIP Nordic reference interval project database download data furst.no norip Nordic Reference Interval Project Bio-bank and Database NOBIDA",
+   "Finland adults reference intervals study PubMed \"Finnish\" reference limits haemoglobin OR ferritin OR creatinine OR testosterone OR NT-proBNP OR troponin population-based Health 2000 FINRISK reference limits",
+   "SKKY Suomen Kliinisen Kemian Yhdistys NORIP viitearvot suositus käyttöönotto Suomessa laboratoriot yhteispohjoismaiset viitearvot",
+   "Labquality kysely viitearvot suomalaiset laboratoriot vertailu viitevälit harmonisointi survey reference intervals Finnish laboratories",
+   "\"Suositus kliinisen kemian perustutkimusten viiteväleistä\" Ihalainen Suomen Lääkärilehti 2004",
+   "suomalainen viitearvohanke yli sata laboratoriotutkimusta ikä- ja sukupuolikohtaiset viitearvot aikuiset laitevalmistajat Uotila Hämäläinen Kouri viitearvoprojekti",
+   "Serum TSH reference interval in healthy Finnish adults using the Abbott Architect 2000i Analyzer abstract 606 NORIP Schalin-Jäntti",
+   "\"A multicentre study of reference intervals for haemoglobin, basic blood cell counts and erythrocyte indices in the adult population of the Nordic countries\" abstract",
+   "laakarilehti.fi Suositus kliinisen kemian perustutkimusten viiteväleistä Ihalainen Pulkki Linko Kairisto NORIP työryhmä",
+   "Reference intervals serum thyrotropin free thyroxine free triiodothyronine healthy adults in Finland AutoDELFIA abstract",
+   "cardiac troponin T proBNP reference limits older people Finland Clinica Chimica Acta 2024 117844 utupub",
+   "Langén \"Thyroid-stimulating hormone reference range and factors affecting it in a nationwide random sample\" abstract Health 2000 Survey background methods word for word",
+   "Lääkärilehti \"Suositus kliinisen kemian perustutkimusten viiteväleistä\" \"suositellaan muutettavaksi\" pohjoismaisen viitearvoprojektin tulosten mukaisiksi 1.5.2004",
+   "suomalaiseen väestöön perustuvat ALAT GT viiterajat Suomen Lääkärilehti viitearvot terveet suomalaiset aikuiset P-GT P-ALAT uudet viitearvot",
+   "Lääkärilehti ALAT ASAT GT suomalaiset viitearvot kohtuullisesti alkoholia käyttävien 27-67-vuotiaiden julkaistaan uudelleen Alatalo Niemelä",
+   "Alatalo Niemelä Finnish reference intervals ALT GGT moderate drinkers abstainers body mass index \"reference intervals\" liver enzymes Finland FINRISK",
+   "\"Updated Reference Limits for Liver Blood Tests With Validation Against Long-Term Liver-Related Outcomes\" Åberg abstract FINRISK Health 2000 aim methods participants"
+  ],
+  "remarks": "1) LAW: no ministry order or standard giving values or making them mandatory was found. Only web searches were run; Finlex was not searched directly. 2) WHERE THE VALUES ARE: the two Lääkärilehti pages have no table of values. The 2003 page says its tables are only in the PDF version of the article, which was not opened. For NORIP only the abstract record was opened; the full text appears to be at http://nyenga.net/norip/SJCLI/final/main.pdf, but its text could not be read with my tool. 3) QUOTES: the page reader returned long sentences in pieces, so the quotes of the 2004 recommendation, the 2003 study and NORIP were joined from consecutive fragments; check them against the pages. The 2025 quote is the start of a longer sentence. 4) KIND: NORIP is a study of five countries; national_study is the nearest of the allowed kinds. 5) AGE: the recommendations date from 2003-2004. Search summaries say that some Finnish laboratories did not adopt, or later dropped, some NORIP intervals (potassium, glucose, GT, ALAT). I did not confirm whether the recommendation is still in force. 6) SOCIETY: no document issued by the Finnish Society of Clinical Chemistry (SKKY) itself was found. A search summary of a Norwegian article says the Finnish society recommended the NORIP intervals; that page could not be opened. 7) OPEN DATA: no open data set of values was found. The NORIP database and biobank (NOBIDA, http://nyenga.net/norip/nobida/index.htm) offers no direct download, only an application form. Whether the Kuntaliitto laboratory test nomenclature holds reference values could not be checked, because the PDF was unreadable. 8) LEADS NOT LISTED, seen only in search summaries, with no verified word-for-word quote: Nordin et al. 2004, Nordic blood count study (https://informahealthcare.com/doi/abs/10.1080/00365510410002797); Schalin-Jäntti et al. 2011, TSH in 606 healthy Finns from NORIP (https://pubmed.ncbi.nlm.nih.gov/21426266/); Langén et al. 2014, TSH in the Health 2000 Survey (https://pubmed.ncbi.nlm.nih.gov/24950512/); AutoDELFIA study of TSH, free T4 and free T3 in Finnish adults (https://pubmed.ncbi.nlm.nih.gov/9426351/); Heikkilä et al. 2024, troponin T and proBNP in people over 64 (https://www.utupub.fi/handle/11111/38727); Alatalo et al. 2010, biomarkers sensitive to alcohol and body weight (https://www.tandfonline.com/doi/full/10.3109/00365510903548818). 9) Lists of single hospitals or private laboratories (HUS, NordLab, Tyks, Synlab, Vaasa) were seen and left out."
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "ai": "claude-opus-5-6 low web",
+ "asked_on": "2026-12-31",
+ "prompt_file": "PROMPT.md",
+ "prompt_sha256": "0fa023bcedd8969bfa7ae780afdd477dd86f2ced4c2005688eb3165afae642f6",
+ "prompt": "You are helping to map which countries of the European Union publish reference values for laboratory tests. Your answer will be checked by a program and by people. A false lead costs time; an honest \"not found\" is useful.\n\nCOUNTRY: Croatia (HR). LANGUAGES: Croatian.\n\nQUESTION: is there, for ADULTS, a document valid beyond one single laboratory that gives reference intervals for blood tests in this country?\n\nSEARCH THE WEB in the languages of the country and in English. Do at least four different searches, one for each of these, and open the pages that look right:\n1. a law, order or standard of the ministry of health that gives the values or makes them mandatory;\n2. a recommendation or a common list of the national society of laboratory medicine, clinical chemistry or haematology;\n3. a national or multicentre study that measured the intervals in the population, including biobanks and national health surveys;\n4. an open data set, or a national catalogue of laboratory tests, that holds the values.\n\nKINDS, choose one for each document: mandatory_list, recommended_list, national_study, regional_study, open_data, survey_of_laboratories.\n\nRULES\n- Only documents that you opened, or whose summary you read in this session. Give the web address exactly.\n- Copy word for word one sentence, in the original language, that shows what the document is. No translation inside the quotation.\n- Say where the values come from: own population, routine data, another country, a handbook, the maker of the instrument, or \"not stated\".\n- A list of one hospital or one private laboratory does not count. If that is all there is, say so in \"remarks\".\n- Studies on children, on pregnancy, on animals do not count.\n- Do not write any reference value. We take the numbers from the document with a program.\n- If you find nothing, leave \"documents\" empty and list what you searched.\n\nANSWER with one JSON object and nothing else:\n{\"country\": \"HR\", \"documents\": [{\"kind\": \"\", \"title\": \"\", \"body\": \"\", \"year\": 0, \"url\": \"\", \"quote\": \"\", \"tests\": \"\", \"people\": \"\", \"origin\": \"\", \"opened\": true}], \"searches\": [\"the exact words of each search\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "country": "HR",
+  "documents": [
+   {
+    "kind": "mandatory_list",
+    "title": "Harmonizacija laboratorijskih nalaza u području opće, specijalne i visokodiferentne medicinske biokemije",
+    "body": "Hrvatska komora medicinskih biokemičara (Croatian Chamber of Medical Biochemists), Commission for Laboratory Results Harmonization",
+    "year": 2004,
+    "url": "https://homunizam.wordpress.com/wp-content/uploads/2020/03/harmonizacija-laboratorijskih-nalaza.pdf",
+    "quote": "U Republici Hrvatskoj izvještavanje o rezultatima laboratorijskih nalaza standardizirano je prema dokumentu Hrvatske komore medicinskih biokemičara Harmonizacija laboratorijskih nalaza u području opće medicinske biokemije iz 2004. godine.",
+    "tests": "General, specialised and highly specialised medical biochemistry, going by the title. The indexed text shows a haematology table with recommended methods and reference intervals by sex and age. The 2026 verification article cites this document for haematology, coagulation and most clinical chemistry intervals.",
+    "people": "All age groups including adults, by sex and age",
+    "origin": "Own population: Zagreb and its surrounding area, according to the 2016 and 2026 articles. Not checked in the document itself; the origin of the specialised tests is not stated in what I read.",
+    "opened": false
+   },
+   {
+    "kind": "regional_study",
+    "title": "Standardization in laboratory medicine: Adoption of common reference intervals to the Croatian population",
+    "body": "Flegar-Meštrić Z, Perkov S, Radeljak A; World Journal of Methodology 6(1):93-100",
+    "year": 2016,
+    "url": "https://www.wjgnet.com/2222-0682/full/v6/i1/93.htm",
+    "quote": "In this review we outlined the results of the harmonization processes in Croatia in the field of population based reference",
+    "tests": "Tables with intervals for creatinine, ALT and AST only. The text describes an earlier study of 34 blood and serum constituents but does not list them all.",
+    "people": "Earlier reference sample of 2246 adults and 998 school children and adolescents, aged 8-70, from Zagreb and its surroundings (1998-2000); 240 people for creatinine",
+    "origin": "Own population (Zagreb area), compared with common intervals from other countries and international sources (IFCC, NORIP, CALIPER, a German study)",
+    "opened": true
+   },
+   {
+    "kind": "regional_study",
+    "title": "Verification of harmonized reference intervals in Croatia: is it time for a change?",
+    "body": "Friščić I, Burazer I, Radeljak A, Perkov S, Kardum Paro MM; Biochemia Medica 36(2):020706",
+    "year": 2026,
+    "url": "https://biochemia-medica.com/en/journal/36/2/10.11613/BM.2026.020706",
+    "quote": "Most harmonized RIs in use in Croatia remain applicable to the adult population of one clinical hospital center.",
+    "tests": "Haematology including ESR (Table 3), coagulation: PT, APTT, fibrinogen (Table 4), 27 clinical chemistry analytes including electrolytes, enzymes, iron studies, proteins and CRP (Table 5), alternative intervals for total calcium and ALP (Table 6)",
+    "people": "100 apparently healthy adults (40 men, 60 women), aged 22 to 75, from hospital staff and the general population, one hospital centre in Zagreb",
+    "origin": "Mostly the national harmonised intervals of the Chamber (Zagreb-area population). For total calcium and ALP, other sources: UK Pathology Harmony, IFCC, and the instrument maker (Beckman Coulter).",
+    "opened": true
+   }
+  ],
+  "searches": [
+   "Hrvatska komora medicinskih biokemičara harmonizacija referentni intervali odrasli preporučeni popis pretraga opća medicinska biokemija",
+   "pravilnik ministarstvo zdravstva referentne vrijednosti laboratorijske pretrage medicinsko-biokemijski laboratorij Narodne novine",
+   "reference intervals Croatian adult population multicentre study biochemistry haematology Biochemia Medica",
+   "nacionalni katalog laboratorijskih pretraga referentni intervali Hrvatska otvoreni podaci HDMBLM HKMB",
+   "Croatia harmonization of reference intervals national recommendations Croatian Chamber of Medical Biochemists laboratories survey",
+   "\"Harmonizacija laboratorijskih nalaza u području opće medicinske biokemije\" HKMB pdf referentni intervali",
+   "\"Harmonizacija laboratorijskih nalaza u području specijalne medicinske biokemije\" standardizacija hematologija koagulacija referentni intervali hkmb.hr",
+   "Croatian population reference intervals adults blood biobank OR \"health survey\" OR \"10,001 Dalmatians\" OR thyroid OR trace elements reference values Croatia",
+   "hkmb.hr dokument harmonizacija specijalističkih i visokodiferentnih pretraga referentni intervali pdf Hrvatska komora medicinskih biokemičara",
+   "Flegar-Meštrić reference intervals haematological biochemical constituents Zagreb population adults 2000 \"reference values\" Croatia study",
+   "data.gov.hr otvoreni podaci laboratorijske pretrage referentne vrijednosti skup podataka šifrarnik HZZO CEZIH",
+   "Harmonizacija laboratorijskih nalaza u području opće, specijalne i visokodiferentne medicinske biokemije \"referentni intervali\" izrađeni populacija Zagreba obvezna primjena preporučene metode Komora",
+   "Applicability of common reference intervals for serum creatinine concentrations to the Croatian population Flegar-Meštrić 2010 pubmed abstract",
+   "referentne vrijednosti multicentrično istraživanje zdravi odrasli hrvatska populacija krv olovo kadmij selen vitamin D imunoglobulini referentni intervali",
+   "homunizam harmonizacija-laboratorijskih-nalaza.pdf Hrvatska komora medicinskih biokemičara Povjerenstvo za harmonizaciju laboratorijskih nalaza hematološke pretrage referentni interval preporučena metoda dob spol",
+   "\"Odlukom Izvršnog odbora Hrvatske komore medicinskih biokemičara\" primjena preporučenih metoda i referentnih intervala obvezna je za sve medicinsko-biokemijske laboratorije od siječnja 2005",
+   "hrcak \"Značaj harmonizacije laboratorijskih rezultata za opće medicinsko-biokemijske pretrage\" sažetak Medicina Flegar-Meštrić referentni intervali"
+  ],
+  "remarks": "MAIN LEAD: the Chamber's harmonisation document (document 1). CHECK BY HAND: its PDF downloaded, but my tool could not extract the text, so it is marked opened=false; I know it from search summaries and from articles that cite it. QUOTE OF DOCUMENT 1: it is NOT from that PDF. It comes from Kolić et al. 2017 (https://hrcak.srce.hr/file/270296), as shown in a search summary, so a program will not find it at the listed address. That address is a third-party copy, but it is the one the 2026 Biochemia Medica article cites; I found no official copy on hkmb.hr. QUOTE OF DOCUMENT 2: the beginning of a longer sentence, because the tool cut it. STATUS: search summaries of the Chamber's January 2005 newsletter and of other Croatian sources say a decision of the Chamber's Executive Board made the recommended methods and intervals mandatory for all medical-biochemistry laboratories from 1 January 2005. This is a decision of the professional chamber, not a ministry law. The 2016 and 2026 articles call the intervals 'recommended', so 'recommended_list' is also defensible. I could not read the decision itself. LATER EDITION: Stavljenić Rukavina A, Čvorišćec D (eds), Medicinska naklada, Zagreb 2007; no online copy confirmed. According to a search summary, national recommendations of the Croatian Society of Medical Biochemistry and Laboratory Medicine (2019) still call the harmonisation document valid. LAW: I found no ministry order or standard giving the values. OPEN DATA AND CATALOGUE: none found. BIOBANK OR HEALTH SURVEY: none found. OLDER STUDIES, seen only in citations or summaries and not listed: Flegar-Meštrić et al., Croat Med J 1993;34:163-9 (56 constituents, Zagreb); Flegar-Meštrić et al., Biochemia Medica 2000;1-2:1-9 (ages 8-70); Flegar-Meštrić et al., Clin Chem Lab Med 2010;48:231-5 (creatinine, 240 adults, urban Zagreb). EXCLUDED: a 2025 thyroid study on MAGLUMI X6 (https://pmc.ncbi.nlm.nih.gov/articles/PMC12468744/), 305 adults, because it is a single-centre study; and the test catalogues of single hospitals (Pula, Sveti Duh, Fran Mihaljević and others). Document 2 is a review and document 3 a verification in one hospital centre; they are listed because their tables reproduce or assess the national intervals. No nationwide population study was found."
+ }
+}

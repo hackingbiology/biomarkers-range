@@ -1,0 +1,96 @@
+{
+ "test": "apolipoprotein B",
+ "disease": "Cardiovascular Diseases",
+ "place": "CN",
+ "way": "memory",
+ "ai": "claude-opus-5-6 low",
+ "asked_on": "2026-12-31",
+ "usd": 0.027338,
+ "prompt_sha256": "e80480828e92d5db7ddd0513314b81da2cdfc90d64b8f4219cd19dbd02a5a1c5",
+ "prompt": "From memory, without searching.\n\nTEST: apolipoprotein B\nDISEASE: Cardiovascular Diseases (MeSH D002318)\nPLACE: China. LANGUAGES: Chinese, English.\n\nWhich medical bodies of this place set or adopt a value of this test for this disease? Name the society that represents the disease, the ministry or national agency for guidelines, and any other body whose value is used in practice.\n\nFor each: full name in the original language, short name, the document you remember, year, which steps it defines (normal, high normal, mild or early form, disease, danger, goal), whether the value is its own or taken from another body and from which, and how sure you are: \"sure\", \"probable\", \"guess\". Do not write any value and no web address: from memory they are often wrong. If you know nothing for this place, say so.\n\nAdd the exact words, in the languages of the place, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"bodies\": [{\"name\": \"\", \"short\": \"\", \"document\": \"\", \"year\": 0, \"steps\": [\"\"], \"relation\": \"\", \"sure\": \"\"}], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "bodies": [
+   {
+    "name": "中国血脂管理指南修订联合专家委员会(国家心血管病专家委员会、中华医学会心血管病学分会等多学会联合)",
+    "short": "血脂指南联合专家委员会",
+    "document": "中国血脂管理指南(2023年)",
+    "year": 2023,
+    "steps": [
+     "normal",
+     "goal (apoB as a secondary or additional target in selected patients; whether a numeric goal is stated needs checking)"
+    ],
+    "relation": "National guideline and successor to the 2016 revision. The reference range is probably carried over from earlier Chinese guidelines; the role of apoB as a target is probably informed by ESC/EAS and similar international guidelines.",
+    "sure": "probable"
+   },
+   {
+    "name": "中国成人血脂异常防治指南修订联合委员会",
+    "short": "2016年血脂指南修订联合委员会",
+    "document": "中国成人血脂异常防治指南(2016年修订版)",
+    "year": 2016,
+    "steps": [
+     "normal"
+    ],
+    "relation": "Earlier national guideline, replaced by the 2023 version but still quoted. It describes a usual apoB range, probably from Chinese population or laboratory data; its formal lipid strata mainly concern cholesterol fractions and triglycerides, not apoB.",
+    "sure": "probable"
+   },
+   {
+    "name": "中华医学会心血管病学分会",
+    "short": "CSC",
+    "document": "中国血脂管理指南(2023年), as a participating society; also 超高危动脉粥样硬化性心血管疾病患者血脂管理中国专家共识 (2020)",
+    "year": 2023,
+    "steps": [
+     "goal (check whether apoB is included)"
+    ],
+    "relation": "The society that represents the disease. It adopts the joint national guideline; I do not remember a separate apoB value of its own. The 2020 consensus focuses mainly on LDL-C.",
+    "sure": "probable"
+   },
+   {
+    "name": "中华人民共和国国家卫生健康委员会",
+    "short": "国家卫生健康委 / NHC",
+    "document": "No specific apoB document remembered; check the WS/T health industry standards on reference intervals for clinical biochemistry",
+    "year": 0,
+    "steps": [],
+    "relation": "The ministry responsible for health standards. I do not remember an apoB decision value of its own; practice probably relies on the joint national lipid guideline.",
+    "sure": "guess"
+   },
+   {
+    "name": "中华医学会检验医学分会",
+    "short": "CSLM",
+    "document": "中国临床血脂检测指南 (with other laboratory bodies; exact authorship to be checked)",
+    "year": 2022,
+    "steps": [
+     "normal"
+    ],
+    "relation": "Laboratory guidance on measuring and reporting lipids, including apoB. Its reference or decision values are probably aligned with the national lipid guidelines.",
+    "sure": "probable"
+   },
+   {
+    "name": "中华医学会内分泌学分会",
+    "short": "CSE",
+    "document": "Expert consensus on lipid management in patients with diabetes (中国2型糖尿病合并血脂异常防治专家共识, 2017年修订版, and later update)",
+    "year": 2017,
+    "steps": [
+     "goal (check whether apoB is included)"
+    ],
+    "relation": "Applies to cardiovascular risk in diabetes only. Any apoB goal is probably adapted from national or international guidelines.",
+    "sure": "guess"
+   }
+  ],
+  "words_to_search": [
+   "载脂蛋白B 参考范围 中国血脂管理指南 2023",
+   "载脂蛋白B 目标值 动脉粥样硬化性心血管疾病",
+   "ApoB 次要靶点 血脂管理",
+   "载脂蛋白B 合适水平 升高 切点",
+   "中国血脂管理指南(2023年)",
+   "中国血脂管理指南(基层版2024年)",
+   "中国成人血脂异常防治指南(2016年修订版)",
+   "中国临床血脂检测指南 载脂蛋白B",
+   "血清载脂蛋白B 参考区间 卫生行业标准 WS/T",
+   "糖尿病患者血脂管理 专家共识 载脂蛋白B",
+   "Chinese guideline for lipid management 2023 apolipoprotein B",
+   "apolipoprotein B reference interval Chinese adults",
+   "apoB target ASCVD China expert consensus"
+  ],
+  "remarks": "From memory only, not searched; titles, years, issuing bodies and steps must be checked against the original documents. Chinese guidelines use LDL-C as the primary target and non-HDL-C as the main secondary target; apoB has a more limited role. I do not remember any Chinese body defining separate high normal, mild or danger steps for apoB. A normal range is a laboratory or population reference, not a treatment goal, so the two should be recorded separately. The values concern atherosclerotic cardiovascular disease (动脉粥样硬化性心血管疾病, ASCVD) and dyslipidaemia, not all diseases under MeSH D002318. Newer documents may exist that I do not know. Hong Kong, Macao and Taiwan are not covered."
+ }
+}

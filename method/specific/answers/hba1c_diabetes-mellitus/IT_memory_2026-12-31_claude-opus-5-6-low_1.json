@@ -1,0 +1,136 @@
+{
+ "test": "HbA1c",
+ "disease": "Diabetes Mellitus",
+ "place": "IT",
+ "way": "memory",
+ "ai": "claude-opus-5-6 low",
+ "asked_on": "2026-12-31",
+ "usd": 0.028898,
+ "prompt_sha256": "4492c116081edc9ba2cd751e7fa0f688b14853487cfe9f552657fa7a83a0640f",
+ "prompt": "From memory, without searching.\n\nTEST: HbA1c\nDISEASE: Diabetes Mellitus (MeSH D003920)\nPLACE: Italy. LANGUAGES: Italian.\n\nWhich medical bodies of this place set or adopt a value of this test for this disease? Name the society that represents the disease, the ministry or national agency for guidelines, and any other body whose value is used in practice.\n\nFor each: full name in the original language, short name, the document you remember, year, which steps it defines (normal, high normal, mild or early form, disease, danger, goal), whether the value is its own or taken from another body and from which, and how sure you are: \"sure\", \"probable\", \"guess\". Do not write any value and no web address: from memory they are often wrong. If you know nothing for this place, say so.\n\nAdd the exact words, in the languages of the place, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"bodies\": [{\"name\": \"\", \"short\": \"\", \"document\": \"\", \"year\": 0, \"steps\": [\"\"], \"relation\": \"\", \"sure\": \"\"}], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "bodies": [
+   {
+    "name": "Società Italiana di Diabetologia",
+    "short": "SID",
+    "document": "Standard italiani per la cura del diabete mellito (joint with AMD)",
+    "year": 2018,
+    "steps": [
+     "normal",
+     "high normal (condition of increased risk, 'alto rischio di diabete')",
+     "disease",
+     "goal"
+    ],
+    "relation": "National document written jointly with AMD. Disease threshold adopted from the international consensus (International Expert Committee, ADA, WHO). The lower limit of the risk range is, as I remember, chosen by the Italian societies and not identical to ADA; check this. Goals adapted from international evidence.",
+    "sure": "sure"
+   },
+   {
+    "name": "Associazione Medici Diabetologi",
+    "short": "AMD",
+    "document": "Standard italiani per la cura del diabete mellito (joint with SID)",
+    "year": 2018,
+    "steps": [
+     "normal",
+     "high normal (condition of increased risk)",
+     "disease",
+     "goal"
+    ],
+    "relation": "Same document and same values as SID. AMD also publishes the 'Annali AMD', which use HbA1c as a quality-of-care indicator; these are not a source of diagnostic thresholds.",
+    "sure": "sure"
+   },
+   {
+    "name": "Istituto Superiore di Sanità - Sistema Nazionale Linee Guida",
+    "short": "ISS - SNLG",
+    "document": "Linea guida 'La terapia del diabete mellito di tipo 2' (written by SID and AMD, published in the SNLG)",
+    "year": 2021,
+    "steps": [
+     "goal"
+    ],
+    "relation": "ISS evaluates and publishes the guideline; the values come from the SID-AMD panel, based on its own GRADE evidence review. Goals differ according to whether the drugs used can cause hypoglycaemia. Later updates exist (about 2022-2023); check for the latest version.",
+    "sure": "sure"
+   },
+   {
+    "name": "Associazione Medici Diabetologi, Società Italiana di Diabetologia e Società Italiana di Endocrinologia e Diabetologia Pediatrica",
+    "short": "AMD - SID - SIEDP",
+    "document": "Linea guida 'La terapia del diabete mellito di tipo 1' (in the SNLG)",
+    "year": 2022,
+    "steps": [
+     "goal"
+    ],
+    "relation": "Value from the panel of the societies, based on its own evidence review; exact year and list of authoring societies to be checked.",
+    "sure": "probable"
+   },
+   {
+    "name": "Società Italiana di Endocrinologia e Diabetologia Pediatrica",
+    "short": "SIEDP",
+    "document": "Recommendations on diabetes in children and adolescents (exact title and year not remembered; year 0 means unknown)",
+    "year": 0,
+    "steps": [
+     "disease",
+     "goal"
+    ],
+    "relation": "Probably taken from ISPAD and ADA",
+    "sure": "guess"
+   },
+   {
+    "name": "Agenzia Italiana del Farmaco",
+    "short": "AIFA",
+    "document": "Nota 100 (prescription of SGLT2 inhibitors, GLP-1 receptor agonists and DPP-4 inhibitors in type 2 diabetes)",
+    "year": 2022,
+    "steps": [
+     "goal"
+    ],
+    "relation": "Regulatory document on reimbursed prescribing. It refers to HbA1c in relation to the individual therapeutic goal and does not define diagnosis. Probably draws on national and international guidelines; later amended.",
+    "sure": "probable"
+   },
+   {
+    "name": "Ministero della Salute",
+    "short": "Ministero della Salute",
+    "document": "Piano nazionale sulla malattia diabetica",
+    "year": 2013,
+    "steps": [],
+    "relation": "Organisational plan for diabetes care; as I remember, it does not set its own HbA1c thresholds and relies on the scientific societies. Approved around 2012-2013.",
+    "sure": "probable"
+   },
+   {
+    "name": "Società Italiana di Biochimica Clinica e Biologia Molecolare Clinica",
+    "short": "SIBioC",
+    "document": "Italian recommendations on standardisation and reporting of HbA1c, produced with the diabetes societies (exact title not remembered; year approximate)",
+    "year": 2010,
+    "steps": [
+     "normal",
+     "disease"
+    ],
+    "relation": "Mainly covers the method, IFCC traceability and reporting units; the steps listed are uncertain. Any clinical thresholds are probably taken from the international consensus and the diabetes societies. Relevant to the reference intervals printed on laboratory reports.",
+    "sure": "probable"
+   },
+   {
+    "name": "Società Italiana di Medicina Generale e delle Cure Primarie",
+    "short": "SIMG",
+    "document": "Guidance for general practitioners on type 2 diabetes (exact title and year not remembered; year 0 means unknown)",
+    "year": 0,
+    "steps": [
+     "disease",
+     "goal"
+    ],
+    "relation": "Probably adopts the SID-AMD values",
+    "sure": "guess"
+   }
+  ],
+  "words_to_search": [
+   "emoglobina glicata diagnosi diabete valori",
+   "emoglobina glicosilata valori di riferimento",
+   "HbA1c mmol/mol soglia diagnostica diabete",
+   "Standard italiani per la cura del diabete mellito AMD SID",
+   "linea guida la terapia del diabete mellito di tipo 2 SNLG ISS",
+   "linea guida la terapia del diabete mellito di tipo 1 AMD SID SIEDP",
+   "prediabete emoglobina glicata alto rischio di diabete",
+   "obiettivi glicemici HbA1c target terapeutico",
+   "Nota 100 AIFA emoglobina glicata",
+   "Piano nazionale sulla malattia diabetica Ministero della Salute",
+   "standardizzazione emoglobina glicata SIBioC IFCC",
+   "diabete scompensato emoglobina glicata"
+  ],
+  "remarks": "From memory, not checked. The main sources are the joint SID-AMD Standard italiani for diagnosis and the SID-AMD guidelines in the SNLG for treatment goals. I remember no Italian body that defines a formal 'danger' step for HbA1c. 'Mild or early form' is not a separate step in the Italian documents I remember; the nearest is the condition of increased risk. Goals are individualised and differ by type of diabetes, drugs used, age, frailty and pregnancy. Gestational diabetes in Italy is diagnosed by glucose testing, not by HbA1c. Italian reports use mmol/mol (IFCC), often with percent (NGSP/DCCT) alongside, so check the unit. Check whether the Standard italiani or the SNLG guidelines have newer editions."
+ }
+}

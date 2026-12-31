@@ -1,0 +1,103 @@
+{
+ "test": "apolipoprotein B",
+ "disease": "Cardiovascular Diseases",
+ "place": "IT",
+ "way": "memory",
+ "ai": "claude-opus-5-6 low",
+ "asked_on": "2026-12-31",
+ "usd": 0.021404,
+ "prompt_sha256": "a75ad61e0bb6f93b288ffe42140b9f29342346e0158b46135537a499d723d5ef",
+ "prompt": "From memory, without searching.\n\nTEST: apolipoprotein B\nDISEASE: Cardiovascular Diseases (MeSH D002318)\nPLACE: Italy. LANGUAGES: Italian.\n\nWhich medical bodies of this place set or adopt a value of this test for this disease? Name the society that represents the disease, the ministry or national agency for guidelines, and any other body whose value is used in practice.\n\nFor each: full name in the original language, short name, the document you remember, year, which steps it defines (normal, high normal, mild or early form, disease, danger, goal), whether the value is its own or taken from another body and from which, and how sure you are: \"sure\", \"probable\", \"guess\". Do not write any value and no web address: from memory they are often wrong. If you know nothing for this place, say so.\n\nAdd the exact words, in the languages of the place, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"bodies\": [{\"name\": \"\", \"short\": \"\", \"document\": \"\", \"year\": 0, \"steps\": [\"\"], \"relation\": \"\", \"sure\": \"\"}], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "bodies": [
+   {
+    "name": "Società Italiana di Cardiologia",
+    "short": "SIC",
+    "document": "Adozione e diffusione in Italia delle linee guida ESC/EAS sulle dislipidemie (traduzione italiana pubblicata, per quanto ricordo, sul Giornale Italiano di Cardiologia)",
+    "year": 2019,
+    "steps": [
+     "goal"
+    ],
+    "relation": "Taken from the European Society of Cardiology / European Atherosclerosis Society (ESC/EAS); apoB is a secondary goal by cardiovascular risk category, not an own Italian value",
+    "sure": "probable"
+   },
+   {
+    "name": "Associazione Nazionale Medici Cardiologi Ospedalieri",
+    "short": "ANMCO",
+    "document": "Documenti di consenso intersocietari su ipercolesterolemia e rischio cardiovascolare (titolo esatto e anno da verificare)",
+    "year": 2016,
+    "steps": [
+     "goal"
+    ],
+    "relation": "Taken from ESC/EAS; joint documents with other Italian societies, focused mainly on LDL cholesterol, with apoB in a secondary role if present",
+    "sure": "probable"
+   },
+   {
+    "name": "Società Italiana per lo Studio dell'Aterosclerosi",
+    "short": "SISA",
+    "document": "Documenti e raccomandazioni sulla gestione delle dislipidemie, in linea con ESC/EAS (titolo esatto e anno non ricordati)",
+    "year": 0,
+    "steps": [
+     "goal"
+    ],
+    "relation": "Taken from ESC/EAS; SISA is the Italian society for atherosclerosis and lipid disorders",
+    "sure": "probable"
+   },
+   {
+    "name": "Società Italiana di Biochimica Clinica e Biologia Molecolare Clinica",
+    "short": "SIBioC",
+    "document": "Raccomandazioni sulla refertazione del profilo lipidico e sui valori desiderabili nel referto di laboratorio (titolo esatto e anno da verificare)",
+    "year": 0,
+    "steps": [
+     "normal",
+     "goal"
+    ],
+    "relation": "Probably adapted from the European consensus of the European Atherosclerosis Society and the European Federation of Clinical Chemistry and Laboratory Medicine (EAS/EFLM) and from ESC/EAS; whether apoB has its own reporting limit is to be checked",
+    "sure": "guess"
+   },
+   {
+    "name": "Istituto Superiore di Sanità - Sistema Nazionale Linee Guida",
+    "short": "ISS-SNLG",
+    "document": "Progetto Cuore, carte del rischio cardiovascolare e punteggio individuale; the SNLG is the national repository for guidelines",
+    "year": 0,
+    "steps": [],
+    "relation": "National body for guidelines; I remember no apoB value of its own. The Progetto Cuore risk tools use total and HDL cholesterol, not apoB",
+    "sure": "probable"
+   },
+   {
+    "name": "Agenzia Italiana del Farmaco",
+    "short": "AIFA",
+    "document": "Nota 13 (rimborsabilità dei farmaci ipolipemizzanti)",
+    "year": 0,
+    "steps": [],
+    "relation": "National medicines agency; its reimbursement rule uses LDL cholesterol targets by risk level, derived from European guidelines. I remember no apoB value in it",
+    "sure": "probable"
+   },
+   {
+    "name": "European Society of Cardiology / European Atherosclerosis Society",
+    "short": "ESC/EAS",
+    "document": "2019 ESC/EAS Guidelines for the management of dyslipidaemias: lipid modification to reduce cardiovascular risk (in italiano: Linee guida ESC/EAS per il trattamento delle dislipidemie); a focused update followed in 2025",
+    "year": 2019,
+    "steps": [
+     "goal"
+    ],
+    "relation": "Own value; not an Italian body, but the source mostly used in Italian practice. Gives secondary apoB goals by risk category",
+    "sure": "sure"
+   }
+  ],
+  "words_to_search": [
+   "apolipoproteina B valori di riferimento",
+   "apolipoproteina B rischio cardiovascolare linee guida",
+   "ApoB obiettivo terapeutico rischio cardiovascolare molto alto",
+   "apoB target dislipidemie linee guida ESC/EAS italiano",
+   "linee guida ESC/EAS dislipidemie Giornale Italiano di Cardiologia",
+   "documento di consenso ANMCO ipercolesterolemia rischio cardiovascolare",
+   "SISA raccomandazioni dislipidemie apolipoproteina B",
+   "SIBioC refertazione profilo lipidico valori desiderabili apolipoproteina B",
+   "Sistema Nazionale Linee Guida dislipidemie prevenzione cardiovascolare",
+   "Nota 13 AIFA ipolipemizzanti",
+   "malattie cardiovascolari apolipoproteina B valori soglia"
+  ],
+  "remarks": "From memory only, nothing was searched. I do not recall any Italian body that sets its own apoB value for cardiovascular disease; practice appears to follow ESC/EAS. ApoB is a marker of risk and a secondary treatment goal, not a test that diagnoses cardiovascular disease, so I know of no steps for mild form, disease or danger. Italian laboratories often print their own reference interval, from the assay manufacturer or a population study, which differs from a treatment goal. A year of 0 means I do not remember the year; an empty steps list means I remember no apoB step from that body. Check whether the 2025 ESC/EAS focused update changed anything on apoB, and whether an Italian translation or newer Italian document exists."
+ }
+}

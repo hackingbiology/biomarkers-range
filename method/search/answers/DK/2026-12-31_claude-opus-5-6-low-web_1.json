@@ -1,0 +1,129 @@
+{
+ "ai": "claude-opus-5-6 low web",
+ "asked_on": "2026-12-31",
+ "prompt_file": "PROMPT.md",
+ "prompt_sha256": "7cc583038bc50ef524ebbe18eedbafa2a7b518cb478c78211480398f5a3badb0",
+ "prompt": "You are helping to map which countries of the European Union publish reference values for laboratory tests. Your answer will be checked by a program and by people. A false lead costs time; an honest \"not found\" is useful.\n\nCOUNTRY: Denmark (DK). LANGUAGES: Danish.\n\nQUESTION: is there, for ADULTS, a document valid beyond one single laboratory that gives reference intervals for blood tests in this country?\n\nSEARCH THE WEB in the languages of the country and in English. Do at least four different searches, one for each of these, and open the pages that look right:\n1. a law, order or standard of the ministry of health that gives the values or makes them mandatory;\n2. a recommendation or a common list of the national society of laboratory medicine, clinical chemistry or haematology;\n3. a national or multicentre study that measured the intervals in the population, including biobanks and national health surveys;\n4. an open data set, or a national catalogue of laboratory tests, that holds the values.\n\nKINDS, choose one for each document: mandatory_list, recommended_list, national_study, regional_study, open_data, survey_of_laboratories.\n\nRULES\n- Only documents that you opened, or whose summary you read in this session. Give the web address exactly.\n- Copy word for word one sentence, in the original language, that shows what the document is. No translation inside the quotation.\n- Say where the values come from: own population, routine data, another country, a handbook, the maker of the instrument, or \"not stated\".\n- A list of one hospital or one private laboratory does not count. If that is all there is, say so in \"remarks\".\n- Studies on children, on pregnancy, on animals do not count.\n- Do not write any reference value. We take the numbers from the document with a program.\n- If you find nothing, leave \"documents\" empty and list what you searched.\n\nANSWER with one JSON object and nothing else:\n{\"country\": \"DK\", \"documents\": [{\"kind\": \"\", \"title\": \"\", \"body\": \"\", \"year\": 0, \"url\": \"\", \"quote\": \"\", \"tests\": \"\", \"people\": \"\", \"origin\": \"\", \"opened\": true}], \"searches\": [\"the exact words of each search\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "country": "DK",
+  "documents": [
+   {
+    "kind": "recommended_list",
+    "title": "Ens referenceintervaller og harmoniserede resultater inden for klinisk biokemi i de nordiske lande - der er lys forude",
+    "body": "Dansk Selskab for Klinisk Biokemi (DSKB), Udvalget for Analysekvalitet; published in Ugeskrift for Læger",
+    "year": 2007,
+    "url": "https://ugeskriftet.dk/videnskab/ens-referenceintervaller-og-harmoniserede-resultater-inden-klinisk-biokemi-i-de-nordiske",
+    "quote": "Dansk Selskab for Klinisk Biokemi (DSKB) anbefaler, at de nye referenceintervaller",
+    "tests": "Common clinical biochemistry components of the NORIP project (Tabel 1) and enzymes (Tabel 2). The tables did not appear in the text I could read.",
+    "people": "3,034 healthy people aged 18 to 91, sampled by 102 laboratories in the Nordic countries",
+    "origin": "Nordic multicentre study (NORIP): own population in part, mostly other Nordic countries",
+    "opened": true
+   },
+   {
+    "kind": "national_study",
+    "title": "The Nordic Reference Interval Project 2000: recommended reference intervals for 25 common biochemical properties",
+    "body": "Nordic Reference Interval Project (NORIP); Rustad P, Felding P, Franzson L, et al.; Scandinavian Journal of Clinical & Laboratory Investigation 64(4):271-283",
+    "year": 2004,
+    "url": "https://lup.lub.lu.se/record/898862",
+    "quote": "reference intervals intended for common use in the Nordic countries",
+    "tests": "25 serum/plasma components, including ALT, albumin, alkaline phosphatase, amylase, calcium, cholesterol, glucose, iron, magnesium, potassium, sodium, triglycerides, urate",
+    "people": "Healthy adults, at least 25 per laboratory, balanced by gender and age, from 102 laboratories in five Nordic countries",
+    "origin": "Multinational Nordic population; a later Danish study says only 13% of the data came from Denmark, most from Finland and Sweden",
+    "opened": true
+   },
+   {
+    "kind": "national_study",
+    "title": "NORIP haematology study (exact title not seen): eight haematological quantities in adults in the five Nordic countries",
+    "body": "Nordic Reference Interval Project (NORIP); Nordin, Mårtensson, Swolin, Sandberg, Christensen, et al.; Scandinavian Journal of Clinical and Laboratory Investigation 64:385-398",
+    "year": 2004,
+    "url": "https://informahealthcare.com/doi/abs/10.1080/00365510410002797",
+    "quote": "For most variables the calculated reference intervals corresponded well with older and less well-defined reference intervals.",
+    "tests": "Eight haematological quantities in EDTA venous blood, including haemoglobin, leukocytes and MCV",
+    "people": "1,826 healthy men and women aged 18 to 90 in the five Nordic countries; 60 laboratories",
+    "origin": "Multinational Nordic population; about 13% of observations from Denmark, most from Finland and Sweden",
+    "opened": false
+   },
+   {
+    "kind": "regional_study",
+    "title": "Reference intervals for 12 clinical laboratory tests in a Danish population: The Lolland-Falster Health Study",
+    "body": "Lolland-Falster Health Study (LOFUS); Bruun-Rasmussen et al.; Scandinavian Journal of Clinical and Laboratory Investigation 81(2):104-111",
+    "year": 2021,
+    "url": "https://www.tandfonline.com/doi/full/10.1080/00365513.2020.1864833",
+    "quote": "the purpose of the present study was to establish 12 RIs widely used in clinical practice and compare these RIs with the NORIP RIs using same methodology",
+    "tests": "ALAT, albumin, alkaline phosphatase, bilirubin, creatinine, hemoglobin, HDL cholesterol, LDL cholesterol, iron, thrombocytes, total cholesterol, triglycerides",
+    "people": "2,154 healthy adults selected from 11,138 adults with blood data, in one rural region of Denmark",
+    "origin": "own population",
+    "opened": false
+   },
+   {
+    "kind": "regional_study",
+    "title": "Reference intervals for platelet large cell ratio, platelet distribution width, plateletcrit and standard haematological parameters determined on the Sysmex XN-10 in a cohort of 30,917 Danish blood donors",
+    "body": "Sandfeld-Paulsen et al.; Scandinavian Journal of Clinical and Laboratory Investigation 82(6)",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36111813/",
+    "quote": "the purpose of this study was to establish reference intervals for the platelet indices: platelet large cell ratio (P-LCR), platelet distribution width (PDW) and plateletcrit (PCT) in a large Scandinavian cohort",
+    "tests": "P-LCR, PDW, PCT; existing intervals for standard haematological parameters were verified",
+    "people": "30,917 Danish blood donors; recruiting centres not seen",
+    "origin": "own population (blood donors), one analyser model",
+    "opened": false
+   },
+   {
+    "kind": "regional_study",
+    "title": "Comparison of two automated assays of BTM (CTX and P1NP) and reference intervals in a Danish population",
+    "body": "Health2006 study; Jørgensen NR, Møllehave LT, Hansen YBL, et al.; Osteoporosis International 28:2103-2113",
+    "year": 2017,
+    "url": "https://link.springer.com/article/10.1007/s00198-017-4026-z",
+    "quote": "Comparison of two automated assays of BTM (CTX and P1NP) and reference intervals in a Danish population",
+    "tests": "CTX and P1NP (bone turnover markers), on two analysers",
+    "people": "2,308 fasting adults aged 24 to 76",
+    "origin": "own population",
+    "opened": false
+   },
+   {
+    "kind": "regional_study",
+    "title": "Effects of age and sex on osteocalcin and bone-specific alkaline phosphatase—reference intervals and confounders for two bone formation markers",
+    "body": "Health2006 study; Diemar et al.; Archives of Osteoporosis",
+    "year": 2020,
+    "url": "https://link.springer.com/article/10.1007/s11657-020-00715-6",
+    "quote": "Effects of age and sex on osteocalcin and bone-specific alkaline phosphatase—reference intervals and confounders for two bone formation markers",
+    "tests": "Osteocalcin and bone-specific alkaline phosphatase",
+    "people": "2,308 adults aged 24 to 76 from the general population",
+    "origin": "own population",
+    "opened": false
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Hæmoglobin - Lægehåndbogen på sundhed.dk (one page per test; index of about 130 blood tests at https://www.sundhed.dk/sundhedsfaglig/laegehaandbogen/undersoegelser-og-proever/klinisk-biokemi/blodproever/)",
+    "body": "Lægehåndbogen, sundhed.dk",
+    "year": 2024,
+    "url": "https://www.sundhed.dk/sundhedsfaglig/laegehaandbogen/undersoegelser-og-proever/klinisk-biokemi/blodproever/haemoglobin/",
+    "quote": "Der kan være forskelle i de angivne intervaller fra laboratorium til laboratorium",
+    "tests": "Haemoglobin on the page opened; a search summary also reports an interval on the glucose page. Other test pages were not checked.",
+    "people": "Adults aged 18 and over; study population not stated",
+    "origin": "not stated",
+    "opened": true
+   }
+  ],
+  "searches": [
+   "Sundhedsstyrelsen bekendtgørelse vejledning referenceintervaller blodprøver voksne nationale fælles referenceintervaller",
+   "Dansk Selskab for Klinisk Biokemi DSKB rekommandation fælles referenceintervaller NORIP voksne",
+   "Danish adults reference intervals blood tests population study Copenhagen General Population Study OR Danish health survey haematology biochemistry reference intervals",
+   "labterm NPU laboratoriemedicin national database referenceintervaller analyser Danmark laboratorievejledning åbne data",
+   "Nordic Reference Interval Project NORIP recommended reference intervals 25 common biochemical properties adults Denmark",
+   "Nordic Reference Interval Project haematology reference intervals adults Nevalainen 2004 Nordic countries recommended haemoglobin leukocytes",
+   "lægehåndbogen sundhed.dk referenceværdier blodprøver voksne referenceområde liste klinisk biokemi",
+   "referenceintervaller dansk multicenter undersøgelse voksne raske bloddonorer \"referenceinterval\" Danish Blood Donor Study reference intervals establishment Denmark",
+   "dskb.org nationale anbefalinger referenceintervaller harmonisering af referenceintervaller i Danmark DSKB arbejdsgruppe rapport",
+   "Danish blood donors 30,917 platelet indices reference intervals Sysmex XN PDW P-LCR PCT verification haematological parameters",
+   "effects of age and sex on osteocalcin and bone-specific alkaline phosphatase reference intervals Danish general population Health2006 PTH vitamin D CTX PINP",
+   "retsinformation bekendtgørelse referenceinterval blodprøver klinisk biokemi laboratorier krav Styrelsen for Patientsikkerhed Sundhedsdatastyrelsen",
+   "variation i referenceintervaller mellem danske laboratorier undersøgelse regioner hæmoglobin thyroidea TSH reference intervals Danish laboratories variation nationwide",
+   "\"Reference intervals for 12 clinical laboratory tests in a Danish population\" Lolland-Falster Health Study aim ALAT albumin bilirubin abstract",
+   "Region Sjælland regionale referenceintervaller klinisk biokemi dokumentportal fælles referenceintervaller liste voksne",
+   "Jørgensen 2017 Osteoporosis International \"reference intervals\" CTX P1NP Danish population Health2006 two automated platforms abstract",
+   "\"Regionale referenceintervaller\" Region Sjælland formål \"klinisk biokemiske afdelinger\" alfabetisk liste analyser referenceintervaller DokID 337796",
+   "\"Dansk Selskab for Klinisk Biokemi (DSKB) anbefaler, at de nye referenceintervaller\" indføres i Danmark sommeren 2006"
+  ],
+  "remarks": "SUMMARY: no law, order or ministry standard found, and no open data set holding the values. The best answer for adults is the DSKB recommendation to use the Nordic NORIP intervals. LIMITS OF THE EVIDENCE: 'opened': false means the page was blocked or not opened and I read only a search summary, so check those quotes against the page. The DSKB and NORIP quotes are word-for-word parts of longer sentences, because the reading tool cut them; the two bone-marker quotes are the article titles, because no abstract sentence could be copied. The LOFUS and blood donor quotes are also parts of sentences. DATES: the DSKB page gives 23 March 2007, but one search summary dates the article to August 2006, and the text speaks of introduction in summer 2006. A PDF of what appears to be the same article, which may hold the tables, is at https://content.ugeskriftet.dk/sites/default/files/scientific_article_files/2014-04//artikel_9215.pdf (downloaded but not readable with my tools). CLASSIFICATION: NORIP is multinational; 'national_study' is the nearest kind. For the blood donor and Health2006 studies, 'regional_study' is a cautious choice, since I did not confirm the recruitment area. Lægehåndbogen is a national clinical handbook, not a formal recommendation of a society, so 'recommended_list' is only the nearest kind. SUPPORTING PAPER, not listed: Ryberg-Nørholt et al. 2017 (https://pmc.ncbi.nlm.nih.gov/articles/PMC5575647/, opened) says the Danish haemoglobin intervals were changed in 2013 on the basis of the 2004 Nordic haematology study. LEADS NOT CONFIRMED: (1) Region Sjælland has a list 'Regionale referenceintervaller' for all its clinical biochemistry departments (http://dok.regionsjaelland.dk/view.aspx?DokID=337796); the page showed no content when opened, and the search summary mentions a version from 2018. (2) A NOBIDA-based study of thyrotropin and thyroid hormones in healthy adults (https://researchprofiles.ku.dk/en/publications/reference-intervals-for-thyreotropin-and-thyroid-hormones-for-hea/) was blocked. (3) The DSKB 2026 document on lipids and signal values (https://dskb.dk/wp-content/uploads/2026/10/Lipidsygdomme-og-signalvaerdier-for-lipidanalyser.pdf) was not readable; it may give decision values, not reference intervals. EXCLUDED: DSKB lists for children (2015) and pregnancy (2020); the DSKB 2017 guide, which explains how to establish intervals; a KL-6 study from one hospital (Lillebaelt). The search summaries on the NPU/Labterm database describe codes for tests and showed no reference intervals."
+ }
+}

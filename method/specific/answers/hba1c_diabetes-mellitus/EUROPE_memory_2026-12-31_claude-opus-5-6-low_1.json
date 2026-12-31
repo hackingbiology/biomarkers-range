@@ -1,0 +1,136 @@
+{
+ "test": "HbA1c",
+ "disease": "Diabetes Mellitus",
+ "place": "EUROPE",
+ "way": "memory",
+ "ai": "claude-opus-5-6 low",
+ "asked_on": "2026-12-31",
+ "usd": 0.022348,
+ "prompt_sha256": "9f685f472cfbae31a38890ad2716fd4f3d929cf0f9ddc2996245a61302dcd617",
+ "prompt": "From memory, without searching.\n\nTEST: HbA1c\nDISEASE: Diabetes Mellitus (MeSH D003920)\nPLACE: Europe as a whole: European societies and the European Union, not single countries. LANGUAGES: English.\n\nWhich medical bodies of this place set or adopt a value of this test for this disease? Name the society that represents the disease, the ministry or national agency for guidelines, and any other body whose value is used in practice.\n\nFor each: full name in the original language, short name, the document you remember, year, which steps it defines (normal, high normal, mild or early form, disease, danger, goal), whether the value is its own or taken from another body and from which, and how sure you are: \"sure\", \"probable\", \"guess\". Do not write any value and no web address: from memory they are often wrong. If you know nothing for this place, say so.\n\nAdd the exact words, in the languages of the place, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"bodies\": [{\"name\": \"\", \"short\": \"\", \"document\": \"\", \"year\": 0, \"steps\": [\"\"], \"relation\": \"\", \"sure\": \"\"}], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "bodies": [
+   {
+    "name": "European Association for the Study of Diabetes",
+    "short": "EASD",
+    "document": "Management of hyperglycaemia in type 2 diabetes: consensus report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD)",
+    "year": 2022,
+    "steps": [
+     "goal"
+    ],
+    "relation": "Own value, set jointly with the ADA; does not define diagnostic steps",
+    "sure": "sure"
+   },
+   {
+    "name": "European Association for the Study of Diabetes",
+    "short": "EASD",
+    "document": "The management of type 1 diabetes in adults: consensus report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD)",
+    "year": 2021,
+    "steps": [
+     "goal"
+    ],
+    "relation": "Joint with the ADA; goals largely in line with the ADA Standards of Care; diagnostic criteria, where mentioned, follow ADA/WHO",
+    "sure": "probable"
+   },
+   {
+    "name": "European Society of Cardiology",
+    "short": "ESC",
+    "document": "2023 ESC Guidelines for the management of cardiovascular disease in patients with diabetes",
+    "year": 2023,
+    "steps": [
+     "high normal",
+     "disease",
+     "goal"
+    ],
+    "relation": "Diagnostic steps taken from WHO and ADA; goal is the ESC's own recommendation, based on trials and close to ADA/EASD",
+    "sure": "sure"
+   },
+   {
+    "name": "European Society of Cardiology, with the European Association for the Study of Diabetes",
+    "short": "ESC/EASD",
+    "document": "2019 ESC Guidelines on diabetes, pre-diabetes, and cardiovascular diseases developed in collaboration with the EASD",
+    "year": 2019,
+    "steps": [
+     "high normal",
+     "disease",
+     "goal"
+    ],
+    "relation": "Diagnostic steps taken from WHO and ADA; goal is a joint recommendation; replaced by the 2023 ESC guidelines",
+    "sure": "sure"
+   },
+   {
+    "name": "International Diabetes Federation Europe",
+    "short": "IDF Europe",
+    "document": "No separate European value document remembered; uses the global IDF guidance, such as the IDF Clinical Practice Recommendations for Managing Type 2 Diabetes in Primary Care",
+    "year": 2017,
+    "steps": [
+     "disease",
+     "goal"
+    ],
+    "relation": "Taken from the global IDF, whose diagnostic value follows WHO",
+    "sure": "probable"
+   },
+   {
+    "name": "World Health Organization",
+    "short": "WHO",
+    "document": "Use of Glycated Haemoglobin (HbA1c) in the Diagnosis of Diabetes Mellitus: abbreviated report of a WHO consultation",
+    "year": 2011,
+    "steps": [
+     "disease"
+    ],
+    "relation": "Own value; global body, not a European one, but its diagnostic value is widely used in Europe; it did not set an HbA1c value for intermediate hyperglycaemia",
+    "sure": "sure"
+   },
+   {
+    "name": "American Diabetes Association",
+    "short": "ADA",
+    "document": "Standards of Care in Diabetes (updated every year; the year given is one edition remembered)",
+    "year": 2024,
+    "steps": [
+     "normal",
+     "high normal",
+     "disease",
+     "goal"
+    ],
+    "relation": "Own value; not a European body, but cited by European societies, especially for the prediabetes step",
+    "sure": "sure"
+   },
+   {
+    "name": "European Society of Endocrinology, with the Endocrine Society",
+    "short": "ESE",
+    "document": "Treatment of Diabetes in Older Adults: An Endocrine Society Clinical Practice Guideline, which I recall as co-sponsored by the ESE",
+    "year": 2019,
+    "steps": [
+     "goal"
+    ],
+    "relation": "Value set by the Endocrine Society (United States); the ESE role is co-sponsorship",
+    "sure": "probable"
+   },
+   {
+    "name": "European Diabetes Working Party for Older People",
+    "short": "EDWPOP",
+    "document": "European Diabetes Working Party for Older People 2011 clinical guidelines for type 2 diabetes mellitus",
+    "year": 2011,
+    "steps": [
+     "goal"
+    ],
+    "relation": "Own goals for older and frail people; may be out of date",
+    "sure": "probable"
+   }
+  ],
+  "words_to_search": [
+   "HbA1c diagnosis of diabetes European guideline",
+   "glycated haemoglobin diagnostic criteria diabetes Europe",
+   "HbA1c target type 2 diabetes EASD ADA consensus report",
+   "management of hyperglycaemia in type 2 diabetes EASD",
+   "type 1 diabetes in adults EASD ADA consensus report glycaemic targets",
+   "ESC Guidelines cardiovascular disease diabetes HbA1c",
+   "pre-diabetes HbA1c ESC EASD",
+   "WHO HbA1c diagnosis of diabetes mellitus 2011",
+   "IDF Europe HbA1c recommendations",
+   "HbA1c mmol/mol IFCC diabetes cut-off",
+   "European Diabetes Working Party for Older People HbA1c"
+  ],
+  "remarks": "All from memory and not checked; confirm documents and years, and look for newer versions. I know of no European Union ministry or agency that sets a clinical HbA1c value for diabetes: health care guidelines are mainly a national matter. The European Medicines Agency (EMA) has a guideline on medicines for diabetes that uses HbA1c as a trial endpoint, but this is not a clinical diagnostic value. EASD is the main European scientific society for the disease; IDF Europe is the federation of national diabetes associations. I remember no HbA1c 'danger' step from any of these bodies; acute danger is normally defined by glucose and ketones. HbA1c may be reported in % (NGSP) or mmol/mol (IFCC), so check the unit. The steps 'normal' and 'high normal' are my mapping: the documents usually speak of normal and of prediabetes or intermediate hyperglycaemia."
+ }
+}

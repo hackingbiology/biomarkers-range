@@ -18,7 +18,7 @@ RULES
 - Each row needs a document that you opened: title, body, year, exact web address, and a sentence copied word for word, in the original language, that contains the number.
 - Copy numbers and units as written. Do not convert, round or average. Keep "below" and "or less" apart.
 - "relation": "own value", "adopts the value of X" or "not stated". Look for it: two equal values are not two confirmations if one copied the other.
-- "step": one of normal, high_normal, low_normal, mild, disease, danger, goal. A goal for people who are ill is never a normal value.
+- "step": one of normal, high_normal, low_normal, mild, risk_factor, disease, danger, goal. A value that only raises the risk of a disease measured by something else (for example lipoprotein(a) for heart disease) is a risk_factor, not a mild form. A goal for people who are ill is never a normal value.
 - "mild_means", only for a mild step: risk_of_disease, disease_without_symptoms, or band_only.
 - If the test is part of the cholesterol panel, look also for apolipoprotein B and lipoprotein(a), in rows of their own.
 - If a page refuses you, name it in "refused" and use another official source. No row from memory.

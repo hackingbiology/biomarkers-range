@@ -1,0 +1,62 @@
+{
+ "ai": "claude-opus-5-6 low web",
+ "asked_on": "2026-12-31",
+ "prompt_file": "PROMPT.md",
+ "prompt_sha256": "6432ed9b6149321e2e7ed33c9eaac1f43538d440264987f7f0628e7f41b9641f",
+ "prompt": "You are helping to map which countries of the European Union publish reference values for laboratory tests. Your answer will be checked by a program and by people. A false lead costs time; an honest \"not found\" is useful.\n\nCOUNTRY: Belgium (BE). LANGUAGES: French, Dutch.\n\nQUESTION: is there, for ADULTS, a document valid beyond one single laboratory that gives reference intervals for blood tests in this country?\n\nSEARCH THE WEB in the languages of the country and in English. Do at least four different searches, one for each of these, and open the pages that look right:\n1. a law, order or standard of the ministry of health that gives the values or makes them mandatory;\n2. a recommendation or a common list of the national society of laboratory medicine, clinical chemistry or haematology;\n3. a national or multicentre study that measured the intervals in the population, including biobanks and national health surveys;\n4. an open data set, or a national catalogue of laboratory tests, that holds the values.\n\nKINDS, choose one for each document: mandatory_list, recommended_list, national_study, regional_study, open_data, survey_of_laboratories.\n\nRULES\n- Only documents that you opened, or whose summary you read in this session. Give the web address exactly.\n- Copy word for word one sentence, in the original language, that shows what the document is. No translation inside the quotation.\n- Say where the values come from: own population, routine data, another country, a handbook, the maker of the instrument, or \"not stated\".\n- A list of one hospital or one private laboratory does not count. If that is all there is, say so in \"remarks\".\n- Studies on children, on pregnancy, on animals do not count.\n- Do not write any reference value. We take the numbers from the document with a program.\n- If you find nothing, leave \"documents\" empty and list what you searched.\n\nANSWER with one JSON object and nothing else:\n{\"country\": \"BE\", \"documents\": [{\"kind\": \"\", \"title\": \"\", \"body\": \"\", \"year\": 0, \"url\": \"\", \"quote\": \"\", \"tests\": \"\", \"people\": \"\", \"origin\": \"\", \"opened\": true}], \"searches\": [\"the exact words of each search\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "country": "BE",
+  "documents": [
+   {
+    "kind": "national_study",
+    "title": "Reference values of trace elements in blood and/or plasma in adults living in Belgium",
+    "body": "Hoet P, Jacquerye C, Deumer G, Lison D, Haufroid V (UCLouvain); Clinical Chemistry and Laboratory Medicine 59(4)",
+    "year": 2021,
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ext_id:33085632&resultType=core&format=json",
+    "quote": "Reference values were established with high confidence for AsT, Cd, Cu, HgT, Mn, Mo, Pb, Sn, Se, Tl and Zn.",
+    "tests": "Trace elements in blood and/or plasma only: 18 studied, 11 with reference values set with high confidence (total As, Cd, Cu, total Hg, Mn, Mo, Pb, Sn, Se, Tl, Zn). No routine chemistry or haematology.",
+    "people": "Adults living in Belgium: 178 males and 202 females, recruited by an a priori selection procedure",
+    "origin": "own population",
+    "opened": false
+   },
+   {
+    "kind": "regional_study",
+    "title": "BMH-Wal phase 3: synthèse de l'élaboration des valeurs de référence (title reconstructed from the file name, to be checked)",
+    "body": "ISSeP (Institut scientifique de service public), Wallonia; blood metals report with Sciensano",
+    "year": 2025,
+    "url": "https://www.issep.be/wp-content/uploads/Synthese_Elaboration-Val-Ref_BMH-Wal-3_VF.pdf",
+    "quote": "Entre avril et août 2023, 302 adultes de 40 à 59 ans, répartis sur les cinq provinces wallonnes, ont participé à la phase 3 du projet BMH-Wal.",
+    "tests": "Environmental exposure markers; in blood, cadmium, lead and mercury. The values are upper exposure reference values (95th percentile, RV95), not two-sided clinical reference intervals.",
+    "people": "302 adults aged 40-59 in the five Walloon provinces",
+    "origin": "own population",
+    "opened": false
+   }
+  ],
+  "searches": [
+   "arrêté royal agrément laboratoires biologie clinique valeurs de référence Sciensano directive pratique Belgique",
+   "Belgische referentiewaarden klinische biologie harmonisatie referentie-intervallen volwassenen aanbeveling RBSLM BVKB",
+   "reference intervals Belgian adult population multicentre study blood serum laboratory Belgium",
+   "Belgium open data laboratory tests catalogue reference ranges LOINC RETAM eHealth référentiel valeurs de référence biologie clinique",
+   "Sciensano enquête valeurs de référence laboratoires belges évaluation externe de la qualité intervalles de référence hématologie chimie",
+   "Belgian Health Examination Survey reference values biomarkers adults BELHES reference intervals",
+   "enquête Sciensano EEQ valeurs de référence utilisées par les laboratoires belges hémoglobine leucocytes TSH \"valeurs de référence\" rapport global",
+   "Belgium reference intervals healthy adults haematology lymphocyte subsets OR thyroid OR testosterone OR ferritin Belgian population established Flanders Asklepios SIBLOS",
+   "Belgian laboratories harmonization reference intervals indirect method big data multicentre Belgium clinical chemistry common reference intervals",
+   "aanvragen van laboratoriumtests door huisartsen Domus Medica richtlijn referentiewaarden bloedonderzoek volwassenen België",
+   "arrêté royal 3 décembre 1999 agrément laboratoires de biologie clinique \"valeurs de référence\" protocole article",
+   "verification of manufacturer reference intervals Abbott Alinity healthy Belgian subjects Liège Cavalier",
+   "\"Belgian\" \"reference values\" blood healthy adults study \"living in Belgium\" OR \"Belgian population\" vitamins OR hormones OR haematology OR immunoglobulins pubmed",
+   "valeurs de référence sang adultes population belge étude multicentrique hématologie biochimie laboratoires Wallonie Bruxelles biomonitoring ISSeP",
+   "Vlaams humaan biomonitoringsprogramma referentiewaarden volwassenen bloed lood cadmium steunpunt milieu en gezondheid",
+   "Hoet Jacquerye Deumer Lison Haufroid \"Reference values of trace elements in blood and/or plasma in adults living in Belgium\" abstract",
+   "BMH-WAL3 \"Cadmium, plomb et mercure dans le sang chez les adultes de 40 à 59\" ans valeurs de référence Sciensano ISSeP population wallonne",
+   "Vlaams Humaan Biomonitoringsprogramma 2007-2011 referentiewaarden volwassenen 20-40 jaar bloed serum biomerkers \"referentiewaarden\"",
+   "Synthèse élaboration valeurs de référence BMH-Wal 3 adultes 40-59 ans sang PFAS plomb \"valeurs de référence\" population wallonne ISSeP",
+   "phosphatidylethanol PEth reference values Belgian population nationwide microsampling study Vandenbroucke Stove Food Consumption Survey adults age",
+   "\"De referentiewaarden werden bekomen door de meetresultaten van alle deelnemers\" volwassenen Vlaams Humaan Biomonitoringprogramma brochure volwassenen 50-65 jaar",
+   "thiamine status Belgian adults volumetric absorptive microsampling nation-wide cross-sectional survey reference interval thiamine diphosphate whole blood",
+   "Europe PMC API query (fetched, not a web search): (TITLE:\"reference intervals\" OR TITLE:\"reference values\" OR TITLE:\"reference ranges\") AND (TITLE:Belgium OR TITLE:Belgian OR TITLE:Flemish OR ABSTRACT:Belgium OR ABSTRACT:Belgian)"
+  ],
+  "remarks": "MAIN RESULT: no national list, mandatory or recommended, of adult reference intervals for routine blood tests (haematology, clinical chemistry) was found for Belgium. The two documents listed cover trace elements or environmental exposure only. This means 'not found', not 'proved absent'. READING LIMITS: 'opened' is false for both documents because neither full text was read. For Hoet, only the abstract was read, through the Europe PMC record at the URL given; the article is DOI 10.1515/cclm-2020-1019, PMID 33085632, online October 2020. For BMH-Wal 3, the ISSeP PDF did not open (connection error); its details and quotation come from search result summaries, so check the quotation, title and year against the PDF. The related blood metals report is https://www.issep.be/wp-content/uploads/Rapport-valeurs-de-reference-metaux-sanguins-Sciensano.pdf (also not opened). 1. LAW: the royal decree of 3 December 1999 governs the approval of clinical biology laboratories, but its text was not read. Sciensano's Directive pratique version 4 (https://sciensano.be/sites/default/files/directive_pratique_de_biologie_clinique_-_version_4.pdf) was fetched but its text could not be extracted, so whether it says anything on reference values is unknown. 2. SOCIETIES: no common list from a Belgian society was found. The Domus Medica guideline on laboratory tests for general practitioners was unreadable as a PDF; according to a search summary, its anaemia recommendation refers to the laboratory's own reference values. 3. STUDIES, seen but not listed: (a) PEth, an alcohol marker, in the Belgian population, 2026, https://pmc.ncbi.nlm.nih.gov/articles/PMC13264116/: national and in adults 18+, but the page reader reported medians and maxima only, no percentile limits; (b) serum PTH in 439 healthy subjects from France and Belgium, 2018, DOI 10.1016/j.clinbiochem.2018.02.019: mixed countries, and the age index terms include adolescents; (c) PTH/vitamin D in 261 healthy adults, 2012, PMID 22066864: one Brussels hospital; (d) androstanediol glucuronide, 2019, PMID 30625341: one Liège laboratory, includes children; (e) Alinity ci verification, Liège, 2019, https://orbi.uliege.be/handle/2268/244866: one centre checking the manufacturer's intervals; (f) 1994 review of trace elements in blood, serum and urine of the Belgian population, PMID 7839125: ages not stated in the abstract, old; (g) the Flemish human biomonitoring programme 2007-2011, https://docs.vlaamsparlement.be/docs/biblio/opendigibib/monografie/2011/567_biomonitoring.pdf: search summaries mention reference values per age group including adults 20-40, but the file was too large to open, so check it by hand as a possible regional_study for exposure markers. No reference intervals from the Belgian Health Examination Survey (BELHES 2018) were found. 4. CATALOGUE: ReTaM, the national laboratory code table, is a subset of LOINC codes; no evidence was found that it holds reference values, but its download files were not opened. SURVEYS: Sciensano external quality reports appeared, but no survey of the reference intervals used by laboratories for blood tests was found; according to a search summary, the 2019 urine chemistry report touches the subject, for urine only. SINGLE LABORATORY LISTS: such lists exist (for example the UZA lab guide) and were excluded under the rules."
+ }
+}

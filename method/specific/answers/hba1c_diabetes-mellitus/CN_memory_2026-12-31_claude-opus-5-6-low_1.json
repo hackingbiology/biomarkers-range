@@ -1,0 +1,148 @@
+{
+ "test": "HbA1c",
+ "disease": "Diabetes Mellitus",
+ "place": "CN",
+ "way": "memory",
+ "ai": "claude-opus-5-6 low",
+ "asked_on": "2026-12-31",
+ "usd": 0.026816000000000003,
+ "prompt_sha256": "6e8ad42f432a4b6415621934e7ec505527e059a8f23580f9dad118a9ed2996eb",
+ "prompt": "From memory, without searching.\n\nTEST: HbA1c\nDISEASE: Diabetes Mellitus (MeSH D003920)\nPLACE: China. LANGUAGES: Chinese, English.\n\nWhich medical bodies of this place set or adopt a value of this test for this disease? Name the society that represents the disease, the ministry or national agency for guidelines, and any other body whose value is used in practice.\n\nFor each: full name in the original language, short name, the document you remember, year, which steps it defines (normal, high normal, mild or early form, disease, danger, goal), whether the value is its own or taken from another body and from which, and how sure you are: \"sure\", \"probable\", \"guess\". Do not write any value and no web address: from memory they are often wrong. If you know nothing for this place, say so.\n\nAdd the exact words, in the languages of the place, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"bodies\": [{\"name\": \"\", \"short\": \"\", \"document\": \"\", \"year\": 0, \"steps\": [\"\"], \"relation\": \"\", \"sure\": \"\"}], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "bodies": [
+   {
+    "name": "中华医学会糖尿病学分会",
+    "short": "CDS (Chinese Diabetes Society)",
+    "document": "中国2型糖尿病防治指南(2020年版)",
+    "year": 2021,
+    "steps": [
+     "disease",
+     "goal"
+    ],
+    "relation": "Diagnostic use of HbA1c adopted from WHO (2011) and in line with ADA, conditional on standardised laboratory methods and quality control; the treatment goal is the society's own recommendation, supported by Chinese and international evidence. As I remember, it does not formally define prediabetes by HbA1c.",
+    "sure": "sure"
+   },
+   {
+    "name": "中华医学会糖尿病学分会",
+    "short": "CDS (Chinese Diabetes Society)",
+    "document": "中国糖尿病防治指南(2024版)",
+    "year": 2025,
+    "steps": [
+     "disease",
+     "goal"
+    ],
+    "relation": "Successor to the 2020 edition, widened from type 2 diabetes to diabetes in general; diagnostic value adopted from WHO/ADA, goal set by the society with individualisation. Whether it adds an HbA1c step for prediabetes should be checked.",
+    "sure": "probable"
+   },
+   {
+    "name": "中华医学会糖尿病学分会",
+    "short": "CDS (Chinese Diabetes Society)",
+    "document": "中国2型糖尿病防治指南(2017年版)",
+    "year": 2018,
+    "steps": [
+     "goal"
+    ],
+    "relation": "Earlier edition, superseded. As I remember, HbA1c was discussed but not yet formally adopted as a main diagnostic criterion; goal set by the society.",
+    "sure": "probable"
+   },
+   {
+    "name": "中华人民共和国国家卫生健康委员会",
+    "short": "国家卫生健康委 / NHC (formerly 卫生部, 国家卫生计生委)",
+    "document": "Health industry standard on diagnosis of diabetes (WS 397, 糖尿病筛查和诊断)",
+    "year": 2012,
+    "steps": [
+     "disease"
+    ],
+    "relation": "National ministry standard, based mainly on WHO glucose criteria. I am not sure that it accepts HbA1c for diagnosis, nor whether it has been revised or replaced.",
+    "sure": "guess"
+   },
+   {
+    "name": "国家卫生健康委员会临床检验中心",
+    "short": "国家卫健委临检中心 / NCCL",
+    "document": "糖化血红蛋白 external quality assessment (室间质量评价) and standardisation programme; related health industry standard on HbA1c measurement (WS/T 461, 糖化血红蛋白检测)",
+    "year": 2015,
+    "steps": [],
+    "relation": "Governs measurement quality and traceability to IFCC/NGSP rather than clinical steps; relevant because diagnostic use depends on standardised methods. The laboratory standard may mention a reference interval, which should be checked.",
+    "sure": "probable"
+   },
+   {
+    "name": "国家基层糖尿病防治管理办公室",
+    "short": "国家基层糖尿病防治管理办公室 (National Office for Primary Diabetes Care)",
+    "document": "国家基层糖尿病防治管理指南(2022)",
+    "year": 2022,
+    "steps": [
+     "disease",
+     "goal"
+    ],
+    "relation": "Primary care guideline issued together with the Chinese Diabetes Society; values taken from the CDS guideline.",
+    "sure": "probable"
+   },
+   {
+    "name": "中华医学会内分泌学分会",
+    "short": "CSE (Chinese Society of Endocrinology)",
+    "document": "中国成人2型糖尿病患者糖化血红蛋白控制目标及达标策略专家共识",
+    "year": 2020,
+    "steps": [
+     "goal"
+    ],
+    "relation": "Expert consensus with individualised goals by age, duration, complications and hypoglycaemia risk; own consensus drawing on Chinese and international guidelines. An earlier consensus on HbA1c goals dates from about 2011.",
+    "sure": "probable"
+   },
+   {
+    "name": "国家老年医学中心, 中华医学会老年医学分会, 中国老年保健协会糖尿病专业委员会",
+    "short": "National Center of Gerontology and partner societies",
+    "document": "中国老年糖尿病诊疗指南(2021年版), with a later 2024 edition",
+    "year": 2021,
+    "steps": [
+     "disease",
+     "goal"
+    ],
+    "relation": "Diagnostic value follows WHO/CDS; goals for older adults are graded by health status, similar in approach to ADA.",
+    "sure": "probable"
+   },
+   {
+    "name": "World Health Organization (世界卫生组织)",
+    "short": "WHO",
+    "document": "Use of Glycated Haemoglobin (HbA1c) in the Diagnosis of Diabetes Mellitus",
+    "year": 2011,
+    "steps": [
+     "disease"
+    ],
+    "relation": "Foreign source body, not a body of China; origin of the diagnostic value adopted by the CDS.",
+    "sure": "sure"
+   },
+   {
+    "name": "American Diabetes Association (美国糖尿病学会)",
+    "short": "ADA",
+    "document": "Standards of Care in Diabetes (yearly)",
+    "year": 2010,
+    "steps": [
+     "high normal",
+     "disease",
+     "goal"
+    ],
+    "relation": "Foreign source body, not a body of China; its prediabetes range is often quoted in Chinese practice, laboratory reports and research. The year given is when it adopted HbA1c for diagnosis.",
+    "sure": "sure"
+   }
+  ],
+  "words_to_search": [
+   "糖化血红蛋白 糖尿病 诊断标准",
+   "糖化血红蛋白 诊断切点 中国人群",
+   "糖化血红蛋白 控制目标 专家共识",
+   "糖化血红蛋白 糖尿病前期",
+   "糖化血红蛋白 参考区间",
+   "HbA1c 糖尿病 诊断 指南",
+   "中国糖尿病防治指南 2024版",
+   "中国2型糖尿病防治指南 2020年版",
+   "中华医学会糖尿病学分会 指南 糖化血红蛋白",
+   "国家基层糖尿病防治管理指南 2022",
+   "中国老年糖尿病诊疗指南 糖化血红蛋白",
+   "国家卫生健康委 糖尿病 诊疗 标准 糖化血红蛋白",
+   "WS/T 461 糖化血红蛋白检测",
+   "Chinese Diabetes Society guideline HbA1c diagnosis",
+   "China HbA1c cutoff diabetes diagnosis Chinese adults",
+   "HbA1c target Chinese adults type 2 diabetes expert consensus"
+  ],
+  "remarks": "From memory only, nothing checked. The leading body for this disease in China is the Chinese Diabetes Society; start with its newest guideline and confirm the edition in force. Points to check: (1) whether the newest guideline defines prediabetes by HbA1c, since Chinese practice has relied on fasting and 2-hour glucose for this; (2) the status, numbers and years of the WS and WS/T standards; (3) exact publication years, as the edition year in a title often differs from the year of publication. I recall no body setting an HbA1c danger step; acute danger is normally defined by glucose, ketones and clinical state. Normal ranges on reports often come from the laboratory or the test maker. Hong Kong, Macau and Taiwan have separate bodies and are not covered here."
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "ai": "claude-opus-5-6 low web",
+ "asked_on": "2026-12-31",
+ "prompt_file": "PROMPT.md",
+ "prompt_sha256": "9d97d2f1ccaf3ee1f8417caaf900c081b51607ac0343e64745bcb21b9d5322fd",
+ "prompt": "You are helping to map which countries of the European Union publish reference values for laboratory tests. Your answer will be checked by a program and by people. A false lead costs time; an honest \"not found\" is useful.\n\nCOUNTRY: Liechtenstein (LI). LANGUAGES: German.\n\nQUESTION: is there, for ADULTS, a document valid beyond one single laboratory that gives reference intervals for blood tests in this country?\n\nSEARCH THE WEB in the languages of the country and in English. Do at least four different searches, one for each of these, and open the pages that look right:\n1. a law, order or standard of the ministry of health that gives the values or makes them mandatory;\n2. a recommendation or a common list of the national society of laboratory medicine, clinical chemistry or haematology;\n3. a national or multicentre study that measured the intervals in the population, including biobanks and national health surveys;\n4. an open data set, or a national catalogue of laboratory tests, that holds the values.\n\nKINDS, choose one for each document: mandatory_list, recommended_list, national_study, regional_study, open_data, survey_of_laboratories.\n\nRULES\n- Only documents that you opened, or whose summary you read in this session. Give the web address exactly.\n- Copy word for word one sentence, in the original language, that shows what the document is. No translation inside the quotation.\n- Say where the values come from: own population, routine data, another country, a handbook, the maker of the instrument, or \"not stated\".\n- A list of one hospital or one private laboratory does not count. If that is all there is, say so in \"remarks\".\n- Studies on children, on pregnancy, on animals do not count.\n- Do not write any reference value. We take the numbers from the document with a program.\n- If you find nothing, leave \"documents\" empty and list what you searched.\n\nANSWER with one JSON object and nothing else:\n{\"country\": \"LI\", \"documents\": [{\"kind\": \"\", \"title\": \"\", \"body\": \"\", \"year\": 0, \"url\": \"\", \"quote\": \"\", \"tests\": \"\", \"people\": \"\", \"origin\": \"\", \"opened\": true}], \"searches\": [\"the exact words of each search\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "country": "LI",
+  "documents": [
+   {
+    "kind": "national_study",
+    "title": "Title of the individual abstract not found. It is a poster abstract on liver tests from the GAPP cohort, in the collection \"Reference Intervals: Direct/Indirect; population vs personal reference intervals\"",
+    "body": "Clinical Chemistry and Laboratory Medicine (CCLM), vol. 63, special supplement (EuroMedLab 2025 abstracts); authors not confirmed",
+    "year": 2025,
+    "url": "https://www.degruyterbrill.com/document/doi/10.1515/cclm-2025-8066/html",
+    "quote": "RI for gamma-glutamyl transferase (GGT), total bilirubin (TBIL), and alkaline phosphatase (ALP) were determined according to Clinical Laboratory Standards Institute (CLSI) EP28-A3c guidelines.",
+    "tests": "Gamma-glutamyl transferase, total bilirubin, alkaline phosphatase",
+    "people": "Healthy Caucasian women aged 25 to 41 years living in Liechtenstein; compared with healthy participants of the same age with Latin American ancestry who had immigrated to Liechtenstein. No intervals for men or other ages were seen. Number of persons not confirmed.",
+    "origin": "own population",
+    "opened": false
+   }
+  ],
+  "searches": [
+   "Liechtenstein Verordnung Gesetz Referenzwerte Laboruntersuchungen Blut Amt für Gesundheit Analysenliste",
+   "Schweizerische Gesellschaft für Klinische Chemie SGKC Referenzintervalle Empfehlung Erwachsene Schweiz Liechtenstein Labor",
+   "Liechtenstein reference intervals adults population study blood laboratory GAPP study Principality of Liechtenstein",
+   "Liechtenstein Laborkatalog Referenzwerte Open Data Laboranalysen Landesspital Labor Risch Referenzbereiche",
+   "Risch reference intervals seniors Switzerland Liechtenstein SENIORLAB study healthy adults haematology clinical chemistry",
+   "GAPP study Liechtenstein reference intervals gamma-glutamyl transferase bilirubin alkaline phosphatase healthy women aged 25 to 41 years CLSI EP28-A3c",
+   "\"Liechtenstein\" \"reference intervals\" GAPP young healthy adults Risch Aeschbacher Conen Risch hematology troponin cystatin C HbA1c thyroid",
+   "Referenzintervalle Bevölkerung Fürstentum Liechtenstein Studie Erwachsene Labormedizin Private Universität UFL Dissertation Referenzbereiche",
+   "GAPP study \"Principality of Liechtenstein\" reference intervals Caucasian women Latin American immigrants alkaline phosphatase Risch",
+   "forschungsportal.ufl.li reference intervals Risch Liechtenstein adults GAPP study \"reference intervals\" soluble transferrin receptor vitamin B12 copeptin creatinine",
+   "\"GAPP\" \"living in Liechtenstein\" healthy Caucasian women \"four biological grandparents\" Latin American reference intervals GGT bilirubin ALP abstract title authors EuroMedLab 2025",
+   "forschungsportal.ufl.li Referenzintervalle GAPP Studie lateinamerikanische Frauen Liechtenstein Leberwerte Risch"
+  ],
+  "remarks": "Only one narrow lead was found: three liver tests, with intervals from women aged 25 to 41. No general list for adults was found. CHECK THE LEAD BY HAND: the publisher's page refused access (HTTP 405), so I read only search summaries of it. The quotation comes from such a summary and must be compared with the original. The page holds many abstracts from other countries, so a program must take only the GAPP/Liechtenstein one. LAW: no Liechtenstein law, order or standard giving reference values was found. The state's analysis list (https://www.llv.li/en/individuals/health-care-and-care/insurance/health-insurance/analysis-list) is, according to a search summary, a health insurance tariff list based on the Swiss Analysenliste. When I opened the page, only navigation text was readable, so I could not confirm that it holds no intervals. SOCIETY: no recommendation or common list from a Liechtenstein society was found, and none from the Swiss society (SGKC) appeared in the one search made for it. NOT COUNTED: two SENIORLAB papers, on platelets (https://pmc.ncbi.nlm.nih.gov/articles/PMC7564319/) and ferritin (https://www.mdpi.com/2077-0383/15/8/3135), both opened. They give intervals for people aged 60 and older, but the direct intervals come from residents of Switzerland and were only applied to Liechtenstein results to count abnormal values. The summary I got of the university portal record for the ferritin paper says the participants were enrolled in Liechtenstein, but the paper itself says Swiss residents. These papers may fit Switzerland better. OPEN DATA: no open data set or national catalogue with values was found. PRIVATE LABORATORY: the Dr. Risch laboratory has an online test catalogue (https://ribook.risch.ch), seen only in search results and not opened; as a single private laboratory it does not count. Liechtenstein is not a member of the European Union; it belongs to the European Economic Area."
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "test": "apolipoprotein B",
+ "disease": "Cardiovascular Diseases",
+ "place": "WORLD",
+ "way": "memory",
+ "ai": "claude-opus-5-6 low",
+ "asked_on": "2026-12-31",
+ "usd": 0.029994,
+ "prompt_sha256": "b4fc025f67f7c69fb668fc9600e297e7c901d5a8699c2ffd677c7d6db92443c8",
+ "prompt": "From memory, without searching.\n\nTEST: apolipoprotein B\nDISEASE: Cardiovascular Diseases (MeSH D002318)\nPLACE: the whole world: international bodies. LANGUAGES: English.\n\nWhich medical bodies of this place set or adopt a value of this test for this disease? Name the society that represents the disease, the ministry or national agency for guidelines, and any other body whose value is used in practice.\n\nFor each: full name in the original language, short name, the document you remember, year, which steps it defines (normal, high normal, mild or early form, disease, danger, goal), whether the value is its own or taken from another body and from which, and how sure you are: \"sure\", \"probable\", \"guess\". Do not write any value and no web address: from memory they are often wrong. If you know nothing for this place, say so.\n\nAdd the exact words, in the languages of the place, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"bodies\": [{\"name\": \"\", \"short\": \"\", \"document\": \"\", \"year\": 0, \"steps\": [\"\"], \"relation\": \"\", \"sure\": \"\"}], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "bodies": [
+   {
+    "name": "International Atherosclerosis Society",
+    "short": "IAS",
+    "document": "An International Atherosclerosis Society Position Paper: Global Recommendations for the Management of Dyslipidemia",
+    "year": 2013,
+    "steps": [
+     "goal (centred on LDL cholesterol and non-HDL cholesterol; apolipoprotein B discussed as an alternative marker, and I am not certain a formal apoB step is given)"
+    ],
+    "relation": "Own position paper, based on a review of evidence and other guidelines. It is the worldwide society closest to this topic (atherosclerosis and lipids).",
+    "sure": "probable"
+   },
+   {
+    "name": "World Health Organization",
+    "short": "WHO",
+    "document": "Prevention of Cardiovascular Disease: Guidelines for assessment and management of cardiovascular risk; later the HEARTS technical package",
+    "year": 2007,
+    "steps": [
+     "none that I remember for apolipoprotein B; risk assessment uses total cholesterol, not apoB"
+    ],
+    "relation": "Closest worldwide equivalent of a ministry or guideline agency. I remember no apoB decision value of its own or adopted. Its role for apoB is mainly the international reference material used to standardise assays, developed with the IFCC.",
+    "sure": "probable"
+   },
+   {
+    "name": "International Federation of Clinical Chemistry and Laboratory Medicine",
+    "short": "IFCC",
+    "document": "Apolipoprotein standardisation work leading to the WHO-IFCC reference material for apolipoprotein B",
+    "year": 1994,
+    "steps": [
+     "none as a clinical step; provides measurement standardisation that makes values comparable"
+    ],
+    "relation": "Does not set a disease threshold as far as I remember; supplies the calibration basis on which other bodies' values rely. The year is approximate.",
+    "sure": "probable"
+   },
+   {
+    "name": "World Heart Federation",
+    "short": "WHF",
+    "document": "World Heart Federation Cholesterol Roadmap",
+    "year": 2022,
+    "steps": [
+     "none of its own that I remember for apolipoprotein B"
+    ],
+    "relation": "Worldwide federation representing cardiovascular disease. The roadmap is a policy and implementation document that refers to existing guidelines rather than setting its own apoB value.",
+    "sure": "probable"
+   },
+   {
+    "name": "European Society of Cardiology and European Atherosclerosis Society",
+    "short": "ESC/EAS",
+    "document": "2019 ESC/EAS Guidelines for the management of dyslipidaemias: lipid modification to reduce cardiovascular risk (a focused update followed in 2025)",
+    "year": 2019,
+    "steps": [
+     "goal (secondary goals by cardiovascular risk category)",
+     "risk assessment (apoB as an alternative or complementary marker to LDL cholesterol)"
+    ],
+    "relation": "Own value. A regional European body, not worldwide, but its apoB goals are widely used internationally.",
+    "sure": "sure"
+   },
+   {
+    "name": "European Atherosclerosis Society and European Federation of Clinical Chemistry and Laboratory Medicine",
+    "short": "EAS/EFLM",
+    "document": "Quantifying atherogenic lipoproteins for lipid-lowering strategies: consensus-based recommendations from EAS and EFLM",
+    "year": 2020,
+    "steps": [
+     "goal",
+     "laboratory reporting or flagging of high results"
+    ],
+    "relation": "Joint regional consensus statement; goals largely aligned with the ESC/EAS guidelines.",
+    "sure": "probable"
+   },
+   {
+    "name": "American College of Cardiology and American Heart Association",
+    "short": "ACC/AHA",
+    "document": "2018 AHA/ACC multisociety Guideline on the Management of Blood Cholesterol",
+    "year": 2018,
+    "steps": [
+     "high (elevated apoB as a risk-enhancing factor)"
+    ],
+    "relation": "Own value. A national body of the United States, not worldwide, but cited internationally. A newer version may have replaced it and should be checked.",
+    "sure": "sure"
+   },
+   {
+    "name": "National Lipid Association",
+    "short": "NLA",
+    "document": "Role of apolipoprotein B in the clinical management of cardiovascular risk in adults: an expert clinical consensus from the National Lipid Association",
+    "year": 2024,
+    "steps": [
+     "goal (treatment thresholds by risk category)"
+    ],
+    "relation": "Own expert consensus, drawing on population data and other guidelines. A United States body, not worldwide, but influential on apoB use.",
+    "sure": "probable"
+   },
+   {
+    "name": "Canadian Cardiovascular Society",
+    "short": "CCS",
+    "document": "2021 Canadian Cardiovascular Society Guidelines for the Management of Dyslipidemia for the Prevention of Cardiovascular Disease in Adults",
+    "year": 2021,
+    "steps": [
+     "threshold for starting treatment",
+     "threshold for intensifying treatment"
+    ],
+    "relation": "Own value. A national body of Canada, not worldwide, but often cited because it gives apoB a prominent role beside LDL cholesterol and non-HDL cholesterol.",
+    "sure": "sure"
+   }
+  ],
+  "words_to_search": [
+   "apolipoprotein B cardiovascular risk guideline",
+   "apoB treatment goal cardiovascular disease",
+   "apoB target very high risk high risk moderate risk",
+   "apolipoprotein B threshold risk-enhancing factor",
+   "apoB secondary goal dyslipidaemia guidelines ESC EAS",
+   "dyslipidemia guideline apolipoprotein B",
+   "International Atherosclerosis Society global recommendations dyslipidemia apolipoprotein B",
+   "World Heart Federation cholesterol roadmap apolipoprotein B",
+   "WHO cardiovascular risk guideline apolipoprotein B",
+   "WHO IFCC reference material apolipoprotein B standardization",
+   "National Lipid Association expert clinical consensus apolipoprotein B",
+   "apolipoprotein B reference interval adults"
+  ],
+  "remarks": "From memory only, nothing was searched. I recall no truly worldwide body with a clearly established, widely used apoB decision value for cardiovascular disease; in practice, regional and national guidelines (ESC/EAS, ACC/AHA, NLA, CCS) are used, and they are included here for that reason. ApoB is a marker of risk and a treatment target, not a diagnostic test for cardiovascular disease, so steps such as normal, early form, disease or danger are generally not defined; the steps are mostly goals or risk thresholds. Laboratory reference intervals are a different thing from these goals. Years, titles and steps should be checked in the original documents, and newer editions should be looked for, especially from ESC/EAS and ACC/AHA."
+ }
+}

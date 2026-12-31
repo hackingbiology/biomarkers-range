@@ -1,0 +1,96 @@
+{
+ "test": "apolipoprotein B",
+ "disease": "Cardiovascular Diseases",
+ "place": "EUROPE",
+ "way": "memory",
+ "ai": "claude-opus-5-6 low",
+ "asked_on": "2026-12-31",
+ "usd": 0.02009,
+ "prompt_sha256": "c2d26b169fca43218933592103911eb6097c6495656c5f48baf40aee45b58b80",
+ "prompt": "From memory, without searching.\n\nTEST: apolipoprotein B\nDISEASE: Cardiovascular Diseases (MeSH D002318)\nPLACE: Europe as a whole: European societies and the European Union, not single countries. LANGUAGES: English.\n\nWhich medical bodies of this place set or adopt a value of this test for this disease? Name the society that represents the disease, the ministry or national agency for guidelines, and any other body whose value is used in practice.\n\nFor each: full name in the original language, short name, the document you remember, year, which steps it defines (normal, high normal, mild or early form, disease, danger, goal), whether the value is its own or taken from another body and from which, and how sure you are: \"sure\", \"probable\", \"guess\". Do not write any value and no web address: from memory they are often wrong. If you know nothing for this place, say so.\n\nAdd the exact words, in the languages of the place, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"bodies\": [{\"name\": \"\", \"short\": \"\", \"document\": \"\", \"year\": 0, \"steps\": [\"\"], \"relation\": \"\", \"sure\": \"\"}], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "bodies": [
+   {
+    "name": "European Society of Cardiology",
+    "short": "ESC",
+    "document": "ESC/EAS Guidelines for the management of dyslipidaemias: lipid modification to reduce cardiovascular risk (European Heart Journal; issued jointly with EAS)",
+    "year": 2019,
+    "steps": [
+     "goal (secondary goals by cardiovascular risk category: very high, high, moderate)",
+     "disease (risk-modifying level: a markedly raised value used as an alternative to LDL cholesterol when classifying risk)"
+    ],
+    "relation": "own value, set jointly with the European Atherosclerosis Society; apoB goals are aligned with the LDL cholesterol goals",
+    "sure": "sure"
+   },
+   {
+    "name": "European Atherosclerosis Society",
+    "short": "EAS",
+    "document": "ESC/EAS Guidelines for the management of dyslipidaemias: lipid modification to reduce cardiovascular risk (also published in Atherosclerosis; issued jointly with ESC)",
+    "year": 2019,
+    "steps": [
+     "goal (secondary goals by cardiovascular risk category: very high, high, moderate)"
+    ],
+    "relation": "own value, set jointly with the European Society of Cardiology",
+    "sure": "sure"
+   },
+   {
+    "name": "European Society of Cardiology and European Atherosclerosis Society",
+    "short": "ESC/EAS",
+    "document": "Focused Update of the 2019 ESC/EAS Guidelines for the management of dyslipidaemias",
+    "year": 2025,
+    "steps": [
+     "goal (I recall no new apoB goals; the 2019 ones appear to remain in force)"
+    ],
+    "relation": "own document, updates selected sections of the 2019 guideline; the apoB goals are taken over from 2019",
+    "sure": "probable"
+   },
+   {
+    "name": "European Society of Cardiology, with the European Association of Preventive Cardiology and other societies",
+    "short": "ESC/EAPC",
+    "document": "ESC Guidelines on cardiovascular disease prevention in clinical practice",
+    "year": 2021,
+    "steps": [
+     "goal (apoB is discussed as an alternative or secondary measure; LDL cholesterol is the primary target)"
+    ],
+    "relation": "taken from the 2019 ESC/EAS dyslipidaemia guidelines",
+    "sure": "probable"
+   },
+   {
+    "name": "European Society of Cardiology, developed with the European Association for the Study of Diabetes",
+    "short": "ESC/EASD",
+    "document": "ESC Guidelines on diabetes, pre-diabetes, and cardiovascular diseases developed in collaboration with the EASD",
+    "year": 2019,
+    "steps": [
+     "goal (secondary goal in people with diabetes)"
+    ],
+    "relation": "aligned with the 2019 ESC/EAS dyslipidaemia guidelines; replaced by the 2023 ESC guideline on cardiovascular disease in diabetes, whose apoB content I do not recall firmly",
+    "sure": "guess"
+   },
+   {
+    "name": "European Atherosclerosis Society and European Federation of Clinical Chemistry and Laboratory Medicine",
+    "short": "EAS/EFLM",
+    "document": "Joint consensus statements on fasting and non-fasting lipid profiles (2016) and on quantifying atherogenic lipoproteins (2018)",
+    "year": 2016,
+    "steps": [
+     "high normal or abnormal (laboratory flagging level for reports, fasting and non-fasting)",
+     "goal (the 2018 statement discusses apoB in relation to treatment targets)"
+    ],
+    "relation": "own consensus flagging values for laboratory reports; treatment goals refer to the ESC/EAS guidelines",
+    "sure": "probable"
+   }
+  ],
+  "words_to_search": [
+   "apolipoprotein B",
+   "apoB",
+   "ESC/EAS guidelines dyslipidaemias apoB goal",
+   "apoB secondary goal very high risk high risk moderate risk",
+   "2025 focused update ESC/EAS dyslipidaemias apolipoprotein B",
+   "ESC guidelines cardiovascular disease prevention apolipoprotein B",
+   "EAS EFLM consensus non-fasting lipid profile abnormal concentrations apolipoprotein B",
+   "EAS EFLM quantifying atherogenic lipoproteins apoB non-HDL cholesterol",
+   "apolipoprotein B desirable concentration cut-point Europe",
+   "apolipoprotein B treatment target cardiovascular risk European Society of Cardiology"
+  ],
+  "remarks": "From memory, not checked. The society representing the disease is the ESC; for lipids it acts with the EAS. I know of no European Union ministry or agency that sets a clinical apoB value: the European Commission does not issue such guidelines, and the European Medicines Agency (EMA) regulates medicines and, as far as I recall, sets no clinical apoB threshold. National bodies are left out because the place is Europe as a whole. The ESC/EAS documents mainly define goals by risk category; I recall no full ladder of normal, high normal, mild, disease and danger for apoB, and no danger value. Laboratories may also print reference intervals from the test manufacturer or population studies, which are not treatment goals. Documents newer than those listed may exist; check the ESC and EAS guideline lists for the current version."
+ }
+}

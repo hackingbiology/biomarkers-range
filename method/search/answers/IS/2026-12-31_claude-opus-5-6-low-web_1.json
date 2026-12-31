@@ -1,0 +1,69 @@
+{
+ "ai": "claude-opus-5-6 low web",
+ "asked_on": "2026-12-31",
+ "prompt_file": "PROMPT.md",
+ "prompt_sha256": "950e042deaeabe87bd2d0870ed6bac1d31866524b6f034c0980d760c8c8f0c75",
+ "prompt": "You are helping to map which countries of the European Union publish reference values for laboratory tests. Your answer will be checked by a program and by people. A false lead costs time; an honest \"not found\" is useful.\n\nCOUNTRY: Iceland (IS). LANGUAGES: Icelandic.\n\nQUESTION: is there, for ADULTS, a document valid beyond one single laboratory that gives reference intervals for blood tests in this country?\n\nSEARCH THE WEB in the languages of the country and in English. Do at least four different searches, one for each of these, and open the pages that look right:\n1. a law, order or standard of the ministry of health that gives the values or makes them mandatory;\n2. a recommendation or a common list of the national society of laboratory medicine, clinical chemistry or haematology;\n3. a national or multicentre study that measured the intervals in the population, including biobanks and national health surveys;\n4. an open data set, or a national catalogue of laboratory tests, that holds the values.\n\nKINDS, choose one for each document: mandatory_list, recommended_list, national_study, regional_study, open_data, survey_of_laboratories.\n\nRULES\n- Only documents that you opened, or whose summary you read in this session. Give the web address exactly.\n- Copy word for word one sentence, in the original language, that shows what the document is. No translation inside the quotation.\n- Say where the values come from: own population, routine data, another country, a handbook, the maker of the instrument, or \"not stated\".\n- A list of one hospital or one private laboratory does not count. If that is all there is, say so in \"remarks\".\n- Studies on children, on pregnancy, on animals do not count.\n- Do not write any reference value. We take the numbers from the document with a program.\n- If you find nothing, leave \"documents\" empty and list what you searched.\n\nANSWER with one JSON object and nothing else:\n{\"country\": \"IS\", \"documents\": [{\"kind\": \"\", \"title\": \"\", \"body\": \"\", \"year\": 0, \"url\": \"\", \"quote\": \"\", \"tests\": \"\", \"people\": \"\", \"origin\": \"\", \"opened\": true}], \"searches\": [\"the exact words of each search\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "country": "IS",
+  "documents": [
+   {
+    "kind": "national_study",
+    "title": "Hómócystein, fólat og kóbalamín í íslenskum konum og körlum",
+    "body": "Ólafsdóttir E, Snorradóttir B, Theodórs A, Ólafsson O, Helgadóttir A, Guðnason V; Læknablaðið 2001;87:793-797",
+    "year": 2001,
+    "url": "https://www.laeknabladid.is/tolublod/10-tbl-87-arg-2001/homocystein-folat-og-kobalamin-i-islenskum-konum-og-korlum",
+    "quote": "Að finna viðmiðunarbil (reference intervals) og millifjórðungsbil (interquartile ranges) fyrir heildarhómócystein (Hcy), fólat og kóbalamín í blóði íslenskra karla og kvenna og kanna sambandið milli Hcy annars vegar og fólats og kóbalamíns (vítamín B12) í sermi hins vegar.",
+    "tests": "total homocysteine (plasma), folate and cobalamin/vitamin B12 (serum)",
+    "people": "449 people in Iceland sampled over three months in 1999-2000: 291 men (mean age 48.3 years) and 158 women (mean age 49.8 years); described as an unselected group",
+    "origin": "own population",
+    "opened": true
+   },
+   {
+    "kind": "national_study",
+    "title": "A multicentre study of reference intervals for haemoglobin, basic blood cell counts and erythrocyte indices in the adult population of the Nordic countries",
+    "body": "Nordin G, Mårtensson A, Swolin B et al., in connection with the Nordic Reference Interval Project (NORIP); Scand J Clin Lab Invest 2004;64(4):385-398",
+    "year": 2004,
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ext_id:15223702&resultType=core&format=json",
+    "quote": "Eight haematological quantities were measured in EDTA anticoagulated venous blood specimens collected from 1826 healthy male and female individuals between 18 and 90 years of age in the Nordic countries (Denmark, Finland, Iceland, Norway and Sweden).",
+    "tests": "eight haematological quantities: haemoglobin, basic blood cell counts, erythrocyte indices",
+    "people": "1826 healthy men and women aged 18 to 90 years in five Nordic countries including Iceland; the number from Iceland was not found",
+    "origin": "own population, pooled with Denmark, Finland, Norway and Sweden (not Iceland only)",
+    "opened": true
+   },
+   {
+    "kind": "national_study",
+    "title": "The Nordic Reference Interval Project 2000: recommended reference intervals for 25 common biochemical properties",
+    "body": "Rustad P, Felding P, Franzson L, Kairisto V, Lahti A, Mårtensson A, Hyltoft Petersen P, Simonsson P, Steensland H, Uldall A (NORIP); Scand J Clin Lab Invest 2004;64(4):271-283",
+    "year": 2004,
+    "url": "https://www.lunduniversity.lu.se/lup/publication/3c22c448-1e1f-4ae8-b947-39dacdfe9e49",
+    "quote": "The Nordic Reference Interval Project 2000: recommended reference intervals for 25 common biochemical properties",
+    "tests": "ALT, albumin, ALP, amylase, pancreatic amylase, AST, bilirubins, calcium, carbamide (urea), cholesterol, CK, creatinine, GGT, glucose, HDL-cholesterol, iron, iron binding capacity, LDH, magnesium, phosphate, potassium, protein, sodium, triglyceride, urate",
+    "people": "at least 25 healthy adults from each of 102 Nordic laboratories, about 3000 people aged 18 and over in total; the number from Iceland was not found",
+    "origin": "own population, pooled with the other Nordic countries (not Iceland only)",
+    "opened": true
+   }
+  ],
+  "searches": [
+   "reglugerð viðmiðunargildi blóðrannsókna rannsóknarstofur heilbrigðisráðuneytið landlæknir samræmd viðmiðunarmörk",
+   "viðmiðunarmörk blóðrannsóknir fullorðnir Ísland NORIP lífefnafræði Landspítali Félag lífeindafræðinga samnorræn viðmiðunarmörk",
+   "Nordic Reference Interval Project NORIP Iceland reference intervals 25 common biochemical properties adults Denmark Finland Iceland Norway Sweden",
+   "Icelandic population reference intervals adults blood test deCODE OR Hjartavernd OR \"Reykjavik Study\" reference range serum haematology",
+   "Læknablaðið viðmiðunarmörk Íslendingar fullorðnir rannsókn blóð sermi viðmiðunargildi hóprannsókn",
+   "NORIP reference intervals haematology Nordic countries Nordin 2004 haemoglobin adults Iceland data set download NOBIDA",
+   "þjónustuhandbók rannsóknir Landspítali viðmiðunarmörk skrá yfir rannsóknir opin gögn landlæknir rannsóknaskrá NPU kóðar",
+   "Iceland adopted NORIP reference intervals Icelandic laboratories implementation common reference intervals Ísleifur Ólafsson Landspitali",
+   "ný viðmiðunarmörk NORIP íslenskar rannsóknarstofur tekin upp norræn viðmiðunarmörk klínísk lífefnafræði blóðmeinafræði",
+   "reference values healthy Icelandic adults serum TSH OR ferritin OR creatinine OR PSA OR immunoglobulin \"Iceland\" population-based reference limits study",
+   "Hómócystein, fólat og kóbalamín í íslenskum konum og körlum Læknablaðið 2001 viðmiðunarmörk",
+   "\"Homocysteine, folate and cobalamin\" Icelandic men and women Olafsdottir Laeknabladid 2001 reference limits pubmed abstract",
+   "Blað meinatækna 2003 norræn viðmiðunarmörk NORIP Ísland rannsóknastofa þátttakendur innleiða",
+   "Læknablaðið viðmiðunarmörk íslenskir blóðgjafar járnbúskapur ferritín OR skjaldkirtilshormón OR kreatínín OR blóðhagur \"viðmiðunarmörk\" fyrir Íslendinga",
+   "Helgadóttir Guðnason Hómócystein fólat kóbalamín íslenskum \"Tilgangur\" ákvarða viðmiðunarmörk 449 einstaklingum Hjartavernd ágrip",
+   "\"multicentre study of reference intervals for haemoglobin, basic blood cell counts and erythrocyte indices\" abstract five Nordic countries Denmark, Finland, Iceland",
+   "\"The Nordic Reference Interval Project 2000: recommended reference intervals for 25 common biochemical properties\" abstract \"reference intervals\" national societies Iceland recommended",
+   "D-vítamínbúskapur fullorðinna Íslendinga Læknablaðið 2004 Tilgangur viðmiðunargildi 25(OH)D"
+  ],
+  "remarks": "SCOPE: Iceland is not an EU member state (it is in the EEA). NOT FOUND: a law, regulation or ministry standard giving the values or making them mandatory; a recommended list issued by an Icelandic society; an open data set or national test catalogue with the values. ONLY ICELAND-SPECIFIC DOCUMENT: the 2001 study, which covers three tests. NORIP STATUS: the two NORIP papers are pooled Nordic studies, classed as national_study because no kind exists for multi-country studies. The word 'recommended' in the 25-test title is the authors' wording; I did not find a formal adoption by an Icelandic society. A search summary of a 2004 Norwegian journal article says the societies of Norway, Sweden, Finland and Denmark recommended the intervals and that Iceland was expected to follow. A search summary of another NORIP paper (http://nyenga.net/norip/SJCLI/final/descr.pdf) says the Icelandic data were few and deviated from the common intervals for many tests. I could not read either text directly, so check them before treating NORIP as valid for Iceland. READING LIMITS: for the two NORIP papers I read only abstract-level records, not the tables. Full-text PDFs that downloaded but that my tool could not read as text: http://nyenga.net/norip/SJCLI/final/main.pdf (25 biochemical tests) and http://nyenga.net/norip/SJCLI/final/hem.pdf (haematology). QUOTATIONS: the tool returned the sentences of the first two documents in consecutive pieces, which I joined; please check them against the source. For the 25-test paper the quotation is the title, because I could not obtain a complete abstract sentence. EXCLUDED: Landspítali publishes its own test list and, according to a search summary, a 2019 notice on age-related limits for calcium and phosphate that refers to NORIP; this is one hospital and does not count. The 2004 Læknablaðið study on vitamin D in adults assesses vitamin D status and, from its summary, does not set reference intervals. The NORIP biobank NOBIDA stores samples and data, but I found no public download of values. The former project site furst.no/norip returned 'not found'."
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "ai": "claude-opus-5-6 low web",
+ "asked_on": "2026-12-31",
+ "prompt_file": "PROMPT.md",
+ "prompt_sha256": "5ac663bb30031545c6635bbb106f3bf71711f542136e4a8e3dc4657366dd832b",
+ "prompt": "You are helping to map which countries of the European Union publish reference values for laboratory tests. Your answer will be checked by a program and by people. A false lead costs time; an honest \"not found\" is useful.\n\nCOUNTRY: Sweden (SE). LANGUAGES: Swedish.\n\nQUESTION: is there, for ADULTS, a document valid beyond one single laboratory that gives reference intervals for blood tests in this country?\n\nSEARCH THE WEB in the languages of the country and in English. Do at least four different searches, one for each of these, and open the pages that look right:\n1. a law, order or standard of the ministry of health that gives the values or makes them mandatory;\n2. a recommendation or a common list of the national society of laboratory medicine, clinical chemistry or haematology;\n3. a national or multicentre study that measured the intervals in the population, including biobanks and national health surveys;\n4. an open data set, or a national catalogue of laboratory tests, that holds the values.\n\nKINDS, choose one for each document: mandatory_list, recommended_list, national_study, regional_study, open_data, survey_of_laboratories.\n\nRULES\n- Only documents that you opened, or whose summary you read in this session. Give the web address exactly.\n- Copy word for word one sentence, in the original language, that shows what the document is. No translation inside the quotation.\n- Say where the values come from: own population, routine data, another country, a handbook, the maker of the instrument, or \"not stated\".\n- A list of one hospital or one private laboratory does not count. If that is all there is, say so in \"remarks\".\n- Studies on children, on pregnancy, on animals do not count.\n- Do not write any reference value. We take the numbers from the document with a program.\n- If you find nothing, leave \"documents\" empty and list what you searched.\n\nANSWER with one JSON object and nothing else:\n{\"country\": \"SE\", \"documents\": [{\"kind\": \"\", \"title\": \"\", \"body\": \"\", \"year\": 0, \"url\": \"\", \"quote\": \"\", \"tests\": \"\", \"people\": \"\", \"origin\": \"\", \"opened\": true}], \"searches\": [\"the exact words of each search\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "country": "SE",
+  "documents": [
+   {
+    "kind": "recommended_list",
+    "title": "Nya gemensamma nordiska referensintervall inom klinisk kemi. Bättre bas för klinisk bedömning och samarbete",
+    "body": "Simonsson P, Mårtensson A, Rustad P, in Läkartidningen; reports the recommendation of Svensk förening för klinisk kemi",
+    "year": 2004,
+    "url": "https://lakartidningen.se/digitala-arkivet/digitala-arkivet-2004/nya-gemensamma-nordiska-referensintervall-inom-klinisk-kemi-battre-bas-for-klini/",
+    "quote": "Svensk förening för klinisk kemi rekommenderar att svenska laboratorier under 2004 övergår till nya referensintervall.",
+    "tests": "Table I: 25 common clinical chemistry tests; Table II: the most common haematology tests",
+    "people": "Healthy adults, 18 years or older; about 3,000 for chemistry (five Nordic countries), about 1,800 for haematology (described as Sweden and Finland)",
+    "origin": "own population, pooled with the other Nordic countries (NORIP)",
+    "opened": true
+   },
+   {
+    "kind": "national_study",
+    "title": "The Nordic Reference Interval Project 2000: recommended reference intervals for 25 common biochemical properties",
+    "body": "Rustad P et al., Scandinavian Journal of Clinical & Laboratory Investigation 64(4):271-283 (NORIP)",
+    "year": 2004,
+    "url": "https://lup.lub.lu.se/record/898862",
+    "quote": "Analytical data, method data and data describing the reference individuals were submitted to a central database for evaluation and calculation of reference intervals intended for common use in the Nordic countries.",
+    "tests": "25 serum/plasma components: ALT, albumin, ALP, amylase, pancreatic amylase, AST, bilirubins, calcium, carbamide, cholesterol, CK, creatinine, GGT, glucose, HDL-cholesterol, iron, iron binding capacity, LDH, magnesium, phosphate, potassium, protein, sodium, triglyceride, urate",
+    "people": "Healthy adults; 102 Nordic laboratories, each with at least 25 reference individuals. Multinational Nordic study, not Sweden alone",
+    "origin": "own population, pooled with the other Nordic countries",
+    "opened": true
+   },
+   {
+    "kind": "national_study",
+    "title": "A multicentre study of reference intervals for haemoglobin, basic blood cell counts and erythrocyte indices in the adult population of the Nordic countries",
+    "body": "Nordin G, Mårtensson A, Swolin B et al., Scandinavian Journal of Clinical and Laboratory Investigation 64(4):385-398 (NORIP)",
+    "year": 2004,
+    "url": "https://www.tandfonline.com/doi/abs/10.1080/00365510410002797",
+    "quote": "",
+    "tests": "Eight haematological quantities in EDTA blood: haemoglobin, basic blood cell counts and erythrocyte indices",
+    "people": "1,826 healthy adults aged 18 to 90 in the Nordic countries; 634 from Sweden (338 women, 296 men) according to a search summary",
+    "origin": "own population, pooled with the other Nordic countries",
+    "opened": false
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Referensintervall för differentialräkning av leukocytkoncentrationer i blod (S024)",
+    "body": "Equalis, expert group for haematology; also listed by Svensk förening för klinisk kemi",
+    "year": 2020,
+    "url": "https://www.equalis.se/sv/produkter-tjanster/kunskapsstod/rekommendationer/referensintervall-for-differentialrakning-av-leukocytkoncentrationer-i-blod-s024/",
+    "quote": "Rekommendationen har tagits fram av expertgruppen för hematologi",
+    "tests": "Leukocyte differential count in blood",
+    "people": "Not stated on the page; adult coverage to be checked in the PDF",
+    "origin": "not stated on the page; a search summary of a Unilabs instruction attributes it to NORIP material from 833 persons (not verified)",
+    "opened": true
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Referensintervall för plasmaproteiner (S026)",
+    "body": "Equalis, expert group for protein analyses; also listed by Svensk förening för klinisk kemi",
+    "year": 2021,
+    "url": "https://www.equalis.se/sv/produkter-tjanster/kunskapsstod/rekommendationer/referensintervall-for-plasmaproteiner-s026/",
+    "quote": "Rekommendationen har tagits fram av expertgruppen för proteinanalyser.",
+    "tests": "Plasma proteins (individual proteins not listed on the page)",
+    "people": "Not stated on the page; adult coverage to be checked in the PDF",
+    "origin": "not stated",
+    "opened": true
+   },
+   {
+    "kind": "recommended_list",
+    "title": "Referensintervall för PK(INR) (S035)",
+    "body": "Equalis, expert group for coagulation; also listed by Svensk förening för klinisk kemi",
+    "year": 2020,
+    "url": "https://www.equalis.se/sv/produkter-tjanster/kunskapsstod/rekommendationer/referensintervall-for-pk-inr-s035/",
+    "quote": "Rekommendationen har tagits fram av expertgruppen för koagulation.",
+    "tests": "PK(INR)",
+    "people": "Not stated on the page; adult coverage to be checked in the PDF",
+    "origin": "not stated",
+    "opened": true
+   },
+   {
+    "kind": "regional_study",
+    "title": "Reference values of thirty-one frequently used laboratory markers for 75-year-old males and females",
+    "body": "Ryden, Lind and Larsson, Upsala Journal of Medical Sciences 117(3):264-272",
+    "year": 2012,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3410285",
+    "quote": "Reference values are reported for 75-year-old males and females for 31 frequently used laboratory markers.",
+    "tests": "31 markers, including liver enzymes, electrolytes, lipids, apolipoproteins, iron, transferrin, CRP, creatinine, glucose, urate and urea (Table IV)",
+    "people": "727 community-dwelling 75-year-olds in Uppsala without diabetes (354 men, 373 women); one age group only",
+    "origin": "own population (Uppsala)",
+    "opened": true
+   }
+  ],
+  "searches": [
+   "Socialstyrelsen föreskrifter referensintervall laboratorieanalyser vuxna nationella referensintervall",
+   "Svensk förening för klinisk kemi rekommendation gemensamma referensintervall NORIP Sverige vuxna Equalis",
+   "Swedish population reference intervals adults blood tests multicentre study SCAPIS OR LifeGene OR NORIP clinical chemistry haematology",
+   "öppna data referensintervall laboratoriemedicin NPU-kod nationell katalog laboratorieanalyser Sverige",
+   "Nordic Reference Interval Project NORIP recommended reference intervals 25 common biochemical properties Rustad 2004 Sweden",
+   "Svensk förening för klinisk kemi nationella referensintervall harmonisering hematologi blodstatus nya referensintervall Sverige arbetsgrupp",
+   "reference intervals Swedish adults population-based cohort blood donors SCAPIS LifeGene reference limits thyroid troponin ferritin haemoglobin Sweden",
+   "Equalis referensintervall enkät svenska laboratorier jämförelse referensintervall rekommendation",
+   "NORIP furst.no/norip data download reference data Nordic reference interval bio-bank and database NOBIDA",
+   "Larsson Hansson \"reference intervals\" Swedish 70-year-old males and females PIVUS clinical chemistry reference values elderly Uppsala",
+   "Equalis rekommendation referensintervall leukocyter differentialräkning S024 plasmaproteiner vuxna pdf",
+   "\"A multicentre study of reference intervals for haemoglobin, basic blood cell counts and erythrocyte indices in the adult population of the Nordic countries\" Nordin abstract",
+   "\"Reference values for 27 clinical chemistry tests in 70-year-old males and females\" Carlsson Lind Larsson abstract",
+   "\"Reference values for 34 frequently used laboratory tests in 80-year-old men and women\" Helmersson-Karlqvist abstract",
+   "SOSFS HSLF-FS föreskrift laboratorium referensintervall krav ackreditering ISO 15189 medicinska laboratorier Sverige biologiska referensintervall",
+   "Swedish adults reference intervals multicentre OR population study plasma Sweden 2015..2025 \"reference intervals\" Larsson Ridefelt Nordin hematology coagulation Swedish population"
+  ],
+  "remarks": "Yes: Sweden relies on the common Nordic (NORIP) intervals, recommended by the national society, plus Equalis recommendations for single test groups. LAW: no law or regulation giving values or making them mandatory was found. OPEN DATA: no open data set and no Swedish national catalogue holding the values was found. The NORIP database NOBIDA (http://nyenga.net/norip/nobida/index.htm) gives samples and data on application, not as an open download. SURVEY: no survey of laboratories was found. TO CHECK: (1) The Equalis pages were opened but show no values; their PDFs were fetched but their text could not be read, so adult coverage, origin and test lists are unconfirmed. PDFs: https://www.equalis.se/media/4jnnhio1/s024_referensintervall-för-differentialräkning-av-leukocytkoncentrationer-i-blod_1-1.pdf ; https://www.equalis.se/media/ishfj4ea/s026_referensintervall-för-plasmaproteiner_2-0.pdf ; https://www.equalis.se/media/mmqkl10k/s035_referensintervall-pk-inr_1_0.pdf . Their years are the pages' update dates. (2) The NORIP haematology paper could not be opened (HTTP 403) and is known only from search summaries, so its quote is left empty; a possible full text, not opened, is http://nyenga.net/norip/SJCLI/final/hem.pdf . (3) The NORIP chemistry paper was opened as a library record with abstract, not full text; the PDF at http://nyenga.net/norip/SJCLI/final/main.pdf downloaded but its text could not be read. (4) The Läkartidningen text is machine-read and may contain typos; scan, not opened: https://media.arto.se/app/uploads/sites/11/OldPdfFiles/2004/28186.pdf . (5) NORIP is labelled national_study for lack of a Nordic category. NOT LISTED: Equalis S021 (P-ALP; adult coverage unconfirmed, and a Läkartidningen article describes Equalis work on intervals for children); Equalis S030 (age-adjusted D-dimer; its PDF file name calls them decision limits); the same Uppsala group's studies at age 70 (Gerontology 2010) and age 80 (Maturitas 2016), seen only as citations; the Falun study (children); lists of single regions such as Halland. No reference intervals published from SCAPIS or LifeGene were found."
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "test": "apolipoprotein B",
+ "disease": "Cardiovascular Diseases",
+ "place": "US",
+ "way": "memory",
+ "ai": "claude-opus-5-6 low",
+ "asked_on": "2026-12-31",
+ "usd": 0.027358,
+ "prompt_sha256": "3d89a1609e4202aff75aa442fccb378d4a6f0e52f4858ff3eec0d34fb1509c7f",
+ "prompt": "From memory, without searching.\n\nTEST: apolipoprotein B\nDISEASE: Cardiovascular Diseases (MeSH D002318)\nPLACE: United States. LANGUAGES: English.\n\nWhich medical bodies of this place set or adopt a value of this test for this disease? Name the society that represents the disease, the ministry or national agency for guidelines, and any other body whose value is used in practice.\n\nFor each: full name in the original language, short name, the document you remember, year, which steps it defines (normal, high normal, mild or early form, disease, danger, goal), whether the value is its own or taken from another body and from which, and how sure you are: \"sure\", \"probable\", \"guess\". Do not write any value and no web address: from memory they are often wrong. If you know nothing for this place, say so.\n\nAdd the exact words, in the languages of the place, with which a person should search.\n\nAnswer with one JSON object and nothing else:\n{\"bodies\": [{\"name\": \"\", \"short\": \"\", \"document\": \"\", \"year\": 0, \"steps\": [\"\"], \"relation\": \"\", \"sure\": \"\"}], \"words_to_search\": [\"\"], \"remarks\": \"\"}\n",
+ "answer": {
+  "bodies": [
+   {
+    "name": "American College of Cardiology / American Heart Association",
+    "short": "ACC/AHA",
+    "document": "2018 AHA/ACC/multisociety Guideline on the Management of Blood Cholesterol",
+    "year": 2018,
+    "steps": [
+     "high normal"
+    ],
+    "relation": "Own value, issued jointly with other societies. It is a risk-enhancing factor, mainly relevant when triglycerides are raised, not a disease cutoff or a formal treatment goal. The step label is the closest fit.",
+    "sure": "sure"
+   },
+   {
+    "name": "American College of Cardiology / American Heart Association",
+    "short": "ACC/AHA",
+    "document": "2019 ACC/AHA Guideline on the Primary Prevention of Cardiovascular Disease",
+    "year": 2019,
+    "steps": [
+     "high normal"
+    ],
+    "relation": "Adopted from the 2018 AHA/ACC/multisociety cholesterol guideline, as a risk-enhancing factor",
+    "sure": "sure"
+   },
+   {
+    "name": "American College of Cardiology / American Heart Association",
+    "short": "ACC/AHA",
+    "document": "Newer ACC/AHA multisociety dyslipidemia guideline, understood to replace the 2018 cholesterol guideline; exact title and content to be checked",
+    "year": 2026,
+    "steps": [
+     "goal"
+    ],
+    "relation": "Probably its own value, issued jointly with other societies",
+    "sure": "guess"
+   },
+   {
+    "name": "National Lipid Association",
+    "short": "NLA",
+    "document": "Role of apolipoprotein B in the clinical management of dyslipidemia in adults: an expert clinical consensus from the National Lipid Association",
+    "year": 2024,
+    "steps": [
+     "goal"
+    ],
+    "relation": "Own expert consensus; treatment thresholds by risk group, aligned with LDL-C and non-HDL-C thresholds and population data",
+    "sure": "probable"
+   },
+   {
+    "name": "National Lipid Association",
+    "short": "NLA",
+    "document": "National Lipid Association Recommendations for Patient-Centered Management of Dyslipidemia: Part 1",
+    "year": 2015,
+    "steps": [
+     "goal"
+    ],
+    "relation": "Own value; apolipoprotein B as an optional secondary target, by risk group",
+    "sure": "sure"
+   },
+   {
+    "name": "American Association of Clinical Endocrinologists / American College of Endocrinology (now American Association of Clinical Endocrinology)",
+    "short": "AACE/ACE",
+    "document": "Guidelines for Management of Dyslipidemia and Prevention of Cardiovascular Disease",
+    "year": 2017,
+    "steps": [
+     "goal"
+    ],
+    "relation": "Own value; goals by risk category. Later AACE documents may differ and should be checked.",
+    "sure": "sure"
+   },
+   {
+    "name": "American Diabetes Association / American College of Cardiology Foundation",
+    "short": "ADA/ACC",
+    "document": "Lipoprotein Management in Patients With Cardiometabolic Risk: consensus statement",
+    "year": 2008,
+    "steps": [
+     "goal"
+    ],
+    "relation": "Own joint consensus value; older document, mainly of historical interest",
+    "sure": "probable"
+   },
+   {
+    "name": "American Association for Clinical Chemistry, Lipoproteins and Vascular Diseases Division (now Association for Diagnostics & Laboratory Medicine)",
+    "short": "AACC (now ADLM)",
+    "document": "Apolipoprotein B and Cardiovascular Disease Risk: Position Statement from the AACC Lipoproteins and Vascular Diseases Division Working Group on Best Practices",
+    "year": 2009,
+    "steps": [
+     "goal"
+    ],
+    "relation": "Own working group proposal, based on population equivalence with LDL-C and non-HDL-C",
+    "sure": "probable"
+   }
+  ],
+  "words_to_search": [
+   "apolipoprotein B",
+   "apoB",
+   "apo B-100",
+   "apoB risk-enhancing factor",
+   "apoB treatment goal",
+   "apoB threshold cardiovascular risk",
+   "apolipoprotein B reference range",
+   "ACC/AHA dyslipidemia guideline apolipoprotein B",
+   "2018 cholesterol guideline risk enhancers apoB",
+   "National Lipid Association apolipoprotein B expert clinical consensus",
+   "AACE dyslipidemia guideline apoB goal",
+   "apoB LDL-C non-HDL-C discordance",
+   "atherosclerotic cardiovascular disease ASCVD apoB"
+  ],
+  "remarks": "From memory, not checked. The societies representing the disease are the ACC and AHA; the NLA is the specialist lipid society. The United States has no ministry that sets a national value for this test. I recall no apoB value from these national bodies: the National Heart, Lung, and Blood Institute (its ATP III report discussed apoB but set no goal, as I remember), the US Preventive Services Task Force (its statin recommendation does not rest on apoB), and the VA/DoD dyslipidemia guideline. The CDC works on measurement standardization and population data, not clinical cutoffs, as far as I know. Large laboratories such as Quest Diagnostics, Labcorp and Mayo Clinic Laboratories print their own ranges or risk categories, often based on society documents; these are used in practice and should be checked separately. ApoB is a risk marker: its values define risk or treatment goals, not the presence of cardiovascular disease, and I recall no danger step. Check first whether the 2026 ACC/AHA guideline changes the earlier values."
+ }
+}
