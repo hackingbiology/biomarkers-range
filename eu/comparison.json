@@ -1,0 +1,2393 @@
+[
+ {
+  "measure": "bilirubin",
+  "sex": "any",
+  "unit": "µmol/L",
+  "low_from": "3",
+  "low_to": "5",
+  "high_from": "20",
+  "high_to": "25",
+  "same": false,
+  "widest_gap_percent": "40.0",
+  "values": [
+   {
+    "countries": [
+     "HR"
+    ],
+    "low": "3",
+    "high": "20",
+    "document": "hr-2026",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "DK"
+    ],
+    "low": "5",
+    "high": "25",
+    "document": "dk-2007",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "2",
+    "high": "21",
+    "document": "mhh",
+    "level": "hospital",
+    "age": "Erwachsene"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "5.13",
+    "high": "20.52",
+    "document": "essen",
+    "level": "hospital",
+    "age": "18 Jahre ‐ 120 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "2",
+    "high": "21",
+    "document": "ulm",
+    "level": "hospital",
+    "age": "Erwachsene"
+   },
+   {
+    "countries": [
+     "FI",
+     "SE"
+    ],
+    "low": "5",
+    "high": "25",
+    "document": "norip",
+    "level": "national",
+    "age": "–"
+   }
+  ]
+ },
+ {
+  "measure": "lymphocytes",
+  "sex": "male",
+  "unit": "10^9/L",
+  "low_from": "1.0",
+  "low_to": "1.3",
+  "high_from": "3.0",
+  "high_to": "3.35",
+  "same": false,
+  "widest_gap_percent": "23.1",
+  "values": [
+   {
+    "countries": [
+     "EE"
+    ],
+    "low": "1.3",
+    "high": "3.1",
+    "document": "ee-2020",
+    "level": "study",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "ES"
+    ],
+    "low": "1.0",
+    "high": "3.0",
+    "document": "es-2021",
+    "level": "recommendation",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "HR"
+    ],
+    "low": "1.19",
+    "high": "3.35",
+    "document": "hr-2026",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "1.1",
+    "high": "4.6",
+    "document": "mhh",
+    "level": "hospital",
+    "age": "Männer bis 65 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "1.2",
+    "high": "3.5",
+    "document": "ulm",
+    "level": "hospital",
+    "age": "Erwachsene"
+   }
+  ]
+ },
+ {
+  "measure": "lymphocytes",
+  "sex": "female",
+  "unit": "10^9/L",
+  "low_from": "1.0",
+  "low_to": "1.3",
+  "high_from": "3.0",
+  "high_to": "3.35",
+  "same": false,
+  "widest_gap_percent": "23.1",
+  "values": [
+   {
+    "countries": [
+     "EE"
+    ],
+    "low": "1.3",
+    "high": "3.1",
+    "document": "ee-2020",
+    "level": "study",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "ES"
+    ],
+    "low": "1.0",
+    "high": "3.0",
+    "document": "es-2021",
+    "level": "recommendation",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "HR"
+    ],
+    "low": "1.19",
+    "high": "3.35",
+    "document": "hr-2026",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "1.1",
+    "high": "4.6",
+    "document": "mhh",
+    "level": "hospital",
+    "age": "Frauen bis 65 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "1.2",
+    "high": "3.5",
+    "document": "ulm",
+    "level": "hospital",
+    "age": "Erwachsene"
+   }
+  ]
+ },
+ {
+  "measure": "urea",
+  "sex": "female",
+  "unit": "mmol/L",
+  "low_from": "2.6",
+  "low_to": "2.8",
+  "high_from": "6.4",
+  "high_to": "8.3",
+  "same": false,
+  "widest_gap_percent": "22.9",
+  "values": [
+   {
+    "countries": [
+     "HR"
+    ],
+    "low": "2.8",
+    "high": "8.3",
+    "document": "hr-2026",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "DK"
+    ],
+    "low": "2.6",
+    "high": "6.4",
+    "document": "dk-2007",
+    "level": "national",
+    "age": "18 to 49"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "2.8",
+    "high": "7.2",
+    "document": "mhh",
+    "level": "hospital",
+    "age": "adult"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "2.1",
+    "high": "7.1",
+    "document": "essen",
+    "level": "hospital",
+    "age": "19 Jahre ‐ 120 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "2.6",
+    "high": "6.7",
+    "document": "ulm",
+    "level": "hospital",
+    "age": "weiblich bis 50 J"
+   },
+   {
+    "countries": [
+     "FI",
+     "SE"
+    ],
+    "low": "2.6",
+    "high": "6.4",
+    "document": "norip",
+    "level": "national",
+    "age": "18 – 49"
+   }
+  ]
+ },
+ {
+  "measure": "uric-acid",
+  "sex": "male",
+  "unit": "µmol/L",
+  "low_from": "182",
+  "low_to": "230",
+  "high_from": "403",
+  "high_to": "480",
+  "same": false,
+  "widest_gap_percent": "20.9",
+  "values": [
+   {
+    "countries": [
+     "HR"
+    ],
+    "low": "182",
+    "high": "403",
+    "document": "hr-2026",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "DK"
+    ],
+    "low": "230",
+    "high": "480",
+    "document": "dk-2007",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "200",
+    "high": "420",
+    "document": "mhh",
+    "level": "hospital",
+    "age": "Serum (M)"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "208.3",
+    "high": "428.4",
+    "document": "essen",
+    "level": "hospital",
+    "age": "19 Jahre ‐ 120 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "214",
+    "high": "416",
+    "document": "ulm",
+    "level": "hospital",
+    "age": "Erwachsene"
+   },
+   {
+    "countries": [
+     "FI",
+     "SE"
+    ],
+    "low": "230",
+    "high": "480",
+    "document": "norip",
+    "level": "national",
+    "age": "–"
+   }
+  ]
+ },
+ {
+  "measure": "iron",
+  "sex": "male",
+  "unit": "µmol/L",
+  "low_from": "9",
+  "low_to": "11",
+  "high_from": "32",
+  "high_to": "34",
+  "same": false,
+  "widest_gap_percent": "18.2",
+  "values": [
+   {
+    "countries": [
+     "HR"
+    ],
+    "low": "11",
+    "high": "32",
+    "document": "hr-2004",
+    "level": "national",
+    "age": "20 and over"
+   },
+   {
+    "countries": [
+     "DK"
+    ],
+    "low": "9",
+    "high": "34",
+    "document": "dk-2007",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "6",
+    "high": "35",
+    "document": "mhh",
+    "level": "hospital",
+    "age": "adult"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "10.74",
+    "high": "31.33",
+    "document": "essen",
+    "level": "hospital",
+    "age": "13 Jahre ‐ 120 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "5.83",
+    "high": "34.5",
+    "document": "ulm",
+    "level": "hospital",
+    "age": "Erwachsene"
+   },
+   {
+    "countries": [
+     "FI",
+     "SE"
+    ],
+    "low": "9",
+    "high": "34",
+    "document": "norip",
+    "level": "national",
+    "age": "–"
+   }
+  ]
+ },
+ {
+  "measure": "platelets",
+  "sex": "male",
+  "unit": "10^9/L",
+  "low_from": "145",
+  "low_to": "158",
+  "high_from": "348",
+  "high_to": "424",
+  "same": false,
+  "widest_gap_percent": "17.9",
+  "values": [
+   {
+    "countries": [
+     "EE"
+    ],
+    "low": "157",
+    "high": "372",
+    "document": "ee-2020",
+    "level": "study",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "ES"
+    ],
+    "low": "150",
+    "high": "410",
+    "document": "es-2021",
+    "level": "recommendation",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "HR"
+    ],
+    "low": "158",
+    "high": "424",
+    "document": "hr-2026",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "FI",
+     "SE"
+    ],
+    "low": "145",
+    "high": "348",
+    "document": "nordic-blood",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "150",
+    "high": "370",
+    "document": "mhh",
+    "level": "hospital",
+    "age": "Männer bis 65 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "140",
+    "high": "320",
+    "document": "essen",
+    "level": "hospital",
+    "age": "15 Jahre ‐ 120 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "150",
+    "high": "450",
+    "document": "ulm",
+    "level": "hospital",
+    "age": "Erwachsene"
+   }
+  ]
+ },
+ {
+  "measure": "wbc",
+  "sex": "male",
+  "unit": "10^9/L",
+  "low_from": "3.4",
+  "low_to": "4.1",
+  "high_from": "8.8",
+  "high_to": "10.0",
+  "same": false,
+  "widest_gap_percent": "17.1",
+  "values": [
+   {
+    "countries": [
+     "EE"
+    ],
+    "low": "4.1",
+    "high": "9.7",
+    "document": "ee-2020",
+    "level": "study",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "ES"
+    ],
+    "low": "4.0",
+    "high": "10.0",
+    "document": "es-2021",
+    "level": "recommendation",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "HR"
+    ],
+    "low": "3.4",
+    "high": "9.7",
+    "document": "hr-2026",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "FI",
+     "SE"
+    ],
+    "low": "3.5",
+    "high": "8.8",
+    "document": "nordic-blood",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "3.9",
+    "high": "10.2",
+    "document": "mhh",
+    "level": "hospital",
+    "age": "Männer bis 65 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "3.6",
+    "high": "9.2",
+    "document": "essen",
+    "level": "hospital",
+    "age": "18 Jahre ‐ 120 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "4.4",
+    "high": "11.3",
+    "document": "ulm",
+    "level": "hospital",
+    "age": "Erwachsene"
+   }
+  ]
+ },
+ {
+  "measure": "wbc",
+  "sex": "female",
+  "unit": "10^9/L",
+  "low_from": "3.4",
+  "low_to": "4.1",
+  "high_from": "8.8",
+  "high_to": "10.0",
+  "same": false,
+  "widest_gap_percent": "17.1",
+  "values": [
+   {
+    "countries": [
+     "EE"
+    ],
+    "low": "4.1",
+    "high": "9.7",
+    "document": "ee-2020",
+    "level": "study",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "ES"
+    ],
+    "low": "4.0",
+    "high": "10.0",
+    "document": "es-2021",
+    "level": "recommendation",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "HR"
+    ],
+    "low": "3.4",
+    "high": "9.7",
+    "document": "hr-2026",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "FI",
+     "SE"
+    ],
+    "low": "3.5",
+    "high": "8.8",
+    "document": "nordic-blood",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "3.9",
+    "high": "10.2",
+    "document": "mhh",
+    "level": "hospital",
+    "age": "Frauen bis 65 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "3.6",
+    "high": "9.2",
+    "document": "essen",
+    "level": "hospital",
+    "age": "18 Jahre ‐ 120 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "4.4",
+    "high": "11.3",
+    "document": "ulm",
+    "level": "hospital",
+    "age": "Erwachsene"
+   }
+  ]
+ },
+ {
+  "measure": "uric-acid",
+  "sex": "female",
+  "unit": "µmol/L",
+  "low_from": "134",
+  "low_to": "160",
+  "high_from": "337",
+  "high_to": "350",
+  "same": false,
+  "widest_gap_percent": "16.2",
+  "values": [
+   {
+    "countries": [
+     "HR"
+    ],
+    "low": "134",
+    "high": "337",
+    "document": "hr-2026",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "DK"
+    ],
+    "low": "160",
+    "high": "350",
+    "document": "dk-2007",
+    "level": "national",
+    "age": "18 to 49"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "140",
+    "high": "340",
+    "document": "mhh",
+    "level": "hospital",
+    "age": "Serum (W)"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "154.7",
+    "high": "357",
+    "document": "essen",
+    "level": "hospital",
+    "age": "19 Jahre ‐ 120 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "137",
+    "high": "363",
+    "document": "ulm",
+    "level": "hospital",
+    "age": "Erwachsene"
+   },
+   {
+    "countries": [
+     "FI",
+     "SE"
+    ],
+    "low": "155",
+    "high": "350",
+    "document": "norip",
+    "level": "national",
+    "age": "18 – 49"
+   }
+  ]
+ },
+ {
+  "measure": "potassium",
+  "sex": "any",
+  "unit": "mmol/L",
+  "low_from": "3.5",
+  "low_to": "3.9",
+  "high_from": "4.4",
+  "high_to": "5.1",
+  "same": false,
+  "widest_gap_percent": "13.7",
+  "values": [
+   {
+    "countries": [
+     "HR"
+    ],
+    "low": "3.9",
+    "high": "5.1",
+    "document": "hr-2004",
+    "level": "national",
+    "age": "20 and over"
+   },
+   {
+    "countries": [
+     "DK"
+    ],
+    "low": "3.5",
+    "high": "4.4",
+    "document": "dk-2007",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "3.7",
+    "high": "5.1",
+    "document": "mhh",
+    "level": "hospital",
+    "age": "adult"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "3.5",
+    "high": "5.1",
+    "document": "essen",
+    "level": "hospital",
+    "age": "18 Jahre ‐ 120 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "3.4",
+    "high": "4.5",
+    "document": "ulm",
+    "level": "hospital",
+    "age": "adult"
+   },
+   {
+    "countries": [
+     "FI",
+     "SE"
+    ],
+    "low": "3.6",
+    "high": "4.6",
+    "document": "norip",
+    "level": "national",
+    "age": "–"
+   }
+  ]
+ },
+ {
+  "measure": "albumin",
+  "sex": "any",
+  "unit": "g/L",
+  "low_from": "36",
+  "low_to": "40.6",
+  "high_from": "45",
+  "high_to": "51.4",
+  "same": false,
+  "widest_gap_percent": "12.5",
+  "values": [
+   {
+    "countries": [
+     "HR"
+    ],
+    "low": "40.6",
+    "high": "51.4",
+    "document": "hr-2004",
+    "level": "national",
+    "age": "20 to 70"
+   },
+   {
+    "countries": [
+     "DK"
+    ],
+    "low": "36",
+    "high": "45",
+    "document": "dk-2007",
+    "level": "national",
+    "age": "40 to 69"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "35",
+    "high": "52",
+    "document": "mhh",
+    "level": "hospital",
+    "age": "Serum (adult)"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "32",
+    "high": "48",
+    "document": "essen",
+    "level": "hospital",
+    "age": "19 Jahre ‐ 120 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "35",
+    "high": "53",
+    "document": "ulm",
+    "level": "hospital",
+    "age": "Erwachsene"
+   },
+   {
+    "countries": [
+     "FI",
+     "SE"
+    ],
+    "low": "36",
+    "high": "45",
+    "document": "norip",
+    "level": "national",
+    "age": "40 – 69"
+   }
+  ]
+ },
+ {
+  "measure": "urea",
+  "sex": "male",
+  "unit": "mmol/L",
+  "low_from": "2.8",
+  "low_to": "3.2",
+  "high_from": "8.1",
+  "high_to": "8.3",
+  "same": false,
+  "widest_gap_percent": "12.5",
+  "values": [
+   {
+    "countries": [
+     "HR"
+    ],
+    "low": "2.8",
+    "high": "8.3",
+    "document": "hr-2026",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "DK"
+    ],
+    "low": "3.2",
+    "high": "8.1",
+    "document": "dk-2007",
+    "level": "national",
+    "age": "18 to 49"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "2.8",
+    "high": "7.2",
+    "document": "mhh",
+    "level": "hospital",
+    "age": "adult"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "2.1",
+    "high": "7.1",
+    "document": "essen",
+    "level": "hospital",
+    "age": "19 Jahre ‐ 120 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "3.2",
+    "high": "7.3",
+    "document": "ulm",
+    "level": "hospital",
+    "age": "männlich bis 50 J"
+   },
+   {
+    "countries": [
+     "FI",
+     "SE"
+    ],
+    "low": "3.2",
+    "high": "8.1",
+    "document": "norip",
+    "level": "national",
+    "age": "18 – 49"
+   }
+  ]
+ },
+ {
+  "measure": "platelets",
+  "sex": "female",
+  "unit": "10^9/L",
+  "low_from": "150",
+  "low_to": "165",
+  "high_from": "372",
+  "high_to": "424",
+  "same": false,
+  "widest_gap_percent": "12.3",
+  "values": [
+   {
+    "countries": [
+     "EE"
+    ],
+    "low": "157",
+    "high": "372",
+    "document": "ee-2020",
+    "level": "study",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "ES"
+    ],
+    "low": "150",
+    "high": "410",
+    "document": "es-2021",
+    "level": "recommendation",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "HR"
+    ],
+    "low": "158",
+    "high": "424",
+    "document": "hr-2026",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "FI",
+     "SE"
+    ],
+    "low": "165",
+    "high": "387",
+    "document": "nordic-blood",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "150",
+    "high": "370",
+    "document": "mhh",
+    "level": "hospital",
+    "age": "Frauen bis 65 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "180",
+    "high": "380",
+    "document": "essen",
+    "level": "hospital",
+    "age": "15 Jahre ‐ 120 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "150",
+    "high": "450",
+    "document": "ulm",
+    "level": "hospital",
+    "age": "Erwachsene"
+   }
+  ]
+ },
+ {
+  "measure": "iron",
+  "sex": "female",
+  "unit": "µmol/L",
+  "low_from": "8",
+  "low_to": "9",
+  "high_from": "30",
+  "high_to": "34",
+  "same": false,
+  "widest_gap_percent": "11.8",
+  "values": [
+   {
+    "countries": [
+     "DK"
+    ],
+    "low": "9",
+    "high": "34",
+    "document": "dk-2007",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "HR"
+    ],
+    "low": "8",
+    "high": "30",
+    "document": "hr-2004",
+    "level": "national",
+    "age": "20 and over"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "6",
+    "high": "35",
+    "document": "mhh",
+    "level": "hospital",
+    "age": "adult"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "8.055",
+    "high": "30.43",
+    "document": "essen",
+    "level": "hospital",
+    "age": "13 Jahre ‐ 120 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "5.83",
+    "high": "34.5",
+    "document": "ulm",
+    "level": "hospital",
+    "age": "Erwachsene"
+   },
+   {
+    "countries": [
+     "FI",
+     "SE"
+    ],
+    "low": "9",
+    "high": "34",
+    "document": "norip",
+    "level": "national",
+    "age": "–"
+   }
+  ]
+ },
+ {
+  "measure": "magnesium",
+  "sex": "male",
+  "unit": "mmol/L",
+  "low_from": "0.65",
+  "low_to": "0.71",
+  "high_from": "0.94",
+  "high_to": "1.05",
+  "same": false,
+  "widest_gap_percent": "10.5",
+  "values": [
+   {
+    "countries": [
+     "HR"
+    ],
+    "low": "0.65",
+    "high": "1.05",
+    "document": "hr-2004",
+    "level": "national",
+    "age": "20 and over"
+   },
+   {
+    "countries": [
+     "DK"
+    ],
+    "low": "0.70",
+    "high": "0.94",
+    "document": "dk-2007",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "0.73",
+    "high": "1.06",
+    "document": "mhh",
+    "level": "hospital",
+    "age": "Serum, Erwachsene (M)"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "0.66",
+    "high": "1.07",
+    "document": "essen",
+    "level": "hospital",
+    "age": "18 Jahre ‐ 120 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "0.66",
+    "high": "1.07",
+    "document": "ulm",
+    "level": "hospital",
+    "age": "20 bis 60 Jahre"
+   },
+   {
+    "countries": [
+     "FI",
+     "SE"
+    ],
+    "low": "0.71",
+    "high": "0.94",
+    "document": "norip",
+    "level": "national",
+    "age": "–"
+   }
+  ]
+ },
+ {
+  "measure": "magnesium",
+  "sex": "female",
+  "unit": "mmol/L",
+  "low_from": "0.65",
+  "low_to": "0.71",
+  "high_from": "0.94",
+  "high_to": "1.05",
+  "same": false,
+  "widest_gap_percent": "10.5",
+  "values": [
+   {
+    "countries": [
+     "HR"
+    ],
+    "low": "0.65",
+    "high": "1.05",
+    "document": "hr-2004",
+    "level": "national",
+    "age": "20 and over"
+   },
+   {
+    "countries": [
+     "DK"
+    ],
+    "low": "0.70",
+    "high": "0.94",
+    "document": "dk-2007",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "0.77",
+    "high": "1.03",
+    "document": "mhh",
+    "level": "hospital",
+    "age": "Serum, Erwachsene (W)"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "0.66",
+    "high": "1.07",
+    "document": "essen",
+    "level": "hospital",
+    "age": "18 Jahre ‐ 120 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "0.66",
+    "high": "1.07",
+    "document": "ulm",
+    "level": "hospital",
+    "age": "20 bis 60 Jahre"
+   },
+   {
+    "countries": [
+     "FI",
+     "SE"
+    ],
+    "low": "0.71",
+    "high": "0.94",
+    "document": "norip",
+    "level": "national",
+    "age": "–"
+   }
+  ]
+ },
+ {
+  "measure": "creatinine",
+  "sex": "female",
+  "unit": "µmol/L",
+  "low_from": "45",
+  "low_to": "50",
+  "high_from": "90",
+  "high_to": "90",
+  "same": false,
+  "widest_gap_percent": "10.0",
+  "values": [
+   {
+    "countries": [
+     "HR"
+    ],
+    "low": "49",
+    "high": "90",
+    "document": "hr-2026",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "DK"
+    ],
+    "low": "45",
+    "high": "90",
+    "document": "dk-2007",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "45",
+    "high": "84",
+    "document": "mhh",
+    "level": "hospital",
+    "age": "Erwachsene (W)"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "45",
+    "high": "84",
+    "document": "essen",
+    "level": "hospital",
+    "age": "19 Jahre ‐ 120 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "45",
+    "high": "84",
+    "document": "ulm",
+    "level": "hospital",
+    "age": "Erwachsene"
+   },
+   {
+    "countries": [
+     "FI",
+     "SE"
+    ],
+    "low": "50",
+    "high": "90",
+    "document": "norip",
+    "level": "national",
+    "age": "–"
+   }
+  ]
+ },
+ {
+  "measure": "glucose",
+  "sex": "any",
+  "unit": "mmol/L",
+  "low_from": "4",
+  "low_to": "4.4",
+  "high_from": "6",
+  "high_to": "6.4",
+  "same": false,
+  "widest_gap_percent": "9.1",
+  "values": [
+   {
+    "countries": [
+     "HR"
+    ],
+    "low": "4.4",
+    "high": "6.4",
+    "document": "hr-2026",
+    "level": "national",
+    "age": "30 and over"
+   },
+   {
+    "countries": [
+     "DK"
+    ],
+    "low": "4.2",
+    "high": "6.3",
+    "document": "dk-2007",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "3.9",
+    "high": "5.5",
+    "document": "mhh",
+    "level": "hospital",
+    "age": "adult"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "4.4",
+    "high": "6",
+    "document": "mhh",
+    "level": "hospital",
+    "age": "adult"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "4.11",
+    "high": "5.5",
+    "document": "essen",
+    "level": "hospital",
+    "age": "18 Jahre ‐ 120 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "4.11",
+    "high": "5.5",
+    "document": "essen",
+    "level": "hospital",
+    "age": "18 Jahre ‐ 120 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "4.107",
+    "high": "5.495",
+    "document": "ulm",
+    "level": "hospital",
+    "age": "Erwachsene"
+   },
+   {
+    "countries": [
+     "FI",
+     "SE"
+    ],
+    "low": "4",
+    "high": "6",
+    "document": "norip",
+    "level": "national",
+    "age": "–"
+   }
+  ]
+ },
+ {
+  "measure": "neutrophils",
+  "sex": "any",
+  "unit": "10^9/L",
+  "low_from": "1.9",
+  "low_to": "2.06",
+  "high_from": "6.49",
+  "high_to": "7.0",
+  "same": false,
+  "widest_gap_percent": "7.8",
+  "values": [
+   {
+    "countries": [
+     "EE"
+    ],
+    "low": "1.9",
+    "high": "6.7",
+    "document": "ee-2020",
+    "level": "study",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "ES"
+    ],
+    "low": "2.0",
+    "high": "7.0",
+    "document": "es-2021",
+    "level": "recommendation",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "HR"
+    ],
+    "low": "2.06",
+    "high": "6.49",
+    "document": "hr-2026",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "1.3",
+    "high": "6.7",
+    "document": "ulm",
+    "level": "hospital",
+    "age": "Erwachsene"
+   }
+  ]
+ },
+ {
+  "measure": "rbc",
+  "sex": "female",
+  "unit": "10^12/L",
+  "low_from": "3.8",
+  "low_to": "4.1",
+  "high_from": "4.8",
+  "high_to": "5.2",
+  "same": false,
+  "widest_gap_percent": "7.7",
+  "values": [
+   {
+    "countries": [
+     "EE"
+    ],
+    "low": "4.1",
+    "high": "5.2",
+    "document": "ee-2020",
+    "level": "study",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "ES"
+    ],
+    "low": "3.8",
+    "high": "4.8",
+    "document": "es-2021",
+    "level": "recommendation",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "HR"
+    ],
+    "low": "3.86",
+    "high": "5.08",
+    "document": "hr-2026",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "FI",
+     "SE"
+    ],
+    "low": "3.94",
+    "high": "5.16",
+    "document": "nordic-blood",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "3.9",
+    "high": "5.2",
+    "document": "mhh",
+    "level": "hospital",
+    "age": "Frauen bis 65 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "3.9",
+    "high": "5.1",
+    "document": "essen",
+    "level": "hospital",
+    "age": "17 Jahre ‐ 120 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "4.5",
+    "high": "5.9",
+    "document": "ulm",
+    "level": "hospital",
+    "age": "Erwachsene"
+   }
+  ]
+ },
+ {
+  "measure": "hematocrit",
+  "sex": "male",
+  "unit": "L/L",
+  "low_from": "0.395",
+  "low_to": "0.415",
+  "high_from": "0.49",
+  "high_to": "0.530",
+  "same": false,
+  "widest_gap_percent": "7.5",
+  "values": [
+   {
+    "countries": [
+     "EE"
+    ],
+    "low": "0.40",
+    "high": "0.49",
+    "document": "ee-2020",
+    "level": "study",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "ES"
+    ],
+    "low": "0.40",
+    "high": "0.50",
+    "document": "es-2021",
+    "level": "recommendation",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "HR"
+    ],
+    "low": "0.415",
+    "high": "0.530",
+    "document": "hr-2026",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "FI",
+     "SE"
+    ],
+    "low": "0.395",
+    "high": "0.500",
+    "document": "nordic-blood",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "0.395",
+    "high": "0.505",
+    "document": "mhh",
+    "level": "hospital",
+    "age": "Männer bis 65 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "0.4",
+    "high": "0.5",
+    "document": "essen",
+    "level": "hospital",
+    "age": "17 Jahre ‐ 120 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "0.36",
+    "high": "0.5",
+    "document": "ulm",
+    "level": "hospital",
+    "age": "Erwachsene"
+   }
+  ]
+ },
+ {
+  "measure": "creatinine",
+  "sex": "male",
+  "unit": "µmol/L",
+  "low_from": "60",
+  "low_to": "64",
+  "high_from": "100",
+  "high_to": "105",
+  "same": false,
+  "widest_gap_percent": "6.2",
+  "values": [
+   {
+    "countries": [
+     "HR"
+    ],
+    "low": "64",
+    "high": "104",
+    "document": "hr-2026",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "DK"
+    ],
+    "low": "60",
+    "high": "105",
+    "document": "dk-2007",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "59",
+    "high": "104",
+    "document": "mhh",
+    "level": "hospital",
+    "age": "Erwachsene (M)"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "59",
+    "high": "103",
+    "document": "essen",
+    "level": "hospital",
+    "age": "19 Jahre ‐ 120 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "59",
+    "high": "104",
+    "document": "ulm",
+    "level": "hospital",
+    "age": "Erwachsene"
+   },
+   {
+    "countries": [
+     "FI",
+     "SE"
+    ],
+    "low": "60",
+    "high": "100",
+    "document": "norip",
+    "level": "national",
+    "age": "–"
+   }
+  ]
+ },
+ {
+  "measure": "hematocrit",
+  "sex": "female",
+  "unit": "L/L",
+  "low_from": "0.348",
+  "low_to": "0.37",
+  "high_from": "0.45",
+  "high_to": "0.470",
+  "same": false,
+  "widest_gap_percent": "5.9",
+  "values": [
+   {
+    "countries": [
+     "EE"
+    ],
+    "low": "0.37",
+    "high": "0.45",
+    "document": "ee-2020",
+    "level": "study",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "ES"
+    ],
+    "low": "0.36",
+    "high": "0.46",
+    "document": "es-2021",
+    "level": "recommendation",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "HR"
+    ],
+    "low": "0.356",
+    "high": "0.470",
+    "document": "hr-2026",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "FI",
+     "SE"
+    ],
+    "low": "0.348",
+    "high": "0.459",
+    "document": "nordic-blood",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "0.355",
+    "high": "0.455",
+    "document": "mhh",
+    "level": "hospital",
+    "age": "Frauen bis 65 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "0.37",
+    "high": "0.46",
+    "document": "essen",
+    "level": "hospital",
+    "age": "17 Jahre ‐ 120 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "0.36",
+    "high": "0.5",
+    "document": "ulm",
+    "level": "hospital",
+    "age": "Erwachsene"
+   }
+  ]
+ },
+ {
+  "measure": "mcv",
+  "sex": "male",
+  "unit": "fL",
+  "low_from": "82",
+  "low_to": "83",
+  "high_from": "95",
+  "high_to": "101",
+  "same": false,
+  "widest_gap_percent": "5.9",
+  "values": [
+   {
+    "countries": [
+     "EE"
+    ],
+    "low": "82",
+    "high": "95",
+    "document": "ee-2020",
+    "level": "study",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "ES"
+    ],
+    "low": "83",
+    "high": "101",
+    "document": "es-2021",
+    "level": "recommendation",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "HR"
+    ],
+    "low": "83.0",
+    "high": "97.2",
+    "document": "hr-2026",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "FI",
+     "SE"
+    ],
+    "low": "82",
+    "high": "98",
+    "document": "nordic-blood",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "80",
+    "high": "99",
+    "document": "mhh",
+    "level": "hospital",
+    "age": "Männer bis 65 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "83",
+    "high": "98",
+    "document": "essen",
+    "level": "hospital",
+    "age": "17 Jahre ‐ 120 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "80",
+    "high": "96",
+    "document": "ulm",
+    "level": "hospital",
+    "age": "Erwachsene"
+   }
+  ]
+ },
+ {
+  "measure": "mcv",
+  "sex": "female",
+  "unit": "fL",
+  "low_from": "82",
+  "low_to": "83",
+  "high_from": "95",
+  "high_to": "101",
+  "same": false,
+  "widest_gap_percent": "5.9",
+  "values": [
+   {
+    "countries": [
+     "EE"
+    ],
+    "low": "82",
+    "high": "95",
+    "document": "ee-2020",
+    "level": "study",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "ES"
+    ],
+    "low": "83",
+    "high": "101",
+    "document": "es-2021",
+    "level": "recommendation",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "HR"
+    ],
+    "low": "83.0",
+    "high": "97.2",
+    "document": "hr-2026",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "FI",
+     "SE"
+    ],
+    "low": "82",
+    "high": "98",
+    "document": "nordic-blood",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "80",
+    "high": "99",
+    "document": "mhh",
+    "level": "hospital",
+    "age": "Frauen bis 65 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "85",
+    "high": "98",
+    "document": "essen",
+    "level": "hospital",
+    "age": "17 Jahre ‐ 120 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "80",
+    "high": "96",
+    "document": "ulm",
+    "level": "hospital",
+    "age": "Erwachsene"
+   }
+  ]
+ },
+ {
+  "measure": "hemoglobin",
+  "sex": "male",
+  "unit": "g/L",
+  "low_from": "130",
+  "low_to": "138",
+  "high_from": "170",
+  "high_to": "175",
+  "same": false,
+  "widest_gap_percent": "5.8",
+  "values": [
+   {
+    "countries": [
+     "EE"
+    ],
+    "low": "134",
+    "high": "170",
+    "document": "ee-2020",
+    "level": "study",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "ES"
+    ],
+    "low": "130",
+    "high": "170",
+    "document": "es-2021",
+    "level": "recommendation",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "HR"
+    ],
+    "low": "138",
+    "high": "175",
+    "document": "hr-2026",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "FI",
+     "SE"
+    ],
+    "low": "134",
+    "high": "170",
+    "document": "nordic-blood",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "135",
+    "high": "172",
+    "document": "mhh",
+    "level": "hospital",
+    "age": "Männer bis 65 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "137",
+    "high": "172",
+    "document": "essen",
+    "level": "hospital",
+    "age": "16 Jahre ‐ 70 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "123",
+    "high": "174",
+    "document": "ulm",
+    "level": "hospital",
+    "age": "Erwachsene"
+   }
+  ]
+ },
+ {
+  "measure": "rbc",
+  "sex": "male",
+  "unit": "10^12/L",
+  "low_from": "4.25",
+  "low_to": "4.5",
+  "high_from": "5.5",
+  "high_to": "5.72",
+  "same": false,
+  "widest_gap_percent": "5.6",
+  "values": [
+   {
+    "countries": [
+     "EE"
+    ],
+    "low": "4.5",
+    "high": "5.7",
+    "document": "ee-2020",
+    "level": "study",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "ES"
+    ],
+    "low": "4.5",
+    "high": "5.5",
+    "document": "es-2021",
+    "level": "recommendation",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "HR"
+    ],
+    "low": "4.34",
+    "high": "5.72",
+    "document": "hr-2026",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "FI",
+     "SE"
+    ],
+    "low": "4.25",
+    "high": "5.71",
+    "document": "nordic-blood",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "4.3",
+    "high": "5.75",
+    "document": "mhh",
+    "level": "hospital",
+    "age": "Männer bis 65 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "4.5",
+    "high": "5.6",
+    "document": "essen",
+    "level": "hospital",
+    "age": "17 Jahre ‐ 120 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "4.5",
+    "high": "5.9",
+    "document": "ulm",
+    "level": "hospital",
+    "age": "Erwachsene"
+   }
+  ]
+ },
+ {
+  "measure": "hemoglobin",
+  "sex": "female",
+  "unit": "g/L",
+  "low_from": "117",
+  "low_to": "121",
+  "high_from": "150",
+  "high_to": "157",
+  "same": false,
+  "widest_gap_percent": "4.5",
+  "values": [
+   {
+    "countries": [
+     "EE"
+    ],
+    "low": "121",
+    "high": "150",
+    "document": "ee-2020",
+    "level": "study",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "ES"
+    ],
+    "low": "120",
+    "high": "150",
+    "document": "es-2021",
+    "level": "recommendation",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "HR"
+    ],
+    "low": "119",
+    "high": "157",
+    "document": "hr-2026",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "FI",
+     "SE"
+    ],
+    "low": "117",
+    "high": "153",
+    "document": "nordic-blood",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "120",
+    "high": "156",
+    "document": "mhh",
+    "level": "hospital",
+    "age": "Frauen bis 65 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "120",
+    "high": "152",
+    "document": "essen",
+    "level": "hospital",
+    "age": "16 Jahre ‐ 70 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "123",
+    "high": "174",
+    "document": "ulm",
+    "level": "hospital",
+    "age": "Erwachsene"
+   }
+  ]
+ },
+ {
+  "measure": "calcium",
+  "sex": "any",
+  "unit": "mmol/L",
+  "low_from": "2.14",
+  "low_to": "2.15",
+  "high_from": "2.51",
+  "high_to": "2.53",
+  "same": false,
+  "widest_gap_percent": "0.8",
+  "values": [
+   {
+    "countries": [
+     "HR"
+    ],
+    "low": "2.14",
+    "high": "2.53",
+    "document": "hr-2004",
+    "level": "national",
+    "age": "15 to 70"
+   },
+   {
+    "countries": [
+     "DK"
+    ],
+    "low": "2.15",
+    "high": "2.51",
+    "document": "dk-2007",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "2.15",
+    "high": "2.5",
+    "document": "mhh",
+    "level": "hospital",
+    "age": "Erwachsene ≤ 60 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "2.08",
+    "high": "2.65",
+    "document": "essen",
+    "level": "hospital",
+    "age": "19 Jahre ‐ 120 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "2.1",
+    "high": "2.6",
+    "document": "ulm",
+    "level": "hospital",
+    "age": "Erwachsene"
+   },
+   {
+    "countries": [
+     "FI",
+     "SE"
+    ],
+    "low": "2.15",
+    "high": "2.51",
+    "document": "norip",
+    "level": "national",
+    "age": "–"
+   }
+  ]
+ },
+ {
+  "measure": "sodium",
+  "sex": "any",
+  "unit": "mmol/L",
+  "low_from": "137",
+  "low_to": "137",
+  "high_from": "145",
+  "high_to": "146",
+  "same": false,
+  "widest_gap_percent": "0.7",
+  "values": [
+   {
+    "countries": [
+     "HR"
+    ],
+    "low": "137",
+    "high": "146",
+    "document": "hr-2004",
+    "level": "national",
+    "age": "20 and over"
+   },
+   {
+    "countries": [
+     "DK"
+    ],
+    "low": "137",
+    "high": "145",
+    "document": "dk-2007",
+    "level": "national",
+    "age": "adults"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "135",
+    "high": "145",
+    "document": "mhh",
+    "level": "hospital",
+    "age": "adult"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "136",
+    "high": "145",
+    "document": "essen",
+    "level": "hospital",
+    "age": "19 Jahre ‐ 120 Jahre"
+   },
+   {
+    "countries": [
+     "DE"
+    ],
+    "low": "135",
+    "high": "145",
+    "document": "ulm",
+    "level": "hospital",
+    "age": "adult"
+   },
+   {
+    "countries": [
+     "FI",
+     "SE"
+    ],
+    "low": "137",
+    "high": "145",
+    "document": "norip",
+    "level": "national",
+    "age": "–"
+   }
+  ]
+ }
+]

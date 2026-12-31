@@ -1,0 +1,712 @@
+[
+ {
+  "document": "ee-2020",
+  "measure": "hemoglobin",
+  "sex": "male",
+  "age": "adults",
+  "unit": "g/L",
+  "pattern": "Hemoglobiin meestel g/L \\d+ (?P<low>[\\d,]+) (?P<high>[\\d,]+)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "ee-2020",
+  "measure": "hemoglobin",
+  "sex": "female",
+  "age": "adults",
+  "unit": "g/L",
+  "pattern": "Hemoglobiin naistel g/L \\d+ (?P<low>[\\d,]+) (?P<high>[\\d,]+)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "ee-2020",
+  "measure": "hematocrit",
+  "sex": "male",
+  "age": "adults",
+  "unit": "L/L",
+  "pattern": "Hematokrit meestel % \\d+ (?P<low>[\\d,]+) (?P<high>[\\d,]+)",
+  "scale": -2,
+  "note": null
+ },
+ {
+  "document": "ee-2020",
+  "measure": "hematocrit",
+  "sex": "female",
+  "age": "adults",
+  "unit": "L/L",
+  "pattern": "Hematokrit naistel % \\d+ (?P<low>[\\d,]+) (?P<high>[\\d,]+)",
+  "scale": -2,
+  "note": null
+ },
+ {
+  "document": "ee-2020",
+  "measure": "rbc",
+  "sex": "male",
+  "age": "adults",
+  "unit": "10^12/L",
+  "pattern": "Erütrotsüüdid meestel x1012/L \\d+ (?P<low>[\\d,]+) (?P<high>[\\d,]+)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "ee-2020",
+  "measure": "rbc",
+  "sex": "female",
+  "age": "adults",
+  "unit": "10^12/L",
+  "pattern": "Erütrotsüüdid naistel x1012/L \\d+ (?P<low>[\\d,]+) (?P<high>[\\d,]+)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "ee-2020",
+  "measure": "wbc",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "pattern": "Leukotsüüdid x109/L \\d+ (?P<low>[\\d,]+) (?P<high>[\\d,]+)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "ee-2020",
+  "measure": "platelets",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "pattern": "Trombotsüüdid x109/L \\d+ (?P<low>[\\d,]+) (?P<high>[\\d,]+)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "ee-2020",
+  "measure": "mcv",
+  "sex": "any",
+  "age": "adults",
+  "unit": "fL",
+  "pattern": "Erütrotsüütide keskmine maht fL \\d+ (?P<low>[\\d,]+) (?P<high>[\\d,]+)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "ee-2020",
+  "measure": "neutrophils",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "pattern": "Neutrofiilid\\*\\* x109/L \\d+ (?P<low>[\\d,]+) (?P<high>[\\d,]+)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "ee-2020",
+  "measure": "lymphocytes",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "pattern": "Lümfotsüüdid x109/L \\d+ (?P<low>[\\d,]+) (?P<high>[\\d,]+)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "es-2021",
+  "measure": "hemoglobin",
+  "sex": "male",
+  "age": "adults",
+  "unit": "g/L",
+  "pattern": "Hemoglobina g/L (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "es-2021",
+  "measure": "hemoglobin",
+  "sex": "female",
+  "age": "adults",
+  "unit": "g/L",
+  "pattern": "Hemoglobina g/L [\\d,]+-[\\d,]+ (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "es-2021",
+  "measure": "hematocrit",
+  "sex": "male",
+  "age": "adults",
+  "unit": "L/L",
+  "pattern": "Hematocrito L/L (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "es-2021",
+  "measure": "hematocrit",
+  "sex": "female",
+  "age": "adults",
+  "unit": "L/L",
+  "pattern": "Hematocrito L/L [\\d,]+-[\\d,]+ (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "es-2021",
+  "measure": "rbc",
+  "sex": "male",
+  "age": "adults",
+  "unit": "10^12/L",
+  "pattern": "Hematíes x 1012/L (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "es-2021",
+  "measure": "rbc",
+  "sex": "female",
+  "age": "adults",
+  "unit": "10^12/L",
+  "pattern": "Hematíes x 1012/L [\\d,]+-[\\d,]+ (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "es-2021",
+  "measure": "wbc",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "pattern": "Leucocitos x 109/L (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "es-2021",
+  "measure": "platelets",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "pattern": "Plaquetas x 109/L (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "es-2021",
+  "measure": "mcv",
+  "sex": "any",
+  "age": "adults",
+  "unit": "fL",
+  "pattern": "VCM fL (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "es-2021",
+  "measure": "neutrophils",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "pattern": "Neutrófilos x 109/L \\(%\\) (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "es-2021",
+  "measure": "lymphocytes",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "pattern": "Linfocitos x 109/L \\(%\\) (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "hr-2026",
+  "measure": "hemoglobin",
+  "sex": "male",
+  "age": "adults",
+  "unit": "g/L",
+  "pattern": "Hb \\(g/L\\) M (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "hr-2026",
+  "measure": "hemoglobin",
+  "sex": "female",
+  "age": "adults",
+  "unit": "g/L",
+  "pattern": "Hb \\(g/L\\) M .{5,70}? F (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "hr-2026",
+  "measure": "hematocrit",
+  "sex": "male",
+  "age": "adults",
+  "unit": "L/L",
+  "pattern": "Hct \\(L/L\\) M (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "hr-2026",
+  "measure": "hematocrit",
+  "sex": "female",
+  "age": "adults",
+  "unit": "L/L",
+  "pattern": "Hct \\(L/L\\) M .{5,70}? F (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "hr-2026",
+  "measure": "rbc",
+  "sex": "male",
+  "age": "adults",
+  "unit": "10^12/L",
+  "pattern": "RBC \\(×10 ?12 ?/L\\) M (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "hr-2026",
+  "measure": "rbc",
+  "sex": "female",
+  "age": "adults",
+  "unit": "10^12/L",
+  "pattern": "RBC \\(×10 ?12 ?/L\\) M .{5,70}? F (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "hr-2026",
+  "measure": "creatinine",
+  "sex": "male",
+  "age": "adults",
+  "unit": "µmol/L",
+  "pattern": "CREA ?† \\(µmol/L\\) M (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "hr-2026",
+  "measure": "creatinine",
+  "sex": "female",
+  "age": "adults",
+  "unit": "µmol/L",
+  "pattern": "CREA ?† \\(µmol/L\\) M .{5,70}? F (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "hr-2026",
+  "measure": "uric-acid",
+  "sex": "male",
+  "age": "adults",
+  "unit": "µmol/L",
+  "pattern": "Uric acid \\(µmol/L\\) M (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "hr-2026",
+  "measure": "uric-acid",
+  "sex": "female",
+  "age": "adults",
+  "unit": "µmol/L",
+  "pattern": "Uric acid \\(µmol/L\\) M .{5,70}? F (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "hr-2026",
+  "measure": "wbc",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "pattern": "WBC \\(×10 ?9 ?/L\\) All (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "hr-2026",
+  "measure": "platelets",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "pattern": "Plt \\(×10 ?9 ?/L\\) All (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "hr-2026",
+  "measure": "mcv",
+  "sex": "any",
+  "age": "adults",
+  "unit": "fL",
+  "pattern": "MCV \\(fL\\) All (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "hr-2026",
+  "measure": "neutrophils",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "pattern": "Neutrophils \\(×10 ?9 ?/L\\) All (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "hr-2026",
+  "measure": "lymphocytes",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "pattern": "Lymphocytes \\(×10 ?9 ?/L\\) All (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "hr-2026",
+  "measure": "urea",
+  "sex": "any",
+  "age": "adults",
+  "unit": "mmol/L",
+  "pattern": "Urea \\(mmol/L\\) All (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "hr-2026",
+  "measure": "bilirubin",
+  "sex": "any",
+  "age": "adults",
+  "unit": "µmol/L",
+  "pattern": "TBIL \\(µmol/L\\) All (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "hr-2026",
+  "measure": "glucose",
+  "sex": "any",
+  "age": "30 and over",
+  "unit": "mmol/L",
+  "pattern": "Glc \\(mmol/L\\) All; < 30 y .{5,70}? All; ≥ 30 y (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "hr-2004",
+  "measure": "sodium",
+  "sex": "any",
+  "age": "20 and over",
+  "unit": "mmol/L",
+  "pattern": "Natrij .{50,400}?≥20 g\\. (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "hr-2004",
+  "measure": "potassium",
+  "sex": "any",
+  "age": "20 and over",
+  "unit": "mmol/L",
+  "pattern": "Kalij .{50,420}?≥20 g\\. (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "hr-2004",
+  "measure": "calcium",
+  "sex": "any",
+  "age": "15 to 70",
+  "unit": "mmol/L",
+  "pattern": "Ukupni kalcij .{50,330}?15-70 g\\. (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "hr-2004",
+  "measure": "magnesium",
+  "sex": "any",
+  "age": "20 and over",
+  "unit": "mmol/L",
+  "pattern": "Ukupni magnezij .{50,330}?≥20 g\\. (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "hr-2004",
+  "measure": "albumin",
+  "sex": "any",
+  "age": "20 to 70",
+  "unit": "g/L",
+  "pattern": "Albumin Imunonefelometrija .{50,330}?20-70 g\\. (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "hr-2004",
+  "measure": "iron",
+  "sex": "male",
+  "age": "20 and over",
+  "unit": "µmol/L",
+  "pattern": "deproteinizacije uz slijepu probu muški 8-19 g\\. 7 - 33 3, 4 .{1,40}?≥20 g\\. (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "dk-2007",
+  "measure": "albumin",
+  "sex": "any",
+  "age": "40 to 69",
+  "unit": "g/L",
+  "pattern": "19673 Albumina 18-39 år [\\d-]+ g/l 40-69 år (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "dk-2007",
+  "measure": "bilirubin",
+  "sex": "any",
+  "age": "adults",
+  "unit": "µmol/L",
+  "pattern": "01370 Bilirubiner (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "dk-2007",
+  "measure": "calcium",
+  "sex": "any",
+  "age": "adults",
+  "unit": "mmol/L",
+  "pattern": "01443 Calcium (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "dk-2007",
+  "measure": "urea",
+  "sex": "male",
+  "age": "18 to 49",
+  "unit": "mmol/L",
+  "pattern": "01459 Carbamid 18-49 år (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "dk-2007",
+  "measure": "urea",
+  "sex": "female",
+  "age": "18 to 49",
+  "unit": "mmol/L",
+  "pattern": "01459 Carbamid 18-49 år \\S+ mmol/l ≥ 50 år \\S+ mmol/l 18-49 år (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "dk-2007",
+  "measure": "creatinine",
+  "sex": "male",
+  "age": "adults",
+  "unit": "µmol/L",
+  "pattern": "18016 Kreatinina (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "dk-2007",
+  "measure": "creatinine",
+  "sex": "female",
+  "age": "adults",
+  "unit": "µmol/L",
+  "pattern": "18016 Kreatinina \\S+ µmol/ (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "dk-2007",
+  "measure": "glucose",
+  "sex": "any",
+  "age": "adults",
+  "unit": "mmol/L",
+  "pattern": "02195 Glukoseb (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "dk-2007",
+  "measure": "iron",
+  "sex": "any",
+  "age": "adults",
+  "unit": "µmol/L",
+  "pattern": "02508 Jern (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "dk-2007",
+  "measure": "potassium",
+  "sex": "any",
+  "age": "adults",
+  "unit": "mmol/L",
+  "pattern": "03230 Kalium (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "dk-2007",
+  "measure": "magnesium",
+  "sex": "any",
+  "age": "adults",
+  "unit": "mmol/L",
+  "pattern": "02647 Magnesium (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "dk-2007",
+  "measure": "sodium",
+  "sex": "any",
+  "age": "adults",
+  "unit": "mmol/L",
+  "pattern": "03429 Natrium (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "dk-2007",
+  "measure": "uric-acid",
+  "sex": "male",
+  "age": "adults",
+  "unit": "µmol/L",
+  "pattern": "03688 Urat (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 3,
+  "note": null
+ },
+ {
+  "document": "dk-2007",
+  "measure": "uric-acid",
+  "sex": "female",
+  "age": "18 to 49",
+  "unit": "µmol/L",
+  "pattern": "03688 Urat \\S+ mmol/l 18-49 år (?P<low>\\d+(?:[.,]\\d+)?)\\s?[-–]\\s?(?P<high>\\d+(?:[.,]\\d+)?)",
+  "scale": 3,
+  "note": null
+ },
+ {
+  "document": "nordic-blood",
+  "measure": "hemoglobin",
+  "sex": "female",
+  "age": "adults",
+  "unit": "g/L",
+  "pattern": "B-Haemoglobin \\(females (?P<low>[\\d.]+?) – (?P<high>[\\d.]+?) g/L",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "nordic-blood",
+  "measure": "hemoglobin",
+  "sex": "male",
+  "age": "adults",
+  "unit": "g/L",
+  "pattern": "B-Haemoglobin \\(females [^)]{5,40}?males (?P<low>[\\d.]+?) – (?P<high>[\\d.]+?) g/L",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "nordic-blood",
+  "measure": "hematocrit",
+  "sex": "female",
+  "age": "adults",
+  "unit": "L/L",
+  "pattern": "B-EVF \\(females (?P<low>[\\d.]+?) – (?P<high>[\\d.]+?)[,)]",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "nordic-blood",
+  "measure": "hematocrit",
+  "sex": "male",
+  "age": "adults",
+  "unit": "L/L",
+  "pattern": "B-EVF \\(females [^)]{5,40}?males (?P<low>[\\d.]+?) – (?P<high>[\\d.]+?)[,)]",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "nordic-blood",
+  "measure": "rbc",
+  "sex": "female",
+  "age": "adults",
+  "unit": "10^12/L",
+  "pattern": "B-Erythrocytes \\(females (?P<low>[\\d.]+?) – (?P<high>[\\d.]+?)61012/ ?L",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "nordic-blood",
+  "measure": "rbc",
+  "sex": "male",
+  "age": "adults",
+  "unit": "10^12/L",
+  "pattern": "B-Erythrocytes \\(females [^)]{5,40}?males (?P<low>[\\d.]+?) – (?P<high>[\\d.]+?)61012/ ?L",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "nordic-blood",
+  "measure": "mcv",
+  "sex": "any",
+  "age": "adults",
+  "unit": "fL",
+  "pattern": "B-MCV \\((?P<low>[\\d.]+?) – (?P<high>[\\d.]+?) fL",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "nordic-blood",
+  "measure": "wbc",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "pattern": "B-Lkc \\((?P<low>[\\d.]+?) – (?P<high>[\\d.]+?)6109/L",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "nordic-blood",
+  "measure": "platelets",
+  "sex": "female",
+  "age": "adults",
+  "unit": "10^9/L",
+  "pattern": "B-Trc \\(females (?P<low>[\\d.]+?) – (?P<high>[\\d.]+?)6109/L",
+  "scale": 0,
+  "note": null
+ },
+ {
+  "document": "nordic-blood",
+  "measure": "platelets",
+  "sex": "male",
+  "age": "adults",
+  "unit": "10^9/L",
+  "pattern": "B-Trc \\(females .{5,25}? males (?P<low>\\d{3})6(?P<high>\\d{3})6109/L",
+  "scale": 0,
+  "note": "in the text layer of the file the signs × and – become the digit 6; the pattern allows for it"
+ },
+ {
+  "document": "hr-2004",
+  "measure": "iron",
+  "sex": "female",
+  "age": "20 and over",
+  "unit": "µmol/L",
+  "pattern": "triazinom \\(TPTZ\\) ženski ≥20 g\\. (?P<low>\\d+) – (?P<high>\\d+)",
+  "scale": 0,
+  "note": null
+ }
+]

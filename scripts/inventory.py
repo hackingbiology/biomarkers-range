@@ -22,7 +22,7 @@ def main() -> int:
         out += [f"## {title}", ""]
         if group == "institutions":
             out += ["**Who gives official intervals?** Few. China has national standards. The Nordic countries, the United Kingdom, Japan and Australia have common intervals agreed by their laboratory societies, for a part of the tests. "
-                    "The United States leave them to each laboratory by law. For the European Union, and for the world, we found no list; the IFCC is building one.", ""]
+                    "The United States leave them to each laboratory by law. For the European Union there is no list: [country by country](../eu/README.md). For the world the IFCC is building one.", ""]
         out += ["| Name | Do we use it? | What it holds | For us | Against, limits | By, where | Terms | Read, version |", "|---|---|---|---|---|---|---|---|"]
         for i in (i for i in items if i["group"] == group):
             out.append(f"| [{i['name']}]({i['url']}) | **{i['use']}**: {i['why']} | {i['holds']} | {i['pros']} | {i['cons']} | {i['by']}; {i['where']} | {i['terms']} | {i['read']}, {i['version'] or 'no version'} |")

@@ -1,0 +1,2294 @@
+[
+ {
+  "measure": "hemoglobin",
+  "sex": "male",
+  "age": "adults",
+  "unit": "g/L",
+  "low": "134",
+  "high": "170",
+  "countries": [
+   "EE"
+  ],
+  "document": "ee-2020",
+  "level": "study",
+  "as_printed": "Hemoglobiin meestel g/L 132 134 170"
+ },
+ {
+  "measure": "hemoglobin",
+  "sex": "female",
+  "age": "adults",
+  "unit": "g/L",
+  "low": "121",
+  "high": "150",
+  "countries": [
+   "EE"
+  ],
+  "document": "ee-2020",
+  "level": "study",
+  "as_printed": "Hemoglobiin naistel g/L 127 121 150"
+ },
+ {
+  "measure": "hematocrit",
+  "sex": "male",
+  "age": "adults",
+  "unit": "L/L",
+  "low": "0.40",
+  "high": "0.49",
+  "countries": [
+   "EE"
+  ],
+  "document": "ee-2020",
+  "level": "study",
+  "as_printed": "Hematokrit meestel % 132 40 49"
+ },
+ {
+  "measure": "hematocrit",
+  "sex": "female",
+  "age": "adults",
+  "unit": "L/L",
+  "low": "0.37",
+  "high": "0.45",
+  "countries": [
+   "EE"
+  ],
+  "document": "ee-2020",
+  "level": "study",
+  "as_printed": "Hematokrit naistel % 127 37 45"
+ },
+ {
+  "measure": "rbc",
+  "sex": "male",
+  "age": "adults",
+  "unit": "10^12/L",
+  "low": "4.5",
+  "high": "5.7",
+  "countries": [
+   "EE"
+  ],
+  "document": "ee-2020",
+  "level": "study",
+  "as_printed": "Erütrotsüüdid meestel x1012/L 132 4,5 5,7"
+ },
+ {
+  "measure": "rbc",
+  "sex": "female",
+  "age": "adults",
+  "unit": "10^12/L",
+  "low": "4.1",
+  "high": "5.2",
+  "countries": [
+   "EE"
+  ],
+  "document": "ee-2020",
+  "level": "study",
+  "as_printed": "Erütrotsüüdid naistel x1012/L 127 4,1 5,2"
+ },
+ {
+  "measure": "wbc",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "low": "4.1",
+  "high": "9.7",
+  "countries": [
+   "EE"
+  ],
+  "document": "ee-2020",
+  "level": "study",
+  "as_printed": "Leukotsüüdid x109/L 259 4,1 9,7"
+ },
+ {
+  "measure": "platelets",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "low": "157",
+  "high": "372",
+  "countries": [
+   "EE"
+  ],
+  "document": "ee-2020",
+  "level": "study",
+  "as_printed": "Trombotsüüdid x109/L 259 157 372"
+ },
+ {
+  "measure": "mcv",
+  "sex": "any",
+  "age": "adults",
+  "unit": "fL",
+  "low": "82",
+  "high": "95",
+  "countries": [
+   "EE"
+  ],
+  "document": "ee-2020",
+  "level": "study",
+  "as_printed": "Erütrotsüütide keskmine maht fL 259 82 95"
+ },
+ {
+  "measure": "neutrophils",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "low": "1.9",
+  "high": "6.7",
+  "countries": [
+   "EE"
+  ],
+  "document": "ee-2020",
+  "level": "study",
+  "as_printed": "Neutrofiilid** x109/L 259 1,9 6,7"
+ },
+ {
+  "measure": "lymphocytes",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "low": "1.3",
+  "high": "3.1",
+  "countries": [
+   "EE"
+  ],
+  "document": "ee-2020",
+  "level": "study",
+  "as_printed": "Lümfotsüüdid x109/L 259 1,3 3,1"
+ },
+ {
+  "measure": "hemoglobin",
+  "sex": "male",
+  "age": "adults",
+  "unit": "g/L",
+  "low": "130",
+  "high": "170",
+  "countries": [
+   "ES"
+  ],
+  "document": "es-2021",
+  "level": "recommendation",
+  "as_printed": "Hemoglobina g/L 130-170"
+ },
+ {
+  "measure": "hemoglobin",
+  "sex": "female",
+  "age": "adults",
+  "unit": "g/L",
+  "low": "120",
+  "high": "150",
+  "countries": [
+   "ES"
+  ],
+  "document": "es-2021",
+  "level": "recommendation",
+  "as_printed": "Hemoglobina g/L 130-170 120-150"
+ },
+ {
+  "measure": "hematocrit",
+  "sex": "male",
+  "age": "adults",
+  "unit": "L/L",
+  "low": "0.40",
+  "high": "0.50",
+  "countries": [
+   "ES"
+  ],
+  "document": "es-2021",
+  "level": "recommendation",
+  "as_printed": "Hematocrito L/L 0,40-0,50"
+ },
+ {
+  "measure": "hematocrit",
+  "sex": "female",
+  "age": "adults",
+  "unit": "L/L",
+  "low": "0.36",
+  "high": "0.46",
+  "countries": [
+   "ES"
+  ],
+  "document": "es-2021",
+  "level": "recommendation",
+  "as_printed": "Hematocrito L/L 0,40-0,50 0,36-0,46"
+ },
+ {
+  "measure": "rbc",
+  "sex": "male",
+  "age": "adults",
+  "unit": "10^12/L",
+  "low": "4.5",
+  "high": "5.5",
+  "countries": [
+   "ES"
+  ],
+  "document": "es-2021",
+  "level": "recommendation",
+  "as_printed": "Hematíes x 1012/L 4,5-5,5"
+ },
+ {
+  "measure": "rbc",
+  "sex": "female",
+  "age": "adults",
+  "unit": "10^12/L",
+  "low": "3.8",
+  "high": "4.8",
+  "countries": [
+   "ES"
+  ],
+  "document": "es-2021",
+  "level": "recommendation",
+  "as_printed": "Hematíes x 1012/L 4,5-5,5 3,8-4,8"
+ },
+ {
+  "measure": "wbc",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "low": "4.0",
+  "high": "10.0",
+  "countries": [
+   "ES"
+  ],
+  "document": "es-2021",
+  "level": "recommendation",
+  "as_printed": "Leucocitos x 109/L 4,0-10,0"
+ },
+ {
+  "measure": "platelets",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "low": "150",
+  "high": "410",
+  "countries": [
+   "ES"
+  ],
+  "document": "es-2021",
+  "level": "recommendation",
+  "as_printed": "Plaquetas x 109/L 150-410"
+ },
+ {
+  "measure": "mcv",
+  "sex": "any",
+  "age": "adults",
+  "unit": "fL",
+  "low": "83",
+  "high": "101",
+  "countries": [
+   "ES"
+  ],
+  "document": "es-2021",
+  "level": "recommendation",
+  "as_printed": "VCM fL 83-101"
+ },
+ {
+  "measure": "neutrophils",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "low": "2.0",
+  "high": "7.0",
+  "countries": [
+   "ES"
+  ],
+  "document": "es-2021",
+  "level": "recommendation",
+  "as_printed": "Neutrófilos x 109/L (%) 2,0-7,0"
+ },
+ {
+  "measure": "lymphocytes",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "low": "1.0",
+  "high": "3.0",
+  "countries": [
+   "ES"
+  ],
+  "document": "es-2021",
+  "level": "recommendation",
+  "as_printed": "Linfocitos x 109/L (%) 1,0-3,0"
+ },
+ {
+  "measure": "hemoglobin",
+  "sex": "male",
+  "age": "adults",
+  "unit": "g/L",
+  "low": "138",
+  "high": "175",
+  "countries": [
+   "HR"
+  ],
+  "document": "hr-2026",
+  "level": "national",
+  "as_printed": "Hb (g/L) M 138-175"
+ },
+ {
+  "measure": "hemoglobin",
+  "sex": "female",
+  "age": "adults",
+  "unit": "g/L",
+  "low": "119",
+  "high": "157",
+  "countries": [
+   "HR"
+  ],
+  "document": "hr-2026",
+  "level": "national",
+  "as_printed": "Hb (g/L) M 138-175 144 (128-155) 20 20 (100) F 119-157"
+ },
+ {
+  "measure": "hematocrit",
+  "sex": "male",
+  "age": "adults",
+  "unit": "L/L",
+  "low": "0.415",
+  "high": "0.530",
+  "countries": [
+   "HR"
+  ],
+  "document": "hr-2026",
+  "level": "national",
+  "as_printed": "Hct (L/L) M 0.415-0.530"
+ },
+ {
+  "measure": "hematocrit",
+  "sex": "female",
+  "age": "adults",
+  "unit": "L/L",
+  "low": "0.356",
+  "high": "0.470",
+  "countries": [
+   "HR"
+  ],
+  "document": "hr-2026",
+  "level": "national",
+  "as_printed": " M 0.415-0.530 0.416 (0.382-0.439) 20 20 (100) F 0.356-0.470"
+ },
+ {
+  "measure": "rbc",
+  "sex": "male",
+  "age": "adults",
+  "unit": "10^12/L",
+  "low": "4.34",
+  "high": "5.72",
+  "countries": [
+   "HR"
+  ],
+  "document": "hr-2026",
+  "level": "national",
+  "as_printed": "RBC (×10 12 /L) M 4.34-5.72"
+ },
+ {
+  "measure": "rbc",
+  "sex": "female",
+  "age": "adults",
+  "unit": "10^12/L",
+  "low": "3.86",
+  "high": "5.08",
+  "countries": [
+   "HR"
+  ],
+  "document": "hr-2026",
+  "level": "national",
+  "as_printed": "0 12 /L) M 4.34-5.72 4.81(4.27-5.63) 20 20 (100) F 3.86-5.08"
+ },
+ {
+  "measure": "creatinine",
+  "sex": "male",
+  "age": "adults",
+  "unit": "µmol/L",
+  "low": "64",
+  "high": "104",
+  "countries": [
+   "HR"
+  ],
+  "document": "hr-2026",
+  "level": "national",
+  "as_printed": "CREA † (µmol/L) M 64-104"
+ },
+ {
+  "measure": "creatinine",
+  "sex": "female",
+  "age": "adults",
+  "unit": "µmol/L",
+  "low": "49",
+  "high": "90",
+  "countries": [
+   "HR"
+  ],
+  "document": "hr-2026",
+  "level": "national",
+  "as_printed": "CREA † (µmol/L) M 64-104 † 85 (82-94) 20 20 (100) F 49-90"
+ },
+ {
+  "measure": "uric-acid",
+  "sex": "male",
+  "age": "adults",
+  "unit": "µmol/L",
+  "low": "182",
+  "high": "403",
+  "countries": [
+   "HR"
+  ],
+  "document": "hr-2026",
+  "level": "national",
+  "as_printed": "Uric acid (µmol/L) M 182-403"
+ },
+ {
+  "measure": "uric-acid",
+  "sex": "female",
+  "age": "adults",
+  "unit": "µmol/L",
+  "low": "134",
+  "high": "337",
+  "countries": [
+   "HR"
+  ],
+  "document": "hr-2026",
+  "level": "national",
+  "as_printed": "c acid (µmol/L) M 182-403 326 (298-346) 20 19 (95) F 134-337"
+ },
+ {
+  "measure": "wbc",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "low": "3.4",
+  "high": "9.7",
+  "countries": [
+   "HR"
+  ],
+  "document": "hr-2026",
+  "level": "national",
+  "as_printed": "WBC (×10 9 /L) All 3.4-9.7"
+ },
+ {
+  "measure": "platelets",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "low": "158",
+  "high": "424",
+  "countries": [
+   "HR"
+  ],
+  "document": "hr-2026",
+  "level": "national",
+  "as_printed": "Plt (×10 9 /L) All 158-424"
+ },
+ {
+  "measure": "mcv",
+  "sex": "any",
+  "age": "adults",
+  "unit": "fL",
+  "low": "83.0",
+  "high": "97.2",
+  "countries": [
+   "HR"
+  ],
+  "document": "hr-2026",
+  "level": "national",
+  "as_printed": "MCV (fL) All 83.0-97.2"
+ },
+ {
+  "measure": "neutrophils",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "low": "2.06",
+  "high": "6.49",
+  "countries": [
+   "HR"
+  ],
+  "document": "hr-2026",
+  "level": "national",
+  "as_printed": "Neutrophils (×10 9 /L) All 2.06-6.49"
+ },
+ {
+  "measure": "lymphocytes",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "low": "1.19",
+  "high": "3.35",
+  "countries": [
+   "HR"
+  ],
+  "document": "hr-2026",
+  "level": "national",
+  "as_printed": "Lymphocytes (×10 9 /L) All 1.19-3.35"
+ },
+ {
+  "measure": "urea",
+  "sex": "any",
+  "age": "adults",
+  "unit": "mmol/L",
+  "low": "2.8",
+  "high": "8.3",
+  "countries": [
+   "HR"
+  ],
+  "document": "hr-2026",
+  "level": "national",
+  "as_printed": "Urea (mmol/L) All 2.8-8.3"
+ },
+ {
+  "measure": "bilirubin",
+  "sex": "any",
+  "age": "adults",
+  "unit": "µmol/L",
+  "low": "3",
+  "high": "20",
+  "countries": [
+   "HR"
+  ],
+  "document": "hr-2026",
+  "level": "national",
+  "as_printed": "TBIL (µmol/L) All 3-20"
+ },
+ {
+  "measure": "glucose",
+  "sex": "any",
+  "age": "30 and over",
+  "unit": "mmol/L",
+  "low": "4.4",
+  "high": "6.4",
+  "countries": [
+   "HR"
+  ],
+  "document": "hr-2026",
+  "level": "national",
+  "as_printed": "< 30 y 4.2-6.0 4.5 (4.3-4.8) 20 20 (100) All; ≥ 30 y 4.4-6.4"
+ },
+ {
+  "measure": "sodium",
+  "sex": "any",
+  "age": "20 and over",
+  "unit": "mmol/L",
+  "low": "137",
+  "high": "146",
+  "countries": [
+   "HR"
+  ],
+  "document": "hr-2004",
+  "level": "national",
+  "as_printed": "ženski 8-19 g. 135 - 144 2, 3 muški, ženski ≥20 g. 137 - 146"
+ },
+ {
+  "measure": "potassium",
+  "sex": "any",
+  "age": "20 and over",
+  "unit": "mmol/L",
+  "low": "3.9",
+  "high": "5.1",
+  "countries": [
+   "HR"
+  ],
+  "document": "hr-2004",
+  "level": "national",
+  "as_printed": "ženski 8-19 g. 3,6 – 5,0 2, 3 muški, ženski ≥20 g. 3,9 – 5,1"
+ },
+ {
+  "measure": "calcium",
+  "sex": "any",
+  "age": "15 to 70",
+  "unit": "mmol/L",
+  "low": "2.14",
+  "high": "2.53",
+  "countries": [
+   "HR"
+  ],
+  "document": "hr-2004",
+  "level": "national",
+  "as_printed": " 8-14 g. 2,16 – 2,63 2, 3 muški, ženski 15-70 g. 2,14 – 2,53"
+ },
+ {
+  "measure": "magnesium",
+  "sex": "any",
+  "age": "20 and over",
+  "unit": "mmol/L",
+  "low": "0.65",
+  "high": "1.05",
+  "countries": [
+   "HR"
+  ],
+  "document": "hr-2004",
+  "level": "national",
+  "as_printed": "ki 8-19 g. 0,74 – 0,97 2, 3 muški, ženski ≥20 g. 0,65 – 1,05"
+ },
+ {
+  "measure": "albumin",
+  "sex": "any",
+  "age": "20 to 70",
+  "unit": "g/L",
+  "low": "40.6",
+  "high": "51.4",
+  "countries": [
+   "HR"
+  ],
+  "document": "hr-2004",
+  "level": "national",
+  "as_printed": "9 g. 41,6 - 50,8 2, 3 g/L muški, ženski 20-70 g. 40,6 - 51,4"
+ },
+ {
+  "measure": "iron",
+  "sex": "male",
+  "age": "20 and over",
+  "unit": "µmol/L",
+  "low": "11",
+  "high": "32",
+  "countries": [
+   "HR"
+  ],
+  "document": "hr-2004",
+  "level": "national",
+  "as_printed": " probu muški 8-19 g. 7 - 33 3, 4 mol/L muški ≥20 g. 11 - 32"
+ },
+ {
+  "measure": "albumin",
+  "sex": "any",
+  "age": "40 to 69",
+  "unit": "g/L",
+  "low": "36",
+  "high": "45",
+  "countries": [
+   "DK"
+  ],
+  "document": "dk-2007",
+  "level": "national",
+  "as_printed": "19673 Albumina 18-39 år 36-48 g/l 40-69 år 36-45"
+ },
+ {
+  "measure": "bilirubin",
+  "sex": "any",
+  "age": "adults",
+  "unit": "µmol/L",
+  "low": "5",
+  "high": "25",
+  "countries": [
+   "DK"
+  ],
+  "document": "dk-2007",
+  "level": "national",
+  "as_printed": "01370 Bilirubiner 5-25"
+ },
+ {
+  "measure": "calcium",
+  "sex": "any",
+  "age": "adults",
+  "unit": "mmol/L",
+  "low": "2.15",
+  "high": "2.51",
+  "countries": [
+   "DK"
+  ],
+  "document": "dk-2007",
+  "level": "national",
+  "as_printed": "01443 Calcium 2,15-2,51"
+ },
+ {
+  "measure": "urea",
+  "sex": "male",
+  "age": "18 to 49",
+  "unit": "mmol/L",
+  "low": "3.2",
+  "high": "8.1",
+  "countries": [
+   "DK"
+  ],
+  "document": "dk-2007",
+  "level": "national",
+  "as_printed": "01459 Carbamid 18-49 år 3,2-8,1"
+ },
+ {
+  "measure": "urea",
+  "sex": "female",
+  "age": "18 to 49",
+  "unit": "mmol/L",
+  "low": "2.6",
+  "high": "6.4",
+  "countries": [
+   "DK"
+  ],
+  "document": "dk-2007",
+  "level": "national",
+  "as_printed": "49 år 3,2-8,1 mmol/l ≥ 50 år 3,5-8,1 mmol/l 18-49 år 2,6-6,4"
+ },
+ {
+  "measure": "creatinine",
+  "sex": "male",
+  "age": "adults",
+  "unit": "µmol/L",
+  "low": "60",
+  "high": "105",
+  "countries": [
+   "DK"
+  ],
+  "document": "dk-2007",
+  "level": "national",
+  "as_printed": "18016 Kreatinina 60-105"
+ },
+ {
+  "measure": "creatinine",
+  "sex": "female",
+  "age": "adults",
+  "unit": "µmol/L",
+  "low": "45",
+  "high": "90",
+  "countries": [
+   "DK"
+  ],
+  "document": "dk-2007",
+  "level": "national",
+  "as_printed": "18016 Kreatinina 60-105 µmol/ 45-90"
+ },
+ {
+  "measure": "glucose",
+  "sex": "any",
+  "age": "adults",
+  "unit": "mmol/L",
+  "low": "4.2",
+  "high": "6.3",
+  "countries": [
+   "DK"
+  ],
+  "document": "dk-2007",
+  "level": "national",
+  "as_printed": "02195 Glukoseb 4,2-6,3"
+ },
+ {
+  "measure": "iron",
+  "sex": "any",
+  "age": "adults",
+  "unit": "µmol/L",
+  "low": "9",
+  "high": "34",
+  "countries": [
+   "DK"
+  ],
+  "document": "dk-2007",
+  "level": "national",
+  "as_printed": "02508 Jern 9-34"
+ },
+ {
+  "measure": "potassium",
+  "sex": "any",
+  "age": "adults",
+  "unit": "mmol/L",
+  "low": "3.5",
+  "high": "4.4",
+  "countries": [
+   "DK"
+  ],
+  "document": "dk-2007",
+  "level": "national",
+  "as_printed": "03230 Kalium 3,5-4,4"
+ },
+ {
+  "measure": "magnesium",
+  "sex": "any",
+  "age": "adults",
+  "unit": "mmol/L",
+  "low": "0.70",
+  "high": "0.94",
+  "countries": [
+   "DK"
+  ],
+  "document": "dk-2007",
+  "level": "national",
+  "as_printed": "02647 Magnesium 0,70-0,94"
+ },
+ {
+  "measure": "sodium",
+  "sex": "any",
+  "age": "adults",
+  "unit": "mmol/L",
+  "low": "137",
+  "high": "145",
+  "countries": [
+   "DK"
+  ],
+  "document": "dk-2007",
+  "level": "national",
+  "as_printed": "03429 Natrium 137-145"
+ },
+ {
+  "measure": "uric-acid",
+  "sex": "male",
+  "age": "adults",
+  "unit": "µmol/L",
+  "low": "230",
+  "high": "480",
+  "countries": [
+   "DK"
+  ],
+  "document": "dk-2007",
+  "level": "national",
+  "as_printed": "03688 Urat 0,23-0,48"
+ },
+ {
+  "measure": "uric-acid",
+  "sex": "female",
+  "age": "18 to 49",
+  "unit": "µmol/L",
+  "low": "160",
+  "high": "350",
+  "countries": [
+   "DK"
+  ],
+  "document": "dk-2007",
+  "level": "national",
+  "as_printed": "03688 Urat 0,23-0,48 mmol/l 18-49 år 0,16-0,35"
+ },
+ {
+  "measure": "hemoglobin",
+  "sex": "female",
+  "age": "adults",
+  "unit": "g/L",
+  "low": "117",
+  "high": "153",
+  "countries": [
+   "FI",
+   "SE"
+  ],
+  "document": "nordic-blood",
+  "level": "national",
+  "as_printed": "B-Haemoglobin (females 117 – 153 g/L"
+ },
+ {
+  "measure": "hemoglobin",
+  "sex": "male",
+  "age": "adults",
+  "unit": "g/L",
+  "low": "134",
+  "high": "170",
+  "countries": [
+   "FI",
+   "SE"
+  ],
+  "document": "nordic-blood",
+  "level": "national",
+  "as_printed": "B-Haemoglobin (females 117 – 153 g/L, males 134 – 170 g/L"
+ },
+ {
+  "measure": "hematocrit",
+  "sex": "female",
+  "age": "adults",
+  "unit": "L/L",
+  "low": "0.348",
+  "high": "0.459",
+  "countries": [
+   "FI",
+   "SE"
+  ],
+  "document": "nordic-blood",
+  "level": "national",
+  "as_printed": "B-EVF (females 0.348 – 0.459,"
+ },
+ {
+  "measure": "hematocrit",
+  "sex": "male",
+  "age": "adults",
+  "unit": "L/L",
+  "low": "0.395",
+  "high": "0.500",
+  "countries": [
+   "FI",
+   "SE"
+  ],
+  "document": "nordic-blood",
+  "level": "national",
+  "as_printed": "B-EVF (females 0.348 – 0.459, males 0.395 – 0.500)"
+ },
+ {
+  "measure": "rbc",
+  "sex": "female",
+  "age": "adults",
+  "unit": "10^12/L",
+  "low": "3.94",
+  "high": "5.16",
+  "countries": [
+   "FI",
+   "SE"
+  ],
+  "document": "nordic-blood",
+  "level": "national",
+  "as_printed": "B-Erythrocytes (females 3.94 – 5.1661012/L"
+ },
+ {
+  "measure": "rbc",
+  "sex": "male",
+  "age": "adults",
+  "unit": "10^12/L",
+  "low": "4.25",
+  "high": "5.71",
+  "countries": [
+   "FI",
+   "SE"
+  ],
+  "document": "nordic-blood",
+  "level": "national",
+  "as_printed": "cytes (females 3.94 – 5.1661012/L, males 4.25 – 5.7161012/ L"
+ },
+ {
+  "measure": "mcv",
+  "sex": "any",
+  "age": "adults",
+  "unit": "fL",
+  "low": "82",
+  "high": "98",
+  "countries": [
+   "FI",
+   "SE"
+  ],
+  "document": "nordic-blood",
+  "level": "national",
+  "as_printed": "B-MCV (82 – 98 fL"
+ },
+ {
+  "measure": "wbc",
+  "sex": "any",
+  "age": "adults",
+  "unit": "10^9/L",
+  "low": "3.5",
+  "high": "8.8",
+  "countries": [
+   "FI",
+   "SE"
+  ],
+  "document": "nordic-blood",
+  "level": "national",
+  "as_printed": "B-Lkc (3.5 – 8.86109/L"
+ },
+ {
+  "measure": "platelets",
+  "sex": "female",
+  "age": "adults",
+  "unit": "10^9/L",
+  "low": "165",
+  "high": "387",
+  "countries": [
+   "FI",
+   "SE"
+  ],
+  "document": "nordic-blood",
+  "level": "national",
+  "as_printed": "B-Trc (females 165 – 3876109/L"
+ },
+ {
+  "measure": "platelets",
+  "sex": "male",
+  "age": "adults",
+  "unit": "10^9/L",
+  "low": "145",
+  "high": "348",
+  "countries": [
+   "FI",
+   "SE"
+  ],
+  "document": "nordic-blood",
+  "level": "national",
+  "as_printed": "B-Trc (females 165 – 3876109/L, males 14563486109/L"
+ },
+ {
+  "measure": "iron",
+  "sex": "female",
+  "age": "20 and over",
+  "unit": "µmol/L",
+  "low": "8",
+  "high": "30",
+  "countries": [
+   "HR"
+  ],
+  "document": "hr-2004",
+  "level": "national",
+  "as_printed": "triazinom (TPTZ) ženski ≥20 g. 8 – 30"
+ },
+ {
+  "measure": "albumin",
+  "sex": "any",
+  "age": "Serum (adult)",
+  "unit": "g/L",
+  "low": "35",
+  "high": "52",
+  "countries": [
+   "DE"
+  ],
+  "document": "mhh",
+  "level": "hospital",
+  "as_printed": "35 - 52 g/l"
+ },
+ {
+  "measure": "bilirubin",
+  "sex": "any",
+  "age": "Erwachsene",
+  "unit": "µmol/L",
+  "low": "2",
+  "high": "21",
+  "countries": [
+   "DE"
+  ],
+  "document": "mhh",
+  "level": "hospital",
+  "as_printed": "2 - 21 µmol/l"
+ },
+ {
+  "measure": "calcium",
+  "sex": "any",
+  "age": "Erwachsene ≤ 60 Jahre",
+  "unit": "mmol/L",
+  "low": "2.15",
+  "high": "2.5",
+  "countries": [
+   "DE"
+  ],
+  "document": "mhh",
+  "level": "hospital",
+  "as_printed": "2,15 - 2,50 mmol/l"
+ },
+ {
+  "measure": "iron",
+  "sex": "any",
+  "age": "adult",
+  "unit": "µmol/L",
+  "low": "6",
+  "high": "35",
+  "countries": [
+   "DE"
+  ],
+  "document": "mhh",
+  "level": "hospital",
+  "as_printed": "6 - 35 µmol/l"
+ },
+ {
+  "measure": "glucose",
+  "sex": "any",
+  "age": "adult",
+  "unit": "mmol/L",
+  "low": "3.9",
+  "high": "5.5",
+  "countries": [
+   "DE"
+  ],
+  "document": "mhh",
+  "level": "hospital",
+  "as_printed": "3,9 - 5,5 (70 - 99) mmol/l"
+ },
+ {
+  "measure": "glucose",
+  "sex": "any",
+  "age": "adult",
+  "unit": "mmol/L",
+  "low": "4.4",
+  "high": "6",
+  "countries": [
+   "DE"
+  ],
+  "document": "mhh",
+  "level": "hospital",
+  "as_printed": "4,4 - 6,0 (79 - 108) mmol/l"
+ },
+ {
+  "measure": "uric-acid",
+  "sex": "male",
+  "age": "Serum (M)",
+  "unit": "µmol/L",
+  "low": "200",
+  "high": "420",
+  "countries": [
+   "DE"
+  ],
+  "document": "mhh",
+  "level": "hospital",
+  "as_printed": "200 - 420 µmol/l"
+ },
+ {
+  "measure": "uric-acid",
+  "sex": "female",
+  "age": "Serum (W)",
+  "unit": "µmol/L",
+  "low": "140",
+  "high": "340",
+  "countries": [
+   "DE"
+  ],
+  "document": "mhh",
+  "level": "hospital",
+  "as_printed": "140 - 340 µmol/l"
+ },
+ {
+  "measure": "urea",
+  "sex": "any",
+  "age": "adult",
+  "unit": "mmol/L",
+  "low": "2.8",
+  "high": "7.2",
+  "countries": [
+   "DE"
+  ],
+  "document": "mhh",
+  "level": "hospital",
+  "as_printed": "2,8 - 7,2 mmol/l"
+ },
+ {
+  "measure": "potassium",
+  "sex": "any",
+  "age": "adult",
+  "unit": "mmol/L",
+  "low": "3.7",
+  "high": "5.1",
+  "countries": [
+   "DE"
+  ],
+  "document": "mhh",
+  "level": "hospital",
+  "as_printed": "3,7 - 5,1 mmol/l"
+ },
+ {
+  "measure": "creatinine",
+  "sex": "male",
+  "age": "Erwachsene (M)",
+  "unit": "µmol/L",
+  "low": "59",
+  "high": "104",
+  "countries": [
+   "DE"
+  ],
+  "document": "mhh",
+  "level": "hospital",
+  "as_printed": "59 - 104 (0,67 - 1,17) µmol/l"
+ },
+ {
+  "measure": "creatinine",
+  "sex": "female",
+  "age": "Erwachsene (W)",
+  "unit": "µmol/L",
+  "low": "45",
+  "high": "84",
+  "countries": [
+   "DE"
+  ],
+  "document": "mhh",
+  "level": "hospital",
+  "as_printed": "45 - 84 (0,51 - 0,95) µmol/l"
+ },
+ {
+  "measure": "magnesium",
+  "sex": "male",
+  "age": "Serum, Erwachsene (M)",
+  "unit": "mmol/L",
+  "low": "0.73",
+  "high": "1.06",
+  "countries": [
+   "DE"
+  ],
+  "document": "mhh",
+  "level": "hospital",
+  "as_printed": "0,73 - 1,06 mmol/l"
+ },
+ {
+  "measure": "magnesium",
+  "sex": "female",
+  "age": "Serum, Erwachsene (W)",
+  "unit": "mmol/L",
+  "low": "0.77",
+  "high": "1.03",
+  "countries": [
+   "DE"
+  ],
+  "document": "mhh",
+  "level": "hospital",
+  "as_printed": "0,77 - 1,03 mmol/l"
+ },
+ {
+  "measure": "sodium",
+  "sex": "any",
+  "age": "adult",
+  "unit": "mmol/L",
+  "low": "135",
+  "high": "145",
+  "countries": [
+   "DE"
+  ],
+  "document": "mhh",
+  "level": "hospital",
+  "as_printed": "135 - 145 mmol/l"
+ },
+ {
+  "measure": "rbc",
+  "sex": "female",
+  "age": "Frauen bis 65 Jahre",
+  "unit": "10^12/L",
+  "low": "3.9",
+  "high": "5.2",
+  "countries": [
+   "DE"
+  ],
+  "document": "mhh",
+  "level": "hospital",
+  "as_printed": "3,90 - 5,20 Mio./µl"
+ },
+ {
+  "measure": "rbc",
+  "sex": "male",
+  "age": "Männer bis 65 Jahre",
+  "unit": "10^12/L",
+  "low": "4.3",
+  "high": "5.75",
+  "countries": [
+   "DE"
+  ],
+  "document": "mhh",
+  "level": "hospital",
+  "as_printed": "4,30 - 5,75 Mio./µl"
+ },
+ {
+  "measure": "hemoglobin",
+  "sex": "female",
+  "age": "Frauen bis 65 Jahre",
+  "unit": "g/L",
+  "low": "120",
+  "high": "156",
+  "countries": [
+   "DE"
+  ],
+  "document": "mhh",
+  "level": "hospital",
+  "as_printed": "12,0 - 15,6 g/dl"
+ },
+ {
+  "measure": "hemoglobin",
+  "sex": "male",
+  "age": "Männer bis 65 Jahre",
+  "unit": "g/L",
+  "low": "135",
+  "high": "172",
+  "countries": [
+   "DE"
+  ],
+  "document": "mhh",
+  "level": "hospital",
+  "as_printed": "13,5 - 17,2 g/dl"
+ },
+ {
+  "measure": "hematocrit",
+  "sex": "female",
+  "age": "Frauen bis 65 Jahre",
+  "unit": "L/L",
+  "low": "0.355",
+  "high": "0.455",
+  "countries": [
+   "DE"
+  ],
+  "document": "mhh",
+  "level": "hospital",
+  "as_printed": "35,5 - 45,5 %"
+ },
+ {
+  "measure": "hematocrit",
+  "sex": "male",
+  "age": "Männer bis 65 Jahre",
+  "unit": "L/L",
+  "low": "0.395",
+  "high": "0.505",
+  "countries": [
+   "DE"
+  ],
+  "document": "mhh",
+  "level": "hospital",
+  "as_printed": "39,5 - 50,5 %"
+ },
+ {
+  "measure": "mcv",
+  "sex": "female",
+  "age": "Frauen bis 65 Jahre",
+  "unit": "fL",
+  "low": "80",
+  "high": "99",
+  "countries": [
+   "DE"
+  ],
+  "document": "mhh",
+  "level": "hospital",
+  "as_printed": "80,0 - 99,0 fl"
+ },
+ {
+  "measure": "mcv",
+  "sex": "male",
+  "age": "Männer bis 65 Jahre",
+  "unit": "fL",
+  "low": "80",
+  "high": "99",
+  "countries": [
+   "DE"
+  ],
+  "document": "mhh",
+  "level": "hospital",
+  "as_printed": "80,0 - 99,0 fl"
+ },
+ {
+  "measure": "platelets",
+  "sex": "female",
+  "age": "Frauen bis 65 Jahre",
+  "unit": "10^9/L",
+  "low": "150",
+  "high": "370",
+  "countries": [
+   "DE"
+  ],
+  "document": "mhh",
+  "level": "hospital",
+  "as_printed": "150 - 370 Tsd./µl"
+ },
+ {
+  "measure": "platelets",
+  "sex": "male",
+  "age": "Männer bis 65 Jahre",
+  "unit": "10^9/L",
+  "low": "150",
+  "high": "370",
+  "countries": [
+   "DE"
+  ],
+  "document": "mhh",
+  "level": "hospital",
+  "as_printed": "150 - 370 Tsd./µl"
+ },
+ {
+  "measure": "wbc",
+  "sex": "female",
+  "age": "Frauen bis 65 Jahre",
+  "unit": "10^9/L",
+  "low": "3.9",
+  "high": "10.2",
+  "countries": [
+   "DE"
+  ],
+  "document": "mhh",
+  "level": "hospital",
+  "as_printed": "3,9 - 10,2 Tsd./µl"
+ },
+ {
+  "measure": "wbc",
+  "sex": "male",
+  "age": "Männer bis 65 Jahre",
+  "unit": "10^9/L",
+  "low": "3.9",
+  "high": "10.2",
+  "countries": [
+   "DE"
+  ],
+  "document": "mhh",
+  "level": "hospital",
+  "as_printed": "3,9 - 10,2 Tsd./µl"
+ },
+ {
+  "measure": "lymphocytes",
+  "sex": "female",
+  "age": "Frauen bis 65 Jahre",
+  "unit": "10^9/L",
+  "low": "1.1",
+  "high": "4.6",
+  "countries": [
+   "DE"
+  ],
+  "document": "mhh",
+  "level": "hospital",
+  "as_printed": "1,1 - 4,6 Tsd./µl"
+ },
+ {
+  "measure": "lymphocytes",
+  "sex": "male",
+  "age": "Männer bis 65 Jahre",
+  "unit": "10^9/L",
+  "low": "1.1",
+  "high": "4.6",
+  "countries": [
+   "DE"
+  ],
+  "document": "mhh",
+  "level": "hospital",
+  "as_printed": "1,1 - 4,6 Tsd./µl"
+ },
+ {
+  "measure": "albumin",
+  "sex": "any",
+  "age": "19 Jahre ‐ 120 Jahre",
+  "unit": "g/L",
+  "low": "32",
+  "high": "48",
+  "countries": [
+   "DE"
+  ],
+  "document": "essen",
+  "level": "hospital",
+  "as_printed": "3,2 ‐ 4,8 g/dl"
+ },
+ {
+  "measure": "bilirubin",
+  "sex": "any",
+  "age": "18 Jahre ‐ 120 Jahre",
+  "unit": "µmol/L",
+  "low": "5.13",
+  "high": "20.52",
+  "countries": [
+   "DE"
+  ],
+  "document": "essen",
+  "level": "hospital",
+  "as_printed": "0,3 ‐ 1,2 mg/dl"
+ },
+ {
+  "measure": "wbc",
+  "sex": "any",
+  "age": "18 Jahre ‐ 120 Jahre",
+  "unit": "10^9/L",
+  "low": "3.6",
+  "high": "9.2",
+  "countries": [
+   "DE"
+  ],
+  "document": "essen",
+  "level": "hospital",
+  "as_printed": "3,6 ‐ 9,2 /nl"
+ },
+ {
+  "measure": "rbc",
+  "sex": "male",
+  "age": "17 Jahre ‐ 120 Jahre",
+  "unit": "10^12/L",
+  "low": "4.5",
+  "high": "5.6",
+  "countries": [
+   "DE"
+  ],
+  "document": "essen",
+  "level": "hospital",
+  "as_printed": "4,5 ‐ 5,6 /pl"
+ },
+ {
+  "measure": "rbc",
+  "sex": "female",
+  "age": "17 Jahre ‐ 120 Jahre",
+  "unit": "10^12/L",
+  "low": "3.9",
+  "high": "5.1",
+  "countries": [
+   "DE"
+  ],
+  "document": "essen",
+  "level": "hospital",
+  "as_printed": "3,9 ‐ 5,1 /pl"
+ },
+ {
+  "measure": "hemoglobin",
+  "sex": "male",
+  "age": "16 Jahre ‐ 70 Jahre",
+  "unit": "g/L",
+  "low": "137",
+  "high": "172",
+  "countries": [
+   "DE"
+  ],
+  "document": "essen",
+  "level": "hospital",
+  "as_printed": "13,7 ‐ 17,2 g/dl"
+ },
+ {
+  "measure": "hemoglobin",
+  "sex": "female",
+  "age": "16 Jahre ‐ 70 Jahre",
+  "unit": "g/L",
+  "low": "120",
+  "high": "152",
+  "countries": [
+   "DE"
+  ],
+  "document": "essen",
+  "level": "hospital",
+  "as_printed": "12,0 ‐ 15,2 g/dl"
+ },
+ {
+  "measure": "hematocrit",
+  "sex": "male",
+  "age": "17 Jahre ‐ 120 Jahre",
+  "unit": "L/L",
+  "low": "0.4",
+  "high": "0.5",
+  "countries": [
+   "DE"
+  ],
+  "document": "essen",
+  "level": "hospital",
+  "as_printed": "0,4 ‐ 0,5 l/l"
+ },
+ {
+  "measure": "hematocrit",
+  "sex": "female",
+  "age": "17 Jahre ‐ 120 Jahre",
+  "unit": "L/L",
+  "low": "0.37",
+  "high": "0.46",
+  "countries": [
+   "DE"
+  ],
+  "document": "essen",
+  "level": "hospital",
+  "as_printed": "0,37 ‐ 0,46 l/l"
+ },
+ {
+  "measure": "mcv",
+  "sex": "male",
+  "age": "17 Jahre ‐ 120 Jahre",
+  "unit": "fL",
+  "low": "83",
+  "high": "98",
+  "countries": [
+   "DE"
+  ],
+  "document": "essen",
+  "level": "hospital",
+  "as_printed": "83 ‐ 98 fl"
+ },
+ {
+  "measure": "mcv",
+  "sex": "female",
+  "age": "17 Jahre ‐ 120 Jahre",
+  "unit": "fL",
+  "low": "85",
+  "high": "98",
+  "countries": [
+   "DE"
+  ],
+  "document": "essen",
+  "level": "hospital",
+  "as_printed": "85 ‐ 98 fl"
+ },
+ {
+  "measure": "platelets",
+  "sex": "male",
+  "age": "15 Jahre ‐ 120 Jahre",
+  "unit": "10^9/L",
+  "low": "140",
+  "high": "320",
+  "countries": [
+   "DE"
+  ],
+  "document": "essen",
+  "level": "hospital",
+  "as_printed": "140 ‐ 320 /nl"
+ },
+ {
+  "measure": "platelets",
+  "sex": "female",
+  "age": "15 Jahre ‐ 120 Jahre",
+  "unit": "10^9/L",
+  "low": "180",
+  "high": "380",
+  "countries": [
+   "DE"
+  ],
+  "document": "essen",
+  "level": "hospital",
+  "as_printed": "180 ‐ 380 /nl"
+ },
+ {
+  "measure": "calcium",
+  "sex": "any",
+  "age": "19 Jahre ‐ 120 Jahre",
+  "unit": "mmol/L",
+  "low": "2.08",
+  "high": "2.65",
+  "countries": [
+   "DE"
+  ],
+  "document": "essen",
+  "level": "hospital",
+  "as_printed": "2,08 ‐ 2,65 mmol/l"
+ },
+ {
+  "measure": "iron",
+  "sex": "male",
+  "age": "13 Jahre ‐ 120 Jahre",
+  "unit": "µmol/L",
+  "low": "10.74",
+  "high": "31.33",
+  "countries": [
+   "DE"
+  ],
+  "document": "essen",
+  "level": "hospital",
+  "as_printed": "60 ‐ 175 µg/dl"
+ },
+ {
+  "measure": "iron",
+  "sex": "female",
+  "age": "13 Jahre ‐ 120 Jahre",
+  "unit": "µmol/L",
+  "low": "8.055",
+  "high": "30.43",
+  "countries": [
+   "DE"
+  ],
+  "document": "essen",
+  "level": "hospital",
+  "as_printed": "45 ‐ 170 µg/dl"
+ },
+ {
+  "measure": "glucose",
+  "sex": "any",
+  "age": "18 Jahre ‐ 120 Jahre",
+  "unit": "mmol/L",
+  "low": "4.11",
+  "high": "5.5",
+  "countries": [
+   "DE"
+  ],
+  "document": "essen",
+  "level": "hospital",
+  "as_printed": "4,11 ‐ 5,50 mmol/l"
+ },
+ {
+  "measure": "glucose",
+  "sex": "any",
+  "age": "18 Jahre ‐ 120 Jahre",
+  "unit": "mmol/L",
+  "low": "4.11",
+  "high": "5.5",
+  "countries": [
+   "DE"
+  ],
+  "document": "essen",
+  "level": "hospital",
+  "as_printed": "4,11 ‐ 5,50 mmol/l"
+ },
+ {
+  "measure": "uric-acid",
+  "sex": "male",
+  "age": "19 Jahre ‐ 120 Jahre",
+  "unit": "µmol/L",
+  "low": "208.3",
+  "high": "428.4",
+  "countries": [
+   "DE"
+  ],
+  "document": "essen",
+  "level": "hospital",
+  "as_printed": "208,3 ‐ 428,4 µmol/l"
+ },
+ {
+  "measure": "uric-acid",
+  "sex": "female",
+  "age": "19 Jahre ‐ 120 Jahre",
+  "unit": "µmol/L",
+  "low": "154.7",
+  "high": "357",
+  "countries": [
+   "DE"
+  ],
+  "document": "essen",
+  "level": "hospital",
+  "as_printed": "154,7 ‐ 357 µmol/l"
+ },
+ {
+  "measure": "urea",
+  "sex": "any",
+  "age": "19 Jahre ‐ 120 Jahre",
+  "unit": "mmol/L",
+  "low": "2.1",
+  "high": "7.1",
+  "countries": [
+   "DE"
+  ],
+  "document": "essen",
+  "level": "hospital",
+  "as_printed": "2,1 ‐ 7,1 mmol/l"
+ },
+ {
+  "measure": "potassium",
+  "sex": "any",
+  "age": "18 Jahre ‐ 120 Jahre",
+  "unit": "mmol/L",
+  "low": "3.5",
+  "high": "5.1",
+  "countries": [
+   "DE"
+  ],
+  "document": "essen",
+  "level": "hospital",
+  "as_printed": "3,5 ‐ 5,1 mmol/l"
+ },
+ {
+  "measure": "magnesium",
+  "sex": "any",
+  "age": "18 Jahre ‐ 120 Jahre",
+  "unit": "mmol/L",
+  "low": "0.66",
+  "high": "1.07",
+  "countries": [
+   "DE"
+  ],
+  "document": "essen",
+  "level": "hospital",
+  "as_printed": "0,66 ‐ 1,07 mmol/l"
+ },
+ {
+  "measure": "sodium",
+  "sex": "any",
+  "age": "19 Jahre ‐ 120 Jahre",
+  "unit": "mmol/L",
+  "low": "136",
+  "high": "145",
+  "countries": [
+   "DE"
+  ],
+  "document": "essen",
+  "level": "hospital",
+  "as_printed": "136 ‐ 145 mmol/l"
+ },
+ {
+  "measure": "creatinine",
+  "sex": "male",
+  "age": "19 Jahre ‐ 120 Jahre",
+  "unit": "µmol/L",
+  "low": "59",
+  "high": "103",
+  "countries": [
+   "DE"
+  ],
+  "document": "essen",
+  "level": "hospital",
+  "as_printed": "59 ‐ 103 µmol/l"
+ },
+ {
+  "measure": "creatinine",
+  "sex": "female",
+  "age": "19 Jahre ‐ 120 Jahre",
+  "unit": "µmol/L",
+  "low": "45",
+  "high": "84",
+  "countries": [
+   "DE"
+  ],
+  "document": "essen",
+  "level": "hospital",
+  "as_printed": "45 ‐ 84 µmol/l"
+ },
+ {
+  "measure": "albumin",
+  "sex": "any",
+  "age": "Erwachsene",
+  "unit": "g/L",
+  "low": "35",
+  "high": "53",
+  "countries": [
+   "DE"
+  ],
+  "document": "ulm",
+  "level": "hospital",
+  "as_printed": "35 - 53 g/l g/l"
+ },
+ {
+  "measure": "bilirubin",
+  "sex": "any",
+  "age": "Erwachsene",
+  "unit": "µmol/L",
+  "low": "2",
+  "high": "21",
+  "countries": [
+   "DE"
+  ],
+  "document": "ulm",
+  "level": "hospital",
+  "as_printed": "2 – 21 µmol/l µmol/l"
+ },
+ {
+  "measure": "calcium",
+  "sex": "any",
+  "age": "Erwachsene",
+  "unit": "mmol/L",
+  "low": "2.1",
+  "high": "2.6",
+  "countries": [
+   "DE"
+  ],
+  "document": "ulm",
+  "level": "hospital",
+  "as_printed": "2,1 – 2,6 mmol/l mmol/l"
+ },
+ {
+  "measure": "iron",
+  "sex": "any",
+  "age": "Erwachsene",
+  "unit": "µmol/L",
+  "low": "5.83",
+  "high": "34.5",
+  "countries": [
+   "DE"
+  ],
+  "document": "ulm",
+  "level": "hospital",
+  "as_printed": "5,83 - 34,5 µmol/l µmol/l"
+ },
+ {
+  "measure": "glucose",
+  "sex": "any",
+  "age": "Erwachsene",
+  "unit": "mmol/L",
+  "low": "4.107",
+  "high": "5.495",
+  "countries": [
+   "DE"
+  ],
+  "document": "ulm",
+  "level": "hospital",
+  "as_printed": "Plasma nüchtern: 74 - 99 mg/dl mg/dl"
+ },
+ {
+  "measure": "uric-acid",
+  "sex": "female",
+  "age": "Erwachsene",
+  "unit": "µmol/L",
+  "low": "137",
+  "high": "363",
+  "countries": [
+   "DE"
+  ],
+  "document": "ulm",
+  "level": "hospital",
+  "as_printed": "(w) 137 – 363 µmol/l"
+ },
+ {
+  "measure": "uric-acid",
+  "sex": "male",
+  "age": "Erwachsene",
+  "unit": "µmol/L",
+  "low": "214",
+  "high": "416",
+  "countries": [
+   "DE"
+  ],
+  "document": "ulm",
+  "level": "hospital",
+  "as_printed": "(m) 214 – 416 µmol/l µmol/l"
+ },
+ {
+  "measure": "urea",
+  "sex": "female",
+  "age": "weiblich bis 50 J",
+  "unit": "mmol/L",
+  "low": "2.6",
+  "high": "6.7",
+  "countries": [
+   "DE"
+  ],
+  "document": "ulm",
+  "level": "hospital",
+  "as_printed": "weiblich bis 50 J 2,6 - 6,7 mmol/l mmol/l"
+ },
+ {
+  "measure": "urea",
+  "sex": "male",
+  "age": "männlich bis 50 J",
+  "unit": "mmol/L",
+  "low": "3.2",
+  "high": "7.3",
+  "countries": [
+   "DE"
+  ],
+  "document": "ulm",
+  "level": "hospital",
+  "as_printed": "männlich bis 50 J 3,2 - 7,3 mmol/l mmol/l"
+ },
+ {
+  "measure": "potassium",
+  "sex": "any",
+  "age": "adult",
+  "unit": "mmol/L",
+  "low": "3.4",
+  "high": "4.5",
+  "countries": [
+   "DE"
+  ],
+  "document": "ulm",
+  "level": "hospital",
+  "as_printed": "3,4 – 4,5 mmol/l"
+ },
+ {
+  "measure": "creatinine",
+  "sex": "female",
+  "age": "Erwachsene",
+  "unit": "µmol/L",
+  "low": "45",
+  "high": "84",
+  "countries": [
+   "DE"
+  ],
+  "document": "ulm",
+  "level": "hospital",
+  "as_printed": "weiblich 45 - 84 µmol/l µmol/l"
+ },
+ {
+  "measure": "creatinine",
+  "sex": "male",
+  "age": "Erwachsene",
+  "unit": "µmol/L",
+  "low": "59",
+  "high": "104",
+  "countries": [
+   "DE"
+  ],
+  "document": "ulm",
+  "level": "hospital",
+  "as_printed": "männlich 59-104 µmol/l µmol/l"
+ },
+ {
+  "measure": "magnesium",
+  "sex": "any",
+  "age": "20 bis 60 Jahre",
+  "unit": "mmol/L",
+  "low": "0.66",
+  "high": "1.07",
+  "countries": [
+   "DE"
+  ],
+  "document": "ulm",
+  "level": "hospital",
+  "as_printed": "20 bis 60 Jahre 0,66 - 1,07 mmol/l mmol/l"
+ },
+ {
+  "measure": "sodium",
+  "sex": "any",
+  "age": "adult",
+  "unit": "mmol/L",
+  "low": "135",
+  "high": "145",
+  "countries": [
+   "DE"
+  ],
+  "document": "ulm",
+  "level": "hospital",
+  "as_printed": "135 – 145 mmol/l"
+ },
+ {
+  "measure": "rbc",
+  "sex": "any",
+  "age": "Erwachsene",
+  "unit": "10^12/L",
+  "low": "4.5",
+  "high": "5.9",
+  "countries": [
+   "DE"
+  ],
+  "document": "ulm",
+  "level": "hospital",
+  "as_printed": "Erythrozyten 4,5 – 5,9 Tera/l Tera/l"
+ },
+ {
+  "measure": "wbc",
+  "sex": "any",
+  "age": "Erwachsene",
+  "unit": "10^9/L",
+  "low": "4.4",
+  "high": "11.3",
+  "countries": [
+   "DE"
+  ],
+  "document": "ulm",
+  "level": "hospital",
+  "as_printed": "Leukozyten 4,4 – 11,3 Giga/l Giga/l"
+ },
+ {
+  "measure": "hemoglobin",
+  "sex": "any",
+  "age": "Erwachsene",
+  "unit": "g/L",
+  "low": "123",
+  "high": "174",
+  "countries": [
+   "DE"
+  ],
+  "document": "ulm",
+  "level": "hospital",
+  "as_printed": "Hämoglobin 12,3 – 17,4 g/dl g/dl"
+ },
+ {
+  "measure": "hematocrit",
+  "sex": "any",
+  "age": "Erwachsene",
+  "unit": "L/L",
+  "low": "0.36",
+  "high": "0.5",
+  "countries": [
+   "DE"
+  ],
+  "document": "ulm",
+  "level": "hospital",
+  "as_printed": "Hämatokrit 0,36 – 0,50 l/l l/l"
+ },
+ {
+  "measure": "mcv",
+  "sex": "any",
+  "age": "Erwachsene",
+  "unit": "fL",
+  "low": "80",
+  "high": "96",
+  "countries": [
+   "DE"
+  ],
+  "document": "ulm",
+  "level": "hospital",
+  "as_printed": "MCV 80,0 – 96,0 fl fl"
+ },
+ {
+  "measure": "platelets",
+  "sex": "any",
+  "age": "Erwachsene",
+  "unit": "10^9/L",
+  "low": "150",
+  "high": "450",
+  "countries": [
+   "DE"
+  ],
+  "document": "ulm",
+  "level": "hospital",
+  "as_printed": "Thrombozyten 150 – 450 Giga/l Giga/l"
+ },
+ {
+  "measure": "lymphocytes",
+  "sex": "any",
+  "age": "Erwachsene",
+  "unit": "10^9/L",
+  "low": "1.2",
+  "high": "3.5",
+  "countries": [
+   "DE"
+  ],
+  "document": "ulm",
+  "level": "hospital",
+  "as_printed": "Lymphozyten absolut 1,2 – 3,5 Giga/l Giga/l"
+ },
+ {
+  "measure": "neutrophils",
+  "sex": "any",
+  "age": "Erwachsene",
+  "unit": "10^9/L",
+  "low": "1.3",
+  "high": "6.7",
+  "countries": [
+   "DE"
+  ],
+  "document": "ulm",
+  "level": "hospital",
+  "as_printed": "absolut 1,3 – 6,7 Giga/l Giga/l"
+ },
+ {
+  "measure": "albumin",
+  "sex": "any",
+  "age": "40 – 69",
+  "unit": "g/L",
+  "low": "36",
+  "high": "45",
+  "countries": [
+   "FI",
+   "SE"
+  ],
+  "document": "norip",
+  "level": "national",
+  "as_printed": "36 – 45 g/l"
+ },
+ {
+  "measure": "bilirubin",
+  "sex": "any",
+  "age": "–",
+  "unit": "µmol/L",
+  "low": "5",
+  "high": "25",
+  "countries": [
+   "FI",
+   "SE"
+  ],
+  "document": "norip",
+  "level": "national",
+  "as_printed": "5 – 25 µmol/l"
+ },
+ {
+  "measure": "glucose",
+  "sex": "any",
+  "age": "–",
+  "unit": "mmol/L",
+  "low": "4",
+  "high": "6",
+  "countries": [
+   "FI",
+   "SE"
+  ],
+  "document": "norip",
+  "level": "national",
+  "as_printed": "4,0 – 6,0 mmol/l"
+ },
+ {
+  "measure": "iron",
+  "sex": "any",
+  "age": "–",
+  "unit": "µmol/L",
+  "low": "9",
+  "high": "34",
+  "countries": [
+   "FI",
+   "SE"
+  ],
+  "document": "norip",
+  "level": "national",
+  "as_printed": "9 – 34 µmol/l"
+ },
+ {
+  "measure": "potassium",
+  "sex": "any",
+  "age": "–",
+  "unit": "mmol/L",
+  "low": "3.6",
+  "high": "4.6",
+  "countries": [
+   "FI",
+   "SE"
+  ],
+  "document": "norip",
+  "level": "national",
+  "as_printed": "3,6 – 4,6 mmol/l"
+ },
+ {
+  "measure": "calcium",
+  "sex": "any",
+  "age": "–",
+  "unit": "mmol/L",
+  "low": "2.15",
+  "high": "2.51",
+  "countries": [
+   "FI",
+   "SE"
+  ],
+  "document": "norip",
+  "level": "national",
+  "as_printed": "2,15 – 2,51 mmol/l"
+ },
+ {
+  "measure": "creatinine",
+  "sex": "female",
+  "age": "–",
+  "unit": "µmol/L",
+  "low": "50",
+  "high": "90",
+  "countries": [
+   "FI",
+   "SE"
+  ],
+  "document": "norip",
+  "level": "national",
+  "as_printed": "50 – 90 µmol/l"
+ },
+ {
+  "measure": "creatinine",
+  "sex": "male",
+  "age": "–",
+  "unit": "µmol/L",
+  "low": "60",
+  "high": "100",
+  "countries": [
+   "FI",
+   "SE"
+  ],
+  "document": "norip",
+  "level": "national",
+  "as_printed": "60 – 100 µmol/l"
+ },
+ {
+  "measure": "magnesium",
+  "sex": "any",
+  "age": "–",
+  "unit": "mmol/L",
+  "low": "0.71",
+  "high": "0.94",
+  "countries": [
+   "FI",
+   "SE"
+  ],
+  "document": "norip",
+  "level": "national",
+  "as_printed": "0,71 – 0,94 mmol/l"
+ },
+ {
+  "measure": "sodium",
+  "sex": "any",
+  "age": "–",
+  "unit": "mmol/L",
+  "low": "137",
+  "high": "145",
+  "countries": [
+   "FI",
+   "SE"
+  ],
+  "document": "norip",
+  "level": "national",
+  "as_printed": "137 – 145 mmol/l"
+ },
+ {
+  "measure": "urea",
+  "sex": "female",
+  "age": "18 – 49",
+  "unit": "mmol/L",
+  "low": "2.6",
+  "high": "6.4",
+  "countries": [
+   "FI",
+   "SE"
+  ],
+  "document": "norip",
+  "level": "national",
+  "as_printed": "2,6 – 6,4 mmol/l"
+ },
+ {
+  "measure": "urea",
+  "sex": "male",
+  "age": "18 – 49",
+  "unit": "mmol/L",
+  "low": "3.2",
+  "high": "8.1",
+  "countries": [
+   "FI",
+   "SE"
+  ],
+  "document": "norip",
+  "level": "national",
+  "as_printed": "3,2 – 8,1 mmol/l"
+ },
+ {
+  "measure": "uric-acid",
+  "sex": "female",
+  "age": "18 – 49",
+  "unit": "µmol/L",
+  "low": "155",
+  "high": "350",
+  "countries": [
+   "FI",
+   "SE"
+  ],
+  "document": "norip",
+  "level": "national",
+  "as_printed": "155 – 350 µmol/l"
+ },
+ {
+  "measure": "uric-acid",
+  "sex": "male",
+  "age": "–",
+  "unit": "µmol/L",
+  "low": "230",
+  "high": "480",
+  "countries": [
+   "FI",
+   "SE"
+  ],
+  "document": "norip",
+  "level": "national",
+  "as_printed": "230 – 480 µmol/l"
+ }
+]

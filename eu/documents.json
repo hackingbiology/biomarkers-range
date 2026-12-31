@@ -1,0 +1,76 @@
+{
+ "hr-2026": {
+  "countries": [
+   "HR"
+  ],
+  "title": "Verification of harmonized reference intervals in healthy adults (values in use in Croatia)",
+  "url": "https://biochemia-medica.com/en/journal/36/2/10.11613/BM.2026.020706",
+  "format": "html",
+  "sha256": null,
+  "year": 2026,
+  "level": "national",
+  "origin": "own population (Zagreb and surroundings); creatinine and transaminases from international work"
+ },
+ "hr-2004": {
+  "countries": [
+   "HR"
+  ],
+  "title": "Harmonizacija laboratorijskih nalaza u području opće medicinske biokemije",
+  "url": "https://homunizam.wordpress.com/wp-content/uploads/2020/03/harmonizacija-laboratorijskih-nalaza.pdf",
+  "format": "pdf",
+  "sha256": "219f973af6ddedcc5160a8cac862377938319923cc32fe79e49420cef44425e0",
+  "year": 2004,
+  "level": "national",
+  "origin": "own population (Zagreb and surroundings)"
+ },
+ "dk-2007": {
+  "countries": [
+   "DK"
+  ],
+  "title": "Common Nordic reference intervals introduced in Denmark in 2007 (Ugeskrift for Læger 169/13)",
+  "url": "https://content.ugeskriftet.dk/sites/default/files/scientific_article_files/2014-04//artikel_9215.pdf",
+  "format": "pdf",
+  "sha256": "b2592e4f8c7501509dc1b4fdb9e20468b13f2e25edc75f725b74619374dc9d8f",
+  "year": 2007,
+  "level": "national",
+  "origin": "Nordic study NORIP, with Danish changes"
+ },
+ "nordic-blood": {
+  "countries": [
+   "FI",
+   "SE"
+  ],
+  "title": "NORIP, blood cells",
+  "url": "http://nyenga.net/norip/SJCLI/final/hem.pdf",
+  "mirror": "https://web.archive.org/web/2020id_/http://nyenga.net/norip/SJCLI/final/hem.pdf",
+  "format": "pdf",
+  "sha256": "55cb10e7afd6f9602e34122f4904816cf1d7dfc2b3851dcc20e63d0d1c75e88b",
+  "year": 2004,
+  "level": "national",
+  "origin": "own study in five Nordic countries"
+ },
+ "ee-2020": {
+  "countries": [
+   "EE"
+  ],
+  "title": "Population based reference intervals of the blood count for adults in Estonia (Eesti Arst 2020; 99(5):277-283)",
+  "url": "https://ojs.utlib.ee/index.php/EA/article/download/16542/11483/17455",
+  "format": "pdf",
+  "sha256": "6be8ab295f96fa621397c46753f735cfbe252ba1cde7d272b0c0f3c879355ab2",
+  "year": 2020,
+  "level": "study",
+  "origin": "own study, 259 adults"
+ },
+ "es-2021": {
+  "countries": [
+   "ES"
+  ],
+  "title": "SEQC-ML recommendation on the blood count, table III",
+  "url": "https://semedlab.es/wp-content/uploads/2025/12/recomendaciones-para-el-analisis-de-las-magnitudes-biologicas-del-hemograma-recomendacion-2021.pdf",
+  "format": "pdf",
+  "sha256": "a2fe860d46bee580e178658b44bd78b4b50dc4154e72118ecb00a72970441e83",
+  "year": 2021,
+  "level": "recommendation",
+  "origin": "copied from the British handbook by Dacie and Lewis"
+ }
+}

@@ -1,0 +1,87 @@
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Valori di riferimento UE</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap">
+<style>
+/* Layout: answer, 27 countries grouped by what they have, then one test at a time drawn as ranges on one scale */
+:root{--bg:#f1f4f3;--paper:#fff;--ink:#25292c;--soft:#566067;--line:#d2dad7;--teal:#0a6f64;--onteal:#fff;--tint:#d9ebe8;--zone:#f3dfb4;--hosp:#a9b7b4;--ff:Jost,"Century Gothic",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191a;--paper:#1f2526;--ink:#e9eeed;--soft:#a5b0b0;--line:#38413f;--teal:#33c7b8;--onteal:#0c2320;--tint:#1d3936;--zone:#5a4720;--hosp:#61706d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#15191a;--paper:#1f2526;--ink:#e9eeed;--soft:#a5b0b0;--line:#38413f;--teal:#33c7b8;--onteal:#0c2320;--tint:#1d3936;--zone:#5a4720;--hosp:#61706d;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 var(--ff)}
+.wrap{max-width:1000px;margin:0 auto;padding-block:32px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;grid-template-columns:minmax(0,1fr);gap:44px}
+header,section{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+h1{font-size:clamp(28px,5vw,42px);line-height:1.12;font-weight:600;margin:0;text-wrap:balance}
+h2{font-size:25px;line-height:1.2;font-weight:600;margin:0;text-wrap:balance}h3{font-size:18px;font-weight:600;margin:0}
+p{margin:0;max-width:66ch}.soft{color:var(--soft)}a{color:var(--teal)}
+button,select{font:500 16px/1.2 var(--ff);min-height:44px;padding:8px 13px;border-radius:6px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer;max-width:100%}
+button[aria-pressed="true"]{background:var(--teal);color:var(--onteal);border-color:var(--teal)}
+:is(button,select,a,summary):focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.lang{display:flex;gap:8px}
+.group{display:grid;grid-template-columns:210px minmax(0,1fr);gap:8px 20px;padding-block:14px;border-top:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;align-content:start}
+.detail{background:var(--paper);border-radius:8px;padding:18px;display:grid;gap:8px}
+.detail dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;margin:0}.detail dt{color:var(--soft)}.detail dd{margin:0}
+.pick{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.plot{display:grid;gap:10px;position:relative}
+.r{display:grid;grid-template-columns:128px minmax(0,1fr);gap:10px;align-items:center}
+.r .n{font-size:15px;line-height:1.2}.track{position:relative;height:34px;background:var(--paper);border-radius:4px}
+.zone,.bar{position:absolute;top:0;bottom:0}.zone{background:var(--zone)}
+.bar{top:12px;bottom:12px;background:var(--teal);border-radius:3px}.bar.h{background:var(--hosp)}
+.lab{position:absolute;top:50%;transform:translateY(-50%);font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.key{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:15px;color:var(--soft)}.key i{display:inline-block;width:22px;height:11px;border-radius:3px;margin-right:7px}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:16px}th{text-align:left;font-weight:500;color:var(--soft)}th,td{padding:8px 14px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}td{font-variant-numeric:tabular-nums}
+ul{margin:0;padding-left:20px;display:grid;gap:8px;max-width:68ch}
+@media(max-width:640px){.group{grid-template-columns:minmax(0,1fr)}.r{grid-template-columns:76px minmax(0,1fr)}.lab{font-size:13px}}
+</style>
+<div class="wrap">
+<header><div class="lang"><button id="it" aria-pressed="true">Italiano</button><button id="en" aria-pressed="false">English</button></div><h1 data-t="h1"></h1><p data-t="lead"></p><p class="soft" data-t="warn"></p></header>
+<section><h2 data-t="h2a"></h2><div id="groups"></div><div class="detail" id="detail" aria-live="polite"></div></section>
+<section><h2 data-t="h2b"></h2><p data-t="cmp"></p><div class="pick"><label for="test" data-t="lab"></label><select id="test"></select></div><p id="say" aria-live="polite"></p><div class="plot" id="plot"></div><div class="key"><span><i style="background:var(--teal)"></i><span data-t="k1"></span></span><span><i style="background:var(--hosp)"></i><span data-t="k2"></span></span><span><i style="background:var(--zone)"></i><span data-t="k3"></span></span></div></section>
+<section><h2 data-t="h2c"></h2><div class="scroll"><table><thead><tr><th data-t="c1"></th><th data-t="c2"></th><th data-t="c3"></th><th data-t="c4"></th></tr></thead><tbody id="all"></tbody></table></div></section>
+<section><h2 data-t="h2d"></h2><ul id="facts"></ul></section>
+<section><h2 data-t="h2e"></h2><p data-t="how"></p><p><a href="https://github.com/hackingbiology/biomarkers-range/tree/main/eu">github.com/hackingbiology/biomarkers-range</a></p></section>
+</div>
+<script>
+/*DATA*/
+const n=s=>DATA.countries.filter(c=>c.status===s).length;
+const T={it:{h1:"L'Unione Europea non ha valori di riferimento comuni",
+lead:`Un esame del sangue si legge confrontandolo con un intervallo. Nell'Unione quell'intervallo cambia da Paese a Paese. Su 27 Paesi, ${n("list")} hanno una lista nazionale per una parte degli esami e per ${n("none")} non abbiamo trovato niente.`,
+warn:"Prima versione del 31 dicembre 2026. Niente di trovato non vuol dire che non esista. Le letture sono di un programma e di un'AI: una persona deve ancora controllarle. Non serve a giudicare i propri esami: vale l'intervallo stampato sul referto.",
+h2a:"Chi li ha e chi no",list:"Lista nazionale",partial:"Lista per pochi esami",study:"Studio nazionale, non una lista",local:"Solo studi locali",none:"Non trovato",
+who:"Chi",year:"Anno",tests:"Esami",origin:"Origine dei valori",read:"Che cosa abbiamo letto",src:"Apri la fonte",
+seen:{read:"il documento",summary:"solo il riassunto di una ricerca",abstract:"il riassunto dell'articolo",title:"solo il titolo"},
+h2b:"Lo stesso esame, Paese per Paese",cmp:"Per un adulto di 40 anni. Ogni barra va dal limite più basso al più alto.",lab:"Esame",k1:"documento nazionale",k2:"un solo ospedale tedesco",k3:"risultato giudicato in modo diverso secondo il Paese",
+h2c:"Tutti i confronti, dal più diverso al più simile",c1:"Esame",c2:"Limite basso",c3:"Limite alto",c4:"Differenza massima",
+h2d:"Che cosa si vede",h2e:"Come è fatto",how:"I numeri sono presi da un programma dentro i documenti originali; quelli dei tre ospedali tedeschi e della chimica nordica vengono dalla base dati aperta LifeFrom Lab Reference Ranges (CC BY 4.0). La differenza massima è la distanza fra il limite più basso e il più alto, come parte del più alto. Metodi di analisi diversi e siero o plasma spiegano una parte delle differenze.",
+m:"uomini",f:"donne",any:"",say:(a,b,c,d,u)=>[a!==b&&`Fra ${a} e ${b} ${u}`,c!==d&&`fra ${c} e ${d} ${u}`],tail:" lo stesso risultato è normale in un Paese e fuori intervallo in un altro.",eq:"I documenti nazionali danno gli stessi limiti.",
+facts:["In Croazia la lista è obbligatoria per tutti i laboratori dal 2005 e nasce da una popolazione propria. È l'unico caso di obbligo che abbiamo trovato.","I valori spagnoli dell'emocromo vengono da un manuale britannico.","La Danimarca ha adottato lo studio nordico cambiando alcuni limiti.","Francia, Belgio, Paesi Bassi ed Estonia hanno studi propri; non sappiamo se siano usati ovunque nel Paese.","Un esperto della federazione europea dei laboratori scriveva nel 2016 di non prevedere iniziative per tutta l'Europa nel breve periodo, salvo pochi esami. Nel programma 2024–2025 la federazione mette fra gli obiettivi l'armonizzazione dei valori."]},
+en:{h1:"The European Union has no common reference values",
+lead:`A blood test is read against an interval. In the Union that interval changes from country to country. Of 27 countries, ${n("list")} have a national list for a part of the tests, and for ${n("none")} we found nothing.`,
+warn:"First version, 31 December 2026. Nothing found does not mean that nothing exists. A program and an AI did the reading: a person has yet to check it. Do not use it to judge your own tests: the interval printed on your report is the one that counts.",
+h2a:"Who has them and who does not",list:"National list",partial:"List for a few tests",study:"National study, not a list",local:"Only local studies",none:"Not found",
+who:"Who",year:"Year",tests:"Tests",origin:"Where the values come from",read:"What we read",src:"Open the source",
+seen:{read:"the document",summary:"only the summary of a search",abstract:"the abstract of the article",title:"only the title"},
+h2b:"The same test, country by country",cmp:"For an adult aged 40. Each bar goes from the lowest to the highest limit.",lab:"Test",k1:"national document",k2:"one German hospital",k3:"result judged differently depending on the country",
+h2c:"All comparisons, from most different to most similar",c1:"Test",c2:"Lower limit",c3:"Upper limit",c4:"Widest gap",
+h2d:"What it shows",h2e:"How it is made",how:"A program takes the numbers from the original documents; those of the three German hospitals and of Nordic chemistry come from the open data set LifeFrom Lab Reference Ranges (CC BY 4.0). The widest gap is the distance between the lowest and the highest limit, as a share of the highest. Different laboratory methods, and serum or plasma, explain part of the differences.",
+m:"men",f:"women",any:"",say:(a,b,c,d,u)=>[a!==b&&`Between ${a} and ${b} ${u}`,c!==d&&`between ${c} and ${d} ${u}`],tail:" the same result is normal in one country and out of range in another.",eq:"The national documents give the same limits.",
+facts:["In Croatia the list has been mandatory for every laboratory since 2005 and comes from its own population. It is the only obligation we found.","The Spanish values for the blood count come from a British handbook.","Denmark adopted the Nordic study and changed some limits.","France, Belgium, the Netherlands and Estonia have studies of their own; we do not know whether the whole country uses them.","In 2016 an expert of the European federation of laboratories wrote that no initiative for all of Europe was in sight in the short term, except for a few tests. Its programme for 2024–2025 lists harmonised values among the goals."]}};
+const M={albumin:"Albumina",bilirubin:"Bilirubina totale",calcium:"Calcio",creatinine:"Creatinina",glucose:"Glicemia a digiuno",hematocrit:"Ematocrito",hemoglobin:"Emoglobina",iron:"Ferro",lymphocytes:"Linfociti",magnesium:"Magnesio",mcv:"Volume dei globuli rossi (MCV)",neutrophils:"Neutrofili",platelets:"Piastrine",potassium:"Potassio",rbc:"Globuli rossi",sodium:"Sodio",urea:"Urea","uric-acid":"Acido urico",wbc:"Globuli bianchi"},
+E={albumin:"Albumin",bilirubin:"Total bilirubin",calcium:"Calcium",creatinine:"Creatinine",glucose:"Fasting glucose",hematocrit:"Haematocrit",hemoglobin:"Haemoglobin",iron:"Iron",lymphocytes:"Lymphocytes",magnesium:"Magnesium",mcv:"Red cell volume (MCV)",neutrophils:"Neutrophils",platelets:"Platelets",potassium:"Potassium",rbc:"Red blood cells",sodium:"Sodium",urea:"Urea","uric-acid":"Uric acid",wbc:"White blood cells"};
+const H={mhh:"Hannover",ulm:"Ulm",essen:"Essen"},$=x=>document.getElementById(x);let L="it",C="HR",K=Math.max(0,DATA.comparison.findIndex(c=>c.measure==="albumin"));
+const f=x=>L==="it"?String(x).replace(".",","):String(x),unit=u=>u.replace("10^12","10¹²").replace("10^9","10⁹"),cn=c=>{const k=DATA.countries.find(x=>x.code===c);return L==="it"?k.name_it:k.name},
+name=c=>(L==="it"?M:E)[c.measure]+(c.sex==="any"?"":", "+T[L][c.sex==="male"?"m":"f"]);
+function detail(){const c=DATA.countries.find(x=>x.code===C),t=T[L],row=(a,b)=>b?`<dt>${a}</dt><dd>${b}</dd>`:"";
+$("detail").innerHTML=`<h3>${cn(C)}: ${t[c.status].toLowerCase()}</h3><p>${L==="it"?c.note_it:c.note}</p><dl>${row(t.who,c.who)}${row(t.year,c.year)}${row(t.tests,L==='it'?c.tests_it:c.tests)}${row(t.origin,L==='it'?c.origin_it:c.origin)}${row(t.read,t.seen[c.seen])}</dl>${c.url?`<p><a href="${c.url}">${t.src}</a></p>`:""}`;
+document.querySelectorAll("[data-c]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.c===C))}
+function plot(){const c=DATA.comparison[K],t=T[L],v=c.values,lo=Math.min(...v.map(x=>+x.low)),hi=Math.max(...v.map(x=>+x.high)),pad=(hi-lo)*.2,a=lo-pad,w=hi-lo+2*pad,p=x=>(100*(x-a)/w).toFixed(2),z=(x,y)=>+x<+y?`<div class="zone" style="left:${p(x)}%;width:${(p(y)-p(x)).toFixed(2)}%"></div>`:"",u=unit(c.unit);
+const s=t.say(f(c.low_from),f(c.low_to),f(c.high_from),f(c.high_to),u).filter(Boolean).join(L==="it"?", e ":", and ");$("say").textContent=s?s[0].toUpperCase()+s.slice(1)+t.tail:t.eq;
+$("plot").innerHTML=v.map(x=>`<div class="r"><div class="n">${H[x.document]||x.countries.map(cn).join(", ")}</div><div class="track">${z(c.low_from,c.low_to)}${z(c.high_from,c.high_to)}<div class="bar${x.level==="hospital"?" h":""}" style="left:${p(x.low)}%;width:${(p(x.high)-p(x.low)).toFixed(2)}%"></div><span class="lab" style="right:calc(${(100-p(x.low)).toFixed(2)}% + 6px)">${f(x.low)}</span><span class="lab" style="left:calc(${p(x.high)}% + 6px)">${f(x.high)}</span></div></div>`).join("")}
+function draw(){const t=T[L];document.documentElement.lang=L;document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t[e.dataset.t]);["it","en"].forEach(x=>$(x).setAttribute("aria-pressed",x===L));
+$("groups").innerHTML=["list","partial","study","local","none"].map(s=>`<div class="group"><h3>${t[s]} (${n(s)})</h3><div class="chips">${DATA.countries.filter(c=>c.status===s).map(c=>`<button data-c="${c.code}">${cn(c.code)}</button>`).join("")}</div></div>`).join("");
+$("test").innerHTML=DATA.comparison.map((c,i)=>[name(c),i]).sort((a,b)=>a[0].localeCompare(b[0])).map(([x,i])=>`<option value="${i}">${x}</option>`).join("");$("test").value=K;
+const span=(a,b,u)=>a===b?`${f(a)}`:L==="it"?`da ${f(a)} a ${f(b)}`:`${f(a)} to ${f(b)}`;
+$("all").innerHTML=DATA.comparison.map(c=>`<tr><td>${name(c)}<br><span class="soft">${unit(c.unit)}</span></td><td>${span(c.low_from,c.low_to)}</td><td>${span(c.high_from,c.high_to)}</td><td>${f(c.widest_gap_percent)}%</td></tr>`).join("");
+$("facts").innerHTML=t.facts.map(x=>`<li>${x}</li>`).join("");detail();plot()}
+$("groups").onclick=e=>{const b=e.target.closest("[data-c]");if(b){C=b.dataset.c;detail()}};$("test").onchange=e=>{K=+e.target.value;plot()};$("it").onclick=()=>{L="it";draw()};$("en").onclick=()=>{L="en";draw()};draw();
+</script>
