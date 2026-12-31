@@ -16,15 +16,16 @@ TITLES = {"institutions": "Institutions", "guidelines": "Guidelines", "open data
 def main() -> int:
     items = json.loads((FOLDER / "inventory.json").read_text(encoding="utf-8"))
     out = ["# Inventory", "", f"Everything we found, used or not, with the reason: {len(items)} entries. Written by `scripts/inventory.py` from `inventory.json`.", "",
+           "**In use now: " + ", ".join(i["name"] for i in items if i["use"] == "in use") + ".**", "",
            "**Read** says how far we went: `file`, `code`, `data`, `docs` or `page` mean that we opened it; `summary` means that we only saw it in the summary of a search.", ""]
     for group, title in TITLES.items():
         out += [f"## {title}", ""]
         if group == "institutions":
             out += ["**Who gives official intervals?** Few. China has national standards. The Nordic countries, the United Kingdom, Japan and Australia have common intervals agreed by their laboratory societies, for a part of the tests. "
                     "The United States leave them to each laboratory by law. For the European Union, and for the world, we found no list; the IFCC is building one.", ""]
-        out += ["| Name | By | Where | What it holds | Terms | Use | Why | Read | Version |", "|---|---|---|---|---|---|---|---|---|"]
+        out += ["| Name | Do we use it? | What it holds | For us | Against, limits | By, where | Terms | Read, version |", "|---|---|---|---|---|---|---|---|"]
         for i in (i for i in items if i["group"] == group):
-            out.append(f"| [{i['name']}]({i['url']}) | {i['by']} | {i['where']} | {i['holds']} | {i['terms']} | **{i['use']}** | {i['why']} | {i['read']} | {i['version'] or '–'} |")
+            out.append(f"| [{i['name']}]({i['url']}) | **{i['use']}**: {i['why']} | {i['holds']} | {i['pros']} | {i['cons']} | {i['by']}; {i['where']} | {i['terms']} | {i['read']}, {i['version'] or 'no version'} |")
         out.append("")
     text, path = "\n".join(out), FOLDER / "README.md"
     if "--check" in sys.argv:

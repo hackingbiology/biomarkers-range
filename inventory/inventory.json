@@ -11,7 +11,9 @@
   "why": "three parts read, the others to do",
   "read": "file",
   "version": "2012 to 2026",
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "official, by sex and age, on a large Chinese study, renewed over time",
+  "cons": "China only; some files are images; valid for given methods"
  },
  {
   "group": "institutions",
@@ -25,7 +27,9 @@
   "why": "two markers taken, the others to do",
   "read": "file",
   "version": "2004",
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "five countries together, method described, by sex and age",
+  "cons": "from 2004; Nordic people; single small website"
  },
  {
   "group": "institutions",
@@ -39,7 +43,9 @@
   "why": "through NHANES Lab Percentiles; raw files to be read directly for body composition",
   "read": "summary",
   "version": null,
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "large, public, repeated over the years",
+  "cons": "a distribution, not a recommendation; many people are not healthy"
  },
  {
   "group": "institutions",
@@ -53,7 +59,9 @@
   "why": "why the United States have no official intervals",
   "read": "summary",
   "version": null,
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "explains why no list exists",
+  "cons": "gives no value"
  },
  {
   "group": "institutions",
@@ -67,7 +75,9 @@
   "why": "site of the database did not answer",
   "read": "summary",
   "version": null,
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "would be the most authoritative source in the world",
+  "cons": "not open yet; terms unknown"
  },
  {
   "group": "institutions",
@@ -81,7 +91,9 @@
   "why": "original papers to be found",
   "read": "summary",
   "version": null,
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "same protocol in 12 countries: the best base to compare populations",
+  "cons": "papers to be found; few markers"
  },
  {
   "group": "institutions",
@@ -95,7 +107,9 @@
   "why": "method, not values",
   "read": "summary",
   "version": null,
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "the European voice on the method",
+  "cons": "gives no value"
  },
  {
   "group": "institutions",
@@ -109,7 +123,9 @@
   "why": "single European country, outside the Union",
   "read": "summary",
   "version": null,
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "agreed by laboratories, simple",
+  "cons": "2011; 15 markers; partly by consensus, not by measurement"
  },
  {
   "group": "institutions",
@@ -123,7 +139,9 @@
   "why": "single European country",
   "read": "summary",
   "version": null,
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "national society and industry together",
+  "cons": "enzymes only; provisional; 2005"
  },
  {
   "group": "institutions",
@@ -137,7 +155,9 @@
   "why": "single European country, recent",
   "read": "summary",
   "version": null,
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "recent and verified, open journal",
+  "cons": "one small country"
  },
  {
   "group": "institutions",
@@ -151,7 +171,9 @@
   "why": "outside the first regions; one of the widest lists",
   "read": "summary",
   "version": null,
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "one of the widest lists, nationwide",
+  "cons": "Japan is outside the first regions"
  },
  {
   "group": "institutions",
@@ -165,7 +187,9 @@
   "why": "outside the first regions",
   "read": "summary",
   "version": null,
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "agreed by two societies",
+  "cons": "12 markers; outside the first regions"
  },
  {
   "group": "institutions",
@@ -179,7 +203,9 @@
   "why": "outside the first regions and adults",
   "read": "summary",
   "version": null,
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "very careful, by age and sex",
+  "cons": "children; terms unknown; outside the first regions"
  },
  {
   "group": "institutions",
@@ -193,7 +219,9 @@
   "why": "to search again, in each language",
   "read": "summary",
   "version": null,
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "would complete Europe",
+  "cons": "nothing found in one search"
  },
  {
   "group": "institutions",
@@ -207,7 +235,9 @@
   "why": "through the imported rows today",
   "read": "summary",
   "version": null,
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "world authority",
+  "cons": "single topics; often thresholds for populations, not for a person"
  },
  {
   "group": "guidelines",
@@ -221,7 +251,9 @@
   "why": "current version; replaces older rows",
   "read": "summary",
   "version": null,
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "in force, by level of risk",
+  "cons": "goals for treatment, not for everybody"
  },
  {
   "group": "guidelines",
@@ -235,7 +267,9 @@
   "why": "current version; replaces older rows",
   "read": "summary",
   "version": null,
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "in force, European",
+  "cons": "not read yet, seen only in a comparison"
  },
  {
   "group": "guidelines",
@@ -249,7 +283,9 @@
   "why": "current version; replaces older rows",
   "read": "summary",
   "version": null,
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "renewed every year; goals by age and health",
+  "cons": "for diabetes"
  },
  {
   "group": "guidelines",
@@ -263,7 +299,9 @@
   "why": "current version; replaces older rows",
   "read": "summary",
   "version": null,
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "used worldwide",
+  "cons": "for kidney disease"
  },
  {
   "group": "guidelines",
@@ -277,7 +315,9 @@
   "why": "current version; replaces older rows",
   "read": "summary",
   "version": null,
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "says openly that no level is proved best",
+  "cons": "removes a number instead of giving one"
  },
  {
   "group": "guidelines",
@@ -291,7 +331,9 @@
   "why": "first row that depends on a medicine",
   "read": "file",
   "version": "2018",
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "clear limit with an action",
+  "cons": "2018; men with a diagnosis"
  },
  {
   "group": "open data",
@@ -305,7 +347,9 @@
   "why": "imported whole; [questions sent](https://github.com/Biokub/longevity-ranges/issues/43)",
   "read": "code",
   "version": "1.3.1, 0bf7c26",
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "a quotation, a day and a LOINC code for almost each value; build repeatable",
+  "cons": "one optimal value for each group; 70 rows from functional medicine; some old guidelines; one author group"
  },
  {
   "group": "open data",
@@ -319,7 +363,9 @@
   "why": "47 of our measures imported; more to map",
   "read": "code",
   "version": "1.0.0, 7ea9712",
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "sample size, limits of confidence and method notes on each value",
+  "cons": "not an official product; United States only"
  },
  {
   "group": "open data",
@@ -333,7 +379,9 @@
   "why": "first source by population",
   "read": "code",
   "version": "64f859b",
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "level of authority on each row; by population",
+  "cons": "41 rows; half not reviewed"
  },
  {
   "group": "open data",
@@ -347,7 +395,9 @@
   "why": "says which marker matters for which substance; its ranges are not uniform",
   "read": "data",
   "version": "loaded 2026-12-29",
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "connects markers to what people take",
+  "cons": "ranges differ from page to page"
  },
  {
   "group": "open data",
@@ -361,7 +411,9 @@
   "why": "real open data; outside the first regions",
   "read": "summary",
   "version": null,
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "open data in the public domain",
+  "cons": "outside the first regions"
  },
  {
   "group": "open data",
@@ -375,7 +427,9 @@
   "why": "the device is part of the value",
   "read": "summary",
   "version": null,
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "by age, sex and ethnicity, open",
+  "cons": "1999-2004; depends on the device"
  },
  {
   "group": "open data",
@@ -389,7 +443,9 @@
   "why": "no licence",
   "read": "summary",
   "version": null,
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "could test AIs",
+  "cons": "no licence"
  },
  {
   "group": "software",
@@ -403,7 +459,9 @@
   "why": "our measure review adapts it",
   "read": "code",
   "version": "3.0.1, 9f31728",
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "strict, public, corrected over time",
+  "cons": "made for interventions; costly in AI use"
  },
  {
   "group": "software",
@@ -417,7 +475,9 @@
   "why": "first trial of the method",
   "read": "docs",
   "version": "1.3.0, 32c65fb",
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "checks whether a source says a thing, also across languages",
+  "cons": "uses a model to decide; to be tried"
  },
  {
   "group": "software",
@@ -431,7 +491,9 @@
   "why": "no source seen beside the numbers looked at",
   "read": "code",
   "version": "2026-12-28",
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "wide and in use",
+  "cons": "source of its numbers not visible"
  },
  {
   "group": "software",
@@ -445,7 +507,9 @@
   "why": "names, not ranges",
   "read": "docs",
   "version": "1.6.7",
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "joins names of the same test",
+  "cons": "not about ranges"
  },
  {
   "group": "software",
@@ -459,7 +523,9 @@
   "why": "thresholds in code, with citations",
   "read": "docs",
   "version": "43a7aac",
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "thresholds with citations, in use",
+  "cons": "prevention plan of one physician"
  },
  {
   "group": "software",
@@ -473,7 +539,9 @@
   "why": "guidelines by country",
   "read": "docs",
   "version": "1.0.6",
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "screenings by country",
+  "cons": "few ranges"
  },
  {
   "group": "software",
@@ -487,7 +555,9 @@
   "why": "right idea; rests on a private document",
   "read": "code",
   "version": "January 2024",
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "several named sources for one marker",
+  "cons": "private document as source; stopped in 2024"
  },
  {
   "group": "software",
@@ -501,7 +571,9 @@
   "why": "no licence",
   "read": "summary",
   "version": null,
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "also calculations",
+  "cons": "no licence"
  },
  {
   "group": "software",
@@ -515,7 +587,9 @@
   "why": "licence to be understood first",
   "read": "summary",
   "version": null,
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "500 analytes",
+  "cons": "licence unclear"
  },
  {
   "group": "software",
@@ -529,7 +603,9 @@
   "why": "second way to the same data: a check",
   "read": "summary",
   "version": null,
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "same data as ours by another way",
+  "cons": "few markers"
  },
  {
   "group": "software",
@@ -543,7 +619,9 @@
   "why": "if a laboratory shares its data",
   "read": "summary",
   "version": null,
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "intervals from real laboratory data",
+  "cons": "needs data that we do not have"
  },
  {
   "group": "named experts",
@@ -557,7 +635,9 @@
   "why": "through Longevity Ranges; more to read",
   "read": "page",
   "version": null,
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "says his numbers in public and explains them",
+  "cons": "opinion of one person; few markers"
  },
  {
   "group": "named experts",
@@ -571,7 +651,9 @@
   "why": "the zones of InsideTracker are of a company and their method is not public",
   "read": "summary",
   "version": null,
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "known voice",
+  "cons": "no number of his own found"
  },
  {
   "group": "left out",
@@ -585,7 +667,9 @@
   "why": "no public method; rows that came with an import stay marked `commercial`",
   "read": "summary",
   "version": null,
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "many markers",
+  "cons": "no method shown; commercial interest"
  },
  {
   "group": "left out",
@@ -599,7 +683,9 @@
   "why": "to find sources, never as the source",
   "read": "page",
   "version": null,
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "quick view with notes",
+  "cons": "anybody can edit; mixed sources"
  },
  {
   "group": "left out",
@@ -613,6 +699,8 @@
   "why": "closed; open labels and guidelines instead",
   "read": "summary",
   "version": null,
-  "seen_on": "2026-12-31"
+  "seen_on": "2026-12-31",
+  "pros": "the widest collection on this",
+  "cons": "closed and paid"
  }
 ]

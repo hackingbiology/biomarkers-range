@@ -30,7 +30,14 @@
 - [ ] Epigenetic age (DunedinPACE, GrimAge, OMICmAge and others) and glycan age. A result is compared **only within the same test of the same provider**; first the published population data, then the claims
 - [ ] Telomeres, clinical PhenoAge
 
+## The big table, on the web
+- [ ] All sources and all values in one place: for each measure a line for each source, what is equal and what differs, source by source, value by value. Filters by sex, age, region, voice and situation ([#2](https://github.com/hackingbiology/biomarkers-range/issues/2))
+
+## Last, when all the rest is done
+- [ ] What differs between the United States, Europe and China, and by population ([#3](https://github.com/hackingbiology/biomarkers-range/issues/3))
+
 ## Always
+- [ ] The [inventory](../inventory/README.md) kept up to date: what each source holds, for and against, whether we use it
 - [ ] Weekly check of sources and of the projects we import
 - [ ] Export to FHIR `ObservationDefinition`
 - [ ] An MCP server, so that any assistant can ask
