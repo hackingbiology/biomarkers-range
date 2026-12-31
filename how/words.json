@@ -1,0 +1,522 @@
+{
+ "title": [
+  "Come nasce un valore di riferimento",
+  "How a reference value is made"
+ ],
+ "lead": [
+  "Il metodo di Biomarkers Range, che cosa abbiamo oggi e che cosa manca. I numeri di questa pagina sono presi dai dati del progetto.",
+  "The method of Biomarkers Range, what we have today and what is missing. The numbers on this page are taken from the data of the project."
+ ],
+ "sections": [
+  {
+   "title": [
+    "Il problema",
+    "The problem"
+   ],
+   "blocks": [
+    {
+     "p": [
+      "Un esame del sangue si legge confrontandolo con un numero. Quel numero però cambia secondo chi lo dice, per chi e in quale Paese. A volte è il valore delle persone sane, a volte la soglia di una malattia, a volte l'opinione di un medico famoso, e spesso non c'è scritto quale dei tre sia.",
+      "A blood test is read against a number. But the number changes with who says it, for whom and in which country. Sometimes it is the value of healthy people, sometimes the limit of a disease, sometimes the opinion of a famous doctor, and often nobody says which of the three it is."
+     ]
+    },
+    {
+     "p": [
+      "Noi raccogliamo tutte le voci, con la loro fonte e la frase esatta. **Non scegliamo il valore giusto**: diciamo chi lo dice, su che cosa si basa e se l'ha copiato da un altro.",
+      "We collect all the voices, with their source and the exact sentence. **We do not choose the right value**: we say who states it, what it rests on and whether it was copied from someone else."
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Dalla scoperta alla definizione, in otto passi",
+    "From discovery to definition, in eight steps"
+   ],
+   "blocks": [
+    {
+     "steps": [
+      [
+       "**Inventario.** Tutto ciò che esiste già, usato o no, con pregi e limiti: {sources} voci. Se qualcuno ha già raccolto dei dati con cura, li importiamo invece di rifarli.",
+       "**Domande generali.** Per ogni Paese chiediamo quali documenti nazionali esistono. La stessa domanda va ai motori di ricerca e a un'AI, in due modi: a memoria e con il web.",
+       "**Tassonomia.** Dall'esame alle malattie, e dalle malattie agli enti che fissano la soglia: il diabete porta alle società dei diabetologi, i grassi a quelle del cuore.",
+       "**Domande specifiche.** Un programma riempie un modello con esame, malattia e luogo. L'ordine è sempre: mondo, Europa, Stati Uniti, Cina, singoli Paesi.",
+       "**Estrazione.** Di ogni valore si tiene la frase originale. Un programma controlla che il numero sia nella frase e la frase nel documento.",
+       "**Classificazione.** Che tipo di valore è, per chi vale, chi lo dice, su che cosa si basa, se è originale o copiato.",
+       "**Revisione.** Per ogni esame un'AI scrive la sintesi, un'altra la esamina senza sapere chi l'ha scritta, una terza corregge. È il metodo aperto AI4L, che abbiamo esteso ai biomarcatori.",
+       "**Definizione.** Solo quando **una persona** ha riletto la fonte il valore diventa definitivo. A questo passo non è ancora arrivato nessun valore."
+      ],
+      [
+       "**Inventory.** All that already exists, used or not, with strengths and limits: {sources} entries. If somebody has already collected data with care, we import them instead of doing it again.",
+       "**General questions.** For each country we ask which national documents exist. The same question goes to search engines and to an AI, in two ways: from memory and with the web.",
+       "**Taxonomy.** From the test to its diseases, and from the diseases to the bodies that set the limit: diabetes leads to the diabetes societies, blood fats to those of the heart.",
+       "**Specific questions.** A program fills a template with test, disease and place. The order is always: world, Europe, United States, China, single countries.",
+       "**Extraction.** For each value the original sentence is kept. A program checks that the number is in the sentence and the sentence in the document.",
+       "**Classification.** Which kind of value it is, for whom, who says it, what it rests on, whether it is original or copied.",
+       "**Review.** For each test an AI writes the synthesis, another audits it without knowing who wrote it, a third corrects it. It is the open method AI4L, which we extended to biomarkers.",
+       "**Definition.** A value becomes final only when **a person** has read the source again. No value has reached this step yet."
+      ]
+     ]
+    },
+    {
+     "p": [
+      "**Chi fa che cosa.** I programmi contano, confrontano e verificano. Le AI cercano, leggono e spiegano. Nessun numero nasce da un'AI: deve stare in un documento.",
+      "**Who does what.** Programs count, compare and verify. AIs search, read and explain. No number comes from an AI: it must be in a document."
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Le conoscenze intermedie",
+    "The knowledge in between"
+   ],
+   "blocks": [
+    {
+     "p": [
+      "Fra la ricerca e il valore finale ci sono tabelle che restano pubbliche. Servono a non ricominciare ogni volta e a preparare il dossier di ogni revisione. Sono **tracce da riaprire, non fonti**.",
+      "Between the search and the final value there are tables that stay public. They save us from starting again each time and prepare the dossier of each review. They are **leads to open again, not sources**."
+     ]
+    },
+    {
+     "table": [
+      [
+       [
+        "Che cosa contiene",
+        "Quanto",
+        "Stato"
+       ],
+       [
+        "[Catalogo dei valori](catalog/README.md)",
+        "{catalog} valori per {catalog_tests} esami; {own} letti da noi, gli altri importati",
+        "in uso, da rileggere"
+       ],
+       [
+        "[Esame, malattia, ente](knowledge/diseases.md)",
+        "{pairs} coppie, {bodies} enti, {links} legami",
+        "bozza a memoria di un'AI: {confirmed} confermati"
+       ],
+       [
+        "[Gradini fra normale e malato](knowledge/stages.md)",
+        "{steps} letti nei documenti, altri in bozza",
+        "in crescita"
+       ],
+       [
+        "[Composti ed esami](knowledge/evipedia-spread.md)",
+        "{evipedia} righe dalle revisioni di Evipedia",
+        "importato, come tracce"
+       ],
+       [
+        "[Paesi europei](eu/README.md)",
+        "{eu_values} valori, {comparisons} confronti",
+        "prima versione"
+       ],
+       [
+        "[Risposte delle AI](method/search/LEADS.md)",
+        "{web} ricerche sul web, {memory} a memoria, ognuna con la domanda completa",
+        "tracce"
+       ],
+       [
+        "[Revisioni complete](ai4l-biomarkers/creation)",
+        "{reviews} esami, {review_rows} valori",
+        "{passed} promosse, {read} lette da una persona"
+       ]
+      ],
+      [
+       [
+        "What it holds",
+        "How much",
+        "State"
+       ],
+       [
+        "[Catalog of values](catalog/README.md)",
+        "{catalog} values for {catalog_tests} tests; {own} read by us, the others imported",
+        "in use, to be read again"
+       ],
+       [
+        "[Test, disease, body](knowledge/diseases.md)",
+        "{pairs} pairs, {bodies} bodies, {links} links",
+        "draft from the memory of an AI: {confirmed} confirmed"
+       ],
+       [
+        "[Steps between normal and disease](knowledge/stages.md)",
+        "{steps} read in the documents, others in draft",
+        "growing"
+       ],
+       [
+        "[Compounds and tests](knowledge/evipedia-spread.md)",
+        "{evipedia} rows from the reviews of Evipedia",
+        "imported, as leads"
+       ],
+       [
+        "[European countries](eu/README.md)",
+        "{eu_values} values, {comparisons} comparisons",
+        "first version"
+       ],
+       [
+        "[Answers of the AIs](method/search/LEADS.md)",
+        "{web} searches on the web, {memory} from memory, each with the full question",
+        "leads"
+       ],
+       [
+        "[Complete reviews](ai4l-biomarkers/creation)",
+        "{reviews} tests, {review_rows} values",
+        "{passed} passed, {read} read by a person"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Sei tipi di valore, da non mescolare",
+    "Six kinds of value, never to be mixed"
+   ],
+   "blocks": [
+    {
+     "table": [
+      [
+       [
+        "Tipo",
+        "Che cosa dice",
+        "Esempio",
+        "Nel catalogo"
+       ],
+       [
+        "Intervallo di riferimento",
+        "dove sta il 95% centrale delle persone sane",
+        "ApoB in adulti sani coreani: 50–131 mg/dL negli uomini",
+        "{k_reference_interval}"
+       ],
+       [
+        "Percentili della popolazione",
+        "come sono i valori di tutti, malati compresi",
+        "ApoB negli Stati Uniti: 50–150 mg/dL negli uomini",
+        "{k_population_percentiles}"
+       ],
+       [
+        "Limite per una decisione",
+        "da dove si parla di malattia o si agisce",
+        "emoglobina glicata da 6,5%: diabete",
+        "{k_decision_limit}"
+       ],
+       [
+        "Valore ottimale",
+        "che cosa qualcuno chiama ideale",
+        "ApoB non oltre 60 mg/dL, secondo Peter Attia",
+        "{k_optimal}"
+       ],
+       [
+        "Obiettivo per chi è malato o in cura",
+        "dove portare il valore in una situazione precisa",
+        "emoglobina glicata sotto 7% in chi ha il diabete",
+        "{k_context_limit}"
+       ],
+       [
+        "Effetto di una situazione",
+        "che cosa sposta il valore o disturba la misura",
+        "la gravidanza abbassa l'emoglobina glicata",
+        "{k_context_effect}: per ora solo nelle revisioni"
+       ]
+      ],
+      [
+       [
+        "Kind",
+        "What it says",
+        "Example",
+        "In the catalog"
+       ],
+       [
+        "Reference interval",
+        "where the central 95% of healthy people lies",
+        "ApoB in healthy Korean adults: 50–131 mg/dL in men",
+        "{k_reference_interval}"
+       ],
+       [
+        "Population percentiles",
+        "what everybody has, the ill included",
+        "ApoB in the United States: 50–150 mg/dL in men",
+        "{k_population_percentiles}"
+       ],
+       [
+        "Limit for a decision",
+        "from where one speaks of disease, or acts",
+        "HbA1c from 6.5%: diabetes",
+        "{k_decision_limit}"
+       ],
+       [
+        "Optimal value",
+        "what somebody calls ideal",
+        "ApoB not above 60 mg/dL, according to Peter Attia",
+        "{k_optimal}"
+       ],
+       [
+        "Goal for who is ill or treated",
+        "where to bring the value in a precise situation",
+        "HbA1c below 7% in people with diabetes",
+        "{k_context_limit}"
+       ],
+       [
+        "Effect of a situation",
+        "what moves the value or disturbs the measure",
+        "pregnancy lowers HbA1c",
+        "{k_context_effect}: for now only in the reviews"
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      "Per un valore **ottimale** diciamo anche su che cosa si basa: qualcuno lo chiama ideale, è il gruppo che si ammala meno, oppure è solo la fascia con cui uno studio fa i confronti.",
+      "For an **optimal** value we also say what it rests on: somebody calls it ideal, it is the group with the lowest risk, or it is only the band that a study compares with."
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "I valori prima della malattia",
+    "The values before the disease"
+   ],
+   "blocks": [
+    {
+     "p": [
+      "Fra normale e malato c'è spesso un gradino intermedio, come il prediabete. Ne esistono di quattro specie, e scambiarle porta a spaventare o a tranquillizzare a torto:",
+      "Between normal and ill there is often a step in between, like prediabetes. There are four sorts, and mixing them up frightens or reassures people wrongly:"
+     ]
+    },
+    {
+     "list": [
+      [
+       "**Rischio di malattia:** il prediabete. Molti non diventano mai diabetici.",
+       "**Malattia senza sintomi:** una tiroide che lavora poco, visibile solo dal sangue.",
+       "**Solo una fascia della scala:** una funzione dei reni un po' ridotta. Da sola, per KDIGO, non è malattia.",
+       "**Fattore di rischio di un'altra malattia:** la Lp(a) alta per il cuore. Non è una malattia lieve."
+      ],
+      [
+       "**Risk of the disease:** prediabetes. Many people never get diabetes.",
+       "**Disease without symptoms:** a thyroid that works too little, seen only in the blood.",
+       "**Only a band of the scale:** a slightly lower kidney function. By itself, says KDIGO, it is not a disease.",
+       "**Risk factor for another disease:** high Lp(a) for the heart. It is not a mild disease."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Che cosa dice ogni organizzazione",
+    "What each organisation says"
+   ],
+   "blocks": [
+    {
+     "p": [
+      "La tabella è costruita dai documenti letti finora, solo con enti pubblici, società mediche ed enti internazionali. L'ultima colonna conta molto: **due valori uguali non sono due conferme, se uno ha copiato l'altro.**",
+      "The table is built from the documents read so far, only with public bodies, medical societies and international bodies. The last column matters: **two equal values are not two confirmations, if one copied the other.**"
+     ]
+    },
+    {
+     "data": "bodies"
+    },
+    {
+     "p": [
+      "Una lineetta vuol dire che non l'abbiamo trovato, non che non esista. Alcuni documenti sono stati letti attraverso altri: la revisione di ogni esame dice quali.",
+      "A dash means that we did not find it, not that it does not exist. Some documents were read through others: the review of each test says which."
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Quanto pesa una fonte",
+    "How much a source weighs"
+   ],
+   "blocks": [
+    {
+     "p": [
+      "Due scale separate, che non sommiamo mai. Una persona famosa può essere molto ascoltata e basarsi solo sulla propria opinione.",
+      "Two separate scales, never added up. A famous person can be widely heard and rest only on an opinion."
+     ]
+    },
+    {
+     "table": [
+      [
+       [
+        "Chi lo dice",
+        "Su che cosa si basa"
+       ],
+       [
+        "W1 legge o standard di uno Stato",
+        "E1 più di una sperimentazione con esiti reali"
+       ],
+       [
+        "W2 società medica o ente internazionale",
+        "E2 grandi studi nel tempo, o una sola sperimentazione"
+       ],
+       [
+        "W3 studio pubblicato",
+        "E3 misure su persone sane"
+       ],
+       [
+        "W4 esperto con nome",
+        "E4 opinione, o non dichiarato"
+       ],
+       [
+        "W5 laboratorio o azienda",
+        "—"
+       ]
+      ],
+      [
+       [
+        "Who says it",
+        "What it rests on"
+       ],
+       [
+        "W1 law or standard of a state",
+        "E1 more than one trial with real outcomes"
+       ],
+       [
+        "W2 medical society or international body",
+        "E2 large studies over time, or a single trial"
+       ],
+       [
+        "W3 published study",
+        "E3 measures on healthy people"
+       ],
+       [
+        "W4 named expert",
+        "E4 opinion, or not stated"
+       ],
+       [
+        "W5 laboratory or company",
+        "—"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Le differenze dentro l'Europa",
+    "The differences within Europe"
+   ],
+   "blocks": [
+    {
+     "p": [
+      "**L'Unione non ha valori di riferimento comuni.** Dei 27 Paesi, {list} hanno una lista nazionale, {partial} una lista parziale, {study} studi nazionali, {local} solo studi locali; per {none} non abbiamo trovato niente. [Pagina con ogni Paese](https://hackingbiology.github.io/biomarkers-range/eu/)",
+      "**The Union has no common reference values.** Of the 27 countries, {list} have a national list, {partial} a partial list, {study} national studies, {local} only local studies; for {none} we found nothing. [Page with every country](https://hackingbiology.github.io/biomarkers-range/eu/)"
+     ]
+    },
+    {
+     "p": [
+      "Abbiamo confrontato i limiti dei documenti nazionali per un adulto di 40 anni: {comparisons} confronti, e in {same} casi i limiti sono identici ovunque. Queste sono le dieci differenze più grandi:",
+      "We compared the limits of the national documents for an adult aged 40: {comparisons} comparisons, and in {same} cases the limits are identical everywhere. These are the ten widest gaps:"
+     ]
+    },
+    {
+     "data": "gaps"
+    },
+    {
+     "p": [
+      "Una parte delle differenze viene da metodi di laboratorio diversi, non dalle persone. Molto dipende da **dove ogni Paese ha preso i numeri**:",
+      "Part of the differences comes from different laboratory methods, not from people. Much depends on **where each country took its numbers**:"
+     ]
+    },
+    {
+     "data": "origin"
+    }
+   ]
+  },
+  {
+   "title": [
+    "Le prime revisioni complete",
+    "The first complete reviews"
+   ],
+   "blocks": [
+    {
+     "p": [
+      "Sono la prova che il percorso funziona dall'inizio alla fine, con una sola AI, Claude. In tutto {review_rows} valori, {review_proved} con la frase ritrovata nel documento da un programma, per {usd} dollari di consumo. **{passed} su {reviews} hanno superato tutti i punti, e {read} sono state lette da una persona.**",
+      "They prove that the path works from beginning to end, with a single AI, Claude. In all {review_rows} values, {review_proved} with the sentence found in the document by a program, for {usd} dollars of consumption. **{passed} of {reviews} passed every point, and {read} were read by a person.**"
+     ]
+    },
+    {
+     "data": "runs"
+    },
+    {
+     "p": [
+      "Una prova senza le nostre conoscenze intermedie, sull'emoglobina glicata, ha dato quasi lo stesso punteggio al primo esame, ma ha trovato in parte documenti diversi. Per questo la prossima versione unirà due ricerche indipendenti.",
+      "A trial without our knowledge in between, on HbA1c, got almost the same score at the first audit, but found partly different documents. So the next version will join two independent searches."
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Che cosa non è ancora solido",
+    "What is not solid yet"
+   ],
+   "blocks": [
+    {
+     "list": [
+      [
+       "Nessuna persona ha riletto i valori. È il limite più importante.",
+       "La mappa fra esami, malattie ed enti è una bozza a memoria.",
+       "Diversi documenti nazionali sono stati solo segnalati, non letti: la pagina europea dice quali.",
+       "Gli obiettivi americani del 2026 sui grassi sono letti da una scheda universitaria, perché l'originale non si apre ai programmi.",
+       "Una sola AI ha fatto tutto: può sbagliare sempre nello stesso modo.",
+       "Le opinioni degli esperti famosi sono state cercate solo per i tre esami delle revisioni."
+      ],
+      [
+       "No person has read the values again. It is the most important limit.",
+       "The map between tests, diseases and bodies is a draft from memory.",
+       "Several national documents were only reported, not read: the European page says which.",
+       "The American goals of 2026 on blood fats are read from a university page, because the original does not open to programs.",
+       "A single AI did everything: it can always be wrong in the same way.",
+       "The opinions of well-known experts were searched only for the three tests of the reviews."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Come si prosegue",
+    "What comes next"
+   ],
+   "blocks": [
+    {
+     "steps": [
+      [
+       "Una persona rilegge le prime tre revisioni e firma ciò che ha controllato.",
+       "Si completa il pannello dei grassi e si passa a glicemia, reni e ferro.",
+       "Si confermano gli enti della mappa sui loro documenti, partendo dagli stessi esami.",
+       "Le altre AI, comprese quelle mediche, rispondono alle stesse domande e un programma le confronta.",
+       "Tutto confluisce in un tabellone: esame per esame, ogni voce accanto alle altre."
+      ],
+      [
+       "A person reads the first three reviews and signs what was checked.",
+       "The panel of blood fats is completed, then glucose, kidneys and iron.",
+       "The bodies of the map are confirmed on their documents, starting from the same tests.",
+       "The other AIs, the medical ones included, answer the same questions and a program compares them.",
+       "Everything flows into one big table: test by test, each voice beside the others."
+      ]
+     ]
+    },
+    {
+     "p": [
+      "**Per rifare tutto:** dati, domande, programmi e prove fallite sono pubblici nel [progetto](https://github.com/hackingbiology/biomarkers-range). `make all` ricostruisce il catalogo, `make eu` rilegge i documenti europei, `run.py full <esame>` ripete una revisione.",
+      "**To do it all again:** data, questions, programs and failed attempts are public in the [project](https://github.com/hackingbiology/biomarkers-range). `make all` rebuilds the catalog, `make eu` reads the European documents again, `run.py full <test>` repeats a review."
+     ]
+    },
+    {
+     "p": [
+      "Non è un consiglio medico. Per i propri esami vale l'intervallo stampato sul referto.",
+      "This is not medical advice. For your own tests, the interval printed on your report is the one that counts."
+     ]
+    }
+   ]
+  }
+ ]
+}
