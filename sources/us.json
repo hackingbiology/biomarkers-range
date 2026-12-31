@@ -1,0 +1,30 @@
+{
+ "ada-diagnosis": {
+  "title": "Diabetes diagnosis and tests",
+  "body": "American Diabetes Association",
+  "region": "US",
+  "authority": "guideline",
+  "year": 2026,
+  "url": "https://diabetes.org/about-diabetes/diagnosis",
+  "sha256": null,
+  "terms": "web page: numbers and a short quotation only",
+  "layer": "official",
+  "countries": [],
+  "file": "https://diabetes.org/about-diabetes/diagnosis",
+  "format": "html"
+ },
+ "endocrine-society-testosterone-2018": {
+  "title": "Testosterone Therapy in Men With Hypogonadism: an Endocrine Society Clinical Practice Guideline",
+  "body": "Endocrine Society",
+  "region": "US",
+  "authority": "guideline",
+  "year": 2018,
+  "url": "https://doi.org/10.1210/jc.2018-00229",
+  "sha256": "7d50732b851f97d25e1286bba852bfe1b9c4c5b4da3af40aa16ecd3f6d51dcef",
+  "terms": "article under copyright: numbers and a short quotation only",
+  "layer": "official",
+  "countries": [],
+  "file": "https://www.albme.gov/uploads/forms/Testosterone_Therapy_in_Men_with_Hypogonadism_An_Endocrone_Society_Clinical_Practice_Guideline.pdf",
+  "format": "pdf"
+ }
+}

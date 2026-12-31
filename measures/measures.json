@@ -1,0 +1,1667 @@
+{
+ "apoa1": {
+  "name": "Apolipoprotein A1",
+  "domain": "blood",
+  "group": "lipids",
+  "loinc": "1869-7",
+  "unit": "mg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "apob": {
+  "name": "Apolipoprotein B",
+  "domain": "blood",
+  "group": "lipids",
+  "loinc": "1884-6",
+  "unit": "mg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "galectin-3": {
+  "name": "Galectin-3",
+  "domain": "blood",
+  "group": "lipids",
+  "loinc": "62419-7",
+  "unit": "ng/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "hdl-cholesterol": {
+  "name": "HDL cholesterol",
+  "domain": "blood",
+  "group": "lipids",
+  "loinc": "2085-9",
+  "unit": "mg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "hs-cardiac-troponin-t": {
+  "name": "High-sensitivity cardiac troponin T",
+  "domain": "blood",
+  "group": "lipids",
+  "loinc": "67151-1",
+  "unit": "ng/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "ldl-cholesterol": {
+  "name": "LDL cholesterol",
+  "domain": "blood",
+  "group": "lipids",
+  "loinc": "2089-1",
+  "unit": "mg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "ldl-particle-number": {
+  "name": "LDL particle number",
+  "domain": "blood",
+  "group": "lipids",
+  "loinc": "54434-6",
+  "unit": "nmol/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "lp-pla2": {
+  "name": "Lipoprotein-associated phospholipase A2",
+  "domain": "blood",
+  "group": "lipids",
+  "loinc": "39804-0",
+  "unit": "ng/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "lipoprotein-a": {
+  "name": "Lipoprotein(a)",
+  "domain": "blood",
+  "group": "lipids",
+  "loinc": "10835-7",
+  "unit": "mg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "lipoprotein-a-molar": {
+  "name": "Lipoprotein(a), molar concentration",
+  "domain": "blood",
+  "group": "lipids",
+  "loinc": "43583-4",
+  "unit": "nmol/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "nt-probnp": {
+  "name": "N-terminal pro-B-type natriuretic peptide",
+  "domain": "blood",
+  "group": "lipids",
+  "loinc": "33762-6",
+  "unit": "pg/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "oxidized-ldl": {
+  "name": "Oxidized LDL",
+  "domain": "blood",
+  "group": "lipids",
+  "loinc": "54238-1",
+  "unit": "U/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "small-dense-ldl": {
+  "name": "Small dense LDL cholesterol",
+  "domain": "blood",
+  "group": "lipids",
+  "loinc": "90364-1",
+  "unit": "mg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "total-cholesterol": {
+  "name": "Total cholesterol",
+  "domain": "blood",
+  "group": "lipids",
+  "loinc": "2093-3",
+  "unit": "mg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "triglycerides": {
+  "name": "Triglycerides",
+  "domain": "blood",
+  "group": "lipids",
+  "loinc": "2571-8",
+  "unit": "mg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "tmao": {
+  "name": "Trimethylamine N-oxide",
+  "domain": "blood",
+  "group": "lipids",
+  "loinc": "90360-9",
+  "unit": "µmol/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "vldl-cholesterol": {
+  "name": "VLDL cholesterol",
+  "domain": "blood",
+  "group": "lipids",
+  "loinc": "13458-5",
+  "unit": "mg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "adiponectin": {
+  "name": "Adiponectin",
+  "domain": "blood",
+  "group": "metabolic",
+  "loinc": "47828-9",
+  "unit": "µg/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "c-peptide": {
+  "name": "C-peptide",
+  "domain": "blood",
+  "group": "metabolic",
+  "loinc": "1986-9",
+  "unit": "ng/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "cgm-glucose": {
+  "name": "Glucose (continuous monitoring)",
+  "domain": "blood",
+  "group": "metabolic",
+  "loinc": "99504-3",
+  "unit": "mg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "fasting-glucose": {
+  "name": "Fasting glucose",
+  "domain": "blood",
+  "group": "metabolic",
+  "loinc": "1558-6",
+  "unit": "mg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "fructosamine": {
+  "name": "Fructosamine",
+  "domain": "blood",
+  "group": "metabolic",
+  "loinc": "33805-3",
+  "unit": "µmol/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "hba1c": {
+  "name": "Glycated hemoglobin",
+  "domain": "blood",
+  "group": "metabolic",
+  "loinc": "4548-4",
+  "unit": "%",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "fasting-insulin": {
+  "name": "Fasting insulin",
+  "domain": "blood",
+  "group": "metabolic",
+  "loinc": "20448-7",
+  "unit": "µIU/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "leptin": {
+  "name": "Leptin",
+  "domain": "blood",
+  "group": "metabolic",
+  "loinc": "21365-2",
+  "unit": "ng/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "uric-acid": {
+  "name": "Uric acid",
+  "domain": "blood",
+  "group": "metabolic",
+  "loinc": "3084-1",
+  "unit": "mg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "adma": {
+  "name": "Asymmetric dimethylarginine",
+  "domain": "blood",
+  "group": "inflammation",
+  "loinc": "80981-4",
+  "unit": "µmol/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "crp": {
+  "name": "C-reactive protein",
+  "domain": "blood",
+  "group": "inflammation",
+  "loinc": "1988-5",
+  "unit": "mg/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "d-dimer": {
+  "name": "D-dimer",
+  "domain": "blood",
+  "group": "inflammation",
+  "loinc": "48067-3",
+  "unit": "µg/mL FEU",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "esr": {
+  "name": "Erythrocyte sedimentation rate",
+  "domain": "blood",
+  "group": "inflammation",
+  "loinc": "4537-7",
+  "unit": "mm/h",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "fibrinogen": {
+  "name": "Fibrinogen",
+  "domain": "blood",
+  "group": "inflammation",
+  "loinc": "3255-7",
+  "unit": "mg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "glyca": {
+  "name": "GlycA",
+  "domain": "blood",
+  "group": "inflammation",
+  "loinc": "82730-3",
+  "unit": "µmol/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "hs-crp": {
+  "name": "High-sensitivity C-reactive protein",
+  "domain": "blood",
+  "group": "inflammation",
+  "loinc": "30522-7",
+  "unit": "mg/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "interleukin-6": {
+  "name": "Interleukin-6",
+  "domain": "blood",
+  "group": "inflammation",
+  "loinc": "26881-3",
+  "unit": "pg/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "mmp-9": {
+  "name": "Matrix metalloproteinase-9",
+  "domain": "blood",
+  "group": "inflammation",
+  "loinc": "60243-3",
+  "unit": "ng/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "myeloperoxidase": {
+  "name": "Myeloperoxidase",
+  "domain": "blood",
+  "group": "inflammation",
+  "loinc": "99407-9",
+  "unit": "pmol/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "supar": {
+  "name": "Soluble urokinase plasminogen activator receptor",
+  "domain": "blood",
+  "group": "inflammation",
+  "loinc": "101443-0",
+  "unit": "ng/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "tnf-alpha": {
+  "name": "Tumor necrosis factor alpha",
+  "domain": "blood",
+  "group": "inflammation",
+  "loinc": "3074-2",
+  "unit": "pg/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "complement-c3": {
+  "name": "Complement component 3",
+  "domain": "blood",
+  "group": "immune",
+  "loinc": "4485-9",
+  "unit": "mg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "complement-c4": {
+  "name": "Complement component 4",
+  "domain": "blood",
+  "group": "immune",
+  "loinc": "4498-2",
+  "unit": "mg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "iga": {
+  "name": "Immunoglobulin A",
+  "domain": "blood",
+  "group": "immune",
+  "loinc": "2458-8",
+  "unit": "mg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "igg": {
+  "name": "Immunoglobulin G",
+  "domain": "blood",
+  "group": "immune",
+  "loinc": "2465-3",
+  "unit": "mg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "igm": {
+  "name": "Immunoglobulin M",
+  "domain": "blood",
+  "group": "immune",
+  "loinc": "2472-9",
+  "unit": "mg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "rheumatoid-factor": {
+  "name": "Rheumatoid factor",
+  "domain": "blood",
+  "group": "immune",
+  "loinc": "11572-5",
+  "unit": "IU/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "gdf-15": {
+  "name": "Growth differentiation factor 15",
+  "domain": "blood",
+  "group": "longevity",
+  "loinc": "92665-9",
+  "unit": "pg/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "klotho": {
+  "name": "Soluble alpha-klotho",
+  "domain": "blood",
+  "group": "longevity",
+  "loinc": null,
+  "unit": "pg/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "body-fat-percentage": {
+  "name": "Body fat percentage (DXA)",
+  "domain": "body",
+  "group": "body-composition",
+  "loinc": "41982-0",
+  "unit": "%",
+  "comparable": "across laboratories, with care",
+  "wave": 2
+ },
+ "bmi": {
+  "name": "Body mass index",
+  "domain": "body",
+  "group": "body-composition",
+  "loinc": "39156-5",
+  "unit": "kg/m²",
+  "comparable": "across laboratories, with care",
+  "wave": 2
+ },
+ "visceral-adipose-tissue": {
+  "name": "Visceral adipose tissue area",
+  "domain": "body",
+  "group": "body-composition",
+  "loinc": "73707-2",
+  "unit": "cm²",
+  "comparable": "across laboratories, with care",
+  "wave": 2
+ },
+ "visceral-adipose-tissue-mass": {
+  "name": "Visceral adipose tissue mass (DXA)",
+  "domain": "body",
+  "group": "body-composition",
+  "loinc": null,
+  "unit": "g",
+  "comparable": "across laboratories, with care",
+  "wave": 2
+ },
+ "waist-circumference": {
+  "name": "Waist circumference",
+  "domain": "body",
+  "group": "body-composition",
+  "loinc": "8280-0",
+  "unit": "cm",
+  "comparable": "across laboratories, with care",
+  "wave": 2
+ },
+ "waist-to-hip-ratio": {
+  "name": "Waist-to-hip ratio",
+  "domain": "body",
+  "group": "body-composition",
+  "loinc": null,
+  "unit": "ratio",
+  "comparable": "across laboratories, with care",
+  "wave": 2
+ },
+ "waist-to-height-ratio": {
+  "name": "Waist-to-height ratio",
+  "domain": "body",
+  "group": "body-composition",
+  "loinc": null,
+  "unit": "ratio",
+  "comparable": "across laboratories, with care",
+  "wave": 2
+ },
+ "bone-mineral-density": {
+  "name": "Bone mineral density (T-score)",
+  "domain": "bone-density",
+  "group": "bone",
+  "loinc": null,
+  "unit": "SD",
+  "comparable": "across laboratories, with care",
+  "wave": 2
+ },
+ "diastolic-blood-pressure": {
+  "name": "Diastolic blood pressure",
+  "domain": "vital-signs",
+  "group": "vital-signs",
+  "loinc": "8462-4",
+  "unit": "mmHg",
+  "comparable": "across laboratories, with care",
+  "wave": 2
+ },
+ "resting-heart-rate": {
+  "name": "Resting heart rate",
+  "domain": "vital-signs",
+  "group": "vital-signs",
+  "loinc": "40443-4",
+  "unit": "bpm",
+  "comparable": "across laboratories, with care",
+  "wave": 2
+ },
+ "systolic-blood-pressure": {
+  "name": "Systolic blood pressure",
+  "domain": "vital-signs",
+  "group": "vital-signs",
+  "loinc": "8480-6",
+  "unit": "mmHg",
+  "comparable": "across laboratories, with care",
+  "wave": 2
+ },
+ "coronary-artery-calcium": {
+  "name": "Coronary artery calcium score",
+  "domain": "vascular",
+  "group": "vascular",
+  "loinc": null,
+  "unit": "Agatston units",
+  "comparable": "across laboratories, with care",
+  "wave": 2
+ },
+ "pulse-wave-velocity": {
+  "name": "Pulse wave velocity (carotid-femoral)",
+  "domain": "vascular",
+  "group": "vascular",
+  "loinc": "77196-4",
+  "unit": "m/s",
+  "comparable": "across laboratories, with care",
+  "wave": 2
+ },
+ "grip-strength": {
+  "name": "Handgrip strength",
+  "domain": "function",
+  "group": "fitness",
+  "loinc": "52508-9",
+  "unit": "kg",
+  "comparable": "across laboratories, with care",
+  "wave": 2
+ },
+ "vo2max": {
+  "name": "VO2max",
+  "domain": "function",
+  "group": "fitness",
+  "loinc": "94122-9",
+  "unit": "mL/kg/min",
+  "comparable": "across laboratories, with care",
+  "wave": 2
+ },
+ "sleep-efficiency": {
+  "name": "Sleep efficiency",
+  "domain": "sleep",
+  "group": "sleep",
+  "loinc": null,
+  "unit": "%",
+  "comparable": "across laboratories, with care",
+  "wave": 2
+ },
+ "sleep-regularity-index": {
+  "name": "Sleep regularity index",
+  "domain": "sleep",
+  "group": "sleep",
+  "loinc": null,
+  "unit": "score (0-100)",
+  "comparable": "across laboratories, with care",
+  "wave": 2
+ },
+ "sleep-duration": {
+  "name": "Total sleep time",
+  "domain": "sleep",
+  "group": "sleep",
+  "loinc": "93832-4",
+  "unit": "h",
+  "comparable": "across laboratories, with care",
+  "wave": 2
+ },
+ "albumin": {
+  "name": "Albumin",
+  "domain": "blood",
+  "group": "liver",
+  "loinc": "1751-7",
+  "unit": "g/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "alp": {
+  "name": "Alkaline phosphatase",
+  "domain": "blood",
+  "group": "liver",
+  "loinc": "6768-6",
+  "unit": "U/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "alt": {
+  "name": "Alanine aminotransferase",
+  "domain": "blood",
+  "group": "liver",
+  "loinc": "1742-6",
+  "unit": "U/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "ast": {
+  "name": "Aspartate aminotransferase",
+  "domain": "blood",
+  "group": "liver",
+  "loinc": "1920-8",
+  "unit": "U/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "creatine-kinase": {
+  "name": "Creatine kinase",
+  "domain": "blood",
+  "group": "liver",
+  "loinc": "2157-6",
+  "unit": "U/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "direct-bilirubin": {
+  "name": "Direct bilirubin",
+  "domain": "blood",
+  "group": "liver",
+  "loinc": "1968-7",
+  "unit": "mg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "ggt": {
+  "name": "Gamma-glutamyl transferase",
+  "domain": "blood",
+  "group": "liver",
+  "loinc": "2324-2",
+  "unit": "U/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "globulin": {
+  "name": "Globulin",
+  "domain": "blood",
+  "group": "liver",
+  "loinc": "2336-6",
+  "unit": "g/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "ldh": {
+  "name": "Lactate dehydrogenase",
+  "domain": "blood",
+  "group": "liver",
+  "loinc": "2532-0",
+  "unit": "U/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "lipase": {
+  "name": "Lipase",
+  "domain": "blood",
+  "group": "liver",
+  "loinc": "3040-3",
+  "unit": "U/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "total-bilirubin": {
+  "name": "Total bilirubin",
+  "domain": "blood",
+  "group": "liver",
+  "loinc": "1975-2",
+  "unit": "mg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "total-protein": {
+  "name": "Total protein",
+  "domain": "blood",
+  "group": "liver",
+  "loinc": "2885-2",
+  "unit": "g/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "blood-urea-nitrogen": {
+  "name": "Blood urea nitrogen",
+  "domain": "blood",
+  "group": "kidney",
+  "loinc": "3094-0",
+  "unit": "mg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "creatinine": {
+  "name": "Creatinine",
+  "domain": "blood",
+  "group": "kidney",
+  "loinc": "2160-0",
+  "unit": "mg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "cystatin-c": {
+  "name": "Cystatin C",
+  "domain": "blood",
+  "group": "kidney",
+  "loinc": "33863-2",
+  "unit": "mg/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "egfr": {
+  "name": "Estimated glomerular filtration rate",
+  "domain": "blood",
+  "group": "kidney",
+  "loinc": "98979-8",
+  "unit": "mL/min/1.73m²",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "uacr": {
+  "name": "Urine albumin-to-creatinine ratio",
+  "domain": "urine",
+  "group": "kidney",
+  "loinc": "9318-7",
+  "unit": "mg/g",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "calcitonin": {
+  "name": "Calcitonin",
+  "domain": "blood",
+  "group": "thyroid",
+  "loinc": "1992-7",
+  "unit": "pg/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "free-t3": {
+  "name": "Free triiodothyronine",
+  "domain": "blood",
+  "group": "thyroid",
+  "loinc": "3051-0",
+  "unit": "pg/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "free-t4": {
+  "name": "Free thyroxine",
+  "domain": "blood",
+  "group": "thyroid",
+  "loinc": "3024-7",
+  "unit": "ng/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "reverse-t3": {
+  "name": "Reverse triiodothyronine",
+  "domain": "blood",
+  "group": "thyroid",
+  "loinc": "3052-8",
+  "unit": "ng/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "thyroglobulin-antibodies": {
+  "name": "Thyroglobulin antibodies",
+  "domain": "blood",
+  "group": "thyroid",
+  "loinc": "8098-6",
+  "unit": "IU/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "tpo-antibodies": {
+  "name": "Thyroid peroxidase antibodies",
+  "domain": "blood",
+  "group": "thyroid",
+  "loinc": "8099-4",
+  "unit": "IU/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "trab": {
+  "name": "TSH receptor antibodies",
+  "domain": "blood",
+  "group": "thyroid",
+  "loinc": "5385-0",
+  "unit": "IU/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "tsh": {
+  "name": "Thyroid-stimulating hormone",
+  "domain": "blood",
+  "group": "thyroid",
+  "loinc": "3016-3",
+  "unit": "mIU/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "bioavailable-testosterone": {
+  "name": "Bioavailable testosterone",
+  "domain": "blood",
+  "group": "sex-hormones",
+  "loinc": "2990-0",
+  "unit": "ng/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "dht": {
+  "name": "Dihydrotestosterone",
+  "domain": "blood",
+  "group": "sex-hormones",
+  "loinc": "1848-1",
+  "unit": "ng/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "estrone": {
+  "name": "Estrone",
+  "domain": "blood",
+  "group": "sex-hormones",
+  "loinc": "2258-2",
+  "unit": "pg/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "estradiol": {
+  "name": "Estradiol",
+  "domain": "blood",
+  "group": "sex-hormones",
+  "loinc": "2243-4",
+  "unit": "pg/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "fsh": {
+  "name": "Follicle-stimulating hormone",
+  "domain": "blood",
+  "group": "sex-hormones",
+  "loinc": "15067-2",
+  "unit": "mIU/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "free-testosterone": {
+  "name": "Free testosterone",
+  "domain": "blood",
+  "group": "sex-hormones",
+  "loinc": "2991-8",
+  "unit": "pg/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "lh": {
+  "name": "Luteinizing hormone",
+  "domain": "blood",
+  "group": "sex-hormones",
+  "loinc": "10501-5",
+  "unit": "mIU/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "progesterone": {
+  "name": "Progesterone",
+  "domain": "blood",
+  "group": "sex-hormones",
+  "loinc": "2839-9",
+  "unit": "ng/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "prolactin": {
+  "name": "Prolactin",
+  "domain": "blood",
+  "group": "sex-hormones",
+  "loinc": "2842-3",
+  "unit": "ng/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "shbg": {
+  "name": "Sex hormone-binding globulin",
+  "domain": "blood",
+  "group": "sex-hormones",
+  "loinc": "13967-5",
+  "unit": "nmol/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "total-testosterone": {
+  "name": "Total testosterone",
+  "domain": "blood",
+  "group": "sex-hormones",
+  "loinc": "2986-8",
+  "unit": "ng/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "aldosterone": {
+  "name": "Aldosterone",
+  "domain": "blood",
+  "group": "adrenal-growth",
+  "loinc": "1763-2",
+  "unit": "ng/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "cortisol": {
+  "name": "Cortisol",
+  "domain": "blood",
+  "group": "adrenal-growth",
+  "loinc": "2143-6",
+  "unit": "µg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "dhea": {
+  "name": "Dehydroepiandrosterone",
+  "domain": "blood",
+  "group": "adrenal-growth",
+  "loinc": "2193-1",
+  "unit": "ng/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "dhea-s": {
+  "name": "DHEA sulfate",
+  "domain": "blood",
+  "group": "adrenal-growth",
+  "loinc": "2191-5",
+  "unit": "µg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "igf-1": {
+  "name": "Insulin-like growth factor 1",
+  "domain": "blood",
+  "group": "adrenal-growth",
+  "loinc": "2484-4",
+  "unit": "ng/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "igfbp-3": {
+  "name": "Insulin-like growth factor-binding protein 3",
+  "domain": "blood",
+  "group": "adrenal-growth",
+  "loinc": "2483-6",
+  "unit": "mg/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "salivary-cortisol-late-night": {
+  "name": "Salivary cortisol (late night)",
+  "domain": "saliva",
+  "group": "adrenal-growth",
+  "loinc": "58642-0",
+  "unit": "µg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 2
+ },
+ "salivary-cortisol-morning": {
+  "name": "Salivary cortisol (morning)",
+  "domain": "saliva",
+  "group": "adrenal-growth",
+  "loinc": "58674-3",
+  "unit": "µg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 2
+ },
+ "vitamin-d": {
+  "name": "25-hydroxyvitamin D",
+  "domain": "blood",
+  "group": "vitamins",
+  "loinc": "62292-8",
+  "unit": "ng/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "vitamin-b1": {
+  "name": "Vitamin B1",
+  "domain": "blood",
+  "group": "vitamins",
+  "loinc": "2998-3",
+  "unit": "µg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "vitamin-b12": {
+  "name": "Vitamin B12",
+  "domain": "blood",
+  "group": "vitamins",
+  "loinc": "2132-9",
+  "unit": "pg/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "vitamin-b6": {
+  "name": "Vitamin B6",
+  "domain": "blood",
+  "group": "vitamins",
+  "loinc": "30552-4",
+  "unit": "ng/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "coq10": {
+  "name": "Coenzyme Q10",
+  "domain": "blood",
+  "group": "vitamins",
+  "loinc": "27923-2",
+  "unit": "µg/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "folate": {
+  "name": "Serum folate",
+  "domain": "blood",
+  "group": "vitamins",
+  "loinc": "2284-8",
+  "unit": "ng/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "homocysteine": {
+  "name": "Homocysteine",
+  "domain": "blood",
+  "group": "vitamins",
+  "loinc": "13965-9",
+  "unit": "µmol/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "holotranscobalamin": {
+  "name": "Holotranscobalamin (active vitamin B12)",
+  "domain": "blood",
+  "group": "vitamins",
+  "loinc": "72160-5",
+  "unit": "pmol/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "vitamin-k2": {
+  "name": "Vitamin K2 (MK-7)",
+  "domain": "blood",
+  "group": "vitamins",
+  "loinc": null,
+  "unit": "ng/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "methylmalonic-acid": {
+  "name": "Methylmalonic acid",
+  "domain": "blood",
+  "group": "vitamins",
+  "loinc": "13964-2",
+  "unit": "µmol/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "rbc-folate": {
+  "name": "Red blood cell folate",
+  "domain": "blood",
+  "group": "vitamins",
+  "loinc": "2283-0",
+  "unit": "ng/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "vitamin-a": {
+  "name": "Vitamin A (retinol)",
+  "domain": "blood",
+  "group": "vitamins",
+  "loinc": "2923-1",
+  "unit": "µg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "calcium": {
+  "name": "Calcium",
+  "domain": "blood",
+  "group": "minerals",
+  "loinc": "17861-6",
+  "unit": "mg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "ceruloplasmin": {
+  "name": "Ceruloplasmin",
+  "domain": "blood",
+  "group": "minerals",
+  "loinc": "2064-4",
+  "unit": "mg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "chloride": {
+  "name": "Chloride",
+  "domain": "blood",
+  "group": "minerals",
+  "loinc": "2075-0",
+  "unit": "mmol/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "carbon-dioxide": {
+  "name": "Carbon dioxide (bicarbonate)",
+  "domain": "blood",
+  "group": "minerals",
+  "loinc": "2028-9",
+  "unit": "mmol/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "copper": {
+  "name": "Copper",
+  "domain": "blood",
+  "group": "minerals",
+  "loinc": "5631-7",
+  "unit": "µg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "iodine": {
+  "name": "Iodine",
+  "domain": "blood",
+  "group": "minerals",
+  "loinc": "2495-0",
+  "unit": "µg/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "potassium": {
+  "name": "Potassium",
+  "domain": "blood",
+  "group": "minerals",
+  "loinc": "2823-3",
+  "unit": "mmol/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "magnesium": {
+  "name": "Magnesium",
+  "domain": "blood",
+  "group": "minerals",
+  "loinc": "19123-9",
+  "unit": "mg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "sodium": {
+  "name": "Sodium",
+  "domain": "blood",
+  "group": "minerals",
+  "loinc": "2951-2",
+  "unit": "mmol/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "phosphorus": {
+  "name": "Phosphorus",
+  "domain": "blood",
+  "group": "minerals",
+  "loinc": "2777-1",
+  "unit": "mg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "parathyroid-hormone": {
+  "name": "Parathyroid hormone",
+  "domain": "blood",
+  "group": "minerals",
+  "loinc": "2731-8",
+  "unit": "pg/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "rbc-magnesium": {
+  "name": "Red blood cell magnesium",
+  "domain": "blood",
+  "group": "minerals",
+  "loinc": "26746-8",
+  "unit": "mg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "selenium": {
+  "name": "Selenium",
+  "domain": "blood",
+  "group": "minerals",
+  "loinc": "5724-0",
+  "unit": "µg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "zinc": {
+  "name": "Zinc",
+  "domain": "blood",
+  "group": "minerals",
+  "loinc": "5763-8",
+  "unit": "µg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "serum-iron": {
+  "name": "Serum iron",
+  "domain": "blood",
+  "group": "iron",
+  "loinc": "2498-4",
+  "unit": "µg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "ferritin": {
+  "name": "Ferritin",
+  "domain": "blood",
+  "group": "iron",
+  "loinc": "2276-4",
+  "unit": "ng/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "transferrin": {
+  "name": "Transferrin",
+  "domain": "blood",
+  "group": "iron",
+  "loinc": "3034-6",
+  "unit": "mg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "tibc": {
+  "name": "Total iron-binding capacity",
+  "domain": "blood",
+  "group": "iron",
+  "loinc": "2500-7",
+  "unit": "µg/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "arachidonic-acid": {
+  "name": "Arachidonic acid (RBC)",
+  "domain": "blood",
+  "group": "fatty-acids",
+  "loinc": "90916-8",
+  "unit": "%",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "ala": {
+  "name": "Alpha-linolenic acid (RBC)",
+  "domain": "blood",
+  "group": "fatty-acids",
+  "loinc": "75113-1",
+  "unit": "%",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "dgla": {
+  "name": "Dihomo-gamma-linolenic acid (RBC)",
+  "domain": "blood",
+  "group": "fatty-acids",
+  "loinc": "79704-3",
+  "unit": "%",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "dha": {
+  "name": "Docosahexaenoic acid (RBC)",
+  "domain": "blood",
+  "group": "fatty-acids",
+  "loinc": "90914-3",
+  "unit": "%",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "dpa": {
+  "name": "Docosapentaenoic acid (RBC)",
+  "domain": "blood",
+  "group": "fatty-acids",
+  "loinc": "78347-2",
+  "unit": "%",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "epa": {
+  "name": "Eicosapentaenoic acid (RBC)",
+  "domain": "blood",
+  "group": "fatty-acids",
+  "loinc": "90912-7",
+  "unit": "%",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "gla": {
+  "name": "Gamma-linolenic acid (RBC)",
+  "domain": "blood",
+  "group": "fatty-acids",
+  "loinc": "75119-8",
+  "unit": "%",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "linoleic-acid": {
+  "name": "Linoleic acid (RBC)",
+  "domain": "blood",
+  "group": "fatty-acids",
+  "loinc": "90917-6",
+  "unit": "%",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "omega-6-3-ratio": {
+  "name": "Omega-6 to omega-3 ratio",
+  "domain": "blood",
+  "group": "fatty-acids",
+  "loinc": "90910-1",
+  "unit": "ratio",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "omega-3-index": {
+  "name": "Omega-3 Index",
+  "domain": "blood",
+  "group": "fatty-acids",
+  "loinc": "90911-9",
+  "unit": "%",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "oleic-acid": {
+  "name": "Oleic acid (RBC)",
+  "domain": "blood",
+  "group": "fatty-acids",
+  "loinc": "75102-4",
+  "unit": "%",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "palmitic-acid": {
+  "name": "Palmitic acid (RBC)",
+  "domain": "blood",
+  "group": "fatty-acids",
+  "loinc": "75115-6",
+  "unit": "%",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "basophils": {
+  "name": "Basophils",
+  "domain": "blood",
+  "group": "blood-count",
+  "loinc": "704-7",
+  "unit": "10^3/µL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "eosinophils": {
+  "name": "Eosinophils",
+  "domain": "blood",
+  "group": "blood-count",
+  "loinc": "711-2",
+  "unit": "10^3/µL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "hemoglobin": {
+  "name": "Hemoglobin",
+  "domain": "blood",
+  "group": "blood-count",
+  "loinc": "718-7",
+  "unit": "g/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "hematocrit": {
+  "name": "Hematocrit",
+  "domain": "blood",
+  "group": "blood-count",
+  "loinc": "4544-3",
+  "unit": "%",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "lymphocytes": {
+  "name": "Lymphocytes",
+  "domain": "blood",
+  "group": "blood-count",
+  "loinc": "731-0",
+  "unit": "10^3/µL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "mch": {
+  "name": "Mean corpuscular hemoglobin",
+  "domain": "blood",
+  "group": "blood-count",
+  "loinc": "785-6",
+  "unit": "pg",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "mchc": {
+  "name": "Mean corpuscular hemoglobin concentration",
+  "domain": "blood",
+  "group": "blood-count",
+  "loinc": "786-4",
+  "unit": "g/dL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "mcv": {
+  "name": "Mean corpuscular volume",
+  "domain": "blood",
+  "group": "blood-count",
+  "loinc": "787-2",
+  "unit": "fL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "monocytes": {
+  "name": "Monocytes",
+  "domain": "blood",
+  "group": "blood-count",
+  "loinc": "742-7",
+  "unit": "10^3/µL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "mpv": {
+  "name": "Mean platelet volume",
+  "domain": "blood",
+  "group": "blood-count",
+  "loinc": "32623-1",
+  "unit": "fL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "neutrophils": {
+  "name": "Neutrophils",
+  "domain": "blood",
+  "group": "blood-count",
+  "loinc": "751-8",
+  "unit": "10^3/µL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "platelets": {
+  "name": "Platelets",
+  "domain": "blood",
+  "group": "blood-count",
+  "loinc": "777-3",
+  "unit": "10^3/µL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "red-blood-cells": {
+  "name": "Red blood cells",
+  "domain": "blood",
+  "group": "blood-count",
+  "loinc": "789-8",
+  "unit": "10^6/µL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "rdw": {
+  "name": "Red cell distribution width",
+  "domain": "blood",
+  "group": "blood-count",
+  "loinc": "788-0",
+  "unit": "%",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "white-blood-cells": {
+  "name": "White blood cells",
+  "domain": "blood",
+  "group": "blood-count",
+  "loinc": "6690-2",
+  "unit": "10^3/µL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "psa-free-ratio": {
+  "name": "Free-to-total PSA ratio",
+  "domain": "blood",
+  "group": "prostate",
+  "loinc": "12841-3",
+  "unit": "%",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "psa-free": {
+  "name": "Free PSA",
+  "domain": "blood",
+  "group": "prostate",
+  "loinc": "10886-0",
+  "unit": "ng/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "psa-total": {
+  "name": "Total prostate-specific antigen",
+  "domain": "blood",
+  "group": "prostate",
+  "loinc": "2857-1",
+  "unit": "ng/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "ca-125": {
+  "name": "Cancer antigen 125",
+  "domain": "blood",
+  "group": "tumor-markers",
+  "loinc": "10334-1",
+  "unit": "U/mL",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "aluminum": {
+  "name": "Aluminum (serum)",
+  "domain": "blood",
+  "group": "toxic-metals",
+  "loinc": "5574-9",
+  "unit": "µg/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "arsenic": {
+  "name": "Arsenic (whole blood)",
+  "domain": "blood",
+  "group": "toxic-metals",
+  "loinc": "5583-0",
+  "unit": "µg/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "mercury": {
+  "name": "Mercury (whole blood)",
+  "domain": "blood",
+  "group": "toxic-metals",
+  "loinc": "5685-3",
+  "unit": "µg/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "nickel": {
+  "name": "Nickel (blood)",
+  "domain": "blood",
+  "group": "toxic-metals",
+  "loinc": "5702-6",
+  "unit": "µg/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "lead": {
+  "name": "Lead (whole blood)",
+  "domain": "blood",
+  "group": "toxic-metals",
+  "loinc": "77307-7",
+  "unit": "µg/L",
+  "comparable": "across laboratories, with care",
+  "wave": 1
+ },
+ "body-weight": {
+  "name": "Body weight",
+  "domain": "body",
+  "group": "body-composition",
+  "loinc": null,
+  "unit": "kg",
+  "comparable": "across laboratories, with care",
+  "wave": 2
+ },
+ "appendicular-lean-mass-index": {
+  "name": "Appendicular lean mass index (DEXA)",
+  "domain": "body",
+  "group": "body-composition",
+  "loinc": null,
+  "unit": "kg/m2",
+  "comparable": "depends on the device",
+  "wave": 2
+ },
+ "fat-free-mass-index": {
+  "name": "Fat-free mass index",
+  "domain": "body",
+  "group": "body-composition",
+  "loinc": null,
+  "unit": "kg/m2",
+  "comparable": "depends on the device",
+  "wave": 2
+ },
+ "gait-speed": {
+  "name": "Gait speed",
+  "domain": "function",
+  "group": "fitness",
+  "loinc": null,
+  "unit": "m/s",
+  "comparable": "across laboratories, with care",
+  "wave": 2
+ },
+ "dunedinpace": {
+  "name": "DunedinPACE (pace of aging, DNA methylation)",
+  "domain": "epigenetic",
+  "group": "aging-clocks",
+  "loinc": null,
+  "unit": "years per year",
+  "comparable": "only within the same test of the same provider",
+  "wave": 3
+ },
+ "grimage": {
+  "name": "GrimAge (DNA methylation)",
+  "domain": "epigenetic",
+  "group": "aging-clocks",
+  "loinc": null,
+  "unit": "years",
+  "comparable": "only within the same test of the same provider",
+  "wave": 3
+ },
+ "dnam-phenoage": {
+  "name": "DNAm PhenoAge (DNA methylation)",
+  "domain": "epigenetic",
+  "group": "aging-clocks",
+  "loinc": null,
+  "unit": "years",
+  "comparable": "only within the same test of the same provider",
+  "wave": 3
+ },
+ "omicmage": {
+  "name": "OMICmAge (DNA methylation)",
+  "domain": "epigenetic",
+  "group": "aging-clocks",
+  "loinc": null,
+  "unit": "years",
+  "comparable": "only within the same test of the same provider",
+  "wave": 3
+ },
+ "telomere-length": {
+  "name": "Telomere length",
+  "domain": "genomic",
+  "group": "aging-clocks",
+  "loinc": null,
+  "unit": "kb",
+  "comparable": "only within the same test of the same provider",
+  "wave": 3
+ },
+ "glycan-age": {
+  "name": "Glycan age (IgG glycosylation)",
+  "domain": "glycan",
+  "group": "aging-clocks",
+  "loinc": null,
+  "unit": "years",
+  "comparable": "only within the same test of the same provider",
+  "wave": 3
+ },
+ "clinical-phenoage": {
+  "name": "Clinical PhenoAge (nine blood tests and age)",
+  "domain": "calculated",
+  "group": "aging-clocks",
+  "loinc": null,
+  "unit": "years",
+  "comparable": "across laboratories, with care",
+  "wave": 3
+ }
+}

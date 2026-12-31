@@ -1,0 +1,42 @@
+{
+ "norip-2004": {
+  "title": "The Nordic Reference Interval Project 2000: recommended reference intervals for 25 common biochemical properties",
+  "body": "Nordic societies of clinical chemistry (five countries)",
+  "region": "EU",
+  "authority": "standard",
+  "year": 2004,
+  "url": "http://nyenga.net/norip/SJCLI/final/main.pdf",
+  "sha256": "aeba76a5df52eb22f416f50c1d4b4a1ada1ea9ef7626e32ac7e55e4bcb9ff4e5",
+  "terms": "article under copyright: numbers and a short quotation only",
+  "layer": "official",
+  "countries": [
+   "DK",
+   "FI",
+   "IS",
+   "NO",
+   "SE"
+  ],
+  "file": "http://nyenga.net/norip/SJCLI/final/main.pdf",
+  "format": "pdf"
+ },
+ "norip-hem-2004": {
+  "title": "A multicentre study of reference intervals for haemoglobin, basic blood cell counts and erythrocyte indices in the adult population of the Nordic countries",
+  "body": "Nordic societies of clinical chemistry (five countries)",
+  "region": "EU",
+  "authority": "standard",
+  "year": 2004,
+  "url": "http://nyenga.net/norip/SJCLI/final/hem.pdf",
+  "sha256": "55cb10e7afd6f9602e34122f4904816cf1d7dfc2b3851dcc20e63d0d1c75e88b",
+  "terms": "article under copyright: numbers and a short quotation only",
+  "layer": "official",
+  "countries": [
+   "DK",
+   "FI",
+   "IS",
+   "NO",
+   "SE"
+  ],
+  "file": "http://nyenga.net/norip/SJCLI/final/hem.pdf",
+  "format": "pdf"
+ }
+}

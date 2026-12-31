@@ -1,0 +1,15 @@
+.PHONY: all imports sources catalog check news
+
+all: imports sources catalog   ## everything again, from the published sources
+
+imports:   ## other projects, at their fixed version
+	python3 scripts/fetch.py
+sources:   ## every source of ours downloaded again, every number extracted again
+	python3 scripts/sources.py
+catalog:
+	python3 scripts/build.py
+	python3 scripts/inventory.py
+check:     ## what CI runs
+	python3 scripts/build.py --check && python3 scripts/inventory.py --check
+news:      ## newer versions of the projects we import
+	python3 scripts/fetch.py --news

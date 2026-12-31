@@ -1,0 +1,44 @@
+# Handgrip strength
+
+Domain: function · LOINC: 52508-9 · Unit: kg · Can be compared: across laboratories, with care
+
+Written by `scripts/build.py`. **Not medical advice; rows marked draft or imported were not reviewed by us.**
+
+## Research and surveys
+
+| Kind | Value | For whom | Region | Said by | State |
+|---|---|---|---|---|---|
+| Optimal, by whom | **≥ 60.1** kg | men, 20–24 | see source | [Tomkinson et al. 2025, Journal of Sport and Health Science: International norms for adult handgrip strength (P90); Leong](https://pmc.ncbi.nlm.nih.gov/articles/PMC11863340/) | imported |
+| Optimal, by whom | **≥ 60.7** kg | men, 25–29 | see source | [Tomkinson et al. 2025, Journal of Sport and Health Science: International norms for adult handgrip strength (P90); Leong](https://pmc.ncbi.nlm.nih.gov/articles/PMC11863340/) | imported |
+| Optimal, by whom | **≥ 61.5** kg | men, 30–34 | see source | [Tomkinson et al. 2025, Journal of Sport and Health Science: International norms for adult handgrip strength (P90); Leong](https://pmc.ncbi.nlm.nih.gov/articles/PMC11863340/) | imported |
+| Optimal, by whom | **≥ 61.8** kg | men, 35–39 | see source | [Tomkinson et al. 2025, Journal of Sport and Health Science: International norms for adult handgrip strength (P90); Leong](https://pmc.ncbi.nlm.nih.gov/articles/PMC11863340/) | imported |
+| Optimal, by whom | **≥ 61.5** kg | men, 40–44 | see source | [Tomkinson et al. 2025, Journal of Sport and Health Science: International norms for adult handgrip strength (P90); Leong](https://pmc.ncbi.nlm.nih.gov/articles/PMC11863340/) | imported |
+| Optimal, by whom | **≥ 60.7** kg | men, 45–49 | see source | [Tomkinson et al. 2025, Journal of Sport and Health Science: International norms for adult handgrip strength (P90); Leong](https://pmc.ncbi.nlm.nih.gov/articles/PMC11863340/) | imported |
+| Optimal, by whom | **≥ 59.4** kg | men, 50–54 | see source | [Tomkinson et al. 2025, Journal of Sport and Health Science: International norms for adult handgrip strength (P90); Leong](https://pmc.ncbi.nlm.nih.gov/articles/PMC11863340/) | imported |
+| Optimal, by whom | **≥ 57.7** kg | men, 55–59 | see source | [Tomkinson et al. 2025, Journal of Sport and Health Science: International norms for adult handgrip strength (P90); Leong](https://pmc.ncbi.nlm.nih.gov/articles/PMC11863340/) | imported |
+| Optimal, by whom | **≥ 55.6** kg | men, 60–64 | see source | [Tomkinson et al. 2025, Journal of Sport and Health Science: International norms for adult handgrip strength (P90); Leong](https://pmc.ncbi.nlm.nih.gov/articles/PMC11863340/) | imported |
+| Optimal, by whom | **≥ 53.2** kg | men, 65–69 | see source | [Tomkinson et al. 2025, Journal of Sport and Health Science: International norms for adult handgrip strength (P90); Leong](https://pmc.ncbi.nlm.nih.gov/articles/PMC11863340/) | imported |
+| Optimal, by whom | **≥ 50.6** kg | men, 70–74 | see source | [Tomkinson et al. 2025, Journal of Sport and Health Science: International norms for adult handgrip strength (P90); Leong](https://pmc.ncbi.nlm.nih.gov/articles/PMC11863340/) | imported |
+| Optimal, by whom | **≥ 47.7** kg | men, 75–79 | see source | [Tomkinson et al. 2025, Journal of Sport and Health Science: International norms for adult handgrip strength (P90); Leong](https://pmc.ncbi.nlm.nih.gov/articles/PMC11863340/) | imported |
+| Optimal, by whom | **≥ 44.7** kg | men, 80–84 | see source | [Tomkinson et al. 2025, Journal of Sport and Health Science: International norms for adult handgrip strength (P90); Leong](https://pmc.ncbi.nlm.nih.gov/articles/PMC11863340/) | imported |
+| Optimal, by whom | **≥ 41.5** kg | men, 85–89 | see source | [Tomkinson et al. 2025, Journal of Sport and Health Science: International norms for adult handgrip strength (P90); Leong](https://pmc.ncbi.nlm.nih.gov/articles/PMC11863340/) | imported |
+| Optimal, by whom | **≥ 38.1** kg | men, 90–94 | see source | [Tomkinson et al. 2025, Journal of Sport and Health Science: International norms for adult handgrip strength (P90); Leong](https://pmc.ncbi.nlm.nih.gov/articles/PMC11863340/) | imported |
+| Optimal, by whom | **≥ 34.6** kg | men, 95–99 | see source | [Tomkinson et al. 2025, Journal of Sport and Health Science: International norms for adult handgrip strength (P90); Leong](https://pmc.ncbi.nlm.nih.gov/articles/PMC11863340/) | imported |
+| Optimal, by whom | **≥ 30.9** kg | men, 100+ | see source | [Tomkinson et al. 2025, Journal of Sport and Health Science: International norms for adult handgrip strength (P90); Leong](https://pmc.ncbi.nlm.nih.gov/articles/PMC11863340/) | imported |
+| Optimal, by whom | **≥ 36.6** kg | women, 20–24 | see source | [Tomkinson et al. 2025, Journal of Sport and Health Science: International norms for adult handgrip strength (P90); Leong](https://pmc.ncbi.nlm.nih.gov/articles/PMC11863340/) | imported |
+| Optimal, by whom | **≥ 37.4** kg | women, 25–29 | see source | [Tomkinson et al. 2025, Journal of Sport and Health Science: International norms for adult handgrip strength (P90); Leong](https://pmc.ncbi.nlm.nih.gov/articles/PMC11863340/) | imported |
+| Optimal, by whom | **≥ 38** kg | women, 30–34 | see source | [Tomkinson et al. 2025, Journal of Sport and Health Science: International norms for adult handgrip strength (P90); Leong](https://pmc.ncbi.nlm.nih.gov/articles/PMC11863340/) | imported |
+| Optimal, by whom | **≥ 38.4** kg | women, 35–39 | see source | [Tomkinson et al. 2025, Journal of Sport and Health Science: International norms for adult handgrip strength (P90); Leong](https://pmc.ncbi.nlm.nih.gov/articles/PMC11863340/) | imported |
+| Optimal, by whom | **≥ 38.3** kg | women, 40–44 | see source | [Tomkinson et al. 2025, Journal of Sport and Health Science: International norms for adult handgrip strength (P90); Leong](https://pmc.ncbi.nlm.nih.gov/articles/PMC11863340/) | imported |
+| Optimal, by whom | **≥ 37.9** kg | women, 45–49 | see source | [Tomkinson et al. 2025, Journal of Sport and Health Science: International norms for adult handgrip strength (P90); Leong](https://pmc.ncbi.nlm.nih.gov/articles/PMC11863340/) | imported |
+| Optimal, by whom | **≥ 37.1** kg | women, 50–54 | see source | [Tomkinson et al. 2025, Journal of Sport and Health Science: International norms for adult handgrip strength (P90); Leong](https://pmc.ncbi.nlm.nih.gov/articles/PMC11863340/) | imported |
+| Optimal, by whom | **≥ 36.1** kg | women, 55–59 | see source | [Tomkinson et al. 2025, Journal of Sport and Health Science: International norms for adult handgrip strength (P90); Leong](https://pmc.ncbi.nlm.nih.gov/articles/PMC11863340/) | imported |
+| Optimal, by whom | **≥ 34.9** kg | women, 60–64 | see source | [Tomkinson et al. 2025, Journal of Sport and Health Science: International norms for adult handgrip strength (P90); Leong](https://pmc.ncbi.nlm.nih.gov/articles/PMC11863340/) | imported |
+| Optimal, by whom | **≥ 33.4** kg | women, 65–69 | see source | [Tomkinson et al. 2025, Journal of Sport and Health Science: International norms for adult handgrip strength (P90); Leong](https://pmc.ncbi.nlm.nih.gov/articles/PMC11863340/) | imported |
+| Optimal, by whom | **≥ 31.8** kg | women, 70–74 | see source | [Tomkinson et al. 2025, Journal of Sport and Health Science: International norms for adult handgrip strength (P90); Leong](https://pmc.ncbi.nlm.nih.gov/articles/PMC11863340/) | imported |
+| Optimal, by whom | **≥ 29.9** kg | women, 75–79 | see source | [Tomkinson et al. 2025, Journal of Sport and Health Science: International norms for adult handgrip strength (P90); Leong](https://pmc.ncbi.nlm.nih.gov/articles/PMC11863340/) | imported |
+| Optimal, by whom | **≥ 28** kg | women, 80–84 | see source | [Tomkinson et al. 2025, Journal of Sport and Health Science: International norms for adult handgrip strength (P90); Leong](https://pmc.ncbi.nlm.nih.gov/articles/PMC11863340/) | imported |
+| Optimal, by whom | **≥ 25.9** kg | women, 85–89 | see source | [Tomkinson et al. 2025, Journal of Sport and Health Science: International norms for adult handgrip strength (P90); Leong](https://pmc.ncbi.nlm.nih.gov/articles/PMC11863340/) | imported |
+| Optimal, by whom | **≥ 23.6** kg | women, 90–94 | see source | [Tomkinson et al. 2025, Journal of Sport and Health Science: International norms for adult handgrip strength (P90); Leong](https://pmc.ncbi.nlm.nih.gov/articles/PMC11863340/) | imported |
+| Optimal, by whom | **≥ 21.2** kg | women, 95–99 | see source | [Tomkinson et al. 2025, Journal of Sport and Health Science: International norms for adult handgrip strength (P90); Leong](https://pmc.ncbi.nlm.nih.gov/articles/PMC11863340/) | imported |
+| Optimal, by whom | **≥ 18.7** kg | women, 100+ | see source | [Tomkinson et al. 2025, Journal of Sport and Health Science: International norms for adult handgrip strength (P90); Leong](https://pmc.ncbi.nlm.nih.gov/articles/PMC11863340/) | imported |
