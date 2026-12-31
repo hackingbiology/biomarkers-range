@@ -1,0 +1,143 @@
+{
+ "test": "hba1c",
+ "way": "full",
+ "day": "2026-12-31",
+ "model": "claude-opus-5-6",
+ "effort": "low",
+ "version": "0.1.0",
+ "prompt_sha256": "525360edc1446e484fd614fd8abc9659ce04f0100a7607f4f27e2303467aadb4",
+ "agents_sha256": {
+  "creator": "2e5ac72a37a935d47c32665f94e11d1705ecfa00205681909fdf70339e581b03",
+  "auditor": "dcf545f422a7b006b95c7fc25dc2ce54b30f15ba91470d9b56d5eb0a770be948",
+  "fixer": "f6b26ad208e61d29a18c1cc5b5f4d8e14334353c5e94a2168abee63538b45980"
+ },
+ "read_by_a_person": false,
+ "steps": [
+  {
+   "role": "creator",
+   "turns": 181,
+   "usd": 2.65,
+   "minutes": 9.1,
+   "said": "*Region field:** two rows, `eff_epo` and `eff_steroid`, have `not stated` as region, because the abstracts I read don't name a country. `BR.md` does not list that value for the field.\n\nCREATED 57 rows"
+  },
+  {
+   "role": "auditor",
+   "turns": 73,
+   "usd": 1.45,
+   "minutes": 3.0,
+   "said": "ed abstract shows HbA1c reading lower for the same fasting glucose at altitude.\n\nThe other failures are 3.7, 3.9, 4.2 and 10.3. The file also lists 7 false rows and 6 missing values.\n\nAUDITED 10 fails"
+  },
+  {
+   "role": "fixer",
+   "turns": 76,
+   "usd": 1.54,
+   "minutes": 3.9,
+   "said": "FIXED 23"
+  },
+  {
+   "role": "auditor",
+   "turns": 69,
+   "usd": 1.61,
+   "minutes": 3.1,
+   "said": "not find are both in their sources. I could not open the WHO report or the February 2026 file of the German guideline, so I could not check whether that file changes any HbA1c values.\n\nAUDITED 7 fails"
+  },
+  {
+   "role": "fixer",
+   "turns": 62,
+   "usd": 1.2,
+   "minutes": 2.8,
+   "said": "limit.\n- **Length:** I shortened some sentences to make room. By my estimate the text is just under the 1,600-word limit, but I had no tool to count it, so the program should check it again.\n\nFIXED 11"
+  },
+  {
+   "role": "auditor",
+   "turns": 65,
+   "usd": 1.64,
+   "minutes": 3.6,
+   "said": " sources.\n\nI could not open two documents: the original WHO report of 2011 and a 2026 file of the German guideline. I could not check whether that German file changes any HbA1c value.\n\nAUDITED 6 fails"
+  }
+ ],
+ "rounds": [
+  {
+   "round": 1,
+   "check": {
+    "rows": 57,
+    "proved_by_program": 55,
+    "quotation_not_found": 2,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 0,
+    "fields_wrong": 0,
+    "words": 1410
+   },
+   "pass": 43,
+   "na": 0,
+   "fail": [
+    "3.7",
+    "3.9",
+    "3.10",
+    "4.2",
+    "4.4",
+    "6.3",
+    "8.3",
+    "9.1",
+    "9.2",
+    "10.3"
+   ],
+   "left_out": [],
+   "false_rows": 7,
+   "missing": 6
+  },
+  {
+   "round": 2,
+   "check": {
+    "rows": 71,
+    "proved_by_program": 69,
+    "quotation_not_found": 2,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 0,
+    "fields_wrong": 0,
+    "words": 1574
+   },
+   "pass": 46,
+   "na": 0,
+   "fail": [
+    "3.7",
+    "3.9",
+    "4.2",
+    "6.1",
+    "8.3",
+    "9.1",
+    "9.2"
+   ],
+   "left_out": [],
+   "false_rows": 4,
+   "missing": 6
+  },
+  {
+   "round": 3,
+   "check": {
+    "rows": 79,
+    "proved_by_program": 77,
+    "quotation_not_found": 2,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 0,
+    "fields_wrong": 0,
+    "words": 1601
+   },
+   "pass": 47,
+   "na": 0,
+   "fail": [
+    "3.7",
+    "3.8",
+    "5.3",
+    "6.1",
+    "9.1",
+    "10.7"
+   ],
+   "left_out": [],
+   "false_rows": 2,
+   "missing": 3
+  }
+ ],
+ "usd": 10.09,
+ "passed": false
+}

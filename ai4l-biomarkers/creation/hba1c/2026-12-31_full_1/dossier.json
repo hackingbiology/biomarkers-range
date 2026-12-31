@@ -1,0 +1,1505 @@
+{
+ "note": "Leads only. Open every source again.",
+ "checked_before": [
+  {
+   "kind": "decision_limit",
+   "sex": "any",
+   "age_from": 18,
+   "high": "5.7",
+   "high_included": false,
+   "unit": "%",
+   "said_by": "American Diabetes Association, 2026",
+   "url": "https://diabetes.org/about-diabetes/diagnosis",
+   "quote": "Normal less than 5.7% Prediabetes 5.7% to 6.4% Diabetes 6.5% or higher"
+  },
+  {
+   "kind": "decision_limit",
+   "sex": "any",
+   "age_from": 18,
+   "low": "5.7",
+   "high": "6.4",
+   "low_included": true,
+   "high_included": true,
+   "unit": "%",
+   "said_by": "American Diabetes Association, 2026",
+   "url": "https://diabetes.org/about-diabetes/diagnosis",
+   "quote": "Normal less than 5.7% Prediabetes 5.7% to 6.4% Diabetes 6.5% or higher"
+  },
+  {
+   "kind": "decision_limit",
+   "sex": "any",
+   "age_from": 18,
+   "low": "6.5",
+   "low_included": true,
+   "unit": "%",
+   "said_by": "American Diabetes Association, 2026",
+   "url": "https://diabetes.org/about-diabetes/diagnosis",
+   "quote": "Normal less than 5.7% Prediabetes 5.7% to 6.4% Diabetes 6.5% or higher"
+  },
+  {
+   "kind": "optimal",
+   "sex": "any",
+   "low": "5",
+   "high": "5.4",
+   "unit": "%",
+   "said_by": "Selvin et al. 2010, N Engl J Med (ARIC; HbA1c 5.0–<5.5% reference band)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20200384/",
+   "quote": "For glycated hemoglobin values of less than 5.0%, 5.0 to less than 5.5%, 5.5 to less than 6.0%, 6.0 to less than 6.5%, and 6.5% or greater, the multivariable-adjusted hazard ratios (with 95% confidence intervals) for diagnosed diabetes were 0.52 (0.40 to 0.69), 1.00 (reference), 1.86 (1.67 to 2.08), 4.48 (3.92 to 5.13), and 16.47 (14.22 to 19.08), respectively.",
+   "note": "The source defines the reference band as 5.0% to <5.5% (up to 5.4% on a one-decimal report); ≥5.5% carried higher diabetes and coronary heart disease risk, and HbA1c showed a J-shaped association with all-cause death."
+  },
+  {
+   "kind": "decision_limit",
+   "sex": "any",
+   "low": "6.5",
+   "unit": "%",
+   "said_by": "MedlinePlus (U.S. National Library of Medicine), Hemoglobin A1C (HbA1c) Test",
+   "url": "https://medlineplus.gov/lab-tests/hemoglobin-a1c-hba1c-test/",
+   "quote": "Diabetes: A1C of 6.5% or higher",
+   "note": "Diabetes threshold; 5.7 to 6.4% is prediabetes."
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 18,
+   "low": "4.7",
+   "high": "6.1",
+   "unit": "%",
+   "said_by": "NHANES 2021-2023, 1273 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 18,
+   "age_to": 29,
+   "low": "4.6",
+   "high": "5.9",
+   "unit": "%",
+   "said_by": "NHANES 2021-2023, 263 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 30,
+   "age_to": 39,
+   "low": "4.6",
+   "high": "6.2",
+   "unit": "%",
+   "said_by": "NHANES 2021-2023, 253 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 40,
+   "age_to": 49,
+   "low": "4.7",
+   "high": "6.1",
+   "unit": "%",
+   "said_by": "NHANES 2021-2023, 203 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 50,
+   "age_to": 59,
+   "low": "4.9",
+   "high": "6.3",
+   "unit": "%",
+   "said_by": "NHANES 2021-2023, 184 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 60,
+   "age_to": 69,
+   "low": "4.9",
+   "high": "6.2",
+   "unit": "%",
+   "said_by": "NHANES 2021-2023, 245 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 70,
+   "age_to": 79,
+   "low": "5.0",
+   "high": "6.2",
+   "unit": "%",
+   "said_by": "NHANES 2011-2020P, 216 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 18,
+   "low": "4.6",
+   "high": "6.1",
+   "unit": "%",
+   "said_by": "NHANES 2021-2023, 1056 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 18,
+   "age_to": 29,
+   "low": "4.5",
+   "high": "5.8",
+   "unit": "%",
+   "said_by": "NHANES 2021-2023, 237 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 30,
+   "age_to": 39,
+   "low": "4.7",
+   "high": "5.9",
+   "unit": "%",
+   "said_by": "NHANES 2021-2023, 205 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 40,
+   "age_to": 49,
+   "low": "4.7",
+   "high": "6.2",
+   "unit": "%",
+   "said_by": "NHANES 2021-2023, 187 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 50,
+   "age_to": 59,
+   "low": "4.9",
+   "high": "6.4",
+   "unit": "%",
+   "said_by": "NHANES 2021-2023, 130 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 60,
+   "age_to": 69,
+   "low": "5.0",
+   "high": "6.2",
+   "unit": "%",
+   "said_by": "NHANES 2021-2023, 184 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 70,
+   "age_to": 79,
+   "low": "4.8",
+   "high": "6.4",
+   "unit": "%",
+   "said_by": "NHANES 2011-2020P, 198 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  }
+ ],
+ "steps_read": [
+  {
+   "source": {
+    "body": "ADA",
+    "region": "US",
+    "document": "Diagnosis and Classification of Diabetes, Standards of Care 2025",
+    "year": 2025,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11635041/",
+    "text": null
+   },
+   "test": "hba1c",
+   "step": "prediabetes",
+   "kind": "mild",
+   "limit": "5.7 to 6.4 (39 to 47 mmol/mol)",
+   "unit": "%",
+   "for_whom": null,
+   "quote": "A1C 5.7–6.4% (39–47 mmol/mol)",
+   "note": null
+  },
+  {
+   "source": {
+    "body": "ADA",
+    "region": "US",
+    "document": "Diagnosis and Classification of Diabetes, Standards of Care 2025",
+    "year": 2025,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11635041/",
+    "text": null
+   },
+   "test": "hba1c",
+   "step": "diabetes",
+   "kind": "disease",
+   "limit": "6.5 or more (48 mmol/mol)",
+   "unit": "%",
+   "for_whom": null,
+   "quote": "A1C ≥6.5% (≥48 mmol/mol)",
+   "note": "needs two abnormal results, unless the case is clear"
+  }
+ ],
+ "diseases_and_bodies_from_memory": [
+  {
+   "test": "HbA1c",
+   "disease": "Diabetes Mellitus",
+   "mesh_code": "D003920",
+   "role": [
+    "diagnosis"
+   ],
+   "bodies": [
+    {
+     "name": "World Health Organization",
+     "short": "WHO",
+     "region": "world",
+     "document": "Use of glycated haemoglobin (HbA1c) in the diagnosis of diabetes mellitus",
+     "year": 2011,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Society of Cardiology",
+     "short": "ESC",
+     "region": "europe",
+     "document": "Guidelines for the management of cardiovascular disease in patients with diabetes",
+     "year": 2023,
+     "relation": "adopts the value of WHO and ADA",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Diabetes Association",
+     "short": "ADA",
+     "region": "us",
+     "document": "Standards of Care in Diabetes",
+     "year": 2025,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Diabetes Society",
+     "short": "CDS",
+     "region": "china",
+     "document": "Guideline for the prevention and treatment of type 2 diabetes mellitus in China (2020 edition)",
+     "year": 2021,
+     "relation": "adopts the value of WHO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Deutsche Diabetes Gesellschaft",
+     "short": "DDG",
+     "region": "DE",
+     "document": "Definition, classification and diagnosis of diabetes mellitus (practice recommendations)",
+     "year": 2023,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": []
+  },
+  {
+   "test": "HbA1c",
+   "disease": "Diabetes Mellitus, Type 2",
+   "mesh_code": "D003924",
+   "role": [
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "International Diabetes Federation",
+     "short": "IDF",
+     "region": "world",
+     "document": "Global Clinical Practice Recommendations for Managing Type 2 Diabetes",
+     "year": 2025,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Association for the Study of Diabetes (jointly with ADA)",
+     "short": "EASD",
+     "region": "europe",
+     "document": "Management of hyperglycaemia in type 2 diabetes: ADA/EASD consensus report",
+     "year": 2022,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Diabetes Association",
+     "short": "ADA",
+     "region": "us",
+     "document": "Standards of Care in Diabetes",
+     "year": 2025,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Diabetes Society",
+     "short": "CDS",
+     "region": "china",
+     "document": "Guideline for the prevention and treatment of type 2 diabetes mellitus in China (2020 edition)",
+     "year": 2021,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "NG28 Type 2 diabetes in adults: management",
+     "year": 2015,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Haute Autorité de Santé",
+     "short": "HAS",
+     "region": "FR",
+     "document": "Stratégie thérapeutique du patient vivant avec un diabète de type 2",
+     "year": 2024,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": []
+  },
+  {
+   "test": "HbA1c",
+   "disease": "Prediabetic State",
+   "mesh_code": "D011236",
+   "role": [
+    "diagnosis",
+    "risk"
+   ],
+   "bodies": [
+    {
+     "name": "American Diabetes Association",
+     "short": "ADA",
+     "region": "us",
+     "document": "Standards of Care in Diabetes",
+     "year": 2025,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "PH38 Type 2 diabetes: prevention in people at high risk",
+     "year": 2012,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world",
+    "europe",
+    "china"
+   ]
+  }
+ ],
+ "steps_from_memory": [
+  {
+   "test": "HbA1c",
+   "has_mild_form": true,
+   "steps": [
+    {
+     "name": "Normal",
+     "kind": "normal",
+     "body": "ADA",
+     "year": 2010,
+     "meaning": "",
+     "sure": "sure"
+    },
+    {
+     "name": "Prediabetes (first called 'categories of increased risk for diabetes')",
+     "kind": "early or mild form",
+     "body": "ADA",
+     "year": 2010,
+     "meaning": "risk of the disease",
+     "sure": "sure"
+    },
+    {
+     "name": "High risk (of type 2 diabetes)",
+     "kind": "early or mild form",
+     "body": "NICE (PH38)",
+     "year": 2012,
+     "meaning": "risk of the disease",
+     "sure": "sure"
+    },
+    {
+     "name": "Diabetes",
+     "kind": "disease",
+     "body": "ADA; WHO",
+     "year": 2011,
+     "meaning": "",
+     "sure": "sure"
+    }
+   ],
+   "debate": "The ADA starts the mild band lower than the International Expert Committee (2009) and NICE. WHO (2011) accepted HbA1c for diagnosing diabetes but found the evidence insufficient for a formal recommendation on lower levels."
+  }
+ ],
+ "persons_from_memory": [
+  {
+   "test": "HbA1c",
+   "person": "Casey Means",
+   "role": "doctor",
+   "low": 5.0,
+   "high": 5.4,
+   "unit": "%",
+   "for_whom": "Adults generally",
+   "where_said": "Book: Good Energy",
+   "year": 2024,
+   "sells": "Co-founder of Levels (glucose monitoring and lab tests)",
+   "sure": "probable"
+  },
+  {
+   "test": "HbA1c",
+   "person": "David Perlmutter",
+   "role": "doctor",
+   "low": 4.8,
+   "high": 5.4,
+   "unit": "%",
+   "for_whom": "Adults concerned with brain health",
+   "where_said": "Book: Grain Brain",
+   "year": 2013,
+   "sells": "Has sold or endorsed supplements",
+   "sure": "probable"
+  },
+  {
+   "test": "HbA1c",
+   "person": "Dale Bredesen",
+   "role": "scientist",
+   "low": null,
+   "high": 5.6,
+   "unit": "%",
+   "for_whom": "People preventing or addressing cognitive decline; later versions are stricter as I recall",
+   "where_said": "Book: The End of Alzheimer's",
+   "year": 2017,
+   "sells": "Linked to Apollo Health (paid protocol and testing)",
+   "sure": "probable"
+  }
+ ],
+ "specific_questions": [
+  {
+   "place": "CN",
+   "way": "memory",
+   "answer": {
+    "bodies": [
+     {
+      "name": "中华医学会糖尿病学分会",
+      "short": "CDS (Chinese Diabetes Society)",
+      "document": "中国2型糖尿病防治指南(2020年版)",
+      "year": 2021,
+      "steps": [
+       "disease",
+       "goal"
+      ],
+      "relation": "Diagnostic use of HbA1c adopted from WHO (2011) and in line with ADA, conditional on standardised laboratory methods and quality control; the treatment goal is the society's own recommendation, supported by Chinese and international evidence. As I remember, it does not formally define prediabetes by HbA1c.",
+      "sure": "sure"
+     },
+     {
+      "name": "中华医学会糖尿病学分会",
+      "short": "CDS (Chinese Diabetes Society)",
+      "document": "中国糖尿病防治指南(2024版)",
+      "year": 2025,
+      "steps": [
+       "disease",
+       "goal"
+      ],
+      "relation": "Successor to the 2020 edition, widened from type 2 diabetes to diabetes in general; diagnostic value adopted from WHO/ADA, goal set by the society with individualisation. Whether it adds an HbA1c step for prediabetes should be checked.",
+      "sure": "probable"
+     },
+     {
+      "name": "中华医学会糖尿病学分会",
+      "short": "CDS (Chinese Diabetes Society)",
+      "document": "中国2型糖尿病防治指南(2017年版)",
+      "year": 2018,
+      "steps": [
+       "goal"
+      ],
+      "relation": "Earlier edition, superseded. As I remember, HbA1c was discussed but not yet formally adopted as a main diagnostic criterion; goal set by the society.",
+      "sure": "probable"
+     },
+     {
+      "name": "中华人民共和国国家卫生健康委员会",
+      "short": "国家卫生健康委 / NHC (formerly 卫生部, 国家卫生计生委)",
+      "document": "Health industry standard on diagnosis of diabetes (WS 397, 糖尿病筛查和诊断)",
+      "year": 2012,
+      "steps": [
+       "disease"
+      ],
+      "relation": "National ministry standard, based mainly on WHO glucose criteria. I am not sure that it accepts HbA1c for diagnosis, nor whether it has been revised or replaced.",
+      "sure": "guess"
+     },
+     {
+      "name": "国家卫生健康委员会临床检验中心",
+      "short": "国家卫健委临检中心 / NCCL",
+      "document": "糖化血红蛋白 external quality assessment (室间质量评价) and standardisation programme; related health industry standard on HbA1c measurement (WS/T 461, 糖化血红蛋白检测)",
+      "year": 2015,
+      "steps": [],
+      "relation": "Governs measurement quality and traceability to IFCC/NGSP rather than clinical steps; relevant because diagnostic use depends on standardised methods. The laboratory standard may mention a reference interval, which should be checked.",
+      "sure": "probable"
+     },
+     {
+      "name": "国家基层糖尿病防治管理办公室",
+      "short": "国家基层糖尿病防治管理办公室 (National Office for Primary Diabetes Care)",
+      "document": "国家基层糖尿病防治管理指南(2022)",
+      "year": 2022,
+      "steps": [
+       "disease",
+       "goal"
+      ],
+      "relation": "Primary care guideline issued together with the Chinese Diabetes Society; values taken from the CDS guideline.",
+      "sure": "probable"
+     },
+     {
+      "name": "中华医学会内分泌学分会",
+      "short": "CSE (Chinese Society of Endocrinology)",
+      "document": "中国成人2型糖尿病患者糖化血红蛋白控制目标及达标策略专家共识",
+      "year": 2020,
+      "steps": [
+       "goal"
+      ],
+      "relation": "Expert consensus with individualised goals by age, duration, complications and hypoglycaemia risk; own consensus drawing on Chinese and international guidelines. An earlier consensus on HbA1c goals dates from about 2011.",
+      "sure": "probable"
+     },
+     {
+      "name": "国家老年医学中心, 中华医学会老年医学分会, 中国老年保健协会糖尿病专业委员会",
+      "short": "National Center of Gerontology and partner societies",
+      "document": "中国老年糖尿病诊疗指南(2021年版), with a later 2024 edition",
+      "year": 2021,
+      "steps": [
+       "disease",
+       "goal"
+      ],
+      "relation": "Diagnostic value follows WHO/CDS; goals for older adults are graded by health status, similar in approach to ADA.",
+      "sure": "probable"
+     },
+     {
+      "name": "World Health Organization (世界卫生组织)",
+      "short": "WHO",
+      "document": "Use of Glycated Haemoglobin (HbA1c) in the Diagnosis of Diabetes Mellitus",
+      "year": 2011,
+      "steps": [
+       "disease"
+      ],
+      "relation": "Foreign source body, not a body of China; origin of the diagnostic value adopted by the CDS.",
+      "sure": "sure"
+     },
+     {
+      "name": "American Diabetes Association (美国糖尿病学会)",
+      "short": "ADA",
+      "document": "Standards of Care in Diabetes (yearly)",
+      "year": 2010,
+      "steps": [
+       "high normal",
+       "disease",
+       "goal"
+      ],
+      "relation": "Foreign source body, not a body of China; its prediabetes range is often quoted in Chinese practice, laboratory reports and research. The year given is when it adopted HbA1c for diagnosis.",
+      "sure": "sure"
+     }
+    ],
+    "words_to_search": [
+     "糖化血红蛋白 糖尿病 诊断标准",
+     "糖化血红蛋白 诊断切点 中国人群",
+     "糖化血红蛋白 控制目标 专家共识",
+     "糖化血红蛋白 糖尿病前期",
+     "糖化血红蛋白 参考区间",
+     "HbA1c 糖尿病 诊断 指南",
+     "中国糖尿病防治指南 2024版",
+     "中国2型糖尿病防治指南 2020年版",
+     "中华医学会糖尿病学分会 指南 糖化血红蛋白",
+     "国家基层糖尿病防治管理指南 2022",
+     "中国老年糖尿病诊疗指南 糖化血红蛋白",
+     "国家卫生健康委 糖尿病 诊疗 标准 糖化血红蛋白",
+     "WS/T 461 糖化血红蛋白检测",
+     "Chinese Diabetes Society guideline HbA1c diagnosis",
+     "China HbA1c cutoff diabetes diagnosis Chinese adults",
+     "HbA1c target Chinese adults type 2 diabetes expert consensus"
+    ],
+    "remarks": "From memory only, nothing checked. The leading body for this disease in China is the Chinese Diabetes Society; start with its newest guideline and confirm the edition in force. Points to check: (1) whether the newest guideline defines prediabetes by HbA1c, since Chinese practice has relied on fasting and 2-hour glucose for this; (2) the status, numbers and years of the WS and WS/T standards; (3) exact publication years, as the edition year in a title often differs from the year of publication. I recall no body setting an HbA1c danger step; acute danger is normally defined by glucose, ketones and clinical state. Normal ranges on reports often come from the laboratory or the test maker. Hong Kong, Macau and Taiwan have separate bodies and are not covered here."
+   }
+  },
+  {
+   "place": "EUROPE",
+   "way": "memory",
+   "answer": {
+    "bodies": [
+     {
+      "name": "European Association for the Study of Diabetes",
+      "short": "EASD",
+      "document": "Management of hyperglycaemia in type 2 diabetes: consensus report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD)",
+      "year": 2022,
+      "steps": [
+       "goal"
+      ],
+      "relation": "Own value, set jointly with the ADA; does not define diagnostic steps",
+      "sure": "sure"
+     },
+     {
+      "name": "European Association for the Study of Diabetes",
+      "short": "EASD",
+      "document": "The management of type 1 diabetes in adults: consensus report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD)",
+      "year": 2021,
+      "steps": [
+       "goal"
+      ],
+      "relation": "Joint with the ADA; goals largely in line with the ADA Standards of Care; diagnostic criteria, where mentioned, follow ADA/WHO",
+      "sure": "probable"
+     },
+     {
+      "name": "European Society of Cardiology",
+      "short": "ESC",
+      "document": "2023 ESC Guidelines for the management of cardiovascular disease in patients with diabetes",
+      "year": 2023,
+      "steps": [
+       "high normal",
+       "disease",
+       "goal"
+      ],
+      "relation": "Diagnostic steps taken from WHO and ADA; goal is the ESC's own recommendation, based on trials and close to ADA/EASD",
+      "sure": "sure"
+     },
+     {
+      "name": "European Society of Cardiology, with the European Association for the Study of Diabetes",
+      "short": "ESC/EASD",
+      "document": "2019 ESC Guidelines on diabetes, pre-diabetes, and cardiovascular diseases developed in collaboration with the EASD",
+      "year": 2019,
+      "steps": [
+       "high normal",
+       "disease",
+       "goal"
+      ],
+      "relation": "Diagnostic steps taken from WHO and ADA; goal is a joint recommendation; replaced by the 2023 ESC guidelines",
+      "sure": "sure"
+     },
+     {
+      "name": "International Diabetes Federation Europe",
+      "short": "IDF Europe",
+      "document": "No separate European value document remembered; uses the global IDF guidance, such as the IDF Clinical Practice Recommendations for Managing Type 2 Diabetes in Primary Care",
+      "year": 2017,
+      "steps": [
+       "disease",
+       "goal"
+      ],
+      "relation": "Taken from the global IDF, whose diagnostic value follows WHO",
+      "sure": "probable"
+     },
+     {
+      "name": "World Health Organization",
+      "short": "WHO",
+      "document": "Use of Glycated Haemoglobin (HbA1c) in the Diagnosis of Diabetes Mellitus: abbreviated report of a WHO consultation",
+      "year": 2011,
+      "steps": [
+       "disease"
+      ],
+      "relation": "Own value; global body, not a European one, but its diagnostic value is widely used in Europe; it did not set an HbA1c value for intermediate hyperglycaemia",
+      "sure": "sure"
+     },
+     {
+      "name": "American Diabetes Association",
+      "short": "ADA",
+      "document": "Standards of Care in Diabetes (updated every year; the year given is one edition remembered)",
+      "year": 2024,
+      "steps": [
+       "normal",
+       "high normal",
+       "disease",
+       "goal"
+      ],
+      "relation": "Own value; not a European body, but cited by European societies, especially for the prediabetes step",
+      "sure": "sure"
+     },
+     {
+      "name": "European Society of Endocrinology, with the Endocrine Society",
+      "short": "ESE",
+      "document": "Treatment of Diabetes in Older Adults: An Endocrine Society Clinical Practice Guideline, which I recall as co-sponsored by the ESE",
+      "year": 2019,
+      "steps": [
+       "goal"
+      ],
+      "relation": "Value set by the Endocrine Society (United States); the ESE role is co-sponsorship",
+      "sure": "probable"
+     },
+     {
+      "name": "European Diabetes Working Party for Older People",
+      "short": "EDWPOP",
+      "document": "European Diabetes Working Party for Older People 2011 clinical guidelines for type 2 diabetes mellitus",
+      "year": 2011,
+      "steps": [
+       "goal"
+      ],
+      "relation": "Own goals for older and frail people; may be out of date",
+      "sure": "probable"
+     }
+    ],
+    "words_to_search": [
+     "HbA1c diagnosis of diabetes European guideline",
+     "glycated haemoglobin diagnostic criteria diabetes Europe",
+     "HbA1c target type 2 diabetes EASD ADA consensus report",
+     "management of hyperglycaemia in type 2 diabetes EASD",
+     "type 1 diabetes in adults EASD ADA consensus report glycaemic targets",
+     "ESC Guidelines cardiovascular disease diabetes HbA1c",
+     "pre-diabetes HbA1c ESC EASD",
+     "WHO HbA1c diagnosis of diabetes mellitus 2011",
+     "IDF Europe HbA1c recommendations",
+     "HbA1c mmol/mol IFCC diabetes cut-off",
+     "European Diabetes Working Party for Older People HbA1c"
+    ],
+    "remarks": "All from memory and not checked; confirm documents and years, and look for newer versions. I know of no European Union ministry or agency that sets a clinical HbA1c value for diabetes: health care guidelines are mainly a national matter. The European Medicines Agency (EMA) has a guideline on medicines for diabetes that uses HbA1c as a trial endpoint, but this is not a clinical diagnostic value. EASD is the main European scientific society for the disease; IDF Europe is the federation of national diabetes associations. I remember no HbA1c 'danger' step from any of these bodies; acute danger is normally defined by glucose and ketones. HbA1c may be reported in % (NGSP) or mmol/mol (IFCC), so check the unit. The steps 'normal' and 'high normal' are my mapping: the documents usually speak of normal and of prediabetes or intermediate hyperglycaemia."
+   }
+  },
+  {
+   "place": "IT",
+   "way": "memory",
+   "answer": {
+    "bodies": [
+     {
+      "name": "Società Italiana di Diabetologia",
+      "short": "SID",
+      "document": "Standard italiani per la cura del diabete mellito (joint with AMD)",
+      "year": 2018,
+      "steps": [
+       "normal",
+       "high normal (condition of increased risk, 'alto rischio di diabete')",
+       "disease",
+       "goal"
+      ],
+      "relation": "National document written jointly with AMD. Disease threshold adopted from the international consensus (International Expert Committee, ADA, WHO). The lower limit of the risk range is, as I remember, chosen by the Italian societies and not identical to ADA; check this. Goals adapted from international evidence.",
+      "sure": "sure"
+     },
+     {
+      "name": "Associazione Medici Diabetologi",
+      "short": "AMD",
+      "document": "Standard italiani per la cura del diabete mellito (joint with SID)",
+      "year": 2018,
+      "steps": [
+       "normal",
+       "high normal (condition of increased risk)",
+       "disease",
+       "goal"
+      ],
+      "relation": "Same document and same values as SID. AMD also publishes the 'Annali AMD', which use HbA1c as a quality-of-care indicator; these are not a source of diagnostic thresholds.",
+      "sure": "sure"
+     },
+     {
+      "name": "Istituto Superiore di Sanità - Sistema Nazionale Linee Guida",
+      "short": "ISS - SNLG",
+      "document": "Linea guida 'La terapia del diabete mellito di tipo 2' (written by SID and AMD, published in the SNLG)",
+      "year": 2021,
+      "steps": [
+       "goal"
+      ],
+      "relation": "ISS evaluates and publishes the guideline; the values come from the SID-AMD panel, based on its own GRADE evidence review. Goals differ according to whether the drugs used can cause hypoglycaemia. Later updates exist (about 2022-2023); check for the latest version.",
+      "sure": "sure"
+     },
+     {
+      "name": "Associazione Medici Diabetologi, Società Italiana di Diabetologia e Società Italiana di Endocrinologia e Diabetologia Pediatrica",
+      "short": "AMD - SID - SIEDP",
+      "document": "Linea guida 'La terapia del diabete mellito di tipo 1' (in the SNLG)",
+      "year": 2022,
+      "steps": [
+       "goal"
+      ],
+      "relation": "Value from the panel of the societies, based on its own evidence review; exact year and list of authoring societies to be checked.",
+      "sure": "probable"
+     },
+     {
+      "name": "Società Italiana di Endocrinologia e Diabetologia Pediatrica",
+      "short": "SIEDP",
+      "document": "Recommendations on diabetes in children and adolescents (exact title and year not remembered; year 0 means unknown)",
+      "year": 0,
+      "steps": [
+       "disease",
+       "goal"
+      ],
+      "relation": "Probably taken from ISPAD and ADA",
+      "sure": "guess"
+     },
+     {
+      "name": "Agenzia Italiana del Farmaco",
+      "short": "AIFA",
+      "document": "Nota 100 (prescription of SGLT2 inhibitors, GLP-1 receptor agonists and DPP-4 inhibitors in type 2 diabetes)",
+      "year": 2022,
+      "steps": [
+       "goal"
+      ],
+      "relation": "Regulatory document on reimbursed prescribing. It refers to HbA1c in relation to the individual therapeutic goal and does not define diagnosis. Probably draws on national and international guidelines; later amended.",
+      "sure": "probable"
+     },
+     {
+      "name": "Ministero della Salute",
+      "short": "Ministero della Salute",
+      "document": "Piano nazionale sulla malattia diabetica",
+      "year": 2013,
+      "steps": [],
+      "relation": "Organisational plan for diabetes care; as I remember, it does not set its own HbA1c thresholds and relies on the scientific societies. Approved around 2012-2013.",
+      "sure": "probable"
+     },
+     {
+      "name": "Società Italiana di Biochimica Clinica e Biologia Molecolare Clinica",
+      "short": "SIBioC",
+      "document": "Italian recommendations on standardisation and reporting of HbA1c, produced with the diabetes societies (exact title not remembered; year approximate)",
+      "year": 2010,
+      "steps": [
+       "normal",
+       "disease"
+      ],
+      "relation": "Mainly covers the method, IFCC traceability and reporting units; the steps listed are uncertain. Any clinical thresholds are probably taken from the international consensus and the diabetes societies. Relevant to the reference intervals printed on laboratory reports.",
+      "sure": "probable"
+     },
+     {
+      "name": "Società Italiana di Medicina Generale e delle Cure Primarie",
+      "short": "SIMG",
+      "document": "Guidance for general practitioners on type 2 diabetes (exact title and year not remembered; year 0 means unknown)",
+      "year": 0,
+      "steps": [
+       "disease",
+       "goal"
+      ],
+      "relation": "Probably adopts the SID-AMD values",
+      "sure": "guess"
+     }
+    ],
+    "words_to_search": [
+     "emoglobina glicata diagnosi diabete valori",
+     "emoglobina glicosilata valori di riferimento",
+     "HbA1c mmol/mol soglia diagnostica diabete",
+     "Standard italiani per la cura del diabete mellito AMD SID",
+     "linea guida la terapia del diabete mellito di tipo 2 SNLG ISS",
+     "linea guida la terapia del diabete mellito di tipo 1 AMD SID SIEDP",
+     "prediabete emoglobina glicata alto rischio di diabete",
+     "obiettivi glicemici HbA1c target terapeutico",
+     "Nota 100 AIFA emoglobina glicata",
+     "Piano nazionale sulla malattia diabetica Ministero della Salute",
+     "standardizzazione emoglobina glicata SIBioC IFCC",
+     "diabete scompensato emoglobina glicata"
+    ],
+    "remarks": "From memory, not checked. The main sources are the joint SID-AMD Standard italiani for diagnosis and the SID-AMD guidelines in the SNLG for treatment goals. I remember no Italian body that defines a formal 'danger' step for HbA1c. 'Mild or early form' is not a separate step in the Italian documents I remember; the nearest is the condition of increased risk. Goals are individualised and differ by type of diabetes, drugs used, age, frailty and pregnancy. Gestational diabetes in Italy is diagnosed by glucose testing, not by HbA1c. Italian reports use mmol/mol (IFCC), often with percent (NGSP/DCCT) alongside, so check the unit. Check whether the Standard italiani or the SNLG guidelines have newer editions."
+   }
+  },
+  {
+   "place": "US",
+   "way": "memory",
+   "answer": {
+    "bodies": [
+     {
+      "name": "American Diabetes Association",
+      "short": "ADA",
+      "document": "Standards of Care in Diabetes (annual; sections on Diagnosis and Classification of Diabetes, on Glycemic Goals and Hypoglycemia, on Older Adults, on Children and Adolescents, and on Diabetes in Pregnancy)",
+      "year": 2026,
+      "steps": [
+       "high normal / early form (prediabetes)",
+       "disease",
+       "goal"
+      ],
+      "relation": "Own value, and the main reference in the country. The diagnostic value goes back to the International Expert Committee report of 2009 and was adopted by ADA in 2010. The value for the early form is ADA's own and differs from that of the International Expert Committee and WHO.",
+      "sure": "sure"
+     },
+     {
+      "name": "International Expert Committee (members appointed by the American Diabetes Association, the European Association for the Study of Diabetes and the International Diabetes Federation)",
+      "short": "IEC",
+      "document": "International Expert Committee Report on the Role of the A1C Assay in the Diagnosis of Diabetes (Diabetes Care)",
+      "year": 2009,
+      "steps": [
+       "high normal / early form (high risk)",
+       "disease"
+      ],
+      "relation": "Own value; international, not a body of the United States alone. Source of the diagnostic value later adopted by ADA and WHO.",
+      "sure": "sure"
+     },
+     {
+      "name": "American Association of Clinical Endocrinology",
+      "short": "AACE",
+      "document": "Clinical Practice Guideline: Developing a Diabetes Mellitus Comprehensive Care Plan (2022 update); also a separate consensus statement with a type 2 diabetes management algorithm (2023, with a later update probable)",
+      "year": 2022,
+      "steps": [
+       "normal",
+       "high normal / early form (prediabetes)",
+       "disease",
+       "goal"
+      ],
+      "relation": "Diagnostic value in line with ADA; the goal is its own and stricter than the general ADA goal. Formerly named American Association of Clinical Endocrinologists, and older documents were issued with the American College of Endocrinology (ACE).",
+      "sure": "sure"
+     },
+     {
+      "name": "National Institute of Diabetes and Digestive and Kidney Diseases (National Institutes of Health)",
+      "short": "NIDDK",
+      "document": "The A1C Test & Diabetes (health information page); also guidance for health professionals on diagnosis",
+      "year": 2018,
+      "steps": [
+       "normal",
+       "high normal / early form (prediabetes)",
+       "disease",
+       "goal"
+      ],
+      "relation": "Taken from ADA. National agency for research and information, not a guideline-setting body. The year is uncertain.",
+      "sure": "probable"
+     },
+     {
+      "name": "Centers for Disease Control and Prevention",
+      "short": "CDC",
+      "document": "Diabetes testing and A1C test pages; National Diabetes Statistics Report; National Diabetes Prevention Program eligibility criteria",
+      "year": 2024,
+      "steps": [
+       "normal",
+       "high normal / early form (prediabetes)",
+       "disease",
+       "goal"
+      ],
+      "relation": "Taken from ADA. Used for public information, surveillance and programme eligibility. The year is uncertain, as the pages are updated often.",
+      "sure": "probable"
+     },
+     {
+      "name": "U.S. Preventive Services Task Force",
+      "short": "USPSTF",
+      "document": "Screening for Prediabetes and Type 2 Diabetes: Recommendation Statement (JAMA)",
+      "year": 2021,
+      "steps": [
+       "high normal / early form (prediabetes)",
+       "disease"
+      ],
+      "relation": "Values taken over in line with ADA; its own part is the recommendation on whom to screen. Independent panel supported by the Agency for Healthcare Research and Quality (AHRQ).",
+      "sure": "sure"
+     },
+     {
+      "name": "U.S. Department of Veterans Affairs and U.S. Department of Defense",
+      "short": "VA/DoD",
+      "document": "VA/DoD Clinical Practice Guideline for the Management of Type 2 Diabetes Mellitus",
+      "year": 2023,
+      "steps": [
+       "high normal / early form (prediabetes)",
+       "disease",
+       "goal"
+      ],
+      "relation": "Goal is its own, given as individualized ranges. Diagnostic criteria are close to ADA, but earlier editions had their own wording about confirmation by a glucose test and about the prediabetes range; check the current edition.",
+      "sure": "probable"
+     },
+     {
+      "name": "American College of Physicians",
+      "short": "ACP",
+      "document": "Hemoglobin A1c Targets for Glycemic Control With Pharmacologic Therapy for Nonpregnant Adults With Type 2 Diabetes Mellitus: A Guidance Statement Update (Annals of Internal Medicine)",
+      "year": 2018,
+      "steps": [
+       "goal"
+      ],
+      "relation": "Own goal, based on a review of guidelines from other bodies; less strict than ADA and AACE. Does not define diagnosis.",
+      "sure": "sure"
+     },
+     {
+      "name": "American Geriatrics Society",
+      "short": "AGS",
+      "document": "Guidelines for Improving the Care of Older Adults with Diabetes Mellitus (update); also the Choosing Wisely list",
+      "year": 2013,
+      "steps": [
+       "goal"
+      ],
+      "relation": "Own goal for older adults, graded by health status; related to the ADA section on older adults.",
+      "sure": "probable"
+     },
+     {
+      "name": "Endocrine Society",
+      "short": "ES",
+      "document": "Treatment of Diabetes in Older Adults: An Endocrine Society Clinical Practice Guideline",
+      "year": 2019,
+      "steps": [
+       "goal"
+      ],
+      "relation": "Own goal framework for older adults by health status; diagnostic criteria follow ADA.",
+      "sure": "probable"
+     },
+     {
+      "name": "National Committee for Quality Assurance",
+      "short": "NCQA",
+      "document": "HEDIS measure: Glycemic Status Assessment for Patients With Diabetes (GSD), formerly Hemoglobin A1c Control for Patients With Diabetes (HBD)",
+      "year": 2024,
+      "steps": [
+       "goal",
+       "danger (poor control, as a quality measure and not a clinical emergency)"
+      ],
+      "relation": "Own thresholds for measuring quality of care, informed by clinical guidelines; widely used by health plans and payers. Not a diagnostic standard.",
+      "sure": "sure"
+     },
+     {
+      "name": "Association for Diagnostics & Laboratory Medicine (formerly American Association for Clinical Chemistry)",
+      "short": "ADLM (formerly AACC)",
+      "document": "Guidelines and Recommendations for Laboratory Analysis in the Diagnosis and Management of Diabetes Mellitus (with ADA)",
+      "year": 2023,
+      "steps": [
+       "disease",
+       "goal"
+      ],
+      "relation": "Clinical values taken from ADA; its own part is the analytical quality requirements for the test.",
+      "sure": "probable"
+     },
+     {
+      "name": "National Glycohemoglobin Standardization Program",
+      "short": "NGSP",
+      "document": "Certification programme and standardization of HbA1c methods to the DCCT reference",
+      "year": 1996,
+      "steps": [],
+      "relation": "Defines no clinical step. Standardizes the measurement on which the ADA values depend. The year is the approximate start of the programme.",
+      "sure": "sure"
+     }
+    ],
+    "words_to_search": [
+     "Standards of Care in Diabetes diagnosis and classification A1C",
+     "Standards of Care in Diabetes glycemic goals A1C",
+     "American Diabetes Association A1C criteria for diagnosis of diabetes",
+     "A1C criteria prediabetes",
+     "hemoglobin A1c diagnostic threshold diabetes United States",
+     "HbA1c cutoff diabetes guideline",
+     "glycated hemoglobin diagnosis diabetes mellitus",
+     "AACE diabetes guideline A1C target",
+     "USPSTF screening prediabetes type 2 diabetes A1C",
+     "VA/DoD clinical practice guideline type 2 diabetes HbA1c target range",
+     "ACP guidance statement hemoglobin A1c targets",
+     "A1C goal older adults diabetes guideline",
+     "A1C goal children adolescents type 1 diabetes",
+     "NIDDK A1C test normal prediabetes diabetes",
+     "HEDIS glycemic status assessment A1C poor control",
+     "NGSP certified A1C method"
+    ],
+    "remarks": "From memory, not checked. ADA is the society that represents the disease and the value most used in practice. The United States has no single ministry that sets a national value: CDC and NIDDK, both under the Department of Health and Human Services, repeat the ADA values, and USPSTF covers screening. ADA revises its Standards every year, usually published in December for the following year, so the edition for 2027 may already be out; look for the newest. The bodies agree broadly on the value for disease, but differ on the early form (ADA against the International Expert Committee and WHO) and on the goal (ADA, AACE, ACP and VA/DoD). I remember no body that sets an HbA1c value for acute danger: emergencies are defined by glucose, ketones and acid-base status. ADA does mention a high HbA1c level at which early insulin should be considered, which is a treatment step and not a danger limit. 'Normal' is often only implied as below the early form. HbA1c can mislead in pregnancy, hemoglobin variants, anemia, recent transfusion and advanced kidney disease, and goals differ for children, older adults and pregnancy. In the United States the usual term is 'A1C' and the unit is percent (NGSP), with mmol/mol (IFCC) sometimes added."
+   }
+  },
+  {
+   "place": "WORLD",
+   "way": "memory",
+   "answer": {
+    "bodies": [
+     {
+      "name": "World Health Organization",
+      "short": "WHO",
+      "document": "Use of Glycated Haemoglobin (HbA1c) in the Diagnosis of Diabetes Mellitus: Abbreviated Report of a WHO Consultation",
+      "year": 2011,
+      "steps": [
+       "disease"
+      ],
+      "relation": "Own recommendation, reached by a WHO consultation; same diagnostic cut-off as the International Expert Committee and ADA. As I remember, it did not adopt a formal HbA1c range for the intermediate stage, judging the evidence insufficient.",
+      "sure": "sure"
+     },
+     {
+      "name": "World Health Organization",
+      "short": "WHO",
+      "document": "Classification of Diabetes Mellitus",
+      "year": 2019,
+      "steps": [
+       "disease"
+      ],
+      "relation": "Restates WHO's own earlier diagnostic criteria (2006 for glucose, 2011 for HbA1c)",
+      "sure": "probable"
+     },
+     {
+      "name": "World Health Organization",
+      "short": "WHO",
+      "document": "HEARTS-D: Diagnosis and Management of Type 2 Diabetes",
+      "year": 2020,
+      "steps": [
+       "disease",
+       "goal"
+      ],
+      "relation": "Diagnosis from WHO's own criteria; treatment goal for primary care based on WHO guidance and other published guidelines",
+      "sure": "probable"
+     },
+     {
+      "name": "International Diabetes Federation",
+      "short": "IDF",
+      "document": "IDF Global Clinical Practice Recommendations for Managing Type 2 Diabetes",
+      "year": 2025,
+      "steps": [
+       "disease",
+       "goal",
+       "possibly early form (intermediate hyperglycaemia / prediabetes)"
+      ],
+      "relation": "The global federation representing the disease. Diagnosis is in line with WHO and ADA; goals are its own synthesis of existing guidelines. Replaces earlier IDF recommendations, including those of 2017 for primary care.",
+      "sure": "probable"
+     },
+     {
+      "name": "International Expert Committee (members appointed by ADA, EASD and IDF)",
+      "short": "IEC",
+      "document": "International Expert Committee Report on the Role of the A1C Assay in the Diagnosis of Diabetes",
+      "year": 2009,
+      "steps": [
+       "high normal or early form (high-risk range)",
+       "disease"
+      ],
+      "relation": "Own value, based on the relation between HbA1c and retinopathy; origin of the diagnostic cut-off later adopted by ADA and WHO. Its high-risk range starts at a different point from ADA's prediabetes range.",
+      "sure": "sure"
+     },
+     {
+      "name": "American Diabetes Association",
+      "short": "ADA",
+      "document": "Standards of Care in Diabetes (updated every year)",
+      "year": 2026,
+      "steps": [
+       "normal (implied, below the prediabetes range)",
+       "early form (prediabetes)",
+       "disease",
+       "goal"
+      ],
+      "relation": "National body of the United States, but used in practice worldwide. Diagnostic cut-off adopted from the International Expert Committee in 2010; prediabetes range and goals are its own.",
+      "sure": "sure"
+     },
+     {
+      "name": "European Association for the Study of Diabetes, jointly with the American Diabetes Association",
+      "short": "EASD/ADA",
+      "document": "Management of Hyperglycaemia in Type 2 Diabetes: A Consensus Report by the ADA and the EASD",
+      "year": 2022,
+      "steps": [
+       "goal"
+      ],
+      "relation": "Joint consensus on treatment; general goal shared with the ADA Standards of Care. Does not set diagnostic steps. A newer edition may exist.",
+      "sure": "sure"
+     },
+     {
+      "name": "International Society for Pediatric and Adolescent Diabetes",
+      "short": "ISPAD",
+      "document": "ISPAD Clinical Practice Consensus Guidelines",
+      "year": 2024,
+      "steps": [
+       "disease",
+       "goal"
+      ],
+      "relation": "Goals for children and adolescents are its own; diagnostic criteria are taken from or aligned with ADA and WHO. Earlier full edition in 2022; chapters may be updated separately.",
+      "sure": "probable"
+     },
+     {
+      "name": "Kidney Disease: Improving Global Outcomes",
+      "short": "KDIGO",
+      "document": "KDIGO Clinical Practice Guideline for Diabetes Management in Chronic Kidney Disease",
+      "year": 2022,
+      "steps": [
+       "goal"
+      ],
+      "relation": "Own individualised goal range for people with diabetes and chronic kidney disease not treated with dialysis; does not set diagnostic steps",
+      "sure": "sure"
+     },
+     {
+      "name": "International Association of Diabetes and Pregnancy Study Groups",
+      "short": "IADPSG",
+      "document": "Recommendations on the Diagnosis and Classification of Hyperglycemia in Pregnancy",
+      "year": 2010,
+      "steps": [
+       "disease (overt diabetes found in pregnancy)"
+      ],
+      "relation": "HbA1c cut-off for overt diabetes aligned with the International Expert Committee and ADA; its gestational diabetes criteria use glucose, not HbA1c",
+      "sure": "probable"
+     },
+     {
+      "name": "International Federation of Clinical Chemistry and Laboratory Medicine",
+      "short": "IFCC",
+      "document": "IFCC reference measurement system for HbA1c, and the consensus statements on worldwide standardisation of HbA1c measurement issued with ADA, EASD and IDF",
+      "year": 2007,
+      "steps": [],
+      "relation": "Sets no clinical step. Defines the reference method and the mmol/mol unit; needed to convert to and from NGSP percent units. Consensus statement updated around 2010.",
+      "sure": "sure"
+     },
+     {
+      "name": "NGSP (formerly National Glycohemoglobin Standardization Program)",
+      "short": "NGSP",
+      "document": "NGSP certification programme for HbA1c methods, traceable to the DCCT",
+      "year": 0,
+      "steps": [],
+      "relation": "Sets no clinical step. United States based but used worldwide; defines the percent units in which most cut-offs are expressed. Year 0 means a continuing programme with no single document year.",
+      "sure": "sure"
+     }
+    ],
+    "words_to_search": [
+     "WHO use of glycated haemoglobin HbA1c in the diagnosis of diabetes mellitus",
+     "WHO classification of diabetes mellitus 2019 diagnostic criteria HbA1c",
+     "WHO HEARTS-D diagnosis and management of type 2 diabetes HbA1c",
+     "IDF Global Clinical Practice Recommendations for Managing Type 2 Diabetes 2025 HbA1c target",
+     "International Expert Committee report role of the A1C assay in the diagnosis of diabetes",
+     "ADA Standards of Care in Diabetes diagnosis and classification A1C prediabetes",
+     "ADA Standards of Care glycemic goals A1C",
+     "ADA EASD consensus report management of hyperglycaemia in type 2 diabetes",
+     "ISPAD Clinical Practice Consensus Guidelines glycemic targets HbA1c",
+     "KDIGO diabetes management in chronic kidney disease HbA1c target",
+     "IADPSG overt diabetes in pregnancy HbA1c",
+     "IFCC NGSP HbA1c mmol/mol percent conversion master equation",
+     "glycated haemoglobin diagnostic cut-off diabetes",
+     "glycated hemoglobin A1C threshold intermediate hyperglycaemia prediabetes"
+    ],
+    "remarks": "From memory, not checked; confirm titles, years and latest editions. There is no world ministry: WHO takes the role of the agency, and IDF represents the disease. Main disagreement to check: the lower limit of the early form differs between ADA and the International Expert Committee, and WHO did not formally adopt an HbA1c range for it in 2011. I recall no international body that defines a 'danger' step by HbA1c; acute danger is normally defined by glucose, ketones and clinical state, though some treatment guidelines use a high HbA1c as a trigger for starting insulin or combination therapy. Goals are individualised and differ by age, pregnancy, kidney disease and hypoglycaemia risk. HbA1c can mislead in anaemia, haemoglobin variants, pregnancy, recent blood loss or transfusion, and advanced kidney disease. Always note whether a value is in NGSP percent or IFCC mmol/mol. Search both spellings: haemoglobin/hemoglobin, glycaemic/glycemic, and HbA1c/A1C."
+   }
+  }
+ ],
+ "compounds_in_evipedia": [
+  {
+   "compound": "acarbose",
+   "value": "4–6% (standard reference range)",
+   "why": "Expected to change: long-term glucose effect",
+   "context": "Range as given in the label's HbA1c table ([FDA label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=656769ee-e292-4950-83df-a38e6b1a9d6e)); reflects about three months; anemia distorts results"
+  },
+  {
+   "compound": "acetate",
+   "value": "Below 5.7% (American Diabetes Association normal category)",
+   "why": "Expected to change: three-month glucose average",
+   "context": "Cutoff from the American Diabetes Association (ADA) [ADA diagnosis page](https://diabetes.org/about-diabetes/diagnosis); the ADA is an advocacy nonprofit whose clinician members earn no revenue from this cutoff. No fasting needed; repeat at 12 weeks"
+  },
+  {
+   "compound": "actovegin",
+   "value": "4.0–5.6% (standard reference range); below 7% (guideline target, ADA)",
+   "why": "Expected to change: tracks glucose effect",
+   "context": "Target from [ADA 2025](https://pubmed.ncbi.nlm.nih.gov/39651981/) (American Diabetes Association; its members derive no direct revenue from this target); reflects about three months, so recheck at 12 weeks"
+  },
+  {
+   "compound": "aloe_vera",
+   "value": "Below 5.7% (American Diabetes Association normal category)",
+   "why": "Expected to change: glucose effect",
+   "context": "ADA (American Diabetes Association) categories ([ADA diagnosis page](https://diabetes.org/about-diabetes/diagnosis)); the ADA is an advocacy group whose clinician members treat the conditions these cutoffs define; 5.7–6.4% prediabetes; no fasting needed; refle"
+  },
+  {
+   "compound": "amla",
+   "value": "Below 5.7%, the ADA normal range; 5.7–6.4% is prediabetes",
+   "why": "Expected to change: fell in diabetes trials",
+   "context": "ADA criteria ([ADA 2025](https://pubmed.ncbi.nlm.nih.gov/39651986/)), from a society with no revenue from amla; standard reference range 4.0–5.6%; reflects about 3 months, so recheck no sooner than 12 weeks"
+  },
+  {
+   "compound": "ampelotherapy",
+   "value": "Below 5.7% (American Diabetes Association normal category)",
+   "why": "Safety check: tracks average glucose",
+   "context": "Reflects the past 2–3 months; no fasting needed ([American Diabetes Association diagnosis page](https://diabetes.org/about-diabetes/diagnosis)); a patient and professional nonprofit with no revenue stake in grapes"
+  },
+  {
+   "compound": "anthocyanins",
+   "value": "Below 5.7% (ADA prediabetes cutoff)",
+   "why": "Expected to change: may fall",
+   "context": "ADA (American Diabetes Association) criteria define prediabetes as HbA1c 5.7–6.4% ([ADA Standards of Care 2026](https://pubmed.ncbi.nlm.nih.gov/41358893/)); ADA's professional members treat the conditions these cutoffs define, with no revenue tied to anthocyan"
+  },
+  {
+   "compound": "apple_cider_vinegar",
+   "value": "Below 5.7%; 5.7–6.4% defines prediabetes (ADA diagnostic cutoff)",
+   "why": "Expected to change: three-month glucose average",
+   "context": "No fasting needed; retest no sooner than 12 weeks; cutoffs from [ADA Standards of Care 2026](https://pubmed.ncbi.nlm.nih.gov/41358893/) (ADA clinician members gain no direct revenue from these cutoffs)"
+  },
+  {
+   "compound": "arjuna",
+   "value": "Below 5.7% (below the ADA prediabetes cutoff of 5.7–6.4%)",
+   "why": "Expected to change; safety check with diabetes drugs",
+   "context": "HbA1c: average blood sugar over about three months; no fasting needed. Cutoff from the American Diabetes Association standards ([American Diabetes Association 2025](https://pubmed.ncbi.nlm.nih.gov/39651986/)); its professional members earn fees treating the pa"
+  },
+  {
+   "compound": "astaxanthin",
+   "value": "Less than 5.7% (MedlinePlus diagnostic cutoff for no diabetes)",
+   "why": "Expected to change: decrease in prediabetes or diabetes",
+   "context": "Diagnostic cutoff ([MedlinePlus A1C test](https://medlineplus.gov/ency/article/003640.htm)); no fasting needed; unreliable with anemia or kidney disease"
+  },
+  {
+   "compound": "atractylodis_macrocephalae",
+   "value": "4.0–5.6% (standard reference range)",
+   "why": "Marker the intervention is expected to change, where blood sugar is the reason for use",
+   "context": "Reflects average blood sugar over roughly three months, so it cannot be rechecked usefully before 12 weeks. No fasting needed. Rationale is that Qiwei Baizhu San combined with conventional therapy reduced HbA1c in pooled trials ([Zhang 2024](https://pubmed.ncb"
+  },
+  {
+   "compound": "atx_304",
+   "value": "Below 5.7%; 5.7 to 6.4% defines prediabetes (American Diabetes Association)",
+   "why": "Marker the compound is expected to change",
+   "context": "Cutoff from the [American Diabetes Association Standards of Care 2026 diagnosis chapter](https://pubmed.ncbi.nlm.nih.gov/41358893/); no fasting needed; laboratory reference interval 4.0 to 5.6%; unreliable with anemia or recent transfusion"
+  },
+  {
+   "compound": "avanafil",
+   "value": "4.0 to 5.6% (standard reference range)",
+   "why": "Safety check: a rise may change use",
+   "context": "In men with diabetes, a rise from the individual's own baseline is the signal; a meta-analysis found short-acting PDE5 inhibitors raised HbA1c in longer type 2 diabetes trials ([Kim 2025](https://pubmed.ncbi.nlm.nih.gov/39844934/)); no fasting needed"
+  },
+  {
+   "compound": "avoiding_alcohol",
+   "value": "Below 5.7%; 5.7–6.4% defines prediabetes (American Diabetes Association Standards of Care 2026)",
+   "why": "Safety check: detects any glycemic loss after quitting",
+   "context": "Diagnostic cutoff ([American Diabetes Association Standards of Care 2026](https://pubmed.ncbi.nlm.nih.gov/41358893/)); the association has no commercial stake in alcohol advice; no fasting needed; most relevant for women and slow metabolizers"
+  },
+  {
+   "compound": "avoiding_aspartame",
+   "value": "4.0–5.6% (standard reference range)",
+   "why": "Safety check: rises if sugar replaces aspartame",
+   "context": "No fasting needed; prediabetes cutoff 5.7–6.4% per the ADA, whose members draw no revenue from sweeteners ([ADA 2025](https://pubmed.ncbi.nlm.nih.gov/39651986/))"
+  },
+  {
+   "compound": "avoiding_gluten",
+   "value": "Below 5.7%, under the ADA prediabetes range of 5.7–6.4% (diagnostic cutoff, ADA)",
+   "why": "Safety check: type 2 diabetes risk linked to lower gluten and cereal fibre intake",
+   "context": "HbA1c: glycated haemoglobin, average blood glucose over about three months; no fasting needed. Cutoff per the Standards of Care in Diabetes ([American Diabetes Association 2025](https://pubmed.ncbi.nlm.nih.gov/39651986/)); the American Diabetes Association rec"
+  },
+  {
+   "compound": "banaba_leaf",
+   "value": "Below 5.7% (CDC \"normal\")",
+   "why": "Expected to change",
+   "context": "No fasting needed; reflects about 3 months ([CDC Diabetes Testing](https://www.cdc.gov/diabetes/diabetes-testing/index.html)); conventional reference range 4.0–5.6%"
+  },
+  {
+   "compound": "beta_alanine",
+   "value": "Below 5.7% (ADA normal cutoff)",
+   "why": "Marker expected to change: possible small fall in prediabetes or diabetes",
+   "context": "ADA (American Diabetes Association) cutoff, 5.7–6.4% is prediabetes ([ADA 2026](https://pubmed.ncbi.nlm.nih.gov/41358893/)); ADA members derive no direct revenue from this cutoff; reflects about three months; evidence mostly from carnosine"
+  },
+  {
+   "compound": "biotin",
+   "value": "Below 5.7% (American Diabetes Association prediabetes cutoff)",
+   "why": "Expected to change: diabetes use with chromium",
+   "context": "Glycated hemoglobin; no fasting needed. The American Diabetes Association (ADA), whose clinician members gain no revenue from biotin, defines prediabetes as an HbA1c of 5.7–6.4% ([ADA Standards of Care 2025](https://pubmed.ncbi.nlm.nih.gov/39651986/)). It decr"
+  },
+  {
+   "compound": "bitter_melon",
+   "value": "Below 5.7% (American Diabetes Association prediabetes cutoff)",
+   "why": "Marker the intervention is expected to change",
+   "context": "Diagnostic cutoff from the [ADA Standards of Care 2027](https://pubmed.ncbi.nlm.nih.gov/43183006/) (American Diabetes Association, a professional association whose members earn no direct revenue from this cutoff); no fasting needed; reflects about 3 months, so"
+  },
+  {
+   "compound": "black_seed_oil",
+   "value": "Below 5.7%; 5.7 to 6.4% is prediabetes (American Diabetes Association)",
+   "why": "Marker expected to change",
+   "context": "Diagnostic cutoffs from the [ADA Standards of Care 2025](https://pubmed.ncbi.nlm.nih.gov/39651986/); ADA: American Diabetes Association, a professional society whose clinician members treat the diabetes and prediabetes these cutoffs define. No fasting needed; "
+  },
+  {
+   "compound": "blueberry",
+   "value": "Below 5.7%; 5.7–6.4% defines prediabetes (ADA diagnostic cutoff)",
+   "why": "Expected to change; fell in men with type 2 diabetes",
+   "context": "American Diabetes Association cutoff ([ADA Standards of Care 2025](https://pubmed.ncbi.nlm.nih.gov/39651986/)), a body whose clinician members are paid to diagnose and treat diabetes; no fasting needed; pair with fasting glucose"
+  },
+  {
+   "compound": "boswellia_extract",
+   "value": "Below 5.7% (ADA diagnostic cutoff for normal)",
+   "why": "Expected to change: blood sugar",
+   "context": "ADA (American Diabetes Association) Standards of Care ([ADA Standards of Care 2026](https://pubmed.ncbi.nlm.nih.gov/41358893/)), whose members derive no direct revenue from this cutoff; standard reference range 4.0–5.6%; no fasting needed; reflects about 3 mon"
+  },
+  {
+   "compound": "branched_chain_amino_acids",
+   "value": "Below 5.7% (ADA prediabetes cutoff)",
+   "why": "Safety check: reflects three-month glucose",
+   "context": "No fasting needed; ADA prediabetes cutoff ([ADA 2026](https://pubmed.ncbi.nlm.nih.gov/41358893/)); ADA's clinician members earn no revenue from these cutoffs; unreliable with anemia"
+  },
+  {
+   "compound": "butchers_broom",
+   "value": "4.0–5.6% (standard reference range)",
+   "why": "Marker expected to change: one trial reported lower values",
+   "context": "Reflects about three months; pair with fasting glucose; no fasting needed; lower values versus troxerutin in one trial reported by a Cochrane review ([Zhang 2018](https://pubmed.ncbi.nlm.nih.gov/30566763/))"
+  },
+  {
+   "compound": "caffeic_acid_phenethyl_ester",
+   "value": "Below 5.7% (American Diabetes Association cutoff for prediabetes)",
+   "why": "Expected to change: propolis lowered it",
+   "context": "Cutoff from [ADA Standards of Care 2025](https://pubmed.ncbi.nlm.nih.gov/39651986/); the American Diabetes Association (ADA) is a professional society that receives pharmaceutical-industry funding and whose clinician members diagnose and treat the diabetes thi"
+  },
+  {
+   "compound": "carnivore_diet",
+   "value": "Below 5.7% (\"normal\" diagnostic cutoff, MedlinePlus)",
+   "why": "Expected to change: blood-sugar benefit",
+   "context": "Cutoff from [MedlinePlus HbA1c test](https://medlineplus.gov/lab-tests/hemoglobin-a1c-hba1c-test/); no fasting needed; reflects the past 2–3 months"
+  },
+  {
+   "compound": "ceramic_implants_vs_root_canals",
+   "value": "Below 7.0% (targeted glycemic control threshold, Davidović 2024)",
+   "why": "Safety check: higher values predict persistent infection; marker possibly lowered by treatment",
+   "context": "Threshold from [Davidović 2024](https://pubmed.ncbi.nlm.nih.gov/38581182/); standard reference range 4.0–5.6%; no fasting required"
+  },
+  {
+   "compound": "chamomile",
+   "value": "Below 5.7% (ADA diagnostic cutoff for normal glycemia; ADA 2025)",
+   "why": "Marker expected to change: tea lowered HbA1c in type 2 diabetes",
+   "context": "ADA (American Diabetes Association) cutoff ([ADA 2025](https://pubmed.ncbi.nlm.nih.gov/39651986/)); ADA members gain no revenue from chamomile; no fasting needed; reflects 2–3 months, so recheck after 8–12 weeks"
+  },
+  {
+   "compound": "chitosan",
+   "value": "4.0–5.6% (standard reference range); 5.7–6.4% is prediabetes (ADA Standards of Care 2025)",
+   "why": "Marker expected to change; blood-sugar efficacy",
+   "context": "ADA: American Diabetes Association ([ADA Standards of Care 2025](https://pubmed.ncbi.nlm.nih.gov/39651986/)); ADA members include clinicians who treat the prediabetes this cutoff defines. No fasting needed; reflects about three months"
+  },
+  {
+   "compound": "chlorogenic_acid",
+   "value": "Below 5.7% (ADA normal cutoff)",
+   "why": "Expected to change",
+   "context": "5.7–6.4% indicates prediabetes ([ADA Standards of Care 2025](https://pubmed.ncbi.nlm.nih.gov/39651986/)); same ADA member interest as above; standard reference range about 4.0–5.6%; no fasting needed; reflects about 3 months"
+  },
+  {
+   "compound": "chromium",
+   "value": "Below 5.7%; 5.7–6.4% defines prediabetes (ADA diagnostic cutoff)",
+   "why": "Expected to change: main long-term blood-sugar marker",
+   "context": "Glycated hemoglobin; ADA = American Diabetes Association, whose members earn no revenue from chromium; cutoff from [ADA Standards 2026, Section 2](https://pubmed.ncbi.nlm.nih.gov/41358893/); no fasting needed; reflects about 3 months"
+  },
+  {
+   "compound": "cinnamon",
+   "value": "Below 5.7% (ADA diagnostic cutoff; 5.7–6.4% is prediabetes)",
+   "why": "Expected to change: three-month glucose average",
+   "context": "No fasting needed; cutoff from [ADA Standards 2025, Diagnosis](https://pubmed.ncbi.nlm.nih.gov/39651986/) (ADA members earn nothing from cinnamon); retest after at least 3 months"
+  },
+  {
+   "compound": "cjc_1295",
+   "value": "Below 5.7% (standard reference range)",
+   "why": "Safety check",
+   "context": "Label advises evaluating glucose before and during use and reports diabetic-range values at ≥6.5% ([Egrifta WR label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=839334d3-8c1d-4c26-9036-2ab524a6ea75))"
+  },
+  {
+   "compound": "cla",
+   "value": "Below 5.7% (below the ADA prediabetes range of 5.7–6.4%)",
+   "why": "Safety check: longer-term glucose effect",
+   "context": "Cutoff from [ADA 2025](https://pubmed.ncbi.nlm.nih.gov/39651986/) (ADA membership earns no direct revenue from this cutoff); no fasting needed; reflects about 3 months"
+  },
+  {
+   "compound": "clove",
+   "value": "Below 5.7% (ADA cutoff); 5.7–6.4% is prediabetes",
+   "why": "Expected to change: longer-term glucose effect",
+   "context": "ADA cutoff ([ADA Standards of Care 2027](https://pubmed.ncbi.nlm.nih.gov/43183006/)); same indirect member interest as above. Reflects about 3 months; no fasting."
+  },
+  {
+   "compound": "cold_exposure",
+   "value": "Below 5.7% (below the prediabetes range of 5.7–6.4%, ADA Standards of Care 2025)",
+   "why": "Marker expected to change: glucose control may improve with shivering cold in type 2 diabetes",
+   "context": "Cutoff from [ADA Standards of Care 2025](https://pubmed.ncbi.nlm.nih.gov/39651986/) (ADA: American Diabetes Association; its clinician members treat the diabetes and prediabetes this cutoff defines, a potential financial interest); no fasting required; pair wi"
+  },
+  {
+   "compound": "curcumin",
+   "value": "Below 5.7%; 5.7–6.4% defines prediabetes (American Diabetes Association diagnostic cutoff)",
+   "why": "Expected to change: glucose control",
+   "context": "Cutoff from [American Diabetes Association 2025](https://pubmed.ncbi.nlm.nih.gov/39651986/), whose clinician members earn no revenue from curcumin but do treat the conditions these cutoffs define; reflects about 3 months; pair with fasting glucose"
+  },
+  {
+   "compound": "d_mannose",
+   "value": "Below 7% for many nonpregnant adults with diabetes (ADA goal)",
+   "why": "Safety check: a rise prompts review of the added daily sugar",
+   "context": "Goal from the American Diabetes Association ([ADA 2026](https://pubmed.ncbi.nlm.nih.gov/41358894/)), a professional association that receives drug-industry sponsorship while its clinician members earn no direct revenue from this target; no fasting needed; pair"
+  },
+  {
+   "compound": "dehydrozingerone",
+   "value": "Below 5.7% (ADA cutoff)",
+   "why": "Expected to change: reflects 3-month glucose",
+   "context": "No fasting needed; ADA (no stake in this compound) defines 5.7–6.4% as prediabetes ([ADA 2026](https://pubmed.ncbi.nlm.nih.gov/41358893/)); recheck no sooner than 8–12 weeks"
+  }
+ ]
+}
