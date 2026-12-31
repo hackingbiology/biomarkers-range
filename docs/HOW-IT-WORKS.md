@@ -35,7 +35,7 @@ Between the search and the final value there are tables that stay public. They s
 | [Compounds and tests](../knowledge/evipedia-spread.md) | 5422 rows from the reviews of Evipedia | imported, as leads |
 | [European countries](../eu/README.md) | 193 values, 31 comparisons | first version |
 | [Answers of the AIs](../method/search/LEADS.md) | 34 searches on the web, 41 from memory, each with the full question | leads |
-| [Complete reviews](../ai4l-biomarkers/creation) | 3 tests, 230 values | 0 passed, 0 read by a person |
+| [Complete reviews](../ai4l-biomarkers/creation) | 4 tests, 314 values | 0 passed, 0 read by a person |
 
 ## Six kinds of value, never to be mixed
 
@@ -75,7 +75,14 @@ The table is built from the documents read so far, only with public bodies, medi
 | HbA1c | United Kingdom | National Institute for Health and Care Excellence (NICE), 2017 | — | 42–47 mmol/mol; < 42 mmol/mol; 44–47 mmol/mol | — | ≥ 48 mmol/mol | World Health Organization |
 | HbA1c | Germany | German National Disease Management Guideline for Type 2 Diabetes (NVL), 2023 | < 5.7 % | 5.7–<6.5 % | — | ≥ 6.5 % | American Diabetes Association |
 | Total cholesterol | China | Chinese lipid guideline committee, 2023 | — | 5.2 to below 6.2 mmol/L | 6.2 or more mmol/L | — | — |
-| LDL cholesterol | China | Chinese lipid guideline committee, 2023 | — | 3.4 to below 4.1 mmol/L | 4.1 or more mmol/L | — | — |
+| LDL cholesterol | Europe | ESC/EAS, 2019 | — | — | > 190 mg/dl | — | — |
+| LDL cholesterol | Europe | European Atherosclerosis Society and European Federation of Clinical Chemistry and Laboratory Medicine, joint consensus, 2016 | — | ≥ 3 mmol/L | — | — | earlier guidelines and consensus statements |
+| LDL cholesterol | Europe | European Atherosclerosis Society, 2026 | — | — | — | > 4.5 mmol/L; > 3.5 mmol/L; > 3.0 mmol/L; > 10 mmol/L | — |
+| LDL cholesterol | United States | ACC/AHA and nine other US societies, 2026 | — | — | 160–189 mg/dL | ≥ 190 mg/dL | — |
+| LDL cholesterol | United States | MedlinePlus, US National Library of Medicine | — | 130–159 mg/dL | 160–189 mg/dL; ≥ 190 mg/dL | — | NCEP Adult Treatment Panel III |
+| LDL cholesterol | China | Chinese Society of Cardiology (atherosclerosis and coronary heart disease group), 2018 | — | — | ≥ 3.8 mmol/L; ≥ 2.9 mmol/L | ≥ 4.7 mmol/L; ≥ 3.6 mmol/L | — |
+| LDL cholesterol | China | Joint Committee on the Chinese Guidelines for Lipid Management, 2023 | < 3.4 mmol/L | 3.4–<4.1 mmol/L | ≥ 4.1 mmol/L; ≥ 4.9 mmol/L | — | — |
+| LDL cholesterol | United Kingdom | National Institute for Health and Care Excellence (NICE), 2008 | — | — | — | > 13 mmol/l; > 11 mmol/l | — |
 | ApoB | Europe | European Atherosclerosis Society and European Federation of Clinical Chemistry and Laboratory Medicine, 2016 | — | — | ≥ 1.0 g/L | — | earlier guidelines and consensus statements |
 | ApoB | United States | American College of Cardiology, American Heart Association and nine partner societies, 2026 | — | — | ≥ 120 mg/dL | — | — |
 | ApoB | United States | American Heart Association, American College of Cardiology and partner societies, 2018 | — | — | ≥ 130 mg/dL | — | — |
@@ -146,12 +153,13 @@ Part of the differences comes from different laboratory methods, not from people
 
 ## The first complete reviews
 
-They prove that the path works from beginning to end, with a single AI, Claude. In all 230 values, 221 with the sentence found in the document by a program, for 26 dollars of consumption. **0 of 3 passed every point, and 0 were read by a person.**
+They prove that the path works from beginning to end, with a single AI, Claude. In all 314 values, 305 with the sentence found in the document by a program, for 36 dollars of consumption. **0 of 4 passed every point, and 0 were read by a person.**
 
 | Test | Version | Values | Proved by the program | Points passed | Wrong at the end |
 |---|---|---|---|---|---|
 | ApoB | 0.2.0 | 84 | 77 | 53 / 56 | 0 |
 | HbA1c | 0.1.0 | 79 | 77 | 47 / 53 | 2 |
+| LDL cholesterol | 0.2.0 | 84 | 84 | 50 / 56 | 5 |
 | Lp(a) | 0.2.0 | 67 | 67 | 51 / 56 | 0 |
 
 A trial without our knowledge in between, on HbA1c, got almost the same score at the first audit, but found partly different documents. So the next version will join two independent searches.

@@ -1,0 +1,145 @@
+{
+ "test": "ldl-cholesterol",
+ "way": "full",
+ "day": "2026-12-31",
+ "model": "claude-opus-5-6",
+ "effort": "low",
+ "version": "0.2.0",
+ "prompt_sha256": "ab1eed60d203d18b400684707ae2e01efaa2d28c454de221b84b5afe81f554d0",
+ "agents_sha256": {
+  "creator": "2e5ac72a37a935d47c32665f94e11d1705ecfa00205681909fdf70339e581b03",
+  "auditor": "dcf545f422a7b006b95c7fc25dc2ce54b30f15ba91470d9b56d5eb0a770be948",
+  "fixer": "f6b26ad208e61d29a18c1cc5b5f4d8e14334353c5e94a2168abee63538b45980"
+ },
+ "read_by_a_person": false,
+ "steps": [
+  {
+   "role": "creator",
+   "turns": 198,
+   "usd": 2.76,
+   "minutes": 10.0,
+   "said": "a page number.\n- **Dossier leads that did not hold:** two treatment limits had been labelled \"optimal\", and some US survey rows carried the wrong years. These are also in `not_found`.\n\nCREATED 71 rows"
+  },
+  {
+   "role": "auditor",
+   "turns": 74,
+   "usd": 1.37,
+   "minutes": 4.1,
+   "said": "\n\nI could not read four sources in full: the two 2024 Chinese documents, the archived 2001 US table, and the disclosure page for O'Keefe. `audit.json` says so where each one matters.\n\nAUDITED 12 fails"
+  },
+  {
+   "role": "fixer",
+   "turns": 101,
+   "usd": 1.39,
+   "minutes": 5.4,
+   "said": "FIXED 25"
+  },
+  {
+   "role": "auditor",
+   "turns": 69,
+   "usd": 1.29,
+   "minutes": 2.6,
+   "said": "agreement with Europe is therefore not named.\n\nI reread the sources of more than 40 of the 81 rows. For the rest I relied on `check.json`, which found every quotation in its document.\n\nAUDITED 7 fails"
+  },
+  {
+   "role": "fixer",
+   "turns": 58,
+   "usd": 0.84,
+   "minutes": 2.7,
+   "said": "f the book](https://www.westonaprice.org/book-reviews/prevent-and-reverse-heart-disease-by-caldwell-b-esselstyn/) both quote the sentence without a page. This is explained in `answers.json`.\n\nFIXED 10"
+  },
+  {
+   "role": "auditor",
+   "turns": 95,
+   "usd": 1.71,
+   "minutes": 3.9,
+   "said": "eral pairs of rows that disagree are not named, such as the upper end of whole populations in Europe and the US.\n\n`audit.json` also lists five rows with errors and five missing items.\n\nAUDITED 6 fails"
+  }
+ ],
+ "rounds": [
+  {
+   "round": 1,
+   "check": {
+    "rows": 71,
+    "proved_by_program": 71,
+    "quotation_not_found": 0,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 0,
+    "fields_wrong": 0,
+    "words": 1561
+   },
+   "pass": 44,
+   "na": 0,
+   "fail": [
+    "2.5",
+    "3.10",
+    "4.4",
+    "5.5",
+    "6.1",
+    "6.2",
+    "7.4",
+    "7.5",
+    "8.3",
+    "9.1",
+    "9.2",
+    "10.3"
+   ],
+   "left_out": [],
+   "false_rows": 10,
+   "missing": 8
+  },
+  {
+   "round": 2,
+   "check": {
+    "rows": 81,
+    "proved_by_program": 81,
+    "quotation_not_found": 0,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 0,
+    "fields_wrong": 0,
+    "words": 1586
+   },
+   "pass": 49,
+   "na": 0,
+   "fail": [
+    "3.8",
+    "3.9",
+    "3.10",
+    "7.4",
+    "7.5",
+    "8.3",
+    "9.1"
+   ],
+   "left_out": [],
+   "false_rows": 9,
+   "missing": 3
+  },
+  {
+   "round": 3,
+   "check": {
+    "rows": 84,
+    "proved_by_program": 84,
+    "quotation_not_found": 0,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 0,
+    "fields_wrong": 0,
+    "words": 1581
+   },
+   "pass": 50,
+   "na": 0,
+   "fail": [
+    "2.6",
+    "3.7",
+    "3.9",
+    "7.4",
+    "9.1",
+    "9.3"
+   ],
+   "left_out": [],
+   "false_rows": 5,
+   "missing": 5
+  }
+ ],
+ "usd": 9.36,
+ "passed": false
+}

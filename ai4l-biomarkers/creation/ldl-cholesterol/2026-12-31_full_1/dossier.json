@@ -1,0 +1,651 @@
+{
+ "note": "Leads only. Open every source again.",
+ "checked_before": [
+  {
+   "kind": "optimal",
+   "sex": "any",
+   "high": "70",
+   "unit": "mg/dL",
+   "said_by": "AHA/ACC 2018 (LDL <70 mg/dL for very high risk); Attia (LDL <30 associated with very low ASCVD risk)",
+   "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000625",
+   "quote": "use a LDL-C threshold of 70 mg/dL (1.8 mmol/L) / LDL cholesterol below 30 or an ApoB below 40 milligrams per deciliter",
+   "note": "No lower bound: the sources consider very low LDL-C safe."
+  },
+  {
+   "kind": "optimal",
+   "sex": "any",
+   "high": "54",
+   "unit": "mg/dL",
+   "said_by": "2019 ESC/EAS Guidelines for the management of dyslipidaemias (Mach et al., Eur Heart J), as summarised by the American College of Cardiology",
+   "url": "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2019/09/12/15/13/2019-esc-eas-guidelines-for-dyslipidaemias",
+   "quote": "in which the LDL-C target is ≥50% reduction in LDL-C with goal <55 mg/dl",
+   "note": "Guideline goal for very-high-risk patients (<55 mg/dL, about 1.4 mmol/L), used here as a stricter target for primary prevention; upper bound 54 on a whole-number report."
+  },
+  {
+   "kind": "decision_limit",
+   "sex": "any",
+   "low": "160",
+   "unit": "mg/dL",
+   "said_by": "NCEP Adult Treatment Panel III (NHLBI), At-a-Glance Quick Desk Reference, 2001",
+   "url": "https://www.nhlbi.nih.gov/files/docs/guidelines/atglance.pdf",
+   "quote": "130-159 Borderline high 160-189 High",
+   "note": "ATP III: 160 mg/dL and above is high."
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 18,
+   "low": "58.0",
+   "high": "184.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 667 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 18,
+   "age_to": 29,
+   "low": "54.0",
+   "high": "145.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 129 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 30,
+   "age_to": 39,
+   "low": "59.0",
+   "high": "158.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 130 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 40,
+   "age_to": 49,
+   "low": "51.0",
+   "high": "167.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2011-2020P, 127 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "female",
+   "age_from": 60,
+   "age_to": 69,
+   "low": "59.0",
+   "high": "219.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 145 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 18,
+   "low": "55.0",
+   "high": "183.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2021-2023, 515 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 18,
+   "age_to": 29,
+   "low": "44.0",
+   "high": "185.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2011-2020P, 186 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 30,
+   "age_to": 39,
+   "low": "47.0",
+   "high": "193.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2011-2020P, 122 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  },
+  {
+   "kind": "population_percentiles",
+   "sex": "male",
+   "age_from": 40,
+   "age_to": 49,
+   "low": "77.0",
+   "high": "220.0",
+   "unit": "mg/dL",
+   "said_by": "NHANES 2011-2020P, 131 people",
+   "url": "https://github.com/caraulani/nhanes-lab-percentiles"
+  }
+ ],
+ "steps_read": [
+  {
+   "source": {
+    "body": "Chinese lipid guideline committee",
+    "region": "CN",
+    "document": "2023 Chinese guideline for lipid management",
+    "year": 2023,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10498001/",
+    "text": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10498001&retmode=xml"
+   },
+   "test": "ldl-cholesterol",
+   "step": "slight elevation",
+   "kind": "mild",
+   "limit": "3.4 to below 4.1",
+   "unit": "mmol/L",
+   "for_whom": "people at low risk, before any treatment, fasting",
+   "quote": "Slight elevation ≥5.2&<6.2 ≥3.4&<4.1 - ≥1.7&<2.3 ≥4.1&<4.9 -",
+   "note": null
+  },
+  {
+   "source": {
+    "body": "Chinese lipid guideline committee",
+    "region": "CN",
+    "document": "2023 Chinese guideline for lipid management",
+    "year": 2023,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10498001/",
+    "text": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10498001&retmode=xml"
+   },
+   "test": "ldl-cholesterol",
+   "step": "elevation",
+   "kind": "high",
+   "limit": "4.1 or more",
+   "unit": "mmol/L",
+   "for_whom": "people at low risk, before any treatment, fasting",
+   "quote": "Elevation ≥6.2 ≥4.1 - ≥2.3 ≥4.9 ≥300",
+   "note": null
+  }
+ ],
+ "diseases_and_bodies_from_memory": [
+  {
+   "test": "LDL cholesterol",
+   "disease": "Cardiovascular Diseases",
+   "mesh_code": "D002318",
+   "role": [
+    "risk",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "International Atherosclerosis Society",
+     "short": "IAS",
+     "region": "world",
+     "document": "Position Paper: Global recommendations for the management of dyslipidemia",
+     "year": 2014,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Society of Cardiology / European Atherosclerosis Society",
+     "short": "ESC/EAS",
+     "region": "europe",
+     "document": "Guidelines for the management of dyslipidaemias (focused update 2025)",
+     "year": 2019,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American College of Cardiology / American Heart Association",
+     "short": "ACC/AHA",
+     "region": "us",
+     "document": "Guideline on the Management of Blood Cholesterol",
+     "year": 2018,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Joint Committee on the Chinese Guidelines for Lipid Management",
+     "short": "JCCGLM",
+     "region": "china",
+     "document": "Chinese guidelines for lipid management",
+     "year": 2023,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "NG238 Cardiovascular disease: risk assessment and reduction, including lipid modification",
+     "year": 2023,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": []
+  },
+  {
+   "test": "LDL cholesterol",
+   "disease": "Hyperlipoproteinemia Type II",
+   "mesh_code": "D006938",
+   "role": [
+    "diagnosis",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "European Atherosclerosis Society",
+     "short": "EAS",
+     "region": "europe",
+     "document": "Familial hypercholesterolaemia is underdiagnosed and undertreated in the general population: consensus statement",
+     "year": 2013,
+     "relation": "adopts the value of the Dutch Lipid Clinic Network",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Heart Association",
+     "short": "AHA",
+     "region": "us",
+     "document": "The Agenda for Familial Hypercholesterolemia: scientific statement",
+     "year": 2015,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Joint Committee on the Chinese Guidelines for Lipid Management",
+     "short": "JCCGLM",
+     "region": "china",
+     "document": "Chinese guidelines for lipid management",
+     "year": 2023,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "CG71 Familial hypercholesterolaemia: identification and management",
+     "year": 2008,
+     "relation": "adopts the value of the Simon Broome criteria and the Dutch Lipid Clinic Network",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world"
+   ]
+  }
+ ],
+ "steps_from_memory": [
+  {
+   "test": "LDL cholesterol",
+   "has_mild_form": true,
+   "steps": [
+    {
+     "name": "Optimal",
+     "kind": "normal",
+     "body": "NCEP ATP III",
+     "year": 2001,
+     "meaning": "",
+     "sure": "sure"
+    },
+    {
+     "name": "Near optimal/above optimal",
+     "kind": "high normal or low normal",
+     "body": "NCEP ATP III",
+     "year": 2001,
+     "meaning": "risk of the disease",
+     "sure": "sure"
+    },
+    {
+     "name": "Borderline high",
+     "kind": "early or mild form",
+     "body": "NCEP ATP III",
+     "year": 2001,
+     "meaning": "risk of the disease",
+     "sure": "sure"
+    },
+    {
+     "name": "High",
+     "kind": "disease",
+     "body": "NCEP ATP III",
+     "year": 2001,
+     "meaning": "",
+     "sure": "sure"
+    },
+    {
+     "name": "Very high",
+     "kind": "severe or danger",
+     "body": "NCEP ATP III",
+     "year": 2001,
+     "meaning": "",
+     "sure": "sure"
+    },
+    {
+     "name": "Severe hypercholesterolemia",
+     "kind": "severe or danger",
+     "body": "AHA/ACC",
+     "year": 2018,
+     "meaning": "",
+     "sure": "sure"
+    }
+   ],
+   "debate": "ESC/EAS (2019) sets goals according to the person's cardiovascular risk instead of one ladder for all, so the same result may be acceptable for one person and too high for another."
+  }
+ ],
+ "persons_from_memory": [
+  {
+   "test": "LDL cholesterol",
+   "person": "James O'Keefe",
+   "role": "doctor",
+   "low": 50,
+   "high": 70,
+   "unit": "mg/dL",
+   "for_whom": "Adults generally, argued as the physiologically normal range",
+   "where_said": "Article in Journal of the American College of Cardiology: 'Optimal low-density lipoprotein is 50 to 70 mg/dl'",
+   "year": 2004,
+   "sells": "Founder of CardioTabs (supplements)",
+   "sure": "sure"
+  },
+  {
+   "test": "LDL cholesterol",
+   "person": "Caldwell Esselstyn",
+   "role": "doctor",
+   "low": null,
+   "high": 80,
+   "unit": "mg/dL",
+   "for_whom": "People preventing or reversing heart disease",
+   "where_said": "Book: Prevent and Reverse Heart Disease",
+   "year": 2007,
+   "sells": "Books; no tests or supplements known to me",
+   "sure": "sure"
+  },
+  {
+   "test": "LDL cholesterol",
+   "person": "Michael Greger",
+   "role": "doctor",
+   "low": 50,
+   "high": 70,
+   "unit": "mg/dL",
+   "for_whom": "Adults generally",
+   "where_said": "NutritionFacts.org videos on optimal cholesterol, drawing on O'Keefe's work; year not remembered",
+   "year": null,
+   "sells": "Books, with proceeds said to go to charity; no tests or supplements known to me",
+   "sure": "probable"
+  },
+  {
+   "test": "LDL cholesterol",
+   "person": "William Davis",
+   "role": "doctor",
+   "low": null,
+   "high": 60,
+   "unit": "mg/dL",
+   "for_whom": "People trying to limit coronary plaque; part of his '60-60-60' rule",
+   "where_said": "Track Your Plaque book/program; year uncertain",
+   "year": null,
+   "sells": "Paid programs; supplement ties",
+   "sure": "probable"
+  }
+ ],
+ "specific_questions": [],
+ "compounds_in_evipedia": [
+  {
+   "compound": "aged_garlic_extract",
+   "value": "Risk-enhancing at 160 mg/dL or higher (AHA/ACC cholesterol guideline); otherwise track change from own baseline",
+   "why": "Expected to change",
+   "context": "LDL: low-density lipoprotein. AHA/ACC members derive revenue from treating high cholesterol. Guideline cutoff, not a reference range ([Grundy 2019](https://pubmed.ncbi.nlm.nih.gov/30586774/)); fasting preferred; best paired with apolipoprotein B (a count of pl"
+  },
+  {
+   "compound": "algal_oil",
+   "value": "Below 160 mg/dL (ACC/AHA: 160 mg/dL or higher is a risk-enhancing factor)",
+   "why": "Safety check: DHA raises LDL-C",
+   "context": "Threshold from the ACC/AHA cholesterol guideline ([Grundy 2019](https://pubmed.ncbi.nlm.nih.gov/30586774/)); ACC/AHA are physician societies whose members earn no revenue from algal oil. Expected rise about 0.23 mmol/L in a meta-analysis ([Bernstein 2012](http"
+  },
+  {
+   "compound": "aloe_vera",
+   "value": "Below 100 mg/dL (MedlinePlus healthy level)",
+   "why": "Expected to change: lipid effect",
+   "context": "Healthy level per [MedlinePlus cholesterol levels](https://medlineplus.gov/lab-tests/cholesterol-levels/); usually paired with total cholesterol, HDL (high-density lipoprotein, the cholesterol carrier that returns excess cholesterol to the liver) and triglycer"
+  },
+  {
+   "compound": "alpha_gpc",
+   "value": "Below 100 mg/dL, the optimal level in a US cholesterol guideline update ([Grundy 2004](https://pubmed.ncbi.nlm.nih.gov/15249516/))",
+   "why": "Safety check: total cholesterol trended upward versus placebo in a 12-week trial",
+   "context": "Fasting or non-fasting lipid panel; target from [Grundy 2004](https://pubmed.ncbi.nlm.nih.gov/15249516/); total cholesterol rise reported in [Jeon 2024](https://pubmed.ncbi.nlm.nih.gov/39300341/)"
+  },
+  {
+   "compound": "amla",
+   "value": "160 mg/dL and above is \"moderately high\" in the 2018 AHA/ACC guideline",
+   "why": "Expected to change: main lipid effect in amla trials",
+   "context": "AHA/ACC: American Heart Association/American College of Cardiology ([Grundy 2019](https://pubmed.ncbi.nlm.nih.gov/30586774/)), physician societies with no revenue from amla; standard laboratory reference range below 130 mg/dL; track the fall from the individua"
+  },
+  {
+   "compound": "ampelotherapy",
+   "value": "Below 100 mg/dL (MedlinePlus optimal category)",
+   "why": "Expected to change: may fall slightly",
+   "context": "Fasting lipid panel with triglycerides and HDL ([MedlinePlus LDL page](https://medlineplus.gov/ldlthebadcholesterol.html))"
+  },
+  {
+   "compound": "anthocyanins",
+   "value": "Below 116 mg/dL for low-risk adults (ESC/EAS goal)",
+   "why": "Expected to change: may fall",
+   "context": "ESC/EAS (European cardiology and atherosclerosis societies) goal for low-risk individuals ([ESC/EAS 2019 guideline](https://pubmed.ncbi.nlm.nih.gov/31504418/)); their members are clinicians who treat lipid disorders, with no revenue tied to anthocyanins; lower"
+  },
+  {
+   "compound": "arabinoxylan",
+   "value": "Below 100 mg/dL (MedlinePlus healthy level for adults)",
+   "why": "Expected to change: may fall modestly",
+   "context": "Fasting 9–12 hours; pair with total cholesterol ([MedlinePlus cholesterol levels](https://medlineplus.gov/cholesterollevelswhatyouneedtoknow.html))"
+  },
+  {
+   "compound": "arjuna",
+   "value": "Below 100 mg/dL at moderate risk, below 70 at high risk, below 55 at very high risk (ESC/EAS goals)",
+   "why": "Expected to change",
+   "context": "Part of a standard lipid panel with HDL and triglycerides; fasting preferred if triglycerides are high. Goals from the European Society of Cardiology/European Atherosclerosis Society guideline ([Mach 2020](https://pubmed.ncbi.nlm.nih.gov/31504418/)); its membe"
+  },
+  {
+   "compound": "artichoke_extract",
+   "value": "Below 116 mg/dL at low risk; below 100 mg/dL at moderate risk (ESC/EAS 2019 guideline target)",
+   "why": "Expected to change",
+   "context": "Guideline target from [Mach 2020](https://pubmed.ncbi.nlm.nih.gov/31504418/) (ESC/EAS: European Society of Cardiology and European Atherosclerosis Society); fasting not required; pooled fall about 15 mg/dL ([Sahebkar 2018](https://pubmed.ncbi.nlm.nih.gov/28609"
+  },
+  {
+   "compound": "astaxanthin",
+   "value": "Less than 100 mg/dL (MedlinePlus healthy level for adults)",
+   "why": "Expected to change: small decrease",
+   "context": "Guideline-based target, not a reference range ([MedlinePlus cholesterol levels](https://medlineplus.gov/lab-tests/cholesterol-levels/)); fasting or non-fasting lipid panel; pair with HDL and triglycerides"
+  },
+  {
+   "compound": "barberry",
+   "value": "Below 160 mg/dL; 160 mg/dL or above is \"moderately high\" in the 2018 American Heart Association/American College of Cardiology cholesterol guideline",
+   "why": "Marker expected to change",
+   "context": "Guideline cutoff ([AHA/ACC cholesterol guideline](https://pubmed.ncbi.nlm.nih.gov/30586774/)); members of these societies, mostly cardiologists, earn revenue from treating raised cholesterol; non-fasting sample acceptable; pair with triglycerides"
+  },
+  {
+   "compound": "beta_glucans",
+   "value": "Below 130 mg/dL, under the borderline-high category of 130–159 mg/dL (FDA, 21 CFR 101.81)",
+   "why": "Expected to change: primary lipid target of cereal beta-glucan",
+   "context": "Risk category from [21 CFR 101.81](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-E/section-101.81); fasting or non-fasting; pair with non-HDL cholesterol (total minus high-density lipoprotein cholesterol) and apoB"
+  },
+  {
+   "compound": "betaine",
+   "value": "Below 100 mg/dL (NCEP ATP III \"optimal\" category)",
+   "why": "Safety check: rises at 4 g/day or more",
+   "context": "[NHLBI ATP III report](https://www.nhlbi.nih.gov/resources/third-report-expert-panel-detection-evaluation-and-treatment-high-blood-cholesterol-0) (NHLBI: National Heart, Lung, and Blood Institute; NCEP: National Cholesterol Education Program; ATP III: its thir"
+  },
+  {
+   "compound": "betalains",
+   "value": "Below 116 mg/dL (3.0 mmol/L) for low-risk adults, ESC/EAS guideline target",
+   "why": "Expected to change: fell with betalain supplements",
+   "context": "ESC/EAS (European Society of Cardiology/European Atherosclerosis Society) target ([ESC/EAS 2019 guideline](https://pubmed.ncbi.nlm.nih.gov/31504418/)), physician societies with no betalain revenue; not a reference range; fasting optional; pair with non-HDL (no"
+  },
+  {
+   "compound": "black_chokeberry",
+   "value": "<100 mg/dL (MedlinePlus, National Institutes of Health, desirable level)",
+   "why": "Expected to change; safety check for lipoprotein rise",
+   "context": "Source: [MedlinePlus cholesterol levels](https://medlineplus.gov/cholesterollevelswhatyouneedtoknow.html); laboratories commonly flag values of 130 mg/dL or higher. Fasting 9–12 hours; pair with HDL and triglycerides"
+  },
+  {
+   "compound": "black_pepper",
+   "value": "Below 100 mg/dL at moderate risk, below 70 mg/dL at high risk (treatment targets per [MedlinePlus high blood cholesterol levels](https://medlineplus.gov/ency/ar",
+   "why": "Marker the intervention is expected to change: LDL fell further on piperine than placebo ([Nouri-Vaskeh 2024](https://pubmed.ncbi.nlm.nih.gov/38200253/))",
+   "context": "Target source: [MedlinePlus high blood cholesterol levels](https://medlineplus.gov/ency/article/000403.htm). Fasting draw; interpret against the individual's own baseline, which differed between arms in the source trial"
+  },
+  {
+   "compound": "black_seed_oil",
+   "value": "160 to 189 mg/dL is a risk-enhancing factor; 190 mg/dL or more is severe hypercholesterolemia (2018 AHA/ACC cholesterol guideline)",
+   "why": "Marker expected to change",
+   "context": "Guideline thresholds from the [AHA/ACC cholesterol guideline](https://pubmed.ncbi.nlm.nih.gov/30586774/), issued by professional societies whose clinician members treat the high cholesterol these thresholds define; severe hypercholesterolemia means very high b"
+  },
+  {
+   "compound": "black_tea_extract",
+   "value": "Below 116 mg/dL for low-risk adults (ESC/EAS 2019 guideline goal)",
+   "why": "Expected to change; small, inconsistent effect",
+   "context": "ESC/EAS: European Society of Cardiology/European Atherosclerosis Society; guideline treatment goal by risk category ([ESC/EAS guideline](https://pubmed.ncbi.nlm.nih.gov/31504418/)); members are clinicians with no revenue tie to tea products. Fasting not requir"
+  },
+  {
+   "compound": "caffeic_acid_phenethyl_ester",
+   "value": "Below 116 mg/dL (3.0 mmol/L), the European Society of Cardiology and European Atherosclerosis Society goal for low-risk adults",
+   "why": "Expected to change: propolis lowered it",
+   "context": "Goal from the [ESC/EAS 2019 lipid guideline](https://pubmed.ncbi.nlm.nih.gov/31504418/) (European Society of Cardiology/European Atherosclerosis Society, societies that receive industry sponsorship and whose physician members prescribe the lipid-lowering treat"
+  },
+  {
+   "compound": "calcium_d_glucarate",
+   "value": "Below 100 mg/dL (MedlinePlus adult healthy level)",
+   "why": "Marker expected to change (lipid claim)",
+   "context": "Level from the [MedlinePlus cholesterol page](https://medlineplus.gov/cholesterollevelswhatyouneedtoknow.html); 9–12 hour fast usually advised; pair with triglycerides"
+  },
+  {
+   "compound": "carnivore_diet",
+   "value": "Below 100 mg/dL (\"optimal\" category, MedlinePlus)",
+   "why": "Safety check: often rises sharply",
+   "context": "Category from [MedlinePlus LDL page](https://medlineplus.gov/ldlthebadcholesterol.html); 190 mg/dL or higher is \"very high\"; pair with apolipoprotein B (the protein carried by each plaque-forming particle)"
+  },
+  {
+   "compound": "charcoal",
+   "value": "Below 160 mg/dL; the 2018 AHA/ACC cholesterol guideline counts LDL cholesterol of 160 mg/dL or higher as a risk-enhancing factor",
+   "why": "Marker expected to change: main lipid effect",
+   "context": "AHA/ACC = American Heart Association/American College of Cardiology, whose clinician members earn nothing from charcoal; threshold from [Grundy 2019](https://pubmed.ncbi.nlm.nih.gov/30586774/); fasting not required; pair with total cholesterol and triglyceride"
+  },
+  {
+   "compound": "chinese_hawthorn",
+   "value": "<100 mg/dL (\"optimal\" per NCEP ATP III)",
+   "why": "Expected to change",
+   "context": "Source: [NCEP ATP III report](https://pubmed.ncbi.nlm.nih.gov/12485966/) (NCEP ATP III: National Cholesterol Education Program Adult Treatment Panel III); conventional laboratory reference range typically <100 or <130 mg/dL. Fasting preferred; best paired with"
+  },
+  {
+   "compound": "chinese_rhubarb",
+   "value": "Below 160 mg/dL (risk-enhancing threshold in the 2018 American Heart Association/American College of Cardiology cholesterol guideline)",
+   "why": "Expected to change, only if lipid lowering is a goal",
+   "context": "LDL-C of 160 mg/dL or higher denotes high lifetime risk of atherosclerotic cardiovascular disease ([Grundy 2019](https://pubmed.ncbi.nlm.nih.gov/30586774/)). The issuing societies' members treat high cholesterol. Fasting optional; repeated at 3 and 6 months"
+  },
+  {
+   "compound": "chitosan",
+   "value": "LDL-C ≥190 mg/dL is severe hypercholesterolemia warranting statin therapy (2018 AHA/ACC cholesterol guideline); response is tracked as change from the individua",
+   "why": "Marker expected to change; main efficacy target",
+   "context": "AHA/ACC: American Heart Association/American College of Cardiology; LDL-C: LDL cholesterol; hypercholesterolemia: high blood cholesterol ([2018 AHA/ACC cholesterol guideline](https://pubmed.ncbi.nlm.nih.gov/30586774/)); AHA/ACC members include clinicians who p"
+  },
+  {
+   "compound": "chlorella",
+   "value": "Below 116 mg/dL at low risk, below 100 mg/dL at moderate risk (ESC/EAS 2019 guideline goals)",
+   "why": "Expected to change: main lipid marker chlorella lowers",
+   "context": "Guideline goals from [Mach 2020](https://pubmed.ncbi.nlm.nih.gov/31504418/); ESC/EAS: European Society of Cardiology/European Atherosclerosis Society, whose members derive no direct revenue from this goal; fasting not required; pair with total cholesterol and "
+  },
+  {
+   "compound": "coffee",
+   "value": "Less than 100 mg/dL (MedlinePlus healthy level, adults 20 and older)",
+   "why": "Expected to change: unfiltered coffee raises it",
+   "context": "Fasting 9–12 hours; pair with apolipoprotein B (the protein on each plaque-forming particle); source: [MedlinePlus cholesterol page](https://medlineplus.gov/cholesterollevelswhatyouneedtoknow.html)"
+  },
+  {
+   "compound": "cruciferous_vegetables",
+   "value": "Below 100 mg/dL for moderate-risk adults (ESC/EAS 2019 guideline goal)",
+   "why": "Expected to change: modest reduction possible",
+   "context": "ESC/EAS: European Society of Cardiology/European Atherosclerosis Society ([Mach 2020](https://pubmed.ncbi.nlm.nih.gov/31504418/)); members include lipid clinicians who prescribe lipid-lowering drugs. Fasting not required; pair with triglycerides"
+  },
+  {
+   "compound": "cryotherapy",
+   "value": "No established target for cryotherapy; track change from own baseline",
+   "why": "Expected to change: fell more than in controls",
+   "context": "10–12 hour fast; pair with triglycerides; effect reported by [Karppinen et al., 2025](https://pubmed.ncbi.nlm.nih.gov/40903800/)"
+  },
+  {
+   "compound": "delphinidins",
+   "value": "Below 100 mg/dL (ESC/EAS goal at moderate cardiovascular risk)",
+   "why": "Marker expected to change",
+   "context": "Goal from the [ESC/EAS 2019 dyslipidaemia guidelines](https://pubmed.ncbi.nlm.nih.gov/31504418/) (below 116 mg/dL at low risk); part of the fasting lipid panel; compare against the individual's own baseline"
+  },
+  {
+   "compound": "dfpp_vs_tpe",
+   "value": "Below 55, 70 or 100 mg/dL by very-high, high or moderate risk (ESC/EAS 2019 guideline target)",
+   "why": "Expected to change: lowered most by DFPP",
+   "context": "ESC/EAS (European Society of Cardiology/European Atherosclerosis Society) targets ([Mach 2020](https://pubmed.ncbi.nlm.nih.gov/31504418/)); members derive no direct revenue from the targets, and the task force had no industry funding; fasting sample before a s"
+  },
+  {
+   "compound": "dihydromyricetin",
+   "value": "Below 100 mg/dL, National Cholesterol Education Program \"optimal\" category",
+   "why": "Expected to change: fell in one trial",
+   "context": "Source: [National Cholesterol Education Program Adult Treatment Panel III report](https://pubmed.ncbi.nlm.nih.gov/12485966/); conventional laboratory reference limits are often below 130 mg/dL; fasting or non-fasting panel"
+  },
+  {
+   "compound": "double_filtration_plasmapheresis",
+   "value": "Below 70 mg/dL at high risk; below 55 mg/dL at very high risk (ESC/EAS guideline target)",
+   "why": "Expected to change: falls after each session",
+   "context": "ESC/EAS (European Society of Cardiology/European Atherosclerosis Society) targets ([ESC/EAS guideline](https://pubmed.ncbi.nlm.nih.gov/31504418/)); members are cardiologists and lipid clinicians who treat to these targets, not apheresis providers; fasting not "
+  },
+  {
+   "compound": "ecklonia_cava",
+   "value": "Below 116 mg/dL (3.0 mmol/L) for low-risk adults (ESC/EAS guideline goal)",
+   "why": "Expected to change: main lipid benefit",
+   "context": "ESC/EAS: European Society of Cardiology/European Atherosclerosis Society, physician societies whose members derive no direct revenue from this goal; goal from [ESC/EAS Guidelines 2019](https://pubmed.ncbi.nlm.nih.gov/31504418/); lower goals apply at higher ris"
+  },
+  {
+   "compound": "egcg",
+   "value": "Below 100 mg/dL for moderate-risk adults (ESC/EAS 2019 guideline)",
+   "why": "Expected to change: modest fall",
+   "context": "ESC/EAS (European Society of Cardiology / European Atherosclerosis Society) goal ([Mach 2020](https://pubmed.ncbi.nlm.nih.gov/31504418/)); members treat lipid disorders, so lower targets widen their treated population; fasting or nonfasting sample"
+  },
+  {
+   "compound": "eggs",
+   "value": "Below 100 mg/dL for moderate-risk and below 116 mg/dL for low-risk adults (2019 ESC/EAS goal)",
+   "why": "Safety check: eggs raise LDL",
+   "context": "Goal from the European Society of Cardiology/European Atherosclerosis Society guideline ([Mach 2020](https://pubmed.ncbi.nlm.nih.gov/31504418/)); the societies' cardiologist members earn revenue from treating raised LDL, and their congresses take drug-industry"
+  },
+  {
+   "compound": "eleuthero",
+   "value": "Below 116 mg/dL for low-risk adults (ESC/EAS goal)",
+   "why": "Marker expected to change",
+   "context": "Lower goals apply at higher cardiovascular risk; ESC/EAS (European Society of Cardiology/European Atherosclerosis Society) guideline ([Mach 2020](https://pubmed.ncbi.nlm.nih.gov/31504418/)), no stake in eleuthero; fasting not required"
+  },
+  {
+   "compound": "eleutherosides",
+   "value": "No established target for this use; track change from own baseline",
+   "why": "Expected to change: LDL fell in one trial",
+   "context": "LDL fell within the extract group ([Lee 2008](https://pubmed.ncbi.nlm.nih.gov/18671947/)); pair with HDL (high-density lipoprotein, the cholesterol carrier that removes cholesterol from tissues); fasting not required"
+  },
+  {
+   "compound": "ellagic_acid",
+   "value": "Below 100 mg/dL for moderate cardiovascular risk (ESC/EAS guideline goal)",
+   "why": "Expected to change: trials report reductions",
+   "context": "Goal from the European Society of Cardiology/European Atherosclerosis Society (ESC/EAS) [ESC/EAS 2019 dyslipidaemia guideline](https://pubmed.ncbi.nlm.nih.gov/31504418/), a physician society whose members derive no direct revenue from this goal; best paired wi"
+  }
+ ]
+}
