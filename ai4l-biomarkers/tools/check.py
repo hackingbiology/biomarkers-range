@@ -20,8 +20,10 @@ from decimal import Decimal, InvalidOperation
 from pathlib import Path
 
 KINDS = {"reference_interval", "population_percentiles", "decision_limit", "optimal", "context_limit", "context_effect"}
-STEPS = {None, "normal", "high_normal", "mild", "disease", "danger", "goal"}
+STEPS = {None, "normal", "high_normal", "mild", "risk_factor", "disease", "danger", "goal"}
 MILD = {None, "risk_of_disease", "disease_without_symptoms", "band_only"}
+OPTIMAL = {None, "called_best", "lowest_risk", "comparison_only"}
+SECTIONS = ["In short", "What it measures", "Usual values", "Limits for a decision", "Mild forms", "Optimal values", "What changes it", "Disagreements", "What is not known", "Searches"]
 WHO = {"state": "W1", "international_body": "W2", "society": "W2", "study": "W3", "person": "W4", "laboratory_or_company": "W5"}
 BASIS = {"trials": "E1", "cohort_or_one_trial": "E2", "healthy_people_measured": "E3", "opinion_or_not_stated": "E4"}
 NUMBER = r"\d+(?:[.,]\d+)?"
@@ -66,9 +68,11 @@ def library(folder: Path | None) -> str:
 
 
 def fields(row: dict) -> list[str]:
-    bad = [name for name, allowed in (("kind", KINDS), ("step", STEPS), ("mild_means", MILD), ("issuer", WHO), ("basis", BASIS)) if row.get(name) not in allowed]
+    bad = [name for name, allowed in (("kind", KINDS), ("step", STEPS), ("mild_means", MILD), ("optimal_basis", OPTIMAL), ("issuer", WHO), ("basis", BASIS)) if row.get(name) not in allowed]
     if row.get("step") == "mild" and not row.get("mild_means"):
         bad.append("mild_means is empty")
+    if row.get("kind") == "optimal" and not row.get("optimal_basis"):
+        bad.append("optimal_basis is empty")
     for side in ("low", "high"):
         if row.get(side) not in (None, ""):
             if value(row[side]) is None:
@@ -76,6 +80,15 @@ def fields(row: dict) -> list[str]:
             if not isinstance(row.get(f"{side}_included"), bool):
                 bad.append(f"{side}_included is empty")
     return bad + [name for name in ("id", "said_by", "document", "url", "quote", "for_whom", "relation") if not row.get(name)]
+
+
+def layout(review: str) -> list[str]:
+    lines = review.split("\n")
+    bad = [f"line {n}: a list item is glued to the text before it" for n, line in enumerate(lines, 1) if re.search(r"[.)\]]- \*\*", line)]
+    bad += [f"line {n}: no empty line before a table or a title" for n, line in enumerate(lines[1:], 2) if line.startswith(("|", "#")) and lines[n - 2] and not lines[n - 2].startswith("|")]
+    found = re.findall(r"(?m)^## (.+)$", review)
+    words = len(re.sub(r"(?m)^\|.*$", "", review).split())
+    return bad + ([] if found == SECTIONS else [f"sections are {found}"]) + ([] if 900 <= words <= 1600 else [f"{words} words without tables, 900 to 1,600 asked"])
 
 
 def check(folder: Path, books: Path | None) -> dict:
@@ -102,7 +115,7 @@ def check(folder: Path, books: Path | None) -> dict:
     names = {r.get("id") for r in rows}
     unknown = sorted({c for c in re.findall(r"\[([a-z0-9][\w.-]*)\](?!\()", review) if c not in names})
     sound = [x for x in result if not x["fields"] and x["numbers_in_quotation"] and x["quotation_in_document"] == "yes"]
-    return {"rows": result, "numbers_in_text_without_a_row": loose, "citations_without_a_row": unknown,
+    return {"rows": result, "numbers_in_text_without_a_row": loose, "citations_without_a_row": unknown, "layout": layout(review),
             "summary": {"rows": len(rows), "proved_by_program": len(sound), "quotation_not_found": sum(x["quotation_in_document"] == "no" for x in result),
                         "document_not_reachable": sum(x["quotation_in_document"].startswith("document") for x in result), "number_not_in_quotation": sum(not x["numbers_in_quotation"] for x in result),
                         "fields_wrong": sum(bool(x["fields"]) for x in result), "words": len(re.sub(r"(?m)^\|.*$", "", review).split())}}

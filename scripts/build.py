@@ -131,6 +131,12 @@ def everything(data: dict) -> list[dict]:
                     "state": "imported" if r["bounds_in_quote"] else "imported, bound derived from the quotation"})
     for r in data["imports"]["nhanes-lab-percentiles"]["rows"]:
         out.append({**r, "layer": "research", "region": "US", "countries": [], "said_by": f"NHANES {r['cycles']}, {r['people']} people", "url": "https://github.com/caraulani/nhanes-lab-percentiles", "through": "nhanes-lab-percentiles", "state": "imported"})
+    for remark in json.loads((ROOT / "imports/remarks.json").read_text(encoding="utf-8")):  # what a later reading found on imported rows
+        hit = [r for r in out if all(r.get(k) == remark[k] for k in ("through", "measure", "kind", "low", "high"))]
+        if not hit:
+            raise ValueError(f"remark without a row: {remark['measure']}")
+        for r in hit:
+            r["state"] = f"{remark['says']}: {remark['why']}"
     version = json.loads((ROOT / "method/rules.json").read_text(encoding="utf-8"))["version"]
     return [{**r, "rules": rules_of(r), "rules_version": version} for r in out]
 

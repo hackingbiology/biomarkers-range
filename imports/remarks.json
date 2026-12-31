@@ -1,0 +1,13 @@
+[
+ {
+  "through": "longevity-ranges",
+  "measure": "hba1c",
+  "kind": "optimal",
+  "low": "5",
+  "high": "5.4",
+  "says": "contested",
+  "why": "The study (ARIC) used this band for comparison, because it held the most people, and does not call it optimal. Diabetes was rarer below it; deaths from any cause were more common both below and above it.",
+  "found_by": "audit of ai4l-biomarkers/creation/hba1c/2026-12-31_full_1",
+  "read_by_a_person": false
+ }
+]

@@ -9,7 +9,7 @@ python3 tools/run.py blind hba1c     # without what we already know: measures th
 
 | Piece | Job |
 |---|---|
-| `prompts/BR.md` | the audit: 53 points in 10 sections; the creator writes to pass it |
+| `prompts/BR.md` | the audit: 56 points in 10 sections; the creator writes to pass it |
 | `.claude/agents/` | creator, auditor, fixer: each in a clean session |
 | `tools/dossier.py` | what the project already knows on the test, as leads |
 | `tools/check.py` | the program that opens pages, looks for quotations and numbers, gives the two marks of authority |

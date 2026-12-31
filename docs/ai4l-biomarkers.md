@@ -1,6 +1,6 @@
 # AI for Longevity Biomarkers: technical analysis
 
-Version 0.1, 2026-12-31. Read: AI4L 3.0.1 (`9f31728`, MIT, Forever Healthy): `ER.md`, skill, agents, `CONTRIBUTING.md`. Nothing here was run yet.
+Version 0.1, 2026-12-31. Read: AI4L 3.0.1 (`9f31728`, MIT, Forever Healthy): `ER.md`, skill, agents, `CONTRIBUTING.md`. First runs on 2026-12-31: section 10.
 
 **Aim.** AI4L reviews an *intervention* (a medicine, a supplement). We add the same method for a *biomarker*: which values are minimum, maximum and optimal, for which sex, age and ancestry, who says so, and how much that voice weighs. When it works we offer it to AI4L.
 
@@ -209,3 +209,21 @@ AI4L asks to start from its GitHub Discussions. We would offer, in this order: (
 - **The audit passes because writer and auditor make the same mistake.** The program checks numbers; a person reads the first reviews.
 - **Cost.** AI4L uses 500 audit items and several rounds. `BR.md` starts with about 60.
 - **They are preparing something similar** (Health Plus). We look at their releases every week.
+
+## 10. First runs, 2026-12-31: HbA1c, Claude Opus 5.6, low effort
+| | With the dossier | Blind |
+|---|---|---|
+| Rows after the first draft | 57 | 57 |
+| Proved by the program | 55 | 55 |
+| Points passed at the first audit, of 53 | 43 | 42 |
+| Cost of draft and first audit, dollars of consumption | 4.10 | 4.40 |
+| After three rounds | 79 rows, 77 proved, 47 points | not done |
+
+- **The method stands by itself:** without our knowledge the first audit is almost the same. Both runs found the limits of the American, German, English, Chinese and world bodies.
+- **Two runs do not find the same things:** of the limits, ranges and optimal values of the blind run, 18 of 32 are also in the final one with the dossier; of its 35 documents, 13. So the best use of two runs is to join them, and to look at what only one has found.
+- **The audit is worth its cost:** it questioned a band imported as optimal, which its study uses for comparison.
+- **It still does not pass.** What stays open at the end: details of the people studied, cases in which the test must not be used, equal values in two units shown as different.
+- **The program and the auditor find different defects.** The program proves quotations; only the auditor sees that a quotation does not mean what the row says.
+- One test, one AI, one day: it says that the way works, not how well it works in general.
+
+**Version 0.2** adds `optimal_basis`, `risk_factor`, `same_in`, the cases in which a test must not be used, and a check of the layout. Next: ApoB; then two drafts joined before the audit.

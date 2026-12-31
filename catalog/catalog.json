@@ -3545,7 +3545,7 @@
 "countries": [],
 "url": "https://pubmed.ncbi.nlm.nih.gov/20200384/",
 "through": "longevity-ranges",
-"state": "imported, bound derived from the quotation",
+"state": "contested: The study (ARIC) used this band for comparison, because it held the most people, and does not call it optimal. Diabetes was rarer below it; deaths from any cause were more common both below and above it.",
 "rules": [
 "S1",
 "V2",

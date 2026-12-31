@@ -1,0 +1,65 @@
+{
+ "test": "hba1c",
+ "way": "blind",
+ "day": "2026-12-31",
+ "model": "claude-opus-5-6",
+ "effort": "low",
+ "version": "0.1.0",
+ "prompt_sha256": "525360edc1446e484fd614fd8abc9659ce04f0100a7607f4f27e2303467aadb4",
+ "agents_sha256": {
+  "creator": "2e5ac72a37a935d47c32665f94e11d1705ecfa00205681909fdf70339e581b03",
+  "auditor": "dcf545f422a7b006b95c7fc25dc2ce54b30f15ba91470d9b56d5eb0a770be948",
+  "fixer": "f6b26ad208e61d29a18c1cc5b5f4d8e14334353c5e94a2168abee63538b45980"
+ },
+ "read_by_a_person": false,
+ "steps": [
+  {
+   "role": "creator",
+   "turns": 197,
+   "usd": 3.02,
+   "minutes": 12.6,
+   "said": "The rows note this for most of the affected values, but not for the German values by sex.\n- **No dossier:** There was no `dossier.json` in the folder, so there were no leads to check.\n\nCREATED 57 rows"
+  },
+  {
+   "role": "auditor",
+   "turns": 62,
+   "usd": 1.38,
+   "minutes": 3.7,
+   "said": "AUDITED 11 fails"
+  }
+ ],
+ "rounds": [
+  {
+   "round": 1,
+   "check": {
+    "rows": 57,
+    "proved_by_program": 55,
+    "quotation_not_found": 2,
+    "document_not_reachable": 0,
+    "number_not_in_quotation": 0,
+    "fields_wrong": 0,
+    "words": 1644
+   },
+   "pass": 42,
+   "na": 0,
+   "fail": [
+    "3.7",
+    "3.8",
+    "3.10",
+    "4.2",
+    "8.1",
+    "8.2",
+    "8.3",
+    "9.1",
+    "9.2",
+    "10.3",
+    "10.7"
+   ],
+   "left_out": [],
+   "false_rows": 5,
+   "missing": 5
+  }
+ ],
+ "usd": 4.4,
+ "passed": false
+}

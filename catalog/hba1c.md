@@ -17,7 +17,7 @@ Written by `scripts/build.py`. **Not medical advice; rows marked draft or import
 
 | Kind | Value | For whom | Region | Said by | State |
 |---|---|---|---|---|---|
-| Optimal, by whom | **5 – 5.4** % | all, adults | see source | [Selvin et al. 2010, N Engl J Med (ARIC; HbA1c 5.0–<5.5% reference band)](https://pubmed.ncbi.nlm.nih.gov/20200384/) | imported, bound derived from the quotation |
+| Optimal, by whom | **5 – 5.4** % | all, adults | see source | [Selvin et al. 2010, N Engl J Med (ARIC; HbA1c 5.0–<5.5% reference band)](https://pubmed.ncbi.nlm.nih.gov/20200384/) | contested: The study (ARIC) used this band for comparison, because it held the most people, and does not call it optimal. Diabetes was rarer below it; deaths from any cause were more common both below and above it. |
 | Distribution in a population | **4.7 – 6.1** % | women, 18+ | US | [NHANES 2021-2023, 1273 people](https://github.com/caraulani/nhanes-lab-percentiles) | imported |
 | Distribution in a population | **4.6 – 5.9** % | women, 18–29 | US | [NHANES 2021-2023, 263 people](https://github.com/caraulani/nhanes-lab-percentiles) | imported |
 | Distribution in a population | **4.6 – 6.2** % | women, 30–39 | US | [NHANES 2021-2023, 253 people](https://github.com/caraulani/nhanes-lab-percentiles) | imported |
