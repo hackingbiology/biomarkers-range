@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biomarkers Range</title>
+<meta name="description" content="Open catalog of reference and optimal values for laboratory tests: who says so, for whom, with the source.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#f1f4f3;--ink:#25292c;--soft:#566067;--line:#d2dad7;--teal:#0a6f64;--tint:#d9ebe8;--ff:Jost,"Century Gothic",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#15191a;--ink:#e9eeed;--soft:#a5b0b0;--line:#38413f;--teal:#33c7b8;--tint:#1d3936;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.5 var(--ff)}
+main{max-width:860px;margin:0 auto;padding:40px 16px 64px;display:grid;gap:28px}
+h1{font-size:clamp(32px,6vw,46px);line-height:1.1;font-weight:600;margin:0}h2{font-size:22px;line-height:1.25;font-weight:600;margin:0}p{margin:0;max-width:64ch}.soft{color:var(--soft)}
+ul{list-style:none;margin:0;padding:0}li{border-top:1px solid var(--line);padding:20px 0;display:grid;gap:6px}li div{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center}
+.s{font-size:15px;background:var(--tint);border-radius:4px;padding:1px 9px}a{color:var(--teal)}li>a{font-weight:500;min-height:44px;display:inline-flex;align-items:center;justify-self:start}a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+</style>
+<main>
+<h1>Biomarkers Range</h1>
+<p>What is a normal value, and what is an optimal one? It depends on who says it, for whom, and in which country. We collect the answers with their source, and we do not choose between them.</p>
+<p class="soft">Work in progress. Programs and AIs do the reading; people have not checked all of it yet. Not medical advice: for your own tests, the interval printed on your report is the one that counts.</p>
+<ul>
+{{items}}
+</ul>
+<p class="soft">Open project of <a href="https://biohack.it">biohack.it</a>, Associazione Hacking Biology. Data CC BY 4.0, code AGPL-3.0. <a href="{{repo}}">Code and data</a>. Found a mistake or a source we miss? <a href="{{repo}}/issues">Tell us</a>.</p>
+</main>
+</html>

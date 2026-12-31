@@ -1,0 +1,48 @@
+#!/usr/bin/env python3
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Biomarkers Range — open catalog of reference and optimal values
+# Copyright (C) 2026 Associazione Hacking Biology — https://biohack.it
+# Full license text: https://www.gnu.org/licenses/agpl-3.0.html
+"""Write index.html, the home page of the public site, with the state of each part. ``--check`` for CI."""
+
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+REPO = "https://github.com/hackingbiology/biomarkers-range"
+
+
+def load(name: str) -> object:
+    return json.loads((ROOT / name).read_text(encoding="utf-8"))
+
+
+def main() -> int:
+    countries, comparison, inventory = load("eu/countries.json"), load("eu/comparison.json"), load("inventory/inventory.json")
+    rows = load("catalog/catalog.json")
+    rows = rows if isinstance(rows, list) else rows["rows"]
+    lists = sum(c["status"] == "list" for c in countries)
+    none = sum(c["status"] == "none" for c in countries)
+    used = sum(i["use"] == "in use" for i in inventory)
+    parts = [
+        ("European Union", "eu/", "First version", f"Who has reference values, where they come from, how much they differ. 27 countries: {lists} with a national list, {none} where we found nothing. {len(comparison)} comparisons.", "Open the page"),
+        ("Catalog of values", f"{REPO}/blob/main/catalog/README.md", "Growing", f"{len(rows)} values for {len({r['measure'] for r in rows})} tests, each with who says it and for whom.", "Open the catalog"),
+        ("Sources", f"{REPO}/blob/main/inventory/README.md", "Growing", f"{len(inventory)} sources and projects found, {used} in use, each with its limits.", "Open the inventory"),
+        ("Optimal values for longevity", f"{REPO}/issues", "Being prepared", "What scientists, doctors and well-known voices call optimal, with their exact words, beside the official values.", "Follow the work"),
+        ("United States, Europe, China", f"{REPO}/issues/3", "Planned", "The same tests compared between the three regions.", "Follow the work"),
+        ("How we search", f"{REPO}/tree/main/method", "In use", "The questions we give to search engines and AIs, kept so that anyone can repeat them.", "Open the method"),
+    ]
+    items = "\n".join(f'<li><div><h2>{t}</h2><span class="s">{s}</span></div><p>{d}</p><a href="{u}">{a}</a></li>' for t, u, s, d, a in parts)
+    page = (ROOT / "scripts/site.template.html").read_text(encoding="utf-8").replace("{{items}}", items).replace("{{repo}}", REPO)
+    path = ROOT / "index.html"
+    if "--check" in sys.argv:
+        fine = path.exists() and path.read_text(encoding="utf-8") == page
+        print("site: up to date" if fine else "site: not up to date")
+        return 0 if fine else 1
+    path.write_text(page, encoding="utf-8")
+    print(f"site: {len(parts)} parts")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

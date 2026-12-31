@@ -10,9 +10,10 @@ catalog:
 	python3 scripts/build.py
 	python3 scripts/inventory.py
 	python3 scripts/eu.py
+	python3 scripts/site.py
 eu:        ## the European Union, taken again from the documents
 	python3 scripts/eu.py --fetch
 check:     ## what CI runs
-	python3 scripts/build.py --check && python3 scripts/inventory.py --check && python3 scripts/eu.py --check
+	python3 scripts/build.py --check && python3 scripts/inventory.py --check && python3 scripts/eu.py --check && python3 scripts/site.py --check
 news:      ## newer versions of the projects we import
 	python3 scripts/fetch.py --news
