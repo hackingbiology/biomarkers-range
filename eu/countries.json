@@ -14,7 +14,9 @@
   "seen": "read",
   "searched_on": "2026-12-31",
   "tests_it": "biochimica generale ed ematologia",
-  "origin_it": "popolazione propria, Zagabria e dintorni"
+  "origin_it": "popolazione propria, Zagabria e dintorni",
+  "from": "own",
+  "from_whom": null
  },
  {
   "code": "DK",
@@ -31,7 +33,9 @@
   "seen": "read",
   "searched_on": "2026-12-31",
   "tests_it": "25 esami di chimica",
-  "origin_it": "studio nordico NORIP, con modifiche"
+  "origin_it": "studio nordico NORIP, con modifiche",
+  "from": "shared",
+  "from_whom": "NORIP"
  },
  {
   "code": "FI",
@@ -48,7 +52,9 @@
   "seen": "read",
   "searched_on": "2026-12-31",
   "tests_it": "25 esami di chimica e l'emocromo",
-  "origin_it": "studio proprio in cinque Paesi nordici"
+  "origin_it": "studio proprio in cinque Paesi nordici",
+  "from": "shared",
+  "from_whom": "NORIP"
  },
  {
   "code": "SE",
@@ -65,7 +71,9 @@
   "seen": "read",
   "searched_on": "2026-12-31",
   "tests_it": "25 esami di chimica e l'emocromo",
-  "origin_it": "studio proprio in cinque Paesi nordici"
+  "origin_it": "studio proprio in cinque Paesi nordici",
+  "from": "shared",
+  "from_whom": "NORIP"
  },
  {
   "code": "IE",
@@ -82,7 +90,9 @@
   "seen": "summary",
   "searched_on": "2026-12-31",
   "tests_it": "circa 10 esami di chimica",
-  "origin_it": "confronto con Regno Unito, Australia e Nuova Zelanda"
+  "origin_it": "confronto con Regno Unito, Australia e Nuova Zelanda",
+  "from": "compared",
+  "from_whom": "UK, AU, NZ"
  },
  {
   "code": "DE",
@@ -99,7 +109,9 @@
   "seen": "summary",
   "searched_on": "2026-12-31",
   "tests_it": "solo enzimi",
-  "origin_it": "accordo fra società scientifica e industria"
+  "origin_it": "accordo fra società scientifica e industria",
+  "from": "agreed",
+  "from_whom": null
  },
  {
   "code": "ES",
@@ -116,7 +128,9 @@
   "seen": "read",
   "searched_on": "2026-12-31",
   "tests_it": "emocromo",
-  "origin_it": "copiati dal manuale britannico di Dacie e Lewis"
+  "origin_it": "copiati dal manuale britannico di Dacie e Lewis",
+  "from": "copied",
+  "from_whom": "Dacie and Lewis, UK"
  },
  {
   "code": "SI",
@@ -133,7 +147,9 @@
   "seen": "read",
   "searched_on": "2026-12-31",
   "tests_it": "emocromo",
-  "origin_it": "copiati da due manuali britannici"
+  "origin_it": "copiati da due manuali britannici",
+  "from": "copied",
+  "from_whom": "Dacie and Lewis, and Bain, UK"
  },
  {
   "code": "EE",
@@ -150,7 +166,9 @@
   "seen": "read",
   "searched_on": "2026-12-31",
   "tests_it": "emocromo, 22 misure",
-  "origin_it": "studio proprio, 259 adulti"
+  "origin_it": "studio proprio, 259 adulti",
+  "from": "own",
+  "from_whom": null
  },
  {
   "code": "FR",
@@ -167,7 +185,9 @@
   "seen": "abstract",
   "searched_on": "2026-12-31",
   "tests_it": "emocromo",
-  "origin_it": "studio proprio, 33.258 adulti"
+  "origin_it": "studio proprio, 33.258 adulti",
+  "from": "own",
+  "from_whom": null
  },
  {
   "code": "BE",
@@ -184,7 +204,9 @@
   "seen": "abstract",
   "searched_on": "2026-12-31",
   "tests_it": "emocromo",
-  "origin_it": "studio proprio in più ospedali"
+  "origin_it": "studio proprio in più ospedali",
+  "from": "own",
+  "from_whom": null
  },
  {
   "code": "NL",
@@ -201,7 +223,9 @@
   "seen": "abstract",
   "searched_on": "2026-12-31",
   "tests_it": "18 esami di chimica",
-  "origin_it": "dati di routine: 7.574.327 risultati di 16 laboratori"
+  "origin_it": "dati di routine: 7.574.327 risultati di 16 laboratori",
+  "from": "routine",
+  "from_whom": null
  },
  {
   "code": "IT",
@@ -218,7 +242,9 @@
   "seen": "lead",
   "searched_on": "2026-12-31",
   "tests_it": "piastrine, TSH, tipi di linfociti, troponina",
-  "origin_it": "popolazione propria: 40.987 persone per le piastrine, 146.801 risultati per il TSH"
+  "origin_it": "popolazione propria: 40.987 persone per le piastrine, 146.801 risultati per il TSH",
+  "from": "own",
+  "from_whom": null
  },
  {
   "code": "PT",
@@ -235,7 +261,9 @@
   "seen": "read",
   "searched_on": "2026-12-31",
   "tests_it": "tabella ampia: chimica, ormoni, emocromo",
-  "origin_it": "non dichiarata"
+  "origin_it": "non dichiarata",
+  "from": "not_stated",
+  "from_whom": null
  },
  {
   "code": "LV",
@@ -252,7 +280,9 @@
   "seen": "summary",
   "searched_on": "2026-12-31",
   "tests_it": "vitamina B12",
-  "origin_it": "dati di routine, 132.379 pazienti"
+  "origin_it": "dati di routine, 132.379 pazienti",
+  "from": "routine",
+  "from_whom": null
  },
  {
   "code": "CZ",
@@ -269,7 +299,9 @@
   "seen": "read",
   "searched_on": "2026-12-31",
   "tests_it": "emocromo; un secondo documento per la coagulazione",
-  "origin_it": "accordo della società scientifica"
+  "origin_it": "accordo della società scientifica",
+  "from": "agreed",
+  "from_whom": null
  },
  {
   "code": "PL",
@@ -286,7 +318,9 @@
   "seen": "read",
   "searched_on": "2026-12-31",
   "tests_it": "emocromo",
-  "origin_it": "letteratura; non misurati sulla popolazione polacca"
+  "origin_it": "letteratura; non misurati sulla popolazione polacca",
+  "from": "literature",
+  "from_whom": null
  },
  {
   "code": "AT",
@@ -303,7 +337,9 @@
   "seen": "lead",
   "searched_on": "2026-12-31",
   "tests_it": "una pagina per ogni esame",
-  "origin_it": "manuali, senza dire quali"
+  "origin_it": "manuali, senza dire quali",
+  "from": "literature",
+  "from_whom": null
  },
  {
   "code": "BG",
@@ -320,7 +356,9 @@
   "seen": "lead",
   "searched_on": "2026-12-31",
   "tests_it": "rame, zinco, selenio, magnesio; epcidina",
-  "origin_it": "popolazione propria, 120 persone"
+  "origin_it": "popolazione propria, 120 persone",
+  "from": "own",
+  "from_whom": null
  },
  {
   "code": "CY",
@@ -337,7 +375,9 @@
   "seen": "summary",
   "searched_on": "2026-12-31",
   "tests_it": null,
-  "origin_it": null
+  "origin_it": null,
+  "from": null,
+  "from_whom": null
  },
  {
   "code": "GR",
@@ -354,7 +394,9 @@
   "seen": "summary",
   "searched_on": "2026-12-31",
   "tests_it": null,
-  "origin_it": null
+  "origin_it": null,
+  "from": null,
+  "from_whom": null
  },
  {
   "code": "HU",
@@ -371,7 +413,9 @@
   "seen": "lead",
   "searched_on": "2026-12-31",
   "tests_it": "vitamina E",
-  "origin_it": "popolazione propria"
+  "origin_it": "popolazione propria",
+  "from": "own",
+  "from_whom": null
  },
  {
   "code": "LT",
@@ -388,7 +432,9 @@
   "seen": "summary",
   "searched_on": "2026-12-31",
   "tests_it": null,
-  "origin_it": null
+  "origin_it": null,
+  "from": null,
+  "from_whom": null
  },
  {
   "code": "LU",
@@ -405,7 +451,9 @@
   "seen": "lead",
   "searched_on": "2026-12-31",
   "tests_it": "fegato, tiroide, anemia",
-  "origin_it": "per il fegato, valori raccolti da sei laboratori"
+  "origin_it": "per il fegato, valori raccolti da sei laboratori",
+  "from": "laboratories",
+  "from_whom": null
  },
  {
   "code": "MT",
@@ -422,7 +470,9 @@
   "seen": "summary",
   "searched_on": "2026-12-31",
   "tests_it": null,
-  "origin_it": null
+  "origin_it": null,
+  "from": "copied",
+  "from_whom": "centres abroad, not named"
  },
  {
   "code": "RO",
@@ -439,7 +489,9 @@
   "seen": "lead",
   "searched_on": "2026-12-31",
   "tests_it": "creatinina",
-  "origin_it": "dati di routine"
+  "origin_it": "dati di routine",
+  "from": "routine",
+  "from_whom": null
  },
  {
   "code": "SK",
@@ -456,6 +508,8 @@
   "seen": "lead",
   "searched_on": "2026-12-31",
   "tests_it": null,
-  "origin_it": null
+  "origin_it": null,
+  "from": "copied",
+  "from_whom": "EAS and EFLM, for blood fats only"
  }
 ]

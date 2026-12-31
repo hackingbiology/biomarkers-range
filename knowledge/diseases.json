@@ -1,0 +1,2637 @@
+{
+ "from": "diseases_2026-12-31_claude-opus-5-6_1.json",
+ "rows": [
+  {
+   "test": "fasting glucose",
+   "disease": "Diabetes Mellitus",
+   "mesh_code": "D003920",
+   "role": [
+    "diagnosis",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "World Health Organization",
+     "short": "WHO",
+     "region": "world",
+     "document": "Definition and diagnosis of diabetes mellitus and intermediate hyperglycaemia",
+     "year": 2006,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Society of Cardiology",
+     "short": "ESC",
+     "region": "europe",
+     "document": "Guidelines for the management of cardiovascular disease in patients with diabetes",
+     "year": 2023,
+     "relation": "adopts the value of WHO and ADA",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Diabetes Association",
+     "short": "ADA",
+     "region": "us",
+     "document": "Standards of Care in Diabetes",
+     "year": 2025,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Diabetes Society",
+     "short": "CDS",
+     "region": "china",
+     "document": "Guideline for the prevention and treatment of type 2 diabetes mellitus in China (2020 edition)",
+     "year": 2021,
+     "relation": "adopts the value of WHO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Deutsche Diabetes Gesellschaft",
+     "short": "DDG",
+     "region": "DE",
+     "document": "Definition, classification and diagnosis of diabetes mellitus (practice recommendations)",
+     "year": 2023,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": []
+  },
+  {
+   "test": "fasting glucose",
+   "disease": "Prediabetic State",
+   "mesh_code": "D011236",
+   "role": [
+    "diagnosis",
+    "risk"
+   ],
+   "bodies": [
+    {
+     "name": "World Health Organization",
+     "short": "WHO",
+     "region": "world",
+     "document": "Definition and diagnosis of diabetes mellitus and intermediate hyperglycaemia",
+     "year": 2006,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Society of Cardiology",
+     "short": "ESC",
+     "region": "europe",
+     "document": "Guidelines for the management of cardiovascular disease in patients with diabetes",
+     "year": 2023,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Diabetes Association",
+     "short": "ADA",
+     "region": "us",
+     "document": "Standards of Care in Diabetes",
+     "year": 2025,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Diabetes Society",
+     "short": "CDS",
+     "region": "china",
+     "document": "Guideline for the prevention and treatment of type 2 diabetes mellitus in China (2020 edition)",
+     "year": 2021,
+     "relation": "adopts the value of WHO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "PH38 Type 2 diabetes: prevention in people at high risk",
+     "year": 2012,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": []
+  },
+  {
+   "test": "fasting glucose",
+   "disease": "Diabetes, Gestational",
+   "mesh_code": "D016640",
+   "role": [
+    "diagnosis",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "World Health Organization",
+     "short": "WHO",
+     "region": "world",
+     "document": "Diagnostic criteria and classification of hyperglycaemia first detected in pregnancy",
+     "year": 2013,
+     "relation": "adopts the value of IADPSG",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "International Association of Diabetes and Pregnancy Study Groups",
+     "short": "IADPSG",
+     "region": "world",
+     "document": "Recommendations on the diagnosis and classification of hyperglycemia in pregnancy",
+     "year": 2010,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Diabetes Association",
+     "short": "ADA",
+     "region": "us",
+     "document": "Standards of Care in Diabetes",
+     "year": 2025,
+     "relation": "adopts the value of IADPSG",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Society of Obstetrics and Gynecology, Chinese Medical Association",
+     "short": "CSOG",
+     "region": "china",
+     "document": "Guideline of diagnosis and treatment of hyperglycemia in pregnancy",
+     "year": 2022,
+     "relation": "adopts the value of IADPSG",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "NG3 Diabetes in pregnancy",
+     "year": 2015,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "europe"
+   ]
+  },
+  {
+   "test": "HbA1c",
+   "disease": "Diabetes Mellitus",
+   "mesh_code": "D003920",
+   "role": [
+    "diagnosis"
+   ],
+   "bodies": [
+    {
+     "name": "World Health Organization",
+     "short": "WHO",
+     "region": "world",
+     "document": "Use of glycated haemoglobin (HbA1c) in the diagnosis of diabetes mellitus",
+     "year": 2011,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Society of Cardiology",
+     "short": "ESC",
+     "region": "europe",
+     "document": "Guidelines for the management of cardiovascular disease in patients with diabetes",
+     "year": 2023,
+     "relation": "adopts the value of WHO and ADA",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Diabetes Association",
+     "short": "ADA",
+     "region": "us",
+     "document": "Standards of Care in Diabetes",
+     "year": 2025,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Diabetes Society",
+     "short": "CDS",
+     "region": "china",
+     "document": "Guideline for the prevention and treatment of type 2 diabetes mellitus in China (2020 edition)",
+     "year": 2021,
+     "relation": "adopts the value of WHO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Deutsche Diabetes Gesellschaft",
+     "short": "DDG",
+     "region": "DE",
+     "document": "Definition, classification and diagnosis of diabetes mellitus (practice recommendations)",
+     "year": 2023,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": []
+  },
+  {
+   "test": "HbA1c",
+   "disease": "Diabetes Mellitus, Type 2",
+   "mesh_code": "D003924",
+   "role": [
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "International Diabetes Federation",
+     "short": "IDF",
+     "region": "world",
+     "document": "Global Clinical Practice Recommendations for Managing Type 2 Diabetes",
+     "year": 2025,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Association for the Study of Diabetes (jointly with ADA)",
+     "short": "EASD",
+     "region": "europe",
+     "document": "Management of hyperglycaemia in type 2 diabetes: ADA/EASD consensus report",
+     "year": 2022,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Diabetes Association",
+     "short": "ADA",
+     "region": "us",
+     "document": "Standards of Care in Diabetes",
+     "year": 2025,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Diabetes Society",
+     "short": "CDS",
+     "region": "china",
+     "document": "Guideline for the prevention and treatment of type 2 diabetes mellitus in China (2020 edition)",
+     "year": 2021,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "NG28 Type 2 diabetes in adults: management",
+     "year": 2015,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Haute Autorité de Santé",
+     "short": "HAS",
+     "region": "FR",
+     "document": "Stratégie thérapeutique du patient vivant avec un diabète de type 2",
+     "year": 2024,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": []
+  },
+  {
+   "test": "HbA1c",
+   "disease": "Prediabetic State",
+   "mesh_code": "D011236",
+   "role": [
+    "diagnosis",
+    "risk"
+   ],
+   "bodies": [
+    {
+     "name": "American Diabetes Association",
+     "short": "ADA",
+     "region": "us",
+     "document": "Standards of Care in Diabetes",
+     "year": 2025,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "PH38 Type 2 diabetes: prevention in people at high risk",
+     "year": 2012,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world",
+    "europe",
+    "china"
+   ]
+  },
+  {
+   "test": "LDL cholesterol",
+   "disease": "Cardiovascular Diseases",
+   "mesh_code": "D002318",
+   "role": [
+    "risk",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "International Atherosclerosis Society",
+     "short": "IAS",
+     "region": "world",
+     "document": "Position Paper: Global recommendations for the management of dyslipidemia",
+     "year": 2014,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Society of Cardiology / European Atherosclerosis Society",
+     "short": "ESC/EAS",
+     "region": "europe",
+     "document": "Guidelines for the management of dyslipidaemias (focused update 2025)",
+     "year": 2019,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American College of Cardiology / American Heart Association",
+     "short": "ACC/AHA",
+     "region": "us",
+     "document": "Guideline on the Management of Blood Cholesterol",
+     "year": 2018,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Joint Committee on the Chinese Guidelines for Lipid Management",
+     "short": "JCCGLM",
+     "region": "china",
+     "document": "Chinese guidelines for lipid management",
+     "year": 2023,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "NG238 Cardiovascular disease: risk assessment and reduction, including lipid modification",
+     "year": 2023,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": []
+  },
+  {
+   "test": "LDL cholesterol",
+   "disease": "Hyperlipoproteinemia Type II",
+   "mesh_code": "D006938",
+   "role": [
+    "diagnosis",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "European Atherosclerosis Society",
+     "short": "EAS",
+     "region": "europe",
+     "document": "Familial hypercholesterolaemia is underdiagnosed and undertreated in the general population: consensus statement",
+     "year": 2013,
+     "relation": "adopts the value of the Dutch Lipid Clinic Network",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Heart Association",
+     "short": "AHA",
+     "region": "us",
+     "document": "The Agenda for Familial Hypercholesterolemia: scientific statement",
+     "year": 2015,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Joint Committee on the Chinese Guidelines for Lipid Management",
+     "short": "JCCGLM",
+     "region": "china",
+     "document": "Chinese guidelines for lipid management",
+     "year": 2023,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "CG71 Familial hypercholesterolaemia: identification and management",
+     "year": 2008,
+     "relation": "adopts the value of the Simon Broome criteria and the Dutch Lipid Clinic Network",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world"
+   ]
+  },
+  {
+   "test": "apolipoprotein B",
+   "disease": "Cardiovascular Diseases",
+   "mesh_code": "D002318",
+   "role": [
+    "risk",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "European Society of Cardiology / European Atherosclerosis Society",
+     "short": "ESC/EAS",
+     "region": "europe",
+     "document": "Guidelines for the management of dyslipidaemias",
+     "year": 2019,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American College of Cardiology / American Heart Association",
+     "short": "ACC/AHA",
+     "region": "us",
+     "document": "Guideline on the Management of Blood Cholesterol",
+     "year": 2018,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Lipid Association",
+     "short": "NLA",
+     "region": "us",
+     "document": "Role of apolipoprotein B in the clinical management of cardiovascular risk in adults: expert clinical consensus",
+     "year": 2024,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Joint Committee on the Chinese Guidelines for Lipid Management",
+     "short": "JCCGLM",
+     "region": "china",
+     "document": "Chinese guidelines for lipid management",
+     "year": 2023,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world"
+   ]
+  },
+  {
+   "test": "lipoprotein(a)",
+   "disease": "Cardiovascular Diseases",
+   "mesh_code": "D002318",
+   "role": [
+    "risk"
+   ],
+   "bodies": [
+    {
+     "name": "European Atherosclerosis Society",
+     "short": "EAS",
+     "region": "europe",
+     "document": "Lipoprotein(a) in atherosclerotic cardiovascular disease and aortic stenosis: consensus statement",
+     "year": 2022,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Society of Cardiology / European Atherosclerosis Society",
+     "short": "ESC/EAS",
+     "region": "europe",
+     "document": "Focused update of the guidelines for the management of dyslipidaemias",
+     "year": 2025,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American College of Cardiology / American Heart Association",
+     "short": "ACC/AHA",
+     "region": "us",
+     "document": "Guideline on the Management of Blood Cholesterol",
+     "year": 2018,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Lipid Association",
+     "short": "NLA",
+     "region": "us",
+     "document": "Focused update to the scientific statement on use of lipoprotein(a) in clinical practice",
+     "year": 2024,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Joint Committee on the Chinese Guidelines for Lipid Management",
+     "short": "JCCGLM",
+     "region": "china",
+     "document": "Chinese guidelines for lipid management",
+     "year": 2023,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "HEART UK",
+     "short": "HEART UK",
+     "region": "GB",
+     "document": "Consensus statement on lipoprotein(a): a call to action",
+     "year": 2019,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world"
+   ]
+  },
+  {
+   "test": "triglycerides",
+   "disease": "Hypertriglyceridemia",
+   "mesh_code": "D015228",
+   "role": [
+    "diagnosis",
+    "danger",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "European Society of Cardiology / European Atherosclerosis Society",
+     "short": "ESC/EAS",
+     "region": "europe",
+     "document": "Guidelines for the management of dyslipidaemias",
+     "year": 2019,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Endocrine Society",
+     "short": "ES",
+     "region": "us",
+     "document": "Evaluation and Treatment of Hypertriglyceridemia: clinical practice guideline",
+     "year": 2012,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American College of Cardiology",
+     "short": "ACC",
+     "region": "us",
+     "document": "Expert Consensus Decision Pathway on the management of ASCVD risk reduction in patients with persistent hypertriglyceridemia",
+     "year": 2021,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Joint Committee on the Chinese Guidelines for Lipid Management",
+     "short": "JCCGLM",
+     "region": "china",
+     "document": "Chinese guidelines for lipid management",
+     "year": 2023,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "NG238 Cardiovascular disease: risk assessment and reduction, including lipid modification",
+     "year": 2023,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world"
+   ]
+  },
+  {
+   "test": "triglycerides",
+   "disease": "Metabolic Syndrome",
+   "mesh_code": "D024821",
+   "role": [
+    "diagnosis"
+   ],
+   "bodies": [
+    {
+     "name": "International Diabetes Federation",
+     "short": "IDF",
+     "region": "world",
+     "document": "Consensus worldwide definition of the metabolic syndrome",
+     "year": 2006,
+     "relation": "adopts the value of NCEP ATP III",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Heart Association / National Heart, Lung, and Blood Institute",
+     "short": "AHA/NHLBI",
+     "region": "us",
+     "document": "Diagnosis and Management of the Metabolic Syndrome: scientific statement",
+     "year": 2005,
+     "relation": "adopts the value of NCEP ATP III",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Diabetes Society",
+     "short": "CDS",
+     "region": "china",
+     "document": "Guideline for the prevention and treatment of type 2 diabetes mellitus in China (2020 edition)",
+     "year": 2021,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "europe"
+   ]
+  },
+  {
+   "test": "creatinine with eGFR",
+   "disease": "Renal Insufficiency, Chronic",
+   "mesh_code": "D051436",
+   "role": [
+    "diagnosis",
+    "follow_up",
+    "risk"
+   ],
+   "bodies": [
+    {
+     "name": "Kidney Disease: Improving Global Outcomes",
+     "short": "KDIGO",
+     "region": "world",
+     "document": "Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+     "year": 2024,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Society of Cardiology",
+     "short": "ESC",
+     "region": "europe",
+     "document": "Guidelines for the management of cardiovascular disease in patients with diabetes",
+     "year": 2023,
+     "relation": "adopts the value of KDIGO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Kidney Foundation, Kidney Disease Outcomes Quality Initiative",
+     "short": "NKF-KDOQI",
+     "region": "us",
+     "document": "US Commentary on the 2012 KDIGO Clinical Practice Guideline for the Evaluation and Management of CKD",
+     "year": 2014,
+     "relation": "adopts the value of KDIGO",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Society of Nephrology",
+     "short": "CSN",
+     "region": "china",
+     "document": "Guidelines for early evaluation and management of chronic kidney disease",
+     "year": 2023,
+     "relation": "adopts the value of KDIGO",
+     "sure": "guess",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "NG203 Chronic kidney disease: assessment and management",
+     "year": 2021,
+     "relation": "adopts the value of KDIGO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Haute Autorité de Santé",
+     "short": "HAS",
+     "region": "FR",
+     "document": "Guide du parcours de soins: maladie rénale chronique de l'adulte",
+     "year": 2021,
+     "relation": "adopts the value of KDIGO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": []
+  },
+  {
+   "test": "creatinine with eGFR",
+   "disease": "Acute Kidney Injury",
+   "mesh_code": "D058186",
+   "role": [
+    "diagnosis",
+    "danger"
+   ],
+   "bodies": [
+    {
+     "name": "Kidney Disease: Improving Global Outcomes",
+     "short": "KDIGO",
+     "region": "world",
+     "document": "Clinical Practice Guideline for Acute Kidney Injury",
+     "year": 2012,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Renal Best Practice",
+     "short": "ERBP",
+     "region": "europe",
+     "document": "Position statement on the KDIGO clinical practice guidelines on acute kidney injury",
+     "year": 2012,
+     "relation": "adopts the value of KDIGO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Kidney Foundation, Kidney Disease Outcomes Quality Initiative",
+     "short": "NKF-KDOQI",
+     "region": "us",
+     "document": "US Commentary on the 2012 KDIGO Clinical Practice Guideline for Acute Kidney Injury",
+     "year": 2013,
+     "relation": "adopts the value of KDIGO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "NG148 Acute kidney injury: prevention, detection and management",
+     "year": 2019,
+     "relation": "adopts the value of KDIGO, RIFLE and AKIN",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "china"
+   ]
+  },
+  {
+   "test": "urine albumin/creatinine",
+   "disease": "Renal Insufficiency, Chronic",
+   "mesh_code": "D051436",
+   "role": [
+    "diagnosis",
+    "risk",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "Kidney Disease: Improving Global Outcomes",
+     "short": "KDIGO",
+     "region": "world",
+     "document": "Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+     "year": 2024,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Society of Hypertension",
+     "short": "ESH",
+     "region": "europe",
+     "document": "Guidelines for the management of arterial hypertension",
+     "year": 2023,
+     "relation": "adopts the value of KDIGO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Kidney Foundation, Kidney Disease Outcomes Quality Initiative",
+     "short": "NKF-KDOQI",
+     "region": "us",
+     "document": "US Commentary on the 2012 KDIGO Clinical Practice Guideline for the Evaluation and Management of CKD",
+     "year": 2014,
+     "relation": "adopts the value of KDIGO",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "NG203 Chronic kidney disease: assessment and management",
+     "year": 2021,
+     "relation": "adopts the value of KDIGO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "china"
+   ]
+  },
+  {
+   "test": "urine albumin/creatinine",
+   "disease": "Diabetic Nephropathies",
+   "mesh_code": "D003928",
+   "role": [
+    "diagnosis",
+    "follow_up",
+    "risk"
+   ],
+   "bodies": [
+    {
+     "name": "Kidney Disease: Improving Global Outcomes",
+     "short": "KDIGO",
+     "region": "world",
+     "document": "Clinical Practice Guideline for Diabetes Management in Chronic Kidney Disease",
+     "year": 2022,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Society of Cardiology",
+     "short": "ESC",
+     "region": "europe",
+     "document": "Guidelines for the management of cardiovascular disease in patients with diabetes",
+     "year": 2023,
+     "relation": "adopts the value of KDIGO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Diabetes Association",
+     "short": "ADA",
+     "region": "us",
+     "document": "Standards of Care in Diabetes",
+     "year": 2025,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Diabetes Society",
+     "short": "CDS",
+     "region": "china",
+     "document": "Clinical guideline for the prevention and treatment of diabetic kidney disease in China",
+     "year": 2021,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "NG203 Chronic kidney disease: assessment and management",
+     "year": 2021,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": []
+  },
+  {
+   "test": "uric acid",
+   "disease": "Gout",
+   "mesh_code": "D006073",
+   "role": [
+    "follow_up",
+    "diagnosis"
+   ],
+   "bodies": [
+    {
+     "name": "European Alliance of Associations for Rheumatology",
+     "short": "EULAR",
+     "region": "europe",
+     "document": "Updated evidence-based recommendations for the management of gout",
+     "year": 2016,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American College of Rheumatology",
+     "short": "ACR",
+     "region": "us",
+     "document": "Guideline for the Management of Gout",
+     "year": 2020,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Society of Endocrinology",
+     "short": "CSE",
+     "region": "china",
+     "document": "Guideline for the diagnosis and management of hyperuricemia and gout in China",
+     "year": 2019,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "NG219 Gout: diagnosis and management",
+     "year": 2022,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "British Society for Rheumatology",
+     "short": "BSR",
+     "region": "GB",
+     "document": "Guideline for the management of gout",
+     "year": 2017,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Société Française de Rhumatologie",
+     "short": "SFR",
+     "region": "FR",
+     "document": "Recommendations for the management of gout: urate-lowering therapy",
+     "year": 2020,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world"
+   ]
+  },
+  {
+   "test": "uric acid",
+   "disease": "Hyperuricemia",
+   "mesh_code": "D033461",
+   "role": [
+    "diagnosis"
+   ],
+   "bodies": [
+    {
+     "name": "Chinese Society of Endocrinology",
+     "short": "CSE",
+     "region": "china",
+     "document": "Guideline for the diagnosis and management of hyperuricemia and gout in China",
+     "year": 2019,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world",
+    "europe",
+    "us"
+   ]
+  },
+  {
+   "test": "ALT",
+   "disease": "Hepatitis B, Chronic",
+   "mesh_code": "D019694",
+   "role": [
+    "follow_up",
+    "risk"
+   ],
+   "bodies": [
+    {
+     "name": "World Health Organization",
+     "short": "WHO",
+     "region": "world",
+     "document": "Guidelines for the prevention, diagnosis, care and treatment for people with chronic hepatitis B infection",
+     "year": 2024,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Association for the Study of the Liver",
+     "short": "EASL",
+     "region": "europe",
+     "document": "Clinical Practice Guidelines on the management of hepatitis B virus infection",
+     "year": 2025,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Association for the Study of Liver Diseases",
+     "short": "AASLD",
+     "region": "us",
+     "document": "Update on prevention, diagnosis, and treatment of chronic hepatitis B: hepatitis B guidance",
+     "year": 2018,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Society of Hepatology / Chinese Society of Infectious Diseases, Chinese Medical Association",
+     "short": "CSH/CSID",
+     "region": "china",
+     "document": "Guidelines for the prevention and treatment of chronic hepatitis B",
+     "year": 2022,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "CG165 Hepatitis B (chronic): diagnosis and management",
+     "year": 2013,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": []
+  },
+  {
+   "test": "ALT",
+   "disease": "Chemical and Drug Induced Liver Injury",
+   "mesh_code": null,
+   "role": [
+    "diagnosis",
+    "danger"
+   ],
+   "bodies": [
+    {
+     "name": "Council for International Organizations of Medical Sciences",
+     "short": "CIOMS",
+     "region": "world",
+     "document": "Drug-induced liver injury (DILI): current status and future directions for drug development and the post-market setting",
+     "year": 2020,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Association for the Study of the Liver",
+     "short": "EASL",
+     "region": "europe",
+     "document": "Clinical Practice Guidelines: Drug-induced liver injury",
+     "year": 2019,
+     "relation": "adopts the value of an international expert working group (2011)",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American College of Gastroenterology",
+     "short": "ACG",
+     "region": "us",
+     "document": "Clinical Guideline: Diagnosis and Management of Idiosyncratic Drug-Induced Liver Injury",
+     "year": 2021,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Medical Association",
+     "short": "CMA",
+     "region": "china",
+     "document": "Guideline for diagnosis and treatment of drug-induced liver injury in China",
+     "year": 2023,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": []
+  },
+  {
+   "test": "ferritin",
+   "disease": "Anemia, Iron-Deficiency",
+   "mesh_code": "D018798",
+   "role": [
+    "diagnosis",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "World Health Organization",
+     "short": "WHO",
+     "region": "world",
+     "document": "Guideline on use of ferritin concentrations to assess iron status in individuals and populations",
+     "year": 2020,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Crohn's and Colitis Organisation",
+     "short": "ECCO",
+     "region": "europe",
+     "document": "European consensus on the diagnosis and management of iron deficiency and anaemia in inflammatory bowel diseases",
+     "year": 2015,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Gastroenterological Association",
+     "short": "AGA",
+     "region": "us",
+     "document": "Clinical Practice Guidelines on the Gastrointestinal Evaluation of Iron Deficiency Anemia",
+     "year": 2020,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Society of Hematology, Chinese Medical Association",
+     "short": "CSH",
+     "region": "china",
+     "document": "Multidisciplinary expert consensus on the diagnosis, treatment and prevention of iron deficiency and iron deficiency anemia",
+     "year": 2022,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "British Society of Gastroenterology",
+     "short": "BSG",
+     "region": "GB",
+     "document": "Guidelines for the management of iron deficiency anaemia in adults",
+     "year": 2021,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": []
+  },
+  {
+   "test": "ferritin",
+   "disease": "Hemochromatosis",
+   "mesh_code": "D006432",
+   "role": [
+    "diagnosis",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "European Association for the Study of the Liver",
+     "short": "EASL",
+     "region": "europe",
+     "document": "Clinical Practice Guidelines on haemochromatosis",
+     "year": 2022,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American College of Gastroenterology",
+     "short": "ACG",
+     "region": "us",
+     "document": "Clinical Guideline: Hereditary Hemochromatosis",
+     "year": 2019,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "British Society for Haematology",
+     "short": "BSH",
+     "region": "GB",
+     "document": "Diagnosis and therapy of genetic haemochromatosis",
+     "year": 2018,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Haute Autorité de Santé",
+     "short": "HAS",
+     "region": "FR",
+     "document": "Prise en charge de l'hémochromatose liée au gène HFE",
+     "year": 2005,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world",
+    "china"
+   ]
+  },
+  {
+   "test": "haemoglobin",
+   "disease": "Anemia",
+   "mesh_code": "D000740",
+   "role": [
+    "diagnosis",
+    "danger",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "World Health Organization",
+     "short": "WHO",
+     "region": "world",
+     "document": "Guideline on haemoglobin cutoffs to define anaemia in individuals and populations",
+     "year": 2024,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Crohn's and Colitis Organisation",
+     "short": "ECCO",
+     "region": "europe",
+     "document": "European consensus on the diagnosis and management of iron deficiency and anaemia in inflammatory bowel diseases",
+     "year": 2015,
+     "relation": "adopts the value of WHO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Centers for Disease Control and Prevention",
+     "short": "CDC",
+     "region": "us",
+     "document": "Recommendations to prevent and control iron deficiency in the United States",
+     "year": 1998,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Health Commission of China (then National Health and Family Planning Commission)",
+     "short": "NHC",
+     "region": "china",
+     "document": "WS/T 441 Method for anemia screening of population",
+     "year": 2013,
+     "relation": "adopts the value of WHO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "NG24 Blood transfusion",
+     "year": 2015,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": []
+  },
+  {
+   "test": "haemoglobin",
+   "disease": "Polycythemia Vera",
+   "mesh_code": "D011087",
+   "role": [
+    "diagnosis"
+   ],
+   "bodies": [
+    {
+     "name": "World Health Organization / International Agency for Research on Cancer",
+     "short": "WHO/IARC",
+     "region": "world",
+     "document": "WHO Classification of Haematolymphoid Tumours, 5th edition",
+     "year": 2022,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Comprehensive Cancer Network",
+     "short": "NCCN",
+     "region": "us",
+     "document": "Clinical Practice Guidelines in Oncology: Myeloproliferative Neoplasms",
+     "year": 2024,
+     "relation": "adopts the value of WHO and the International Consensus Classification",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Society of Hematology, Chinese Medical Association",
+     "short": "CSH",
+     "region": "china",
+     "document": "Chinese guideline for the diagnosis and treatment of polycythemia vera",
+     "year": 2022,
+     "relation": "adopts the value of WHO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "europe"
+   ]
+  },
+  {
+   "test": "TSH",
+   "disease": "Hypothyroidism",
+   "mesh_code": "D007037",
+   "role": [
+    "diagnosis",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "European Thyroid Association",
+     "short": "ETA",
+     "region": "europe",
+     "document": "Guideline: Management of Subclinical Hypothyroidism",
+     "year": 2013,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Association of Clinical Endocrinologists / American Thyroid Association",
+     "short": "AACE/ATA",
+     "region": "us",
+     "document": "Clinical Practice Guidelines for Hypothyroidism in Adults",
+     "year": 2012,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Society of Endocrinology",
+     "short": "CSE",
+     "region": "china",
+     "document": "Guideline for the diagnosis and management of hypothyroidism in adults",
+     "year": 2017,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "NG145 Thyroid disease: assessment and management",
+     "year": 2019,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Haute Autorité de Santé",
+     "short": "HAS",
+     "region": "FR",
+     "document": "Prise en charge des hypothyroïdies chez l'adulte",
+     "year": 2023,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world"
+   ]
+  },
+  {
+   "test": "TSH",
+   "disease": "Hyperthyroidism",
+   "mesh_code": "D006980",
+   "role": [
+    "diagnosis",
+    "follow_up",
+    "risk"
+   ],
+   "bodies": [
+    {
+     "name": "European Thyroid Association",
+     "short": "ETA",
+     "region": "europe",
+     "document": "Guidelines on Diagnosis and Treatment of Endogenous Subclinical Hyperthyroidism",
+     "year": 2015,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Thyroid Association",
+     "short": "ATA",
+     "region": "us",
+     "document": "Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis",
+     "year": 2016,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Society of Endocrinology",
+     "short": "CSE",
+     "region": "china",
+     "document": "Chinese guideline for the diagnosis and treatment of hyperthyroidism and other causes of thyrotoxicosis",
+     "year": 2022,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "NG145 Thyroid disease: assessment and management",
+     "year": 2019,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world"
+   ]
+  },
+  {
+   "test": "TSH",
+   "disease": "Congenital Hypothyroidism",
+   "mesh_code": "D003409",
+   "role": [
+    "diagnosis",
+    "danger",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "European Society for Paediatric Endocrinology / European Reference Network on Rare Endocrine Conditions",
+     "short": "ESPE/Endo-ERN",
+     "region": "europe",
+     "document": "Congenital Hypothyroidism: consensus guidelines update",
+     "year": 2021,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Academy of Pediatrics",
+     "short": "AAP",
+     "region": "us",
+     "document": "Congenital Hypothyroidism: Screening and Management",
+     "year": 2023,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world",
+    "china"
+   ]
+  },
+  {
+   "test": "vitamin D (25-OH)",
+   "disease": "Vitamin D Deficiency",
+   "mesh_code": "D014808",
+   "role": [
+    "diagnosis",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "European Food Safety Authority",
+     "short": "EFSA",
+     "region": "europe",
+     "document": "Scientific opinion on dietary reference values for vitamin D",
+     "year": 2016,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Institute of Medicine (now National Academy of Medicine)",
+     "short": "IOM",
+     "region": "us",
+     "document": "Dietary Reference Intakes for Calcium and Vitamin D",
+     "year": 2011,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Endocrine Society",
+     "short": "ES",
+     "region": "us",
+     "document": "Evaluation, Treatment, and Prevention of Vitamin D Deficiency (cut-offs no longer endorsed in the 2024 guideline)",
+     "year": 2011,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Health Commission of China",
+     "short": "NHC",
+     "region": "china",
+     "document": "WS/T 677 Method for vitamin D deficiency screening",
+     "year": 2020,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Scientific Advisory Committee on Nutrition",
+     "short": "SACN",
+     "region": "GB",
+     "document": "Vitamin D and Health",
+     "year": 2016,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Royal Osteoporosis Society",
+     "short": "ROS",
+     "region": "GB",
+     "document": "Vitamin D and Bone Health: a practical clinical guideline for patient management",
+     "year": 2018,
+     "relation": "adopts the value of IOM",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world"
+   ]
+  },
+  {
+   "test": "vitamin D (25-OH)",
+   "disease": "Rickets",
+   "mesh_code": "D012279",
+   "role": [
+    "risk",
+    "diagnosis"
+   ],
+   "bodies": [
+    {
+     "name": "Global Consensus group on nutritional rickets",
+     "short": "Global Consensus",
+     "region": "world",
+     "document": "Global Consensus Recommendations on Prevention and Management of Nutritional Rickets",
+     "year": 2016,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Society for Paediatric Gastroenterology, Hepatology and Nutrition",
+     "short": "ESPGHAN",
+     "region": "europe",
+     "document": "Vitamin D in the healthy European paediatric population: position paper",
+     "year": 2013,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "us",
+    "china"
+   ]
+  },
+  {
+   "test": "calcium",
+   "disease": "Hyperparathyroidism, Primary",
+   "mesh_code": "D049950",
+   "role": [
+    "diagnosis",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "Fifth International Workshop on Primary Hyperparathyroidism",
+     "short": "Fifth International Workshop",
+     "region": "world",
+     "document": "Evaluation and Management of Primary Hyperparathyroidism: summary statement and guidelines",
+     "year": 2022,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Association of Endocrine Surgeons",
+     "short": "AAES",
+     "region": "us",
+     "document": "Guidelines for Definitive Management of Primary Hyperparathyroidism",
+     "year": 2016,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Society of Osteoporosis and Bone Mineral Research",
+     "short": "CSOBMR",
+     "region": "china",
+     "document": "Guideline for the diagnosis and treatment of primary hyperparathyroidism",
+     "year": 2014,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "NG132 Hyperparathyroidism (primary): diagnosis, assessment and initial management",
+     "year": 2019,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "europe"
+   ]
+  },
+  {
+   "test": "calcium",
+   "disease": "Hypercalcemia",
+   "mesh_code": "D006934",
+   "role": [
+    "danger",
+    "diagnosis"
+   ],
+   "bodies": [
+    {
+     "name": "Endocrine Society",
+     "short": "ES",
+     "region": "us",
+     "document": "Treatment of Hypercalcemia of Malignancy in Adults: clinical practice guideline",
+     "year": 2023,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Society for Endocrinology",
+     "short": "SfE",
+     "region": "GB",
+     "document": "Emergency guidance: acute hypercalcaemia in adult patients",
+     "year": 2016,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world",
+    "europe",
+    "china"
+   ]
+  },
+  {
+   "test": "calcium",
+   "disease": "Hypocalcemia",
+   "mesh_code": "D006996",
+   "role": [
+    "danger",
+    "diagnosis"
+   ],
+   "bodies": [
+    {
+     "name": "Society for Endocrinology",
+     "short": "SfE",
+     "region": "GB",
+     "document": "Emergency guidance: emergency management of acute hypocalcaemia in adult patients",
+     "year": 2016,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world",
+    "europe",
+    "us",
+    "china"
+   ]
+  },
+  {
+   "test": "potassium",
+   "disease": "Hyperkalemia",
+   "mesh_code": "D006947",
+   "role": [
+    "diagnosis",
+    "danger",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "Kidney Disease: Improving Global Outcomes",
+     "short": "KDIGO",
+     "region": "world",
+     "document": "Potassium homeostasis and management of dyskalemia in kidney diseases: Controversies Conference conclusions",
+     "year": 2020,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Resuscitation Council",
+     "short": "ERC",
+     "region": "europe",
+     "document": "Guidelines: cardiac arrest in special circumstances",
+     "year": 2021,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Heart Association",
+     "short": "AHA",
+     "region": "us",
+     "document": "Guidelines for CPR and Emergency Cardiovascular Care: special circumstances",
+     "year": 2020,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Society of Nephrology",
+     "short": "CSN",
+     "region": "china",
+     "document": "Expert consensus on the management of serum potassium in patients with chronic kidney disease",
+     "year": 2020,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "UK Kidney Association",
+     "short": "UKKA",
+     "region": "GB",
+     "document": "Clinical Practice Guidelines: Treatment of Acute Hyperkalaemia in Adults",
+     "year": 2020,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": []
+  },
+  {
+   "test": "potassium",
+   "disease": "Hypokalemia",
+   "mesh_code": "D007008",
+   "role": [
+    "diagnosis",
+    "danger"
+   ],
+   "bodies": [
+    {
+     "name": "European Resuscitation Council",
+     "short": "ERC",
+     "region": "europe",
+     "document": "Guidelines: cardiac arrest in special circumstances",
+     "year": 2021,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world",
+    "us",
+    "china"
+   ]
+  },
+  {
+   "test": "sodium",
+   "disease": "Hyponatremia",
+   "mesh_code": "D007010",
+   "role": [
+    "diagnosis",
+    "danger",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "European Society of Intensive Care Medicine / European Society of Endocrinology / European Renal Association - European Dialysis and Transplant Association",
+     "short": "ESICM/ESE/ERA-EDTA",
+     "region": "europe",
+     "document": "Clinical practice guideline on diagnosis and treatment of hyponatraemia",
+     "year": 2014,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Hyponatremia Expert Panel (United States)",
+     "short": "Expert Panel",
+     "region": "us",
+     "document": "Diagnosis, evaluation, and treatment of hyponatremia: expert panel recommendations",
+     "year": 2013,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Society for Endocrinology",
+     "short": "SfE",
+     "region": "GB",
+     "document": "Emergency guidance: emergency management of severe symptomatic hyponatraemia in adult patients",
+     "year": 2016,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world",
+    "china"
+   ]
+  },
+  {
+   "test": "high-sensitivity CRP",
+   "disease": "Cardiovascular Diseases",
+   "mesh_code": "D002318",
+   "role": [
+    "risk"
+   ],
+   "bodies": [
+    {
+     "name": "European Society of Cardiology / European Atherosclerosis Society",
+     "short": "ESC/EAS",
+     "region": "europe",
+     "document": "Focused update of the guidelines for the management of dyslipidaemias",
+     "year": 2025,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Heart Association / Centers for Disease Control and Prevention",
+     "short": "AHA/CDC",
+     "region": "us",
+     "document": "Markers of Inflammation and Cardiovascular Disease: statement for healthcare professionals",
+     "year": 2003,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American College of Cardiology / American Heart Association",
+     "short": "ACC/AHA",
+     "region": "us",
+     "document": "Guideline on the Primary Prevention of Cardiovascular Disease",
+     "year": 2019,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Society of Cardiology",
+     "short": "CSC",
+     "region": "china",
+     "document": "Chinese guideline on the primary prevention of cardiovascular diseases",
+     "year": 2020,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world"
+   ]
+  },
+  {
+   "test": "homocysteine",
+   "disease": "Homocystinuria",
+   "mesh_code": "D006712",
+   "role": [
+    "diagnosis",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "European Network and Registry for Homocystinurias and Methylation Defects",
+     "short": "E-HOD",
+     "region": "europe",
+     "document": "Guidelines for the diagnosis and management of cystathionine beta-synthase deficiency",
+     "year": 2017,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world",
+    "us",
+    "china"
+   ]
+  },
+  {
+   "test": "homocysteine",
+   "disease": "Hyperhomocysteinemia",
+   "mesh_code": "D020138",
+   "role": [
+    "diagnosis",
+    "risk"
+   ],
+   "bodies": [
+    {
+     "name": "Writing Group of the Chinese Guidelines for the Management of Hypertension",
+     "short": "Chinese Hypertension Guidelines",
+     "region": "china",
+     "document": "Chinese guidelines for prevention and treatment of hypertension",
+     "year": 2018,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world",
+    "europe",
+    "us"
+   ]
+  },
+  {
+   "test": "PSA",
+   "disease": "Prostatic Neoplasms",
+   "mesh_code": "D011471",
+   "role": [
+    "risk",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "European Association of Urology",
+     "short": "EAU",
+     "region": "europe",
+     "document": "EAU-EANM-ESTRO-ESUR-ISUP-SIOG Guidelines on Prostate Cancer",
+     "year": 2024,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Urological Association / Society of Urologic Oncology",
+     "short": "AUA/SUO",
+     "region": "us",
+     "document": "Early Detection of Prostate Cancer: guideline",
+     "year": 2023,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Comprehensive Cancer Network",
+     "short": "NCCN",
+     "region": "us",
+     "document": "Clinical Practice Guidelines in Oncology: Prostate Cancer Early Detection",
+     "year": 2024,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Society of Clinical Oncology",
+     "short": "CSCO",
+     "region": "china",
+     "document": "Guidelines for prostate cancer",
+     "year": 2023,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "NG12 Suspected cancer: recognition and referral",
+     "year": 2015,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Deutsche Gesellschaft für Urologie (German Guideline Program in Oncology)",
+     "short": "DGU",
+     "region": "DE",
+     "document": "S3-Leitlinie Prostatakarzinom",
+     "year": 2021,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world"
+   ]
+  },
+  {
+   "test": "total testosterone",
+   "disease": "Hypogonadism",
+   "mesh_code": "D007006",
+   "role": [
+    "diagnosis",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "International Society for Sexual Medicine",
+     "short": "ISSM",
+     "region": "world",
+     "document": "Process of care for the assessment and management of testosterone deficiency in adult men",
+     "year": 2015,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European Association of Urology",
+     "short": "EAU",
+     "region": "europe",
+     "document": "Guidelines on Sexual and Reproductive Health",
+     "year": 2024,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Endocrine Society",
+     "short": "ES",
+     "region": "us",
+     "document": "Testosterone Therapy in Men With Hypogonadism: clinical practice guideline",
+     "year": 2018,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Urological Association",
+     "short": "AUA",
+     "region": "us",
+     "document": "Evaluation and Management of Testosterone Deficiency: guideline",
+     "year": 2018,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "British Society for Sexual Medicine",
+     "short": "BSSM",
+     "region": "GB",
+     "document": "Guidelines on adult testosterone deficiency",
+     "year": 2017,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "china"
+   ]
+  },
+  {
+   "test": "total testosterone",
+   "disease": "Prostatic Neoplasms, Castration-Resistant",
+   "mesh_code": "D064129",
+   "role": [
+    "diagnosis",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "European Association of Urology",
+     "short": "EAU",
+     "region": "europe",
+     "document": "EAU-EANM-ESTRO-ESUR-ISUP-SIOG Guidelines on Prostate Cancer",
+     "year": 2024,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Urological Association / Society of Urologic Oncology",
+     "short": "AUA/SUO",
+     "region": "us",
+     "document": "Advanced Prostate Cancer: guideline",
+     "year": 2020,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Society of Clinical Oncology",
+     "short": "CSCO",
+     "region": "china",
+     "document": "Guidelines for prostate cancer",
+     "year": 2023,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "world"
+   ]
+  },
+  {
+   "test": "IGF-1",
+   "disease": "Acromegaly",
+   "mesh_code": "D000172",
+   "role": [
+    "diagnosis",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "Acromegaly Consensus Group",
+     "short": "Acromegaly Consensus Group",
+     "region": "world",
+     "document": "Consensus on criteria for acromegaly diagnosis and remission",
+     "year": 2024,
+     "relation": "own value",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Endocrine Society",
+     "short": "ES",
+     "region": "us",
+     "document": "Acromegaly: clinical practice guideline",
+     "year": 2014,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "China Pituitary Adenoma Specialist Council",
+     "short": "CPASC",
+     "region": "china",
+     "document": "Chinese consensus on the diagnosis and treatment of acromegaly",
+     "year": 2021,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "europe"
+   ]
+  },
+  {
+   "test": "vitamin B12",
+   "disease": "Vitamin B 12 Deficiency",
+   "mesh_code": "D014806",
+   "role": [
+    "diagnosis"
+   ],
+   "bodies": [
+    {
+     "name": "World Health Organization",
+     "short": "WHO",
+     "region": "world",
+     "document": "Conclusions of a WHO Technical Consultation on folate and vitamin B12 deficiencies",
+     "year": 2008,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "NG239 Vitamin B12 deficiency in over 16s: diagnosis and management",
+     "year": 2024,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "British Society for Haematology",
+     "short": "BSH",
+     "region": "GB",
+     "document": "Guidelines for the diagnosis and treatment of cobalamin and folate disorders",
+     "year": 2014,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "europe",
+    "us",
+    "china"
+   ]
+  },
+  {
+   "test": "platelets",
+   "disease": "Purpura, Thrombocytopenic, Idiopathic",
+   "mesh_code": "D016553",
+   "role": [
+    "diagnosis",
+    "danger",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "International Consensus Group on immune thrombocytopenia",
+     "short": "ICR",
+     "region": "world",
+     "document": "Updated international consensus report on the investigation and management of primary immune thrombocytopenia",
+     "year": 2019,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American Society of Hematology",
+     "short": "ASH",
+     "region": "us",
+     "document": "Guidelines for immune thrombocytopenia",
+     "year": 2019,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Society of Hematology, Chinese Medical Association",
+     "short": "CSH",
+     "region": "china",
+     "document": "Chinese guideline on the diagnosis and management of adult primary immune thrombocytopenia",
+     "year": 2020,
+     "relation": "not known",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Deutsche Gesellschaft für Hämatologie und Medizinische Onkologie",
+     "short": "DGHO",
+     "region": "DE",
+     "document": "Onkopedia-Leitlinie Immunthrombozytopenie",
+     "year": 2021,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Haute Autorité de Santé",
+     "short": "HAS",
+     "region": "FR",
+     "document": "Protocole national de diagnostic et de soins: purpura thrombopénique immunologique",
+     "year": 2017,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "europe"
+   ]
+  },
+  {
+   "test": "platelets",
+   "disease": "Thrombocythemia, Essential",
+   "mesh_code": "D013920",
+   "role": [
+    "diagnosis",
+    "follow_up"
+   ],
+   "bodies": [
+    {
+     "name": "World Health Organization / International Agency for Research on Cancer",
+     "short": "WHO/IARC",
+     "region": "world",
+     "document": "WHO Classification of Haematolymphoid Tumours, 5th edition",
+     "year": 2022,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "European LeukemiaNet",
+     "short": "ELN",
+     "region": "europe",
+     "document": "Philadelphia chromosome-negative classical myeloproliferative neoplasms: revised management recommendations",
+     "year": 2018,
+     "relation": "adopts the value of WHO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Comprehensive Cancer Network",
+     "short": "NCCN",
+     "region": "us",
+     "document": "Clinical Practice Guidelines in Oncology: Myeloproliferative Neoplasms",
+     "year": 2024,
+     "relation": "adopts the value of WHO and the International Consensus Classification",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Society of Hematology, Chinese Medical Association",
+     "short": "CSH",
+     "region": "china",
+     "document": "Chinese expert consensus on the diagnosis and treatment of essential thrombocythemia",
+     "year": 2016,
+     "relation": "adopts the value of WHO",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": []
+  },
+  {
+   "test": "platelets",
+   "disease": "Pre-Eclampsia",
+   "mesh_code": "D011225",
+   "role": [
+    "diagnosis",
+    "danger"
+   ],
+   "bodies": [
+    {
+     "name": "International Society for the Study of Hypertension in Pregnancy",
+     "short": "ISSHP",
+     "region": "world",
+     "document": "Classification, diagnosis and management recommendations for international practice",
+     "year": 2021,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "American College of Obstetricians and Gynecologists",
+     "short": "ACOG",
+     "region": "us",
+     "document": "Practice Bulletin 222: Gestational Hypertension and Preeclampsia",
+     "year": 2020,
+     "relation": "own value",
+     "sure": "sure",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "Chinese Society of Obstetrics and Gynecology, Chinese Medical Association",
+     "short": "CSOG",
+     "region": "china",
+     "document": "Diagnosis and treatment of hypertension and pre-eclampsia in pregnancy: a clinical practice guideline in China",
+     "year": 2020,
+     "relation": "not known",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    },
+    {
+     "name": "National Institute for Health and Care Excellence",
+     "short": "NICE",
+     "region": "GB",
+     "document": "NG133 Hypertension in pregnancy: diagnosis and management",
+     "year": 2019,
+     "relation": "adopts the value of ISSHP",
+     "sure": "probable",
+     "state": "draft",
+     "confirmed_by": null
+    }
+   ],
+   "gaps": [
+    "europe"
+   ]
+  }
+ ]
+}

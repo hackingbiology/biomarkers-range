@@ -100,6 +100,7 @@ The skill does not start from zero. For each marker a program builds a **dossier
 | **Compounds** that Evipedia ties to this test, with the reason (goal of the treatment or safety check) | `imports/evipedia-tests.csv` | imported |
 | **How much a supplement moves it**, from trials | LifeFrom, supplement effects, 212 estimates | to import |
 | How much it moves by itself | LifeFrom, biological variation | to import |
+| **From the test to its diseases, to the bodies that set the limit** ([#9](https://github.com/hackingbiology/biomarkers-range/issues/9), [table](../knowledge/diseases.md)) | AI from memory, names checked in MeSH; each link to be confirmed in a document | draft |
 | **Primary diseases** that change the value, the goal or the measurement | guidelines, one row for each with its quotation | to do |
 | Medicines that disturb the measurement | labels (FDA DailyMed, EMA) | to do |
 | What earlier reviews got wrong | audits | from the first review |
