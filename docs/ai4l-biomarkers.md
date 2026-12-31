@@ -79,6 +79,23 @@ So a famous person can be W4 and E4, and a law can be W1 and E3. The reader sees
 - An AI does not give the same words twice. So what must be the same is the **rows**, and we publish how many are in three runs.
 - One command repeats a review, one compares two. Who repeats it and finds something else opens an issue.
 
+## 4c. Every taxonomy has its own questions
+Decided by Fabio on 2026-12-31. A table of names is not enough: for each one there is a prompt, filled by a program, that any AI can answer. The skill calls them; it does not invent its own searches.
+
+| Taxonomy | Question about | Where |
+|---|---|---|
+| Country | which national documents exist | `method/search/` |
+| Test to diseases to bodies | who sets the limit | `method/direct/diseases.md` |
+| Steps from normal to disease | which mild forms exist | `method/direct/stages.md` |
+| **Test, disease and place together** | **which values, for whom, own or copied** | `method/specific/` |
+| Test | usual, optimal and special values | `method/ask/` |
+| Person | what a scientist, doctor or influencer calls optimal | `method/direct/optimal.md`; one for each person to do (#7) |
+| Compound and test | what a medicine or supplement does to it | to do |
+
+Each comes in two ways, both kept: `memory`, cheap, for names and words to search; `web`, for rows with their quotation. **The two are compared**: what the AI remembers and the web does not confirm is a lead still open; what the web finds and memory did not know measures how far we can trust it.
+
+A new taxonomy enters the project only with its question, its checking program and one real trial.
+
 ## 5. What the program does, and what the AI does
 | Program | AI |
 |---|---|
