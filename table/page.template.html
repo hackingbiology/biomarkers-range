@@ -16,7 +16,6 @@ p{margin:0;max-width:66ch}.soft{color:var(--soft)}a{color:var(--teal)}
 button,select{font:500 16px/1.2 var(--ff);min-height:44px;padding:8px 13px;border-radius:6px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer;max-width:100%}
 button[aria-pressed="true"]{background:var(--teal);color:var(--onteal);border-color:var(--teal)}
 :is(button,select,a,summary):focus-visible{outline:3px solid var(--teal);outline-offset:2px}
-.lang{display:flex;gap:8px}
 .pick{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .wrap{gap:32px}label{font-weight:500}.pick>div{display:grid;gap:4px;min-width:0}
 .place{border-top:2px solid var(--teal);padding-top:12px;display:grid;gap:0}
@@ -30,22 +29,13 @@ summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var
 <style>.bh{border-bottom:1px solid var(--line);background:var(--bg)}.bh nav{max-width:1080px;margin:0 auto;padding:0 16px;display:flex;flex-wrap:wrap;align-items:center;gap:0 20px;font:400 17px/1.2 var(--ff)}.bh a{color:var(--ink);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;gap:8px}.bh a:hover{color:var(--teal)}.bh a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}.bh .b{font-size:20px;letter-spacing:.04em;margin-right:auto}.bh svg{width:22px;height:22px}</style>
 <div class="bh"><nav aria-label="biohack.it"><a class="b" href="https://biohack.it/"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="42" r="26" fill="none" stroke="currentColor" stroke-width="8"/><rect x="20" y="80" width="60" height="8" rx="1.5" fill="var(--teal)"/></svg>BIOHACK.IT</a><a href="https://hackingbiology.github.io/biomarkers-range/">Biomarkers Range</a><a href="https://biohack.it/log/">Dev log</a><a href="https://github.com/hackingbiology/biomarkers-range">GitHub</a></nav></div>
 <div class="wrap">
-<header><div class="lang"><button id="it">Italiano</button><button id="en">English</button></div><h1 data-t="h1"></h1><p data-t="lead"></p><p class="soft" data-t="warn"></p></header>
+<header><h1 data-t="h1"></h1><p data-t="lead"></p><p class="soft" data-t="warn"></p></header>
 <section><div class="pick"><div><label for="test" data-t="l1"></label><select id="test"></select></div><div><label for="kind" data-t="l2"></label><select id="kind"></select></div><div><label for="place" data-t="l3"></label><select id="place"></select></div></div><p id="say" aria-live="polite"></p><div id="rows" style="display:grid;gap:28px"></div></section>
 <section><h2 data-t="h2"></h2><p data-t="two"></p><ul class="k" id="levels"></ul><p data-t="conv"></p></section>
 </div>
 <script>
 /*DATA*/
-const T={it:{h1:"Ogni valore, con chi lo dice",lead:"Per ogni esame: tutti i valori trovati, uno accanto all'altro. Prima il mondo, poi Europa, Stati Uniti, Cina e i singoli Paesi.",
-warn:"Righe raccolte da un'AI. Un programma ha ritrovato ogni citazione nella fonte, ma nessuna persona le ha ancora controllate. Non serve a giudicare i propri esami. Destinatari e citazioni restano nella lingua originale o in inglese.",
-l1:"Esame",l2:"Tipo di valore",l3:"Luogo",all:"Tutti",whom:"Per chi",src:"Citazione e fonte",open:"Apri la fonte",int:"Interessi",copy:"Preso da",
-kind:{reference_interval:"Valori usuali nei sani",decision_limit:"Limiti per una decisione",optimal:"Chiamati ottimali",context_limit:"Limiti per una situazione",context_effect:"Che cosa sposta il valore",population_percentiles:"Distribuzione nella popolazione"},
-step:{normal:"normale",high_normal:"alto ma normale",mild:"forma lieve",risk_factor:"fattore di rischio",disease:"malattia",danger:"pericolo",goal:"obiettivo di cura"},
-place:{WORLD:"Mondo",EU:"Europa",US:"Stati Uniti",CN:"Cina","not stated":"Luogo non indicato"},
-W:{W1:"Legge o ente di uno Stato",W2:"Società medica o ente internazionale",W3:"Studio scientifico",W4:"Persona nota",W5:"Laboratorio, azienda o progetto"},E:{E1:"Più sperimentazioni su persone",E2:"Studio nel tempo o una sperimentazione",E3:"Misurato su persone sane",E4:"Opinione, o non lo dice"},
-who:"Chi lo dice",on:"Su che cosa si basa",h2:"Due livelli, mai un voto solo",two:"Un ente ufficiale può dare un valore basato su un'opinione, e uno studio piccolo può misurarlo bene. Per questo i livelli restano separati e non si sommano. Li assegna un programma con una regola scritta.",conv:"Il segno ≈ è la conversione a un'unica unità, calcolata da un programma: il valore stampato nella fonte è quello sopra. Non convertiamo ciò che richiede un'ipotesi, per esempio Lp(a) da mg a nmol.",
-m:"uomini",f:"donne",age:(a,b)=>a!=null&&b!=null?`${a}–${b} anni`:a!=null?`da ${a} anni`:b!=null?`fino a ${b} anni`:"",un:"sotto",le:"fino a",ov:"sopra",ge:"da",none:"nessun limite",say:(n,l,p)=>`${n} valori.${l?` Altri ${l} esclusi: il programma non ha ritrovato la citazione o i numeri.`:""}${p?"":" La revisione dell'AI ha ancora osservazioni aperte su questo esame."}`},
-en:{h1:"Every value, with who says it",lead:"For each test: all the values found, side by side. First the world, then Europe, the United States, China and single countries.",
+const T={en:{h1:"Every value, with who says it",lead:"For each test: all the values found, side by side. First the world, then Europe, the United States, China and single countries.",
 warn:"Rows collected by an AI. A program found each quotation again in its source, but no person has checked them yet. Do not use this to judge your own tests.",
 l1:"Test",l2:"Kind of value",l3:"Place",all:"All",whom:"For whom",src:"Quotation and source",open:"Open the source",int:"Interests",copy:"Taken from",
 kind:{reference_interval:"Usual values of healthy people",decision_limit:"Limits for a decision",optimal:"Called optimal",context_limit:"Limits for a situation",context_effect:"What moves the value",population_percentiles:"Distribution in the population"},
@@ -55,16 +45,16 @@ W:{W1:"Law or body of a state",W2:"Medical society or international body",W3:"Sc
 who:"Who says it",on:"What it rests on",h2:"Two levels, never one mark",two:"An official body can give a value that rests on opinion, and a small study can measure it well. So the two levels stay apart and are never added up. A program assigns them with a written rule.",conv:"The sign ≈ is the conversion to one unit, computed by a program: the value printed in the source is the one above it. What needs an assumption is not converted, for example Lp(a) from mg to nmol.",
 m:"men",f:"women",age:(a,b)=>a!=null&&b!=null?`${a}–${b} years`:a!=null?`from ${a} years`:b!=null?`up to ${b} years`:"",un:"below",le:"up to",ov:"above",ge:"from",none:"no limit",say:(n,l,p)=>`${n} values.${l?` Another ${l} left out: the program did not find the quotation or the numbers again.`:""}${p?"":" The AI audit still has open remarks on this test."}`}};
 const $=x=>document.getElementById(x),h=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-let L=(navigator.language||"en").toLowerCase().startsWith("it")?"it":"en";const S={test:DATA.some(t=>t.id==="apob")?"apob":DATA[0].id,kind:"",place:""};
+let L="en";const S={test:DATA.some(t=>t.id==="apob")?"apob":DATA[0].id,kind:"",place:""};
 const place=r=>{if(T[L].place[r])return T[L].place[r];try{return new Intl.DisplayNames([L],{type:"region"}).of(r)}catch{return r}},
-num=(r,t)=>{const a=r.low,b=r.high,o=x=>L==="it"?String(x).replace(".",","):x;if(a!=null&&b!=null)return a===b?o(a):`${r.low_included===false?"> ":""}${o(a)} – ${r.high_included===false?"< ":""}${o(b)}`;if(a!=null)return`${r.low_included===false?t.ov:t.ge} ${o(a)}`;if(b!=null)return`${r.high_included===false?t.un:t.le} ${o(b)}`;return t.none},
+num=(r,t)=>{const a=r.low,b=r.high,o=x=>x;if(a!=null&&b!=null)return a===b?o(a):`${r.low_included===false?"> ":""}${o(a)} – ${r.high_included===false?"< ":""}${o(b)}`;if(a!=null)return`${r.low_included===false?t.ov:t.ge} ${o(a)}`;if(b!=null)return`${r.high_included===false?t.un:t.le} ${o(b)}`;return t.none},
 opts=(e,list,v)=>{$(e).innerHTML=list.map(([k,x])=>`<option value="${h(k)}">${h(x)}</option>`).join("");$(e).value=v;if($(e).selectedIndex<0){$(e).selectedIndex=0}S[e]=$(e).value};
-function draw(){const t=T[L];document.documentElement.lang=L;document.title=t.h1;document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t[e.dataset.t]);["it","en"].forEach(x=>$(x).setAttribute("aria-pressed",x===L));
-opts("test",DATA.map(d=>[d.id,d.name[L==="it"?0:1]]).sort((a,b)=>a[1].localeCompare(b[1])),S.test);const d=DATA.find(x=>x.id===S.test);
+function draw(){const t=T[L];document.documentElement.lang=L;document.title=t.h1;document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t[e.dataset.t]);
+opts("test",DATA.map(d=>[d.id,d.name[1]]).sort((a,b)=>a[1].localeCompare(b[1])),S.test);const d=DATA.find(x=>x.id===S.test);
 opts("kind",[["",t.all],...Object.entries(t.kind).filter(([k])=>d.rows.some(r=>r.kind===k))],S.kind);opts("place",[["",t.all],...[...new Set(d.rows.map(r=>r.region))].map(r=>[r,place(r)])],S.place);
 const rows=d.rows.filter(r=>(!S.kind||r.kind===S.kind)&&(!S.place||r.region===S.place));$("say").textContent=t.say(rows.length,d.left_out,d.passed);
 $("rows").innerHTML=[...new Set(rows.map(r=>r.region))].map(g=>`<div class="place"><h2>${h(place(g))}</h2>${rows.filter(r=>r.region===g).map(r=>{const who=[r.sex==="male"?t.m:r.sex==="female"?t.f:"",t.age(r.age_from,r.age_to),/^not stated/i.test(r.ancestry||"")?"":r.ancestry].filter(Boolean).join(", ");
 return`<div class="v"><div class="n">${h(num(r,t))}<small>${h(r.unit)}</small>${r.cu?`<small>≈ ${h(num({low:r.cl,high:r.ch,low_included:r.low_included,high_included:r.high_included},t))} ${h(r.cu)}</small>`:""}</div><div><b>${h(r.said_by)}</b>${r.year?`, ${r.year}`:""}<br>${h(t.kind[r.kind])}${r.step?`: ${h(t.step[r.step]||r.step)}`:""}<br><span class="soft">${t.whom}: ${h([who,r.for_whom].filter(Boolean).join(". "))}</span><details><summary>${t.src}</summary><blockquote>${h(r.quote)}</blockquote><p>${h(r.document)}</p>${/^adopts/.test(r.relation||"")?`<p>${t.copy}: ${h(r.relation.replace(/^adopts:? ?/,""))}</p>`:""}${r.interests?`<p>${t.int}: ${h(r.interests)}</p>`:""}${/^https?:/.test(r.url||"")?`<p><a href="${h(r.url)}">${t.open}</a></p>`:""}</details></div><div class="lv">${t.who}: <b>${t.W[r.W]}</b><br>${t.on}: <b>${t.E[r.E]}</b></div></div>`}).join("")}</div>`).join("");
 $("levels").innerHTML=`<li><b>${t.who}:</b> ${Object.values(t.W).join("; ")}.</li><li><b>${t.on}:</b> ${Object.values(t.E).join("; ")}.</li>`}
-["test","kind","place"].forEach(e=>$(e).onchange=()=>{S[e]=$(e).value;draw()});$("it").onclick=()=>{L="it";draw()};$("en").onclick=()=>{L="en";draw()};draw();
+["test","kind","place"].forEach(e=>$(e).onchange=()=>{S[e]=$(e).value;draw()});draw();
 </script>

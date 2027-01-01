@@ -2,7 +2,7 @@
 
 The method of Biomarkers Range, what we have today and what is missing. The numbers on this page are taken from the data of the project.
 
-Written by `scripts/overview.py`; the same page, also in Italian: https://hackingbiology.github.io/biomarkers-range/how/
+Written by `scripts/overview.py`; the same page: https://hackingbiology.github.io/biomarkers-range/how/
 
 ## The problem
 

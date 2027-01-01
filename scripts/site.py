@@ -28,7 +28,7 @@ def main() -> int:
     used = sum(i["use"] == "in use" for i in inventory)
     reviews = tests()
     parts = [
-        ("How it works", "how/", "Present state", "The method, from the search to the final value: kinds of value, mild steps before a disease, what each organisation says, differences within Europe, what is not solid yet. Also in Italian.", "Read the explanation"),
+        ("How it works", "how/", "Present state", "The method, from the search to the final value: kinds of value, mild steps before a disease, what each organisation says, differences within Europe, what is not solid yet.", "Read the explanation"),
         ("European Union", "eu/", "First version", f"Who has reference values, where they come from, how much they differ. 27 countries: {lists} with a national list, {none} where we found nothing. {len(comparison)} comparisons.", "Open the page"),
         ("Every value, every source", "table/", "First version", f"{sum(len(t['rows']) for t in reviews)} values for {len(reviews)} tests, side by side: who says it, for whom, what it rests on, with the quotation. World, Europe, United States, China, then single countries. Not read by a person yet.", "Open the table"),
         ("Catalog of values", f"{REPO}/blob/main/catalog/README.md", "Growing", f"{len(rows)} values for {len({r['measure'] for r in rows})} tests, each with who says it and for whom.", "Open the catalog"),

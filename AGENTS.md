@@ -4,6 +4,7 @@ Read [METHOD](docs/METHOD.md), [GOALS](docs/GOALS.md) and [REPRODUCIBILITY](docs
 
 - **One GitHub issue for each piece of work**, opened before starting. Commits name it.
 - **Say it in plain words.** If a reader would notice the change, the commit message has the line `News: Title — one plain sentence`: it enters the dev log of [biohack.it](https://biohack.it/log/), which this project is part of.
+- **English only**: pages, documents, commits. The three languages (English, Italian, Chinese) are for the software of biohack.it alone.
 - **One story.** This project answers, for biohack.it, which value is normal or optimal, for whom and who says so. Home page, README and the texts of biohack.it say it the same way.
 - **Edit only** `rows/`, `sources/`, `measures/`, `imports/PINS.json`, `docs/`, `method/`, `scripts/`. `catalog/` and `imports/*.json` are written by programs.
 - **Before a commit**: `make all`. A row whose number is not extracted from the source is not added, except a scanned page, marked `image`.

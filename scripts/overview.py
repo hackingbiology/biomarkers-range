@@ -3,7 +3,7 @@
 # Biomarkers Range — open catalog of reference and optimal values
 # Copyright (C) 2026 Associazione Hacking Biology — https://biohack.it
 # Full license text: https://www.gnu.org/licenses/agpl-3.0.html
-"""The project explained, with its present state: how/index.html (Italian and English) and docs/HOW-IT-WORKS.md (English).
+"""The project explained, with its present state: how/index.html (English; the Italian words in how/words.json are not published) and docs/HOW-IT-WORKS.md (English).
 
 The words are in how/words.json. Every number and every table of values is taken from the data. ``--check`` for CI.
 """
@@ -181,12 +181,11 @@ def body(sections: list[dict], lang: int, known: dict) -> tuple[str, str]:
 
 def main() -> int:
     words, known = load("how/words.json"), facts()
-    parts = [body(words["sections"], lang, known) for lang in (0, 1)]
-    head = [(inline(fill(words["title"][i], known)), inline(fill(words["lead"][i], known))) for i in (0, 1)]
+    sections, plain = body(words["sections"], 1, known)
+    title, lead = (inline(fill(words[k][1], known)) for k in ("title", "lead"))
     page = (ROOT / "how/template.html").read_text(encoding="utf-8")
-    for i, code in enumerate(("it", "en")):
-        page = page.replace("{{" + code + "}}", f"<header><h1>{head[i][0]}</h1><p>{head[i][1]}</p></header>\n{parts[i][0]}")
-    text = f"# {fill(words['title'][1], known)}\n\n{fill(words['lead'][1], known)}\n\nWritten by `scripts/overview.py`; the same page, also in Italian: https://hackingbiology.github.io/biomarkers-range/how/\n\n{parts[1][1]}"
+    page = page.replace("{{en}}", f"<header><h1>{title}</h1><p>{lead}</p></header>\n{sections}")
+    text = f"# {fill(words['title'][1], known)}\n\n{fill(words['lead'][1], known)}\n\nWritten by `scripts/overview.py`; the same page: https://hackingbiology.github.io/biomarkers-range/how/\n\n{plain}"
     text = re.sub(r"\]\((?!http)([^)]+)\)", r"](../\1)", text)
     files = {ROOT / "how/index.html": page, ROOT / "docs/HOW-IT-WORKS.md": text}
     if "--check" in sys.argv:

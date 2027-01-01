@@ -138,7 +138,7 @@ def main() -> int:
         raise ValueError("27 countries of the Union and 3 of the European Economic Area")
     comparison = compare(values)
     page = (EU / "page.template.html").read_text(encoding="utf-8").replace("/*DATA*/", "const DATA=" + json.dumps({"countries": countries, "comparison": comparison, "documents": documents}, ensure_ascii=False).replace("</", "<\\/") + ";")
-    page = '<!doctype html>\n<html lang="it">\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n' + page
+    page = '<!doctype html>\n<html lang="en">\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n' + page
     files = {"comparison.json": dump(comparison), "README.md": readme(countries, comparison, documents), "index.html": page}
     if "--check" in sys.argv:
         old = [n for n, t in files.items() if not (EU / n).exists() or (EU / n).read_text(encoding="utf-8") != t]
