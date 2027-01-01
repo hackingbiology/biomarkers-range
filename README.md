@@ -4,6 +4,8 @@
 
 A laboratory report prints one range. Behind it there are many: official standards that differ by country, limits that name a disease, values that researchers link to a longer life, goals that experts defend. This project puts them side by side, by sex, age and situation, and lets anybody take each number again from its source.
 
+This is the part of [biohack.it](https://biohack.it) that deals with values. On biohack.it a person writes down what they take and do, measures the effect and shares it ([code](https://github.com/hackingbiology/biohackit)); here we find out what each measure is compared with. Anyone else can use the catalog too. The work on both is told in one [register, day by day](https://biohack.it/log/).
+
 **We do not choose the numbers. We choose a [method](docs/METHOD.md), declared before looking at them, and each row says which rules brought it here.**
 
 > **Not medical advice.** First days of the project: nothing has been reviewed by a person with medical training yet. Rows say `draft` or `imported`.

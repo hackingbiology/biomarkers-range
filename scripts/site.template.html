@@ -14,9 +14,12 @@ h1{font-size:clamp(32px,6vw,46px);line-height:1.1;font-weight:600;margin:0}h2{fo
 ul{list-style:none;margin:0;padding:0}li{border-top:1px solid var(--line);padding:20px 0;display:grid;gap:6px}li div{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center}
 .s{font-size:15px;background:var(--tint);border-radius:4px;padding:1px 9px}a{color:var(--teal)}li>a{font-weight:500;min-height:44px;display:inline-flex;align-items:center;justify-self:start}a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
 </style>
+<style>.bh{border-bottom:1px solid var(--line);background:var(--bg)}.bh nav{max-width:1080px;margin:0 auto;padding:0 16px;display:flex;flex-wrap:wrap;align-items:center;gap:0 20px;font:400 17px/1.2 var(--ff)}.bh a{color:var(--ink);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;gap:8px}.bh a:hover{color:var(--teal)}.bh a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}.bh .b{font-size:20px;letter-spacing:.04em;margin-right:auto}.bh svg{width:22px;height:22px}</style>
+<div class="bh"><nav aria-label="biohack.it"><a class="b" href="https://biohack.it/"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="42" r="26" fill="none" stroke="currentColor" stroke-width="8"/><rect x="20" y="80" width="60" height="8" rx="1.5" fill="var(--teal)"/></svg>BIOHACK.IT</a><a href="https://hackingbiology.github.io/biomarkers-range/">Biomarkers Range</a><a href="https://biohack.it/log/">Register</a><a href="https://github.com/hackingbiology/biomarkers-range">GitHub</a></nav></div>
 <main>
 <h1>Biomarkers Range</h1>
 <p>What is a normal value, and what is an optimal one? It depends on who says it, for whom, and in which country. We collect the answers with their source, and we do not choose between them.</p>
+<p>This is the part of <a href="https://biohack.it">biohack.it</a> that deals with values. There a person writes down what they take and do, measures the effect and shares it; here we find out what each measure is compared with. The work on both is told in one <a href="https://biohack.it/log/">register, day by day</a>.</p>
 <p class="soft">Work in progress. Programs and AIs do the reading; people have not checked all of it yet. Not medical advice: for your own tests, the interval printed on your report is the one that counts.</p>
 <ul>
 {{items}}
