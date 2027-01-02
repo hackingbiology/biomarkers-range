@@ -1,0 +1,10 @@
+{
+ "panel-a": {
+  "name": "Invented panel A",
+  "always": [
+   "marker-b",
+   "marker-c"
+  ],
+  "rule": "Invented rule of the fixture."
+ }
+}
