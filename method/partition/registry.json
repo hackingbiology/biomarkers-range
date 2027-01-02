@@ -1,0 +1,1444 @@
+[
+ {
+  "id": "lahti-2002-distance",
+  "version": "1",
+  "title": "Distances between reference limits, in standard deviations of the narrower subgroup (Lahti, Hyltoft Petersen, Boyd, Fraser, Jørgensen 2002)",
+  "doi": "10.1093/clinchem/48.2.338",
+  "estimand": "For the lower and for the upper limit apart: the distance between the limits of two Gaussian subgroups, which stands for the share of a subgroup that falls outside the limit of both together.",
+  "applies_to": "pair",
+  "needs": [
+   "two_sided_interval_each",
+   "central_95_each"
+  ],
+  "assumptions": [
+   "CENTRAL_95_INTERVAL",
+   "GAUSSIAN_ON_SCALE",
+   "EQUAL_SUBGROUP_WEIGHT"
+  ],
+  "functions": [
+   "lahti_distance",
+   "lahti_critical_distance",
+   "gaussian_percent_outside"
+  ],
+  "artifacts": [
+   {
+    "url": "http://web.archive.org/web/20081203124329id_/http://intl.clinchem.org/cgi/content/full/48/2/338",
+    "sha256": "acdce1d7848fc1ea0a4183ff2a1a0f988689deab020841670ac960800b3fa34d",
+    "retrieved_on": "2027-01-02",
+    "what": "full text page of the journal as kept by the Internet Archive on 3 December 2008; the journal's present site answered 403 to our program. Figures, tables and the numbered equations are images and were not read",
+    "rights": "facts_and_locator"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1320174/",
+    "sha256": "67fff42032ad9ffdb4388e43b41cde05a03ffa4c598e84f8478e0716c7d8be31",
+    "retrieved_on": "2027-01-02",
+    "what": "Hyltoft Petersen and others, Clin Biochem Rev 2005;26:7, a review that repeats the criteria second-hand; the page is dynamic, so its hash may change",
+    "rights": "facts_and_locator"
+   }
+  ],
+  "thresholds": [
+   {
+    "name": "d_crit_nonpartitioning",
+    "value": "0.25",
+    "source_doi": "10.1093/clinchem/48.2.338",
+    "where": "Clin Chem 2002;48:338-52, section 'Theoretical Background', 'new model for partitioning criteria', the list after 'Our recommendations and the application rules for using our distance criteria'; repeated in the section 'conclusion'",
+    "read_by_us": true,
+    "comparison": "both D_L and D_U below it: partitioning is not recommended"
+   },
+   {
+    "name": "d_crit_partitioning",
+    "value": "0.75",
+    "source_doi": "10.1093/clinchem/48.2.338",
+    "where": "Clin Chem 2002;48:338-52, section 'Theoretical Background', 'new model for partitioning criteria', the list after 'Our recommendations and the application rules for using our distance criteria'; repeated in the section 'conclusion'",
+    "read_by_us": true,
+    "comparison": "D_L or D_U at or above it: partitioning is recommended; from 0.25 to below 0.75: marginal",
+    "note": "The review PMC1320174 (section 'Criteria for Partitioning of Reference Values') says 'exceeds 0.75' and 'below 0.25'. The paper itself says 'are >= 0.75 s' and the interval '[0.25 s, 0.75 s)': the paper is followed."
+   },
+   {
+    "name": "sd_ratio_max",
+    "value": "1.5",
+    "source_doi": "10.1093/clinchem/48.2.338",
+    "where": "Clin Chem 2002;48:338-52, section 'Theoretical Background', 'new model for partitioning criteria', the list after 'Our recommendations and the application rules for using our distance criteria'; repeated in the section 'conclusion'",
+    "read_by_us": true,
+    "comparison": "R above it: partitioning is recommended, and the distances are not judged",
+    "note": "The Knowledge Base pilot and docs/PLAN.md treat R above 1.5 as 'not applicable'. The paper prints 'R > 1.5 => Partitioning is recommended': the paper is followed."
+   },
+   {
+    "name": "limit_in_sd",
+    "value": "1.96",
+    "source_doi": "10.1093/clinchem/48.2.338",
+    "where": "same section, caption of Figure 1: 'the reference limits at +/- 1.96 s of a gaussian distribution'",
+    "read_by_us": true,
+    "note": "Used only when a source gives no standard deviation: SD = (upper - lower) / (2 x 1.96), on the scale where the subgroup is Gaussian."
+   },
+   {
+    "name": "p_crit_nonpartitioning_percent",
+    "value": "3.2",
+    "source_doi": "10.1093/clinchem/48.2.338",
+    "where": "same section, 'Proposals for partitioning criteria as expressed in percentages'",
+    "read_by_us": true,
+    "comparison": "larger percentage outside the common limit below it: partitioning is not recommended",
+    "note": "Not applied to data here: it needs the values of single people. Used in our computation of the critical distances."
+   },
+   {
+    "name": "p_crit_partitioning_percent",
+    "value": "4.1",
+    "source_doi": "10.1093/clinchem/48.2.338",
+    "where": "same place",
+    "read_by_us": true,
+    "comparison": "at or above it: partitioning is recommended",
+    "note": "Not applied to data here. The paper takes it as 5.0 minus 0.9, the smaller share outside at a bias of 0.375 SD; see `differences`."
+   }
+  ],
+  "examples": [
+   {
+    "function": "lahti_distance",
+    "input": {
+     "scale": "identity",
+     "a": {
+      "low": "-0.916"
+     },
+     "b": {
+      "low": "-0.799"
+     },
+     "sd_a": "0.219",
+     "sd_b": "0.216",
+     "limit": "lower"
+    },
+    "expected": "0.542",
+    "source_doi": "10.1093/clinchem/48.2.338",
+    "where": "section 'Applications to Published Data', orosomucoid: 'the first D value, or 0.542, is calculated as |-0.916 - (-0.799)|/0.216'; the two standard deviations 0.219 and 0.216 are in the next example of the same paragraph",
+    "read_by_us": true,
+    "decimals": 3,
+    "note": "The limits are natural logarithms, so the scale of the call is identity. Table 1 of the paper was not read (it is a separate page, not kept by the archive)."
+   },
+   {
+    "function": "lahti_critical_distance",
+    "input": {
+     "percent": "4.1",
+     "ratios": [
+      "1.0"
+     ],
+     "fixed": "narrower"
+    },
+    "expected": "0.63",
+    "source_doi": "10.1093/clinchem/48.2.338",
+    "where": "section 'Theoretical Background': '4.1% translates to a distance D = 0.63 s at R = 1.0 and to D = 0.83 s at R = 1.5'",
+    "read_by_us": true,
+    "decimals": 2,
+    "computation": "ours: exact Gaussian computation from the definitions of the paper (limits at 1.96 SD, two subgroups of equal weight, the common limit leaves 2.5% of both together outside). The paper's Appendix equations 1 to 4 are images that we could not read"
+   },
+   {
+    "function": "lahti_critical_distance",
+    "input": {
+     "percent": "4.1",
+     "ratios": [
+      "1.5"
+     ],
+     "fixed": "narrower"
+    },
+    "expected": "0.83",
+    "source_doi": "10.1093/clinchem/48.2.338",
+    "where": "same sentence",
+    "read_by_us": true,
+    "decimals": 2,
+    "computation": "ours: exact Gaussian computation from the definitions of the paper (limits at 1.96 SD, two subgroups of equal weight, the common limit leaves 2.5% of both together outside). The paper's Appendix equations 1 to 4 are images that we could not read"
+   },
+   {
+    "function": "lahti_critical_distance",
+    "input": {
+     "percent": "3.2",
+     "ratios": [
+      "1.0"
+     ],
+     "fixed": "narrower"
+    },
+    "expected": "0.24",
+    "source_doi": "10.1093/clinchem/48.2.338",
+    "where": "same section: '3.2%, translates to a distance D = 0.24 s at R = 1.0, and to D = 0.31 s at R = 1.5'",
+    "read_by_us": true,
+    "decimals": 2,
+    "computation": "ours: exact Gaussian computation from the definitions of the paper (limits at 1.96 SD, two subgroups of equal weight, the common limit leaves 2.5% of both together outside). The paper's Appendix equations 1 to 4 are images that we could not read"
+   },
+   {
+    "function": "lahti_critical_distance",
+    "input": {
+     "percent": "3.2",
+     "ratios": [
+      "1.5"
+     ],
+     "fixed": "narrower"
+    },
+    "expected": "0.31",
+    "source_doi": "10.1093/clinchem/48.2.338",
+    "where": "same sentence",
+    "read_by_us": true,
+    "decimals": 2,
+    "computation": "ours: exact Gaussian computation from the definitions of the paper (limits at 1.96 SD, two subgroups of equal weight, the common limit leaves 2.5% of both together outside). The paper's Appendix equations 1 to 4 are images that we could not read"
+   },
+   {
+    "function": "lahti_critical_distance",
+    "input": {
+     "percent": "4.1",
+     "ratios": [
+      "1.0",
+      "1.5"
+     ],
+     "fixed": "narrower"
+    },
+    "expected": "0.73",
+    "source_doi": "10.1093/clinchem/48.2.338",
+    "where": "same section: 'the mean of these two distances, or D = 0.73 s'",
+    "read_by_us": true,
+    "decimals": 2,
+    "computation": "ours: exact Gaussian computation from the definitions of the paper (limits at 1.96 SD, two subgroups of equal weight, the common limit leaves 2.5% of both together outside). The paper's Appendix equations 1 to 4 are images that we could not read"
+   },
+   {
+    "function": "lahti_critical_distance",
+    "input": {
+     "percent": "3.2",
+     "ratios": [
+      "1.0",
+      "1.5"
+     ],
+     "fixed": "narrower"
+    },
+    "expected": "0.28",
+    "source_doi": "10.1093/clinchem/48.2.338",
+    "where": "same section: 'The average of these distances would be 0.28 s'",
+    "read_by_us": true,
+    "decimals": 2,
+    "computation": "ours: exact Gaussian computation from the definitions of the paper (limits at 1.96 SD, two subgroups of equal weight, the common limit leaves 2.5% of both together outside). The paper's Appendix equations 1 to 4 are images that we could not read"
+   },
+   {
+    "function": "lahti_critical_distance",
+    "input": {
+     "percent": "4.1",
+     "ratios": [
+      "1.0",
+      "1.5"
+     ],
+     "fixed": "broader"
+    },
+    "expected": "0.68",
+    "source_doi": "10.1093/clinchem/48.2.338",
+    "where": "Appendix: 'we would obtain 0.68 s as DCritP and 0.27 s as DCritNP'",
+    "read_by_us": true,
+    "decimals": 2,
+    "computation": "ours: exact Gaussian computation from the definitions of the paper (limits at 1.96 SD, two subgroups of equal weight, the common limit leaves 2.5% of both together outside). The paper's Appendix equations 1 to 4 are images that we could not read",
+    "note": "That the paper means the mean over R = 1.0 and R = 1.5, as for 0.73 and 0.28, is our reading of 'as was done to the values of 0.73 s and 0.28 s'."
+   },
+   {
+    "function": "lahti_critical_distance",
+    "input": {
+     "percent": "3.2",
+     "ratios": [
+      "1.0",
+      "1.5"
+     ],
+     "fixed": "broader"
+    },
+    "expected": "0.27",
+    "source_doi": "10.1093/clinchem/48.2.338",
+    "where": "same sentence of the Appendix",
+    "read_by_us": true,
+    "decimals": 2,
+    "computation": "ours: exact Gaussian computation from the definitions of the paper (limits at 1.96 SD, two subgroups of equal weight, the common limit leaves 2.5% of both together outside). The paper's Appendix equations 1 to 4 are images that we could not read"
+   },
+   {
+    "function": "gaussian_percent_outside",
+    "input": {
+     "bias_in_sd": "0.25"
+    },
+    "expected": [
+     "1.4",
+     "4.4"
+    ],
+    "source_doi": "10.1093/clinchem/48.2.338",
+    "where": "section 'Theoretical Background', bias case: 'displaced 0.25 s ... 1.4% ... and 4.4%'",
+    "read_by_us": true,
+    "decimals": 1,
+    "computation": "ours: exact Gaussian computation of the share outside limits at 1.96 SD after a shift"
+   }
+  ],
+  "differences": [
+   {
+    "function": "gaussian_percent_outside",
+    "input": {
+     "bias_in_sd": "0.125"
+    },
+    "printed": [
+     "1.8",
+     "3.3"
+    ],
+    "ours": [
+     "1.9",
+     "3.3"
+    ],
+    "decimals": 1,
+    "where": "same section: 'The percentages ... at both end points of this interval are 1.8% and 3.3%'",
+    "note": "Our exact value is 1.85%."
+   },
+   {
+    "function": "gaussian_percent_outside",
+    "input": {
+     "bias_in_sd": "0.375"
+    },
+    "printed": [
+     "0.9",
+     "5.7"
+    ],
+    "ours": [
+     "1.0",
+     "5.6"
+    ],
+    "decimals": 1,
+    "where": "same section: 'The extreme percentages ... would in this case be 0.9% and 5.7%'",
+    "note": "Our exact values are 0.98% and 5.65%. The paper derives its 4.1% from this 0.9% (5.0 - 0.9). With the exact value the critical percentage would be 4.0%. We keep the printed 4.1% and only record the difference."
+   }
+  ],
+  "reproduced": true,
+  "reproduced_what": "The one worked distance printed in the text (0.542), and, by our own exact computation, the four critical distances that the paper prints for its percentage criteria and their means. The full decision on a pair of real subgroups (Tables 1 and 2) was not read.",
+  "doubts": [
+   "A source rarely prints the standard deviation of its reference people. Taking it from the width of a central 95% interval is exact only for a Gaussian distribution on the chosen scale; compare.py therefore marks GAUSSIAN_ON_SCALE as not verified and gives no verdict.",
+   "The criteria were derived for two subgroups of one reference population with equal weight. For unequal weight the authors wrote a second paper (Clin Chem 2002;48:1987-99), not read by us. Two countries are not two subgroups of one sample."
+  ],
+  "approved": false
+ },
+ {
+  "id": "haeckel-2016-equivalence",
+  "version": "1",
+  "title": "Equivalence limits of reference intervals: permissible difference at each limit (Haeckel, Wosniok, Arzideh 2016)",
+  "doi": "10.1515/labmed-2016-0002",
+  "estimand": "For the lower and for the upper limit apart: the difference between two limits that the permissible analytical standard deviation at that limit can explain.",
+  "applies_to": "pair",
+  "needs": [
+   "two_sided_interval_reference",
+   "central_95_each",
+   "positive_values"
+  ],
+  "assumptions": [
+   "CENTRAL_95_INTERVAL",
+   "LOGNORMAL",
+   "SAME_ANALYTICAL_BIAS"
+  ],
+  "functions": [
+   "haeckel_equivalence",
+   "haeckel_cve"
+  ],
+  "artifacts": [
+   {
+    "url": "http://web.archive.org/web/20250603061644id_/https://www.degruyterbrill.com/document/doi/10.1515/labmed-2016-0002/pdf",
+    "sha256": "410b2a6cafa18577a8c8c12bde0ba26ddccafbb658ea79a8913f6681b8c5f3b1",
+    "retrieved_on": "2027-01-02",
+    "what": "PDF of the publisher, 7 pages, as kept by the Internet Archive on 3 June 2025; the publisher's site answered 202 with an empty body to our program",
+    "rights": "CC BY-NC-ND 3.0 (Crossref): facts_and_locator"
+   }
+  ],
+  "thresholds": [
+   {
+    "name": "factor",
+    "value": "1.28",
+    "source_doi": "10.1515/labmed-2016-0002",
+    "where": "equations 3 and 4, p. 201 (page 3 of the PDF); the choice is explained on p. 201 ('chosen arbitrarily as about 1.3 ... 90% quantile of the normal distribution')",
+    "read_by_us": true,
+    "comparison": "the difference between two limits 'should not exceed' 1.28 x psA at that limit"
+   },
+   {
+    "name": "width_in_sd",
+    "value": "3.92",
+    "source_doi": "10.1515/labmed-2016-0002",
+    "where": "Appendix, equation 5, p. 203 (page 5 of the PDF): sE,ln = (lnRL2 - lnRL1)/3.92",
+    "read_by_us": true
+   },
+   {
+    "name": "cv_constant",
+    "value": "0.25",
+    "source_doi": "10.1515/labmed-2016-0002",
+    "where": "Appendix, equation 9, p. 204 (page 6 of the PDF): pCVA = (CVE* - 0.25)^0.5",
+    "read_by_us": true,
+    "note": "The formula has no value when CVE* is below 0.25 (an upper limit less than about 1% above the lower one). The paper does not say what to do then; the function answers not_applicable (DECISIONS E-11)."
+   },
+   {
+    "name": "sd_share_at_zero",
+    "value": "0.2",
+    "source_doi": "10.1515/labmed-2016-0002",
+    "where": "Appendix, equation 12, p. 204: psA,Xi = [(psA,Med - 0.2 psA,Med)/Med] xi + 0.2 psA,Med",
+    "read_by_us": true
+   }
+  ],
+  "examples": [
+   {
+    "function": "haeckel_equivalence",
+    "input": {
+     "reference": {
+      "low": "1.15",
+      "high": "1.45",
+      "quantile_low": "0.025",
+      "quantile_high": "0.975"
+     }
+    },
+    "expected": {
+     "lower": "0.04",
+     "upper": "0.04"
+    },
+    "source_doi": "10.1515/labmed-2016-0002",
+    "where": "Table 1, p. 202 (page 4 of the PDF), row 'Ca ionized', columns RL1, RL2, pD (RL1), pD (RL2); unit mmol/L",
+    "read_by_us": true,
+    "decimals": 2
+   },
+   {
+    "function": "haeckel_cve",
+    "input": {
+     "low": "1.15",
+     "high": "1.45"
+    },
+    "expected": "5.92",
+    "source_doi": "10.1515/labmed-2016-0002",
+    "where": "Table 1, p. 202, row 'Ca ionized', column CVE*",
+    "read_by_us": true,
+    "decimals": 2
+   },
+   {
+    "function": "haeckel_equivalence",
+    "input": {
+     "reference": {
+      "low": "135",
+      "high": "145",
+      "quantile_low": "0.025",
+      "quantile_high": "0.975"
+     }
+    },
+    "expected": {
+     "lower": "2.18",
+     "upper": "2.31"
+    },
+    "source_doi": "10.1515/labmed-2016-0002",
+    "where": "Table 1, p. 202 (page 4 of the PDF), row 'Sodium', columns RL1, RL2, pD (RL1), pD (RL2); unit mmol/L",
+    "read_by_us": true,
+    "decimals": 2
+   },
+   {
+    "function": "haeckel_cve",
+    "input": {
+     "low": "135",
+     "high": "145"
+    },
+    "expected": "1.82",
+    "source_doi": "10.1515/labmed-2016-0002",
+    "where": "Table 1, p. 202, row 'Sodium', column CVE*",
+    "read_by_us": true,
+    "decimals": 2
+   },
+   {
+    "function": "haeckel_equivalence",
+    "input": {
+     "reference": {
+      "low": "3.6",
+      "high": "4.65",
+      "quantile_low": "0.025",
+      "quantile_high": "0.975"
+     }
+    },
+    "expected": {
+     "lower": "0.12",
+     "upper": "0.15"
+    },
+    "source_doi": "10.1515/labmed-2016-0002",
+    "where": "Table 1, p. 202 (page 4 of the PDF), row 'Potassium', columns RL1, RL2, pD (RL1), pD (RL2); unit mmol/L",
+    "read_by_us": true,
+    "decimals": 2
+   },
+   {
+    "function": "haeckel_cve",
+    "input": {
+     "low": "3.6",
+     "high": "4.65"
+    },
+    "expected": "6.54",
+    "source_doi": "10.1515/labmed-2016-0002",
+    "where": "Table 1, p. 202, row 'Potassium', column CVE*",
+    "read_by_us": true,
+    "decimals": 2
+   },
+   {
+    "function": "haeckel_equivalence",
+    "input": {
+     "reference": {
+      "low": "3.9",
+      "high": "6.4",
+      "quantile_low": "0.025",
+      "quantile_high": "0.975"
+     }
+    },
+    "expected": {
+     "lower": "0.19",
+     "upper": "0.28"
+    },
+    "source_doi": "10.1515/labmed-2016-0002",
+    "where": "Table 1, p. 202 (page 4 of the PDF), row 'Glucose', columns RL1, RL2, pD (RL1), pD (RL2); unit mmol/L",
+    "read_by_us": true,
+    "decimals": 2
+   },
+   {
+    "function": "haeckel_cve",
+    "input": {
+     "low": "3.9",
+     "high": "6.4"
+    },
+    "expected": "12.69",
+    "source_doi": "10.1515/labmed-2016-0002",
+    "where": "Table 1, p. 202, row 'Glucose', column CVE*",
+    "read_by_us": true,
+    "decimals": 2
+   },
+   {
+    "function": "haeckel_equivalence",
+    "input": {
+     "reference": {
+      "low": "50",
+      "high": "104",
+      "quantile_low": "0.025",
+      "quantile_high": "0.975"
+     }
+    },
+    "expected": {
+     "lower": "3.00",
+     "upper": "5.39"
+    },
+    "source_doi": "10.1515/labmed-2016-0002",
+    "where": "Table 1, p. 202 (page 4 of the PDF), row 'Creatinine', columns RL1, RL2, pD (RL1), pD (RL2); unit umol/L",
+    "read_by_us": true,
+    "decimals": 2
+   },
+   {
+    "function": "haeckel_equivalence",
+    "input": {
+     "reference": {
+      "low": "10",
+      "high": "35",
+      "quantile_low": "0.025",
+      "quantile_high": "0.975"
+     }
+    },
+    "expected": {
+     "lower": "0.86",
+     "upper": "2.32"
+    },
+    "source_doi": "10.1515/labmed-2016-0002",
+    "where": "Table 1, p. 202 (page 4 of the PDF), row 'AST', columns RL1, RL2, pD (RL1), pD (RL2); unit U/L",
+    "read_by_us": true,
+    "decimals": 2
+   },
+   {
+    "function": "haeckel_cve",
+    "input": {
+     "low": "10",
+     "high": "35"
+    },
+    "expected": "32.79",
+    "source_doi": "10.1515/labmed-2016-0002",
+    "where": "Table 1, p. 202, row 'AST', column CVE*",
+    "read_by_us": true,
+    "decimals": 2
+   },
+   {
+    "function": "haeckel_equivalence",
+    "input": {
+     "reference": {
+      "low": "0.39",
+      "high": "1.40",
+      "quantile_low": "0.025",
+      "quantile_high": "0.975"
+     }
+    },
+    "expected": {
+     "lower": "0.03",
+     "upper": "0.09"
+    },
+    "source_doi": "10.1515/labmed-2016-0002",
+    "where": "Table 1, p. 202 (page 4 of the PDF), row 'Triglycerides', columns RL1, RL2, pD (RL1), pD (RL2); unit mmol/L",
+    "read_by_us": true,
+    "decimals": 2
+   },
+   {
+    "function": "haeckel_cve",
+    "input": {
+     "low": "0.39",
+     "high": "1.40"
+    },
+    "expected": "33.49",
+    "source_doi": "10.1515/labmed-2016-0002",
+    "where": "Table 1, p. 202, row 'Triglycerides', column CVE*",
+    "read_by_us": true,
+    "decimals": 2
+   },
+   {
+    "function": "haeckel_equivalence",
+    "input": {
+     "reference": {
+      "low": "0.5",
+      "high": "2.5",
+      "quantile_low": "0.025",
+      "quantile_high": "0.975"
+     }
+    },
+    "expected": {
+     "lower": "0.05",
+     "upper": "0.19"
+    },
+    "source_doi": "10.1515/labmed-2016-0002",
+    "where": "Table 1, p. 202 (page 4 of the PDF), row 'TSH', columns RL1, RL2, pD (RL1), pD (RL2); unit mU/L",
+    "read_by_us": true,
+    "decimals": 2
+   },
+   {
+    "function": "haeckel_cve",
+    "input": {
+     "low": "0.5",
+     "high": "2.5"
+    },
+    "expected": "42.85",
+    "source_doi": "10.1515/labmed-2016-0002",
+    "where": "Table 1, p. 202, row 'TSH', column CVE*",
+    "read_by_us": true,
+    "decimals": 2
+   },
+   {
+    "function": "haeckel_equivalence",
+    "input": {
+     "reference": {
+      "low": "0.27",
+      "high": "1.87",
+      "quantile_low": "0.025",
+      "quantile_high": "0.975"
+     }
+    },
+    "expected": {
+     "lower": "0.03",
+     "upper": "0.15"
+    },
+    "source_doi": "10.1515/labmed-2016-0002",
+    "where": "Table 1, p. 202 (page 4 of the PDF), row 'PSA', columns RL1, RL2, pD (RL1), pD (RL2); unit ug/L",
+    "read_by_us": true,
+    "decimals": 2
+   },
+   {
+    "function": "haeckel_cve",
+    "input": {
+     "low": "0.27",
+     "high": "1.87"
+    },
+    "expected": "52.54",
+    "source_doi": "10.1515/labmed-2016-0002",
+    "where": "Table 1, p. 202, row 'PSA', column CVE*",
+    "read_by_us": true,
+    "decimals": 2
+   },
+   {
+    "function": "haeckel_equivalence",
+    "input": {
+     "reference": {
+      "low": "210",
+      "high": "366",
+      "quantile_low": "0.025",
+      "quantile_high": "0.975"
+     }
+    },
+    "expected": {
+     "lower": "10.70"
+    },
+    "source_doi": "10.1515/labmed-2016-0002",
+    "where": "Table 1, p. 202 (page 4 of the PDF), row 'Thrombocytes', columns RL1, RL2, pD (RL1), pD (RL2); unit 10^9/L",
+    "read_by_us": true,
+    "decimals": 2
+   },
+   {
+    "function": "haeckel_cve",
+    "input": {
+     "low": "210",
+     "high": "366"
+    },
+    "expected": "14.24",
+    "source_doi": "10.1515/labmed-2016-0002",
+    "where": "Table 1, p. 202, row 'Thrombocytes', column CVE*",
+    "read_by_us": true,
+    "decimals": 2
+   },
+   {
+    "function": "haeckel_equivalence",
+    "input": {
+     "reference": {
+      "low": "50",
+      "high": "104",
+      "quantile_low": "0.025",
+      "quantile_high": "0.975"
+     },
+     "other": {
+      "high": "88",
+      "quantile_high": "0.975"
+     }
+    },
+    "expected": {
+     "upper_verdict": "outside_margin"
+    },
+    "source_doi": "10.1515/labmed-2016-0002",
+    "where": "p. 202, section 'Results', last paragraph: upper limit of creatinine 104 umol/L in men and 88 in women; 'This difference of 16 is above the pD of about 5 umol/L ... stratification according to gender can be justified'",
+    "read_by_us": true
+   },
+   {
+    "function": "haeckel_equivalence",
+    "input": {
+     "reference": {
+      "low": "10",
+      "high": "35",
+      "quantile_low": "0.025",
+      "quantile_high": "0.975"
+     },
+     "other": {
+      "high": "37.0",
+      "quantile_high": "0.975"
+     }
+    },
+    "expected": {
+     "upper_verdict": "within_margin"
+    },
+    "source_doi": "10.1515/labmed-2016-0002",
+    "where": "same paragraph: 'The upper RL of AST for women is 35.0 U/L. If a laboratory finds 37.0 U/L, the difference is not relevant, because the difference of 2.0 U/L is less than the permissible difference of 2.3 U/L'",
+    "read_by_us": true
+   }
+  ],
+  "differences": [
+   {
+    "function": "haeckel_equivalence",
+    "input": {
+     "reference": {
+      "low": "210",
+      "high": "366",
+      "quantile_low": "0.025",
+      "quantile_high": "0.975"
+     }
+    },
+    "printed": {
+     "upper": "16.68"
+    },
+    "ours": {
+     "upper": "16.67"
+    },
+    "decimals": 2,
+    "where": "Table 1, p. 202, row 'Thrombocytes', column pD (RL2)",
+    "note": "Our value is 16.6745. The other nineteen permissible differences of the table are reproduced to two decimals."
+   },
+   {
+    "function": "haeckel_cve",
+    "input": {
+     "low": "50",
+     "high": "104"
+    },
+    "printed": "18.84",
+    "ours": "18.85",
+    "decimals": 2,
+    "where": "Table 1, p. 202, row 'Creatinine', column CVE*",
+    "note": "Our value is 18.847. The other nine CVE* of the table are reproduced to two decimals."
+   }
+  ],
+  "reproduced": true,
+  "reproduced_what": "Nineteen of the twenty permissible differences of Table 1 (ten quantities, two limits) to the two printed decimals, from the printed limits only; nine of the ten CVE*; the two worked conclusions in the text (creatinine, AST). The two cells that differ by 0.01 are under `differences`.",
+  "doubts": [
+   "The percent columns of Table 1 (pD in % of the limit) differ from ours by 0.01 in seven of twenty cells (potassium upper, glucose lower and upper, creatinine lower, AST lower, TSH upper, PSA upper), probably because the table was computed before rounding. They are not used as examples.",
+   "The formulas are written with '<= +/-' (equations 3 and 4); the text says 'should not exceed'. A difference equal to the permissible one is within the margin.",
+   "The model is for negligible or equal analytical bias. For limits of external sources with unknown bias the paper says that the permissible uncertainty 'may become 1.22 psA' (p. 201) without a full formula; this case is not implemented.",
+   "Equations 6 and 7 do not agree on the factor before the root (the median of the logarithms in 6, the mean in 7). Only equation 8 is used, which needs neither."
+  ],
+  "approved": false
+ },
+ {
+  "id": "ifcc-2017-sdr-limit",
+  "version": "1",
+  "title": "SD ratio of a limit: standard error of the limit over the SD of the interval (Ichihara and others, IFCC global study part 1, 2017)",
+  "doi": "10.1016/j.cca.2016.09.016",
+  "estimand": "How precise one limit is, as its standard error over (UL - LL) / 3.92.",
+  "applies_to": "pair",
+  "needs": [
+   "standard_error_of_limit"
+  ],
+  "assumptions": [],
+  "functions": [
+   "sdr_limit"
+  ],
+  "artifacts": [
+   {
+    "url": "https://cms.ifcc.org/media/476752/ifcc-c-ridl_global-study-part-1.pdf",
+    "sha256": "dc6fcf6b28a6998302e4c05925e444baf09cd3f2450214895db74bdeff8af074",
+    "retrieved_on": "2027-01-02",
+    "what": "copy of the article on the IFCC site, 13 pages",
+    "rights": "facts_and_locator"
+   }
+  ],
+  "thresholds": [
+   {
+    "name": "width_in_sd",
+    "value": "3.92",
+    "source_doi": "10.1016/j.cca.2016.09.016",
+    "where": "section 2.3, p. 73 (page 4 of the PDF): 'the SD comprising RI [(UL-LL)/3.92]'",
+    "read_by_us": true
+   },
+   {
+    "name": "sdr_optimal",
+    "value": "0.125",
+    "source_doi": "10.1016/j.cca.2016.09.016",
+    "where": "section 2.3, p. 73: 'SDR <= 0.125 is regarded as optimal, and SDR <= 0.25 as desirable'",
+    "read_by_us": true,
+    "comparison": "at or below it: optimal"
+   },
+   {
+    "name": "sdr_desirable",
+    "value": "0.25",
+    "source_doi": "10.1016/j.cca.2016.09.016",
+    "where": "same sentence",
+    "read_by_us": true,
+    "comparison": "at or below it: desirable"
+   }
+  ],
+  "examples": [],
+  "reproduced": false,
+  "not_reproduced_reason": "Part 1 prints the definition and the two thresholds and no standard error of a limit beside its interval; its values are in supplements and in its reference 12, which we did not find open. Without a printed example the formula is implemented and not reproduced.",
+  "doubts": [
+   "In the paper the standard error is that of a limit converted from one laboratory to another by major-axis regression, not the sampling error of a limit. The same ratio on a sampling error is the reading of docs/PLAN.md, not a statement of the paper.",
+   "The evidence schema has a confidence interval of a limit (low_ci, high_ci) and no standard error. A standard error worked out from a confidence interval needs an assumption that the paper does not state, so compare.py does not do it and every run is not_applicable today.",
+   "This ratio and the SDR between countries (next method) are different statistics with different thresholds."
+  ],
+  "approved": false
+ },
+ {
+  "id": "ifcc-2017-sdr-anova",
+  "version": "1",
+  "title": "SD ratio between countries by ANOVA (Ichihara and others, IFCC global study part 1, 2017)",
+  "doi": "10.1016/j.cca.2016.09.016",
+  "estimand": "The SD between countries over the net SD between individuals.",
+  "applies_to": "pair",
+  "needs": [
+   "individual_values"
+  ],
+  "assumptions": [],
+  "functions": [
+   "sdr_nested_anova"
+  ],
+  "artifacts": [
+   {
+    "url": "https://cms.ifcc.org/media/476752/ifcc-c-ridl_global-study-part-1.pdf",
+    "sha256": "dc6fcf6b28a6998302e4c05925e444baf09cd3f2450214895db74bdeff8af074",
+    "retrieved_on": "2027-01-02",
+    "what": "copy of the article on the IFCC site, 13 pages",
+    "rights": "facts_and_locator"
+   }
+  ],
+  "thresholds": [
+   {
+    "name": "sdr_country_guide",
+    "value": "0.3",
+    "source_doi": "10.1016/j.cca.2016.09.016",
+    "where": "section 2.4.1, p. 73 (page 4 of the PDF): 'we chose 0.3 rather than 0.25 as a guide'; page 8 of the PDF: 'Using SDRcnt >= 0.3 as a guide'",
+    "read_by_us": true,
+    "comparison": "at or above it: a between-country difference of practical meaning, as a guide",
+    "note": "Not applied here: the analysis needs the values of single people."
+   }
+  ],
+  "examples": [],
+  "reproduced": false,
+  "not_reproduced_reason": "The analysis of variance is not implemented (DECISIONS D-10): it needs the values of single people, which published intervals do not hold. The function always answers not_applicable with METHOD_INPUTS_MISSING.",
+  "doubts": [],
+  "approved": false
+ },
+ {
+  "id": "omuse-2020-bias-ratio",
+  "version": "1",
+  "title": "Bias ratio at the lower and at the upper limit (Omuse, Ichihara and others 2020, Kenya)",
+  "doi": "10.1371/journal.pone.0235234",
+  "estimand": "For the lower and for the upper limit apart: the difference between the limits of two subgroups over the SD of the interval of all people together.",
+  "applies_to": "subgroups_of_one_source",
+  "needs": [
+   "two_subgroup_intervals_same_source",
+   "unsplit_interval_same_source",
+   "central_95_each"
+  ],
+  "assumptions": [
+   "CENTRAL_95_INTERVAL"
+  ],
+  "functions": [
+   "bias_ratio"
+  ],
+  "artifacts": [
+   {
+    "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0235234&type=manuscript",
+    "sha256": "fb32b25be6821619ce20f9fccdd9c7bebb63b26087f99926f7448479c8a44062",
+    "retrieved_on": "2027-01-02",
+    "what": "article, XML",
+    "rights": "CC BY 4.0: open"
+   },
+   {
+    "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0235234.s005",
+    "sha256": "352c0e887c5914498ed02aace52960de6e2687c3abc2e028b2ea15aacb6f54dc",
+    "retrieved_on": "2027-01-02",
+    "what": "S1 Table, PDF, 4 pages",
+    "rights": "CC BY 4.0: open"
+   },
+   {
+    "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0315969&type=manuscript",
+    "sha256": "54e43b437cdaf3b9f4d237d55c6deeab3d133e71b90e7f6ff9c003560a73d669",
+    "retrieved_on": "2027-01-02",
+    "what": "correction of 2024, DOI 10.1371/journal.pone.0315969, XML: it replaces Fig 1 only (a yellow box with a comment is removed). Fig 1 (corrected) and Fig 2 are images; a person-like reading of the two images was done by the AI that wrote this file, not by a program",
+    "rights": "CC BY 4.0: open"
+   }
+  ],
+  "thresholds": [
+   {
+    "name": "width_in_sd",
+    "value": "3.92",
+    "source_doi": "10.1371/journal.pone.0235234",
+    "where": "section 'Statistical analysis': 'SD comprising RI (SD_RI) [= |UL-LL|/3.92]' and the displayed formula e001, whose denominator is (UL_MF - LL_MF)/3.92",
+    "read_by_us": true
+   },
+   {
+    "name": "br_threshold",
+    "value": "0.375",
+    "source_doi": "10.1371/journal.pone.0235234",
+    "where": "section 'Statistical analysis': 'we set 0.375 as a threshold for BR'; caption of Fig 2: 'BR>0.375'; note 4 of S1 Table: 'values < -0.375 or > 0.375'; Fig 2 (image) and the corrected Fig 1 (image, correction of 2024): 'BR >= 0.375'",
+    "read_by_us": true,
+    "comparison": "above it: a difference at that limit. At exactly 0.375 the paper gives both '>' and '>=': the function answers indeterminate",
+    "note": "In the paper the bias ratio alone does not decide: Fig 2 asks also for SDR >= 0.4 and for a difference of at least three reporting units. Those two need the values of single people and the reporting unit, and are not implemented."
+   }
+  ],
+  "examples": [
+   {
+    "function": "bias_ratio",
+    "input": {
+     "subgroup": {
+      "low": "68",
+      "high": "83",
+      "quantile_low": "0.025",
+      "quantile_high": "0.975"
+     },
+     "other": {
+      "low": "66",
+      "high": "84",
+      "quantile_low": "0.025",
+      "quantile_high": "0.975"
+     },
+     "unsplit": {
+      "low": "67",
+      "high": "83",
+      "quantile_low": "0.025",
+      "quantile_high": "0.975"
+     }
+    },
+    "expected": {
+     "lower": "0.49",
+     "upper": "-0.25"
+    },
+    "source_doi": "10.1371/journal.pone.0235234",
+    "where": "S1 Table, page 1, row 'TP', line LAVE (-), age All: columns M+F (LL, UL), M (LL, UL), F (LL, UL) and 'btw-sex diff' (BRLL, BRUL)",
+    "read_by_us": true,
+    "decimals": 2,
+    "note": "The table prints the ratio with its sign (male minus female); the formula in the text is an absolute value. The test compares absolute values."
+   },
+   {
+    "function": "bias_ratio",
+    "input": {
+     "subgroup": {
+      "low": "238",
+      "high": "532",
+      "quantile_low": "0.025",
+      "quantile_high": "0.975"
+     },
+     "other": {
+      "low": "178",
+      "high": "417",
+      "quantile_low": "0.025",
+      "quantile_high": "0.975"
+     },
+     "unsplit": {
+      "low": "183",
+      "high": "489",
+      "quantile_low": "0.025",
+      "quantile_high": "0.975"
+     }
+    },
+    "expected": {
+     "lower": "0.77",
+     "upper": "1.47"
+    },
+    "source_doi": "10.1371/journal.pone.0235234",
+    "where": "S1 Table, page 1, row 'UA', line LAVE (-), age All: columns M+F (LL, UL), M (LL, UL), F (LL, UL) and 'btw-sex diff' (BRLL, BRUL)",
+    "read_by_us": true,
+    "decimals": 2
+   },
+   {
+    "function": "bias_ratio",
+    "input": {
+     "subgroup": {
+      "low": "58",
+      "high": "109",
+      "quantile_low": "0.025",
+      "quantile_high": "0.975"
+     },
+     "other": {
+      "low": "45",
+      "high": "86",
+      "quantile_low": "0.025",
+      "quantile_high": "0.975"
+     },
+     "unsplit": {
+      "low": "47",
+      "high": "108",
+      "quantile_low": "0.025",
+      "quantile_high": "0.975"
+     }
+    },
+    "expected": {
+     "lower": "0.84",
+     "upper": "1.48"
+    },
+    "source_doi": "10.1371/journal.pone.0235234",
+    "where": "S1 Table, page 1, row 'Cre', line LAVE (-), age All: columns M+F (LL, UL), M (LL, UL), F (LL, UL) and 'btw-sex diff' (BRLL, BRUL)",
+    "read_by_us": true,
+    "decimals": 2
+   },
+   {
+    "function": "bias_ratio",
+    "input": {
+     "subgroup": {
+      "low": "6",
+      "high": "43",
+      "quantile_low": "0.025",
+      "quantile_high": "0.975"
+     },
+     "other": {
+      "low": "5",
+      "high": "27",
+      "quantile_low": "0.025",
+      "quantile_high": "0.975"
+     },
+     "unsplit": {
+      "low": "5",
+      "high": "35",
+      "quantile_low": "0.025",
+      "quantile_high": "0.975"
+     }
+    },
+    "expected": {
+     "lower": "0.13",
+     "upper": "2.09"
+    },
+    "source_doi": "10.1371/journal.pone.0235234",
+    "where": "S1 Table, page 1, row 'TBil', line LAVE (-), age All: columns M+F (LL, UL), M (LL, UL), F (LL, UL) and 'btw-sex diff' (BRLL, BRUL)",
+    "read_by_us": true,
+    "decimals": 2
+   },
+   {
+    "function": "bias_ratio",
+    "input": {
+     "subgroup": {
+      "low": "2.21",
+      "high": "2.56",
+      "quantile_low": "0.025",
+      "quantile_high": "0.975"
+     },
+     "other": {
+      "low": "2.18",
+      "high": "2.57",
+      "quantile_low": "0.025",
+      "quantile_high": "0.975"
+     },
+     "unsplit": {
+      "low": "2.19",
+      "high": "2.57",
+      "quantile_low": "0.025",
+      "quantile_high": "0.975"
+     }
+    },
+    "expected": {
+     "lower": "0.31",
+     "upper": "-0.10"
+    },
+    "source_doi": "10.1371/journal.pone.0235234",
+    "where": "S1 Table, page 1, row 'Ca', line LAVE (-), age All: columns M+F (LL, UL), M (LL, UL), F (LL, UL) and 'btw-sex diff' (BRLL, BRUL)",
+    "read_by_us": true,
+    "decimals": 2,
+    "note": "The table prints the ratio with its sign (male minus female); the formula in the text is an absolute value. The test compares absolute values."
+   }
+  ],
+  "differences": [
+   {
+    "function": "bias_ratio",
+    "input": {
+     "subgroup": {
+      "low": "3.3",
+      "high": "4.9",
+      "quantile_low": "0.025",
+      "quantile_high": "0.975"
+     },
+     "other": {
+      "low": "3.5",
+      "high": "4.8",
+      "quantile_low": "0.025",
+      "quantile_high": "0.975"
+     },
+     "unsplit": {
+      "low": "3.4",
+      "high": "4.8",
+      "quantile_low": "0.025",
+      "quantile_high": "0.975"
+     }
+    },
+    "printed": {
+     "lower": "-0.49",
+     "upper": "0.24"
+    },
+    "ours": {
+     "lower": "0.56",
+     "upper": "0.28"
+    },
+    "decimals": 2,
+    "where": "S1 Table, page 1, row 'K', line LAVE (-), age All: columns M+F (LL, UL), M (LL, UL), F (LL, UL) and 'btw-sex diff' (BRLL, BRUL)",
+    "note": "From the printed limits (one decimal) we get 0.56 and 0.28. Of the 60 lines of the table that our pattern read (LAVE -, with three intervals and two ratios), 53 give the printed ratios to two decimals and 7 do not; the limits are printed rounded."
+   }
+  ],
+  "reproduced": true,
+  "reproduced_what": "Five lines of S1 Table (ten ratios) to the two printed decimals, from the printed intervals. The correction of 2024 was read: it changes a figure, not the formula or the table.",
+  "doubts": [
+   "'>' or '>=' at 0.375: see the threshold.",
+   "docs/PLAN.md gives bias_ratio(subgroup, unsplit). The printed formula needs two subgroups and the unsplit interval, so the function takes a third interval and answers not_applicable without it.",
+   "The paper also uses the same ratio for an interval with and without its exclusion step (LAVE) and before and after recalibration. Only the subgroup use is implemented.",
+   "The Ghana study (DOI 10.1515/cclm-2022-0293), which the Knowledge Base cites for a threshold of 0.57, was not read."
+  ],
+  "approved": false
+ },
+ {
+  "id": "hba1c-master-equation",
+  "version": "1",
+  "title": "HbA1c: master equation between IFCC units (mmol/mol) and NGSP units (%)",
+  "doi": null,
+  "estimand": "The same HbA1c result in the other of the two reporting systems.",
+  "applies_to": "value",
+  "needs": [
+   "one_value"
+  ],
+  "assumptions": [],
+  "functions": [
+   "hba1c_ngsp_from_ifcc",
+   "hba1c_ifcc_from_ngsp"
+  ],
+  "artifacts": [
+   {
+    "url": "https://ngsp.org/ifcc.asp",
+    "sha256": "89cf1d8f4bad8346ecd6c81f5ac98aeefd0ac53dc1c22fad959b507cbbc17940",
+    "retrieved_on": "2027-01-02",
+    "what": "NGSP, IFCC Standardization of HbA1c, Overview; a web page, so its hash may change",
+    "rights": "facts_and_locator"
+   },
+   {
+    "url": "https://ngsp.org/convert1.asp",
+    "sha256": "0d2471d7dca8a69b1978c9d6c0894e27c16c35b4873f7e82345369e9fc1af9b7",
+    "retrieved_on": "2027-01-02",
+    "what": "NGSP, Convert between NGSP, IFCC and eAG; a web page, so its hash may change",
+    "rights": "facts_and_locator"
+   },
+   {
+    "url": "https://www.nhc.gov.cn/cms-search/downFiles/916e3fa9db544fbcad10cc83f626bd40.pdf",
+    "sha256": "357a8d14f0d53e7d94e9b94386f12375fb7ab980c59a2e935f2dfc0850166fa2",
+    "retrieved_on": "2027-01-02",
+    "what": "WS/T 461—2024, national health standard of China, PDF with text, 15 pages",
+    "rights": "official standard, public file: facts_and_locator"
+   },
+   {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2909083/fullTextXML",
+    "sha256": "d173ffdc78419a1748e0adb6c4136967d9b4b6f26ae94fba94bbe1b0e2165cb4",
+    "retrieved_on": "2027-01-02",
+    "what": "2010 Consensus Statement on the Worldwide Standardization of the Hemoglobin A1C Measurement, DOI 10.2337/dc10-0953, XML at Europe PMC",
+    "rights": "open access at PMC: facts_and_locator"
+   }
+  ],
+  "thresholds": [
+   {
+    "name": "ngsp_slope",
+    "value": "0.09148",
+    "source_doi": null,
+    "where": "NGSP, 'IFCC Standardization of HbA1c', Overview: '(NGSP = [0.09148 * IFCC] + 2.152)'; the same in WS/T 461—2024, Appendix A, page 10 of the PDF (printed page 7)",
+    "read_by_us": true,
+    "source_url": "https://ngsp.org/ifcc.asp"
+   },
+   {
+    "name": "ngsp_intercept",
+    "value": "2.152",
+    "source_doi": null,
+    "where": "same two places",
+    "read_by_us": true,
+    "source_url": "https://ngsp.org/ifcc.asp"
+   },
+   {
+    "name": "ifcc_slope",
+    "value": "10.93",
+    "source_doi": null,
+    "where": "WS/T 461—2024, Appendix A, page 10 of the PDF (printed page 7): 'IFCC=10.93×NGSP-23.50'",
+    "read_by_us": true,
+    "source_url": "https://www.nhc.gov.cn/cms-search/downFiles/916e3fa9db544fbcad10cc83f626bd40.pdf",
+    "note": "This is the inverse as printed, not the algebraic inverse of the first equation (which would be 10.9314 and 23.524)."
+   },
+   {
+    "name": "ifcc_intercept",
+    "value": "23.50",
+    "source_doi": null,
+    "where": "same place",
+    "read_by_us": true,
+    "source_url": "https://www.nhc.gov.cn/cms-search/downFiles/916e3fa9db544fbcad10cc83f626bd40.pdf"
+   },
+   {
+    "name": "ngsp_decimals",
+    "value": "1",
+    "source_doi": "10.2337/dc10-0953",
+    "where": "2010 consensus statement, third approved statement: 'SI units (mmol/mol, no decimals) and derived NGSP units (%, one decimal)'; WS/T 461—2024, 8.1.2: at least one decimal for NGSP units",
+    "read_by_us": true,
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2909083/fullTextXML"
+   },
+   {
+    "name": "ifcc_decimals",
+    "value": "0",
+    "source_doi": "10.2337/dc10-0953",
+    "where": "same statement",
+    "read_by_us": true,
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2909083/fullTextXML"
+   }
+  ],
+  "examples": [
+   {
+    "function": "hba1c_ngsp_from_ifcc",
+    "input": {
+     "value": "20"
+    },
+    "expected": "4.0",
+    "source_doi": null,
+    "where": "WS/T 461—2024, section 8.2, page 8 of the PDF (printed page 5): 20 mmol/mol to 42 mmol/mol (IFCC) or 4.0% to 6.0% (NGSP)",
+    "read_by_us": true,
+    "source_url": "https://www.nhc.gov.cn/cms-search/downFiles/916e3fa9db544fbcad10cc83f626bd40.pdf"
+   },
+   {
+    "function": "hba1c_ngsp_from_ifcc",
+    "input": {
+     "value": "42"
+    },
+    "expected": "6.0",
+    "source_doi": null,
+    "where": "same sentence",
+    "read_by_us": true,
+    "source_url": "https://www.nhc.gov.cn/cms-search/downFiles/916e3fa9db544fbcad10cc83f626bd40.pdf"
+   },
+   {
+    "function": "hba1c_ifcc_from_ngsp",
+    "input": {
+     "value": "4.0"
+    },
+    "expected": "20",
+    "source_doi": null,
+    "where": "same sentence",
+    "read_by_us": true,
+    "source_url": "https://www.nhc.gov.cn/cms-search/downFiles/916e3fa9db544fbcad10cc83f626bd40.pdf"
+   },
+   {
+    "function": "hba1c_ifcc_from_ngsp",
+    "input": {
+     "value": "6.0"
+    },
+    "expected": "42",
+    "source_doi": null,
+    "where": "same sentence",
+    "read_by_us": true,
+    "source_url": "https://www.nhc.gov.cn/cms-search/downFiles/916e3fa9db544fbcad10cc83f626bd40.pdf"
+   },
+   {
+    "function": "hba1c_ifcc_from_ngsp",
+    "input": {
+     "value": "5.0"
+    },
+    "expected": "31",
+    "source_doi": null,
+    "where": "NGSP, 'Convert between NGSP, IFCC and eAG', table, row NGSP 5.0",
+    "read_by_us": true,
+    "source_url": "https://ngsp.org/convert1.asp"
+   },
+   {
+    "function": "hba1c_ngsp_from_ifcc",
+    "input": {
+     "value": "31"
+    },
+    "expected": "5.0",
+    "source_doi": null,
+    "where": "same table, row IFCC 31",
+    "read_by_us": true,
+    "source_url": "https://ngsp.org/convert1.asp"
+   },
+   {
+    "function": "hba1c_ifcc_from_ngsp",
+    "input": {
+     "value": "6.0"
+    },
+    "expected": "42",
+    "source_doi": null,
+    "where": "NGSP, 'Convert between NGSP, IFCC and eAG', table, row NGSP 6.0",
+    "read_by_us": true,
+    "source_url": "https://ngsp.org/convert1.asp"
+   },
+   {
+    "function": "hba1c_ngsp_from_ifcc",
+    "input": {
+     "value": "42"
+    },
+    "expected": "6.0",
+    "source_doi": null,
+    "where": "same table, row IFCC 42",
+    "read_by_us": true,
+    "source_url": "https://ngsp.org/convert1.asp"
+   },
+   {
+    "function": "hba1c_ifcc_from_ngsp",
+    "input": {
+     "value": "7.0"
+    },
+    "expected": "53",
+    "source_doi": null,
+    "where": "NGSP, 'Convert between NGSP, IFCC and eAG', table, row NGSP 7.0",
+    "read_by_us": true,
+    "source_url": "https://ngsp.org/convert1.asp"
+   },
+   {
+    "function": "hba1c_ngsp_from_ifcc",
+    "input": {
+     "value": "53"
+    },
+    "expected": "7.0",
+    "source_doi": null,
+    "where": "same table, row IFCC 53",
+    "read_by_us": true,
+    "source_url": "https://ngsp.org/convert1.asp"
+   },
+   {
+    "function": "hba1c_ifcc_from_ngsp",
+    "input": {
+     "value": "8.0"
+    },
+    "expected": "64",
+    "source_doi": null,
+    "where": "NGSP, 'Convert between NGSP, IFCC and eAG', table, row NGSP 8.0",
+    "read_by_us": true,
+    "source_url": "https://ngsp.org/convert1.asp"
+   },
+   {
+    "function": "hba1c_ngsp_from_ifcc",
+    "input": {
+     "value": "64"
+    },
+    "expected": "8.0",
+    "source_doi": null,
+    "where": "same table, row IFCC 64",
+    "read_by_us": true,
+    "source_url": "https://ngsp.org/convert1.asp"
+   },
+   {
+    "function": "hba1c_ifcc_from_ngsp",
+    "input": {
+     "value": "9.0"
+    },
+    "expected": "75",
+    "source_doi": null,
+    "where": "NGSP, 'Convert between NGSP, IFCC and eAG', table, row NGSP 9.0",
+    "read_by_us": true,
+    "source_url": "https://ngsp.org/convert1.asp"
+   },
+   {
+    "function": "hba1c_ngsp_from_ifcc",
+    "input": {
+     "value": "75"
+    },
+    "expected": "9.0",
+    "source_doi": null,
+    "where": "same table, row IFCC 75",
+    "read_by_us": true,
+    "source_url": "https://ngsp.org/convert1.asp"
+   },
+   {
+    "function": "hba1c_ifcc_from_ngsp",
+    "input": {
+     "value": "10.0"
+    },
+    "expected": "86",
+    "source_doi": null,
+    "where": "NGSP, 'Convert between NGSP, IFCC and eAG', table, row NGSP 10.0",
+    "read_by_us": true,
+    "source_url": "https://ngsp.org/convert1.asp"
+   },
+   {
+    "function": "hba1c_ngsp_from_ifcc",
+    "input": {
+     "value": "86"
+    },
+    "expected": "10.0",
+    "source_doi": null,
+    "where": "same table, row IFCC 86",
+    "read_by_us": true,
+    "source_url": "https://ngsp.org/convert1.asp"
+   },
+   {
+    "function": "hba1c_ifcc_from_ngsp",
+    "input": {
+     "value": "11.0"
+    },
+    "expected": "97",
+    "source_doi": null,
+    "where": "NGSP, 'Convert between NGSP, IFCC and eAG', table, row NGSP 11.0",
+    "read_by_us": true,
+    "source_url": "https://ngsp.org/convert1.asp"
+   },
+   {
+    "function": "hba1c_ngsp_from_ifcc",
+    "input": {
+     "value": "97"
+    },
+    "expected": "11.0",
+    "source_doi": null,
+    "where": "same table, row IFCC 97",
+    "read_by_us": true,
+    "source_url": "https://ngsp.org/convert1.asp"
+   },
+   {
+    "function": "hba1c_ifcc_from_ngsp",
+    "input": {
+     "value": "12.0"
+    },
+    "expected": "108",
+    "source_doi": null,
+    "where": "NGSP, 'Convert between NGSP, IFCC and eAG', table, row NGSP 12.0",
+    "read_by_us": true,
+    "source_url": "https://ngsp.org/convert1.asp"
+   },
+   {
+    "function": "hba1c_ngsp_from_ifcc",
+    "input": {
+     "value": "108"
+    },
+    "expected": "12.0",
+    "source_doi": null,
+    "where": "same table, row IFCC 108",
+    "read_by_us": true,
+    "source_url": "https://ngsp.org/convert1.asp"
+   }
+  ],
+  "reproduced": true,
+  "reproduced_what": "The two pairs of WS/T 461—2024 section 8.2 and the eight pairs of the NGSP table, in both directions, with the stated number of decimals.",
+  "doubts": [
+   "No source that we read says how a half is rounded. The functions round a half up. None of the twenty printed values falls on a half.",
+   "The paper that first derived the equation (Hoelzel and others, Clin Chem 2004) was not read; the coefficients are taken from the NGSP page and from the Chinese standard, which agree.",
+   "The equation is not a comparison of two intervals, so compare.py writes no run for it."
+  ],
+  "approved": false
+ }
+]
