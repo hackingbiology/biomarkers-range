@@ -129,8 +129,10 @@
        "conflict",
        "not_applicable",
        "not_evaluated",
-       "withdrawn"
-      ]
+       "withdrawn",
+       "not_exported"
+      ],
+      "description": "not_exported: a decision names rows, and none of them can be written in this file (an age in months, for example). The reasons say why."
      },
      "reasons": {
       "type": "array",

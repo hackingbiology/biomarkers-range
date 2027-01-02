@@ -80,7 +80,7 @@
     "null"
    ],
    "minLength": 1,
-   "description": "From the field change_reason of the record, when the author gave one."
+   "description": "Why, in plain words. Always null for now: no record says why it changed, and scripts/diff.py never makes up a reason."
   },
   "severity": {
    "enum": [
