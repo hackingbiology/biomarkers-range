@@ -1,0 +1,300 @@
+[
+ {
+  "name": "Blueprint",
+  "domain": "blueprint.bryanjohnson.com",
+  "country": "US",
+  "group": "subscription",
+  "added": "2027-01-02, by hand"
+ },
+ {
+  "name": "Tally Health",
+  "domain": "tallyhealth.com",
+  "country": "US",
+  "group": "home",
+  "added": "2027-01-02, by hand"
+ },
+ {
+  "name": "GlycanAge",
+  "domain": "glycanage.com",
+  "country": "GB",
+  "group": "home",
+  "added": "2027-01-02, by hand"
+ },
+ {
+  "name": "Bioniq",
+  "domain": "bioniq.com",
+  "country": "GB",
+  "group": "subscription",
+  "added": "2027-01-02, by hand"
+ },
+ {
+  "name": "Ways2Well",
+  "domain": "ways2well.com",
+  "country": "US",
+  "group": "clinic",
+  "added": "2027-01-02, by hand"
+ },
+ {
+  "name": "Instalab",
+  "domain": "instalab.com",
+  "country": "US",
+  "group": "marketplace",
+  "added": "2027-01-02, by hand"
+ },
+ {
+  "name": "Healthspan",
+  "domain": "gethealthspan.com",
+  "country": "US",
+  "group": "clinic",
+  "added": "2027-01-02, by hand"
+ },
+ {
+  "name": "AgelessRx",
+  "domain": "agelessrx.com",
+  "country": "US",
+  "group": "clinic",
+  "added": "2027-01-02, by hand"
+ },
+ {
+  "name": "Wellabe",
+  "domain": "wellabe.de",
+  "country": "DE",
+  "group": "clinic",
+  "added": "2027-01-02, by hand"
+ },
+ {
+  "name": "Vitality Blueprint",
+  "domain": "vitalityblueprint.com",
+  "country": "US",
+  "group": "practitioner",
+  "added": "2027-01-02, by hand"
+ },
+ {
+  "name": "Empirical Health",
+  "domain": "empirical.health",
+  "country": "US",
+  "group": "app",
+  "added": "2027-01-02, by hand"
+ },
+ {
+  "name": "Hundred Health",
+  "domain": "hundred.com",
+  "country": "US",
+  "group": "subscription",
+  "added": "2027-01-02, by hand"
+ },
+ {
+  "name": "Biograph",
+  "domain": "biograph.com",
+  "country": "US",
+  "group": "clinic",
+  "added": "2027-01-02, by hand"
+ },
+ {
+  "name": "Human Powered Health",
+  "domain": "humanpoweredhealth.com",
+  "country": "US",
+  "group": "clinic",
+  "added": "2027-01-02, by hand"
+ },
+ {
+  "name": "Geviti",
+  "domain": "gogeviti.com",
+  "country": "US",
+  "group": "subscription",
+  "added": "2027-01-02, by hand"
+ },
+ {
+  "name": "Jinfiniti",
+  "domain": "jinfiniti.com",
+  "country": "US",
+  "group": "home",
+  "added": "2027-01-02, by hand"
+ },
+ {
+  "name": "Examine My Blood",
+  "domain": "examinemyblood.com",
+  "country": "GB",
+  "group": "app",
+  "added": "2027-01-02, by hand"
+ },
+ {
+  "name": "Melio Health",
+  "domain": "meliohealth.com",
+  "country": "",
+  "group": "subscription",
+  "added": "2027-01-02, by hand"
+ },
+ {
+  "name": "Randox",
+  "domain": "randox.com",
+  "country": "GB",
+  "group": "lab",
+  "added": "2027-01-02, by hand"
+ },
+ {
+  "name": "Optimale",
+  "domain": "optimale.co.uk",
+  "country": "GB",
+  "group": "clinic",
+  "added": "2027-01-02, by hand"
+ },
+ {
+  "name": "Viome",
+  "domain": "viome.com",
+  "country": "US",
+  "group": "home",
+  "added": "2027-01-02, by hand"
+ },
+ {
+  "name": "Cooper Clinic",
+  "domain": "cooperaerobics.com",
+  "country": "US",
+  "group": "clinic",
+  "added": "2027-01-02, by hand"
+ },
+ {
+  "name": "Mayo Clinic Laboratories",
+  "domain": "mayocliniclabs.com",
+  "country": "US",
+  "group": "lab",
+  "added": "2027-01-02, by hand"
+ },
+ {
+  "name": "Labcorp",
+  "domain": "labcorp.com",
+  "country": "US",
+  "group": "lab",
+  "added": "2027-01-02, by hand"
+ },
+ {
+  "name": "Testing.com",
+  "domain": "testing.com",
+  "country": "US",
+  "group": "marketplace",
+  "added": "2027-01-02, by hand"
+ },
+ {
+  "name": "Ezra",
+  "domain": "ezra.com",
+  "country": "US",
+  "group": "clinic",
+  "added": "2027-01-02, by hand"
+ },
+ {
+  "name": "Prenuvo",
+  "domain": "prenuvo.com",
+  "country": "US",
+  "group": "clinic",
+  "added": "2027-01-02, by hand"
+ },
+ {
+  "name": "Aviv Clinics",
+  "domain": "aviv-clinics.com",
+  "country": "US",
+  "group": "clinic",
+  "added": "2027-01-02, by hand"
+ },
+ {
+  "name": "Hooke",
+  "domain": "hooke.london",
+  "country": "GB",
+  "group": "clinic",
+  "added": "2027-01-02, by hand"
+ },
+ {
+  "name": "Echelon Health",
+  "domain": "echelon.health",
+  "country": "GB",
+  "group": "clinic",
+  "added": "2027-01-02, by hand"
+ },
+ {
+  "name": "Felix",
+  "domain": "felixforyou.ca",
+  "country": "CA",
+  "group": "subscription",
+  "added": "2027-01-02, by web search",
+  "pages": [
+   "https://felixforyou.ca/blog-posts/what-is-an-optimal-range-felixvrn",
+   "https://www.felixforyou.ca/biomarkers"
+  ]
+ },
+ {
+  "name": "Ornament",
+  "domain": "ornament.health",
+  "country": "CH",
+  "group": "app",
+  "added": "2027-01-02, by web search",
+  "pages": [
+   "https://medium.com/ornament-health/what-do-biomarkers-ranges-really-mean-f573c5f32ed6"
+  ]
+ },
+ {
+  "name": "Axo Longevity",
+  "domain": "axolongevity.com",
+  "country": "",
+  "group": "subscription",
+  "added": "2027-01-02, by web search",
+  "pages": [
+   "https://axolongevity.com/de/what-we-test"
+  ]
+ },
+ {
+  "name": "Life Time",
+  "domain": "lifetime.life",
+  "country": "US",
+  "group": "clinic",
+  "added": "2027-01-02, by web search",
+  "pages": [
+   "https://experiencelife.lifetime.life/article/normal-vs-optimal-lab-ranges-why-the-difference-matters/"
+  ]
+ },
+ {
+  "name": "Elo Health",
+  "domain": "elo.health",
+  "country": "US",
+  "group": "subscription",
+  "added": "2027-01-02, by web search"
+ },
+ {
+  "name": "Moleqlar",
+  "domain": "moleqlar.com",
+  "country": "DE",
+  "group": "home",
+  "added": "2027-01-02, by web search"
+ },
+ {
+  "name": "epiAge",
+  "domain": "epi-age.de",
+  "country": "DE",
+  "group": "home",
+  "added": "2027-01-02, by web search"
+ },
+ {
+  "name": "Humanity",
+  "domain": "humanity.health",
+  "country": "GB",
+  "group": "app",
+  "added": "2027-01-02, by web search"
+ },
+ {
+  "domain": "optimaldx.com",
+  "pages": [
+   "https://kb.optimaldx.com/what-are-the-sources-for-your-optimal-ranges",
+   "https://www.optimaldx.com/optimal-range"
+  ]
+ },
+ {
+  "domain": "insidetracker.com",
+  "pages": [
+   "https://blog.insidetracker.com/your-optimal-zones-new-and-improved"
+  ]
+ },
+ {
+  "domain": "superpower.com",
+  "pages": [
+   "https://superpower.com/guides/longevity/how-to-build-a-longevity-blood-panel"
+  ]
+ }
+]

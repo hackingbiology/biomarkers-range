@@ -34,7 +34,7 @@ Between the search and the final value there are tables that stay public. They s
 | [Steps between normal and disease](../knowledge/stages.md) | 20 read in the documents, others in draft | growing |
 | [Compounds and tests](../knowledge/evipedia-spread.md) | 5422 rows from the reviews of Evipedia | imported, as leads |
 | [European countries](../eu/README.md) | 193 values, 31 comparisons | first version |
-| [Answers of the AIs](../method/search/LEADS.md) | 34 searches on the web, 41 from memory, each with the full question | leads |
+| [Answers of the AIs](../method/search/LEADS.md) | 34 searches on the web, 42 from memory, each with the full question | leads |
 | [Complete reviews](../ai4l-biomarkers/creation) | 27 tests, 2300 values | 0 passed, 0 read by a person |
 
 ## Six kinds of value, never to be mixed

@@ -1,0 +1,2714 @@
+{
+ "ai": "claude-opus-5-6 low, memory",
+ "asked_on": "2027-01-02",
+ "question_sha256": "25f8b9f8b0b21749f8fbc01bde1a582d4431a8823c54937ffa2947b81b093ce9",
+ "usd": 0.19841000000000003,
+ "answer": {
+  "services": [
+   {
+    "name": "Function Health",
+    "domain": "functionhealth.com",
+    "country": "US",
+    "group": "subscription",
+    "optimal": "yes",
+    "origin": [
+     "named experts",
+     "functional medicine tradition",
+     "laboratory"
+    ],
+    "why": "Co-founded by Mark Hyman; testing performed through Quest; optimal ranges displayed",
+    "sure": "probable"
+   },
+   {
+    "name": "InsideTracker",
+    "domain": "insidetracker.com",
+    "country": "US",
+    "group": "subscription",
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "own data",
+     "named experts"
+    ],
+    "why": "Markets personalised optimal zones, citing literature and its academic founders",
+    "sure": "sure"
+   },
+   {
+    "name": "Superpower",
+    "domain": "superpower.com",
+    "country": "US",
+    "group": "subscription",
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "named experts"
+    ],
+    "why": "Membership dashboard marks optimal results; exact sourcing unclear to me",
+    "sure": "probable"
+   },
+   {
+    "name": "Mito Health",
+    "domain": "mitohealth.com",
+    "country": "US",
+    "group": "subscription",
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "not known"
+    ],
+    "why": "Markets longevity-oriented optimal ranges with physician review",
+    "sure": "probable"
+   },
+   {
+    "name": "WHOOP Advanced Labs",
+    "domain": "whoop.com",
+    "country": "US",
+    "group": "device",
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "named experts"
+    ],
+    "why": "Wearable maker added blood panels; range sourcing is my inference",
+    "sure": "probable"
+   },
+   {
+    "name": "Oura Health Panels",
+    "domain": "ouraring.com",
+    "country": "FI",
+    "group": "device",
+    "optimal": "not known",
+    "origin": [
+     "laboratory",
+     "not known"
+    ],
+    "why": "Ring maker added blood panels through Quest in the US",
+    "sure": "probable"
+   },
+   {
+    "name": "Lifeforce",
+    "domain": "mylifeforce.com",
+    "country": "US",
+    "group": "subscription",
+    "optimal": "yes",
+    "origin": [
+     "named experts",
+     "functional medicine tradition"
+    ],
+    "why": "Hormone optimisation membership associated with Peter Diamandis and Tony Robbins",
+    "sure": "probable"
+   },
+   {
+    "name": "Marek Health",
+    "domain": "marekhealth.com",
+    "country": "US",
+    "group": "subscription",
+    "optimal": "yes",
+    "origin": [
+     "named experts",
+     "published studies"
+    ],
+    "why": "Performance and hormone optimisation service with coaches and clinicians",
+    "sure": "probable"
+   },
+   {
+    "name": "Hone Health",
+    "domain": "honehealth.com",
+    "country": "US",
+    "group": "subscription",
+    "optimal": "yes",
+    "origin": [
+     "named experts",
+     "not known"
+    ],
+    "why": "Hormone telehealth that discusses optimal levels beyond normal ones",
+    "sure": "probable"
+   },
+   {
+    "name": "Hims & Hers Labs",
+    "domain": "hims.com",
+    "country": "US",
+    "group": "subscription",
+    "optimal": "not known",
+    "origin": [
+     "laboratory",
+     "not known"
+    ],
+    "why": "Telehealth company launched lab testing; range method unknown to me",
+    "sure": "guess"
+   },
+   {
+    "name": "Everlab",
+    "domain": "everlab.com.au",
+    "country": "AU",
+    "group": "subscription",
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "guidelines"
+    ],
+    "why": "Australian preventive membership with doctors and broad biomarker testing",
+    "sure": "guess"
+   },
+   {
+    "name": "Vively",
+    "domain": "vively.com.au",
+    "country": "AU",
+    "group": "subscription",
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "not known"
+    ],
+    "why": "Australian metabolic app combining glucose sensors and blood tests",
+    "sure": "probable"
+   },
+   {
+    "name": "Bluelab Health",
+    "domain": "",
+    "country": "AU",
+    "group": "subscription",
+    "optimal": "not known",
+    "origin": [
+     "not known"
+    ],
+    "why": "Name faintly remembered; details and domain not recalled",
+    "sure": "guess"
+   },
+   {
+    "name": "Thriva",
+    "domain": "thriva.co",
+    "country": "GB",
+    "group": "home",
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "guidelines",
+     "named experts"
+    ],
+    "why": "Finger-prick service showed optimal bands with doctor comments",
+    "sure": "probable"
+   },
+   {
+    "name": "Forth",
+    "domain": "forthwithlife.co.uk",
+    "country": "GB",
+    "group": "home",
+    "optimal": "yes",
+    "origin": [
+     "laboratory",
+     "published studies"
+    ],
+    "why": "UK biomarker tracking dashboard with doctor-reviewed results",
+    "sure": "probable"
+   },
+   {
+    "name": "Medichecks",
+    "domain": "medichecks.com",
+    "country": "GB",
+    "group": "marketplace",
+    "optimal": "yes",
+    "origin": [
+     "laboratory",
+     "guidelines",
+     "published studies"
+    ],
+    "why": "UK test seller using partner laboratories; I recall some optimal bands",
+    "sure": "probable"
+   },
+   {
+    "name": "Numan",
+    "domain": "numan.com",
+    "country": "GB",
+    "group": "home",
+    "optimal": "not known",
+    "origin": [
+     "guidelines",
+     "laboratory"
+    ],
+    "why": "Men's telehealth company selling blood test kits",
+    "sure": "probable"
+   },
+   {
+    "name": "Manual",
+    "domain": "manual.co",
+    "country": "GB",
+    "group": "home",
+    "optimal": "not known",
+    "origin": [
+     "guidelines",
+     "laboratory"
+    ],
+    "why": "Men's telehealth offering testosterone and general blood tests",
+    "sure": "probable"
+   },
+   {
+    "name": "LetsGetChecked",
+    "domain": "letsgetchecked.com",
+    "country": "IE",
+    "group": "home",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "Home kits reported mostly against conventional laboratory ranges",
+    "sure": "probable"
+   },
+   {
+    "name": "Everlywell",
+    "domain": "everlywell.com",
+    "country": "US",
+    "group": "home",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Home kits report partner laboratory ranges",
+    "sure": "probable"
+   },
+   {
+    "name": "SiPhox Health",
+    "domain": "siphoxhealth.com",
+    "country": "US",
+    "group": "home",
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "not known"
+    ],
+    "why": "Home kit dashboard grades results, including an optimal category",
+    "sure": "probable"
+   },
+   {
+    "name": "imaware",
+    "domain": "imaware.health",
+    "country": "US",
+    "group": "home",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "US home screening kits with conventional result categories",
+    "sure": "guess"
+   },
+   {
+    "name": "OmegaQuant",
+    "domain": "omegaquant.com",
+    "country": "US",
+    "group": "home",
+    "optimal": "yes",
+    "origin": [
+     "own data",
+     "published studies",
+     "named experts"
+    ],
+    "why": "Bill Harris helped create the Omega-3 Index and its target zones",
+    "sure": "sure"
+   },
+   {
+    "name": "GrassrootsHealth",
+    "domain": "grassrootshealth.net",
+    "country": "US",
+    "group": "home",
+    "optimal": "yes",
+    "origin": [
+     "own data",
+     "published studies",
+     "named experts"
+    ],
+    "why": "Vitamin D project uses participant data and a scientists' panel",
+    "sure": "sure"
+   },
+   {
+    "name": "ZRT Laboratory",
+    "domain": "zrtlab.com",
+    "country": "US",
+    "group": "lab",
+    "optimal": "yes",
+    "origin": [
+     "own data",
+     "laboratory",
+     "published studies"
+    ],
+    "why": "Dried-spot and saliva hormone laboratory with its own ranges",
+    "sure": "probable"
+   },
+   {
+    "name": "Ulta Lab Tests",
+    "domain": "ultalabtests.com",
+    "country": "US",
+    "group": "marketplace",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Resells Quest tests with Quest reference ranges",
+    "sure": "probable"
+   },
+   {
+    "name": "Walk-In Lab",
+    "domain": "walkinlab.com",
+    "country": "US",
+    "group": "marketplace",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Resells tests from Labcorp, Quest and specialty laboratories",
+    "sure": "sure"
+   },
+   {
+    "name": "Life Extension",
+    "domain": "lifeextension.com",
+    "country": "US",
+    "group": "marketplace",
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "named experts"
+    ],
+    "why": "Publishes its own optimal ranges alongside blood test sales",
+    "sure": "sure"
+   },
+   {
+    "name": "Request A Test",
+    "domain": "requestatest.com",
+    "country": "US",
+    "group": "marketplace",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Orders through large national laboratories",
+    "sure": "probable"
+   },
+   {
+    "name": "HealthLabs.com",
+    "domain": "healthlabs.com",
+    "country": "US",
+    "group": "marketplace",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Online ordering with partner laboratory results",
+    "sure": "probable"
+   },
+   {
+    "name": "Personalabs",
+    "domain": "personalabs.com",
+    "country": "US",
+    "group": "marketplace",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Online reseller of national laboratory tests",
+    "sure": "probable"
+   },
+   {
+    "name": "Private MD Labs",
+    "domain": "privatemdlabs.com",
+    "country": "US",
+    "group": "marketplace",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Online reseller passing on laboratory reports",
+    "sure": "probable"
+   },
+   {
+    "name": "DiscountedLabs",
+    "domain": "discountedlabs.com",
+    "country": "US",
+    "group": "marketplace",
+    "optimal": "not known",
+    "origin": [
+     "laboratory",
+     "named experts"
+    ],
+    "why": "Reseller linked with hormone author Nelson Vergel",
+    "sure": "probable"
+   },
+   {
+    "name": "Jason Health",
+    "domain": "jasonhealth.com",
+    "country": "US",
+    "group": "marketplace",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Low-cost ordering platform using national laboratories",
+    "sure": "probable"
+   },
+   {
+    "name": "GoodLabs",
+    "domain": "hellogoodlabs.com",
+    "country": "US",
+    "group": "marketplace",
+    "optimal": "not known",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Low-cost test ordering through Quest, as I remember",
+    "sure": "guess"
+   },
+   {
+    "name": "Own Your Labs",
+    "domain": "ownyourlabs.com",
+    "country": "US",
+    "group": "marketplace",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Low-cost Labcorp ordering associated with Dave Feldman's community",
+    "sure": "probable"
+   },
+   {
+    "name": "True Health Labs",
+    "domain": "truehealthlabs.com",
+    "country": "US",
+    "group": "marketplace",
+    "optimal": "not known",
+    "origin": [
+     "laboratory",
+     "functional medicine tradition"
+    ],
+    "why": "Resells functional and conventional laboratory tests",
+    "sure": "probable"
+   },
+   {
+    "name": "DirectLabs",
+    "domain": "directlabs.com",
+    "country": "US",
+    "group": "marketplace",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Long-standing direct-access reseller including specialty laboratories",
+    "sure": "probable"
+   },
+   {
+    "name": "Any Lab Test Now",
+    "domain": "anylabtestnow.com",
+    "country": "US",
+    "group": "marketplace",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Retail collection franchise sending samples to partner laboratories",
+    "sure": "sure"
+   },
+   {
+    "name": "Quest Health",
+    "domain": "questhealth.com",
+    "country": "US",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "Consumer shop of Quest Diagnostics using its reference ranges",
+    "sure": "sure"
+   },
+   {
+    "name": "Labcorp OnDemand",
+    "domain": "ondemand.labcorp.com",
+    "country": "US",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "Consumer shop of Labcorp using its reference intervals",
+    "sure": "sure"
+   },
+   {
+    "name": "Sonora Quest Laboratories",
+    "domain": "sonoraquest.com",
+    "country": "US",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Arizona laboratory with direct-access ordering",
+    "sure": "sure"
+   },
+   {
+    "name": "Rythm Health",
+    "domain": "rythmhealth.com",
+    "country": "US",
+    "group": "home",
+    "optimal": "yes",
+    "origin": [
+     "not known"
+    ],
+    "why": "Regular home testing with app scores; sources not recalled",
+    "sure": "guess"
+   },
+   {
+    "name": "Base",
+    "domain": "get-base.com",
+    "country": "US",
+    "group": "home",
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "not known"
+    ],
+    "why": "App-linked home tests for sleep, energy and diet",
+    "sure": "guess"
+   },
+   {
+    "name": "Modern Fertility",
+    "domain": "modernfertility.com",
+    "country": "US",
+    "group": "home",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "published studies"
+    ],
+    "why": "Fertility hormone kit, later acquired by Ro",
+    "sure": "probable"
+   },
+   {
+    "name": "Paloma Health",
+    "domain": "palomahealth.com",
+    "country": "US",
+    "group": "home",
+    "optimal": "yes",
+    "origin": [
+     "guidelines",
+     "functional medicine tradition"
+    ],
+    "why": "Thyroid telehealth and kits; publishes content on optimal levels",
+    "sure": "probable"
+   },
+   {
+    "name": "Parsley Health",
+    "domain": "parsleyhealth.com",
+    "country": "US",
+    "group": "clinic",
+    "optimal": "yes",
+    "origin": [
+     "functional medicine tradition",
+     "named experts"
+    ],
+    "why": "Functional medicine practice founded by Robin Berzin",
+    "sure": "probable"
+   },
+   {
+    "name": "Human Longevity Inc.",
+    "domain": "humanlongevity.com",
+    "country": "US",
+    "group": "clinic",
+    "optimal": "not known",
+    "origin": [
+     "own data",
+     "published studies",
+     "guidelines"
+    ],
+    "why": "Executive health programme combining genome, imaging and blood testing",
+    "sure": "probable"
+   },
+   {
+    "name": "Fountain Life",
+    "domain": "fountainlife.com",
+    "country": "US",
+    "group": "clinic",
+    "optimal": "yes",
+    "origin": [
+     "named experts",
+     "published studies"
+    ],
+    "why": "Longevity centres co-founded by Peter Diamandis",
+    "sure": "probable"
+   },
+   {
+    "name": "Cenegenics",
+    "domain": "cenegenics.com",
+    "country": "US",
+    "group": "clinic",
+    "optimal": "yes",
+    "origin": [
+     "named experts",
+     "own data"
+    ],
+    "why": "Age-management clinics promoting optimal hormone levels",
+    "sure": "probable"
+   },
+   {
+    "name": "Princeton Longevity Center",
+    "domain": "princetonlongevitycenter.com",
+    "country": "US",
+    "group": "clinic",
+    "optimal": "not known",
+    "origin": [
+     "guidelines",
+     "published studies"
+    ],
+    "why": "Executive physical centre with preventive cardiology emphasis",
+    "sure": "probable"
+   },
+   {
+    "name": "Canyon Ranch",
+    "domain": "canyonranch.com",
+    "country": "US",
+    "group": "clinic",
+    "optimal": "not known",
+    "origin": [
+     "guidelines",
+     "functional medicine tradition"
+    ],
+    "why": "Wellness resort offering a longevity programme with diagnostics",
+    "sure": "probable"
+   },
+   {
+    "name": "Next Health",
+    "domain": "next-health.com",
+    "country": "US",
+    "group": "clinic",
+    "optimal": "yes",
+    "origin": [
+     "functional medicine tradition",
+     "not known"
+    ],
+    "why": "Longevity centres selling biomarker panels and optimisation",
+    "sure": "probable"
+   },
+   {
+    "name": "Wild Health",
+    "domain": "wildhealth.com",
+    "country": "US",
+    "group": "clinic",
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "named experts"
+    ],
+    "why": "Precision medicine practice combining genetics and blood markers",
+    "sure": "probable"
+   },
+   {
+    "name": "Cleveland HeartLab",
+    "domain": "clevelandheartlab.com",
+    "country": "US",
+    "group": "lab",
+    "optimal": "yes",
+    "origin": [
+     "laboratory",
+     "published studies",
+     "guidelines"
+    ],
+    "why": "Cardiometabolic reports use risk categories, including optimal",
+    "sure": "probable"
+   },
+   {
+    "name": "Boston Heart Diagnostics",
+    "domain": "bostonheartdiagnostics.com",
+    "country": "US",
+    "group": "lab",
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "own data",
+     "guidelines"
+    ],
+    "why": "Cardiovascular reports show optimal, borderline and increased-risk categories",
+    "sure": "probable"
+   },
+   {
+    "name": "Vibrant Wellness",
+    "domain": "vibrant-wellness.com",
+    "country": "US",
+    "group": "lab",
+    "optimal": "not known",
+    "origin": [
+     "own data",
+     "laboratory"
+    ],
+    "why": "Specialty laboratory serving functional practitioners",
+    "sure": "probable"
+   },
+   {
+    "name": "Genova Diagnostics",
+    "domain": "gdx.net",
+    "country": "US",
+    "group": "lab",
+    "optimal": "not known",
+    "origin": [
+     "laboratory",
+     "functional medicine tradition"
+    ],
+    "why": "Specialty nutritional laboratory mostly ordered by practitioners",
+    "sure": "probable"
+   },
+   {
+    "name": "Precision Analytical (DUTCH Test)",
+    "domain": "dutchtest.com",
+    "country": "US",
+    "group": "lab",
+    "optimal": "yes",
+    "origin": [
+     "own data",
+     "published studies"
+    ],
+    "why": "Dried-urine hormone laboratory with its own reference populations",
+    "sure": "probable"
+   },
+   {
+    "name": "SpectraCell Laboratories",
+    "domain": "spectracell.com",
+    "country": "US",
+    "group": "lab",
+    "optimal": "not known",
+    "origin": [
+     "own data",
+     "laboratory"
+    ],
+    "why": "Known for a proprietary intracellular micronutrient assay",
+    "sure": "probable"
+   },
+   {
+    "name": "TruDiagnostic",
+    "domain": "trudiagnostic.com",
+    "country": "US",
+    "group": "home",
+    "optimal": "yes",
+    "origin": [
+     "own data",
+     "published studies"
+    ],
+    "why": "Blood-spot epigenetic age testing using university-developed algorithms",
+    "sure": "probable"
+   },
+   {
+    "name": "Rupa Health",
+    "domain": "rupahealth.com",
+    "country": "US",
+    "group": "marketplace",
+    "optimal": "yes",
+    "origin": [
+     "laboratory",
+     "functional medicine tradition"
+    ],
+    "why": "Practitioner ordering platform for many specialty laboratories",
+    "sure": "probable"
+   },
+   {
+    "name": "Fullscript",
+    "domain": "fullscript.com",
+    "country": "CA",
+    "group": "marketplace",
+    "optimal": "yes",
+    "origin": [
+     "laboratory",
+     "functional medicine tradition",
+     "published studies"
+    ],
+    "why": "Supplement platform added laboratory ordering and acquired Rupa Health",
+    "sure": "probable"
+   },
+   {
+    "name": "Evexia Diagnostics",
+    "domain": "evexiadiagnostics.com",
+    "country": "US",
+    "group": "marketplace",
+    "optimal": "yes",
+    "origin": [
+     "laboratory",
+     "functional medicine tradition"
+    ],
+    "why": "Laboratory ordering for functional practitioners with interpretive reports",
+    "sure": "probable"
+   },
+   {
+    "name": "Optimal DX",
+    "domain": "optimaldx.com",
+    "country": "US",
+    "group": "practitioner",
+    "optimal": "yes",
+    "origin": [
+     "functional medicine tradition",
+     "published studies",
+     "named experts"
+    ],
+    "why": "Dicken Weatherby's functional blood chemistry software and published range rationale",
+    "sure": "sure"
+   },
+   {
+    "name": "LabSmarts",
+    "domain": "labsmarts.com",
+    "country": "US",
+    "group": "practitioner",
+    "optimal": "yes",
+    "origin": [
+     "functional medicine tradition"
+    ],
+    "why": "Functional blood chemistry software for practitioners",
+    "sure": "guess"
+   },
+   {
+    "name": "Institute for Functional Medicine",
+    "domain": "ifm.org",
+    "country": "US",
+    "group": "practitioner",
+    "optimal": "yes",
+    "origin": [
+     "functional medicine tradition",
+     "published studies"
+    ],
+    "why": "Main training body; teaches functional interpretation of laboratory results",
+    "sure": "probable"
+   },
+   {
+    "name": "Kresser Institute",
+    "domain": "kresserinstitute.com",
+    "country": "US",
+    "group": "practitioner",
+    "optimal": "yes",
+    "origin": [
+     "named experts",
+     "functional medicine tradition",
+     "published studies"
+    ],
+    "why": "Chris Kresser taught functional blood chemistry ranges",
+    "sure": "probable"
+   },
+   {
+    "name": "Kharrazian Institute",
+    "domain": "kharrazianinstitute.com",
+    "country": "US",
+    "group": "practitioner",
+    "optimal": "yes",
+    "origin": [
+     "named experts",
+     "functional medicine tradition"
+    ],
+    "why": "Datis Kharrazian teaches functional blood chemistry",
+    "sure": "probable"
+   },
+   {
+    "name": "Functional Diagnostic Nutrition",
+    "domain": "functionaldiagnosticnutrition.com",
+    "country": "US",
+    "group": "practitioner",
+    "optimal": "yes",
+    "origin": [
+     "functional medicine tradition",
+     "named experts"
+    ],
+    "why": "Practitioner course founded by Reed Davis around functional testing",
+    "sure": "probable"
+   },
+   {
+    "name": "School of Applied Functional Medicine",
+    "domain": "schoolafm.com",
+    "country": "US",
+    "group": "practitioner",
+    "optimal": "yes",
+    "origin": [
+     "functional medicine tradition",
+     "named experts"
+    ],
+    "why": "Tracy Harrison's school teaches functional laboratory interpretation",
+    "sure": "probable"
+   },
+   {
+    "name": "Functional Medicine University",
+    "domain": "functionalmedicineuniversity.com",
+    "country": "US",
+    "group": "practitioner",
+    "optimal": "yes",
+    "origin": [
+     "functional medicine tradition"
+    ],
+    "why": "Online practitioner training including functional blood chemistry",
+    "sure": "probable"
+   },
+   {
+    "name": "Nutritional Therapy Association",
+    "domain": "nutritionaltherapy.com",
+    "country": "US",
+    "group": "practitioner",
+    "optimal": "not known",
+    "origin": [
+     "functional medicine tradition"
+    ],
+    "why": "Trains nutritional therapists in a functional approach",
+    "sure": "guess"
+   },
+   {
+    "name": "A4M",
+    "domain": "a4m.com",
+    "country": "US",
+    "group": "practitioner",
+    "optimal": "yes",
+    "origin": [
+     "functional medicine tradition",
+     "named experts",
+     "published studies"
+    ],
+    "why": "Anti-ageing medicine academy teaching hormone optimisation",
+    "sure": "probable"
+   },
+   {
+    "name": "Apex Energetics",
+    "domain": "apexenergetics.com",
+    "country": "US",
+    "group": "practitioner",
+    "optimal": "yes",
+    "origin": [
+     "functional medicine tradition",
+     "named experts"
+    ],
+    "why": "Supplement company long hosting functional blood chemistry seminars",
+    "sure": "guess"
+   },
+   {
+    "name": "SelfDecode",
+    "domain": "selfdecode.com",
+    "country": "US",
+    "group": "app",
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "not known"
+    ],
+    "why": "Its Lab Test Analyzer marks optimal ranges with literature citations",
+    "sure": "probable"
+   },
+   {
+    "name": "Heads Up Health",
+    "domain": "headsuphealth.com",
+    "country": "US",
+    "group": "app",
+    "optimal": "yes",
+    "origin": [
+     "functional medicine tradition",
+     "not known"
+    ],
+    "why": "Dashboard lets practitioners and users set custom optimal ranges",
+    "sure": "probable"
+   },
+   {
+    "name": "Carrot Care",
+    "domain": "carrotcare.health",
+    "country": "SI",
+    "group": "app",
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "not known"
+    ],
+    "why": "Blood report reading app; company details uncertain",
+    "sure": "guess"
+   },
+   {
+    "name": "Docus",
+    "domain": "docus.ai",
+    "country": "US",
+    "group": "app",
+    "optimal": "not known",
+    "origin": [
+     "laboratory",
+     "not known"
+    ],
+    "why": "AI health assistant offering lab report interpretation",
+    "sure": "probable"
+   },
+   {
+    "name": "Kantesti",
+    "domain": "kantesti.net",
+    "country": "",
+    "group": "app",
+    "optimal": "not known",
+    "origin": [
+     "not known"
+    ],
+    "why": "AI blood test reader; seat and methods uncertain to me",
+    "sure": "guess"
+   },
+   {
+    "name": "BloodGPT",
+    "domain": "bloodgpt.com",
+    "country": "",
+    "group": "app",
+    "optimal": "not known",
+    "origin": [
+     "not known"
+    ],
+    "why": "AI blood report interpreter; seat and sources not recalled",
+    "sure": "guess"
+   },
+   {
+    "name": "Wizey",
+    "domain": "wizey.one",
+    "country": "",
+    "group": "app",
+    "optimal": "not known",
+    "origin": [
+     "not known"
+    ],
+    "why": "AI laboratory report reader, only vaguely remembered",
+    "sure": "guess"
+   },
+   {
+    "name": "Aiddison Labs",
+    "domain": "",
+    "country": "",
+    "group": "app",
+    "optimal": "not known",
+    "origin": [
+     "not known"
+    ],
+    "why": "Very weak recollection; existence should be verified",
+    "sure": "guess"
+   },
+   {
+    "name": "Levels",
+    "domain": "levels.com",
+    "country": "US",
+    "group": "device",
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "named experts",
+     "own data"
+    ],
+    "why": "Glucose app with metabolic targets, advisers and added blood testing",
+    "sure": "sure"
+   },
+   {
+    "name": "Nutrisense",
+    "domain": "nutrisense.io",
+    "country": "US",
+    "group": "device",
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "own data"
+    ],
+    "why": "Glucose sensor programme with dietitian guidance and target ranges",
+    "sure": "probable"
+   },
+   {
+    "name": "Signos",
+    "domain": "signos.com",
+    "country": "US",
+    "group": "device",
+    "optimal": "yes",
+    "origin": [
+     "own data",
+     "published studies"
+    ],
+    "why": "Glucose-based weight app giving personalised target ranges",
+    "sure": "probable"
+   },
+   {
+    "name": "Veri",
+    "domain": "veri.co",
+    "country": "FI",
+    "group": "device",
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "not known"
+    ],
+    "why": "Finnish glucose app, acquired by Oura",
+    "sure": "probable"
+   },
+   {
+    "name": "Dexcom Stelo",
+    "domain": "stelo.com",
+    "country": "US",
+    "group": "device",
+    "optimal": "not known",
+    "origin": [
+     "guidelines",
+     "published studies"
+    ],
+    "why": "Over-the-counter glucose sensor showing a target range",
+    "sure": "probable"
+   },
+   {
+    "name": "Abbott Lingo",
+    "domain": "hellolingo.com",
+    "country": "US",
+    "group": "device",
+    "optimal": "yes",
+    "origin": [
+     "own data",
+     "published studies"
+    ],
+    "why": "Consumer glucose sensor using a proprietary glucose score",
+    "sure": "probable"
+   },
+   {
+    "name": "Ultrahuman",
+    "domain": "ultrahuman.com",
+    "country": "IN",
+    "group": "device",
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "own data"
+    ],
+    "why": "Ring and glucose company offering Blood Vision testing",
+    "sure": "probable"
+   },
+   {
+    "name": "Supersapiens",
+    "domain": "supersapiens.com",
+    "country": "US",
+    "group": "device",
+    "optimal": "yes",
+    "origin": [
+     "own data",
+     "published studies"
+    ],
+    "why": "Athlete glucose service with performance zones; later wound down",
+    "sure": "probable"
+   },
+   {
+    "name": "January AI",
+    "domain": "january.ai",
+    "country": "US",
+    "group": "device",
+    "optimal": "yes",
+    "origin": [
+     "own data",
+     "published studies"
+    ],
+    "why": "Glucose prediction app built on sensor data",
+    "sure": "probable"
+   },
+   {
+    "name": "ZOE",
+    "domain": "zoe.com",
+    "country": "GB",
+    "group": "device",
+    "optimal": "yes",
+    "origin": [
+     "own data",
+     "published studies",
+     "named experts"
+    ],
+    "why": "Personal nutrition scores derive from PREDICT studies with Tim Spector",
+    "sure": "sure"
+   },
+   {
+    "name": "Hello Inside",
+    "domain": "helloinside.com",
+    "country": "AT",
+    "group": "device",
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "not known"
+    ],
+    "why": "Austrian glucose sensor programme for consumers",
+    "sure": "probable"
+   },
+   {
+    "name": "Limbo",
+    "domain": "",
+    "country": "IE",
+    "group": "device",
+    "optimal": "yes",
+    "origin": [
+     "own data",
+     "not known"
+    ],
+    "why": "Irish glucose-sensor weight programme; domain not recalled",
+    "sure": "probable"
+   },
+   {
+    "name": "Lumen",
+    "domain": "lumen.me",
+    "country": "IL",
+    "group": "device",
+    "optimal": "yes",
+    "origin": [
+     "own data",
+     "published studies"
+    ],
+    "why": "Breath sensor estimating metabolic fuel use, not blood values",
+    "sure": "probable"
+   },
+   {
+    "name": "Keto-Mojo",
+    "domain": "keto-mojo.com",
+    "country": "US",
+    "group": "device",
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "named experts"
+    ],
+    "why": "Ketone and glucose meter maker publishing ketosis target zones",
+    "sure": "probable"
+   },
+   {
+    "name": "Dynacare",
+    "domain": "dynacare.ca",
+    "country": "CA",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "Large Canadian laboratory with some privately paid testing",
+    "sure": "probable"
+   },
+   {
+    "name": "LifeLabs",
+    "domain": "lifelabs.com",
+    "country": "CA",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "Large Canadian laboratory using conventional reference ranges",
+    "sure": "sure"
+   },
+   {
+    "name": "Biron",
+    "domain": "biron.com",
+    "country": "CA",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Quebec private laboratory group",
+    "sure": "probable"
+   },
+   {
+    "name": "Medcan",
+    "domain": "medcan.com",
+    "country": "CA",
+    "group": "clinic",
+    "optimal": "not known",
+    "origin": [
+     "guidelines",
+     "laboratory"
+    ],
+    "why": "Toronto executive health assessment clinic",
+    "sure": "probable"
+   },
+   {
+    "name": "Randox Health",
+    "domain": "randoxhealth.com",
+    "country": "GB",
+    "group": "clinic",
+    "optimal": "not known",
+    "origin": [
+     "laboratory",
+     "own data"
+    ],
+    "why": "Clinic chain belonging to diagnostics manufacturer Randox",
+    "sure": "probable"
+   },
+   {
+    "name": "Bluecrest Wellness",
+    "domain": "bluecrestwellness.com",
+    "country": "GB",
+    "group": "clinic",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "UK health screening packages with conventional risk categories",
+    "sure": "probable"
+   },
+   {
+    "name": "Nuffield Health",
+    "domain": "nuffieldhealth.com",
+    "country": "GB",
+    "group": "clinic",
+    "optimal": "no",
+    "origin": [
+     "guidelines",
+     "laboratory"
+    ],
+    "why": "UK charity hospitals selling conventional health assessments",
+    "sure": "probable"
+   },
+   {
+    "name": "Bupa Health Assessments",
+    "domain": "bupa.co.uk",
+    "country": "GB",
+    "group": "clinic",
+    "optimal": "no",
+    "origin": [
+     "guidelines",
+     "laboratory"
+    ],
+    "why": "UK insurer and clinic operator selling conventional assessments",
+    "sure": "probable"
+   },
+   {
+    "name": "Goodbody Clinic",
+    "domain": "goodbodyclinic.com",
+    "country": "GB",
+    "group": "marketplace",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "UK blood test seller using partner clinics and laboratories",
+    "sure": "probable"
+   },
+   {
+    "name": "London Medical Laboratory",
+    "domain": "londonmedicallaboratory.com",
+    "country": "GB",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "UK laboratory selling tests directly and through pharmacies",
+    "sure": "probable"
+   },
+   {
+    "name": "Blue Horizon Blood Tests",
+    "domain": "bluehorizonbloodtests.co.uk",
+    "country": "GB",
+    "group": "marketplace",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "UK reseller with laboratory ranges and doctor comments",
+    "sure": "probable"
+   },
+   {
+    "name": "Lola Health",
+    "domain": "lolahealth.com",
+    "country": "GB",
+    "group": "subscription",
+    "optimal": "yes",
+    "origin": [
+     "not known"
+    ],
+    "why": "UK at-home venous testing with app; range sources unknown",
+    "sure": "guess"
+   },
+   {
+    "name": "Neko Health",
+    "domain": "nekohealth.com",
+    "country": "SE",
+    "group": "clinic",
+    "optimal": "not known",
+    "origin": [
+     "guidelines",
+     "own data"
+    ],
+    "why": "Body scan clinics with on-site blood testing and doctor consultation",
+    "sure": "probable"
+   },
+   {
+    "name": "Hertility",
+    "domain": "hertilityhealth.com",
+    "country": "GB",
+    "group": "home",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "published studies",
+     "own data"
+    ],
+    "why": "UK reproductive hormone testing company publishing its own research",
+    "sure": "probable"
+   },
+   {
+    "name": "MyHealthChecked",
+    "domain": "myhealthchecked.com",
+    "country": "GB",
+    "group": "home",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "UK home kits sold online and through retail",
+    "sure": "probable"
+   },
+   {
+    "name": "Better You",
+    "domain": "betteryou.com",
+    "country": "GB",
+    "group": "home",
+    "optimal": "not known",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "Supplement brand that has sold vitamin D test kits",
+    "sure": "guess"
+   },
+   {
+    "name": "Regenerus Laboratories",
+    "domain": "regeneruslabs.com",
+    "country": "GB",
+    "group": "marketplace",
+    "optimal": "not known",
+    "origin": [
+     "laboratory",
+     "functional medicine tradition"
+    ],
+    "why": "UK distributor of functional tests to practitioners",
+    "sure": "probable"
+   },
+   {
+    "name": "Institute for Optimum Nutrition",
+    "domain": "ion.ac.uk",
+    "country": "GB",
+    "group": "practitioner",
+    "optimal": "yes",
+    "origin": [
+     "functional medicine tradition",
+     "published studies"
+    ],
+    "why": "UK nutritional therapy school emphasising optimum nutrition",
+    "sure": "probable"
+   },
+   {
+    "name": "Cerascreen",
+    "domain": "cerascreen.de",
+    "country": "DE",
+    "group": "home",
+    "optimal": "yes",
+    "origin": [
+     "laboratory",
+     "published studies"
+    ],
+    "why": "German home kits whose reports include recommendations and target zones",
+    "sure": "probable"
+   },
+   {
+    "name": "Aware",
+    "domain": "aware.app",
+    "country": "DE",
+    "group": "subscription",
+    "optimal": "yes",
+    "origin": [
+     "guidelines",
+     "published studies"
+    ],
+    "why": "Berlin blood testing app for prevention; sources inferred",
+    "sure": "probable"
+   },
+   {
+    "name": "Lykon",
+    "domain": "lykon.de",
+    "country": "DE",
+    "group": "home",
+    "optimal": "yes",
+    "origin": [
+     "laboratory",
+     "published studies"
+    ],
+    "why": "German biomarker and personal nutrition home kits",
+    "sure": "probable"
+   },
+   {
+    "name": "YEARS",
+    "domain": "years.co",
+    "country": "DE",
+    "group": "clinic",
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "guidelines"
+    ],
+    "why": "Berlin preventive longevity clinic with extensive diagnostics",
+    "sure": "probable"
+   },
+   {
+    "name": "Medivere",
+    "domain": "medivere.de",
+    "country": "DE",
+    "group": "home",
+    "optimal": "not known",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "German seller of home diagnostic kits",
+    "sure": "probable"
+   },
+   {
+    "name": "Verisana",
+    "domain": "verisana.de",
+    "country": "DE",
+    "group": "home",
+    "optimal": "not known",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "German laboratory brand selling hormone and nutrient kits",
+    "sure": "probable"
+   },
+   {
+    "name": "GANZIMMUN Diagnostics",
+    "domain": "ganzimmun.de",
+    "country": "DE",
+    "group": "lab",
+    "optimal": "not known",
+    "origin": [
+     "laboratory",
+     "published studies"
+    ],
+    "why": "German laboratory oriented to preventive and complementary medicine",
+    "sure": "probable"
+   },
+   {
+    "name": "Biovis Diagnostik",
+    "domain": "biovis.eu",
+    "country": "DE",
+    "group": "lab",
+    "optimal": "not known",
+    "origin": [
+     "laboratory",
+     "published studies"
+    ],
+    "why": "German specialty laboratory used by integrative practitioners",
+    "sure": "probable"
+   },
+   {
+    "name": "IMD Berlin",
+    "domain": "imd-berlin.de",
+    "country": "DE",
+    "group": "lab",
+    "optimal": "not known",
+    "origin": [
+     "laboratory",
+     "published studies"
+    ],
+    "why": "German specialty immunology laboratory, mostly practitioner-ordered",
+    "sure": "probable"
+   },
+   {
+    "name": "Lanserhof",
+    "domain": "lanserhof.com",
+    "country": "AT",
+    "group": "clinic",
+    "optimal": "not known",
+    "origin": [
+     "guidelines",
+     "named experts"
+    ],
+    "why": "Preventive health resorts with medical diagnostics",
+    "sure": "probable"
+   },
+   {
+    "name": "Probatix",
+    "domain": "probatix.de",
+    "country": "DE",
+    "group": "home",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "German diagnostics platform supplying testing kits",
+    "sure": "probable"
+   },
+   {
+    "name": "Clinique La Prairie",
+    "domain": "cliniquelaprairie.com",
+    "country": "CH",
+    "group": "clinic",
+    "optimal": "not known",
+    "origin": [
+     "named experts",
+     "not known"
+    ],
+    "why": "Swiss longevity clinic with diagnostic programmes",
+    "sure": "probable"
+   },
+   {
+    "name": "AYUN",
+    "domain": "ayun.ch",
+    "country": "CH",
+    "group": "clinic",
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "not known"
+    ],
+    "why": "Zurich longevity clinic, remembered without range details",
+    "sure": "guess"
+   },
+   {
+    "name": "Swiss Medical Network Genolier",
+    "domain": "swissmedical.net",
+    "country": "CH",
+    "group": "clinic",
+    "optimal": "no",
+    "origin": [
+     "guidelines",
+     "laboratory"
+    ],
+    "why": "Private hospital group offering medical check-ups",
+    "sure": "guess"
+   },
+   {
+    "name": "Zoī",
+    "domain": "zoi.com",
+    "country": "FR",
+    "group": "clinic",
+    "optimal": "not known",
+    "origin": [
+     "guidelines",
+     "published studies"
+    ],
+    "why": "Paris preventive health check-up centre with app",
+    "sure": "probable"
+   },
+   {
+    "name": "Lucis",
+    "domain": "lucis.life",
+    "country": "FR",
+    "group": "subscription",
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "not known"
+    ],
+    "why": "French preventive blood testing start-up; domain uncertain",
+    "sure": "guess"
+   },
+   {
+    "name": "Cerballiance",
+    "domain": "cerballiance.fr",
+    "country": "FR",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "French medical laboratory network with conventional reports",
+    "sure": "probable"
+   },
+   {
+    "name": "Biogroup",
+    "domain": "biogroup.fr",
+    "country": "FR",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "Large French medical laboratory network",
+    "sure": "probable"
+   },
+   {
+    "name": "SIIN",
+    "domain": "",
+    "country": "FR",
+    "group": "practitioner",
+    "optimal": "yes",
+    "origin": [
+     "functional medicine tradition",
+     "published studies"
+    ],
+    "why": "French-language micronutrition training body; details uncertain",
+    "sure": "guess"
+   },
+   {
+    "name": "Synlab",
+    "domain": "synlab.com",
+    "country": "DE",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "European laboratory group with direct consumer offers in several countries",
+    "sure": "probable"
+   },
+   {
+    "name": "Bloodwise Spain by Melio",
+    "domain": "melio.es",
+    "country": "ES",
+    "group": "marketplace",
+    "optimal": "not known",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "Remembered mainly as Melio, a Spanish online blood test service",
+    "sure": "probable"
+   },
+   {
+    "name": "SHA Wellness Clinic",
+    "domain": "shawellness.com",
+    "country": "ES",
+    "group": "clinic",
+    "optimal": "not known",
+    "origin": [
+     "named experts",
+     "not known"
+    ],
+    "why": "Spanish wellness clinic with longevity programmes and diagnostics",
+    "sure": "probable"
+   },
+   {
+    "name": "Neolife",
+    "domain": "neolifeclinic.com",
+    "country": "ES",
+    "group": "clinic",
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "named experts"
+    ],
+    "why": "Spanish age-management clinic emphasising hormone optimisation",
+    "sure": "probable"
+   },
+   {
+    "name": "Glucovibes",
+    "domain": "glucovibes.com",
+    "country": "ES",
+    "group": "device",
+    "optimal": "yes",
+    "origin": [
+     "own data",
+     "published studies"
+    ],
+    "why": "Spanish glucose-sensor coaching service",
+    "sure": "probable"
+   },
+   {
+    "name": "Cerba HealthCare Italia",
+    "domain": "cerbahealthcare.it",
+    "country": "IT",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "Italian laboratory and clinic network selling check-ups",
+    "sure": "probable"
+   },
+   {
+    "name": "Lifebrain",
+    "domain": "lifebrain.it",
+    "country": "IT",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Italian laboratory network, later linked with Cerba",
+    "sure": "probable"
+   },
+   {
+    "name": "Palazzo Fiuggi",
+    "domain": "palazzofiuggi.com",
+    "country": "IT",
+    "group": "clinic",
+    "optimal": "not known",
+    "origin": [
+     "named experts",
+     "not known"
+    ],
+    "why": "Italian medical wellness resort with diagnostic programmes",
+    "sure": "probable"
+   },
+   {
+    "name": "Centro Diagnostico Italiano",
+    "domain": "cdi.it",
+    "country": "IT",
+    "group": "clinic",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "Milan diagnostic centre selling check-up packages",
+    "sure": "probable"
+   },
+   {
+    "name": "Bloedwaardentest",
+    "domain": "bloedwaardentest.nl",
+    "country": "NL",
+    "group": "marketplace",
+    "optimal": "not known",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Dutch online seller of blood tests",
+    "sure": "probable"
+   },
+   {
+    "name": "Bloedtesten.nl",
+    "domain": "bloedtesten.nl",
+    "country": "NL",
+    "group": "marketplace",
+    "optimal": "not known",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Dutch online test seller, remembered with little detail",
+    "sure": "guess"
+   },
+   {
+    "name": "Werlabs",
+    "domain": "werlabs.se",
+    "country": "SE",
+    "group": "subscription",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "Swedish online blood testing with doctor-commented laboratory results",
+    "sure": "probable"
+   },
+   {
+    "name": "Medisera",
+    "domain": "medisera.se",
+    "country": "SE",
+    "group": "marketplace",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Swedish online blood test seller",
+    "sure": "probable"
+   },
+   {
+    "name": "Blodkollen",
+    "domain": "blodkollen.se",
+    "country": "SE",
+    "group": "marketplace",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Swedish online blood test seller",
+    "sure": "probable"
+   },
+   {
+    "name": "Puhti",
+    "domain": "puhti.fi",
+    "country": "FI",
+    "group": "marketplace",
+    "optimal": "not known",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "Finnish online shop for laboratory tests",
+    "sure": "probable"
+   },
+   {
+    "name": "Nightingale Health",
+    "domain": "nightingalehealth.com",
+    "country": "FI",
+    "group": "home",
+    "optimal": "yes",
+    "origin": [
+     "own data",
+     "published studies"
+    ],
+    "why": "Metabolomics risk scores built on large cohort and biobank data",
+    "sure": "sure"
+   },
+   {
+    "name": "Fürst Medisinsk Laboratorium",
+    "domain": "furst.no",
+    "country": "NO",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "Major Norwegian laboratory, mostly doctor-ordered",
+    "sure": "probable"
+   },
+   {
+    "name": "Vitas Analytical Services",
+    "domain": "vitas.no",
+    "country": "NO",
+    "group": "home",
+    "optimal": "yes",
+    "origin": [
+     "own data",
+     "published studies"
+    ],
+    "why": "Norwegian dried-blood laboratory associated with omega balance testing",
+    "sure": "probable"
+   },
+   {
+    "name": "Zinzino",
+    "domain": "zinzino.com",
+    "country": "SE",
+    "group": "home",
+    "optimal": "yes",
+    "origin": [
+     "own data",
+     "published studies"
+    ],
+    "why": "Sells BalanceTest with fatty-acid targets alongside supplements",
+    "sure": "probable"
+   },
+   {
+    "name": "ALAB laboratoria",
+    "domain": "alablaboratoria.pl",
+    "country": "PL",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "Polish laboratory network with online consumer shop",
+    "sure": "probable"
+   },
+   {
+    "name": "Diagnostyka",
+    "domain": "diag.pl",
+    "country": "PL",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "Largest Polish laboratory network, selling packages directly",
+    "sure": "sure"
+   },
+   {
+    "name": "Unilabs",
+    "domain": "unilabs.com",
+    "country": "CH",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "European diagnostic group with direct testing in some countries",
+    "sure": "probable"
+   },
+   {
+    "name": "Regina Maria",
+    "domain": "reginamaria.ro",
+    "country": "RO",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "Romanian private health network selling laboratory packages",
+    "sure": "probable"
+   },
+   {
+    "name": "MedLife",
+    "domain": "medlife.ro",
+    "country": "RO",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "Romanian private network with direct laboratory testing",
+    "sure": "probable"
+   },
+   {
+    "name": "Invitro",
+    "domain": "invitro.ru",
+    "country": "RU",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "Large Russian direct-to-consumer laboratory network",
+    "sure": "sure"
+   },
+   {
+    "name": "Gemotest",
+    "domain": "gemotest.ru",
+    "country": "RU",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Large Russian laboratory chain selling directly",
+    "sure": "sure"
+   },
+   {
+    "name": "Helix",
+    "domain": "helix.ru",
+    "country": "RU",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Russian laboratory service with consumer ordering",
+    "sure": "probable"
+   },
+   {
+    "name": "Synevo Ukraine",
+    "domain": "synevo.ua",
+    "country": "UA",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "Ukrainian branch of a major laboratory network",
+    "sure": "probable"
+   },
+   {
+    "name": "DILA",
+    "domain": "dila.ua",
+    "country": "UA",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Ukrainian laboratory chain selling tests directly",
+    "sure": "sure"
+   },
+   {
+    "name": "Acıbadem",
+    "domain": "acibadem.com.tr",
+    "country": "TR",
+    "group": "clinic",
+    "optimal": "no",
+    "origin": [
+     "guidelines",
+     "laboratory"
+    ],
+    "why": "Turkish hospital group offering check-up packages",
+    "sure": "probable"
+   },
+   {
+    "name": "iKang",
+    "domain": "ikang.com",
+    "country": "CN",
+    "group": "clinic",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "Large Chinese preventive examination chain",
+    "sure": "sure"
+   },
+   {
+    "name": "Meinian Onehealth",
+    "domain": "health-100.cn",
+    "country": "CN",
+    "group": "clinic",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "Large Chinese health examination chain",
+    "sure": "probable"
+   },
+   {
+    "name": "Ciming Checkup",
+    "domain": "ciming.com",
+    "country": "CN",
+    "group": "clinic",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "Chinese examination chain associated with Meinian",
+    "sure": "probable"
+   },
+   {
+    "name": "JD Health",
+    "domain": "jdhealth.com",
+    "country": "CN",
+    "group": "marketplace",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Chinese health platform reselling examinations and tests",
+    "sure": "probable"
+   },
+   {
+    "name": "Ping An Good Doctor",
+    "domain": "jk.cn",
+    "country": "CN",
+    "group": "marketplace",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "Chinese digital health platform offering check-up services",
+    "sure": "probable"
+   },
+   {
+    "name": "KingMed Diagnostics",
+    "domain": "kingmed.com.cn",
+    "country": "CN",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Large Chinese laboratory, primarily serving hospitals",
+    "sure": "probable"
+   },
+   {
+    "name": "Prenetics CircleDNA",
+    "domain": "circledna.com",
+    "country": "HK",
+    "group": "home",
+    "optimal": "not known",
+    "origin": [
+     "published studies",
+     "laboratory"
+    ],
+    "why": "Mainly genetic tests; blood offering uncertain",
+    "sure": "guess"
+   },
+   {
+    "name": "MJ Health",
+    "domain": "mjlife.com",
+    "country": "TW",
+    "group": "clinic",
+    "optimal": "no",
+    "origin": [
+     "own data",
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "Taiwanese membership screening chain with a research cohort",
+    "sure": "probable"
+   },
+   {
+    "name": "KMI Kampo Health Kit DEMECAL",
+    "domain": "demecal.jp",
+    "country": "JP",
+    "group": "home",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "DEMECAL is a Japanese home blood kit; company name uncertain",
+    "sure": "probable"
+   },
+   {
+    "name": "KDDI sumaho de dock",
+    "domain": "",
+    "country": "JP",
+    "group": "home",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "Japanese smartphone-linked finger-prick testing; domain not recalled",
+    "sure": "probable"
+   },
+   {
+    "name": "KMI Korea Medical Institute",
+    "domain": "kmi.or.kr",
+    "country": "KR",
+    "group": "clinic",
+    "optimal": "no",
+    "origin": [
+     "guidelines",
+     "laboratory"
+    ],
+    "why": "Korean health screening foundation with several centres",
+    "sure": "probable"
+   },
+   {
+    "name": "GC Labs",
+    "domain": "gclabs.co.kr",
+    "country": "KR",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Major Korean reference laboratory, mainly institutional customers",
+    "sure": "probable"
+   },
+   {
+    "name": "Dr Lal PathLabs",
+    "domain": "lalpathlabs.com",
+    "country": "IN",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "Major Indian laboratory selling directly to consumers",
+    "sure": "sure"
+   },
+   {
+    "name": "Thyrocare",
+    "domain": "thyrocare.com",
+    "country": "IN",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "Indian laboratory known for low-cost preventive packages",
+    "sure": "sure"
+   },
+   {
+    "name": "Metropolis Healthcare",
+    "domain": "metropolisindia.com",
+    "country": "IN",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "Indian laboratory chain with home collection",
+    "sure": "sure"
+   },
+   {
+    "name": "Redcliffe Labs",
+    "domain": "redcliffelabs.com",
+    "country": "IN",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Indian consumer laboratory with home collection",
+    "sure": "sure"
+   },
+   {
+    "name": "Healthians",
+    "domain": "healthians.com",
+    "country": "IN",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Indian home-collection laboratory selling health packages",
+    "sure": "sure"
+   },
+   {
+    "name": "Tata 1mg",
+    "domain": "1mg.com",
+    "country": "IN",
+    "group": "marketplace",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Indian pharmacy platform selling laboratory tests",
+    "sure": "sure"
+   },
+   {
+    "name": "Orange Health Labs",
+    "domain": "orangehealth.in",
+    "country": "IN",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Indian rapid home-collection laboratory",
+    "sure": "probable"
+   },
+   {
+    "name": "Chughtai Lab",
+    "domain": "chughtailab.com",
+    "country": "PK",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Large Pakistani laboratory chain open to consumers",
+    "sure": "sure"
+   },
+   {
+    "name": "Prodia",
+    "domain": "prodia.co.id",
+    "country": "ID",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "Major Indonesian laboratory selling wellness panels",
+    "sure": "sure"
+   },
+   {
+    "name": "Halodoc",
+    "domain": "halodoc.com",
+    "country": "ID",
+    "group": "marketplace",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Indonesian health platform with home laboratory service",
+    "sure": "probable"
+   },
+   {
+    "name": "BP Healthcare",
+    "domain": "bphealthcare.com",
+    "country": "MY",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "Malaysian diagnostic chain selling screening packages",
+    "sure": "probable"
+   },
+   {
+    "name": "Pathlab Malaysia",
+    "domain": "pathlab.com.my",
+    "country": "MY",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Malaysian laboratory with consumer screening profiles",
+    "sure": "probable"
+   },
+   {
+    "name": "Hi-Precision Diagnostics",
+    "domain": "hi-precision.com.ph",
+    "country": "PH",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Philippine diagnostic chain serving walk-in customers",
+    "sure": "sure"
+   },
+   {
+    "name": "Diag Laboratories Vietnam",
+    "domain": "diag.vn",
+    "country": "VN",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Vietnamese diagnostic centre chain selling test packages",
+    "sure": "probable"
+   },
+   {
+    "name": "Bumrungrad VitalLife",
+    "domain": "vitallife-international.com",
+    "country": "TH",
+    "group": "clinic",
+    "optimal": "yes",
+    "origin": [
+     "functional medicine tradition",
+     "published studies"
+    ],
+    "why": "Bangkok wellness centre focused on preventive and anti-ageing care",
+    "sure": "probable"
+   },
+   {
+    "name": "Chi Longevity",
+    "domain": "chilongevity.com",
+    "country": "SG",
+    "group": "clinic",
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "named experts"
+    ],
+    "why": "Singapore longevity clinic associated with Andrea Maier",
+    "sure": "probable"
+   },
+   {
+    "name": "i-Screen",
+    "domain": "i-screen.com.au",
+    "country": "AU",
+    "group": "marketplace",
+    "optimal": "yes",
+    "origin": [
+     "laboratory",
+     "published studies"
+    ],
+    "why": "Australian online test seller with tracking; optimal display less certain",
+    "sure": "probable"
+   },
+   {
+    "name": "iMedical",
+    "domain": "imedical.com.au",
+    "country": "AU",
+    "group": "marketplace",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Australian online pathology ordering service",
+    "sure": "probable"
+   },
+   {
+    "name": "NutriPATH",
+    "domain": "nutripath.com.au",
+    "country": "AU",
+    "group": "lab",
+    "optimal": "not known",
+    "origin": [
+     "laboratory",
+     "functional medicine tradition"
+    ],
+    "why": "Australian functional pathology provider for practitioners",
+    "sure": "probable"
+   },
+   {
+    "name": "Awanui Labs",
+    "domain": "awanuilabs.co.nz",
+    "country": "NZ",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "New Zealand laboratory network, mostly doctor-referred",
+    "sure": "probable"
+   },
+   {
+    "name": "Valeo",
+    "domain": "feelvaleo.com",
+    "country": "AE",
+    "group": "subscription",
+    "optimal": "yes",
+    "origin": [
+     "laboratory",
+     "not known"
+    ],
+    "why": "UAE home blood testing and wellness app",
+    "sure": "probable"
+   },
+   {
+    "name": "AEON Clinic",
+    "domain": "aeon.clinic",
+    "country": "AE",
+    "group": "clinic",
+    "optimal": "yes",
+    "origin": [
+     "functional medicine tradition",
+     "not known"
+    ],
+    "why": "Dubai longevity clinic with diagnostic programmes",
+    "sure": "probable"
+   },
+   {
+    "name": "Pure Health",
+    "domain": "purehealth.ae",
+    "country": "AE",
+    "group": "app",
+    "optimal": "not known",
+    "origin": [
+     "guidelines",
+     "not known"
+    ],
+    "why": "UAE health group behind the Pura longevity app",
+    "sure": "probable"
+   },
+   {
+    "name": "Al Borg Diagnostics",
+    "domain": "alborgdx.com",
+    "country": "SA",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Saudi laboratory chain with consumer packages",
+    "sure": "probable"
+   },
+   {
+    "name": "Fleury",
+    "domain": "fleury.com.br",
+    "country": "BR",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "Major Brazilian diagnostic company with conventional ranges",
+    "sure": "sure"
+   },
+   {
+    "name": "Dasa",
+    "domain": "dasa.com.br",
+    "country": "BR",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "Largest Brazilian diagnostic group with many consumer brands",
+    "sure": "probable"
+   },
+   {
+    "name": "Hermes Pardini",
+    "domain": "hermespardini.com.br",
+    "country": "BR",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Brazilian laboratory that merged with Fleury",
+    "sure": "sure"
+   },
+   {
+    "name": "Salud Digna",
+    "domain": "salud-digna.org",
+    "country": "MX",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "Mexican low-cost diagnostic clinics serving walk-in customers",
+    "sure": "sure"
+   },
+   {
+    "name": "Laboratorio Médico del Chopo",
+    "domain": "chopo.com.mx",
+    "country": "MX",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Large Mexican laboratory chain selling directly",
+    "sure": "sure"
+   },
+   {
+    "name": "Colcan",
+    "domain": "colcan.com",
+    "country": "CO",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Colombian clinical laboratory serving private patients",
+    "sure": "probable"
+   },
+   {
+    "name": "Lancet Laboratories",
+    "domain": "lancet.co.za",
+    "country": "ZA",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "South African pathology group operating across several African countries",
+    "sure": "probable"
+   },
+   {
+    "name": "Ampath",
+    "domain": "ampath.co.za",
+    "country": "ZA",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "why": "South African pathology laboratory with conventional reports",
+    "sure": "probable"
+   },
+   {
+    "name": "Al Mokhtabar",
+    "domain": "almokhtabar.com",
+    "country": "EG",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Large Egyptian laboratory chain in the IDH group",
+    "sure": "probable"
+   },
+   {
+    "name": "Synlab Nigeria",
+    "domain": "synlab.com.ng",
+    "country": "NG",
+    "group": "lab",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Nigerian laboratory network offering wellness packages",
+    "sure": "probable"
+   },
+   {
+    "name": "Healthtracka",
+    "domain": "healthtracka.com",
+    "country": "NG",
+    "group": "home",
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "why": "Nigerian home testing and sample collection service",
+    "sure": "probable"
+   }
+  ],
+  "about_yourself": "My answer comes from patterns learned in training text: studies, guidelines, laboratory pages, books, and also marketing and functional medicine websites. I do not look values up in a table, and I usually cannot trace a number to its source. I may blend sources that disagree, repeat a popular claim with weak evidence, or state an invented detail confidently. \"Optimal\" often has no agreed definition: it can mean lowest risk in a study, a treatment target, or an opinion. Without being told, I cannot know your laboratory's method, units, age, pregnancy, medicines or illnesses, nor what changed after my training. This list has the same limits: some entries, domains and origins may be wrong. Check values with your laboratory, current guidelines and a clinician."
+ }
+}

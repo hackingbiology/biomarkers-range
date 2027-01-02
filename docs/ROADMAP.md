@@ -146,7 +146,8 @@ Adiponectin, Aldosterone, Alpha-linolenic acid (RBC), Aluminum (serum), Apolipop
 - [ ] What scientists, doctors and well-known voices say, person by person, with their exact words and what they sell ([#7](https://github.com/hackingbiology/biomarkers-range/issues/7))
 - [ ] The value that studies link to the lowest risk, with the type of study ([#7](https://github.com/hackingbiology/biomarkers-range/issues/7))
 
-- [ ] What at least 100 services that sell blood tests and "optimal" ranges show, and whether they say where their values come from ([#12](https://github.com/hackingbiology/biomarkers-range/issues/12))
+- [x] First version: what 159 services that sell or explain blood tests show, and whether they say where their values come from, in [`market/`](../market/README.md) ([#12](https://github.com/hackingbiology/biomarkers-range/issues/12))
+- [ ] The same for the services that did not let our program read them, among them some of the best known, read by a person ([#12](https://github.com/hackingbiology/biomarkers-range/issues/12))
 
 ### 4. Priority 2
 - [ ] The reviews that are missing, with the same method

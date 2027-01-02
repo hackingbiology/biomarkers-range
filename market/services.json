@@ -1,0 +1,5927 @@
+{
+ "model": "claude-opus-5-6",
+ "services": {
+  "insidetracker.com": {
+   "name": "InsideTracker",
+   "country": "US",
+   "group": "subscription",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "own data",
+     "named experts"
+    ],
+    "sure": "sure"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Blood biomarker tests with optimal zones and personalized action plans",
+   "optimal": {
+    "shows": "yes",
+    "quote": "We call it the \"optimal zone,\" and it relates to your age, sex, ethnicity, and physical activity level.",
+    "url": "https://www.insidetracker.com/a/articles/blood-biomarkers-insidetracker-measures"
+   },
+   "level": "explains the method",
+   "about": "optimal",
+   "origin": [
+    {
+     "kind": "published studies",
+     "quote": "InsideTracker developed the optimal zone by extracting relevant information from peer-reviewed scientific publications about specific populations in relationship to specific markers.",
+     "url": "https://blog.insidetracker.com/your-optimal-zones-new-and-improved"
+    },
+    {
+     "kind": "population statistics",
+     "quote": "The second method of developing the optimal zones was by using a large database of hundreds of thousands of data points from the American population",
+     "url": "https://blog.insidetracker.com/your-optimal-zones-new-and-improved"
+    }
+   ],
+   "optimal_level": "explains the method",
+   "best": 0,
+   "doubt": "Own optimal zone; built from peer-reviewed publications and a large population database, none named."
+  },
+  "thriva.co": {
+   "name": "Thriva",
+   "country": "GB",
+   "group": "home",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "guidelines",
+     "named experts"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "At-home blood tests with doctor-reviewed results and one-to-one guidance",
+   "optimal": {
+    "shows": "yes",
+    "quote": "So the evidence suggests that the optimal range for vitamin D is actually between 75 nmol/L and 100 nmol/L",
+    "url": "https://thriva.co/hub/blood-tests/what-are-optimal-ranges"
+   },
+   "level": "explains the method",
+   "about": "both",
+   "origin": [
+    {
+     "kind": "published studies",
+     "quote": "Our clinical team systematically reviews the latest scientific literature and clinical guidelines to identify ranges that are associated with improved health outcomes and longevity.",
+     "url": "https://thriva.co/hub/blood-tests/what-are-optimal-ranges"
+    },
+    {
+     "kind": "published studies",
+     "quote": "Optimal ranges are based on evidence linking specific levels of an analyte (a substance measured in a blood test) with a reduced risk of disease or enhanced life expectancy.",
+     "url": "https://thriva.co/hub/blood-tests/what-are-optimal-ranges"
+    },
+    {
+     "kind": "population statistics",
+     "quote": "A “normal” result means your levels fall within the reference range used by the lab, which is typically the range where 95% of the general population sits.",
+     "url": "https://thriva.co/hub/blood-tests/what-are-optimal-ranges"
+    }
+   ],
+   "optimal_level": "explains the method",
+   "best": 1,
+   "doubt": "States vitamin D optimum; ranges link analyte levels to reduced disease risk."
+  },
+  "siphoxhealth.com": {
+   "name": "SiPhox Health",
+   "country": "US",
+   "group": "home",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "not known"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "At-home blood biomarker testing with insights and personalized action plan",
+   "optimal": {
+    "shows": "yes",
+    "quote": "Similarly, hemoglobin A1c is normal below 5.7%, but optimal levels for longevity are typically below 5.3%.",
+    "url": "https://siphoxhealth.com/articles/whats-the-difference-between-normal-and-optimal-blood-ranges"
+   },
+   "level": "says only the kind",
+   "about": "both",
+   "origin": [
+    {
+     "kind": "published studies",
+     "quote": "Optimal ranges are based on research showing which biomarker levels are associated with the best health outcomes, lowest disease risk, and greatest longevity.",
+     "url": "https://siphoxhealth.com/articles/whats-the-difference-between-normal-and-optimal-blood-ranges"
+    },
+    {
+     "kind": "published studies",
+     "quote": "Our grades tell you how close you are to optimal health based on clinical evidence.",
+     "url": "https://siphoxhealth.com/hub/guides/biomarkers/understanding-your-lab-results-beyond-standard-ranges"
+    },
+    {
+     "kind": "population statistics",
+     "quote": "Reference ranges are typically calculated from the middle 95% of a population's test results.",
+     "url": "https://siphoxhealth.com/articles/is-there-a-way-to-get-more-than-just-the-normal-range-explanation"
+    }
+   ],
+   "optimal_level": "says only the kind",
+   "best": 0,
+   "doubt": "Gives HbA1c optimum; ranges from research on levels with best outcomes, no study named."
+  },
+  "optimaldx.com": {
+   "name": "Optimal DX",
+   "country": "US",
+   "group": "practitioner",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "functional medicine tradition",
+     "published studies",
+     "named experts"
+    ],
+    "sure": "sure"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Blood chemistry analysis software and biomarker guides for practitioners",
+   "optimal": {
+    "shows": "yes",
+    "quote": "Effortlessly identify potential health concerns by comparing patient results to both standard and evidence-based optimal biomarker ranges.",
+    "url": "https://www.optimaldx.com/"
+   },
+   "level": "names them",
+   "about": "both",
+   "origin": [
+    {
+     "kind": "laboratory",
+     "quote": "The standard range displayed in Optimal DX comes mainly from Quest Diagnostics, or, for LabCorp results, from the range LabCorp publishes on its website.",
+     "url": "https://www.optimaldx.com/blog/why-does-my-patients-lab-result-not-show-the-standard-reference-range-for-the-biomarker-used-in-their-optimal-dx-report"
+    },
+    {
+     "kind": "functional medicine",
+     "quote": "However, functional interpretation is based on physiologically derived optimal ranges, which remain constant regardless of which laboratory, analyzer, or regional facility processed the sample.",
+     "url": "https://www.optimaldx.com/blog/why-does-my-patients-lab-result-not-show-the-standard-reference-range-for-the-biomarker-used-in-their-optimal-dx-report"
+    },
+    {
+     "kind": "published studies",
+     "quote": "A 22-year follow-up study of healthy non-diabetic men demonstrated the importance of considering optimal versus conventional ranges (Bjørnholt 1999).",
+     "url": "https://www.optimaldx.com/research-blog/why-odx-optimal-blood-chemistry-ranges-are-preferred-for-prevention"
+    },
+    {
+     "kind": "published studies",
+     "quote": "“Defining Optimal Health Range for Thyroid Function Based on the Risk of Cardiovascular Disease.” The Journal of clinical endocrinology and metabolism vol. 102,8 (2017): 2853-2861.",
+     "url": "https://www.optimaldx.com/odx-blood-biomarker-guide"
+    }
+   ],
+   "optimal_level": "names them",
+   "best": 3,
+   "doubt": "Compares results to optimal ranges; cites a 2017 paper defining optimal thyroid range."
+  },
+  "lykon.de": {
+   "name": "Lykon",
+   "country": "DE",
+   "group": "home",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "laboratory",
+     "published studies"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "labcorp.com": {
+   "name": "Labcorp",
+   "country": "US",
+   "group": "lab",
+   "believed": null,
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Laboratory tests for patients and providers, plus drug development services",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "explains the method",
+   "about": "reference",
+   "origin": [
+    {
+     "kind": "population statistics",
+     "quote": "For each test, a reference range is established using data from a large group of people who meet specific health criteria.",
+     "url": "https://www.labcorp.com/education-events/articles/what-reference-ranges-mean-lab-test-values"
+    },
+    {
+     "kind": "named experts",
+     "quote": "\"Reference ranges are based on the best available evidence at a given point in time,\" says Marcia Eisenberg, PhD, chief scientific officer and senior vice president at Labcorp.",
+     "url": "https://www.labcorp.com/education-events/articles/what-reference-ranges-mean-lab-test-values"
+    }
+   ],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "Only reference ranges, established from a large group meeting health criteria."
+  },
+  "functionhealth.com": {
+   "name": "Function Health",
+   "country": "US",
+   "group": "subscription",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "named experts",
+     "functional medicine tradition",
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "superpower.com": {
+   "name": "Superpower",
+   "country": "US",
+   "group": "subscription",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "named experts"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Membership with a blood draw testing 100+ biomarkers and a plan",
+   "optimal": {
+    "shows": "yes",
+    "quote": "We have conducted an extensive review of published research to establish our Superpower Optimal Range for ApoB of less than 80 mg/dL.",
+    "url": "https://superpower.com/blog/optimal-apob"
+   },
+   "level": "explains the method",
+   "about": "both",
+   "origin": [
+    {
+     "kind": "published studies",
+     "quote": "We have conducted an extensive review of published research to establish our Superpower Optimal Range for ApoB of less than 80 mg/dL.",
+     "url": "https://superpower.com/blog/optimal-apob"
+    },
+    {
+     "kind": "functional medicine",
+     "quote": "The optimal free T3 band comes from functional-medicine convention rather than population data.",
+     "url": "https://superpower.com/guides/thyroid-health/free-t3-optimal-range"
+    },
+    {
+     "kind": "unnamed experts",
+     "quote": "Optimal is less settled, with one expert consensus placing it at 30 to 50 ng/mL even though no agreed target exists for lowering disease risk.",
+     "url": "https://superpower.com/guides/nutrition/vitamin-d-optimal-range"
+    },
+    {
+     "kind": "population statistics",
+     "quote": "Each lab sets its normal range from the middle 95% of healthy adults on its own test method, so limits differ.",
+     "url": "https://superpower.com/guides/thyroid-health/free-t4-optimal-range"
+    }
+   ],
+   "optimal_level": "says only the kind",
+   "best": 0,
+   "doubt": "Own ApoB optimal range; cites only unnamed published research, convention and expert consensus."
+  },
+  "mitohealth.com": {
+   "name": "Mito Health",
+   "country": "US",
+   "group": "subscription",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "not known"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Lab test panels, at-home kits, scans, fitness tests and supplements",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "names them",
+   "about": "both",
+   "origin": [
+    {
+     "kind": "named experts",
+     "quote": "Expert practitioners target 5.5-6.0+ - Peter Attia, Bryan Johnson, and Andrew Huberman all recommend high-normal ranges",
+     "url": "https://mitohealth.com/guide/optimal-magnesium-levels-bloodwork"
+    },
+    {
+     "kind": "published studies",
+     "quote": "Perspective: The Case for an Evidence-Based Reference Interval for Serum Magnesium: The Time Has Come.",
+     "url": "https://mitohealth.com/guide/optimal-magnesium-levels-bloodwork"
+    }
+   ],
+   "optimal_level": "names them",
+   "best": 1,
+   "doubt": "Range only \"often cited\" by others; names a magnesium reference interval paper."
+  },
+  "whoop.com": {
+   "name": "WHOOP Advanced Labs",
+   "country": "US",
+   "group": "device",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "named experts"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "ouraring.com": {
+   "name": "Oura Health Panels",
+   "country": "FI",
+   "group": "device",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "laboratory",
+     "not known"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": false,
+   "what": "Wearable ring giving insights into sleep, fitness and stress",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "mylifeforce.com": {
+   "name": "Lifeforce",
+   "country": "US",
+   "group": "subscription",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "named experts",
+     "functional medicine tradition"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Longevity medicine membership with biomarker blood testing, coaching, hormones and supplements",
+   "optimal": {
+    "shows": "yes",
+    "quote": "In menopausal women on hormone therapy, the optimal range is 50 - 100 pg/mL.",
+    "url": "https://www.mylifeforce.com/journal/biomarkers-guide"
+   },
+   "level": "says only the kind",
+   "about": "both",
+   "origin": [
+    {
+     "kind": "named experts",
+     "quote": "says Dr. Tandon, Lifeforce’s Medical Director, who notes we consider total cholesterol levels above 199 high, and Low-Density Lipoprotein (LDL) above 90 less than optimal.",
+     "url": "https://www.mylifeforce.com/journal/top-biomarkers-out-of-range"
+    },
+    {
+     "kind": "named experts",
+     "quote": "Dr. Tandon finds that people generally feel their best when their IGF-1 levels are",
+     "url": "https://www.mylifeforce.com/journal/top-biomarkers-out-of-range"
+    },
+    {
+     "kind": "population statistics",
+     "quote": "Most blood tests are checked against ‘normal’ levels based on the average of the people who go to that lab",
+     "url": "https://www.mylifeforce.com/journal/biomarkers-guide"
+    }
+   ],
+   "optimal_level": "says only the kind",
+   "best": 0,
+   "doubt": "States optimal range; origin is only its own medical director's view."
+  },
+  "marekhealth.com": {
+   "name": "Marek Health",
+   "country": "US",
+   "group": "subscription",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "named experts",
+     "published studies"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "honehealth.com": {
+   "name": "Hone Health",
+   "country": "US",
+   "group": "subscription",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "named experts",
+     "not known"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Telehealth clinic with biomarker testing, clinician-guided care and personalized treatment protocols",
+   "optimal": {
+    "shows": "yes",
+    "quote": "To help target peak health, Hone physicians zero in on a narrower range than most standard “normal” results.",
+    "url": "https://honehealth.com/edge/optimal-vs-normal/"
+   },
+   "level": "explains the method",
+   "about": "both",
+   "origin": [
+    {
+     "kind": "guidelines",
+     "quote": "Optimal ranges are derived from clinical guidelines, peer-reviewed research, and real-world outcomes data, with an emphasis on levels associated with peak functioning and reduced disease risk.",
+     "url": "https://honehealth.com/biomarkers/ft3/"
+    },
+    {
+     "kind": "published studies",
+     "quote": "Optimal ranges are determined based on overall heart disease risk and derived from clinical guidelines, peer-reviewed research, and real-world outcomes data, with an emphasis on levels associated with peak functioning.",
+     "url": "https://honehealth.com/biomarkers/ldl/"
+    },
+    {
+     "kind": "population statistics",
+     "quote": "Standard reference ranges represent the middle 95% of healthy individuals but don’t necessarily reflect levels associated with longevity.",
+     "url": "https://honehealth.com/biomarkers/ft3/"
+    }
+   ],
+   "optimal_level": "says only the kind",
+   "best": 0,
+   "doubt": "Physicians use narrower range; guidelines, research and outcomes data mentioned but unnamed."
+  },
+  "hims.com": {
+   "name": "Hims & Hers Labs",
+   "country": "US",
+   "group": "subscription",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "laboratory",
+     "not known"
+    ],
+    "sure": "guess"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "everlab.com.au": {
+   "name": "Everlab",
+   "country": "AU",
+   "group": "subscription",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "guidelines"
+    ],
+    "sure": "guess"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Doctor-led preventive health checks with blood markers, scans and action plans",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": [],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "Vague promotional wording, no value or range shown; no origin quotations."
+  },
+  "vively.com.au": {
+   "name": "Vively",
+   "country": "AU",
+   "group": "subscription",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "not known"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Blood testing membership with 100+ markers a year, app and retest",
+   "optimal": {
+    "shows": "yes",
+    "quote": "More than 100 markers and ratios have a Vively optimal range backed by published evidence",
+    "url": "https://www.vively.com.au/practitioners/resources/optimal-vs-reference-ranges"
+   },
+   "level": "explains the method",
+   "about": "both",
+   "origin": [
+    {
+     "kind": "published studies",
+     "quote": "An optimal range narrows the target to where published studies link results with better outcomes.",
+     "url": "https://www.vively.com.au/practitioners/resources/optimal-vs-reference-ranges"
+    },
+    {
+     "kind": "named experts",
+     "quote": "Dr Michelle Woolhouse, Integrative GP and leader in lifestyle and preventative medicine, led the research behind Vively’s optimal ranges and developed the clinical framework with experienced Australian practitioners.",
+     "url": "https://www.vively.com.au/practitioners/resources/optimal-vs-reference-ranges"
+    },
+    {
+     "kind": "named experts",
+     "quote": "She checks each optimal range against the research, and you’ll see it beside the lab’s own range.",
+     "url": "https://www.vively.com.au/"
+    },
+    {
+     "kind": "population statistics",
+     "quote": "A lab’s range is based on the general population.",
+     "url": "https://www.vively.com.au/"
+    }
+   ],
+   "optimal_level": "explains the method",
+   "best": 1,
+   "doubt": "Own optimal ranges; named doctor led research and framework, but no study named."
+  },
+  "forthwithlife.co.uk": {
+   "name": "Forth",
+   "country": "GB",
+   "group": "home",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "laboratory",
+     "published studies"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Home blood tests and health checks analysed at accredited labs",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "medichecks.com": {
+   "name": "Medichecks",
+   "country": "GB",
+   "group": "marketplace",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "laboratory",
+     "guidelines",
+     "published studies"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "numan.com": {
+   "name": "Numan",
+   "country": "GB",
+   "group": "home",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "guidelines",
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Blood tests plus treatments for weight loss, erectile dysfunction and hair loss",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "manual.co": {
+   "name": "Manual",
+   "country": "GB",
+   "group": "home",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "guidelines",
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "letsgetchecked.com": {
+   "name": "LetsGetChecked",
+   "country": "IE",
+   "group": "home",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Home health test kits, telehealth and pharmacy for individuals and businesses",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "everlywell.com": {
+   "name": "Everlywell",
+   "country": "US",
+   "group": "home",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Online lab test orders and at-home test kits",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "names them",
+   "about": "reference",
+   "origin": [
+    {
+     "kind": "guidelines",
+     "quote": "The U.S. National Library of Medicine provides the following general reference values",
+     "url": "https://www.everlywell.com/blog/blood-test/hct-blood-test-normal-range/"
+    }
+   ],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "Only general reference values, attributed to the U.S. National Library of Medicine."
+  },
+  "imaware.health": {
+   "name": "imaware",
+   "country": "US",
+   "group": "home",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "guess"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "At-home blood testing and diagnostics platform for health businesses",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says only the kind",
+   "about": "reference",
+   "origin": [
+    {
+     "kind": "unnamed experts",
+     "quote": "The imaware medical advisory board recognizes 0.4–4.5 mU/L as the normal range for TSH in blood.",
+     "url": "https://imaware.health/biomarkers/tsh"
+    }
+   ],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "Only a normal TSH range, recognized by its own advisory board."
+  },
+  "omegaquant.com": {
+   "name": "OmegaQuant",
+   "country": "US",
+   "group": "home",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "own data",
+     "published studies",
+     "named experts"
+    ],
+    "sure": "sure"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Sells omega-3, vitamin D and prenatal DHA blood tests, also for pets",
+   "optimal": {
+    "shows": "yes",
+    "quote": "Optimal Omega-3 Index levels are 8–12%, while 4–8% is intermediate and below 4% is considered higher risk for negative health outcomes.",
+    "url": "https://omegaquant.com/what-is-an-optimal-omega-3-blood-level/"
+   },
+   "level": "names them",
+   "about": "both",
+   "origin": [
+    {
+     "kind": "own data",
+     "quote": "reference range was taken from approximately 75,000 dried blood spots analyzed at OmegaQuant between 2015-2019.",
+     "url": "https://omegaquant.com/frequent-question/what-is-the-purpose-of-the-reference-ranges-for-the-omega-3-index/"
+    },
+    {
+     "kind": "laboratory",
+     "quote": "Currently, we are utilizing the reference range from another dried blood spot testing lab",
+     "url": "https://omegaquant.com/frequent-question/what-is-the-difference-between-the-vitamin-d-reference-range-and-desirable-range/"
+    },
+    {
+     "kind": "guidelines",
+     "quote": "according to the Institute of Medicine, a serum level of >20 ng/mL is considered sufficient and <12.5 ng/mL is deficient.",
+     "url": "https://omegaquant.com/frequent-question/what-is-an-optimal-vitamin-d-level/"
+    },
+    {
+     "kind": "published studies",
+     "quote": "Studies show 8% is the optimal level of omega-3.",
+     "url": "https://omegaquant.com/"
+    }
+   ],
+   "optimal_level": "says only the kind",
+   "best": 3,
+   "doubt": "Optimal Omega-3 Index rests on unnamed studies; Institute of Medicine covers vitamin D sufficiency."
+  },
+  "grassrootshealth.net": {
+   "name": "GrassrootsHealth",
+   "country": "US",
+   "group": "home",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "own data",
+     "published studies",
+     "named experts"
+    ],
+    "sure": "sure"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Vitamin D research, education and home blood spot nutrient test kits",
+   "optimal": {
+    "shows": "yes",
+    "quote": "Our scientists’ consensus panel recommends achieving at least 40 ng/ml (100 nmol/L) up to 60 ng/ml (150 nmol/L) for optimal health.",
+    "url": "https://grassrootshealth.net/blog/nutrient-reference-range-vs-optimal-range/"
+   },
+   "level": "names them",
+   "about": "both",
+   "origin": [
+    {
+     "kind": "unnamed experts",
+     "quote": "This target was established in 2007 through collaboration among dozens of international experts",
+     "url": "https://grassrootshealth.net/blog/why-the-optimal-vitamin-d-range-may-be-higher/"
+    },
+    {
+     "kind": "published studies",
+     "quote": "This is based on overwhelming evidence about the association between vitamin D and many diseases",
+     "url": "https://grassrootshealth.net/blog/nutrient-reference-range-vs-optimal-range/"
+    },
+    {
+     "kind": "published studies",
+     "quote": "Martine Luxwolda and Remko Kuipers, two Dutch researchers, assessed the vitamin D levels among 60 traditionally living Africans to determine the optimal vitamin D",
+     "url": "https://grassrootshealth.net/blog/can-achieve-optimal-vitamin-d-level-sun/"
+    },
+    {
+     "kind": "population statistics",
+     "quote": "A reference range indicates the range of typical results found in the population the lab serves",
+     "url": "https://grassrootshealth.net/blog/science-speaks-reference-range-vs-optimal-range-special-offer/"
+    }
+   ],
+   "optimal_level": "names them",
+   "best": 2,
+   "doubt": "Own panel's vitamin D target; names Luxwolda and Kuipers study on optimal vitamin D."
+  },
+  "zrtlab.com": {
+   "name": "ZRT Laboratory",
+   "country": "US",
+   "group": "lab",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "own data",
+     "laboratory",
+     "published studies"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Laboratory testing of hormones, vitamin D and more in saliva, blood, urine",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "names them",
+   "about": "both",
+   "origin": [
+    {
+     "kind": "guidelines",
+     "quote": "which is an optimum range recommended by the National Cholesterol Education Program (NCEP).",
+     "url": "https://www.zrtlab.com/blog/archive/reference-ranges"
+    },
+    {
+     "kind": "published studies",
+     "quote": "For some lab tests, ranges reflect clinical targets based on meta-analyses of large, published studies of disease risk.",
+     "url": "https://www.zrtlab.com/blog/archive/reference-ranges"
+    },
+    {
+     "kind": "own data",
+     "quote": "Based on years of patient testing and data analysis, we have updated our laboratory report reference range to reflect that values between 20-80 ng/mL are representative of a normal patient population.",
+     "url": "https://www.zrtlab.com/blog/archive/vitamin-d-reference-ranges-optimal/"
+    },
+    {
+     "kind": "population statistics",
+     "quote": "laboratories usually establish their own reference ranges based on their testing populations, i.e., the people whose samples come in for testing.",
+     "url": "https://www.zrtlab.com/blog/archive/reference-ranges/"
+    }
+   ],
+   "optimal_level": "names them",
+   "best": 0,
+   "doubt": "Optimum range is NCEP's recommendation; unclear whether the service itself uses it."
+  },
+  "ultalabtests.com": {
+   "name": "Ulta Lab Tests",
+   "country": "US",
+   "group": "marketplace",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "the pages hold almost no text for a program"
+  },
+  "walkinlab.com": {
+   "name": "Walk-In Lab",
+   "country": "US",
+   "group": "marketplace",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "sure"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "lifeextension.com": {
+   "name": "Life Extension",
+   "country": "US",
+   "group": "marketplace",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "named experts"
+    ],
+    "sure": "sure"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Sells vitamins, supplements and lab tests",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "requestatest.com": {
+   "name": "Request A Test",
+   "country": "US",
+   "group": "marketplace",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "healthlabs.com": {
+   "name": "HealthLabs.com",
+   "country": "US",
+   "group": "marketplace",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 8,
+   "is_service": true,
+   "what": "Sells lab tests online without insurance or a doctor",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "personalabs.com": {
+   "name": "Personalabs",
+   "country": "US",
+   "group": "marketplace",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  "privatemdlabs.com": {
+   "name": "Private MD Labs",
+   "country": "US",
+   "group": "marketplace",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Sells blood lab tests online without a doctor visit",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "discountedlabs.com": {
+   "name": "DiscountedLabs",
+   "country": "US",
+   "group": "marketplace",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "laboratory",
+     "named experts"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "jasonhealth.com": {
+   "name": "Jason Health",
+   "country": "US",
+   "group": "marketplace",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "the site asks programs not to read it"
+  },
+  "hellogoodlabs.com": {
+   "name": "GoodLabs",
+   "country": "US",
+   "group": "marketplace",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "guess"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Sells blood tests, or gives them free with blood donation",
+   "optimal": {
+    "shows": "yes",
+    "quote": "Optimal levels are generally considered >50 mg/dL",
+    "url": "https://goodlabs.com/biomarkers/hdl"
+   },
+   "level": "explains the method",
+   "about": "reference",
+   "origin": [
+    {
+     "kind": "population statistics",
+     "quote": "Reference ranges are based on population averages, and individual variation is normal.",
+     "url": "https://help.goodlabs.com/en/articles/14457366-how-do-i-read-and-understand-my-lab-results"
+    },
+    {
+     "kind": "laboratory",
+     "quote": "Quest reference range. For a 26-year-old male.",
+     "url": "https://goodlabs.com/biomarkers/rf"
+    }
+   ],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "Publishes an optimal value; origin covers only reference ranges, population averages and Quest."
+  },
+  "ownyourlabs.com": {
+   "name": "Own Your Labs",
+   "country": "US",
+   "group": "marketplace",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 4,
+   "is_service": true,
+   "what": "Sells blood tests online, drawn at local Labcorp sites",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "truehealthlabs.com": {
+   "name": "True Health Labs",
+   "country": "US",
+   "group": "marketplace",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "laboratory",
+     "functional medicine tradition"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Sells lab tests online without a doctor visit",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says only the kind",
+   "about": "reference",
+   "origin": [
+    {
+     "kind": "laboratory",
+     "quote": "Reference ranges may change slightly as labs update their methods and guidelines.",
+     "url": "https://truehealthlabs.com/product/metabolomix-optimal-nutritional-evaluation/"
+    }
+   ],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "No optimal quotation; unnamed labs' methods and guidelines mentioned generally."
+  },
+  "directlabs.com": {
+   "name": "DirectLabs",
+   "country": "US",
+   "group": "marketplace",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "anylabtestnow.com": {
+   "name": "Any Lab Test Now",
+   "country": "US",
+   "group": "marketplace",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "sure"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Walk-in locations selling blood, drug, DNA and STD tests",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "questhealth.com": {
+   "name": "Quest Health",
+   "country": "US",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "sure"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Sells lab and blood tests online to consumers",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "ondemand.labcorp.com": {
+   "name": "Labcorp OnDemand",
+   "country": "US",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "sure"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Sells lab tests online without a doctor's visit",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says only the kind",
+   "about": "reference",
+   "origin": [
+    {
+     "kind": "laboratory",
+     "quote": "Normal ranges vary by lab, so your report will show the range your lab uses.",
+     "url": "https://www.ondemand.labcorp.com/blog/gut-health-tests"
+    }
+   ],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "No optimal quotation; normal ranges attributed only to an unnamed lab."
+  },
+  "sonoraquest.com": {
+   "name": "Sonora Quest Laboratories",
+   "country": "US",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "sure"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": false,
+   "what": "Not shown; the page text only gives the laboratory's name",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "rythmhealth.com": {
+   "name": "Rythm Health",
+   "country": "US",
+   "group": "home",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "not known"
+    ],
+    "sure": "guess"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Monthly blood biomarker testing with a Tasso+ device and its own laboratory",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "get-base.com": {
+   "name": "Base",
+   "country": "US",
+   "group": "home",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "not known"
+    ],
+    "sure": "guess"
+   },
+   "state": "not readable",
+   "why": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
+  },
+  "modernfertility.com": {
+   "name": "Modern Fertility",
+   "country": "US",
+   "group": "home",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "published studies"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "palomahealth.com": {
+   "name": "Paloma Health",
+   "country": "US",
+   "group": "home",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "guidelines",
+     "functional medicine tradition"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "At-home thyroid blood tests and online hypothyroidism care",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "parsleyhealth.com": {
+   "name": "Parsley Health",
+   "country": "US",
+   "group": "clinic",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "functional medicine tradition",
+     "named experts"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "humanlongevity.com": {
+   "name": "Human Longevity Inc.",
+   "country": "US",
+   "group": "clinic",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "own data",
+     "published studies",
+     "guidelines"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Executive health assessments with full-body MRI, genome sequencing and 120+ biomarkers",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": [],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "Only a headline; shows no value or use by the service."
+  },
+  "fountainlife.com": {
+   "name": "Fountain Life",
+   "country": "US",
+   "group": "clinic",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "named experts",
+     "published studies"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Longevity and healthspan memberships with health testing for early detection",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "cenegenics.com": {
+   "name": "Cenegenics",
+   "country": "US",
+   "group": "clinic",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "named experts",
+     "own data"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Physician-led age management with health assessments, biomarker diagnostics and hormone optimization",
+   "optimal": {
+    "shows": "yes",
+    "quote": "on average, new members arrive with 31 biomarkers outside optimal range",
+    "url": "https://cenegenics.com/what-is-biomarker-optimization-after-40-in-2026/"
+   },
+   "level": "says only the kind",
+   "about": "reference",
+   "origin": [
+    {
+     "kind": "population statistics",
+     "quote": "The problem is that reference ranges reflect population averages, not optimal function.",
+     "url": "https://cenegenics.com/understanding-cognitive-decline-without-age-management/"
+    },
+    {
+     "kind": "population statistics",
+     "quote": "Annual physicals evaluate a narrow set of markers against population-based reference ranges.",
+     "url": "https://cenegenics.com/understanding-cognitive-decline-without-age-management/"
+    }
+   ],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "Uses optimal ranges for members; origin explains only population-based reference ranges."
+  },
+  "princetonlongevitycenter.com": {
+   "name": "Princeton Longevity Center",
+   "country": "US",
+   "group": "clinic",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "guidelines",
+     "published studies"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Preventive medicine exams with body scans, cardiac imaging, genomics and cancer screening",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "canyonranch.com": {
+   "name": "Canyon Ranch",
+   "country": "US",
+   "group": "clinic",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "guidelines",
+     "functional medicine tradition"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": false,
+   "what": "Wellness resorts, spa services and retreats with integrative health experts",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "next-health.com": {
+   "name": "Next Health",
+   "country": "US",
+   "group": "clinic",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "functional medicine tradition",
+     "not known"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Longevity clinic with biomarker testing, VO2max, body imaging, hormones and peptides",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "wildhealth.com": {
+   "name": "Wild Health",
+   "country": "US",
+   "group": "clinic",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "named experts"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Concierge precision medicine membership with DNA analysis and quarterly lab testing",
+   "optimal": {
+    "shows": "yes",
+    "quote": "We actively monitor progress and changes by analyzing specific biomarkers against optimal value ranges – as opposed to normal, conventional ranges.",
+    "url": "https://www.wildhealth.com/what-to-expect"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": [],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "Says it analyzes biomarkers against optimal ranges; no origin quotations."
+  },
+  "clevelandheartlab.com": {
+   "name": "Cleveland HeartLab",
+   "country": "US",
+   "group": "lab",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "laboratory",
+     "published studies",
+     "guidelines"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 4,
+   "is_service": true,
+   "what": "Specialized cardiometabolic laboratory tests for providers and patients",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "bostonheartdiagnostics.com": {
+   "name": "Boston Heart Diagnostics",
+   "country": "US",
+   "group": "lab",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "own data",
+     "guidelines"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Advanced lipid, cardiovascular risk and polygenic risk tests",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": [],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "Optimal here describes a 10-year risk score, not a test result."
+  },
+  "vibrant-wellness.com": {
+   "name": "Vibrant Wellness",
+   "country": "US",
+   "group": "lab",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "own data",
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Lab tests for gut health, hormones, immunity and longevity, ordered through providers",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "gdx.net": {
+   "name": "Genova Diagnostics",
+   "country": "US",
+   "group": "lab",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "laboratory",
+     "functional medicine tradition"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Diagnostic lab tests for gut health, nutrition, hormones and immune function",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "explains the method",
+   "about": "reference",
+   "origin": [
+    {
+     "kind": "own data",
+     "quote": "Please note that the reference ranges were established based on patients who were taking no medications or supplements.",
+     "url": "https://www.gdx.net/products/gi-effects"
+    }
+   ],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "No optimal quotation; reference ranges based on patients without medications or supplements."
+  },
+  "dutchtest.com": {
+   "name": "Precision Analytical (DUTCH Test)",
+   "country": "US",
+   "group": "lab",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "own data",
+     "published studies"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Dried urine hormone test kits, with provider education and support",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says only the kind",
+   "about": "reference",
+   "origin": [
+    {
+     "kind": "laboratory",
+     "quote": "Reference ranges are established in the context of specific lab methods, or everything the lab does to measure an analyte.",
+     "url": "https://dutchtest.com/articles/updating-cortisol-metabolite-reference-ranges"
+    },
+    {
+     "kind": "laboratory",
+     "quote": "Improved testing methods are resulting in updates to the reference ranges for Metabolized Cortisol.",
+     "url": "https://dutchtest.com/articles/updating-cortisol-metabolite-reference-ranges"
+    }
+   ],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "No optimal quotation; only general words about lab methods."
+  },
+  "spectracell.com": {
+   "name": "SpectraCell Laboratories",
+   "country": "US",
+   "group": "lab",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "own data",
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Micronutrient and telomere blood testing",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "trudiagnostic.com": {
+   "name": "TruDiagnostic",
+   "country": "US",
+   "group": "home",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "own data",
+     "published studies"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Epigenetic biological age and health tests, plus research lab services",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "rupahealth.com": {
+   "name": "Rupa Health",
+   "country": "US",
+   "group": "marketplace",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "laboratory",
+     "functional medicine tradition"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Platform for practitioners to order specialty lab tests, with education",
+   "optimal": {
+    "shows": "yes",
+    "quote": "The descriptions and optimal ranges provided by Rupa Health are for informational purposes only.",
+    "url": "https://www.rupahealth.com/optimal-ranges"
+   },
+   "level": "names them",
+   "about": "optimal",
+   "origin": [
+    {
+     "kind": "published studies",
+     "quote": "Evidence for a Narrower Thyrotropin Reference Range Is Compelling | The Journal of Clinical Endocrinology & Metabolism | Oxford Academic (oup.com)",
+     "url": "https://www.rupahealth.com/optimal-ranges"
+    },
+    {
+     "kind": "published studies",
+     "quote": "Normal range of mean platelet volume in healthy subjects: Insight from a large epidemiologic study - PubMed (nih.gov)",
+     "url": "https://www.rupahealth.com/optimal-ranges"
+    },
+    {
+     "kind": "unnamed experts",
+     "quote": "These ranges are developed through research and clinical experience to offer insight into overall well-being",
+     "url": "https://www.rupahealth.com/optimal-ranges"
+    },
+    {
+     "kind": "named experts",
+     "quote": "Dr. Means recommends fasting insulin levels between 2-5 mIU/L as the optimal range for insulin sensitivity.",
+     "url": "https://www.rupahealth.com/post/why-dr-casey-means-believes-in-measuring-biomarkers-for-optimal-health"
+    }
+   ],
+   "optimal_level": "says only the kind",
+   "best": 2,
+   "doubt": "Optimal: general research and experience, or one person; named studies concern normal ranges."
+  },
+  "fullscript.com": {
+   "name": "Fullscript",
+   "country": "CA",
+   "group": "marketplace",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "laboratory",
+     "functional medicine tradition",
+     "published studies"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "evexiadiagnostics.com": {
+   "name": "Evexia Diagnostics",
+   "country": "US",
+   "group": "marketplace",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "laboratory",
+     "functional medicine tradition"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Diagnostic lab testing, custom panels and functional health reports for clinicians",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "labsmarts.com": {
+   "name": "LabSmarts",
+   "country": "US",
+   "group": "practitioner",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "functional medicine tradition"
+    ],
+    "sure": "guess"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Software for practitioners that interprets blood test results with bio-individual ranges",
+   "optimal": {
+    "shows": "yes",
+    "quote": "We use these as our lab reference ranges at two standard deviations from the mean and define our optimal ranges at one standard deviation from the mean.",
+    "url": "https://labsmarts.com/rbc-reference-range-adjustments/"
+   },
+   "level": "explains the method",
+   "about": "both",
+   "origin": [
+    {
+     "kind": "population statistics",
+     "quote": "We use these as our lab reference ranges at two standard deviations from the mean and define our optimal ranges at one standard deviation from the mean.",
+     "url": "https://labsmarts.com/rbc-reference-range-adjustments/"
+    },
+    {
+     "kind": "published studies",
+     "quote": "We use data from one of the largest studies ever done to define healthy reference ranges for the seven red blood cell-related markers on the CBC.",
+     "url": "https://labsmarts.com/rbc-reference-range-adjustments/"
+    },
+    {
+     "kind": "published studies",
+     "quote": "LabSmarts uses the results of peer-reviewed clinical studies to identify individual influences that impact blood test results and automatically makes adjustments for you",
+     "url": "https://labsmarts.com/a-unique-way-of-understanding-blood-test-results/"
+    },
+    {
+     "kind": "population statistics",
+     "quote": "Optimal Max (50th percentile) and Lab Max (90th percentile)",
+     "url": "https://labsmarts.com/prostate-markers-research/"
+    }
+   ],
+   "optimal_level": "explains the method",
+   "best": 0,
+   "doubt": "Defines optimal as one standard deviation from the mean; studies are unnamed."
+  },
+  "ifm.org": {
+   "name": "Institute for Functional Medicine",
+   "country": "US",
+   "group": "practitioner",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "functional medicine tradition",
+     "published studies"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "kresserinstitute.com": {
+   "name": "Kresser Institute",
+   "country": "US",
+   "group": "practitioner",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "named experts",
+     "functional medicine tradition",
+     "published studies"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Functional medicine training for clinicians, including courses on interpreting blood tests",
+   "optimal": {
+    "shows": "yes",
+    "quote": "Coefficient of variation: below 20 percent (optimal)",
+    "url": "https://kresserinstitute.com/rethinking-normal-glucose-why-functional-ranges-improve-early-detection-and-outcomes/"
+   },
+   "level": "names them",
+   "about": "both",
+   "origin": [
+    {
+     "kind": "guidelines",
+     "quote": "Other functional ranges come from organizations built around preventive and nutritional medicine, including divisions within the American Association for Clinical Chemistry devoted specifically to prevention and to nutrition",
+     "url": "https://kresserinstitute.com/functional-versus-conventional-reference-ranges-how-to-explain-the-difference-to-patients/"
+    },
+    {
+     "kind": "population statistics",
+     "quote": "The conventional reference range, 1.7 to 2.4 mg/dl, was derived largely from cross-sectional U.S. population survey from NHANES I (1971-1974).",
+     "url": "https://kresserinstitute.com/functional-versus-conventional-reference-ranges-how-to-explain-the-difference-to-patients/"
+    },
+    {
+     "kind": "population statistics",
+     "quote": "Conventional reference ranges are typically generated from a bell curve.",
+     "url": "https://kresserinstitute.com/functional-versus-conventional-reference-ranges-how-to-explain-the-difference-to-patients/"
+    }
+   ],
+   "optimal_level": "names them",
+   "best": 0,
+   "doubt": "Names a society behind functional ranges, and NHANES I for a conventional range."
+  },
+  "kharrazianinstitute.com": {
+   "name": "Kharrazian Institute",
+   "country": "US",
+   "group": "practitioner",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "named experts",
+     "functional medicine tradition"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Functional medicine certification for health professionals, including a blood chemistry course",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "explains the method",
+   "about": "reference",
+   "origin": [
+    {
+     "kind": "population statistics",
+     "quote": "Reference ranges represent statistical distribution across a tested population",
+     "url": "https://kharrazianinstitute.com/advanced-hormone-testing-methods-beyond-standard-labs/"
+    }
+   ],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "No optimal quotation; reference ranges explained as a statistical population distribution."
+  },
+  "functionaldiagnosticnutrition.com": {
+   "name": "Functional Diagnostic Nutrition",
+   "country": "US",
+   "group": "practitioner",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "functional medicine tradition",
+     "named experts"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Online practitioner certification teaching how to order and interpret functional lab tests",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "schoolafm.com": {
+   "name": "School of Applied Functional Medicine",
+   "country": "US",
+   "group": "practitioner",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "functional medicine tradition",
+     "named experts"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 5,
+   "is_service": false,
+   "what": "Functional medicine education, continuing education and certification for practitioners",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "functionalmedicineuniversity.com": {
+   "name": "Functional Medicine University",
+   "country": "US",
+   "group": "practitioner",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "functional medicine tradition"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "the site asks programs not to read it"
+  },
+  "nutritionaltherapy.com": {
+   "name": "Nutritional Therapy Association",
+   "country": "US",
+   "group": "practitioner",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "functional medicine tradition"
+    ],
+    "sure": "guess"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 10,
+   "is_service": false,
+   "what": "Certification program and courses for nutritional therapy practitioners",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "a4m.com": {
+   "name": "A4M",
+   "country": "US",
+   "group": "practitioner",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "functional medicine tradition",
+     "named experts",
+     "published studies"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 8,
+   "is_service": false,
+   "what": "Anti-aging medicine academy offering conferences, certifications, memberships and a provider directory",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "apexenergetics.com": {
+   "name": "Apex Energetics",
+   "country": "US",
+   "group": "practitioner",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "functional medicine tradition",
+     "named experts"
+    ],
+    "sure": "guess"
+   },
+   "state": "not readable",
+   "why": "the pages hold almost no text for a program"
+  },
+  "selfdecode.com": {
+   "name": "SelfDecode",
+   "country": "US",
+   "group": "app",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "not known"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "DNA testing with personalized health reports, plus lab result analysis",
+   "optimal": {
+    "shows": "yes",
+    "quote": "It gives simplified information about your labs, as well as what the optimal ranges are",
+    "url": "https://selfdecode.com/articles/whats-the-difference-between-normal-range-and-optimal-range-when-looking-at-my-lab-results/"
+   },
+   "level": "explains the method",
+   "about": "both",
+   "origin": [
+    {
+     "kind": "published studies",
+     "quote": "The optimal ranges are often identified from large studies, where there are enough healthy people to see a distribution of numbers.",
+     "url": "https://selfdecode.com/articles/whats-the-difference-between-normal-range-and-optimal-range-when-looking-at-my-lab-results/"
+    },
+    {
+     "kind": "population statistics",
+     "quote": "Normal lab ranges are values that 95% of a population falls into. The reference ranges are established using statistical methods.",
+     "url": "https://selfdecode.com/articles/whats-the-difference-between-normal-range-and-optimal-range-when-looking-at-my-lab-results/"
+    },
+    {
+     "kind": "population statistics",
+     "quote": "this range was established by averaging healthy populations",
+     "url": "https://selfdecode.com/en/pages/optimal-tsh-range-vs-normal-range/"
+    }
+   ],
+   "optimal_level": "says only the kind",
+   "best": 0,
+   "doubt": "Optimal from unnamed large studies; normal ranges explained as covering 95% of population."
+  },
+  "headsuphealth.com": {
+   "name": "Heads Up Health",
+   "country": "US",
+   "group": "app",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "functional medicine tradition",
+     "not known"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "carrotcare.health": {
+   "name": "Carrot Care",
+   "country": "SI",
+   "group": "app",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "not known"
+    ],
+    "sure": "guess"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 2,
+   "is_service": true,
+   "what": "iPhone app that reads lab results and tracks blood biomarkers",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "docus.ai": {
+   "name": "Docus",
+   "country": "US",
+   "group": "app",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "laboratory",
+     "not known"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "AI platform interpreting lab test results for diagnostic labs and patients",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says only the kind",
+   "about": "reference",
+   "origin": [
+    {
+     "kind": "guidelines",
+     "quote": "Our AI Doctor analyzes your results using the latest medical guidelines.",
+     "url": "https://docus.ai/lab-test-interpretation"
+    }
+   ],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "No optimal quotation; only unnamed latest medical guidelines."
+  },
+  "kantesti.net": {
+   "name": "Kantesti",
+   "country": "",
+   "group": "app",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "not known"
+    ],
+    "sure": "guess"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "bloodgpt.com": {
+   "name": "BloodGPT",
+   "country": "",
+   "group": "app",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "not known"
+    ],
+    "sure": "guess"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "AI blood test interpretation for individuals, doctors, clinics and labs",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says only the kind",
+   "about": "reference",
+   "origin": [
+    {
+     "kind": "laboratory",
+     "quote": "Patient demographics, ordering physician details, and reference ranges can all be pulled from your existing systems.",
+     "url": "https://bloodgpt.com/solutions/blood-biomarker-testing"
+    },
+    {
+     "kind": "laboratory",
+     "quote": "Your facility name, logo, disclaimers, and custom reference ranges appear on every page.",
+     "url": "https://bloodgpt.com/solutions/blood-biomarker-testing"
+    }
+   ],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "No optimal quotation; ranges come from the customer facility's own systems."
+  },
+  "wizey.one": {
+   "name": "Wizey",
+   "country": "",
+   "group": "app",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "not known"
+    ],
+    "sure": "guess"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "AI that analyzes and explains lab results and medical documents",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "explains the method",
+   "about": "reference",
+   "origin": [
+    {
+     "kind": "population statistics",
+     "quote": "What we casually call normal is a reference interval that covers 95% of an apparently healthy population.",
+     "url": "https://wizey.one/blog/2026/04/17/lab-reference-ranges-online-vs-your-lab/"
+    },
+    {
+     "kind": "guidelines",
+     "quote": "Per the framework from the IFCC Committee on Reference Intervals and Decision Limits , a reference interval is a range of values obtained by testing a well-defined reference population.",
+     "url": "https://wizey.one/blog/2026/04/17/lab-reference-ranges-online-vs-your-lab/"
+    },
+    {
+     "kind": "population statistics",
+     "quote": "Per stabilire un intervallo di riferimento, un laboratorio preleva il sangue da almeno 120 volontari sani.",
+     "url": "https://wizey.one/it/blog/2026/04/17/lab-reference-ranges-online-vs-your-lab/"
+    },
+    {
+     "kind": "laboratory",
+     "quote": "Ecco perché l’unico intervallo di riferimento valido per il Suo esame è quello stampato sul referto del laboratorio che ha effettivamente analizzato il sangue.",
+     "url": "https://wizey.one/it/blog/2026/04/17/lab-reference-ranges-online-vs-your-lab/"
+    }
+   ],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "Quotations explain normal reference intervals only; no optimal value is shown."
+  },
+  "levels.com": {
+   "name": "Levels",
+   "country": "US",
+   "group": "device",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "named experts",
+     "own data"
+    ],
+    "sure": "sure"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Glucose monitoring, biomarker testing and food tracking for metabolic health",
+   "optimal": {
+    "shows": "yes",
+    "quote": "Visualize your readings in the context of a target blood sugar range for a person without diabetes so you can see immediately if your glycemic variability is in an optimal band.",
+    "url": "https://www.levels.com/blog/10-common-questions-about-cgms-answered"
+   },
+   "level": "names them",
+   "about": "both",
+   "origin": [
+    {
+     "kind": "guidelines",
+     "quote": "from the UK’s National Institute for Clinical Excellence, healthy people should rarely exceed 140 mg/dL after a meal, and glucose should revert to pre-meal levels within two to three hours.",
+     "url": "https://www.levels.com/blog/optimal-diet"
+    },
+    {
+     "kind": "published studies",
+     "quote": "However, studies of non-diabetic populations wearing CGMs suggest that we may benefit from keeping an even tighter range after meals.",
+     "url": "https://www.levels.com/blog/optimal-diet"
+    }
+   ],
+   "optimal_level": "says only the kind",
+   "best": 1,
+   "doubt": "NICE is named for healthy limits; the tighter range rests on unnamed studies."
+  },
+  "nutrisense.io": {
+   "name": "Nutrisense",
+   "country": "US",
+   "group": "device",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "own data"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Continuous glucose monitoring with personal dietitian coaching",
+   "optimal": {
+    "shows": "yes",
+    "quote": "For most healthy adults, an optimal fasting glucose reading is between 70 and 90 mg/dL, and post-meal levels should stay below 140 mg/dL.",
+    "url": "https://www.nutrisense.io/blog/blood-sugar-level-charts"
+   },
+   "level": "says only the kind",
+   "about": "both",
+   "origin": [
+    {
+     "kind": "published studies",
+     "quote": "studies show that optimal fasting glucose for minimizing risk for prediabetes may be between 70-90 mg/dL for adults without diabetes.",
+     "url": "https://www.nutrisense.io/blog/blood-sugar-level-charts"
+    },
+    {
+     "kind": "published studies",
+     "quote": "When studies are specific to those without diabetes (with average weight and health measures), they find that they remain below 140 mg/dL around 95-99 percent of the time.",
+     "url": "https://www.nutrisense.io/blog/time-in-range"
+    }
+   ],
+   "optimal_level": "says only the kind",
+   "best": 0,
+   "doubt": "Gives optimal fasting glucose, but cites only unnamed studies."
+  },
+  "signos.com": {
+   "name": "Signos",
+   "country": "US",
+   "group": "device",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "own data",
+     "published studies"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Glucose sensor and AI-powered app for weight management",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "names them",
+   "about": "reference",
+   "origin": [
+    {
+     "kind": "guidelines",
+     "quote": "the American Diabetes Association (ADA) has general guidelines that can help us.",
+     "url": "https://www.signos.com/blog/normal-blood-sugar-levels-chart"
+    },
+    {
+     "kind": "unnamed experts",
+     "quote": "Normal ranges are based on expert opinion, empirical evidence, and research in adults.",
+     "url": "https://www.signos.com/blog/normal-blood-sugar-levels-chart"
+    }
+   ],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "Names ADA guidelines, but the quotations concern general or normal ranges."
+  },
+  "veri.co": {
+   "name": "Veri",
+   "country": "FI",
+   "group": "device",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "not known"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "stelo.com": {
+   "name": "Dexcom Stelo",
+   "country": "US",
+   "group": "device",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "guidelines",
+     "published studies"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 11,
+   "is_service": true,
+   "what": "Non-prescription glucose biosensor for adults not on insulin",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "hellolingo.com": {
+   "name": "Abbott Lingo",
+   "country": "US",
+   "group": "device",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "own data",
+     "published studies"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Non-prescription glucose biosensor and app that tracks glucose 24/7",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "ultrahuman.com": {
+   "name": "Ultrahuman",
+   "country": "IN",
+   "group": "device",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "own data"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Smart ring, glucose and blood marker tracking with health insights",
+   "optimal": {
+    "shows": "yes",
+    "quote": "People aiming for optimal metabolic health should target a blood sugar range of 70 to 110 mg/dL for as much of the day as possible.",
+    "url": "https://www.ultrahuman.com/blog/time-in-range-tracking-glucose-levels-cgm-helps-improve-health/"
+   },
+   "level": "names them",
+   "about": "both",
+   "origin": [
+    {
+     "kind": "published studies",
+     "quote": "Reference values for people without diabetes came later. A Framingham Heart Study sample of 1,175 adults found the 560 with normal glucose spent 87.0% of the time between 70 and 140 mg/dL",
+     "url": "https://www.ultrahuman.com/science/explainers/glucose-variability-time-in-range/"
+    },
+    {
+     "kind": "guidelines",
+     "quote": "general guidelines suggest starting with a range of 70 to 110 mg/dL",
+     "url": "https://www.ultrahuman.com/blog/time-in-range-tracking-glucose-levels-cgm-helps-improve-health/"
+    }
+   ],
+   "optimal_level": "says only the kind",
+   "best": 1,
+   "doubt": "Target rests on unnamed general guidelines; Framingham supports normal values only."
+  },
+  "supersapiens.com": {
+   "name": "Supersapiens",
+   "country": "US",
+   "group": "device",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "own data",
+     "published studies"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 4,
+   "is_service": true,
+   "what": "Real-time glucose monitoring for energy, exercise and recovery",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": [],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "Optimal fuel range concerns sport fuelling; no test value or origin is quoted."
+  },
+  "january.ai": {
+   "name": "January AI",
+   "country": "US",
+   "group": "device",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "own data",
+     "published studies"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 9,
+   "is_service": true,
+   "what": "APIs for meal scanning, device-free glucose prediction and health insights",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "zoe.com": {
+   "name": "ZOE",
+   "country": "GB",
+   "group": "device",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "own data",
+     "published studies",
+     "named experts"
+    ],
+    "sure": "sure"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Gut health test, app, supplements and nutrition articles",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "helloinside.com": {
+   "name": "Hello Inside",
+   "country": "AT",
+   "group": "device",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "not known"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "lumen.me": {
+   "name": "Lumen",
+   "country": "IL",
+   "group": "device",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "own data",
+     "published studies"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Breath device measuring fat or carb burning, with nutrition plans",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "keto-mojo.com": {
+   "name": "Keto-Mojo",
+   "country": "US",
+   "group": "device",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "named experts"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Blood glucose and ketone meters, plus keto resources",
+   "optimal": {
+    "shows": "yes",
+    "quote": "Optimal ketosis, also known as euketonemia , begins when BHB levels reach 0.5 mmol/L and continues up to 5 mmol/L.",
+    "url": "https://keto-mojo.com/article/strategies-for-optimal-ketosis/"
+   },
+   "level": "says only the kind",
+   "about": "optimal",
+   "origin": [
+    {
+     "kind": "published studies",
+     "quote": "In this secondary analysis of individuals with overweight or obesity, reaching and maintaining this ketosis threshold was most strongly associated with greater weight loss over two weeks.",
+     "url": "https://keto-mojo.com/research/best-of-2026-keto-research/"
+    }
+   ],
+   "optimal_level": "says only the kind",
+   "best": 0,
+   "doubt": "Gives optimal BHB range; the supporting analysis is not named."
+  },
+  "dynacare.ca": {
+   "name": "Dynacare",
+   "country": "CA",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Medical laboratory testing for patients, including genetic, allergy and heart tests",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": "reference",
+   "origin": [],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "Only defines reference interval; does not say where values come from."
+  },
+  "lifelabs.com": {
+   "name": "LifeLabs",
+   "country": "CA",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "sure"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Laboratory tests for patients, healthcare providers and corporate customers",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "biron.com": {
+   "name": "Biron",
+   "country": "CA",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "medcan.com": {
+   "name": "Medcan",
+   "country": "CA",
+   "group": "clinic",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "guidelines",
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Annual health assessments, cancer screening and proactive primary care",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "randoxhealth.com": {
+   "name": "Randox Health",
+   "country": "GB",
+   "group": "clinic",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "laboratory",
+     "own data"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 8,
+   "is_service": true,
+   "what": "Private blood tests and health checks, in clinic and at home",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "bluecrestwellness.com": {
+   "name": "Bluecrest Wellness",
+   "country": "GB",
+   "group": "clinic",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Private health MOTs and health assessment packages across the UK",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says only the kind",
+   "about": "reference",
+   "origin": [
+    {
+     "kind": "published studies",
+     "quote": "Bluecrest uses the latest research and laboratory guidance to set the reference ranges for our blood biomarkers.",
+     "url": "https://www.bluecrestwellness.com:443/faqs"
+    },
+    {
+     "kind": "laboratory",
+     "quote": "Bluecrest uses the latest research and laboratory guidance to set the reference ranges for our blood biomarkers.",
+     "url": "https://www.bluecrestwellness.com:443/faqs"
+    }
+   ],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "Reference ranges rest on unnamed research and laboratory guidance; nothing on optimal."
+  },
+  "nuffieldhealth.com": {
+   "name": "Nuffield Health",
+   "country": "GB",
+   "group": "clinic",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "guidelines",
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Hospitals, gyms, clinics and workplace wellbeing, including tests and scans",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "bupa.co.uk": {
+   "name": "Bupa Health Assessments",
+   "country": "GB",
+   "group": "clinic",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "guidelines",
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "goodbodyclinic.com": {
+   "name": "Goodbody Clinic",
+   "country": "GB",
+   "group": "marketplace",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "londonmedicallaboratory.com": {
+   "name": "London Medical Laboratory",
+   "country": "GB",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 7,
+   "is_service": true,
+   "what": "At-home and in-store blood tests, with optional biological age analysis",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "explains the method",
+   "about": "reference",
+   "origin": [
+    {
+     "kind": "population statistics",
+     "quote": "Laboratory results are provided with reference ranges which are based on the normal test results of a large",
+     "url": "https://www.londonmedicallaboratory.com/at-home-tests/how-it-works"
+    },
+    {
+     "kind": "laboratory",
+     "quote": "we constantly revise the ranges to take into account any change in our testing equipment, chemical reagents used in the testing process and the analysis techniques.",
+     "url": "https://www.londonmedicallaboratory.com/faq"
+    }
+   ],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "Explains how normal ranges are derived and revised; nothing on optimal."
+  },
+  "bluehorizonbloodtests.co.uk": {
+   "name": "Blue Horizon Blood Tests",
+   "country": "GB",
+   "group": "marketplace",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "lolahealth.com": {
+   "name": "Lola Health",
+   "country": "GB",
+   "group": "subscription",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "not known"
+    ],
+    "sure": "guess"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Private blood tests, biological age tests and online prescribed treatments",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": "reference",
+   "origin": [],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "Only a title, no value shown; doctor reviews results, not ranges."
+  },
+  "nekohealth.com": {
+   "name": "Neko Health",
+   "country": "SE",
+   "group": "clinic",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "guidelines",
+     "own data"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "hertilityhealth.com": {
+   "name": "Hertility",
+   "country": "GB",
+   "group": "home",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "published studies",
+     "own data"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "At-home hormone and fertility tests for women, with specialist care",
+   "optimal": {
+    "shows": "yes",
+    "quote": "The normal reference range for TSH goes up to around 4.2, but when trying to conceive, the target is ideally between 0.5-2.5.",
+    "url": "https://hertilityhealth.com/blog/beyond-the-bleed-your-questions-answered"
+   },
+   "level": "explains the method",
+   "about": "reference",
+   "origin": [
+    {
+     "kind": "population statistics",
+     "quote": "A reference range is the range of hormone levels that 95% of a healthy population falls within.",
+     "url": "https://hertilityhealth.com/blog/what-does-a-hormone-reference-range-mean"
+    },
+    {
+     "kind": "population statistics",
+     "quote": "The reference range is then derived mathematically by taking the average value for the group and allowing for natural variation around that value (plus or minus 2 standard deviations from the average).",
+     "url": "https://hertilityhealth.com/blog/what-does-a-hormone-reference-range-mean"
+    },
+    {
+     "kind": "laboratory",
+     "quote": "Reference ranges vary between labs, sample types, and population groups, which is why the same result can look different depending on where you test",
+     "url": "https://hertilityhealth.com/blog/what-does-a-hormone-reference-range-mean"
+    },
+    {
+     "kind": "own data",
+     "quote": "Redefining laboratory reference ranges for female reproductive and thyroid hormones",
+     "url": "https://hertilityhealth.com/research"
+    }
+   ],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "Gives TSH target, but the origin quotations explain only normal reference ranges."
+  },
+  "myhealthchecked.com": {
+   "name": "MyHealthChecked",
+   "country": "GB",
+   "group": "home",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "At-home blood, DNA and rapid test kits",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": "reference",
+   "origin": [],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "Quotation concerns selecting genetic polymorphisms, not ranges or values."
+  },
+  "betteryou.com": {
+   "name": "Better You",
+   "country": "GB",
+   "group": "home",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "guess"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "regeneruslabs.com": {
+   "name": "Regenerus Laboratories",
+   "country": "GB",
+   "group": "marketplace",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "laboratory",
+     "functional medicine tradition"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 10,
+   "is_service": true,
+   "what": "Laboratory tests and expert support for health practitioners and their patients",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "ion.ac.uk": {
+   "name": "Institute for Optimum Nutrition",
+   "country": "GB",
+   "group": "practitioner",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "functional medicine tradition",
+     "published studies"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": false,
+   "what": "Educational charity offering accredited nutritional therapy courses",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "cerascreen.de": {
+   "name": "Cerascreen",
+   "country": "DE",
+   "group": "home",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "laboratory",
+     "published studies"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "aware.app": {
+   "name": "Aware",
+   "country": "DE",
+   "group": "subscription",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "guidelines",
+     "published studies"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "years.co": {
+   "name": "YEARS",
+   "country": "DE",
+   "group": "clinic",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "guidelines"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Physician-led longevity clinic in Berlin offering one-day check-ups with biomarkers and imaging",
+   "optimal": {
+    "shows": "yes",
+    "quote": "Omega-3 Index: Optimal Levels & Normal Ranges (Table)",
+    "url": "https://www.years.co/en/blog/omega-3-index-optimal-levels-test"
+   },
+   "level": "names them",
+   "about": "both",
+   "origin": [
+    {
+     "kind": "published studies",
+     "quote": "This is largely based on the work of Harris and von Schacky, the developers of the original HS-Omega-3 Index®.",
+     "url": "https://www.years.co/en/blog/omega-3-index-optimal-levels-test"
+    },
+    {
+     "kind": "published studies",
+     "quote": "Researchers have proposed risk categories based largely on observational evidence.",
+     "url": "https://www.years.co/en/blog/omega-3-index-optimal-levels-test"
+    },
+    {
+     "kind": "published studies",
+     "quote": "Travison et al. (2017) combined several cohorts of healthy, non-obese men between 19 and 39 years old.",
+     "url": "https://www.years.co/en/blog/testosterone-levels-men-ranges-symptoms-therapy"
+    },
+    {
+     "kind": "population statistics",
+     "quote": "Reference ranges come from measurements in many people.",
+     "url": "https://www.years.co/en/evidenz"
+    }
+   ],
+   "optimal_level": "names them",
+   "best": 0,
+   "doubt": "Publishes optimal Omega-3 levels; names Harris and von Schacky as the basis."
+  },
+  "medivere.de": {
+   "name": "Medivere",
+   "country": "DE",
+   "group": "home",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 2,
+   "is_service": true,
+   "what": "Online shop for laboratory tests: gut, micronutrients, hormones, allergies, prevention",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "verisana.de": {
+   "name": "Verisana",
+   "country": "DE",
+   "group": "home",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 12,
+   "is_service": true,
+   "what": "Home laboratory tests for hormones, gut health, minerals, heavy metals, allergies",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "ganzimmun.de": {
+   "name": "GANZIMMUN Diagnostics",
+   "country": "DE",
+   "group": "lab",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "laboratory",
+     "published studies"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 1,
+   "is_service": true,
+   "what": "Diagnostic laboratory offering analyses for practices and patient test kits",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "biovis.eu": {
+   "name": "Biovis Diagnostik",
+   "country": "DE",
+   "group": "lab",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "laboratory",
+     "published studies"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 4,
+   "is_service": false,
+   "what": "Diagnostics company; the text shows only a redirect and a video title",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "imd-berlin.de": {
+   "name": "IMD Berlin",
+   "country": "DE",
+   "group": "lab",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "laboratory",
+     "published studies"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Medical diagnostic laboratory in Berlin for practices and patients",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "lanserhof.com": {
+   "name": "Lanserhof",
+   "country": "AT",
+   "group": "clinic",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "guidelines",
+     "named experts"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": false,
+   "what": "Medical resorts with health, beauty and regeneration programmes",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "probatix.de": {
+   "name": "Probatix",
+   "country": "DE",
+   "group": "home",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "cliniquelaprairie.com": {
+   "name": "Clinique La Prairie",
+   "country": "CH",
+   "group": "clinic",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "named experts",
+     "not known"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Luxury longevity clinic offering health diagnostics, wellness and rejuvenation programs",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "ayun.ch": {
+   "name": "AYUN",
+   "country": "CH",
+   "group": "clinic",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "not known"
+    ],
+    "sure": "guess"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 12,
+   "is_service": true,
+   "what": "Medical check-ups, DNA and immune tests, treatments and doctor consultations",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "swissmedical.net": {
+   "name": "Swiss Medical Network Genolier",
+   "country": "CH",
+   "group": "clinic",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "guidelines",
+     "laboratory"
+    ],
+    "sure": "guess"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": false,
+   "what": "Swiss private hospital group with clinics and medical centres",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "zoi.com": {
+   "name": "Zoī",
+   "country": "FR",
+   "group": "clinic",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "guidelines",
+     "published studies"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 12,
+   "is_service": true,
+   "what": "Preventive health check-ups in Paris with biomarkers, imaging and follow-up",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "lucis.life": {
+   "name": "Lucis",
+   "country": "FR",
+   "group": "subscription",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "not known"
+    ],
+    "sure": "guess"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Biomarker blood analysis with doctor review, action plan and AI coach",
+   "optimal": {
+    "shows": "yes",
+    "quote": "the ranges defined by Lucis are reviewed by our medical teams and calibrated for optimisation",
+    "url": "https://www.lucis.life/faq/en/articles/799504-how-do-i-read-my-reference-ranges-and-why-do-they-differ-from-my-lab-s"
+   },
+   "level": "says only the kind",
+   "about": "optimal",
+   "origin": [
+    {
+     "kind": "unnamed experts",
+     "quote": "the ranges defined by Lucis are reviewed by our medical teams and calibrated for optimisation",
+     "url": "https://www.lucis.life/faq/en/articles/799504-how-do-i-read-my-reference-ranges-and-why-do-they-differ-from-my-lab-s"
+    }
+   ],
+   "optimal_level": "says only the kind",
+   "best": 0,
+   "doubt": "Own ranges calibrated for optimisation, but only unnamed medical teams are cited."
+  },
+  "cerballiance.fr": {
+   "name": "Cerballiance",
+   "country": "FR",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Network of over 700 French medical laboratories, including check-ups without prescription",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "biogroup.fr": {
+   "name": "Biogroup",
+   "country": "FR",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Group of French medical laboratories, including check-ups without prescription",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says only the kind",
+   "about": "reference",
+   "origin": [
+    {
+     "kind": "laboratory",
+     "quote": "Il doit être lu avec les valeurs de référence du laboratoire et le contexte clinique du patient.",
+     "url": "https://biogroup.fr/blog-sante/biologie-de-routine/cadmium-definition-risques-et-dosage-en-laboratoire/"
+    }
+   ],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "Refers generally to the laboratory's reference values; nothing on optimal."
+  },
+  "synlab.com": {
+   "name": "Synlab",
+   "country": "DE",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Medical laboratory diagnostics for doctors, clinics and patients",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "melio.es": {
+   "name": "Bloodwise Spain by Melio",
+   "country": "ES",
+   "group": "marketplace",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "the pages hold almost no text for a program"
+  },
+  "shawellness.com": {
+   "name": "SHA Wellness Clinic",
+   "country": "ES",
+   "group": "clinic",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "named experts",
+     "not known"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Luxury wellness stays with health programs, diagnostics and check-ups",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "neolifeclinic.com": {
+   "name": "Neolife",
+   "country": "ES",
+   "group": "clinic",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "named experts"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "URLError: <urlopen error timed out>"
+  },
+  "glucovibes.com": {
+   "name": "Glucovibes",
+   "country": "ES",
+   "group": "device",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "own data",
+     "published studies"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "AI-driven metabolic health app with glucose guidance and nutrition advice",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "cerbahealthcare.it": {
+   "name": "Cerba HealthCare Italia",
+   "country": "IT",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Italian laboratory tests, outpatient clinics, radiology and occupational medicine",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "lifebrain.it": {
+   "name": "Lifebrain",
+   "country": "IT",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Laboratory analyses, outpatient clinics, radiology, sports medicine and telemedicine in Italy",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "palazzofiuggi.com": {
+   "name": "Palazzo Fiuggi",
+   "country": "IT",
+   "group": "clinic",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "named experts",
+     "not known"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 10,
+   "is_service": true,
+   "what": "Medical wellness retreat with medical examinations, metabolic testing and genetic profiling",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "cdi.it": {
+   "name": "Centro Diagnostico Italiano",
+   "country": "IT",
+   "group": "clinic",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 6,
+   "is_service": true,
+   "what": "Outpatient diagnostic centre in Milan offering specialist visits, exams and radiology",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "bloedwaardentest.nl": {
+   "name": "Bloedwaardentest",
+   "country": "NL",
+   "group": "marketplace",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Blood tests without doctor's referral at over 1,000 Dutch collection points",
+   "optimal": {
+    "shows": "yes",
+    "quote": "Optimale waarden (< 1.0 mmol/L) worden geassocieerd met een significant lager risico op hart- en vaatziekten en insulineresistentie.",
+    "url": "https://www.bloedwaardentest.nl/blogs/blogpagina/van-normaal-naar-optimaal-waarom-jouw-bloedwaarden/"
+   },
+   "level": "says only the kind",
+   "about": "optimal",
+   "origin": [
+    {
+     "kind": "unnamed experts",
+     "quote": "Veel experts zien waarden onder de 75 nmol/L nog steeds als suboptimaal, zeker in de donkere maanden.",
+     "url": "https://www.bloedwaardentest.nl/blogs/blogpagina/van-normaal-naar-optimaal-waarom-jouw-bloedwaarden/"
+    }
+   ],
+   "optimal_level": "says only the kind",
+   "best": 0,
+   "doubt": "Publishes optimal value under 1.0 mmol/L; origin only says many experts."
+  },
+  "bloedtesten.nl": {
+   "name": "Bloedtesten.nl",
+   "country": "NL",
+   "group": "marketplace",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "guess"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 2,
+   "is_service": true,
+   "what": "Blood tests examined by recognised laboratories, with online results within 24 hours",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "werlabs.se": {
+   "name": "Werlabs",
+   "country": "SE",
+   "group": "subscription",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 3,
+   "is_service": true,
+   "what": "Health checks, blood tests, MRI and DEXA examinations in Sweden",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "medisera.se": {
+   "name": "Medisera",
+   "country": "SE",
+   "group": "marketplace",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 2,
+   "is_service": true,
+   "what": "Health checks by blood test, with digital results and a doctor's comment",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "blodkollen.se": {
+   "name": "Blodkollen",
+   "country": "SE",
+   "group": "marketplace",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Blood test packages ordered online, with lab sampling and online results",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "puhti.fi": {
+   "name": "Puhti",
+   "country": "FI",
+   "group": "marketplace",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "nightingalehealth.com": {
+   "name": "Nightingale Health",
+   "country": "FI",
+   "group": "home",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "own data",
+     "published studies"
+    ],
+    "sure": "sure"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Blood-based health checks and biomarker analysis for healthcare and research",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "furst.no": {
+   "name": "Fürst Medisinsk Laboratorium",
+   "country": "NO",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 1,
+   "is_service": true,
+   "what": "Medical laboratory offering blood sampling and analyses for patients and doctors",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "vitas.no": {
+   "name": "Vitas Analytical Services",
+   "country": "NO",
+   "group": "home",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "own data",
+     "published studies"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Contract laboratory for biomarker, dried blood spot, food and pharma analysis",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "zinzino.com": {
+   "name": "Zinzino",
+   "country": "SE",
+   "group": "home",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "own data",
+     "published studies"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Food supplements with BalanceTest and gut health dried blood tests",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "alablaboratoria.pl": {
+   "name": "ALAB laboratoria",
+   "country": "PL",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "diag.pl": {
+   "name": "Diagnostyka",
+   "country": "PL",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "sure"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Blood, genetic and intolerance lab tests, home sampling, online results, free result interpretation",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "unilabs.com": {
+   "name": "Unilabs",
+   "country": "CH",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Clinical laboratory testing, radiology, pathology and genetics for patients and healthcare professionals",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "reginamaria.ro": {
+   "name": "Regina Maria",
+   "country": "RO",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 2,
+   "is_service": true,
+   "what": "Private network of clinics and hospitals, with test results online",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "medlife.ro": {
+   "name": "MedLife",
+   "country": "RO",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Private medical clinics with test results and appointments online",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "invitro.ru": {
+   "name": "Invitro",
+   "country": "RU",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "sure"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "gemotest.ru": {
+   "name": "Gemotest",
+   "country": "RU",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "sure"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 7,
+   "is_service": true,
+   "what": "Medical laboratory testing blood, urine, PCR, infections, hormones, with home visits",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "helix.ru": {
+   "name": "Helix",
+   "country": "RU",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 1,
+   "is_service": true,
+   "what": "Laboratory tests for allergies, vitamins, hormones, infections, immunity and pregnancy",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "synevo.ua": {
+   "name": "Synevo Ukraine",
+   "country": "UA",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 7,
+   "is_service": true,
+   "what": "Medical laboratory network selling lab tests, with home nurse visits",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "dila.ua": {
+   "name": "DILA",
+   "country": "UA",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "sure"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Medical laboratory selling tests online, with results in a personal account",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "acibadem.com.tr": {
+   "name": "Acıbadem",
+   "country": "TR",
+   "group": "clinic",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "guidelines",
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 7,
+   "is_service": true,
+   "what": "Hospital group with doctors, appointments, online test results and second opinions",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "ikang.com": {
+   "name": "iKang",
+   "country": "CN",
+   "group": "clinic",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "sure"
+   },
+   "state": "not readable",
+   "why": "the pages hold almost no text for a program"
+  },
+  "health-100.cn": {
+   "name": "Meinian Onehealth",
+   "country": "CN",
+   "group": "clinic",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 405: Not Allowed"
+  },
+  "ciming.com": {
+   "name": "Ciming Checkup",
+   "country": "CN",
+   "group": "clinic",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 2,
+   "is_service": true,
+   "what": "Health check-up chain for individuals and companies, with follow-up health management",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "jdhealth.com": {
+   "name": "JD Health",
+   "country": "CN",
+   "group": "marketplace",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  },
+  "jk.cn": {
+   "name": "Ping An Good Doctor",
+   "country": "CN",
+   "group": "marketplace",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 5,
+   "is_service": false,
+   "what": "Online medical care and family doctor platform",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "kingmed.com.cn": {
+   "name": "KingMed Diagnostics",
+   "country": "CN",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "URLError: <urlopen error timed out>"
+  },
+  "circledna.com": {
+   "name": "Prenetics CircleDNA",
+   "country": "HK",
+   "group": "home",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "published studies",
+     "laboratory"
+    ],
+    "sure": "guess"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "mjlife.com": {
+   "name": "MJ Health",
+   "country": "TW",
+   "group": "clinic",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "own data",
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "the pages hold almost no text for a program"
+  },
+  "demecal.jp": {
+   "name": "KMI Kampo Health Kit DEMECAL",
+   "country": "JP",
+   "group": "home",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "the pages hold almost no text for a program"
+  },
+  "kmi.or.kr": {
+   "name": "KMI Korea Medical Institute",
+   "country": "KR",
+   "group": "clinic",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "guidelines",
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 2,
+   "is_service": true,
+   "what": "Health check-up centres for individuals and companies, with online results",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "gclabs.co.kr": {
+   "name": "GC Labs",
+   "country": "KR",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Clinical laboratory testing institution in Korea",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "lalpathlabs.com": {
+   "name": "Dr Lal PathLabs",
+   "country": "IN",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "sure"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 5,
+   "is_service": true,
+   "what": "Blood tests, diagnostic tests and radiology scans in India",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "thyrocare.com": {
+   "name": "Thyrocare",
+   "country": "IN",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "sure"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "metropolisindia.com": {
+   "name": "Metropolis Healthcare",
+   "country": "IN",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "sure"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Blood tests and health checkup packages with home collection in India",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "names them",
+   "about": "reference",
+   "origin": [
+    {
+     "kind": "guidelines",
+     "quote": "For adults aged 18 years and above, normal blood pressure is classified as below 120/80 mmHg by the American Heart Association, regardless of age.",
+     "url": "https://www.metropolisindia.com/blog/preventive-healthcare/understanding-blood-pressure-normal-range-and-age-related-chart"
+    },
+    {
+     "kind": "guidelines",
+     "quote": "the US National Academies considers at least 20 ng/mL (50 nmol/L) adequate for most people",
+     "url": "https://www.metropolisindia.com/blog/preventive-healthcare/vitamin-d-normal-range"
+    },
+    {
+     "kind": "laboratory",
+     "quote": "Reference ranges can vary depending on the laboratory method, analyser, and population tested.",
+     "url": "https://www.metropolisindia.com/blog/preventive-healthcare/understanding-mchc-blood-test-normal-ranges-variations"
+    },
+    {
+     "kind": "laboratory",
+     "quote": "The normal range in adults is the reference interval stated on the laboratory report.",
+     "url": "https://www.metropolisindia.com/blog/preventive-healthcare/vitamin-b12-normal-range-chart"
+    }
+   ],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "No optimal quotation; names American Heart Association and National Academies for normal or adequate values."
+  },
+  "redcliffelabs.com": {
+   "name": "Redcliffe Labs",
+   "country": "IN",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "sure"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "healthians.com": {
+   "name": "Healthians",
+   "country": "IN",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "sure"
+   },
+   "state": "not readable",
+   "why": "the site asks programs not to read it"
+  },
+  "1mg.com": {
+   "name": "Tata 1mg",
+   "country": "IN",
+   "group": "marketplace",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "sure"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Online pharmacy with lab tests and doctor consultations in India",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "orangehealth.in": {
+   "name": "Orange Health Labs",
+   "country": "IN",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Diagnostic lab tests and full body checkups with home sample collection",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "chughtailab.com": {
+   "name": "Chughtai Lab",
+   "country": "PK",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "sure"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Pathology lab tests, home sampling and radiology in Pakistan",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "names them",
+   "about": "reference",
+   "origin": [
+    {
+     "kind": "guidelines",
+     "quote": "Major diabetes guidelines, including those from the American Diabetes Association, group HbA1c results into three general categories.",
+     "url": "https://chughtailab.com/hba1c-normal-range-prediabetes-vs-diabetes/"
+    },
+    {
+     "kind": "laboratory",
+     "quote": "These are the reference ranges printed on Chughtai Lab reports:",
+     "url": "https://chughtailab.com/fsh-lh-test-normal-range-and-price/"
+    }
+   ],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "No optimal quotation; American Diabetes Association named for HbA1c categories only."
+  },
+  "prodia.co.id": {
+   "name": "Prodia",
+   "country": "ID",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "sure"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 9,
+   "is_service": true,
+   "what": "Clinical laboratory offering blood tests, check-ups, genomic tests and home service in Indonesia",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "halodoc.com": {
+   "name": "Halodoc",
+   "country": "ID",
+   "group": "marketplace",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Health app with doctor chat, medicines, lab checks and health articles",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says only the kind",
+   "about": "reference",
+   "origin": [
+    {
+     "kind": "laboratory",
+     "quote": "Hasil pemeriksaan perlu dibaca bersama kondisi kesehatan dan rentang rujukan laboratorium, bukan berdasarkan angka tunggal untuk semua orang.",
+     "url": "https://www.halodoc.com/artikel/pahami-kalium-normal-range-untuk-jantung-yang-lebih-sehat"
+    }
+   ],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "No optimal quotation; only general mention of laboratory reference ranges."
+  },
+  "bphealthcare.com": {
+   "name": "BP Healthcare",
+   "country": "MY",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "pathlab.com.my": {
+   "name": "Pathlab Malaysia",
+   "country": "MY",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 12,
+   "is_service": true,
+   "what": "Laboratory offering health screening, test packages and DNA tests in Malaysia",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "hi-precision.com.ph": {
+   "name": "Hi-Precision Diagnostics",
+   "country": "PH",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "sure"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 6,
+   "is_service": true,
+   "what": "Diagnostic center and medical laboratory clinic offering tests in the Philippines",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "diag.vn": {
+   "name": "Diag Laboratories Vietnam",
+   "country": "VN",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Medical center offering laboratory tests, test packages and clinic examinations",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "vitallife-international.com": {
+   "name": "Bumrungrad VitalLife",
+   "country": "TH",
+   "group": "clinic",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "functional medicine tradition",
+     "published studies"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1001)>"
+  },
+  "chilongevity.com": {
+   "name": "Chi Longevity",
+   "country": "SG",
+   "group": "clinic",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "published studies",
+     "named experts"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 12,
+   "is_service": true,
+   "what": "Singapore longevity clinic offering health assessments, biological age testing and programmes",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "i-screen.com.au": {
+   "name": "i-Screen",
+   "country": "AU",
+   "group": "marketplace",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "laboratory",
+     "published studies"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Private pathology tests ordered online, with results and insights in a dashboard",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "names them",
+   "about": "reference",
+   "origin": [
+    {
+     "kind": "laboratory",
+     "quote": "Every marker appears against its laboratory reference interval, grouped the way a coach or clinician would think about them",
+     "url": "https://www.i-screen.com.au/tests/science-training-check"
+    },
+    {
+     "kind": "guidelines",
+     "quote": "Lab semen analysis measuring count, motility and morphology against WHO reference values.",
+     "url": "https://www.i-screen.com.au/health-goals/support-mens-health"
+    },
+    {
+     "kind": "population statistics",
+     "quote": "A stool test maps the bacteria present and how that compares with age-matched reference ranges",
+     "url": "https://www.i-screen.com.au/health-goals/support-childs-health"
+    }
+   ],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "No optimal quotation; WHO reference values named for semen analysis only."
+  },
+  "imedical.com.au": {
+   "name": "iMedical",
+   "country": "AU",
+   "group": "marketplace",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 12,
+   "is_service": true,
+   "what": "Self-request private blood tests online across Australia, with results dashboard",
+   "optimal": {
+    "shows": "yes",
+    "quote": "All biomarker data with reference and optimal ranges in one readable report - with flagged values on all tests.",
+    "url": "https://imedical.com.au/order/how-it-work-clinics"
+   },
+   "level": "says only the kind",
+   "about": "reference",
+   "origin": [
+    {
+     "kind": "laboratory",
+     "quote": "iMedical Laboratory reports provide reference ranges, the iMedical dashboard also makes these easier to understand",
+     "url": "https://imedical.com.au/order/faqs"
+    }
+   ],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "Reports show optimal ranges; origin covers only its laboratory's reference ranges."
+  },
+  "nutripath.com.au": {
+   "name": "NutriPATH",
+   "country": "AU",
+   "group": "lab",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "laboratory",
+     "functional medicine tradition"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Integrative and functional pathology laboratory testing for patients and practitioners",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "awanuilabs.co.nz": {
+   "name": "Awanui Labs",
+   "country": "NZ",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 1,
+   "is_service": true,
+   "what": "Laboratory and pathology services with collection centres across New Zealand",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "feelvaleo.com": {
+   "name": "Valeo",
+   "country": "AE",
+   "group": "subscription",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "laboratory",
+     "not known"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Home healthcare, lab and blood tests, IV drips and doctor visits",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "names them",
+   "about": "reference",
+   "origin": [
+    {
+     "kind": "guidelines",
+     "quote": "Results above this range may indicate prediabetes or diabetes, according to the diagnostic criteria established by the American Diabetes Association (ADA).",
+     "url": "https://feelvaleo.com/en-sa/blog/symptoms-of-high-hba1c-warning-signs-normal-range-and-when-to-get-tested"
+    }
+   ],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "No optimal quotation; American Diabetes Association named for diagnostic criteria only."
+  },
+  "aeon.clinic": {
+   "name": "AEON Clinic",
+   "country": "AE",
+   "group": "clinic",
+   "believed": {
+    "optimal": "yes",
+    "origin": [
+     "functional medicine tradition",
+     "not known"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  },
+  "purehealth.ae": {
+   "name": "Pure Health",
+   "country": "AE",
+   "group": "app",
+   "believed": {
+    "optimal": "not known",
+    "origin": [
+     "guidelines",
+     "not known"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": false,
+   "what": "Healthcare group with hospitals, clinics, laboratories and clinical research in Abu Dhabi",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "alborgdx.com": {
+   "name": "Al Borg Diagnostics",
+   "country": "SA",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "fleury.com.br": {
+   "name": "Fleury",
+   "country": "BR",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "sure"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "dasa.com.br": {
+   "name": "Dasa",
+   "country": "BR",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Diagnostic medicine and clinical laboratory tests in Brazil",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "hermespardini.com.br": {
+   "name": "Hermes Pardini",
+   "country": "BR",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "sure"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "salud-digna.org": {
+   "name": "Salud Digna",
+   "country": "MX",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "sure"
+   },
+   "state": "not readable",
+   "why": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1001)>"
+  },
+  "chopo.com.mx": {
+   "name": "Laboratorio Médico del Chopo",
+   "country": "MX",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "sure"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "colcan.com": {
+   "name": "Colcan",
+   "country": "CO",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "the pages hold almost no text for a program"
+  },
+  "lancet.co.za": {
+   "name": "Lancet Laboratories",
+   "country": "ZA",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Pathology laboratory testing across Africa",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "ampath.co.za": {
+   "name": "Ampath",
+   "country": "ZA",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory",
+     "guidelines"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "almokhtabar.com": {
+   "name": "Al Mokhtabar",
+   "country": "EG",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "not readable",
+   "why": "URLError: <urlopen error timed out>"
+  },
+  "synlab.com.ng": {
+   "name": "Synlab Nigeria",
+   "country": "NG",
+   "group": "lab",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Laboratory tests and health check panels in Nigeria",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "healthtracka.com": {
+   "name": "Healthtracka",
+   "country": "NG",
+   "group": "home",
+   "believed": {
+    "optimal": "no",
+    "origin": [
+     "laboratory"
+    ],
+    "sure": "probable"
+   },
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 3,
+   "is_service": true,
+   "what": "Private lab tests at home or in Lagos, with doctor consultation",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "blueprint.bryanjohnson.com": {
+   "name": "Blueprint",
+   "country": "US",
+   "group": "subscription",
+   "believed": null,
+   "state": "not readable",
+   "why": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1001)>"
+  },
+  "tallyhealth.com": {
+   "name": "Tally Health",
+   "country": "US",
+   "group": "home",
+   "believed": null,
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "glycanage.com": {
+   "name": "GlycanAge",
+   "country": "GB",
+   "group": "home",
+   "believed": null,
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Biological age test based on glycans",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says only the kind",
+   "about": "reference",
+   "origin": [
+    {
+     "kind": "published studies",
+     "quote": "The scientific foundation goes back to early population studies establishing that specific IgG glycan structures move with chronological age in a measurable, reproducible way.",
+     "url": "https://glycanage.com/blog/health/glycan-biomarker-research-behind-the-glycanage-test"
+    },
+    {
+     "kind": "published studies",
+     "quote": "A landmark study published in The Journals of Gerontology modelled this relationship across four",
+     "url": "https://glycanage.com/blog/health/glycan-biomarker-research-behind-the-glycanage-test"
+    }
+   ],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "Studies concern glycans and age, not optimal values; no specific study clearly named."
+  },
+  "bioniq.com": {
+   "name": "Bioniq",
+   "country": "GB",
+   "group": "subscription",
+   "believed": null,
+   "state": "not readable",
+   "why": "the site asks programs not to read it"
+  },
+  "ways2well.com": {
+   "name": "Ways2Well",
+   "country": "US",
+   "group": "clinic",
+   "believed": null,
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Care plans built on lab data, bloodwork upload, and regenerative therapies",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "explains the method",
+   "about": "reference",
+   "origin": [
+    {
+     "kind": "population statistics",
+     "quote": "built percentile ranges for each decade. Across the whole age span, the reference interval for total testosterone ran from about 0.35 to 1.97 nmol/L, which converts to roughly 10 to 57 ng/dL.",
+     "url": "https://ways2well.com/blog/testosterone-levels-in-women-normal-range-by-age"
+    },
+    {
+     "kind": "guidelines",
+     "quote": "The Endocrine Society advises against labeling healthy women with an androgen deficiency syndrome based on blood levels, because studies have not found a cutoff that separates women with symptoms from those without.",
+     "url": "https://ways2well.com/blog/testosterone-levels-in-women-normal-range-by-age"
+    }
+   ],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "Percentile reference intervals explained; Endocrine Society cited against a cutoff, not for one."
+  },
+  "instalab.com": {
+   "name": "Instalab",
+   "country": "US",
+   "group": "marketplace",
+   "believed": null,
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Lab tests with personalized plan, physician care, medications and supplements",
+   "optimal": {
+    "shows": "yes",
+    "quote": "research now points to a narrower fasting glucose range, between 85–99 mg/dL, peaking around 90 mg/dL, which can optimally decrease cardiovascular death.",
+    "url": "https://instalab.com/answers/what-are-test-reference-ranges-i-should-be-aiming-for-peak-health"
+   },
+   "level": "explains the method",
+   "about": "both",
+   "origin": [
+    {
+     "kind": "published studies",
+     "quote": "By pinpointing these correlations, we can accurately determine the thresholds at which these risks escalate significantly, leading to reference ranges narrower than normally recommended.",
+     "url": "https://instalab.com/answers/what-are-test-reference-ranges-i-should-be-aiming-for-peak-health"
+    },
+    {
+     "kind": "published studies",
+     "quote": "The tighter ranges above come from studies that excluded those people.",
+     "url": "https://instalab.com/answers/when-to-worry-about-alt-levels"
+    },
+    {
+     "kind": "population statistics",
+     "quote": "Normal ranges are statistical constructs, representing the 95th percentile of a healthy population based on a bell curve.",
+     "url": "https://instalab.com/answers/what-are-test-reference-ranges-i-should-be-aiming-for-peak-health"
+    }
+   ],
+   "optimal_level": "explains the method",
+   "best": 0,
+   "doubt": "Narrower ranges derived from thresholds where risks escalate; no study named."
+  },
+  "gethealthspan.com": {
+   "name": "Healthspan",
+   "country": "US",
+   "group": "clinic",
+   "believed": null,
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Longevity protocols and prescriptions from doctors, with labs, supplements and coaching",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "agelessrx.com": {
+   "name": "AgelessRx",
+   "country": "US",
+   "group": "clinic",
+   "believed": null,
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": false,
+   "what": "Longevity prescriptions such as Metformin, NAD+ and LDN, delivered with provider support",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "wellabe.de": {
+   "name": "Wellabe",
+   "country": "DE",
+   "group": "clinic",
+   "believed": null,
+   "state": "not readable",
+   "why": "the pages hold almost no text for a program"
+  },
+  "vitalityblueprint.com": {
+   "name": "Vitality Blueprint",
+   "country": "US",
+   "group": "practitioner",
+   "believed": null,
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Performance bloodwork with personal protocols, plus a platform for coaches",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "empirical.health": {
+   "name": "Empirical Health",
+   "country": "US",
+   "group": "app",
+   "believed": null,
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Heart health membership with 100+ biomarkers, nutrition plans and medical care",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "hundred.com": {
+   "name": "Hundred Health",
+   "country": "US",
+   "group": "subscription",
+   "believed": null,
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 12,
+   "is_service": true,
+   "what": "Membership with 100+ lab tests and a 100-day health plan",
+   "optimal": {
+    "shows": "yes",
+    "quote": "Hundred analyzes biomarkers based on: optimal, in range, and out of range values.",
+    "url": "https://www.hundred.com:443/faq"
+   },
+   "level": "says only the kind",
+   "about": "reference",
+   "origin": [
+    {
+     "kind": "population statistics",
+     "quote": "Standard lab reference ranges are built for general populations",
+     "url": "https://www.hundred.com:443/blog/why-high-stress-workers-need-a-different-recovery-strategy"
+    },
+    {
+     "kind": "population statistics",
+     "quote": "A reference range tells you where your number falls relative to the general population.",
+     "url": "https://www.hundred.com:443/blog/the-cholesterol-conversation-your-doctor-should-have-had-with-you-at-40"
+    }
+   ],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "Uses optimal category; origin describes only standard population reference ranges."
+  },
+  "biograph.com": {
+   "name": "Biograph",
+   "country": "US",
+   "group": "clinic",
+   "believed": null,
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Clinic-based preventive health assessments, including whole-body MRI and multi-cancer early detection blood test",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "humanpoweredhealth.com": {
+   "name": "Human Powered Health",
+   "country": "US",
+   "group": "clinic",
+   "believed": null,
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Performance labs offering VO2max, DXA scans, metabolic rate, bloodwork and coaching",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "gogeviti.com": {
+   "name": "Geviti",
+   "country": "US",
+   "group": "subscription",
+   "believed": null,
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Membership with 100+ biomarkers, AI-built protocols and a care team",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "jinfiniti.com": {
+   "name": "Jinfiniti",
+   "country": "US",
+   "group": "home",
+   "believed": null,
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Longevity biomarker tests, including NAD+ and aging panels, plus supplements",
+   "optimal": {
+    "shows": "yes",
+    "quote": "Suboptimal 30 to 40 Optimal 40 to 100 Over-corrected over 100",
+    "url": "https://www.jinfiniti.com/"
+   },
+   "level": "says only the kind",
+   "about": "both",
+   "origin": [
+    {
+     "kind": "population statistics",
+     "quote": "about 95% of healthy adults without thyroid disease have a TSH below ~2.5 mIU/L , which is why some clinicians consider the lower end of the lab range a more “optimal” target for well-being",
+     "url": "https://www.jinfiniti.com/blog/tsh-blood-test-ranges/"
+    },
+    {
+     "kind": "laboratory",
+     "quote": "Most labs use a reference range of roughly 0.4 to 4.5 mIU/L for TSH",
+     "url": "https://www.jinfiniti.com/blog/tsh-blood-test-ranges/"
+    }
+   ],
+   "optimal_level": "says only the kind",
+   "best": 0,
+   "doubt": "Publishes optimal range; origin cites only some clinicians' view on TSH."
+  },
+  "examinemyblood.com": {
+   "name": "Examine My Blood",
+   "country": "GB",
+   "group": "app",
+   "believed": null,
+   "state": "not readable",
+   "why": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  },
+  "meliohealth.com": {
+   "name": "Melio Health",
+   "country": "",
+   "group": "subscription",
+   "believed": null,
+   "state": "not readable",
+   "why": "URLError: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1001)>"
+  },
+  "randox.com": {
+   "name": "Randox",
+   "country": "GB",
+   "group": "lab",
+   "believed": null,
+   "state": "not readable",
+   "why": "the pages hold almost no text for a program"
+  },
+  "optimale.co.uk": {
+   "name": "Optimale",
+   "country": "GB",
+   "group": "clinic",
+   "believed": null,
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "viome.com": {
+   "name": "Viome",
+   "country": "US",
+   "group": "home",
+   "believed": null,
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "At-home gut microbiome tests with personalized nutrition recommendations and supplements",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "explains the method",
+   "about": "reference",
+   "origin": [
+    {
+     "kind": "population statistics",
+     "quote": "we developed a normative scoring framework in a large discovery cohort (n = 9,350) that classifies each pathway as \"Good\", \"Average\", or \"Not Optimal\" based on population distributions",
+     "url": "https://www.viome.com/blog/2025-science-highlights"
+    }
+   ],
+   "optimal_level": "explains the method",
+   "best": 0,
+   "doubt": "No optimal quotation; origin explains cohort-based scoring including \"Not Optimal\" class."
+  },
+  "cooperaerobics.com": {
+   "name": "Cooper Clinic",
+   "country": "US",
+   "group": "clinic",
+   "believed": null,
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Preventive exams, cardiovascular screening, imaging, fitness services and supplements",
+   "optimal": {
+    "shows": "yes",
+    "quote": "An optimal LDL level for an individual patient depends on their cardiovascular risk profile. For example, a patient with a history of coronary bypass surgery and diabetes has an LDL treatment goal of < 55 mg/dL.",
+    "url": "https://www.cooperaerobics.com/blog/understanding-cholesterol/"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": [],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "Publishes LDL treatment goal under 55 mg/dL; no origin quotations given."
+  },
+  "mayocliniclabs.com": {
+   "name": "Mayo Clinic Laboratories",
+   "country": "US",
+   "group": "lab",
+   "believed": null,
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Laboratory test catalog with ordering, interpretive information and specialty testing",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says only the kind",
+   "about": "reference",
+   "origin": [
+    {
+     "kind": "own data",
+     "quote": "Intervals are Mayo-derived, unless otherwise designated.",
+     "url": "https://www.mayocliniclabs.com/test-catalog/overview/57632/orange-igg"
+    }
+   ],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "No optimal quotation; reference intervals are Mayo-derived."
+  },
+  "testing.com": {
+   "name": "Testing.com",
+   "country": "US",
+   "group": "marketplace",
+   "believed": null,
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Online ordering of lab and blood tests, with articles explaining results",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "explains the method",
+   "about": "reference",
+   "origin": [
+    {
+     "kind": "laboratory",
+     "quote": "The specific reference ranges that appear on your laboratory report are determined and provided by the laboratory that performed your test.",
+     "url": "https://www.testing.com/articles/laboratory-test-reference-ranges/"
+    },
+    {
+     "kind": "population statistics",
+     "quote": "A reference range is a set of values that includes an upper limit, a lower limit, or both, for a lab test based on a group of otherwise healthy people.",
+     "url": "https://www.testing.com/articles/laboratory-test-reference-ranges/"
+    },
+    {
+     "kind": "laboratory",
+     "quote": "Each laboratory establishes or verifies its own reference ranges, reflecting the differences between labs.",
+     "url": "https://www.testing.com/articles/laboratory-test-reference-ranges/"
+    },
+    {
+     "kind": "population statistics",
+     "quote": "Since many reference values are based on statistical ranges in healthy people, you may be one of the healthy people outside the statistical range",
+     "url": "https://www.testing.com/articles/laboratory-test-reference-ranges/"
+    }
+   ],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "No optimal quotation; explains reference ranges from healthy people, set by each laboratory."
+  },
+  "ezra.com": {
+   "name": "Ezra",
+   "country": "US",
+   "group": "clinic",
+   "believed": null,
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "MRI screening scans for potential early cancer and other conditions",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "prenuvo.com": {
+   "name": "Prenuvo",
+   "country": "US",
+   "group": "clinic",
+   "believed": null,
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Whole body MRI scans for health screening",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "aviv-clinics.com": {
+   "name": "Aviv Clinics",
+   "country": "US",
+   "group": "clinic",
+   "believed": null,
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": false,
+   "what": "Hyperbaric oxygen therapy program with nutrition, physical and cognitive coaching",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "hooke.london": {
+   "name": "Hooke",
+   "country": "GB",
+   "group": "clinic",
+   "believed": null,
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Private preventative health assessments, health investigations and healthspan memberships",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "echelon.health": {
+   "name": "Echelon Health",
+   "country": "GB",
+   "group": "clinic",
+   "believed": null,
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Private preventative health assessments with medical scans and check-ups in London",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  },
+  "felixforyou.ca": {
+   "name": "Felix",
+   "country": "CA",
+   "group": "subscription",
+   "believed": null,
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Online prescriptions and treatments, plus a Longevity biomarker test",
+   "optimal": {
+    "shows": "yes",
+    "quote": "As part of your Longevity test, you will see where your biomarkers fall compared to normal and optimal ranges, so that you can easily identify opportunities to optimize your health.",
+    "url": "https://www.felixforyou.ca/blog-posts/what-is-an-optimal-range-felixvrn/"
+   },
+   "level": "names them",
+   "about": "both",
+   "origin": [
+    {
+     "kind": "guidelines",
+     "quote": "Based on guidelines from the European Atherosclerosis Society, American Heart Association, and Canadian Cardiovascular Society, Felix has defined optimal levels as less than 0.8g/L.",
+     "url": "https://www.felixforyou.ca/blog-posts/what-is-an-optimal-range-felixvrn/"
+    },
+    {
+     "kind": "published studies",
+     "quote": "The optimal ranges at Felix are determined by what’s scientifically and clinically shown to support better health and longevity.",
+     "url": "https://www.felixforyou.ca/blog-posts/what-is-an-optimal-range-felixvrn/"
+    },
+    {
+     "kind": "population statistics",
+     "quote": "A normal range in blood testing reflects what is considered statistically typical in the general population; usually 95% of the population.",
+     "url": "https://www.felixforyou.ca/blog-posts/what-is-an-optimal-range-felixvrn/"
+    }
+   ],
+   "optimal_level": "names them",
+   "best": 0,
+   "doubt": "Names three societies behind its own optimal level of less than 0.8 g/L."
+  },
+  "ornament.health": {
+   "name": "Ornament",
+   "country": "CH",
+   "group": "app",
+   "believed": null,
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "App that stores and interprets lab results and gives health plans",
+   "optimal": {
+    "shows": "yes",
+    "quote": "The dark green circle indicates that the biomarker is at the optimal level.",
+    "url": "https://ornament.health/help/how-it-works"
+   },
+   "level": "explains the method",
+   "about": "both",
+   "origin": [
+    {
+     "kind": "published studies",
+     "quote": "By aggregating clinical studies and data from the world's leading medical universities, we have derived optimal values for biomarkers to indicate high safety levels for the body.",
+     "url": "https://ornament.health/insights/en/32-ornament-blog/85566-normal-or-optimal-how-to-read-biomarkers-correctly"
+    },
+    {
+     "kind": "population statistics",
+     "quote": "A reference value is a range of conventionally normal values determined for each biomarker in a presumably healthy population.",
+     "url": "https://ornament.health/insights/en/32-ornament-blog/85566-normal-or-optimal-how-to-read-biomarkers-correctly"
+    }
+   ],
+   "optimal_level": "explains the method",
+   "best": 0,
+   "doubt": "Derives optimal values by aggregating clinical studies and university data; no specific study named."
+  },
+  "axolongevity.com": {
+   "name": "Axo Longevity",
+   "country": "",
+   "group": "subscription",
+   "believed": null,
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 14,
+   "is_service": true,
+   "what": "Membership testing 100+ biomarkers with a doctor-reviewed longevity plan",
+   "optimal": {
+    "shows": "yes",
+    "quote": "Over 100 biomarkers explained in plain language, with optimal ranges, not just lab standards.",
+    "url": "https://axolongevity.com/"
+   },
+   "level": "names them",
+   "about": "reference",
+   "origin": [
+    {
+     "kind": "guidelines",
+     "quote": "The National Kidney Foundation provides clear guidelines, recommending that serum bicarbonate levels should not fall below 22 mEq/L.",
+     "url": "https://axolongevity.com/blog/bicarbonate-levels-normal-range/"
+    },
+    {
+     "kind": "population statistics",
+     "quote": "A laboratory reference range shows how your result compares with values observed in a defined reference population.",
+     "url": "https://axolongevity.com/resources/what-are-biomarkers-and-how-can-they-help-you-take-control-of-your-health/"
+    }
+   ],
+   "optimal_level": "says nothing",
+   "best": null,
+   "doubt": "Kidney Foundation quote gives a lower limit, not an optimal value; other is reference range."
+  },
+  "lifetime.life": {
+   "name": "Life Time",
+   "country": "US",
+   "group": "clinic",
+   "believed": null,
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 13,
+   "is_service": true,
+   "what": "Athletic country clubs; its magazine explains normal versus optimal lab ranges",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says only the kind",
+   "about": "optimal",
+   "origin": [
+    {
+     "kind": "population statistics",
+     "quote": "it’s important to overlay those numbers with tighter, evidence-informed optimal ranges that reflect what is seen in metabolically healthy, high-functioning individuals.",
+     "url": "https://experiencelife.lifetime.life/article/normal-vs-optimal-lab-ranges-why-the-difference-matters/"
+    }
+   ],
+   "optimal_level": "says only the kind",
+   "best": 0,
+   "doubt": "Magazine explains optimal ranges generally; no own range shown; only 'evidence-informed', healthy individuals."
+  },
+  "elo.health": {
+   "name": "Elo Health",
+   "country": "US",
+   "group": "subscription",
+   "believed": null,
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "moleqlar.com": {
+   "name": "Moleqlar",
+   "country": "DE",
+   "group": "home",
+   "believed": null,
+   "state": "not readable",
+   "why": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "epi-age.de": {
+   "name": "epiAge",
+   "country": "DE",
+   "group": "home",
+   "believed": null,
+   "state": "not readable",
+   "why": "the pages hold almost no text for a program"
+  },
+  "humanity.health": {
+   "name": "Humanity",
+   "country": "GB",
+   "group": "app",
+   "believed": null,
+   "state": "read",
+   "read_on": "2027-01-02",
+   "pages_read": 2,
+   "is_service": true,
+   "what": "Biological age insights from routine blood tests, offered through partner labs",
+   "optimal": {
+    "shows": "not found"
+   },
+   "level": "says nothing",
+   "about": null,
+   "origin": []
+  }
+ }
+}
