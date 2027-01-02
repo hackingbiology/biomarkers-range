@@ -1,0 +1,340 @@
+{
+ "outcomes": {
+  "O2": {
+   "value": 11,
+   "of": 11,
+   "what": "scopes of the first set with a stated result"
+  },
+  "O10": {
+   "value": 0,
+   "of": 11,
+   "what": "decisions signed by a person"
+  }
+ },
+ "cells": [
+  {
+   "measure_id": "marker-b",
+   "region": "EU",
+   "kind": "reference_interval",
+   "sex": "female",
+   "state": "conflict",
+   "pending_state": null,
+   "reasons": [
+    "SETS_DIFFER"
+   ],
+   "search": "found",
+   "rows": 5,
+   "rows_verified": 5,
+   "clusters_eligible": 2,
+   "ages_covered": []
+  },
+  {
+   "measure_id": "marker-b",
+   "region": "EU",
+   "kind": "reference_interval",
+   "sex": "male",
+   "state": "machine_candidate",
+   "pending_state": "selected",
+   "reasons": [
+    "ONLY_ELIGIBLE_CLUSTER",
+    "REVIEW_MISSING"
+   ],
+   "search": "found",
+   "rows": 5,
+   "rows_verified": 5,
+   "clusters_eligible": 1,
+   "ages_covered": [
+    {
+     "from": "18",
+     "to": "65"
+    }
+   ]
+  },
+  {
+   "measure_id": "marker-b",
+   "region": "CN",
+   "kind": "reference_interval",
+   "sex": "female",
+   "state": "machine_candidate",
+   "pending_state": "selected",
+   "reasons": [
+    "ONLY_ELIGIBLE_CLUSTER",
+    "REVIEW_MISSING"
+   ],
+   "search": "found",
+   "rows": 5,
+   "rows_verified": 5,
+   "clusters_eligible": 1,
+   "ages_covered": [
+    {
+     "from": "18",
+     "to": "65"
+    }
+   ]
+  },
+  {
+   "measure_id": "marker-b",
+   "region": "CN",
+   "kind": "reference_interval",
+   "sex": "male",
+   "state": "machine_candidate",
+   "pending_state": "selected",
+   "reasons": [
+    "ONLY_ELIGIBLE_CLUSTER",
+    "REVIEW_MISSING"
+   ],
+   "search": "found",
+   "rows": 5,
+   "rows_verified": 5,
+   "clusters_eligible": 1,
+   "ages_covered": [
+    {
+     "from": "18",
+     "to": "65"
+    }
+   ]
+  },
+  {
+   "measure_id": "marker-b",
+   "region": "US",
+   "kind": "reference_interval",
+   "sex": "female",
+   "state": "insufficient_evidence",
+   "pending_state": null,
+   "reasons": [
+    "NO_ELIGIBLE_EVIDENCE"
+   ],
+   "search": "not_found",
+   "rows": 5,
+   "rows_verified": 5,
+   "clusters_eligible": 0,
+   "ages_covered": []
+  },
+  {
+   "measure_id": "marker-b",
+   "region": "US",
+   "kind": "reference_interval",
+   "sex": "male",
+   "state": "insufficient_evidence",
+   "pending_state": null,
+   "reasons": [
+    "NO_ELIGIBLE_EVIDENCE"
+   ],
+   "search": "not_found",
+   "rows": 5,
+   "rows_verified": 5,
+   "clusters_eligible": 0,
+   "ages_covered": []
+  },
+  {
+   "measure_id": "marker-b",
+   "region": "WORLD",
+   "kind": "reference_interval",
+   "sex": "female",
+   "state": "insufficient_evidence",
+   "pending_state": null,
+   "reasons": [
+    "NO_ELIGIBLE_EVIDENCE"
+   ],
+   "search": "not_reachable",
+   "rows": 5,
+   "rows_verified": 5,
+   "clusters_eligible": 0,
+   "ages_covered": []
+  },
+  {
+   "measure_id": "marker-b",
+   "region": "WORLD",
+   "kind": "reference_interval",
+   "sex": "male",
+   "state": "insufficient_evidence",
+   "pending_state": null,
+   "reasons": [
+    "NO_ELIGIBLE_EVIDENCE"
+   ],
+   "search": "not_reachable",
+   "rows": 5,
+   "rows_verified": 5,
+   "clusters_eligible": 0,
+   "ages_covered": []
+  },
+  {
+   "measure_id": "marker-c",
+   "region": "WORLD",
+   "kind": "decision_limit",
+   "sex": "female",
+   "state": "machine_candidate",
+   "pending_state": "selected",
+   "reasons": [
+    "ONLY_ELIGIBLE_CLUSTER",
+    "REVIEW_MISSING"
+   ],
+   "search": "found",
+   "rows": 2,
+   "rows_verified": 2,
+   "clusters_eligible": 1,
+   "ages_covered": []
+  },
+  {
+   "measure_id": "marker-c",
+   "region": "WORLD",
+   "kind": "decision_limit",
+   "sex": "male",
+   "state": "machine_candidate",
+   "pending_state": "selected",
+   "reasons": [
+    "ONLY_ELIGIBLE_CLUSTER",
+    "REVIEW_MISSING"
+   ],
+   "search": "found",
+   "rows": 2,
+   "rows_verified": 2,
+   "clusters_eligible": 1,
+   "ages_covered": []
+  },
+  {
+   "measure_id": "marker-c",
+   "region": "EU",
+   "kind": "reference_interval",
+   "sex": "female",
+   "state": "not_applicable",
+   "pending_state": null,
+   "reasons": [
+    "KIND_WITHOUT_MEANING"
+   ],
+   "search": "not_searched",
+   "rows": 0,
+   "rows_verified": 0,
+   "clusters_eligible": 0,
+   "ages_covered": []
+  }
+ ],
+ "evidence": {
+  "by_status": {
+   "imported_unverified": 2,
+   "machine_verified": 8,
+   "superseded": 1
+  },
+  "by_kind": {
+   "decision_limit": 2,
+   "population_percentiles": 1,
+   "reference_interval": 5,
+   "stated_optimal": 2
+  },
+  "by_through": {
+   "longevity-ranges": 1,
+   "own": 9
+  },
+  "of": 11,
+  "of_current": 10
+ },
+ "gates": {
+  "KIND": {
+   "pass": 44,
+   "fail": 24,
+   "unknown": 0,
+   "not_applicable": 0
+  },
+  "IDENTITY": {
+   "pass": 68,
+   "fail": 0,
+   "unknown": 0,
+   "not_applicable": 0
+  },
+  "PROVENANCE": {
+   "pass": 52,
+   "fail": 8,
+   "unknown": 8,
+   "not_applicable": 0
+  },
+  "CURRENT": {
+   "pass": 68,
+   "fail": 0,
+   "unknown": 0,
+   "not_applicable": 0
+  },
+  "SCOPE": {
+   "pass": 24,
+   "fail": 20,
+   "unknown": 0,
+   "not_applicable": 24
+  },
+  "TRANSFER": {
+   "pass": 14,
+   "fail": 30,
+   "unknown": 0,
+   "not_applicable": 24
+  },
+  "PARTITION": {
+   "pass": 9,
+   "fail": 0,
+   "unknown": 0,
+   "not_applicable": 59
+  }
+ },
+ "sources": [
+  {
+   "id": "standard-a-0000",
+   "redistribution": "facts_and_locator",
+   "status": "in_force",
+   "artifacts": 1,
+   "rows": 2
+  },
+  {
+   "id": "standard-c-0000",
+   "redistribution": "open",
+   "status": "in_force",
+   "artifacts": 1,
+   "rows": 2
+  },
+  {
+   "id": "standard-h-0000",
+   "redistribution": "facts_and_locator",
+   "status": "in_force",
+   "artifacts": 1,
+   "rows": 1
+  },
+  {
+   "id": "guideline-g-0000",
+   "redistribution": "facts_and_locator",
+   "status": "in_force",
+   "artifacts": 1,
+   "rows": 2
+  },
+  {
+   "id": "survey-d-0000",
+   "redistribution": "open",
+   "status": "in_force",
+   "artifacts": 1,
+   "rows": 1
+  },
+  {
+   "id": "person-e-0000",
+   "redistribution": "facts_and_locator",
+   "status": "in_force",
+   "artifacts": 1,
+   "rows": 1
+  },
+  {
+   "id": "list-f-0000",
+   "redistribution": "facts_and_locator",
+   "status": "in_force",
+   "artifacts": 0,
+   "rows": 1
+  }
+ ],
+ "methods": {
+  "by_status": {
+   "not_applicable": 1
+  },
+  "of": 1
+ },
+ "migration": {
+  "by_fate": {},
+  "of": 0
+ },
+ "signed": {
+  "decisions": 0,
+  "evidence": 0
+ }
+}
