@@ -54,7 +54,7 @@ td a,th a{display:inline-block;padding-block:2px}
 .id{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;color:var(--soft);overflow-wrap:anywhere}
 .grp th{background:var(--tint);font-weight:600}
 /* the first look: on a narrow screen each marker becomes a card, one line for each region */
-@media (max-width:719px){
+@media (max-width:799px){
  .cards{background:none;border:0;overflow:visible}
  .cards table,.cards tbody,.cards tr,.cards th,.cards td,.cards caption{display:block}
  .cards caption{padding:0 0 8px}
@@ -64,6 +64,23 @@ td a,th a{display:inline-block;padding-block:2px}
  .cards tbody th{font-size:18px;font-weight:600}
  .cards td{display:grid;grid-template-columns:74px minmax(0,1fr);gap:8px}
  .cards td::before{content:attr(data-label);color:var(--soft);font-size:15px}
+ .cards table.wide,.cards table.wide td,.cards table.wide th,.cards table.wide td:last-child{min-width:0}
+ .cards th,.cards td{overflow-wrap:anywhere;white-space:normal}
+ .stack td{display:block;padding:6px 0}
+ .stack td::before{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+}
+/* an answer is a card at every width: nothing of it is ever cut or scrolled sideways */
+.answer{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:12px;margin-bottom:12px;overflow-wrap:anywhere}
+.answer>header{display:block;align-self:start;padding:0;margin:0;border:0;background:none}
+.answer>header h3{margin:0 0 6px;font-size:18px}
+.answer>.body{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+.answer .src{margin:0}
+details.more{border-top:1px solid var(--line);padding-top:2px}
+details.more>summary{min-height:44px;display:flex;align-items:center;cursor:pointer;color:var(--teal);font-weight:500}
+details.more>div{padding-bottom:6px}
+.none{margin:0}.none>div{padding:8px 0;border-top:1px solid var(--line)}.none dt{font-weight:600}.none dd{margin:4px 0 0}
+@media (min-width:800px){
+ .answer{grid-template-columns:220px minmax(0,1fr);column-gap:24px;padding:14px 16px}
 }
 /* one whole split into parts: thin bar, figures in the legend beside it */
 .split{display:flex;height:16px;gap:2px;border-radius:4px;overflow:hidden}
@@ -87,7 +104,7 @@ dl.read div{display:grid;gap:2px}dl.read dt{font-weight:500}dl.read dd{margin:0 
 .filter input{font:400 17px/1.2 var(--ff);min-height:44px;padding:8px 12px;border-radius:6px;border:1px solid var(--line);background:var(--paper);color:var(--ink);width:100%}
 .chips{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0;padding:0;list-style:none}
 .chips a{display:inline-flex;align-items:center;min-height:44px}
-.tag{font-size:14px;background:var(--tint);border-radius:4px;padding:1px 8px;white-space:nowrap}
+.tag{font-size:14px;background:var(--tint);border-radius:4px;padding:1px 8px;display:inline-block;max-width:100%}
 footer{border-top:1px solid var(--line);padding-top:16px;font-size:15px;color:var(--soft);display:grid;gap:6px}
 </style>
 <style>.bh{border-bottom:1px solid var(--line);background:var(--bg)}.bh nav{max-width:1080px;margin:0 auto;padding:0 16px;display:flex;flex-wrap:wrap;align-items:center;gap:0 20px;font:400 17px/1.2 var(--ff)}.bh a{color:var(--ink);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;gap:8px}.bh a:hover{color:var(--teal)}.bh a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}.bh .b{font-size:20px;letter-spacing:.04em;margin-right:auto}.bh svg{width:22px;height:22px}</style>

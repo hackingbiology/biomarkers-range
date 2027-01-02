@@ -406,7 +406,7 @@ class Pages(Release):
         self.assertIn('<span class="v">Not signed</span>', self.pages["index.html"])
         row = pages["marker-marker-b.html"]
         row = row[:row.index("marker-b.ri.eu.male.general")]
-        self.assertIn('data-state="selected"', row[row.rindex("<tr>"):])
+        self.assertIn('data-state="selected"', row[row.rindex("<article"):])
         self.assertIn("Result by a program, method signed", pages["coverage.html"])
         self.assertNotIn("Result by a program, method signed", self.pages["coverage.html"])
 
@@ -450,7 +450,7 @@ class Pages(Release):
             if decision["scope"]["measure_id"] == "marker-b":
                 self.assertIn(decision["id"], rules)
         chosen = rules[:rules.index("marker-b.ri.eu.male.general")]
-        chosen = chosen[chosen.rindex("<tr>"):]
+        chosen = chosen[chosen.rindex("<article"):]
         self.assertIn('data-state="machine_candidate"', chosen)
         self.assertIn('from <span class="val">12.0</span> to <span class="val">22.0</span> mg/dL', chosen)
         self.assertIn("Invented Standard A", chosen)
@@ -462,13 +462,13 @@ class Pages(Release):
         self.assertEqual(decision["caveats"], ["BOUND_INCLUSION_UNKNOWN", "SEX_NOT_SPLIT_BY_SOURCE", "SPECIMEN_NOT_STATED_BY_GUIDELINE"])
         page = self.pages["marker-marker-b.html"]
         row = page[:page.index("marker-b.dl.cn.female.general")]
-        row = row[row.rindex("<tr>"):]
+        row = row[row.rindex("<article"):]
         self.assertIn("To know beside the value:", row)
         self.assertIn("The source names its people without a sex", row)
         self.assertIn("The guideline names the test and not the material measured", row)
         self.assertIn('from <span class="val">20.0</span> to <span class="val">30.0</span> mg/dL <span class="soft">(an end inside or not: unknown)</span>', row)
         signed = page[:page.index("marker-b.ri.eu.male.general")]
-        self.assertNotIn("The guideline names the test", signed[signed.rindex("<tr>"):])
+        self.assertNotIn("The guideline names the test", signed[signed.rindex("<article"):])
         coverage_page = self.pages["coverage.html"]
         self.assertEqual(coverage_page.count("the guideline does not state the material measured"), 1)
         self.assertEqual(coverage_page.count("not every age is covered"), 1)
@@ -510,9 +510,11 @@ class Pages(Release):
         rows = [self.invented("z-child", age_from="5", age_to="10"), self.invented("c-high", low="30", high=None, form="lower_only", stage=step(3, "Invented high")),
                 self.invented("a-low", low=None, high="20", form="upper_only", high_included=0, stage=step(1, "Invented low")),
                 self.invented("b-middle", low="20", high="30", stage=step(2, "Invented middle")), self.invented("y-baby", age_from="6", age_to="23", age_unit="months"),
-                self.invented("d-printed-adults", age_state="adults", age_from=None, low="1", high="2")]
-        self.assertEqual([row["id"] for row in dashboards.in_order(rows)], ["d-printed-adults", "a-low", "b-middle", "c-high", "y-baby", "z-child"])
-        self.assertEqual([row["id"] for row in dashboards.in_order(rows[::-1])], ["d-printed-adults", "a-low", "b-middle", "c-high", "y-baby", "z-child"])
+                self.invented("d-printed-adults", age_state="adults", age_from=None, low="1", high="2"),
+                self.invented("e-from-15", age_from="15", age_to="65", age_unit="completed_years", low="2", high="3"), self.invented("x-teen", age_from="10", age_to="20", age_to_included=0)]
+        want = ["d-printed-adults", "e-from-15", "a-low", "b-middle", "c-high", "y-baby", "z-child", "x-teen"]
+        self.assertEqual([row["id"] for row in dashboards.in_order(rows)], want)
+        self.assertEqual([row["id"] for row in dashboards.in_order(rows[::-1])], want)
 
     def test_a_note_of_every_value_is_written_once_and_a_remark_of_ours_is_not_the_document_s(self):
         shared = {"type": "warning", "of": None, "words": "Invented warning of the document", "place": {}}
@@ -523,6 +525,14 @@ class Pages(Release):
         self.assertIn('<b>For all of these values:</b></span><span class="why note"><b>The document warns:</b> Invented warning of the document', words)
         self.assertIn("<b>Our remark:</b> Invented remark on two wordings", words)
         self.assertNotIn("The document warns:</b> Invented remark", words)
+        # a note of two steps out of three: once, with the names of the steps
+        step = lambda order, name: {"name": name, "order": order, "stage_kind": "band_of_a_scale"}  # noqa: E731
+        partial = {"type": "warning", "of": None, "words": "Invented note of two steps", "place": {}}
+        scale = [self.invented("s1", stage=step(1, "Invented none")), self.invented("s2", low="20", high="30", stage=step(2, "Invented mild"), use_notes=[partial]),
+                 self.invented("s3", low="30", high="40", stage=step(3, "Invented severe"), use_notes=[partial])]
+        some = dashboards.values_words(scale)
+        self.assertEqual(some.count("Invented note of two steps"), 1)
+        self.assertIn("<b>For the steps Invented mild, Invented severe:</b>", some)
         # one value alone keeps its notes beside it
         alone = dashboards.values_words(rows[:1])
         self.assertNotIn("For all of these values", alone)
@@ -559,6 +569,20 @@ class Pages(Release):
         release, decision, _, by_id, _ = self.not_a_goal()
         self.assertIn("No flag and no goal", dashboards.beside_a_reference(release, decision, [decision, other], by_id))
 
+    def test_a_group_of_all_the_values_is_named_once(self):
+        group = {"type": "only_for", "of": "risk_group", "words": "People at invented low risk.", "place": {}}
+        rows = [self.invented("a", use_notes=[group]), self.invented("b", low="20", high="30", use_notes=[group])]
+        words = dashboards.values_words(rows)
+        self.assertEqual(words.count("eople at invented low risk"), 1)
+        self.assertTrue(words.startswith('<div class="group"><b>For people at invented low risk:</b> </div>'))
+        # a level of risk named before the value is not said again after it; a name in capitals keeps them
+        level = {"type": "risk_group", "code": "invented-level", "words": "Invented level", "negated": False}
+        other = {"type": "risk_group", "code": "abc-level", "words": "ABC level", "negated": False}
+        words = dashboards.values_words([self.invented("a", context=[level]), self.invented("b", context=[other])])
+        self.assertEqual((words.count("nvented level"), words.count("ABC level")), (1, 1))
+        self.assertIn("<b>For invented level:</b>", words)
+        self.assertIn("<b>For ABC level:</b>", words)
+
     def test_not_a_goal_stands_directly_under_the_numbers_before_any_note(self):
         note = {"type": "warning", "of": None, "words": "Invented warning of the document", "place": {}}
         rows = [self.invented("a", use_notes=[note]), self.invented("b", low="20", high="30", use_notes=[note])]
@@ -592,6 +616,64 @@ class Pages(Release):
         # a source that is only listed beside an answer shows its values and keeps its notes in its own table
         self.assertNotIn("Invented note", dashboards.beside_words(release, {**decision, "state": "machine_candidate"}, rows))
 
+    def test_answers_are_cards_and_come_first_and_the_rest_is_one_list_by_region(self):
+        page = self.pages["marker-marker-b.html"]
+        section = page[page.index("<h2>What the rules give</h2>"):page.index("<h2>Every value, by who says it</h2>")]
+        # no table here: nothing can be cut or scrolled sideways on a phone
+        self.assertNotIn("<table", section)
+        cards = section.split('<article class="answer"')[1:]
+        self.assertGreaterEqual(len(cards), 2)
+        self.assertLess(section.rindex('<article class="answer"'), section.index("<h3>No result yet</h3>"))
+        for card in cards:
+            card = card[:card.index("</article>")]
+            self.assertNotIn('data-state="insufficient_evidence"', card)
+            folded = card[card.index('<details class="more"><summary>Why this answer</summary>'):]
+            # question, state, values and source are in sight; ids and the words of the rules are folded away
+            self.assertRegex(folded, r'<span class="why id">marker-b\.')
+            self.assertNotIn('class="why id"', card[:card.index("<details")])
+            self.assertRegex(card[:card.index("<details")], r'<header><h3>[^<]+<span class="why">[^<]+</span></h3><span class="st"')
+            if 'data-state="conflict"' not in card[:40]:
+                self.assertRegex(card[:card.index("<details")], r'<p class="src"><b>Source:</b> <a href="https?://[^"]+">')
+        # the questions without a result: regions in the order of every page, each with a reason, ids folded away
+        rest = section[section.index("<h3>No result yet</h3>"):]
+        listed = re.findall(r"<dt>([^<]+)</dt>", rest)
+        self.assertEqual(listed, [name for name in dashboards.REGIONS.values() if name in listed])
+        self.assertGreaterEqual(len(listed), 2)
+        self.assertRegex(rest, r"<dd><b>[^<]+</b>[^<]*: [A-Za-z]")
+        self.assertNotIn('class="why id"', rest[:rest.index("<details")])
+        self.assertIn("<summary>Why, for each question</summary>", rest)
+        # every question of the measure is in one of the two places, once
+        release = dashboards.read_release(self.release)
+        for decision in release["decisions"]:
+            if decision["scope"]["measure_id"] == "marker-b":
+                self.assertEqual(section.count(f'>{decision["id"]}<'), 1, decision["id"])
+
+    def test_a_table_of_values_becomes_cards_on_a_narrow_screen(self):
+        page = self.pages["marker-marker-b.html"]
+        for caption in ("values stated by official bodies", "steps, by source"):
+            box = page[:page.index(caption)]
+            box = box[box.rindex('<div class="'):]
+            self.assertIn('class="box cards stack"', box, caption)
+        self.assertIn('<td data-label="For whom">', page)
+        self.assertIn('<td data-label="State of the row">', page)
+        self.assertIn('class="box cards stack"', self.pages["evidence.html"])
+        css = dashboards.TEMPLATE.read_text(encoding="utf-8")
+        narrow = css[css.index("@media (max-width:799px){"):css.index("/* an answer is a card")]
+        for rule in (".cards table,.cards tbody,.cards tr,.cards th,.cards td,.cards caption{display:block}", ".cards table.wide,.cards table.wide td,.cards table.wide th,.cards table.wide td:last-child{min-width:0}",
+                     ".stack td{display:block"):
+            self.assertIn(rule, narrow)
+        self.assertRegex(css, r"details\.more>summary\{min-height:44px")
+
+    def test_the_first_page_says_in_one_line_what_was_read_twice_and_what_not(self):
+        page = self.pages["index.html"]
+        line = page[page.index('<p id="second-reading">'):]
+        line = line[:line.index("</p>")]
+        found = dict(NUMBER.findall(line))
+        self.assertEqual(set(found), {"audits.of", "audits.rows_read", "audits.rows_changed_since", "audits.rows_never_read"})
+        self.assertEqual(int(found["audits.of"]), int(found["audits.rows_read"]) + int(found["audits.rows_changed_since"]) + int(found["audits.rows_never_read"]))
+        audits = dashboards.read_release(self.release)["coverage"]["audits"]
+        self.assertEqual(audits["rows_never_read"], sum(1 for row in dashboards.read_release(self.release)["evidence"] if row["status"] == "machine_verified" and row["id"] not in audits["rows"]))
+
     def test_no_page_says_in_which_unit_the_values_are_shown(self):
         # each source prints its own unit: a page that names one unit for all says something false
         for name, page in self.pages.items():
@@ -623,8 +705,8 @@ class Pages(Release):
         # for a disease the note says who; the words of the context can be a heading of the document
         disease = {"type": "only_for", "of": "disease", "words": "Most adults with invented condition", "place": {}}
         heading = {"type": "condition", "code": "invented-condition", "words": "Management of invented condition", "negated": False}
-        self.assertEqual(dashboards.group_words({"use_notes": [disease], "context": [heading]}), "<b>For Most adults with invented condition:</b> ")
-        self.assertEqual(dashboards.group_words({"use_notes": [], "context": [heading]}), "<b>For Management of invented condition:</b> ")
+        self.assertEqual(dashboards.group_words({"use_notes": [disease], "context": [heading]}), "<b>For most adults with invented condition:</b> ")
+        self.assertEqual(dashboards.group_words({"use_notes": [], "context": [heading]}), "<b>For management of invented condition:</b> ")
         self.assertEqual(dashboards.context_words({"type": "state", "code": "invented", "words": "with invented state", "negated": False}), "with invented state")
 
     def test_each_value_says_what_it_is_for_and_whether_it_was_read_a_second_time(self):
@@ -692,7 +774,7 @@ class Pages(Release):
         self.assertIn("--conditional:", index)
         marker = self.pages["marker-marker-b.html"]
         row = marker[:marker.index("marker-b.dl.cn.female.general")]
-        row = row[row.rindex("<tr>"):]
+        row = row[row.rindex("<article"):]
         self.assertIn('data-state="conditional_candidate"', row)
         self.assertIn("We do not know whether the limit itself is inside the interval", row)
         self.assertIn("step: Invented step before disease", row)
@@ -701,7 +783,7 @@ class Pages(Release):
         # DECISIONS D-35, D-37: a conflict is shown with both; no eligible source vanishes from the page
         page = self.pages["marker-marker-b.html"]
         row = page[:page.index("marker-b.ri.eu.female.general")]
-        row = row[row.rindex("<tr>"):]
+        row = row[row.rindex("<article"):]
         self.assertEqual(row.count("One of the sources that disagree:"), 2)
         for words in ("Invented Standard A: reference intervals of Marker B: states other values", "Invented Standard C: reference intervals of Marker B: states other values",
                       'from <span class="val">10.0</span> to <span class="val">20.0</span> mg/dL', 'from <span class="val">11.0</span> to <span class="val">21.0</span> mg/dL'):

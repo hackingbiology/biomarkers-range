@@ -261,12 +261,16 @@ def caveat_words(coverage, codes, short=False):
 
 def table(head, rows, caption=None, ident=None, cls="box"):
     """A table in its own scrolling box. `rows` are lists of cells; a cell that starts with <th or <td is kept."""
+    names = [strip(h) for h in head]
+
     def cells(row):
-        return "".join(c if c.startswith(("<th", "<td")) else f"<td>{c}</td>" for c in row)
+        # in a table that becomes cards on a narrow screen each cell carries the name of its column
+        label = (lambda i: f' data-label="{esc(names[i])}"') if "cards" in cls else (lambda i: "")
+        return "".join(c if c.startswith(("<th", "<td")) else f"<td{label(i)}>{c}</td>" for i, c in enumerate(row))
     top = f"<caption>{caption}</caption>" if caption else ""
     head_html = "".join(h if h.startswith("<th") else f'<th scope="col">{h}</th>' for h in head)
     body = "\n".join(f"<tr>{cells(r)}</tr>" for r in rows)
-    label = (f' id="{ident}"' if ident else "") + (' class="wide"' if len(head) >= 4 and "cards" not in cls else "")
+    label = (f' id="{ident}"' if ident else "") + (' class="wide"' if len(head) >= 4 and ("cards" not in cls or "stack" in cls) else "")
     return f'<div class="{cls}" tabindex="0" role="region" aria-label="{esc(strip(caption or "Table"))}"><table{label}>{top}<thead><tr>{head_html}</tr></thead>\n<tbody>\n{body}\n</tbody></table></div>'
 
 
@@ -381,9 +385,10 @@ def ordinal(number):
     return f"{number}{last}"
 
 
-def who_words(row):
+def who_words(row, named=()):
     sex = {"female": "women", "male": "men", "all": "women and men", "not_reported": "sex not reported", "unknown": "sex unknown", "not_applicable": "sex does not apply"}[row["sex"]]
-    return f"{sex}, {esc(age_words(row))}" + "".join(f"; {context_words(c)}" for c in row["context"])
+    # a group that is already named before the value is not said again after it
+    return f"{sex}, {esc(age_words(row))}" + "".join(f"; {context_words(c)}" for c in row["context"] if c["words"] not in named)
 
 
 def context_words(item):
@@ -399,15 +404,24 @@ def context_words(item):
     return f"without {words}" if item["negated"] else f"with {words}"
 
 
+def group_names(row):
+    """The names of the group of an answer by situation, as the row or its notes give them."""
+    def named(types):
+        return [item["words"] for item in row["context"] if item["type"] in types and not item["negated"]]
+    groups = named(("risk_group",)) or [note["words"] for note in row["use_notes"] if note["type"] == "only_for" and note["of"] in ("risk_group", "disease", "syndrome")]
+    return groups or named(("condition", "medicine"))
+
+
+def small_start(words):
+    """"People at low risk" after "For": a capital stays only on a name written in capitals."""
+    return words[:1].lower() + words[1:] if words[1:2].islower() else words
+
+
 def group_words(row):
     """For an answer by situation the group is named first: "For people with diabetes: ..." (DECISIONS D-33, D-36)."""
     # the name of the group is what the row itself attaches; a note that only says "the group of the row" is not a name
-    def named(types):
-        return [item["words"] for item in row["context"] if item["type"] in types and not item["negated"]]
-    # a risk level is named by the row; for a disease the note of the document says it better than the words of the context
-    groups = named(("risk_group",)) or [note["words"] for note in row["use_notes"] if note["type"] == "only_for" and note["of"] in ("risk_group", "disease", "syndrome")]
-    groups = groups or named(("condition", "medicine"))
-    return f'<b>For {esc("; ".join(words.rstrip(".") for words in groups))}:</b> ' if groups else ""
+    groups = group_names(row)
+    return f'<b>For {esc("; ".join(small_start(words.rstrip(".")) for words in groups))}:</b> ' if groups else ""
 
 
 LISTED = (("REPEATS_ANOTHER_DOCUMENT", "repeats the limits of the document that answers"), ("SOURCES_DIFFER_BY_STEP_OR_SIGN", "puts the exact value on another side, or shares only some cut points"),
@@ -461,7 +475,8 @@ def in_order(rows):
     def key(row):
         start = D(row["age_from"]) * AGE_IN_YEARS[row["age_unit"]] if row["age_state"] == "stated" and row["age_from"] is not None else None
         end = D(row["age_to"]) * AGE_IN_YEARS[row["age_unit"]] if row["age_state"] == "stated" and row["age_to"] is not None else None
-        young = row["age_state"] == "children" or (start is not None and start < 18) or (start is None and end is not None and end <= 18)
+        # 15 to 65 years are adults; 12 to 14, or 10 to below 20, are not
+        young = row["age_state"] == "children" or (end is not None and end <= 21 and (start is None or start < 18))
         older = row["age_state"] == "older_persons"
         bound = row["low"] if row["low"] is not None else row["high"]
         return (2 if young else 1 if older else 0, start or D(0), row["sex"], who_words(row), row["unit"],
@@ -477,8 +492,24 @@ def values_words(rows, under=""):
     rows = in_order(rows)
     shared = shared_notes(rows)
     said = {note_key(note) for note in shared}
-    out = "".join(f'<div>{group_words(row)}{value_words(row)} <span class="soft">{who_words(row)}{stage_words(row)}</span>{notes_words(row, said)}</div>' for row in rows)
-    return out + under + (f'<div class="shared"><span class="why"><b>For all of these values:</b></span>{notes_words({"use_notes": shared})}</div>' if shared else "")
+    # one group for all the values: it is named once, above them, and not again in each line or among the notes
+    groups = {group_words(row) for row in rows}
+    head = groups.pop() if len(rows) > 1 and len(groups) == 1 else ""
+    names = group_names(rows[0]) if head else []
+    shared = [note for note in shared if not (head and note["words"] in names)]
+    out = f'<div class="group">{head}</div>' if head else ""
+    # a note of several values, not of all: once, with the steps it belongs to
+    some, seen = [], set(said)
+    for row in rows:
+        for note in row["use_notes"]:
+            holders = [r for r in rows if note_key(note) in {note_key(n) for n in r["use_notes"]}]
+            if note_key(note) not in seen and len(holders) > 1:
+                seen.add(note_key(note))
+                steps = list(dict.fromkeys(r["stage"]["name"] for r in holders if r["stage"]))
+                label = "For the steps " + ", ".join(steps) if steps and all(r["stage"] for r in holders) else "For several of these values"
+                some.append(f'<div class="shared"><span class="why"><b>{esc(label)}:</b></span>{notes_words({"use_notes": [note]})}</div>')
+    out += "".join(f'<div>{"" if head else group_words(row)}{value_words(row)} <span class="soft">{who_words(row, names if head else group_names(row))}{stage_words(row)}</span>{notes_words(row, seen)}</div>' for row in rows)
+    return out + under + "".join(some) + (f'<div class="shared"><span class="why"><b>For all of these values:</b></span>{notes_words({"use_notes": shared})}</div>' if shared else "")
 
 
 BESIDE_A_REFERENCE = {"goal": "A goal of treatment", "laboratory_flag": "A flag of the laboratory"}
@@ -591,6 +622,7 @@ def page_index(release):
 <div class="tile"><span class="v">{number(cov, "audits.rows_read")} <small>of {number(cov, "audits.of")}</small></span><span class="l">of those values read a second time by an independent AI</span></div>
 <div class="tile"><span class="v">{number(cov, "outcomes.O2.value")} <small>of {number(cov, "outcomes.O2.of")}</small></span><span class="l">questions with a stated answer, also when the answer is "no result yet"</span></div>
 </div>
+<p id="second-reading"><b>Read twice or not:</b> of the {number(cov, "audits.of")} values that a program found again, {number(cov, "audits.rows_read")} were read a second time by an independent AI in their present text, {number(cov, "audits.rows_changed_since")} changed after their second reading and wait for a new one, and {number(cov, "audits.rows_never_read")} were never read a second time. A value that no program found again is not read a second time.</p>
 </section>
 <section>
 <h2>The markers in the four regions</h2>
@@ -615,7 +647,7 @@ def page_index(release):
 <section>
 <h2>Outcomes</h2>
 <p class="soft">Numbers that a program computes from the data. None is a target with a date.</p>
-{table(["#", "What is counted", '<th scope="col" class="num">Value</th>'], outcomes, "Outcomes O1 to O11")}
+{table(["#", "What is counted", '<th scope="col" class="num">Value</th>'], outcomes, "Outcomes O1 to O11", cls=VALUES)}
 </section>"""
 
 
@@ -685,13 +717,52 @@ def evidence_row(release, row, with_measure=False):
 EVIDENCE_HEAD = ["Value", "Kind", "For whom", "Who says it", "State of the row"]
 
 
+VALUES = "box cards stack"
+
+
+def more(summary, inner):
+    return f'<details class="more"><summary>{esc(summary)}</summary><div>{inner}</div></details>'
+
+
+def answer_card(release, decision, ids, whom, by_id, decisions):
+    """One answer: question, state, values with their warning and notes, source; the reasons and ids are folded away."""
+    cov, scope = release["coverage"], decision["scope"]
+    picked = [by_id[i] for i in decision["selected_evidence_ids"] if i in by_id]
+    warned = bool(picked) and "REFERENCE_INTERVAL_NOT_A_GOAL" in decision["caveats"]
+    values = values_words(picked, f'<span class="plain">{esc(NOT_A_GOAL)}</span>' if warned else "")
+    sources = "".join(f'<p class="src"><b>Source:</b> <a href="{esc(release["sources"][s]["url"])}">{esc(release["sources"][s]["title"])}</a></p>'
+                      for s in decision["selected_source_ids"] if s in release["sources"])
+    beside = (beside_a_reference(release, decision, decisions, by_id) if warned else "") + beside_words(release, decision, by_id)
+    why = f'<p>{reasons_summary(cov, decision["reasons"])}</p>{caveat_words(cov, decision["caveats"])}' + "".join(f'<span class="why id">{esc(i)}</span>' for i in ids)
+    return (f'<article class="answer" data-state="{esc(decision["state"])}"><header><h3>{esc(KINDS[scope["kind"]])}<span class="why">{esc(REGIONS[scope["region"]])}, {whom}</span></h3>{state(decision["state"])}</header><div class="body">'
+            f'<div class="values">{values or '<span class="soft">Nothing is chosen: the sources are shown side by side.</span>'}</div>{sources}{beside}'
+            f'{caveat_words(cov, decision["caveats"], short=True)}{more("Why this answer", why)}</div></article>')
+
+
+def no_result_list(release, lines):
+    """The questions without a result, gathered: one short list by region with the reason; the rest is folded away."""
+    cov = release["coverage"]
+    if not lines:
+        return ""
+    parts, full = [], []
+    for region in REGIONS:
+        mine = [line for line in lines if line[0]["scope"]["region"] == region]
+        if mine:
+            items = "".join(f'<dd><b>{esc(KINDS[d["scope"]["kind"]])}</b>{"" if whom == "women and men" else ", " + whom}: '
+                            f'{esc(reason_words(cov, d["reasons"][0], short=True).rstrip(".")) if d["reasons"] else esc(STATES[d["state"]][0])}</dd>' for d, ids, whom in mine)
+            parts.append(f"<div><dt>{esc(REGIONS[region])}</dt>{items}</div>")
+            full += [f'<p><b>{esc(KINDS[d["scope"]["kind"]])}, {esc(REGIONS[region])}, {whom}.</b> {reasons_summary(cov, d["reasons"])}' + "".join(f'<span class="why id">{esc(i)}</span>' for i in ids) + "</p>"
+                     for d, ids, whom in mine]
+    return f'<h3>No result yet</h3>\n<dl class="none">{"".join(parts)}</dl>\n{more("Why, for each question", "".join(full))}'
+
+
 def page_marker(release, measure_id):
     cov = release["coverage"]
     measure = release["measures"][measure_id]
     rows = [r for r in release["evidence"] if r["measure_id"] == measure_id]
     decisions = [d for d in release["decisions"] if d["scope"]["measure_id"] == measure_id]
     by_id = {r["id"]: r for r in rows}
-    decided = []
+    answers, without = [], []
     pairs = {}
     for d in decisions:
         pairs.setdefault((d["scope"]["kind"], d["scope"]["region"]), []).append(d)
@@ -701,18 +772,16 @@ def page_marker(release, measure_id):
             same = len(group) == 2 and all(group[0][k] == group[1][k] for k in ("state", "reasons", "caveats", "selected_evidence_ids"))
             for d in group[:1] if same else group:
                 whom = "women and men" if same else "women" if d["scope"]["sex"] == "female" else "men"
-                picked = [by_id[i] for i in d["selected_evidence_ids"] if i in by_id]
-                warned = bool(picked) and "REFERENCE_INTERVAL_NOT_A_GOAL" in d["caveats"]
-                chosen = values_words(picked, f'<span class="plain">{esc(NOT_A_GOAL)}</span>' if warned else "") + (beside_a_reference(release, d, decisions, by_id) if warned else "")
-                who = "".join(f'<span class="why">{esc(release["sources"][s]["title"])}</span>' for s in d["selected_source_ids"] if s in release["sources"])
-                ids = "".join(f'<span class="why id">{esc(x["id"])}</span>' for x in (group if same else [d]))
-                decided.append([row_head(f'{esc(KINDS[kind])}<span class="why">{esc(REGIONS[region])}, {whom}</span>'), state(d["state"]),
-                                (chosen + who or '<span class="soft">nothing chosen</span>') + beside_words(release, d, by_id), f'{reasons_summary(cov, d["reasons"])}{caveat_words(cov, d["caveats"])}{ids}'])
+                ids = [x["id"] for x in (group if same else [d])]
+                if d["selected_evidence_ids"] or d["state"] == "conflict":
+                    answers.append(answer_card(release, d, ids, whom, by_id, decisions))
+                else:
+                    without.append((d, ids, whom))
     voices = []
     for voice, words in VOICES:
         mine = [r for r in rows if release["sources"][r["source_id"]]["voice"] == voice and not r["stage"] and r["kind"] != "stated_optimal"]
         if mine:
-            voices.append(f"<h3>{esc(words)}</h3>\n" + table(EVIDENCE_HEAD, [evidence_row(release, r) for r in mine], f"{esc(measure['name'])}: values stated by {esc(words.lower())}"))
+            voices.append(f"<h3>{esc(words)}</h3>\n" + table(EVIDENCE_HEAD, [evidence_row(release, r) for r in mine], f"{esc(measure['name'])}: values stated by {esc(words.lower())}", cls=VALUES))
     steps = [r for source_id in sorted({r["source_id"] for r in rows if r["stage"]}) for r in in_order([x for x in rows if x["stage"] and x["source_id"] == source_id])]
     step_rows = [[row_head(f'{r["stage"]["order"]}. {esc(r["stage"]["name"])}<span class="why">{esc(r["stage"]["stage_kind"].replace("_", " "))}</span>')] + evidence_row(release, r) for r in steps]
     optimal = [r for r in rows if r["kind"] == "stated_optimal"]
@@ -725,8 +794,9 @@ def page_marker(release, measure_id):
 </section>
 <section>
 <h2>What the rules give</h2>
-<p class="soft">One line for each kind of value and region; women and men are on one line when the answer is the same. The reasons are those of the rules; below them is the id of each decision.</p>
-{table(["Question", "State", "Chosen values", "Reasons"], decided, f"{esc(measure['name'])}: decisions") if decided else '<p class="soft">No question is asked for this measure.</p>'}
+<p class="soft">First the questions with an answer: a result, a result with a condition, or sources that disagree. Then the questions without a result, by region, with the main reason. Women and men are together when the answer is the same.</p>
+{chr(10).join(answers) if answers else '<p class="soft">No question of this measure has an answer yet.</p>'}
+{no_result_list(release, without)}
 </section>
 <section>
 <h2>Every value, by who says it</h2>
@@ -735,12 +805,12 @@ def page_marker(release, measure_id):
 </section>
 <section>
 <h2>Steps between normal and disease</h2>
-{table(["Step"] + EVIDENCE_HEAD, step_rows, f"{esc(measure['name'])}: steps, by source") if step_rows else '<p class="soft">No step of a scale is stored for this measure.</p>'}
+{table(["Step"] + EVIDENCE_HEAD, step_rows, f"{esc(measure['name'])}: steps, by source", cls=VALUES) if step_rows else '<p class="soft">No step of a scale is stored for this measure.</p>'}
 </section>
 <section>
 <h2>Optimal values, by name</h2>
 <p class="soft">What a named person or body holds to be best. No choice is made among them.</p>
-{table(["Who"] + EVIDENCE_HEAD, optimal_rows, f"{esc(measure['name'])}: optimal values by name") if optimal_rows else '<p class="soft">No optimal value by name is stored for this measure.</p>'}
+{table(["Who"] + EVIDENCE_HEAD, optimal_rows, f"{esc(measure['name'])}: optimal values by name", cls=VALUES) if optimal_rows else '<p class="soft">No optimal value by name is stored for this measure.</p>'}
 </section>
 <section>
 <h2>Runs of published methods</h2>
@@ -759,7 +829,7 @@ def runs_table(release, runs, caption):
         return f'{esc(part["statistic"])}: <span class="val">{value}</span>{limit}<span class="why">{esc(part["verdict"].replace("_", " "))}</span>'
     rows = [[row_head(f'{esc(run["method_id"])}<span class="why id">{esc(run["id"])}</span>'), esc(RUN_STATUS[run["status"]]) + (f'<span class="why">{reasons_list(release["coverage"], run["reasons"])}</span>' if run["reasons"] else ""),
              side(run["lower"]), side(run["upper"])] for run in runs]
-    return table(["Method", "Status", "Lower limit", "Upper limit"], rows, caption)
+    return table(["Method", "Status", "Lower limit", "Upper limit"], rows, caption, cls=VALUES)
 
 
 def counts_table(cov, base, words, caption, head="What"):
@@ -804,7 +874,7 @@ def page_evidence(release):
 <section>
 <h2>The values of the first set</h2>
 <div class="filter" data-filter="rows" hidden><label for="q">Show only the lines that hold these words</label><input id="q" type="search" autocomplete="off"></div>
-{table(["Marker"] + EVIDENCE_HEAD, [evidence_row(release, r, True) for r in first], "Every stored value of the first set", "rows")}
+{table(["Marker"] + EVIDENCE_HEAD, [evidence_row(release, r, True) for r in first], "Every stored value of the first set", "rows", VALUES)}
 </section>"""
 
 

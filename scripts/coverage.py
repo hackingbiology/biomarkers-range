@@ -240,7 +240,7 @@ def audit_counts(rows, audits):
     return {
         "of": len(verified), "what": "evidence rows found again by a program; a row is read a second time when data/audits/ holds a line for its present revision",
         "rows_read": len({(a["evidence_id"], a["revision"]) for a in mine}), "rows_stopped": len(stopped),
-        "rows_changed_since": len(older),
+        "rows_changed_since": len(older), "rows_never_read": len(verified) - len({key[0] for key in read}) - len(older),
         "remarks": tally((a["status"] for a in mine), ("open", "confirmed_error", "dismissed", "no_finding")),
         "rows": dict(sorted(state.items())),
     }

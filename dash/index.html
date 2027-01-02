@@ -54,7 +54,7 @@ td a,th a{display:inline-block;padding-block:2px}
 .id{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;color:var(--soft);overflow-wrap:anywhere}
 .grp th{background:var(--tint);font-weight:600}
 /* the first look: on a narrow screen each marker becomes a card, one line for each region */
-@media (max-width:719px){
+@media (max-width:799px){
  .cards{background:none;border:0;overflow:visible}
  .cards table,.cards tbody,.cards tr,.cards th,.cards td,.cards caption{display:block}
  .cards caption{padding:0 0 8px}
@@ -64,6 +64,23 @@ td a,th a{display:inline-block;padding-block:2px}
  .cards tbody th{font-size:18px;font-weight:600}
  .cards td{display:grid;grid-template-columns:74px minmax(0,1fr);gap:8px}
  .cards td::before{content:attr(data-label);color:var(--soft);font-size:15px}
+ .cards table.wide,.cards table.wide td,.cards table.wide th,.cards table.wide td:last-child{min-width:0}
+ .cards th,.cards td{overflow-wrap:anywhere;white-space:normal}
+ .stack td{display:block;padding:6px 0}
+ .stack td::before{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+}
+/* an answer is a card at every width: nothing of it is ever cut or scrolled sideways */
+.answer{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:12px;margin-bottom:12px;overflow-wrap:anywhere}
+.answer>header{display:block;align-self:start;padding:0;margin:0;border:0;background:none}
+.answer>header h3{margin:0 0 6px;font-size:18px}
+.answer>.body{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+.answer .src{margin:0}
+details.more{border-top:1px solid var(--line);padding-top:2px}
+details.more>summary{min-height:44px;display:flex;align-items:center;cursor:pointer;color:var(--teal);font-weight:500}
+details.more>div{padding-bottom:6px}
+.none{margin:0}.none>div{padding:8px 0;border-top:1px solid var(--line)}.none dt{font-weight:600}.none dd{margin:4px 0 0}
+@media (min-width:800px){
+ .answer{grid-template-columns:220px minmax(0,1fr);column-gap:24px;padding:14px 16px}
 }
 /* one whole split into parts: thin bar, figures in the legend beside it */
 .split{display:flex;height:16px;gap:2px;border-radius:4px;overflow:hidden}
@@ -87,7 +104,7 @@ dl.read div{display:grid;gap:2px}dl.read dt{font-weight:500}dl.read dd{margin:0 
 .filter input{font:400 17px/1.2 var(--ff);min-height:44px;padding:8px 12px;border-radius:6px;border:1px solid var(--line);background:var(--paper);color:var(--ink);width:100%}
 .chips{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0;padding:0;list-style:none}
 .chips a{display:inline-flex;align-items:center;min-height:44px}
-.tag{font-size:14px;background:var(--tint);border-radius:4px;padding:1px 8px;white-space:nowrap}
+.tag{font-size:14px;background:var(--tint);border-radius:4px;padding:1px 8px;display:inline-block;max-width:100%}
 footer{border-top:1px solid var(--line);padding-top:16px;font-size:15px;color:var(--soft);display:grid;gap:6px}
 </style>
 <style>.bh{border-bottom:1px solid var(--line);background:var(--bg)}.bh nav{max-width:1080px;margin:0 auto;padding:0 16px;display:flex;flex-wrap:wrap;align-items:center;gap:0 20px;font:400 17px/1.2 var(--ff)}.bh a{color:var(--ink);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;gap:8px}.bh a:hover{color:var(--teal)}.bh a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}.bh .b{font-size:20px;letter-spacing:.04em;margin-right:auto}.bh svg{width:22px;height:22px}</style>
@@ -105,9 +122,10 @@ footer{border-top:1px solid var(--line);padding-top:16px;font-size:15px;color:va
 <div class="tile"><span class="v"><span data-n="headline.pairs_with_result.value">28</span> <small>of <span data-n="headline.pairs_with_result.of">80</span></small></span><span class="l">pairs of marker and region with a result</span></div>
 <div class="tile"><span class="v">Not signed</span><span class="l">the method: a named person signs one version of it, not each value</span></div>
 <div class="tile"><span class="v"><span data-n="evidence.verified">252</span> <small>of <span data-n="evidence.of">1,679</span></small></span><span class="l">stored values that a program found again in the original</span></div>
-<div class="tile"><span class="v"><span data-n="audits.rows_read">204</span> <small>of <span data-n="audits.of">252</span></small></span><span class="l">of those values read a second time by an independent AI</span></div>
+<div class="tile"><span class="v"><span data-n="audits.rows_read">252</span> <small>of <span data-n="audits.of">252</span></small></span><span class="l">of those values read a second time by an independent AI</span></div>
 <div class="tile"><span class="v"><span data-n="outcomes.O2.value">672</span> <small>of <span data-n="outcomes.O2.of">672</span></small></span><span class="l">questions with a stated answer, also when the answer is "no result yet"</span></div>
 </div>
+<p id="second-reading"><b>Read twice or not:</b> of the <span data-n="audits.of">252</span> values that a program found again, <span data-n="audits.rows_read">252</span> were read a second time by an independent AI in their present text, <span data-n="audits.rows_changed_since">0</span> changed after their second reading and wait for a new one, and <span data-n="audits.rows_never_read">0</span> were never read a second time. A value that no program found again is not read a second time.</p>
 </section>
 <section>
 <h2>The markers in the four regions</h2>
@@ -156,19 +174,19 @@ footer{border-top:1px solid var(--line);padding-top:16px;font-size:15px;color:va
 <section>
 <h2>Outcomes</h2>
 <p class="soft">Numbers that a program computes from the data. None is a target with a date.</p>
-<div class="box" tabindex="0" role="region" aria-label="Outcomes O1 to O11"><table><caption>Outcomes O1 to O11</caption><thead><tr><th scope="col">#</th><th scope="col">What is counted</th><th scope="col" class="num">Value</th></tr></thead>
+<div class="box cards stack" tabindex="0" role="region" aria-label="Outcomes O1 to O11"><table><caption>Outcomes O1 to O11</caption><thead><tr><th scope="col">#</th><th scope="col">What is counted</th><th scope="col" class="num">Value</th></tr></thead>
 <tbody>
-<tr><th scope="row">O1</th><td>Two builds give the same tables and files<span class="why">computed by make check; not known to this page</span></td><td class="num"><span data-n="outcomes.O1.value">unknown</span></td></tr>
-<tr><th scope="row">O2</th><td>Scopes of the first set with a stated result</td><td class="num"><span data-n="outcomes.O2.value">672</span> of <span data-n="outcomes.O2.of">672</span></td></tr>
-<tr><th scope="row">O3</th><td>Evidence rows that a program found again in the original</td><td class="num"><span data-n="outcomes.O3.value">252</span> of <span data-n="outcomes.O3.of">1,679</span></td></tr>
-<tr><th scope="row">O4</th><td>Rows of the export with artifact hash, locator and day of the check<span class="why">computed by scripts/export_biohackit.py; not known to this page</span></td><td class="num"><span data-n="outcomes.O4.value">unknown</span></td></tr>
-<tr><th scope="row">O5</th><td>Rows marked machine_verified whose numbers are not found again at their place<span class="why">computed by scripts/extract.py --check; not known to this page</span></td><td class="num"><span data-n="outcomes.O5.value">unknown</span></td></tr>
-<tr><th scope="row">O6</th><td>Rows of the export that biohack.it can load<span class="why">computed by scripts/export_biohackit.py; not known to this page</span></td><td class="num"><span data-n="outcomes.O6.value">unknown</span></td></tr>
-<tr><th scope="row">O7</th><td>Published examples of methods that give their printed number<span class="why">computed by tests/test_methods.py; not known to this page</span></td><td class="num"><span data-n="outcomes.O7.value">unknown</span></td></tr>
-<tr><th scope="row">O8</th><td>Candidates of decisions with a reason code, or selected</td><td class="num"><span data-n="outcomes.O8.value">18,496</span> of <span data-n="outcomes.O8.of">18,496</span></td></tr>
-<tr><th scope="row">O9</th><td>Old rows (first catalog and lifefrom) that became exactly one evidence record<span class="why">computed by scripts/migrate.py --check; not known to this page</span></td><td class="num"><span data-n="outcomes.O9.value">unknown</span></td></tr>
-<tr><th scope="row">O10</th><td>The method (rules 2.9-draft) is signed by a named person<span class="why">This version of the method (rules 2.9-draft) is not signed by a person yet.</span></td><td class="num"><span data-n="outcomes.O10.value">0</span> of <span data-n="outcomes.O10.of">1</span></td></tr>
-<tr><th scope="row">O11</th><td>Pairs of marker and region (20 markers, 4 regions) with at least one independent source that passes every gate</td><td class="num"><span data-n="outcomes.O11.value">29</span> of <span data-n="outcomes.O11.of">80</span></td></tr>
+<tr><th scope="row">O1</th><td data-label="What is counted">Two builds give the same tables and files<span class="why">computed by make check; not known to this page</span></td><td class="num"><span data-n="outcomes.O1.value">unknown</span></td></tr>
+<tr><th scope="row">O2</th><td data-label="What is counted">Scopes of the first set with a stated result</td><td class="num"><span data-n="outcomes.O2.value">672</span> of <span data-n="outcomes.O2.of">672</span></td></tr>
+<tr><th scope="row">O3</th><td data-label="What is counted">Evidence rows that a program found again in the original</td><td class="num"><span data-n="outcomes.O3.value">252</span> of <span data-n="outcomes.O3.of">1,679</span></td></tr>
+<tr><th scope="row">O4</th><td data-label="What is counted">Rows of the export with artifact hash, locator and day of the check<span class="why">computed by scripts/export_biohackit.py; not known to this page</span></td><td class="num"><span data-n="outcomes.O4.value">unknown</span></td></tr>
+<tr><th scope="row">O5</th><td data-label="What is counted">Rows marked machine_verified whose numbers are not found again at their place<span class="why">computed by scripts/extract.py --check; not known to this page</span></td><td class="num"><span data-n="outcomes.O5.value">unknown</span></td></tr>
+<tr><th scope="row">O6</th><td data-label="What is counted">Rows of the export that biohack.it can load<span class="why">computed by scripts/export_biohackit.py; not known to this page</span></td><td class="num"><span data-n="outcomes.O6.value">unknown</span></td></tr>
+<tr><th scope="row">O7</th><td data-label="What is counted">Published examples of methods that give their printed number<span class="why">computed by tests/test_methods.py; not known to this page</span></td><td class="num"><span data-n="outcomes.O7.value">unknown</span></td></tr>
+<tr><th scope="row">O8</th><td data-label="What is counted">Candidates of decisions with a reason code, or selected</td><td class="num"><span data-n="outcomes.O8.value">18,496</span> of <span data-n="outcomes.O8.of">18,496</span></td></tr>
+<tr><th scope="row">O9</th><td data-label="What is counted">Old rows (first catalog and lifefrom) that became exactly one evidence record<span class="why">computed by scripts/migrate.py --check; not known to this page</span></td><td class="num"><span data-n="outcomes.O9.value">unknown</span></td></tr>
+<tr><th scope="row">O10</th><td data-label="What is counted">The method (rules 2.9-draft) is signed by a named person<span class="why">This version of the method (rules 2.9-draft) is not signed by a person yet.</span></td><td class="num"><span data-n="outcomes.O10.value">0</span> of <span data-n="outcomes.O10.of">1</span></td></tr>
+<tr><th scope="row">O11</th><td data-label="What is counted">Pairs of marker and region (20 markers, 4 regions) with at least one independent source that passes every gate</td><td class="num"><span data-n="outcomes.O11.value">29</span> of <span data-n="outcomes.O11.of">80</span></td></tr>
 </tbody></table></div>
 </section>
 <footer><p>Release 0.1.0 · rules 2.9-draft · schema 443f0e88861b</p><p>Written by a program from the release, with no AI. Open project of <a href="https://biohack.it">biohack.it</a>, Associazione Hacking Biology. Data CC BY 4.0, code AGPL-3.0. <a href="https://github.com/hackingbiology/biomarkers-range/issues">Found a mistake? Tell us</a>.</p></footer>

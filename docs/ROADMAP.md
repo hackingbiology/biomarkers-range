@@ -19,7 +19,7 @@ A "question" is one marker, one kind of value (reference interval, decision limi
 <!-- state: written by scripts/roadmap.py -->
 ### The first set: 20 markers in four regions
 
-16 of 20 markers have an answer in at least one region. Of 80 pairs of marker and region: 13 with an answer, 15 with an answer that has a condition, 1 where sources disagree, 51 with nothing yet. 252 of 1679 stored values were found again by a program in the original document; 204 of those were read a second time by an independent AI. The method (rules 2.9-draft) is not signed by a person yet.
+16 of 20 markers have an answer in at least one region. Of 80 pairs of marker and region: 13 with an answer, 15 with an answer that has a condition, 1 where sources disagree, 51 with nothing yet. 252 of 1679 stored values were found again by a program in the original document; 252 of those were read a second time by an independent AI. The method (rules 2.9-draft) is not signed by a person yet.
 
 An answer is found and checked by a program in the original document. People review the method, not each value.
 
