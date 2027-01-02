@@ -1,0 +1,21 @@
+marker,labnorm_short_name,labnorm_mapping_status,Clalit_both_sexes_age_bands_valid_95,Clalit_first_both_valid_95,Clalit_last_both_valid_95,Clalit_bounds_differ_by_sex_at_least_one_age,Clalit_bounds_vary_by_age_in_at_least_one_sex,UKBB_both_sexes_age_bands_valid_95,UKBB_first_both_valid_95,UKBB_last_both_valid_95,UKBB_bounds_differ_by_sex_at_least_one_age,UKBB_bounds_vary_by_age_in_at_least_one_sex,lifefrom_RI_rows,lifefrom_RI_sources,lifefrom_numeric_age_rows,lifefrom_numeric_age_sex_rows,lifefrom_sources_with_both_sexes_and_numeric_age,lifefrom_source_ids_both,mft_test_id,mft_structured_rows,mft_single_unit_numeric_age_rows,mft_age_rows_explicit_both_sexes,mft_semantics
+ApoB,,missing,,,,,,,,,,,0,0,0,0,0,,,0,0,False,requires_primary_document_verification
+LDL-C,LDL Cholesterol,exact,67,20,86,True,True,7,"[40,45)","[70,75)",True,True,0,0,0,0,0,,,0,0,False,requires_primary_document_verification
+Lp(a),,missing,,,,,,,,,,,0,0,0,0,0,,,0,0,False,requires_primary_document_verification
+Triglycerides,Triglycerides,exact,70,20,89,True,True,7,"[40,45)","[70,75)",True,True,0,0,0,0,0,,triglycerides,4,3,False,requires_primary_document_verification
+HDL-C,HDL Cholesterol,exact,70,20,89,True,True,7,"[40,45)","[70,75)",True,True,2,1,0,0,0,,,0,0,False,requires_primary_document_verification
+HbA1c,Hemoglobin A1c,exact,66,20,85,True,True,7,"[40,45)","[70,75)",True,True,6,4,3,0,0,,glycated-haemoglobin,0,0,False,requires_primary_document_verification
+Fasting glucose,Glucose,fasting_not_verified,70,20,89,True,True,7,"[40,45)","[70,75)",True,True,6,4,3,0,0,,glucose,0,0,False,requires_primary_document_verification
+Fasting insulin,,missing,,,,,,,,,,,0,0,0,0,0,,insulin,0,0,False,requires_primary_document_verification
+hsCRP,CRP,assay_not_verified,59,20,78,True,True,7,"[40,45)","[70,75)",True,True,0,0,0,0,0,,,0,0,False,requires_primary_document_verification
+eGFR,,missing,,,,,,,,,,,0,0,0,0,0,,,0,0,False,requires_primary_document_verification
+Urine ACR,Microalbumin:Creatinine,exact,1,20,20,True,True,,,,,,0,0,0,0,0,,albumin-creatinine-ratio-acr,1,0,False,decision_limit_not_RI
+ALT,ALT,exact,70,20,89,True,True,7,"[40,45)","[70,75)",True,True,16,9,10,10,5,essen;iowa;mhh;synnovis;ulm,alanine-aminotransferase,3,3,True,requires_primary_document_verification
+GGT,GGT,exact,70,20,89,True,True,7,"[40,45)","[70,75)",True,True,16,8,8,8,4,chl;essen;oxford;ulm,gamma-glutamyl-transferase,6,6,True,requires_primary_document_verification
+Albumin,Albumin,exact,70,20,89,True,True,7,"[40,45)","[70,75)",True,True,8,8,4,0,0,,albumin,5,4,False,requires_primary_document_verification
+Hemoglobin,Hemoglobin,exact,70,20,89,True,True,7,"[40,45)","[70,75)",True,True,7,4,5,4,2,essen;mhh,,0,0,False,requires_primary_document_verification
+RDW,RDW,exact_generic_percent,70,20,89,True,True,7,"[40,45)","[70,75)",True,True,0,0,0,0,0,,,0,0,False,requires_primary_document_verification
+WBC,WBC,exact,70,20,89,True,True,7,"[40,45)","[70,75)",True,True,5,4,4,2,1,mhh,,0,0,False,requires_primary_document_verification
+Ferritin,Ferritin,exact,70,20,89,True,True,,,,,,20,9,16,16,6,essen;iowa;mhh;synnovis;ulm;uvm,ferritin,4,4,True,requires_primary_document_verification
+TSH,TSH,exact,70,20,89,True,True,,,,,,8,8,5,0,0,,thyroid-stimulating-hormone,7,6,False,requires_primary_document_verification
+25-OH vitamin D,Vitamin D (25-OH),exact,48,20,67,True,True,7,"[40,45)","[70,75)",True,True,1,1,1,0,0,,vitamin-d,0,0,False,requires_primary_document_verification

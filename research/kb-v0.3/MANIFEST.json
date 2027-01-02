@@ -1,0 +1,147 @@
+{
+  "package_version": "0.3",
+  "date": "2027-01-02",
+  "status": "private_research_handoff",
+  "files": [
+    {
+      "path": "Biohackit_Biomarker_Ranges_KnowledgeBase_v0.2.md",
+      "size": 27449,
+      "sha256": "35ed0d29cc5f4d1dcc0cca02d933d219f0870b7ae5a99f30eda125988e020120"
+    },
+    {
+      "path": "Biohackit_Heterogeneity_Methods_Literature_Addendum_v0.1.md",
+      "size": 7831,
+      "sha256": "7bd6406e5503c9ae705ee612bb58990e8332f2f077602268fe93bdf545af1302"
+    },
+    {
+      "path": "Biohackit_RI_Benchmark_Research_Concept_v0.1.md",
+      "size": 7964,
+      "sha256": "159f674226ecbd49127adad806bc0464271f94637dbfafde528389991cc4e842"
+    },
+    {
+      "path": "README_FIRST.md",
+      "size": 4707,
+      "sha256": "867ae7208c02d92b37db275bed81bf537a4bea55d678aa09dae1d1047f8fdca6"
+    },
+    {
+      "path": "pipeline/AI4L_Consensus_Dossier_Contract_v0.1.md",
+      "size": 4516,
+      "sha256": "af4f250e62d153d775e6d1c3fe4addc4fdec61a13779d0b1b8e0c47ed88f7cee"
+    },
+    {
+      "path": "pipeline/Biohackit_Reference_Range_Pipeline_Architecture_v0.1.md",
+      "size": 35866,
+      "sha256": "fbcaf31a1d12defc0a8eb95348b7df0548ce970746ec8db337ee1f81d343deeb"
+    },
+    {
+      "path": "pipeline/policy_proposal.json",
+      "size": 2521,
+      "sha256": "51f5d4e25451c1c259fe60232a1f9ca71b1b3ebc4c203ab1c4de3da46041122d"
+    },
+    {
+      "path": "pipeline/prototype/README.md",
+      "size": 2448,
+      "sha256": "0ea3834ac6fcf264bda17e1f590a30ea382cb5b5871937ae9fbce013015d2037"
+    },
+    {
+      "path": "pipeline/prototype/biomarker_evidence_staging.sqlite",
+      "size": 1622016,
+      "sha256": "3b18634940a63a68faebc937f2f623fb08f9d6f07ec2e87bfefcd24b294fc62d"
+    },
+    {
+      "path": "pipeline/prototype/build_evidence.py",
+      "size": 9471,
+      "sha256": "caae15e376063d2e681dba54bce3e7140050348e89a01d743b14cff1d27fd343"
+    },
+    {
+      "path": "pipeline/prototype/explain.py",
+      "size": 1054,
+      "sha256": "63c47121e9a2010d0e3082603c39d9021b38055b6f0ee4b76040076dd221a77c"
+    },
+    {
+      "path": "pipeline/prototype/schema.sql",
+      "size": 2230,
+      "sha256": "3059eee64807e881f197ad725605d6e1b8f222bac6b7c17808c741ebba37ac81"
+    },
+    {
+      "path": "pipeline/prototype/staging_report.json",
+      "size": 5853,
+      "sha256": "b07c0658795dc0140211effef8d76a062adcf9258fb17b56045310c1d9144a20"
+    },
+    {
+      "path": "pipeline/prototype/test_staging.py",
+      "size": 2029,
+      "sha256": "ba87429ba686a9e83c8aa914dd91a8f1d3c99d7427b15cb925369235d55a9df8"
+    },
+    {
+      "path": "pipeline/source_registry.csv",
+      "size": 8360,
+      "sha256": "fd83066261a8f16c900ef157a1582a932cf436b5ec8bdd7151b44d8f30ea1689"
+    },
+    {
+      "path": "software_audit/Biohackit_Reference_Interval_Software_Audit_v0.1.md",
+      "size": 14911,
+      "sha256": "49fdd4deebe2957da62a7a4cbd9df94eac07bd70f3912de59a8f0c78910d1cd5"
+    },
+    {
+      "path": "software_audit/github_discovery_protocol.json",
+      "size": 6364,
+      "sha256": "22490bab3d83bf440548c23bd2d5609cc5f8dd5508e3a63e067d0ae4bf474dc7"
+    },
+    {
+      "path": "software_audit/github_repository_screening.csv",
+      "size": 996938,
+      "sha256": "3b03f1cefaf8dbdf344b0445bd93263580497ba5e536f8b928a1e9151890a94a"
+    },
+    {
+      "path": "software_audit/github_ri_audit.py",
+      "size": 8625,
+      "sha256": "1d7bae0213852ec37be1a44acf9e7ceaeb451b46b051d29b4fafac87ac2cf08c"
+    },
+    {
+      "path": "software_audit/lifefrom_endpoint_comparisons.csv",
+      "size": 404506,
+      "sha256": "edaa1d57efbe91a90f2833b0c8257ad9c5ac7f02cd26a2a33614672788875db3"
+    },
+    {
+      "path": "software_audit/lifefrom_endpoint_pilot.py",
+      "size": 3595,
+      "sha256": "c35c0b9f333de9ac224a71855bf86770141171f5c2a3e1d170ee17efc2b36fba"
+    },
+    {
+      "path": "stratification/Biohackit_RI_Software_and_Demographic_Coverage_v0.1.md",
+      "size": 13345,
+      "sha256": "2c62cbbf961ec7dddc5ff01854339dd6b3549bde3e1d2d01311399e9d3f3a185"
+    },
+    {
+      "path": "stratification/labnorm_coverage.csv",
+      "size": 13282,
+      "sha256": "b96edc5df41c3faf0dab4c7a51903f5b90c68dad69691d8868481362daa2ee97"
+    },
+    {
+      "path": "stratification/labnorm_coverage.py",
+      "size": 3660,
+      "sha256": "1f65442d79cdfcf0017c835feb873798dc202cf32d5ada2f9a824b8d7ff7a83f"
+    },
+    {
+      "path": "stratification/priority_coverage.csv",
+      "size": 3447,
+      "sha256": "048301c1ada35c5e28fb72c805373dc49b5d52e2747fc0c4dd15c8a0d5184847"
+    },
+    {
+      "path": "stratification/priority_coverage.py",
+      "size": 3720,
+      "sha256": "2c80403b3ad22e01d67c9a2aedc799358e82222597407646e2f8938db64519d1"
+    },
+    {
+      "path": "study/Biohackit_RI_Methods_Pilot_Results_v0.1.csv",
+      "size": 4219,
+      "sha256": "079d406ff65fc0e07228b1bf8b5b464b6b430a6c3b832b628ece58c387307f66"
+    },
+    {
+      "path": "study/Biohackit_RI_Methods_Pilot_v0.1.py",
+      "size": 3341,
+      "sha256": "c902aa44afbd9da1afa01fed0c7bbb5c0c9a68459805211582203a60fdb83353"
+    }
+  ]
+}

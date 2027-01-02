@@ -1,0 +1,237 @@
+{
+  "logical_table_sha256": {
+    "artifact": "7aeda9fd109620130a89c2ea085fead7587027bae9148a68f4222f6313a42072",
+    "candidate": "8a7e3b003747ce0fcda26dee88d2cb35a93d7d1dd4435b62ab8fcfb3040c4ae3",
+    "evaluation": "f39f0f2f4d0abfb5dd636d7023f250b5f576dbd05f575ebdced05f02b041f89b",
+    "evidence": "225942143618a5f1d6a5887c406999296d31af417d1cd390fdc9b5bcb63c2efb",
+    "manifest": "10e49b846211fb1ef8637788e77eb13d2f991dcb0b0b5df8740d1b7b6ac324b1",
+    "measure": "fa43a9c267d611d74522489c0f63665ea9c8ed1c5d9b367e2de7fc4d27c4eba4",
+    "source": "e0f4c735711711be15eb6b53bd520d413d4410178723d390a13a8ed5012f8b45"
+  },
+  "priority": [
+    {
+      "all_candidates": 14,
+      "legacy_RI": 0,
+      "legacy_RI_age_sex_rows": 0,
+      "legacy_population_percentiles": 12,
+      "lifefrom_RI": 0,
+      "marker": "apob",
+      "selected": false
+    },
+    {
+      "all_candidates": 14,
+      "legacy_RI": 0,
+      "legacy_RI_age_sex_rows": 0,
+      "legacy_population_percentiles": 9,
+      "lifefrom_RI": 1,
+      "marker": "ldl-cholesterol",
+      "selected": false
+    },
+    {
+      "all_candidates": 2,
+      "legacy_RI": 0,
+      "legacy_RI_age_sex_rows": 0,
+      "legacy_population_percentiles": 0,
+      "lifefrom_RI": 0,
+      "marker": "lipoprotein-a",
+      "selected": false
+    },
+    {
+      "all_candidates": 19,
+      "legacy_RI": 0,
+      "legacy_RI_age_sex_rows": 0,
+      "legacy_population_percentiles": 12,
+      "lifefrom_RI": 1,
+      "marker": "triglycerides",
+      "selected": false
+    },
+    {
+      "all_candidates": 27,
+      "legacy_RI": 0,
+      "legacy_RI_age_sex_rows": 0,
+      "legacy_population_percentiles": 14,
+      "lifefrom_RI": 4,
+      "marker": "hdl-cholesterol",
+      "selected": false
+    },
+    {
+      "all_candidates": 27,
+      "legacy_RI": 0,
+      "legacy_RI_age_sex_rows": 0,
+      "legacy_population_percentiles": 14,
+      "lifefrom_RI": 6,
+      "marker": "hba1c",
+      "selected": false
+    },
+    {
+      "all_candidates": 12,
+      "legacy_RI": 0,
+      "legacy_RI_age_sex_rows": 0,
+      "legacy_population_percentiles": 0,
+      "lifefrom_RI": 7,
+      "marker": "fasting-glucose",
+      "selected": false
+    },
+    {
+      "all_candidates": 13,
+      "legacy_RI": 0,
+      "legacy_RI_age_sex_rows": 0,
+      "legacy_population_percentiles": 12,
+      "lifefrom_RI": 0,
+      "marker": "fasting-insulin",
+      "selected": false
+    },
+    {
+      "all_candidates": 15,
+      "legacy_RI": 0,
+      "legacy_RI_age_sex_rows": 0,
+      "legacy_population_percentiles": 12,
+      "lifefrom_RI": 0,
+      "marker": "hs-crp",
+      "selected": false
+    },
+    {
+      "all_candidates": 2,
+      "legacy_RI": 0,
+      "legacy_RI_age_sex_rows": 0,
+      "legacy_population_percentiles": 0,
+      "lifefrom_RI": 0,
+      "marker": "egfr",
+      "selected": false
+    },
+    {
+      "all_candidates": 2,
+      "legacy_RI": 0,
+      "legacy_RI_age_sex_rows": 0,
+      "legacy_population_percentiles": 0,
+      "lifefrom_RI": 0,
+      "marker": "uacr",
+      "selected": false
+    },
+    {
+      "all_candidates": 33,
+      "legacy_RI": 0,
+      "legacy_RI_age_sex_rows": 0,
+      "legacy_population_percentiles": 14,
+      "lifefrom_RI": 16,
+      "marker": "alt",
+      "selected": false
+    },
+    {
+      "all_candidates": 32,
+      "legacy_RI": 0,
+      "legacy_RI_age_sex_rows": 0,
+      "legacy_population_percentiles": 14,
+      "lifefrom_RI": 16,
+      "marker": "ggt",
+      "selected": false
+    },
+    {
+      "all_candidates": 11,
+      "legacy_RI": 0,
+      "legacy_RI_age_sex_rows": 0,
+      "legacy_population_percentiles": 0,
+      "lifefrom_RI": 10,
+      "marker": "albumin",
+      "selected": false
+    },
+    {
+      "all_candidates": 25,
+      "legacy_RI": 2,
+      "legacy_RI_age_sex_rows": 2,
+      "legacy_population_percentiles": 14,
+      "lifefrom_RI": 7,
+      "marker": "hemoglobin",
+      "selected": false
+    },
+    {
+      "all_candidates": 2,
+      "legacy_RI": 0,
+      "legacy_RI_age_sex_rows": 0,
+      "legacy_population_percentiles": 0,
+      "lifefrom_RI": 0,
+      "marker": "rdw",
+      "selected": false
+    },
+    {
+      "all_candidates": 6,
+      "legacy_RI": 0,
+      "legacy_RI_age_sex_rows": 0,
+      "legacy_population_percentiles": 0,
+      "lifefrom_RI": 5,
+      "marker": "white-blood-cells",
+      "selected": false
+    },
+    {
+      "all_candidates": 38,
+      "legacy_RI": 0,
+      "legacy_RI_age_sex_rows": 0,
+      "legacy_population_percentiles": 12,
+      "lifefrom_RI": 20,
+      "marker": "ferritin",
+      "selected": false
+    },
+    {
+      "all_candidates": 12,
+      "legacy_RI": 0,
+      "legacy_RI_age_sex_rows": 0,
+      "legacy_population_percentiles": 3,
+      "lifefrom_RI": 8,
+      "marker": "tsh",
+      "selected": false
+    },
+    {
+      "all_candidates": 19,
+      "legacy_RI": 0,
+      "legacy_RI_age_sex_rows": 0,
+      "legacy_population_percentiles": 14,
+      "lifefrom_RI": 1,
+      "marker": "vitamin-d",
+      "selected": false
+    }
+  ],
+  "sqlite_sha256": "3b18634940a63a68faebc937f2f623fb08f9d6f07ec2e87bfefcd24b294fc62d",
+  "status": "research_only",
+  "totals": [
+    {
+      "artifact": "catalog",
+      "kind": "context_limit",
+      "rows": 1
+    },
+    {
+      "artifact": "catalog",
+      "kind": "decision_limit",
+      "rows": 24
+    },
+    {
+      "artifact": "catalog",
+      "kind": "optimal",
+      "rows": 192
+    },
+    {
+      "artifact": "catalog",
+      "kind": "population_percentiles",
+      "rows": 573
+    },
+    {
+      "artifact": "catalog",
+      "kind": "reference_interval",
+      "rows": 122
+    },
+    {
+      "artifact": "lifefrom",
+      "kind": "decision_limit",
+      "rows": 22
+    },
+    {
+      "artifact": "lifefrom",
+      "kind": "reference_interval",
+      "rows": 478
+    },
+    {
+      "artifact": "lifefrom",
+      "kind": "target",
+      "rows": 10
+    }
+  ]
+}

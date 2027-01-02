@@ -1,0 +1,27 @@
+{
+  "version": "0.1-proposed",
+  "status": "not_clinically_validated_not_approved",
+  "rules": [
+    {"id":"KIND","condition":"source kind verified against original meaning and matches query kind","if_unresolved":"separate_kind_or_abstain"},
+    {"id":"IDENTITY","condition":"verified analyte, property, specimen, units and method comparability","if_unresolved":"conditional_candidate"},
+    {"id":"PROVENANCE","condition":"original source version, evidence locator, hashes and extracted bounds verified","if_unresolved":"unverified_candidate"},
+    {"id":"SCOPE","condition":"age, sex, target population and required context explicitly covered","if_unresolved":"conditional_candidate"},
+    {"id":"TRANSFER","condition":"source and policy requirements for applicability or transfer met","if_unresolved":"unverified_candidate"},
+    {"id":"PARTITION","condition":"published applicable methodology and independent validation, or explicit validated primary harmonized partition","if_unresolved":"indeterminate"},
+    {"id":"CONFLICT","condition":"if eligible sources conflict, apply appropriate validated method for the estimand; retain alternatives","if_unresolved":"conflict"},
+    {"id":"REVIEW","condition":"clinical domain review and source applicability approval, data release permission checked separately","if_unresolved":"not_approved"},
+    {"id":"DESCRIPTORS","condition":"research-only ethnicity by default; any scope-specific use requires separately justified pre-specified validated incremental relevance and independent ethics/clinical review","if_unresolved":"no_demographic_correction"},
+    {"id":"NO_AI_VOTE","condition":"model agreement is not sufficient; deterministic verification and approved evidence required","if_unresolved":"not_approved"},
+    {"id":"NO_MISSING_INFERENCE","condition":"unknown is not all, zero, adult, fasting, healthy, or normal","if_unresolved":"conditional_candidate"},
+    {"id":"VERSION","condition":"publish pinned source, code, rule, decisions, reasoned diff and artifact hash","if_unresolved":"block_release"}
+  ],
+  "selection_methods": {
+    "benchmark_status": "pending",
+    "preselected_winner": null,
+    "proprietary_heterogeneity_index": false,
+    "reuse_existing_validated_scope": true,
+    "missing_or_conflicting_evidence": "abstain_or_multiple_contextual"
+  },
+  "budget_proposal": {"monthly_total_tokens":1000000,"reserve_fraction":0.2,"max_initial_independent_passes":2,"max_disputed_followup_passes":1,"enabled":false},
+  "default_clinical_use": false
+}

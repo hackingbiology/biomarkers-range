@@ -1,0 +1,137 @@
+{
+  "search_A": [
+    {
+      "query": "(\"reference range\" OR \"reference ranges\" OR \"reference interval\") (lab OR blood OR medical) fork:false",
+      "url": "https://api.github.com/search/repositories?q=%28%22reference+range%22+OR+%22reference+ranges%22+OR+%22reference+interval%22%29+%28lab+OR+blood+OR+medical%29+fork%3Afalse&per_page=100&sort=best-match&page=1",
+      "total": 0,
+      "incomplete_results": false,
+      "returned": 0
+    },
+    {
+      "query": "(\"blood test\" OR \"blood tests\" OR \"lab results\" OR \"lab report\") (medical OR health OR patient OR biomarker) fork:false",
+      "url": "https://api.github.com/search/repositories?q=%28%22blood+test%22+OR+%22blood+tests%22+OR+%22lab+results%22+OR+%22lab+report%22%29+%28medical+OR+health+OR+patient+OR+biomarker%29+fork%3Afalse&per_page=100&sort=best-match&page=1",
+      "error": "HTTP Error 422: Unprocessable Entity"
+    },
+    {
+      "query": "topic:electronic-health-record fork:false",
+      "url": "https://api.github.com/search/repositories?q=topic%3Aelectronic-health-record+fork%3Afalse&per_page=100&sort=best-match&page=1",
+      "total": 98,
+      "incomplete_results": false,
+      "returned": 98
+    },
+    {
+      "query": "(LIS OR LIMS OR \"laboratory information system\") (clinical OR medical OR healthcare) fork:false",
+      "url": "https://api.github.com/search/repositories?q=%28LIS+OR+LIMS+OR+%22laboratory+information+system%22%29+%28clinical+OR+medical+OR+healthcare%29+fork%3Afalse&per_page=100&sort=best-match&page=1",
+      "total": 0,
+      "incomplete_results": false,
+      "returned": 0
+    },
+    {
+      "query": "(\"clinical decision support\" OR \"medical calculator\" OR \"clinical calculator\") fork:false",
+      "url": "https://api.github.com/search/repositories?q=%28%22clinical+decision+support%22+OR+%22medical+calculator%22+OR+%22clinical+calculator%22%29+fork%3Afalse&per_page=100&sort=best-match&page=1",
+      "total": 0,
+      "incomplete_results": false,
+      "returned": 0
+    },
+    {
+      "query": "(EHR OR EMR OR \"hospital management\") (healthcare OR medical OR patient) fork:false",
+      "url": "https://api.github.com/search/repositories?q=%28EHR+OR+EMR+OR+%22hospital+management%22%29+%28healthcare+OR+medical+OR+patient%29+fork%3Afalse&per_page=100&sort=best-match&page=1",
+      "total": 0,
+      "incomplete_results": false,
+      "returned": 0
+    },
+    {
+      "query": "(FHIR OR HL7) (laboratory OR lab OR observation) fork:false",
+      "url": "https://api.github.com/search/repositories?q=%28FHIR+OR+HL7%29+%28laboratory+OR+lab+OR+observation%29+fork%3Afalse&per_page=100&sort=best-match&page=1",
+      "total": 4591476,
+      "incomplete_results": false,
+      "returned": 100
+    },
+    {
+      "query": "(biomarker OR \"laboratory results\" OR \"blood analysis\") (health OR medical OR clinical) fork:false",
+      "url": "https://api.github.com/search/repositories?q=%28biomarker+OR+%22laboratory+results%22+OR+%22blood+analysis%22%29+%28health+OR+medical+OR+clinical%29+fork%3Afalse&per_page=100&sort=best-match&page=1",
+      "total": 0,
+      "incomplete_results": false,
+      "returned": 0
+    },
+    {
+      "query": "(\"lab test\" OR \"laboratory test\" OR \"blood report\") (patient OR health OR medical) fork:false",
+      "url": "https://api.github.com/search/repositories?q=%28%22lab+test%22+OR+%22laboratory+test%22+OR+%22blood+report%22%29+%28patient+OR+health+OR+medical%29+fork%3Afalse&per_page=100&sort=best-match&page=1",
+      "total": 0,
+      "incomplete_results": false,
+      "returned": 0
+    }
+  ],
+  "search_B": [
+    {
+      "query": "\"blood test\" fork:false",
+      "url": "https://api.github.com/search/repositories?q=%22blood+test%22+fork%3Afalse&per_page=100&sort=best-match&page=1",
+      "total": 1870,
+      "incomplete_results": false,
+      "returned": 100
+    },
+    {
+      "query": "\"lab results\" fork:false",
+      "url": "https://api.github.com/search/repositories?q=%22lab+results%22+fork%3Afalse&per_page=100&sort=best-match&page=1",
+      "total": 1247,
+      "incomplete_results": false,
+      "returned": 100
+    },
+    {
+      "query": "\"reference range\" fork:false",
+      "url": "https://api.github.com/search/repositories?q=%22reference+range%22+fork%3Afalse&per_page=100&sort=best-match&page=1",
+      "total": 254,
+      "incomplete_results": false,
+      "returned": 100
+    },
+    {
+      "query": "\"clinical decision support\" fork:false",
+      "url": "https://api.github.com/search/repositories?q=%22clinical+decision+support%22+fork%3Afalse&per_page=100&sort=best-match&page=1",
+      "total": 4078,
+      "incomplete_results": false,
+      "returned": 100
+    },
+    {
+      "query": "\"hospital management system\" fork:false",
+      "url": "https://api.github.com/search/repositories?q=%22hospital+management+system%22+fork%3Afalse&per_page=100&sort=best-match&page=1",
+      "total": 58871,
+      "incomplete_results": false,
+      "returned": 100
+    },
+    {
+      "query": "\"electronic medical record\" fork:false",
+      "url": "https://api.github.com/search/repositories?q=%22electronic+medical+record%22+fork%3Afalse&per_page=100&sort=best-match&page=1",
+      "total": 1199,
+      "incomplete_results": false,
+      "returned": 100
+    },
+    {
+      "query": "\"laboratory information system\" fork:false",
+      "url": "https://api.github.com/search/repositories?q=%22laboratory+information+system%22+fork%3Afalse&per_page=100&sort=best-match&page=1",
+      "total": 221,
+      "incomplete_results": false,
+      "returned": 100
+    },
+    {
+      "query": "FHIR laboratory fork:false",
+      "url": "https://api.github.com/search/repositories?q=FHIR+laboratory+fork%3Afalse&per_page=100&sort=best-match&page=1",
+      "total": 71,
+      "incomplete_results": false,
+      "returned": 71
+    },
+    {
+      "query": "\"blood report\" fork:false",
+      "url": "https://api.github.com/search/repositories?q=%22blood+report%22+fork%3Afalse&per_page=100&sort=best-match&page=1",
+      "total": 579,
+      "incomplete_results": false,
+      "returned": 100
+    },
+    {
+      "query": "biomarker medical fork:false",
+      "url": "https://api.github.com/search/repositories?q=biomarker+medical+fork%3Afalse&per_page=100&sort=best-match&page=1",
+      "total": 180,
+      "incomplete_results": false,
+      "returned": 100
+    }
+  ]
+}

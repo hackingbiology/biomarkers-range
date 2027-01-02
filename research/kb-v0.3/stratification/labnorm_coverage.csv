@@ -1,0 +1,187 @@
+cohort,short_name,source_file,age_bands_total,male_cells,female_cells,both_sexes_age_bands,age_sex_cells_valid_95,both_sexes_age_bands_valid_95,first_both_valid_95,last_both_valid_95,bounds_differ_by_sex_at_least_one_age,bounds_vary_by_age_in_at_least_one_sex,status
+Clalit,WBC,WBC,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,RBC,RBC,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,Hemoglobin,HGB,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,Hematocrit,HCT,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,Platelets,PLT,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,MCV,MCV,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,MCH,MCH,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,MCHC,MCHC,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,RDW,RDW,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,MPV,MPV,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,"Large unstained cells, Abs",LUC,70,70,70,70,0,0,,,False,False,parsed
+Clalit,Albumin,ALBUMIN,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,Total Cholesterol,CHOLESTEROL,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,Triglycerides,TRIGLYCERIDES,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,BMI,BMI,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,Iron,IRON,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,Transferrin,TRANSFERRIN,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,Ferritin,FERRITIN,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,PDW,PDW,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,MPXI,MPXI,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,Total Globulin,GLOBULIN,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,PCT,PCT,70,70,70,70,139,69,20,89,True,True,parsed
+Clalit,HDW,HDW,70,66,70,66,136,66,20,85,True,True,parsed
+Clalit,Fibrinogen,FIBRINOGEN,70,66,70,66,136,66,20,85,True,True,parsed
+Clalit,CH,CH,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,Chloride,Cl,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,Macrocytic,MACROperc,70,70,70,70,0,0,,,False,False,parsed
+Clalit,Microcytic,MICR_perc,70,70,70,70,7,0,,,False,True,parsed
+Clalit,Hyperchromic,HYPERperc,70,70,70,70,0,0,,,False,False,parsed
+Clalit,Hypochromic,HYPO_perc,70,70,70,70,0,0,,,False,False,parsed
+Clalit,"Lymphocytes, Abs",LYMP(abs),70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,"Lymphocytes, %",LYMperc,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,"Neutrophils, Abs",NEUT(abs),70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,"Neutrophils, %",NEUTperc,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,"Monocytes, Abs",MONO(abs),70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,"Monocytes, %",MONperc,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,"Eosinophils, Abs",EOS(abs),70,70,70,70,7,0,,,False,True,parsed
+Clalit,"Eosinophils, %",EOS_perc,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,"Basophils, Abs",BASOPHILES_abs,70,70,70,70,0,0,,,False,False,parsed
+Clalit,"Basophils, %",BASO_perc,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,Microcytic:Hypochromic,MICROperc_HYPOperc,70,70,70,70,0,0,,,False,False,parsed
+Clalit,Glucose,GLUCOSE_BLOOD,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,Urea,UREA_BLOOD,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,Creatinine,CREATININE_BLOOD,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,Uric Acid,URIC_ACID_BLOOD,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,Calcium,CALCIUM_BLOOD,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,Phosphorus,PHOSPHORUS_BLOOD,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,Total Protein,PROTEIN_TOTAL_BLOOD,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,HDL Cholesterol,CHOLESTEROL_HDL,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,LDL Cholesterol,CHOLESTEROL_LDL,70,67,70,67,137,67,20,86,True,True,parsed
+Clalit,Alk. Phosphatase,PHOSPHATASE_ALKALINE,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,AST,GLUTAMIC_OXALOACETIC_TRANSAMINASE,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,ALT,GLUTAMIC_PYRUVIC_TRANSAMINASE,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,GGT,GAMMA_GLUTAMYL_TRANSPEPTIDASE,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,LDH,LACTIC_DEHYDROGENASE_LDH__BLOOD,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,CPK,CK_CREAT.KINASE_CPK,70,66,70,66,136,66,20,85,True,True,parsed
+Clalit,Total Bilirubin,BILIRUBIN_TOTAL,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,Direct Bilirubin,BILIRUBIN_DIRECT,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,Hemoglobin A1c,HEMOGLOBIN_A1C_CALCULATED,70,66,69,66,135,66,20,85,True,True,parsed
+Clalit,Sodium,SODIUM,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,Potassium,POTASSIUM,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,Vitamin D (25-OH),VITAMIN_D3_25_0H_RIA,70,48,51,48,99,48,20,67,True,True,parsed
+Clalit,Microalbumin:Creatinine,M.ALBUM_CREAT_RATIO,70,66,69,66,9,1,20,20,True,True,parsed
+Clalit,Urine Creatinine,CREATININE_URINE_SAMPLE,70,69,70,69,139,69,20,88,True,True,parsed
+Clalit,Urine Microalbumin,MICROALBU_U_SAMP,70,64,66,64,130,64,20,83,True,True,parsed
+Clalit,Non-HDL,NON_HDL_CHOLESTEROL,70,65,68,65,133,65,20,84,True,True,parsed
+Clalit,TSH,TSH_THYROID_STIMULATING_HORMONE,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,"T3, Free",T3_FREE,70,63,70,63,133,63,20,82,True,True,parsed
+Clalit,"T4, Free",T4_FREE,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,"Blood Pressure, Systolic",BP SYSTOLIC,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,"Blood Pressure, Diastolic",BP DIASTOLIC,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,Urine Specific Gravity,SPECIFIC_GRAVITY,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,Urine pH,PH_u,70,70,70,70,30,3,35,47,True,True,parsed
+Clalit,"PT, INR",PT_INR,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,"PT, sec",PT_SEC,70,69,70,69,139,69,20,88,True,True,parsed
+Clalit,"PT, %",PT_perc,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,Vitamin B12,VITAMIN_B12,70,60,60,60,120,60,20,79,True,True,parsed
+Clalit,PSA,PSA_PROSTATIC_SPECIFIC_ANTIGEN,70,68,0,0,68,0,,,False,True,parsed
+Clalit,ESR,SEDIMENTATION_RATE,70,67,70,67,128,58,20,86,True,True,parsed
+Clalit,"aPTT, sec",APTT_sec,70,69,70,69,139,69,20,88,True,True,parsed
+Clalit,CRP,C_REACTIVE_PROTEIN_CRP,70,59,63,59,122,59,20,78,True,True,parsed
+Clalit,Amylase,AMYLASE_BLOOD,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,Folic Acid,FOLIC_ACID,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,Total:HDL,CHOLESTEROL_HDL_RATIO,70,61,63,61,124,61,20,80,True,True,parsed
+Clalit,Hematocrit:Hemoglobin,HCT_HGB_RATIO,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,Magnesium,MAGNESIUM_BLOOD,70,69,70,69,139,69,20,88,True,True,parsed
+Clalit,"aPTT, ratio",APTT_R,70,64,68,64,132,64,20,83,True,True,parsed
+Clalit,Indirect Bilirubin,BILIRUBIN_INDIRECT,70,70,70,70,140,70,20,89,True,True,parsed
+Clalit,RDW-SD,RDW_SD,70,62,64,62,126,62,20,81,True,True,parsed
+Clalit,RDW-CV,RDW_CV,70,67,70,67,137,67,20,86,True,True,parsed
+Clalit,LH,LH_LUTEINIZING_HORMONE,70,45,44,44,89,44,20,63,True,True,parsed
+Clalit,Estradiol,ESTRADIOL_E_2,70,12,36,12,48,12,24,35,True,True,parsed
+Clalit,NRBC,NRBC,,,,,,,,,,,not_in_archive
+UKBB,WBC,WBC,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,RBC,RBC,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,Hemoglobin,HGB,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,Hematocrit,HCT,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,Platelets,PLT,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,MCV,MCV,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,MCH,MCH,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,MCHC,MCHC,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,RDW,RDW,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,MPV,MPV,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,"Large unstained cells, Abs",LUC,,,,,,,,,,,not_in_archive
+UKBB,Albumin,ALBUMIN,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,Total Cholesterol,CHOLESTEROL,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,Triglycerides,TRIGLYCERIDES,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,BMI,BMI,9,8,8,8,16,8,"[40,45)","[75,80)",True,True,parsed
+UKBB,Iron,IRON,,,,,,,,,,,not_in_archive
+UKBB,Transferrin,TRANSFERRIN,,,,,,,,,,,not_in_archive
+UKBB,Ferritin,FERRITIN,,,,,,,,,,,not_in_archive
+UKBB,PDW,PDW,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,MPXI,MPXI,,,,,,,,,,,not_in_archive
+UKBB,Total Globulin,GLOBULIN,,,,,,,,,,,not_in_archive
+UKBB,PCT,PCT,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,HDW,HDW,,,,,,,,,,,not_in_archive
+UKBB,Fibrinogen,FIBRINOGEN,,,,,,,,,,,not_in_archive
+UKBB,CH,CH,,,,,,,,,,,not_in_archive
+UKBB,Chloride,Cl,,,,,,,,,,,not_in_archive
+UKBB,Macrocytic,MACROperc,,,,,,,,,,,not_in_archive
+UKBB,Microcytic,MICR_perc,,,,,,,,,,,not_in_archive
+UKBB,Hyperchromic,HYPERperc,,,,,,,,,,,not_in_archive
+UKBB,Hypochromic,HYPO_perc,,,,,,,,,,,not_in_archive
+UKBB,"Lymphocytes, Abs",LYMP(abs),9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,"Lymphocytes, %",LYMperc,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,"Neutrophils, Abs",NEUT(abs),9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,"Neutrophils, %",NEUTperc,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,"Monocytes, Abs",MONO(abs),9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,"Monocytes, %",MONperc,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,"Eosinophils, Abs",EOS(abs),9,7,7,7,2,0,,,False,True,parsed
+UKBB,"Eosinophils, %",EOS_perc,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,"Basophils, Abs",BASOPHILES_abs,9,7,7,7,0,0,,,False,False,parsed
+UKBB,"Basophils, %",BASO_perc,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,Microcytic:Hypochromic,MICROperc_HYPOperc,,,,,,,,,,,not_in_archive
+UKBB,Glucose,GLUCOSE_BLOOD,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,Urea,UREA_BLOOD,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,Creatinine,CREATININE_BLOOD,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,Uric Acid,URIC_ACID_BLOOD,,,,,,,,,,,not_in_archive
+UKBB,Calcium,CALCIUM_BLOOD,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,Phosphorus,PHOSPHORUS_BLOOD,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,Total Protein,PROTEIN_TOTAL_BLOOD,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,HDL Cholesterol,CHOLESTEROL_HDL,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,LDL Cholesterol,CHOLESTEROL_LDL,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,Alk. Phosphatase,PHOSPHATASE_ALKALINE,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,AST,GLUTAMIC_OXALOACETIC_TRANSAMINASE,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,ALT,GLUTAMIC_PYRUVIC_TRANSAMINASE,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,GGT,GAMMA_GLUTAMYL_TRANSPEPTIDASE,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,LDH,LACTIC_DEHYDROGENASE_LDH__BLOOD,,,,,,,,,,,not_in_archive
+UKBB,CPK,CK_CREAT.KINASE_CPK,,,,,,,,,,,not_in_archive
+UKBB,Total Bilirubin,BILIRUBIN_TOTAL,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,Direct Bilirubin,BILIRUBIN_DIRECT,9,7,7,7,0,0,,,False,False,parsed
+UKBB,Hemoglobin A1c,HEMOGLOBIN_A1C_CALCULATED,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,Sodium,SODIUM,,,,,,,,,,,not_in_archive
+UKBB,Potassium,POTASSIUM,,,,,,,,,,,not_in_archive
+UKBB,Vitamin D (25-OH),VITAMIN_D3_25_0H_RIA,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,Microalbumin:Creatinine,M.ALBUM_CREAT_RATIO,,,,,,,,,,,not_in_archive
+UKBB,Urine Creatinine,CREATININE_URINE_SAMPLE,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,Urine Microalbumin,MICROALBU_U_SAMP,,,,,,,,,,,not_in_archive
+UKBB,Non-HDL,NON_HDL_CHOLESTEROL,,,,,,,,,,,not_in_archive
+UKBB,TSH,TSH_THYROID_STIMULATING_HORMONE,,,,,,,,,,,not_in_archive
+UKBB,"T3, Free",T3_FREE,,,,,,,,,,,not_in_archive
+UKBB,"T4, Free",T4_FREE,,,,,,,,,,,not_in_archive
+UKBB,"Blood Pressure, Systolic",BP SYSTOLIC,9,8,8,8,16,8,"[40,45)","[75,80)",True,True,parsed
+UKBB,"Blood Pressure, Diastolic",BP DIASTOLIC,9,8,8,8,16,8,"[40,45)","[75,80)",True,True,parsed
+UKBB,Urine Specific Gravity,SPECIFIC_GRAVITY,,,,,,,,,,,not_in_archive
+UKBB,Urine pH,PH_u,,,,,,,,,,,not_in_archive
+UKBB,"PT, INR",PT_INR,,,,,,,,,,,not_in_archive
+UKBB,"PT, sec",PT_SEC,,,,,,,,,,,not_in_archive
+UKBB,"PT, %",PT_perc,,,,,,,,,,,not_in_archive
+UKBB,Vitamin B12,VITAMIN_B12,,,,,,,,,,,not_in_archive
+UKBB,PSA,PSA_PROSTATIC_SPECIFIC_ANTIGEN,,,,,,,,,,,not_in_archive
+UKBB,ESR,SEDIMENTATION_RATE,,,,,,,,,,,not_in_archive
+UKBB,"aPTT, sec",APTT_sec,,,,,,,,,,,not_in_archive
+UKBB,CRP,C_REACTIVE_PROTEIN_CRP,9,7,7,7,14,7,"[40,45)","[70,75)",True,True,parsed
+UKBB,Amylase,AMYLASE_BLOOD,,,,,,,,,,,not_in_archive
+UKBB,Folic Acid,FOLIC_ACID,,,,,,,,,,,not_in_archive
+UKBB,Total:HDL,CHOLESTEROL_HDL_RATIO,,,,,,,,,,,not_in_archive
+UKBB,Hematocrit:Hemoglobin,HCT_HGB_RATIO,,,,,,,,,,,not_in_archive
+UKBB,Magnesium,MAGNESIUM_BLOOD,,,,,,,,,,,not_in_archive
+UKBB,"aPTT, ratio",APTT_R,,,,,,,,,,,not_in_archive
+UKBB,Indirect Bilirubin,BILIRUBIN_INDIRECT,,,,,,,,,,,not_in_archive
+UKBB,RDW-SD,RDW_SD,,,,,,,,,,,not_in_archive
+UKBB,RDW-CV,RDW_CV,,,,,,,,,,,not_in_archive
+UKBB,LH,LH_LUTEINIZING_HORMONE,,,,,,,,,,,not_in_archive
+UKBB,Estradiol,ESTRADIOL_E_2,9,6,6,6,12,6,"[40,45)","[65,70)",True,True,parsed
+UKBB,NRBC,NRBC,9,7,7,7,0,0,,,False,False,parsed
