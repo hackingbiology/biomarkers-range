@@ -39,6 +39,7 @@ class Explain(unittest.TestCase):
         self.assertIn("State: machine_candidate (becomes selected when a person signs the method)", out)
         self.assertIn("Reasons: ONLY_ELIGIBLE_CLUSTER, REVIEW_MISSING", out)
         self.assertIn("Caveats: AGE_GAP_ABOVE_65", out)
+        self.assertIn("the document uses it for: reference", out)
         self.assertIn("Review: found and checked by a program in the original document. People review the method, not each value. "
                       "This version of the method is not signed by a person yet.", out)
         chosen = part(out, "Chosen set: 1", "Alternatives")

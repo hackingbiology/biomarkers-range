@@ -23,7 +23,76 @@
     "column": null,
     "pattern": "Check hematocrit at baseline, .{0,80}?If hematocrit is (?P<high_sign>\\.)(?P<high>[0-9]+)(?P<unit>%), stop therapy"
    },
-   "note": "The text layer prints the sign > as a full stop. 'If hematocrit is >54%, stop therapy': the number itself is still inside, so the upper bound is included."
+   "note": "The text layer prints the sign > as a full stop. 'If hematocrit is >54%, stop therapy': the number itself is still inside, so the upper bound is included.",
+   "cohort_id": "endocrine-society-testosterone-2018:men-on-testosterone",
+   "stratum_id": "men",
+   "sex": "male",
+   "age": "not_reported",
+   "kind_source_label": "monitoring of testosterone therapy: hematocrit above which therapy is stopped",
+   "purpose": "risk",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Men with hypogonadism during testosterone therapy: above the value the therapy is stopped until the hematocrit is back at a safe level.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 21,
+      "table": null,
+      "row": "stop therapy until hematocrit decreases to a safe level",
+      "column": null,
+      "pattern": "stop therapy until hematocrit decreases to a safe level"
+     }
+    },
+    {
+     "type": "confirm_with",
+     "of": null,
+     "words": "The patient is evaluated for hypoxia and sleep apnea, and therapy is started again at a reduced dose.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 21,
+      "table": null,
+      "row": "for hypoxia and sleep apnea; reinitiate",
+      "column": null,
+      "pattern": "for hypoxia and sleep apnea; reinitiate"
+     }
+    }
+   ]
   }
- ]
+ ],
+ "defaults": {},
+ "cohorts": [
+  {
+   "id": "endocrine-society-testosterone-2018:men-on-testosterone",
+   "source_id": "endocrine-society-testosterone-2018",
+   "label": "The people the guideline speaks for: men with hypogonadism who receive testosterone therapy; it prints no age for this limit and names no specimen",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_applicable",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "not_reported",
+   "specimen": "not_reported",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "men",
+     "sex": "male",
+     "age": "not_reported",
+     "n": null
+    }
+   ]
+  }
+ ],
+ "notes": {
+  "age": "The old catalog gave this row the age 18 and over. The document speaks of men and prints no age for the limit: not_reported.",
+  "notes of the tables and sentences around the numbers": "The notes under each table, the sentence before and after each number and the warnings of the document were read on 2 January 2027; what they say is in use_notes of each row."
+ }
 }

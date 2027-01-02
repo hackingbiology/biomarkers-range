@@ -89,7 +89,9 @@
     "name": "Normal",
     "stage_kind": "normal",
     "order": 0
-   }
+   },
+   "purpose": "classification",
+   "use_notes": []
   },
   {
    "id": "hba1c.ada-diagnosis.dl.5.7",
@@ -106,7 +108,9 @@
     "name": "Prediabetes",
     "stage_kind": "band_of_a_scale",
     "order": 1
-   }
+   },
+   "purpose": "classification",
+   "use_notes": []
   },
   {
    "id": "hba1c.ada-diagnosis.dl.6.5",
@@ -123,7 +127,23 @@
     "name": "Diabetes",
     "stage_kind": "disease",
     "order": 2
-   }
+   },
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "confirm_with",
+     "of": null,
+     "words": "Each way of testing usually needs to be repeated on a second day to diagnose diabetes.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Each way usually needs to be repeated on a second day to diagnose diabetes",
+      "column": null,
+      "pattern": "Each way usually needs to be repeated on a second day to diagnose diabetes"
+     }
+    }
+   ]
   },
   {
    "measure_id": "fasting-glucose",
@@ -143,7 +163,23 @@
     "row": "Normal",
     "column": "Fasting Plasma Glucose (FPG)",
     "pattern": "Result Fasting Plasma Glucose \\(FPG\\) Normal (?P<high_sign>less than) (?P<high>[0-9.]+) (?P<unit>mg/dL) Prediabetes"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Fasting: nothing to eat or drink, water apart, for at least 8 hours before the test.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Fasting means after not having anything to eat or drink (except water) for at le",
+      "column": null,
+      "pattern": "Fasting means after not having anything to eat or drink \\(except water\\) for at least 8 hours before the test"
+     }
+    }
+   ]
   },
   {
    "measure_id": "fasting-glucose",
@@ -166,7 +202,23 @@
     "row": "Prediabetes",
     "column": "Fasting Plasma Glucose (FPG)",
     "pattern": "Result Fasting Plasma Glucose \\(FPG\\) Normal less than [0-9.]+ mg/dL Prediabetes (?P<low>[0-9.]+) mg/dl to (?P<high>[0-9.]+) (?P<unit>mg/dL) Diabetes"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Fasting: nothing to eat or drink, water apart, for at least 8 hours before the test.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Fasting means after not having anything to eat or drink (except water) for at le",
+      "column": null,
+      "pattern": "Fasting means after not having anything to eat or drink \\(except water\\) for at least 8 hours before the test"
+     }
+    }
+   ]
   },
   {
    "measure_id": "fasting-glucose",
@@ -186,7 +238,36 @@
     "row": "Diabetes",
     "column": "Fasting Plasma Glucose (FPG)",
     "pattern": "Result Fasting Plasma Glucose \\(FPG\\) Normal less than [0-9.]+ mg/dL Prediabetes [0-9.]+ mg/dl to [0-9.]+ mg/dL Diabetes (?P<low>[0-9.]+) (?P<unit>mg/dL) (?P<low_sign>or higher) What is the Oral"
-   }
+   },
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Fasting: nothing to eat or drink, water apart, for at least 8 hours before the test.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Fasting means after not having anything to eat or drink (except water) for at le",
+      "column": null,
+      "pattern": "Fasting means after not having anything to eat or drink \\(except water\\) for at least 8 hours before the test"
+     }
+    },
+    {
+     "type": "confirm_with",
+     "of": null,
+     "words": "Each way of testing usually needs to be repeated on a second day to diagnose diabetes.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Each way usually needs to be repeated on a second day to diagnose diabetes",
+      "column": null,
+      "pattern": "Each way usually needs to be repeated on a second day to diagnose diabetes"
+     }
+    }
+   ]
   }
  ],
  "proofs": [
@@ -259,6 +340,7 @@
   "not read yet": "The oral glucose tolerance test and the random plasma glucose test on the same page (not among the 20 markers).",
   "age": "The old catalog gave these rows the age 18 and over. The page states no age: the new revision says not_reported.",
   "fasting glucose": "Added on 2 January 2027 (#16): three rows from the table 'Result / Fasting Plasma Glucose (FPG)'. '100 mg/dl to 125 mg/dL' lies between 'less than 100' and '126 mg/dL or higher': both ends inside, stated in the row. The page says 'fasting blood glucose' in the text and 'Fasting Plasma Glucose' in the name of the test: specimen plasma, from the name.",
-  "steps": "Added on 2 January 2027 (#16): each row has its step (Normal, Prediabetes, Diabetes), also the three HbA1c rows, which therefore get a new revision. Normal is 'normal', Prediabetes is 'band_of_a_scale', Diabetes is 'disease', as in the migrated steps of the ADA."
+  "steps": "Added on 2 January 2027 (#16): each row has its step (Normal, Prediabetes, Diabetes), also the three HbA1c rows, which therefore get a new revision. Normal is 'normal', Prediabetes is 'band_of_a_scale', Diabetes is 'disease', as in the migrated steps of the ADA.",
+  "notes of the tables and sentences around the numbers": "The notes under each table, the sentence before and after each number and the warnings of the document were read on 2 January 2027; what they say is in use_notes of each row."
  }
 }

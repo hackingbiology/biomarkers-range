@@ -22,6 +22,8 @@
   {"name": "specimen with the tube in brackets", "patch": {"cohort": {"specimen": "serum (invented tube)"}}, "gate": "IDENTITY", "answer": "pass", "reasons": []},
   {"name": "whole blood with its additive, for a measure in serum or plasma", "patch": {"cohort": {"specimen": "EDTA whole blood"}}, "gate": "IDENTITY", "answer": "fail", "reasons": ["SPECIMEN_DIFFERS"]},
   {"name": "several materials, not said which", "patch": {"cohort": {"specimen": "serum/plasma/whole blood (not specified per test)"}}, "gate": "IDENTITY", "answer": "unknown", "reasons": ["SPECIMEN_UNKNOWN"]},
+  {"name": "D-35: another word for the material of this measure, listed in the rules", "patch": {"cohort": {"specimen": "invented blood word"}}, "gate": "IDENTITY", "answer": "pass", "reasons": []},
+  {"name": "D-35: the same word for another measure is not known", "row": "marker-c.standard-a-0000.ri.women-18-65", "scope": {"measure_id": "marker-c"}, "patch": {"cohort": {"specimen": "invented blood word"}}, "gate": "IDENTITY", "answer": "unknown", "reasons": ["SPECIMEN_UNKNOWN"]},
   {"name": "another specimen", "patch": {"cohort": {"specimen": "urine"}}, "gate": "IDENTITY", "answer": "fail", "reasons": ["SPECIMEN_DIFFERS"]},
   {"name": "specimen not reported", "patch": {"cohort": {"specimen": "not_reported"}}, "gate": "IDENTITY", "answer": "unknown", "reasons": ["SPECIMEN_UNKNOWN"]},
   {"name": "specimen of the measure unknown", "patch": {"measure": {"specimen": "unknown"}}, "gate": "IDENTITY", "answer": "unknown", "reasons": ["SPECIMEN_UNKNOWN"]},

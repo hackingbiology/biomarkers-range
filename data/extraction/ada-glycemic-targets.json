@@ -96,13 +96,13 @@
     {
      "type": "condition",
      "code": "diabetes",
-     "words": "most nonpregnant adults with diabetes",
+     "words": "adults with diabetes",
      "negated": false
     },
     {
      "type": "pregnancy",
      "code": "pregnant",
-     "words": "nonpregnant adults",
+     "words": "pregnant",
      "negated": true
     }
    ],
@@ -113,7 +113,36 @@
     "row": "A1C",
     "column": "targets for most nonpregnant adults with diabetes",
     "pattern": "suggests the following targets for most nonpregnant adults with diabetes\\. .{0,200}?A1C: (?P<high_sign>Less than) (?P<high>[0-9.]+)(?P<unit>%) A1C may also be reported as eAG"
-   }
+   },
+   "purpose": "goal",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "disease",
+     "words": "Most adults with diabetes.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "The American Diabetes Association suggests the following targets for most nonpre",
+      "column": null,
+      "pattern": "The American Diabetes Association suggests the following targets for most nonpregnant adults with diabetes"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The goal changes with the person: A1C targets differ with age and health, and a more or a less stringent goal may be appropriate for each individual.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "A1C targets differ based on age and health. Also, more or less stringent glycemi",
+      "column": null,
+      "pattern": "A1C targets differ based on age and health\\. Also, more or less stringent glycemic goals may be appropriate for each individual"
+     }
+    }
+   ]
   }
  ],
  "proofs": [
@@ -165,6 +194,7 @@
   "people": "'most nonpregnant adults with diabetes': sex all by D-26, age not_reported, context diabetes and not pregnant.",
   "not written": "eAG, preprandial and postprandial plasma glucose.",
   "web page": "stable is false.",
-  "age": "The document prints this word and gives no age in numbers. The word is stored as printed and is read at its place in the file (DECISIONS D-30); no number is put in its place."
+  "age": "The document prints this word and gives no age in numbers. The word is stored as printed and is read at its place in the file (DECISIONS D-30); no number is put in its place.",
+  "notes of the tables and sentences around the numbers": "The notes under each table, the sentence before and after each number and the warnings of the document were read on 2 January 2027; what they say is in use_notes of each row."
  }
 }

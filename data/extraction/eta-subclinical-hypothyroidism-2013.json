@@ -50,7 +50,44 @@
     "row": "reference range for serum TSH in the general adult population",
     "column": null,
     "pattern": "Although the reference range for serum TSH in the general adult population is between (?P<low>[0-9.]+) and (?P<high>[0-9.]+) (?P<unit>mU/l)"
-   }
+   },
+   "age": {
+    "state": "adults",
+    "from": null,
+    "from_included": null,
+    "to": null,
+    "to_included": null,
+    "unit": null
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The reference range widens with age: a TSH of 4.0 to 7.0 mU/l in people over 80 years is to be considered an adaptation to ageing.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "in the elderly (>80 years old) should be considered as a physiological adaptatio",
+      "column": null,
+      "pattern": "in the elderly \\(>80 years old\\) should be considered as a physiological adaptation to aging"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline asks to consider local reference ranges by age to establish the diagnosis in older people.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Age-specific local reference ranges for serum TSH should be considered in order ",
+      "column": null,
+      "pattern": "Age-specific local reference ranges for serum TSH should be considered in order to establish a diagnosis of SCH in older people"
+     }
+    }
+   ]
   },
   {
    "id": "tsh.eta-subclinical-hypothyroidism-2013.dl.mildly-increased",
@@ -83,7 +120,49 @@
     "row": "Recommendation 1, mildly increased TSH levels",
     "column": null,
     "pattern": "Recommendations \\(1\\) There are two categories of SCH according to the elevation in serum TSH level: mildly increased TSH levels \\((?P<low>[0-9.]+)-(?P<high>[0-9.]+) (?P<unit>mU/l)\\), and more severely increased TSH value \\(>[0-9]+ mU/l\\)"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "confirm_with",
+     "of": null,
+     "words": "A first raised TSH with free T4 inside its reference range is measured again, with free T4 and thyroid peroxidase antibodies, preferably after 2 to 3 months.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "An initial raised serum TSH with FT 4 within reference range should be investiga",
+      "column": null,
+      "pattern": "An initial raised serum TSH with FT 4 within reference range should be investigated with a repeat measurement"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The reference range widens with age: a TSH of 4.0 to 7.0 mU/l in people over 80 years is to be considered an adaptation to ageing.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "in the elderly (>80 years old) should be considered as a physiological adaptatio",
+      "column": null,
+      "pattern": "in the elderly \\(>80 years old\\) should be considered as a physiological adaptation to aging"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline asks to consider local reference ranges by age to establish the diagnosis in older people.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Age-specific local reference ranges for serum TSH should be considered in order ",
+      "column": null,
+      "pattern": "Age-specific local reference ranges for serum TSH should be considered in order to establish a diagnosis of SCH in older people"
+     }
+    }
+   ]
   },
   {
    "id": "tsh.eta-subclinical-hypothyroidism-2013.dl.severely-increased",
@@ -115,7 +194,23 @@
     "row": "Recommendation 1, more severely increased TSH value",
     "column": null,
     "pattern": "Recommendations \\(1\\) There are two categories of SCH according to the elevation in serum TSH level: mildly increased TSH levels \\([0-9.]+-[0-9.]+ mU/l\\), and more severely increased TSH value \\((?P<low_sign>>)(?P<low>[0-9.]+) (?P<unit>mU/l)\\)"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "confirm_with",
+     "of": null,
+     "words": "A first raised TSH with free T4 inside its reference range is measured again, with free T4 and thyroid peroxidase antibodies, preferably after 2 to 3 months.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "An initial raised serum TSH with FT 4 within reference range should be investiga",
+      "column": null,
+      "pattern": "An initial raised serum TSH with FT 4 within reference range should be investigated with a repeat measurement"
+     }
+    }
+   ]
   },
   {
    "id": "tsh.eta-subclinical-hypothyroidism-2013.tt.most-adults",
@@ -148,7 +243,23 @@
     "row": "Recommendation 20, the aim for most adults, serum TSH",
     "column": null,
     "pattern": "The aim for most adults should be to reach a stable serum TSH in the lower half of the reference range \\((?P<low>[0-9.]+)-(?P<high>[0-9.]+) (?P<unit>mU/l)\\)\\. 2W \\(21\\)"
-   }
+   },
+   "purpose": "goal",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "disease",
+     "words": "Adults treated with L-thyroxine for subclinical hypothyroidism.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "(20) The serum TSH should be re-checked 2 months after starting L -thyroxine the",
+      "column": null,
+      "pattern": "\\(20\\) The serum TSH should be re-checked 2 months after starting L -thyroxine therapy"
+     }
+    }
+   ]
   },
   {
    "id": "tsh.eta-subclinical-hypothyroidism-2013.tt.older-patients",
@@ -187,7 +298,57 @@
     "row": "Recommendation 22, older patients, treatment target for serum TSH",
     "column": null,
     "pattern": "\\(22\\) For older patients \\(>70-75 years\\), a higher treatment target for serum TSH \\(around (?P<low>[0-9.]+)-(?P<high>[0-9.]+) (?P<unit>mU/l)\\) is acceptable"
-   }
+   },
+   "age": {
+    "state": "older_persons",
+    "from": null,
+    "from_included": null,
+    "to": null,
+    "to_included": null,
+    "unit": null
+   },
+   "purpose": "goal",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "disease",
+     "words": "Adults treated with L-thyroxine for subclinical hypothyroidism.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "(20) The serum TSH should be re-checked 2 months after starting L -thyroxine the",
+      "column": null,
+      "pattern": "\\(20\\) The serum TSH should be re-checked 2 months after starting L -thyroxine therapy"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "In the elderly any treatment is individualised, gradual and closely monitored.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "In the elderly, any treatment for SCH should be individualised, gradual and clos",
+      "column": null,
+      "pattern": "In the elderly, any treatment for SCH should be individualised, gradual and closely monitored"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The document prints the people as 'older patients (>70-75 years)' and the goal as 'around' the two values.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Recommendation 22, older patients, treatment target for serum TSH",
+      "column": null,
+      "pattern": "\\(22\\) For older patients \\(>70-75 years\\), a higher treatment target for serum TSH \\(around (?P<low>[0-9.]+)-(?P<high>[0-9.]+) (?P<unit>mU/l)\\) is acceptable"
+     }
+    }
+   ]
   }
  ],
  "cohorts": [
@@ -371,6 +532,9 @@
   "older patients": "Recommendation 22 prints '>70-75 years' and 'around 1-5 mU/l'. The age has two numbers, so it is not written as an age bound: it is a context with the words of the source. 'around' is not a sign: the inclusion of the ends is unknown.",
   "steps": "stage_kind is band_of_a_scale: the guideline names two categories by the level of TSH. 4.0-10.0 next to >10: the upper end is inside; the lower end is not stated.",
   "unit": "mU/l as printed.",
-  "age": "The document prints this word and gives no age in numbers. The word is stored as printed and is read at its place in the file (DECISIONS D-30); no number is put in its place."
- }
+  "age": "The document prints this word and gives no age in numbers. The word is stored as printed and is read at its place in the file (DECISIONS D-30); no number is put in its place.",
+  "ages": "'The general adult population' is the word adults (D-30). 'Older patients (>70-75 years)' is stored as the word older persons, because the document gives two ages for one limit.",
+  "notes of the tables and sentences around the numbers": "The notes under each table, the sentence before and after each number and the warnings of the document were read on 2 January 2027; what they say is in use_notes of each row."
+ },
+ "defaults": {}
 }

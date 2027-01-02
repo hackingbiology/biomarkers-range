@@ -12,20 +12,22 @@
   {
    "id": "ws-t-404-9-2026:crp",
    "source_id": "ws-t-404-9-2026",
-   "label": "Chinese adults of 18 to 79 years, as the title of table 1 says; the people behind the interval were not read",
-   "countries": [],
+   "label": "Healthy Chinese adults of 18 to 79 years, country and city communities of six regions (annex A); 18000 apparently healthy people were surveyed, and the number admitted as reference people is left unstated",
+   "countries": [
+    "CN"
+   ],
    "recruitment_years": null,
-   "sampling": "not_reported",
-   "health_definition": "not_reported",
-   "exclusions": "not_reported",
+   "sampling": "direct",
+   "health_definition": "People who feel healthy, taken by multistage cluster sampling and screened by questionnaire, physical examination, electrocardiogram and laboratory tests",
+   "exclusions": "Acute infection within two weeks, chronic infection, diseases of heart and vessels, diabetes, diseases of lung, urinary tract, thyroid, digestive system, rheumatic and blood diseases, tumours; blood pressure of 140/90 mmHg or more or medicines for it; body mass index below 18.5 or of 28.0 or more; surgery within 6 months; blood donation, transfusion or heavy blood loss within 4 months; medicines within 2 weeks; pregnancy or breastfeeding; heavy drinking or smoking; laboratory limits on liver enzymes, albumin, creatinine, fasting glucose, white blood cells, haemoglobin, cholesterol, triglycerides, markers of hepatitis B, hepatitis C and HIV, rheumatoid factor. Values beyond 4 standard deviations removed",
    "n_total": null,
    "n_unit": null,
-   "fasting": "not_reported",
+   "fasting": "fasting",
    "specimen": "serum",
    "assay": {
-    "method": null,
+    "method": "immunoturbidimetry or immunonephelometry",
     "platform": null,
-    "traceable_to": null
+    "traceable_to": "ERM-DA474/IFCC"
    },
    "population_descriptors": [],
    "strata": [
@@ -38,7 +40,7 @@
       "from_included": true,
       "to": "79",
       "to_included": true,
-      "unit": "years"
+      "unit": "completed_years"
      },
      "n": null
     }
@@ -58,7 +60,7 @@
     "from_included": true,
     "to": "79",
     "to_included": true,
-    "unit": "years"
+    "unit": "completed_years"
    },
    "quote": true,
    "locator": {
@@ -68,10 +70,126 @@
     "row": "C-反应蛋白（CRP） 男/女",
     "column": "参考区间",
     "pattern": "表1 中国 18 岁～79 岁成人血清 C-反应蛋白、前白蛋白、转铁蛋白、β2-微球蛋白参考区间 项目 单位 分组 参考区间 C-反应蛋白（CRP） (?P<unit>mg/L) 男/女 (?P<high_sign>≤)(?P<high>[0-9.]+)"
-   }
+   },
+   "quantile_high": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 6,
+     "table": null,
+     "row": "CRP参考样本组参考值 百分位数（参考上限）",
+     "column": null,
+     "pattern": "CRP参考样本组参考值的第(?P<value>[0-9.]+)百 ?分位数（参考上限）"
+    },
+    "as": "fraction_of_100"
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "not_for",
+     "of": "situation",
+     "words": "Assessment of the risk of cardiovascular disease.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 3,
+      "table": null,
+      "row": "本标准提供的CRP参考区间不适用于心血管疾病的风险评估",
+      "column": null,
+      "pattern": "本标准提供的CRP参考区间不适用于心血管疾病的风险评估"
+     }
+    },
+    {
+     "type": "not_for",
+     "of": "people",
+     "words": "Pregnant women.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 3,
+      "table": null,
+      "row": "本标准的参考区间不适用于妊娠女性",
+      "column": null,
+      "pattern": "本标准的参考区间不适用于妊娠女性"
+     }
+    },
+    {
+     "type": "confirm_with",
+     "of": null,
+     "words": "Before use the laboratory evaluates and verifies the interval for its own people and method.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 4,
+      "table": null,
+      "row": "使用本标准的参考区间前应进行必要的评估和验证",
+      "column": null,
+      "pattern": "使用本标准的参考区间前应进行必要的评估和验证"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "Only a raised C-reactive protein has a clinical meaning, so the interval has an upper limit only.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 6,
+      "table": null,
+      "row": "CRP浓度升高时有临床意义，参考区间表示为≤参考上限",
+      "column": null,
+      "pattern": "CRP浓度升高时有临床意义，参考区间表示为≤参考上限"
+     }
+    }
+   ]
   }
  ],
  "notes": {
-  "not read yet": "The people behind the interval, the method and the notes of the standard (the old catalog says: not for cardiovascular risk, not in pregnancy). This is C-reactive protein, not the high-sensitivity test of the first set."
- }
+  "not read yet": "The people behind the interval, the method and the notes of the standard (the old catalog says: not for cardiovascular risk, not in pregnancy). This is C-reactive protein, not the high-sensitivity test of the first set.",
+  "source record": "The source and artifact records of this standard are written by scripts/migrate.py in data/sources/legacy.jsonl. What they should say: published 2026-05-25, in force from 2026-11-01 (cover of the file), replaces WS/T 404.9—2018; the file was read in a copy on download.clinet.cn (relation copy_of), while the National Health Commission publishes it at https://www.nhc.gov.cn/fzs/c100048/202606/1d8e67475848413cb4447e1b49037888/files/WST%20404.9%E2%80%942026.pdf, which was not compared.",
+  "cohort": "Annex A and annex B were read. The annex gives the number of people surveyed (18000) and no number of reference people.",
+  "notes of the tables and sentences around the numbers": "The notes under each table, the sentence before and after each number and the warnings of the document were read on 2 January 2027; what they say is in use_notes of each row."
+ },
+ "defaults": {},
+ "proofs": [
+  {
+   "what": "the people: six regions, 18 to 79 years, 18000 surveyed",
+   "locator": {
+    "type": "pdf_text",
+    "page": 5,
+    "table": null,
+    "row": "调查的年龄范围18岁～79岁。六个地区共计调查表观健康个体 18000人",
+    "column": null,
+    "pattern": "调查的年龄范围18岁～79岁。六个地区共计调查表观健康个体 18000人"
+   }
+  },
+  {
+   "what": "method and traceability of CRP",
+   "locator": {
+    "type": "pdf_text",
+    "page": 7,
+    "table": null,
+    "row": "C-反应蛋白（CRP） 免疫透射比浊法/免疫散射比浊法 ERM-DA474/IFCC",
+    "column": null,
+    "pattern": "C-反应蛋白（CRP） 免疫透射比浊法/免疫散射比浊法 ERM-DA474/IFCC"
+   }
+  },
+  {
+   "what": "fasting 8 to 14 hours",
+   "locator": {
+    "type": "pdf_text",
+    "page": 6,
+    "table": null,
+    "row": "禁食时间 8 h～14 h",
+    "column": null,
+    "pattern": "禁食时间 8 h～14 h"
+   }
+  },
+  {
+   "what": "published and in force",
+   "locator": {
+    "type": "pdf_text",
+    "page": 1,
+    "table": null,
+    "row": "2026 - 05 - 25 发布 2026 - 11 - 01 实施",
+    "column": null,
+    "pattern": "2026 - 05 - 25 发布 2026 - 11 - 01 实施"
+   }
+  }
+ ]
 }

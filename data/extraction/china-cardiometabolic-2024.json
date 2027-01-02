@@ -1285,7 +1285,62 @@
     "row": "Analyte=TG (mmol/L); Area=–; Sex=M + F; Age (years)=–",
     "column": "low=LL; high=UL",
     "pattern": null
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Blood taken after a fast of at least 8 hours.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "after they had fasted for at least 8 hours",
+      "column": null,
+      "pattern": "after they had fasted for at least 8 hours"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The reference people were admitted only with glucose below 7.0, total cholesterol below 5.2, triglycerides below 1.7, LDL below 3.4 and HDL of 1.0 mmol/L or more: the upper limits of these tests are bounded by the entry limits.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Subjects met the following criteria: GluG <7.0 mmol/L, TC <5.2 mmol/L, TG <1.7 m",
+      "column": null,
+      "pattern": "Subjects met the following criteria: GluG <7\\.0 mmol/L, TC <5\\.2 mmol/L, TG <1\\.7 mmol/L, HDLC ≥1\\.0 mmol/L, and LDLC <3\\.4 mmol/L were included"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The authors say that other laboratories can use the intervals after appropriate validation; all samples were measured in one laboratory on one analyser.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "After appropriate validation, these established RIs can be employed by other cli",
+      "column": null,
+      "pattern": "After appropriate validation, these established RIs can be employed by other clinical laboratories"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "A reference interval says where these healthy people fall; it is a different thing from the clinical decision limits of guidelines, which the authors name beside it.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "in addition to the clinical decision limits (CDLs) recommended by guidelines",
+      "column": null,
+      "pattern": "in addition to the clinical decision limits \\(CDLs\\) recommended by guidelines"
+     }
+    }
+   ]
   },
   {
    "id": "total-cholesterol.china-cardiometabolic-2024.ri.all-18-90",
@@ -1299,7 +1354,62 @@
     "row": "Analyte=TC (mmol/L); Area=–; Sex=M + F; Age (years)=–",
     "column": "low=LL; high=UL",
     "pattern": null
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Blood taken after a fast of at least 8 hours.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "after they had fasted for at least 8 hours",
+      "column": null,
+      "pattern": "after they had fasted for at least 8 hours"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The reference people were admitted only with glucose below 7.0, total cholesterol below 5.2, triglycerides below 1.7, LDL below 3.4 and HDL of 1.0 mmol/L or more: the upper limits of these tests are bounded by the entry limits.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Subjects met the following criteria: GluG <7.0 mmol/L, TC <5.2 mmol/L, TG <1.7 m",
+      "column": null,
+      "pattern": "Subjects met the following criteria: GluG <7\\.0 mmol/L, TC <5\\.2 mmol/L, TG <1\\.7 mmol/L, HDLC ≥1\\.0 mmol/L, and LDLC <3\\.4 mmol/L were included"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The authors say that other laboratories can use the intervals after appropriate validation; all samples were measured in one laboratory on one analyser.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "After appropriate validation, these established RIs can be employed by other cli",
+      "column": null,
+      "pattern": "After appropriate validation, these established RIs can be employed by other clinical laboratories"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "A reference interval says where these healthy people fall; it is a different thing from the clinical decision limits of guidelines, which the authors name beside it.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "in addition to the clinical decision limits (CDLs) recommended by guidelines",
+      "column": null,
+      "pattern": "in addition to the clinical decision limits \\(CDLs\\) recommended by guidelines"
+     }
+    }
+   ]
   },
   {
    "id": "ldl-cholesterol.china-cardiometabolic-2024.ri.all-18-90",
@@ -1313,7 +1423,62 @@
     "row": "Analyte=LDLC (mmol/L); Area=–; Sex=M + F; Age (years)=–",
     "column": "low=LL; high=UL",
     "pattern": null
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Blood taken after a fast of at least 8 hours.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "after they had fasted for at least 8 hours",
+      "column": null,
+      "pattern": "after they had fasted for at least 8 hours"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The reference people were admitted only with glucose below 7.0, total cholesterol below 5.2, triglycerides below 1.7, LDL below 3.4 and HDL of 1.0 mmol/L or more: the upper limits of these tests are bounded by the entry limits.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Subjects met the following criteria: GluG <7.0 mmol/L, TC <5.2 mmol/L, TG <1.7 m",
+      "column": null,
+      "pattern": "Subjects met the following criteria: GluG <7\\.0 mmol/L, TC <5\\.2 mmol/L, TG <1\\.7 mmol/L, HDLC ≥1\\.0 mmol/L, and LDLC <3\\.4 mmol/L were included"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The authors say that other laboratories can use the intervals after appropriate validation; all samples were measured in one laboratory on one analyser.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "After appropriate validation, these established RIs can be employed by other cli",
+      "column": null,
+      "pattern": "After appropriate validation, these established RIs can be employed by other clinical laboratories"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "A reference interval says where these healthy people fall; it is a different thing from the clinical decision limits of guidelines, which the authors name beside it.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "in addition to the clinical decision limits (CDLs) recommended by guidelines",
+      "column": null,
+      "pattern": "in addition to the clinical decision limits \\(CDLs\\) recommended by guidelines"
+     }
+    }
+   ]
   },
   {
    "id": "apob.china-cardiometabolic-2024.ri.all-18-90",
@@ -1327,7 +1492,75 @@
     "row": "Analyte=ApoB (nmol/L); Area=–; Sex=M + F; Age (years)=–",
     "column": "low=LL; high=UL",
     "pattern": null
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Blood taken after a fast of at least 8 hours.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "after they had fasted for at least 8 hours",
+      "column": null,
+      "pattern": "after they had fasted for at least 8 hours"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The reference people were admitted only with glucose below 7.0, total cholesterol below 5.2, triglycerides below 1.7, LDL below 3.4 and HDL of 1.0 mmol/L or more: the upper limits of these tests are bounded by the entry limits.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Subjects met the following criteria: GluG <7.0 mmol/L, TC <5.2 mmol/L, TG <1.7 m",
+      "column": null,
+      "pattern": "Subjects met the following criteria: GluG <7\\.0 mmol/L, TC <5\\.2 mmol/L, TG <1\\.7 mmol/L, HDLC ≥1\\.0 mmol/L, and LDLC <3\\.4 mmol/L were included"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The authors say that other laboratories can use the intervals after appropriate validation; all samples were measured in one laboratory on one analyser.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "After appropriate validation, these established RIs can be employed by other cli",
+      "column": null,
+      "pattern": "After appropriate validation, these established RIs can be employed by other clinical laboratories"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "A reference interval says where these healthy people fall; it is a different thing from the clinical decision limits of guidelines, which the authors name beside it.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "in addition to the clinical decision limits (CDLs) recommended by guidelines",
+      "column": null,
+      "pattern": "in addition to the clinical decision limits \\(CDLs\\) recommended by guidelines"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "Doubt on the unit: the same paper prints ApoB in g/L in table 4 and in nmol/L in tables 3, 5 and 6, with numbers of the same size. The row keeps nmol/L as table 6 prints it.",
+     "locator": {
+      "type": "xml_cell",
+      "page": null,
+      "table": "t4",
+      "row": "Analyte=ApoB (g/L); Age (years)=18–29",
+      "column": "value=Southern China (Changsha, Chengdu, Hangzhou, and Nanning) / Male + female / n",
+      "pattern": "(?P<value>[0-9,]+)"
+     }
+    }
+   ]
   },
   {
    "id": "hdl-cholesterol.china-cardiometabolic-2024.ri.male-18-90",
@@ -1341,7 +1574,62 @@
     "row": "Analyte=HDLC (mmol/L); Area=–; Sex=M; Age (years)=–",
     "column": "low=LL; high=UL",
     "pattern": null
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Blood taken after a fast of at least 8 hours.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "after they had fasted for at least 8 hours",
+      "column": null,
+      "pattern": "after they had fasted for at least 8 hours"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The reference people were admitted only with glucose below 7.0, total cholesterol below 5.2, triglycerides below 1.7, LDL below 3.4 and HDL of 1.0 mmol/L or more: the upper limits of these tests are bounded by the entry limits.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Subjects met the following criteria: GluG <7.0 mmol/L, TC <5.2 mmol/L, TG <1.7 m",
+      "column": null,
+      "pattern": "Subjects met the following criteria: GluG <7\\.0 mmol/L, TC <5\\.2 mmol/L, TG <1\\.7 mmol/L, HDLC ≥1\\.0 mmol/L, and LDLC <3\\.4 mmol/L were included"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The authors say that other laboratories can use the intervals after appropriate validation; all samples were measured in one laboratory on one analyser.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "After appropriate validation, these established RIs can be employed by other cli",
+      "column": null,
+      "pattern": "After appropriate validation, these established RIs can be employed by other clinical laboratories"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "A reference interval says where these healthy people fall; it is a different thing from the clinical decision limits of guidelines, which the authors name beside it.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "in addition to the clinical decision limits (CDLs) recommended by guidelines",
+      "column": null,
+      "pattern": "in addition to the clinical decision limits \\(CDLs\\) recommended by guidelines"
+     }
+    }
+   ]
   },
   {
    "id": "hdl-cholesterol.china-cardiometabolic-2024.ri.female-18-90",
@@ -1355,7 +1643,62 @@
     "row": "Analyte=HDLC (mmol/L); Area=–; Sex=F; Age (years)=–",
     "column": "low=LL; high=UL",
     "pattern": null
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Blood taken after a fast of at least 8 hours.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "after they had fasted for at least 8 hours",
+      "column": null,
+      "pattern": "after they had fasted for at least 8 hours"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The reference people were admitted only with glucose below 7.0, total cholesterol below 5.2, triglycerides below 1.7, LDL below 3.4 and HDL of 1.0 mmol/L or more: the upper limits of these tests are bounded by the entry limits.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Subjects met the following criteria: GluG <7.0 mmol/L, TC <5.2 mmol/L, TG <1.7 m",
+      "column": null,
+      "pattern": "Subjects met the following criteria: GluG <7\\.0 mmol/L, TC <5\\.2 mmol/L, TG <1\\.7 mmol/L, HDLC ≥1\\.0 mmol/L, and LDLC <3\\.4 mmol/L were included"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The authors say that other laboratories can use the intervals after appropriate validation; all samples were measured in one laboratory on one analyser.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "After appropriate validation, these established RIs can be employed by other cli",
+      "column": null,
+      "pattern": "After appropriate validation, these established RIs can be employed by other clinical laboratories"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "A reference interval says where these healthy people fall; it is a different thing from the clinical decision limits of guidelines, which the authors name beside it.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "in addition to the clinical decision limits (CDLs) recommended by guidelines",
+      "column": null,
+      "pattern": "in addition to the clinical decision limits \\(CDLs\\) recommended by guidelines"
+     }
+    }
+   ]
   },
   {
    "id": "fasting-glucose.china-cardiometabolic-2024.ri.shenyang.all-18-29",
@@ -1369,7 +1712,62 @@
     "row": "Analyte=GluG (mmol/L); Area=-Shenyang; Sex=M + F; Age (years)=18–29",
     "column": "low=LL; high=UL",
     "pattern": null
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Blood taken after a fast of at least 8 hours.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "after they had fasted for at least 8 hours",
+      "column": null,
+      "pattern": "after they had fasted for at least 8 hours"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The reference people were admitted only with glucose below 7.0, total cholesterol below 5.2, triglycerides below 1.7, LDL below 3.4 and HDL of 1.0 mmol/L or more: the upper limits of these tests are bounded by the entry limits.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Subjects met the following criteria: GluG <7.0 mmol/L, TC <5.2 mmol/L, TG <1.7 m",
+      "column": null,
+      "pattern": "Subjects met the following criteria: GluG <7\\.0 mmol/L, TC <5\\.2 mmol/L, TG <1\\.7 mmol/L, HDLC ≥1\\.0 mmol/L, and LDLC <3\\.4 mmol/L were included"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The authors say that other laboratories can use the intervals after appropriate validation; all samples were measured in one laboratory on one analyser.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "After appropriate validation, these established RIs can be employed by other cli",
+      "column": null,
+      "pattern": "After appropriate validation, these established RIs can be employed by other clinical laboratories"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "people",
+     "words": "The interval is for one group of cities of the study; the study found that glucose differs between cities.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "region-related differences in three analytes (sd-LDLC, GluG, and ApoA1)",
+      "column": null,
+      "pattern": "region-related differences in three analytes \\(sd-LDLC, GluG, and ApoA1\\)"
+     }
+    }
+   ]
   },
   {
    "id": "fasting-glucose.china-cardiometabolic-2024.ri.shenyang.all-30-44",
@@ -1383,7 +1781,62 @@
     "row": "Analyte=GluG (mmol/L); Area=-Shenyang; Sex=M + F; Age (years)=30–44",
     "column": "low=LL; high=UL",
     "pattern": null
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Blood taken after a fast of at least 8 hours.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "after they had fasted for at least 8 hours",
+      "column": null,
+      "pattern": "after they had fasted for at least 8 hours"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The reference people were admitted only with glucose below 7.0, total cholesterol below 5.2, triglycerides below 1.7, LDL below 3.4 and HDL of 1.0 mmol/L or more: the upper limits of these tests are bounded by the entry limits.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Subjects met the following criteria: GluG <7.0 mmol/L, TC <5.2 mmol/L, TG <1.7 m",
+      "column": null,
+      "pattern": "Subjects met the following criteria: GluG <7\\.0 mmol/L, TC <5\\.2 mmol/L, TG <1\\.7 mmol/L, HDLC ≥1\\.0 mmol/L, and LDLC <3\\.4 mmol/L were included"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The authors say that other laboratories can use the intervals after appropriate validation; all samples were measured in one laboratory on one analyser.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "After appropriate validation, these established RIs can be employed by other cli",
+      "column": null,
+      "pattern": "After appropriate validation, these established RIs can be employed by other clinical laboratories"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "people",
+     "words": "The interval is for one group of cities of the study; the study found that glucose differs between cities.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "region-related differences in three analytes (sd-LDLC, GluG, and ApoA1)",
+      "column": null,
+      "pattern": "region-related differences in three analytes \\(sd-LDLC, GluG, and ApoA1\\)"
+     }
+    }
+   ]
   },
   {
    "id": "fasting-glucose.china-cardiometabolic-2024.ri.shenyang.all-45-59",
@@ -1397,7 +1850,62 @@
     "row": "Analyte=GluG (mmol/L); Area=-Shenyang; Sex=M + F; Age (years)=45–59",
     "column": "low=LL; high=UL",
     "pattern": null
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Blood taken after a fast of at least 8 hours.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "after they had fasted for at least 8 hours",
+      "column": null,
+      "pattern": "after they had fasted for at least 8 hours"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The reference people were admitted only with glucose below 7.0, total cholesterol below 5.2, triglycerides below 1.7, LDL below 3.4 and HDL of 1.0 mmol/L or more: the upper limits of these tests are bounded by the entry limits.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Subjects met the following criteria: GluG <7.0 mmol/L, TC <5.2 mmol/L, TG <1.7 m",
+      "column": null,
+      "pattern": "Subjects met the following criteria: GluG <7\\.0 mmol/L, TC <5\\.2 mmol/L, TG <1\\.7 mmol/L, HDLC ≥1\\.0 mmol/L, and LDLC <3\\.4 mmol/L were included"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The authors say that other laboratories can use the intervals after appropriate validation; all samples were measured in one laboratory on one analyser.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "After appropriate validation, these established RIs can be employed by other cli",
+      "column": null,
+      "pattern": "After appropriate validation, these established RIs can be employed by other clinical laboratories"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "people",
+     "words": "The interval is for one group of cities of the study; the study found that glucose differs between cities.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "region-related differences in three analytes (sd-LDLC, GluG, and ApoA1)",
+      "column": null,
+      "pattern": "region-related differences in three analytes \\(sd-LDLC, GluG, and ApoA1\\)"
+     }
+    }
+   ]
   },
   {
    "id": "fasting-glucose.china-cardiometabolic-2024.ri.shenyang.all-60-74",
@@ -1411,7 +1919,62 @@
     "row": "Analyte=GluG (mmol/L); Area=-Shenyang; Sex=M + F; Age (years)=60–74",
     "column": "low=LL; high=UL",
     "pattern": null
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Blood taken after a fast of at least 8 hours.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "after they had fasted for at least 8 hours",
+      "column": null,
+      "pattern": "after they had fasted for at least 8 hours"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The reference people were admitted only with glucose below 7.0, total cholesterol below 5.2, triglycerides below 1.7, LDL below 3.4 and HDL of 1.0 mmol/L or more: the upper limits of these tests are bounded by the entry limits.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Subjects met the following criteria: GluG <7.0 mmol/L, TC <5.2 mmol/L, TG <1.7 m",
+      "column": null,
+      "pattern": "Subjects met the following criteria: GluG <7\\.0 mmol/L, TC <5\\.2 mmol/L, TG <1\\.7 mmol/L, HDLC ≥1\\.0 mmol/L, and LDLC <3\\.4 mmol/L were included"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The authors say that other laboratories can use the intervals after appropriate validation; all samples were measured in one laboratory on one analyser.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "After appropriate validation, these established RIs can be employed by other cli",
+      "column": null,
+      "pattern": "After appropriate validation, these established RIs can be employed by other clinical laboratories"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "people",
+     "words": "The interval is for one group of cities of the study; the study found that glucose differs between cities.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "region-related differences in three analytes (sd-LDLC, GluG, and ApoA1)",
+      "column": null,
+      "pattern": "region-related differences in three analytes \\(sd-LDLC, GluG, and ApoA1\\)"
+     }
+    }
+   ]
   },
   {
    "id": "fasting-glucose.china-cardiometabolic-2024.ri.shenyang.all-75-90",
@@ -1425,7 +1988,62 @@
     "row": "Analyte=GluG (mmol/L); Area=-Shenyang; Sex=M + F; Age (years)=75–90",
     "column": "low=LL; high=UL",
     "pattern": null
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Blood taken after a fast of at least 8 hours.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "after they had fasted for at least 8 hours",
+      "column": null,
+      "pattern": "after they had fasted for at least 8 hours"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The reference people were admitted only with glucose below 7.0, total cholesterol below 5.2, triglycerides below 1.7, LDL below 3.4 and HDL of 1.0 mmol/L or more: the upper limits of these tests are bounded by the entry limits.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Subjects met the following criteria: GluG <7.0 mmol/L, TC <5.2 mmol/L, TG <1.7 m",
+      "column": null,
+      "pattern": "Subjects met the following criteria: GluG <7\\.0 mmol/L, TC <5\\.2 mmol/L, TG <1\\.7 mmol/L, HDLC ≥1\\.0 mmol/L, and LDLC <3\\.4 mmol/L were included"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The authors say that other laboratories can use the intervals after appropriate validation; all samples were measured in one laboratory on one analyser.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "After appropriate validation, these established RIs can be employed by other cli",
+      "column": null,
+      "pattern": "After appropriate validation, these established RIs can be employed by other clinical laboratories"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "people",
+     "words": "The interval is for one group of cities of the study; the study found that glucose differs between cities.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "region-related differences in three analytes (sd-LDLC, GluG, and ApoA1)",
+      "column": null,
+      "pattern": "region-related differences in three analytes \\(sd-LDLC, GluG, and ApoA1\\)"
+     }
+    }
+   ]
   },
   {
    "id": "fasting-glucose.china-cardiometabolic-2024.ri.north-two-other-cities.all-18-29",
@@ -1439,7 +2057,62 @@
     "row": "Analyte=GluG (mmol/L); Area=-Two other cities; Sex=M + F; Age (years)=18–29",
     "column": "low=LL; high=UL",
     "pattern": null
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Blood taken after a fast of at least 8 hours.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "after they had fasted for at least 8 hours",
+      "column": null,
+      "pattern": "after they had fasted for at least 8 hours"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The reference people were admitted only with glucose below 7.0, total cholesterol below 5.2, triglycerides below 1.7, LDL below 3.4 and HDL of 1.0 mmol/L or more: the upper limits of these tests are bounded by the entry limits.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Subjects met the following criteria: GluG <7.0 mmol/L, TC <5.2 mmol/L, TG <1.7 m",
+      "column": null,
+      "pattern": "Subjects met the following criteria: GluG <7\\.0 mmol/L, TC <5\\.2 mmol/L, TG <1\\.7 mmol/L, HDLC ≥1\\.0 mmol/L, and LDLC <3\\.4 mmol/L were included"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The authors say that other laboratories can use the intervals after appropriate validation; all samples were measured in one laboratory on one analyser.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "After appropriate validation, these established RIs can be employed by other cli",
+      "column": null,
+      "pattern": "After appropriate validation, these established RIs can be employed by other clinical laboratories"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "people",
+     "words": "The interval is for one group of cities of the study; the study found that glucose differs between cities.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "region-related differences in three analytes (sd-LDLC, GluG, and ApoA1)",
+      "column": null,
+      "pattern": "region-related differences in three analytes \\(sd-LDLC, GluG, and ApoA1\\)"
+     }
+    }
+   ]
   },
   {
    "id": "fasting-glucose.china-cardiometabolic-2024.ri.north-two-other-cities.all-30-44",
@@ -1453,7 +2126,62 @@
     "row": "Analyte=GluG (mmol/L); Area=-Two other cities; Sex=M + F; Age (years)=30–44",
     "column": "low=LL; high=UL",
     "pattern": null
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Blood taken after a fast of at least 8 hours.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "after they had fasted for at least 8 hours",
+      "column": null,
+      "pattern": "after they had fasted for at least 8 hours"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The reference people were admitted only with glucose below 7.0, total cholesterol below 5.2, triglycerides below 1.7, LDL below 3.4 and HDL of 1.0 mmol/L or more: the upper limits of these tests are bounded by the entry limits.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Subjects met the following criteria: GluG <7.0 mmol/L, TC <5.2 mmol/L, TG <1.7 m",
+      "column": null,
+      "pattern": "Subjects met the following criteria: GluG <7\\.0 mmol/L, TC <5\\.2 mmol/L, TG <1\\.7 mmol/L, HDLC ≥1\\.0 mmol/L, and LDLC <3\\.4 mmol/L were included"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The authors say that other laboratories can use the intervals after appropriate validation; all samples were measured in one laboratory on one analyser.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "After appropriate validation, these established RIs can be employed by other cli",
+      "column": null,
+      "pattern": "After appropriate validation, these established RIs can be employed by other clinical laboratories"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "people",
+     "words": "The interval is for one group of cities of the study; the study found that glucose differs between cities.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "region-related differences in three analytes (sd-LDLC, GluG, and ApoA1)",
+      "column": null,
+      "pattern": "region-related differences in three analytes \\(sd-LDLC, GluG, and ApoA1\\)"
+     }
+    }
+   ]
   },
   {
    "id": "fasting-glucose.china-cardiometabolic-2024.ri.north-two-other-cities.all-45-59",
@@ -1467,7 +2195,62 @@
     "row": "Analyte=GluG (mmol/L); Area=-Two other cities; Sex=M + F; Age (years)=45–59",
     "column": "low=LL; high=UL",
     "pattern": null
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Blood taken after a fast of at least 8 hours.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "after they had fasted for at least 8 hours",
+      "column": null,
+      "pattern": "after they had fasted for at least 8 hours"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The reference people were admitted only with glucose below 7.0, total cholesterol below 5.2, triglycerides below 1.7, LDL below 3.4 and HDL of 1.0 mmol/L or more: the upper limits of these tests are bounded by the entry limits.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Subjects met the following criteria: GluG <7.0 mmol/L, TC <5.2 mmol/L, TG <1.7 m",
+      "column": null,
+      "pattern": "Subjects met the following criteria: GluG <7\\.0 mmol/L, TC <5\\.2 mmol/L, TG <1\\.7 mmol/L, HDLC ≥1\\.0 mmol/L, and LDLC <3\\.4 mmol/L were included"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The authors say that other laboratories can use the intervals after appropriate validation; all samples were measured in one laboratory on one analyser.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "After appropriate validation, these established RIs can be employed by other cli",
+      "column": null,
+      "pattern": "After appropriate validation, these established RIs can be employed by other clinical laboratories"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "people",
+     "words": "The interval is for one group of cities of the study; the study found that glucose differs between cities.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "region-related differences in three analytes (sd-LDLC, GluG, and ApoA1)",
+      "column": null,
+      "pattern": "region-related differences in three analytes \\(sd-LDLC, GluG, and ApoA1\\)"
+     }
+    }
+   ]
   },
   {
    "id": "fasting-glucose.china-cardiometabolic-2024.ri.north-two-other-cities.all-60-74",
@@ -1481,7 +2264,62 @@
     "row": "Analyte=GluG (mmol/L); Area=-Two other cities; Sex=M + F; Age (years)=60–74",
     "column": "low=LL; high=UL",
     "pattern": null
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Blood taken after a fast of at least 8 hours.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "after they had fasted for at least 8 hours",
+      "column": null,
+      "pattern": "after they had fasted for at least 8 hours"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The reference people were admitted only with glucose below 7.0, total cholesterol below 5.2, triglycerides below 1.7, LDL below 3.4 and HDL of 1.0 mmol/L or more: the upper limits of these tests are bounded by the entry limits.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Subjects met the following criteria: GluG <7.0 mmol/L, TC <5.2 mmol/L, TG <1.7 m",
+      "column": null,
+      "pattern": "Subjects met the following criteria: GluG <7\\.0 mmol/L, TC <5\\.2 mmol/L, TG <1\\.7 mmol/L, HDLC ≥1\\.0 mmol/L, and LDLC <3\\.4 mmol/L were included"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The authors say that other laboratories can use the intervals after appropriate validation; all samples were measured in one laboratory on one analyser.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "After appropriate validation, these established RIs can be employed by other cli",
+      "column": null,
+      "pattern": "After appropriate validation, these established RIs can be employed by other clinical laboratories"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "people",
+     "words": "The interval is for one group of cities of the study; the study found that glucose differs between cities.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "region-related differences in three analytes (sd-LDLC, GluG, and ApoA1)",
+      "column": null,
+      "pattern": "region-related differences in three analytes \\(sd-LDLC, GluG, and ApoA1\\)"
+     }
+    }
+   ]
   },
   {
    "id": "fasting-glucose.china-cardiometabolic-2024.ri.north-two-other-cities.all-75-90",
@@ -1495,7 +2333,62 @@
     "row": "Analyte=GluG (mmol/L); Area=-Two other cities; Sex=M + F; Age (years)=75–90",
     "column": "low=LL; high=UL",
     "pattern": null
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Blood taken after a fast of at least 8 hours.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "after they had fasted for at least 8 hours",
+      "column": null,
+      "pattern": "after they had fasted for at least 8 hours"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The reference people were admitted only with glucose below 7.0, total cholesterol below 5.2, triglycerides below 1.7, LDL below 3.4 and HDL of 1.0 mmol/L or more: the upper limits of these tests are bounded by the entry limits.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Subjects met the following criteria: GluG <7.0 mmol/L, TC <5.2 mmol/L, TG <1.7 m",
+      "column": null,
+      "pattern": "Subjects met the following criteria: GluG <7\\.0 mmol/L, TC <5\\.2 mmol/L, TG <1\\.7 mmol/L, HDLC ≥1\\.0 mmol/L, and LDLC <3\\.4 mmol/L were included"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The authors say that other laboratories can use the intervals after appropriate validation; all samples were measured in one laboratory on one analyser.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "After appropriate validation, these established RIs can be employed by other cli",
+      "column": null,
+      "pattern": "After appropriate validation, these established RIs can be employed by other clinical laboratories"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "people",
+     "words": "The interval is for one group of cities of the study; the study found that glucose differs between cities.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "region-related differences in three analytes (sd-LDLC, GluG, and ApoA1)",
+      "column": null,
+      "pattern": "region-related differences in three analytes \\(sd-LDLC, GluG, and ApoA1\\)"
+     }
+    }
+   ]
   },
   {
    "id": "fasting-glucose.china-cardiometabolic-2024.ri.nanning.all-18-29",
@@ -1509,7 +2402,62 @@
     "row": "Analyte=GluG (mmol/L); Area=-Nanning; Sex=M + F; Age (years)=18–29",
     "column": "low=LL; high=UL",
     "pattern": null
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Blood taken after a fast of at least 8 hours.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "after they had fasted for at least 8 hours",
+      "column": null,
+      "pattern": "after they had fasted for at least 8 hours"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The reference people were admitted only with glucose below 7.0, total cholesterol below 5.2, triglycerides below 1.7, LDL below 3.4 and HDL of 1.0 mmol/L or more: the upper limits of these tests are bounded by the entry limits.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Subjects met the following criteria: GluG <7.0 mmol/L, TC <5.2 mmol/L, TG <1.7 m",
+      "column": null,
+      "pattern": "Subjects met the following criteria: GluG <7\\.0 mmol/L, TC <5\\.2 mmol/L, TG <1\\.7 mmol/L, HDLC ≥1\\.0 mmol/L, and LDLC <3\\.4 mmol/L were included"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The authors say that other laboratories can use the intervals after appropriate validation; all samples were measured in one laboratory on one analyser.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "After appropriate validation, these established RIs can be employed by other cli",
+      "column": null,
+      "pattern": "After appropriate validation, these established RIs can be employed by other clinical laboratories"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "people",
+     "words": "The interval is for one group of cities of the study; the study found that glucose differs between cities.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "region-related differences in three analytes (sd-LDLC, GluG, and ApoA1)",
+      "column": null,
+      "pattern": "region-related differences in three analytes \\(sd-LDLC, GluG, and ApoA1\\)"
+     }
+    }
+   ]
   },
   {
    "id": "fasting-glucose.china-cardiometabolic-2024.ri.nanning.all-30-44",
@@ -1523,7 +2471,62 @@
     "row": "Analyte=GluG (mmol/L); Area=-Nanning; Sex=M + F; Age (years)=30–44",
     "column": "low=LL; high=UL",
     "pattern": null
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Blood taken after a fast of at least 8 hours.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "after they had fasted for at least 8 hours",
+      "column": null,
+      "pattern": "after they had fasted for at least 8 hours"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The reference people were admitted only with glucose below 7.0, total cholesterol below 5.2, triglycerides below 1.7, LDL below 3.4 and HDL of 1.0 mmol/L or more: the upper limits of these tests are bounded by the entry limits.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Subjects met the following criteria: GluG <7.0 mmol/L, TC <5.2 mmol/L, TG <1.7 m",
+      "column": null,
+      "pattern": "Subjects met the following criteria: GluG <7\\.0 mmol/L, TC <5\\.2 mmol/L, TG <1\\.7 mmol/L, HDLC ≥1\\.0 mmol/L, and LDLC <3\\.4 mmol/L were included"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The authors say that other laboratories can use the intervals after appropriate validation; all samples were measured in one laboratory on one analyser.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "After appropriate validation, these established RIs can be employed by other cli",
+      "column": null,
+      "pattern": "After appropriate validation, these established RIs can be employed by other clinical laboratories"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "people",
+     "words": "The interval is for one group of cities of the study; the study found that glucose differs between cities.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "region-related differences in three analytes (sd-LDLC, GluG, and ApoA1)",
+      "column": null,
+      "pattern": "region-related differences in three analytes \\(sd-LDLC, GluG, and ApoA1\\)"
+     }
+    }
+   ]
   },
   {
    "id": "fasting-glucose.china-cardiometabolic-2024.ri.nanning.all-45-59",
@@ -1537,7 +2540,62 @@
     "row": "Analyte=GluG (mmol/L); Area=-Nanning; Sex=M + F; Age (years)=45–59",
     "column": "low=LL; high=UL",
     "pattern": null
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Blood taken after a fast of at least 8 hours.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "after they had fasted for at least 8 hours",
+      "column": null,
+      "pattern": "after they had fasted for at least 8 hours"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The reference people were admitted only with glucose below 7.0, total cholesterol below 5.2, triglycerides below 1.7, LDL below 3.4 and HDL of 1.0 mmol/L or more: the upper limits of these tests are bounded by the entry limits.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Subjects met the following criteria: GluG <7.0 mmol/L, TC <5.2 mmol/L, TG <1.7 m",
+      "column": null,
+      "pattern": "Subjects met the following criteria: GluG <7\\.0 mmol/L, TC <5\\.2 mmol/L, TG <1\\.7 mmol/L, HDLC ≥1\\.0 mmol/L, and LDLC <3\\.4 mmol/L were included"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The authors say that other laboratories can use the intervals after appropriate validation; all samples were measured in one laboratory on one analyser.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "After appropriate validation, these established RIs can be employed by other cli",
+      "column": null,
+      "pattern": "After appropriate validation, these established RIs can be employed by other clinical laboratories"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "people",
+     "words": "The interval is for one group of cities of the study; the study found that glucose differs between cities.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "region-related differences in three analytes (sd-LDLC, GluG, and ApoA1)",
+      "column": null,
+      "pattern": "region-related differences in three analytes \\(sd-LDLC, GluG, and ApoA1\\)"
+     }
+    }
+   ]
   },
   {
    "id": "fasting-glucose.china-cardiometabolic-2024.ri.nanning.all-60-74",
@@ -1551,7 +2609,62 @@
     "row": "Analyte=GluG (mmol/L); Area=-Nanning; Sex=M + F; Age (years)=60–74",
     "column": "low=LL; high=UL",
     "pattern": null
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Blood taken after a fast of at least 8 hours.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "after they had fasted for at least 8 hours",
+      "column": null,
+      "pattern": "after they had fasted for at least 8 hours"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The reference people were admitted only with glucose below 7.0, total cholesterol below 5.2, triglycerides below 1.7, LDL below 3.4 and HDL of 1.0 mmol/L or more: the upper limits of these tests are bounded by the entry limits.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Subjects met the following criteria: GluG <7.0 mmol/L, TC <5.2 mmol/L, TG <1.7 m",
+      "column": null,
+      "pattern": "Subjects met the following criteria: GluG <7\\.0 mmol/L, TC <5\\.2 mmol/L, TG <1\\.7 mmol/L, HDLC ≥1\\.0 mmol/L, and LDLC <3\\.4 mmol/L were included"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The authors say that other laboratories can use the intervals after appropriate validation; all samples were measured in one laboratory on one analyser.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "After appropriate validation, these established RIs can be employed by other cli",
+      "column": null,
+      "pattern": "After appropriate validation, these established RIs can be employed by other clinical laboratories"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "people",
+     "words": "The interval is for one group of cities of the study; the study found that glucose differs between cities.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "region-related differences in three analytes (sd-LDLC, GluG, and ApoA1)",
+      "column": null,
+      "pattern": "region-related differences in three analytes \\(sd-LDLC, GluG, and ApoA1\\)"
+     }
+    }
+   ]
   },
   {
    "id": "fasting-glucose.china-cardiometabolic-2024.ri.south-three-other-cities.all-18-29",
@@ -1565,7 +2678,62 @@
     "row": "Analyte=GluG (mmol/L); Area=-Three other cities; Sex=M + F; Age (years)=18–29",
     "column": "low=LL; high=UL",
     "pattern": null
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Blood taken after a fast of at least 8 hours.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "after they had fasted for at least 8 hours",
+      "column": null,
+      "pattern": "after they had fasted for at least 8 hours"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The reference people were admitted only with glucose below 7.0, total cholesterol below 5.2, triglycerides below 1.7, LDL below 3.4 and HDL of 1.0 mmol/L or more: the upper limits of these tests are bounded by the entry limits.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Subjects met the following criteria: GluG <7.0 mmol/L, TC <5.2 mmol/L, TG <1.7 m",
+      "column": null,
+      "pattern": "Subjects met the following criteria: GluG <7\\.0 mmol/L, TC <5\\.2 mmol/L, TG <1\\.7 mmol/L, HDLC ≥1\\.0 mmol/L, and LDLC <3\\.4 mmol/L were included"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The authors say that other laboratories can use the intervals after appropriate validation; all samples were measured in one laboratory on one analyser.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "After appropriate validation, these established RIs can be employed by other cli",
+      "column": null,
+      "pattern": "After appropriate validation, these established RIs can be employed by other clinical laboratories"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "people",
+     "words": "The interval is for one group of cities of the study; the study found that glucose differs between cities.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "region-related differences in three analytes (sd-LDLC, GluG, and ApoA1)",
+      "column": null,
+      "pattern": "region-related differences in three analytes \\(sd-LDLC, GluG, and ApoA1\\)"
+     }
+    }
+   ]
   },
   {
    "id": "fasting-glucose.china-cardiometabolic-2024.ri.south-three-other-cities.all-30-44",
@@ -1579,7 +2747,62 @@
     "row": "Analyte=GluG (mmol/L); Area=-Three other cities; Sex=M + F; Age (years)=30–44",
     "column": "low=LL; high=UL",
     "pattern": null
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Blood taken after a fast of at least 8 hours.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "after they had fasted for at least 8 hours",
+      "column": null,
+      "pattern": "after they had fasted for at least 8 hours"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The reference people were admitted only with glucose below 7.0, total cholesterol below 5.2, triglycerides below 1.7, LDL below 3.4 and HDL of 1.0 mmol/L or more: the upper limits of these tests are bounded by the entry limits.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Subjects met the following criteria: GluG <7.0 mmol/L, TC <5.2 mmol/L, TG <1.7 m",
+      "column": null,
+      "pattern": "Subjects met the following criteria: GluG <7\\.0 mmol/L, TC <5\\.2 mmol/L, TG <1\\.7 mmol/L, HDLC ≥1\\.0 mmol/L, and LDLC <3\\.4 mmol/L were included"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The authors say that other laboratories can use the intervals after appropriate validation; all samples were measured in one laboratory on one analyser.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "After appropriate validation, these established RIs can be employed by other cli",
+      "column": null,
+      "pattern": "After appropriate validation, these established RIs can be employed by other clinical laboratories"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "people",
+     "words": "The interval is for one group of cities of the study; the study found that glucose differs between cities.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "region-related differences in three analytes (sd-LDLC, GluG, and ApoA1)",
+      "column": null,
+      "pattern": "region-related differences in three analytes \\(sd-LDLC, GluG, and ApoA1\\)"
+     }
+    }
+   ]
   },
   {
    "id": "fasting-glucose.china-cardiometabolic-2024.ri.south-three-other-cities.all-45-59",
@@ -1593,7 +2816,62 @@
     "row": "Analyte=GluG (mmol/L); Area=-Three other cities; Sex=M + F; Age (years)=45–59",
     "column": "low=LL; high=UL",
     "pattern": null
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Blood taken after a fast of at least 8 hours.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "after they had fasted for at least 8 hours",
+      "column": null,
+      "pattern": "after they had fasted for at least 8 hours"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The reference people were admitted only with glucose below 7.0, total cholesterol below 5.2, triglycerides below 1.7, LDL below 3.4 and HDL of 1.0 mmol/L or more: the upper limits of these tests are bounded by the entry limits.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Subjects met the following criteria: GluG <7.0 mmol/L, TC <5.2 mmol/L, TG <1.7 m",
+      "column": null,
+      "pattern": "Subjects met the following criteria: GluG <7\\.0 mmol/L, TC <5\\.2 mmol/L, TG <1\\.7 mmol/L, HDLC ≥1\\.0 mmol/L, and LDLC <3\\.4 mmol/L were included"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The authors say that other laboratories can use the intervals after appropriate validation; all samples were measured in one laboratory on one analyser.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "After appropriate validation, these established RIs can be employed by other cli",
+      "column": null,
+      "pattern": "After appropriate validation, these established RIs can be employed by other clinical laboratories"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "people",
+     "words": "The interval is for one group of cities of the study; the study found that glucose differs between cities.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "region-related differences in three analytes (sd-LDLC, GluG, and ApoA1)",
+      "column": null,
+      "pattern": "region-related differences in three analytes \\(sd-LDLC, GluG, and ApoA1\\)"
+     }
+    }
+   ]
   },
   {
    "id": "fasting-glucose.china-cardiometabolic-2024.ri.south-three-other-cities.all-60-74",
@@ -1607,7 +2885,62 @@
     "row": "Analyte=GluG (mmol/L); Area=-Three other cities; Sex=M + F; Age (years)=60–74",
     "column": "low=LL; high=UL",
     "pattern": null
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Blood taken after a fast of at least 8 hours.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "after they had fasted for at least 8 hours",
+      "column": null,
+      "pattern": "after they had fasted for at least 8 hours"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The reference people were admitted only with glucose below 7.0, total cholesterol below 5.2, triglycerides below 1.7, LDL below 3.4 and HDL of 1.0 mmol/L or more: the upper limits of these tests are bounded by the entry limits.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Subjects met the following criteria: GluG <7.0 mmol/L, TC <5.2 mmol/L, TG <1.7 m",
+      "column": null,
+      "pattern": "Subjects met the following criteria: GluG <7\\.0 mmol/L, TC <5\\.2 mmol/L, TG <1\\.7 mmol/L, HDLC ≥1\\.0 mmol/L, and LDLC <3\\.4 mmol/L were included"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The authors say that other laboratories can use the intervals after appropriate validation; all samples were measured in one laboratory on one analyser.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "After appropriate validation, these established RIs can be employed by other cli",
+      "column": null,
+      "pattern": "After appropriate validation, these established RIs can be employed by other clinical laboratories"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "people",
+     "words": "The interval is for one group of cities of the study; the study found that glucose differs between cities.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "region-related differences in three analytes (sd-LDLC, GluG, and ApoA1)",
+      "column": null,
+      "pattern": "region-related differences in three analytes \\(sd-LDLC, GluG, and ApoA1\\)"
+     }
+    }
+   ]
   },
   {
    "id": "fasting-glucose.china-cardiometabolic-2024.ri.south-three-other-cities.all-75-90",
@@ -1621,7 +2954,62 @@
     "row": "Analyte=GluG (mmol/L); Area=-Three other cities; Sex=M + F; Age (years)=75–90",
     "column": "low=LL; high=UL",
     "pattern": null
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Blood taken after a fast of at least 8 hours.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "after they had fasted for at least 8 hours",
+      "column": null,
+      "pattern": "after they had fasted for at least 8 hours"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The reference people were admitted only with glucose below 7.0, total cholesterol below 5.2, triglycerides below 1.7, LDL below 3.4 and HDL of 1.0 mmol/L or more: the upper limits of these tests are bounded by the entry limits.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Subjects met the following criteria: GluG <7.0 mmol/L, TC <5.2 mmol/L, TG <1.7 m",
+      "column": null,
+      "pattern": "Subjects met the following criteria: GluG <7\\.0 mmol/L, TC <5\\.2 mmol/L, TG <1\\.7 mmol/L, HDLC ≥1\\.0 mmol/L, and LDLC <3\\.4 mmol/L were included"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The authors say that other laboratories can use the intervals after appropriate validation; all samples were measured in one laboratory on one analyser.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "After appropriate validation, these established RIs can be employed by other cli",
+      "column": null,
+      "pattern": "After appropriate validation, these established RIs can be employed by other clinical laboratories"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "people",
+     "words": "The interval is for one group of cities of the study; the study found that glucose differs between cities.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "region-related differences in three analytes (sd-LDLC, GluG, and ApoA1)",
+      "column": null,
+      "pattern": "region-related differences in three analytes \\(sd-LDLC, GluG, and ApoA1\\)"
+     }
+    }
+   ]
   }
  ],
  "proofs": [
@@ -1867,6 +3255,7 @@
   "traceability": "The article names no reference method and no reference material. It says that accuracy came from external quality assessment schemes of the Chinese National Center for Clinical Laboratories. So assay.traceable_to is null.",
   "type of source": "primary_study: people of seven hospitals, all samples measured in one laboratory on one analyser; the article says other laboratories may use the intervals after appropriate validation.",
   "not written": "Fasting glucose, Nanning, 75 to 90 years: the upper limit is printed as a dash (N 38). Rows LpA and LpAII: see the search note. sd-LDLC, ApoA1 and homocysteine are not in the first set. Tables 4 and 5 (every test by region, sex and age, with 90% confidence limits) are not read yet; some of their cells are misprinted, for example '1.43 (1.27–1.500'.",
-  "n_total of HDL cholesterol and glucose": "null: table 6 prints N for each row only."
+  "n_total of HDL cholesterol and glucose": "null: table 6 prints N for each row only.",
+  "notes of the tables and sentences around the numbers": "The notes under each table, the sentence before and after each number and the warnings of the document were read on 2 January 2027; what they say is in use_notes of each row."
  }
 }

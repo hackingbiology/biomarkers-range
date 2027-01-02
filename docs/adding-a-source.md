@@ -38,7 +38,7 @@ A site that refuses programs (its `robots.txt`, or an answer 401, 403, 429, 451)
 ```
 
 - `defaults`: keys given to every row. `ages`: named age bands, so that a row or a stratum can say `"age": "adults"`.
-- A row: `id`, `measure_id`, `kind`, `kind_source_label`, `locator`, and `cohort_id` with `stratum_id` (sex and age then come from the stratum) or `sex` and `age`. Also `unit`, `context`, `stage`, `stated_by`, `endpoint`, `quote`, `note`. An unknown key is refused.
+- A row: `id`, `measure_id`, `kind`, `kind_source_label`, `purpose`, `use_notes`, `locator`, and `cohort_id` with `stratum_id` (sex and age then come from the stratum) or `sex` and `age`. Also `unit`, `context`, `stage`, `stated_by`, `endpoint`, `quote`, `note`. An unknown key is refused.
 - The id is `<measure>.<source>.<kind short>.<stratum>`. Kind short: `ri`, `dl`, `tt`, `cl`, `pp`, `ctx`, `ar`, `oa`, `so`.
 - `notes` is free text for the next person: where you read each fact, what you did not read, what is in doubt.
 
@@ -80,7 +80,8 @@ Use `pdf_cell` when the table comes out as lines with columns. When `pdftotext` 
 
 Sample size, ages, selection, fasting, specimen, assay and traceability decide the gate TRANSFER. Read them in the text.
 
-- A number of a cohort (`n_total`, `n` of a stratum, years) is not typed: write `{"locator": {...}, "as": "integer"}` and the program reads it. `"as": "fraction_of_100"` turns a printed 2.5th percentile into `0.025` for `quantile_low`.
+- A number of a cohort (`n_total`, `n` of a stratum, years) is not typed: write `{"locator": {...}, "as": "integer"}` and the program reads it. `"as": "fraction_of_100"` turns a printed 2.5th percentile into `0.025` for `quantile_low`. When the text layer breaks a number after its point ("2. 5"), add `"join": true`: the pieces are joined and nothing else changes.
+- Read the annexes of a standard: the people, the selection, fasting, the percentiles and the traceability are usually there (WS/T 404.5 and 404.9).
 - Words (`health_definition`, `exclusions`, `assay`) are yours, short and plain. For each fact they rest on, add a line to `proofs`: a locator that must find the sentence. A proof that is not found is reported like a refused row.
 - What the source does not say is `not_reported` or `null`. Never a usual value, never "adult", never a sample size from memory.
 - `assay.traceable_to` is set only when the source names the reference method or material, or says that the values hold across methods.
@@ -97,6 +98,65 @@ A guideline measured no reference people. Still write a cohort: the people it sp
 - **Specimen** (D-27). A limit of a guideline names the test, not the tube: write the specimen only if the document names it, else `not_reported`. Glucose is the exception that matters: plasma, whole blood and capillary blood give other numbers, so say which one the document means and prove it.
 - **Steps before a disease.** When the document names them (impaired fasting glucose, mild anaemia, grey zone), write one row for each step with `stage`: the name as printed, the order, and `stage_kind`. Use `band_of_a_scale` when the document does not say which step is a disease.
 - Examples: `who-haemoglobin-cutoffs-2024.json` (steps of anaemia; children named without a sex), `kdigo-ckd-2024.json` (adults and children: age `all`, sex `all` by D-26; urine stated elsewhere in the document), `who-diabetes-diagnosis-2006.json` (a table that names no people: `not_reported`; venous plasma), `ada-diagnosis.json` (a page that names nobody).
+
+### Purpose and use notes: the conditions printed around a number
+
+A second reading of 253 rows found every number right and 163 rows without a condition that the document prints nearby ([DECISIONS](DECISIONS.md) D-36). So every row says two more things, and a row without them is refused.
+
+**Before you write a row, read:** the title and the notes under the table, the sentence before the number and the one after, the definition of the people, and the warnings of the document itself. Say in `notes` of the file that you read them, also when there are none.
+
+- **`purpose`**: what the document uses the limit for.
+
+| Purpose | When | Example |
+|---|---|---|
+| `reference` | where a reference population falls | a reference interval of a standard |
+| `diagnosis` | it names a disease | diabetes, anaemia |
+| `classification` | a band of a scale that is not by itself a disease | "normal", "prediabetes", GFR category, "borderline high" |
+| `risk` | it marks a higher risk | Lp(a) rule-in, risk of iron overload |
+| `goal` | what a treatment aims at | LDL goal by risk group |
+| `screening` | whom to test further | |
+| `syndrome_criterion` | one of the signs that make up a syndrome | a criterion of MASLD or of the metabolic syndrome |
+| `laboratory_flag` | the laboratory marks the result | flags of a laboratory report |
+| `referral` | send to a specialist | LDL above the limit of suspected familial hypercholesterolaemia |
+| `urgent_action` | the value asks for urgent action; the only purpose with which a `critical_limit` answers | triglycerides above the limit given for the risk of acute pancreatitis |
+
+`syndrome_criterion`, `laboratory_flag` and `referral` never answer a general question. A `critical_limit` is only a value that asks for urgent action; "refer to a clinic" is a `decision_limit` with the purpose `referral`.
+
+- **`use_notes`**: a list, empty when you read and found nothing. Each note is `{"type", "of", "words", "locator"}`:
+
+| Type | Use it for |
+|---|---|
+| `only_for` | the value holds only for these people or this situation; say `of`: `disease`, `syndrome`, `risk_group`, `people`, `situation`, `other` |
+| `not_for` | it does not hold for them (pregnancy, children); say `of` |
+| `adjust_for` | the result is changed first (altitude, smoking) |
+| `confirm_with` | it needs a second test, or another sign |
+| `lasting` | it counts only when it lasts a stated time |
+| `together_with` | it is read together with another value or condition |
+| `warning` | what the document itself warns of: two wordings of one limit, a doubtful unit, "not a goal", limits that differ between methods |
+
+- `words` are short, yours, and **positive**: "pregnant women" under `not_for`, never "not pregnant". The program refuses not, no, non, never, without, except. The same holds for the words of a `context`: write `pregnant` or `fasting` with `"negated": true`.
+- `locator` is the place of the words in the file, found once, like every locator. When the condition is in the cell or the sentence of the row itself, give the locator of the row.
+- `only_for` a disease or a syndrome stops the general answer. `only_for` a risk group makes the answer one "by situation". So do not write the screening rule of a recommendation as a condition of a limit that the document prints without it (USPSTF: the age and the weight say whom to screen).
+- When the document writes a limit in two ways (`>50` in one sentence, `≥50` in another; `≥1.7 mmol/L (>150 mg/dl)`), keep the sign at the place the row reads and add a `warning` with the place of the other wording.
+- A reference interval of lipids is not a goal: when the document says so, or names decision limits beside it, add the `warning`.
+
+### Ages and people, as printed
+
+- "Adults", "children", "older persons" without a number are stored as that word: `"age": {"state": "adults", ...}` with the numbers null (D-30). Never 18, never 65.
+- Ages in bands of whole years that follow each other (12–14, 15–65; 20~59 岁, 60~79 岁) are `"unit": "completed_years"`: "12 to 14" holds until the 15th birthday (D-39).
+- A value for adults and another for children are two rows.
+- A report signed by bodies of two regions has `"issuer_region": "JOINT"` and the regions in `jurisdiction`; it answers for those, not for the world (D-38).
+- A summary by the authors, or a copy of an official file on another site, says so in `relations` of the source: `summary_of` or `copy_of`. The target is the original, or the source itself when the original has no record (D-31).
+- A document that takes its limits from another one of the same independence cluster says so in `relations`: `derived_from`, `adopts`, `quotes`, `translates`, or `shares_issuer` when one body signs both. The first one answers and this one is listed as repeating it (D-40).
+- Two records of the same paper share their `independence_cluster`. So does a document that repeats the limits of another body (USPSTF and the ADA).
+
+### When a second reading finds something
+
+The findings are in `data/audits/<source>.jsonl`, one line for each row and remark. For each line with the status `open`:
+
+1. Open the document at the place. The second reader can be wrong.
+2. If the remark is right: correct the extraction file, run `extract.py read <source> --revise` so that a new revision results, and set the line to `confirmed_error` with the reason.
+3. If it is wrong: do not change the row. Set the line to `dismissed` with the `place` where you read again and the `reason`.
 
 ### Rows of the old catalog
 
@@ -119,6 +179,8 @@ For each marker, region and kind that you looked for: `{"measure_id", "region", 
 ## Changing something later
 
 - `read` never changes a stored row by itself. If your file now gives something else, it says `CHANGED`. `read --revise` writes a new revision and keeps the old one as `superseded`. `read --rewrite` replaces, and is only for rows that were never committed.
+- A row that is refused this time stays stored as it was, with its revision; `--check` reports it until the extraction file is right again.
+- A source record that `scripts/migrate.py` writes (`data/sources/legacy.jsonl`) cannot be corrected from the extraction file. Write the facts in `notes` under `source record` and tell the owner of the migration.
 - If the file at the address changed, `fetch` says `FILE CHANGED` and keeps the recorded copy. Look at the new file (`.cache/<source>.changed.*`), then `fetch --accept-new-file`, write the new `artifact_id`, and `read --revise`.
 - One extraction file has one artifact. A source with two files needs a second source id for now; give both the same `independence_cluster` (see the two WHO documents on diabetes).
 - When the official address of a file is not found and you read a copy on another site, say so in `notes` and in the search, and do not call it the official file.

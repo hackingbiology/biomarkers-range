@@ -93,7 +93,23 @@
     "row": "serum 25(OH)D concentrations, increased risk of adverse musculoskeletal health outcomes",
     "column": null,
     "pattern": "The Panel considered that at serum 25\\(OH\\)D concentrations (?P<high_sign>below) (?P<high>[0-9.]+) (?P<unit>nmol/L), there is evidence for an increased risk of adverse musculoskeletal health outcomes for adults, infants and children"
-   }
+   },
+   "purpose": "risk",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The Panel used this concentration as the target for setting dietary reference values, for all age and sex groups, on the condition that the intake of calcium is adequate.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "is a suitable target value for all age and sex groups, assuming that intakes of ",
+      "column": null,
+      "pattern": "is a suitable target value for all age and sex groups, assuming that intakes of interreacting nutrients"
+     }
+    }
+   ]
   }
  ],
  "proofs": [
@@ -154,6 +170,8 @@
   "kind": "decision_limit with a step 'increased risk': EFSA states evidence of risk below the value; it gives no advice to a person.",
   "in force": "The opinion of 2023 is the latest EFSA opinion on the upper level of vitamin D that a title search of Europe PMC found on 2027-01-02.",
   "not written": "The upper intake levels themselves are intakes in micrograms a day, not values of a blood test. The opinion was not read for a serum concentration linked with harm.",
-  "secondary document": "The row is EFSA's own later account of its opinion of 2016 (source efsa-vitamin-d-drv-2016), which could not be fetched: relation summary_of (DECISIONS D-31)."
- }
+  "secondary document": "The row is EFSA's own later account of its opinion of 2016 (source efsa-vitamin-d-drv-2016), which could not be fetched: relation summary_of (DECISIONS D-31).",
+  "notes of the tables and sentences around the numbers": "The notes under each table, the sentence before and after each number and the warnings of the document were read on 2 January 2027; what they say is in use_notes of each row."
+ },
+ "defaults": {}
 }

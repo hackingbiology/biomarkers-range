@@ -117,7 +117,23 @@
     "row": "People with fasting plasma glucose values",
     "column": null,
     "pattern": "People with fasting plasma glucose values of (?P<low_sign>≥) (?P<low>[0-9.]+) (?P<unit>mmol/L) \\([0-9]+ mg/dl\\), 2-h post-load plasma glucose"
-   }
+   },
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "confirm_with",
+     "of": null,
+     "words": "In a person free of symptoms a raised value is measured again, preferably with the same test, on another day.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 8,
+      "table": null,
+      "row": "If elevated values are detected in asymptomatic people, repeat testing, preferab",
+      "column": null,
+      "pattern": "If elevated values are detected in asymptomatic people, repeat testing, preferably with the same test, is recommended"
+     }
+    }
+   ]
   },
   {
    "id": "hba1c.who-diabetes-classification-2019.dl.diabetes",
@@ -130,7 +146,23 @@
     "row": "People with HbA1c",
     "column": null,
     "pattern": "People with fasting plasma glucose values of .{0,120}?HbA1c (?P<low_sign>≥) (?P<low>[0-9.]+)(?P<unit>%) \\([0-9]+ mmol/mol\\); or a random blood glucose"
-   }
+   },
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "confirm_with",
+     "of": null,
+     "words": "In a person free of symptoms a raised value is measured again, preferably with the same test, on another day.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 8,
+      "table": null,
+      "row": "If elevated values are detected in asymptomatic people, repeat testing, preferab",
+      "column": null,
+      "pattern": "If elevated values are detected in asymptomatic people, repeat testing, preferably with the same test, is recommended"
+     }
+    }
+   ]
   },
   {
    "id": "hba1c.who-diabetes-classification-2019.dl.diabetes.ifcc",
@@ -143,7 +175,23 @@
     "row": "Diagnostic criteria for diabetes: Hba1c",
     "column": null,
     "pattern": "Diagnostic criteria for diabetes: fasting plasma glucose ≥ [0-9.]+ mmol/L or 2-hour post-load plasma glucose ≥ [0-9.]+ mmol/L or Hba1c (?P<low_sign>≥) (?P<low>[0-9]+) (?P<unit>mmol/mol)"
-   }
+   },
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "confirm_with",
+     "of": null,
+     "words": "In a person free of symptoms a raised value is measured again, preferably with the same test, on another day.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 8,
+      "table": null,
+      "row": "If elevated values are detected in asymptomatic people, repeat testing, preferab",
+      "column": null,
+      "pattern": "If elevated values are detected in asymptomatic people, repeat testing, preferably with the same test, is recommended"
+     }
+    }
+   ]
   }
  ],
  "proofs": [
@@ -205,7 +253,8 @@
   "people": "The sentence begins 'People with …': sex all with SEX_NOT_SPLIT_BY_SOURCE (D-26). No age is stated.",
   "specimen": "Fasting plasma glucose: plasma. For HbA1c no specimen is named.",
   "not found here": "A step before diabetes for HbA1c: this document gives none. The page of the WHO report of 2011 on HbA1c answered 404 to the program.",
-  "version in force": "Not checked whether a later WHO document replaced it: status unknown."
+  "version in force": "Not checked whether a later WHO document replaced it: status unknown.",
+  "notes of the tables and sentences around the numbers": "The notes under each table, the sentence before and after each number and the warnings of the document were read on 2 January 2027; what they say is in use_notes of each row."
  },
  "artifact_id": "who-diabetes-classification-2019@1aafed8dbb3b"
 }

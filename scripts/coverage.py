@@ -128,7 +128,8 @@ def overview(marker_list, cells, regions):
                 "marker_id": marker["id"], "region": region, "state": state,
                 "reason": None if state in RESULT else main_reason(mine, state),
                 "kinds_with_result": with_result,
-                "kinds": {kind: sorted({summary_state([c["state"]]) for c in mine if c["kind"] == kind and c["state"] in FULL + CONDITIONAL + ("conflict",)}) for kind in with_result},
+                "kinds": {kind: sorted({summary_state([c["state"]]) for c in mine if c["kind"] == kind and c["state"] in FULL + CONDITIONAL + ("conflict",)})
+                          for kind in sorted({c["kind"] for c in mine if c["state"] in FULL + CONDITIONAL + ("conflict",)})},
                 "conditions": sorted(set(conditions), key=conditions.index) if state == "conditional" else [], "scopes": len(mine), "by_state": tally(states),
                 "clusters_eligible": max((c["clusters_eligible"] for c in mine), default=0),
             })
@@ -210,7 +211,8 @@ def evidence_counts(rows, first_ids, voices, clusters):
 def source_rows(sources, artifacts, rows):
     return [{"id": s["id"], "redistribution": s["rights"]["redistribution"], "status": s["status"],
              "artifacts": sum(1 for a in artifacts if a["source_id"] == s["id"]),
-             "rows": sum(1 for r in rows if r["source_id"] == s["id"])} for s in sources]
+             "rows": sum(1 for r in rows if r["source_id"] == s["id"]),
+             "rows_verified": sum(1 for r in rows if r["source_id"] == s["id"] and r["status"] in VERIFIED)} for s in sources]
 
 
 def method_state(root, rules):
@@ -230,10 +232,17 @@ def audit_counts(rows, audits):
     verified = {(r["id"], r["revision"]) for r in rows if r["status"] in VERIFIED}
     mine = [a for a in audits if (a["evidence_id"], a["revision"]) in verified]
     stopped = {(a["evidence_id"], a["revision"]) for a in mine if decide.gates.audit_finding(a)}
+    read = {(a["evidence_id"], a["revision"]) for a in mine}
+    # a remark on an older revision does not stop the present one, and does not count as a reading of it
+    older = {a["evidence_id"] for a in audits} & {key[0] for key in verified - read}
+    state = {key[0]: "remark" if key in stopped else "read" for key in read}
+    state.update({evidence_id: "older_revision" for evidence_id in older})
     return {
         "of": len(verified), "what": "evidence rows found again by a program; a row is read a second time when data/audits/ holds a line for its present revision",
         "rows_read": len({(a["evidence_id"], a["revision"]) for a in mine}), "rows_stopped": len(stopped),
+        "rows_changed_since": len(older),
         "remarks": tally((a["status"] for a in mine), ("open", "confirmed_error", "dismissed", "no_finding")),
+        "rows": dict(sorted(state.items())),
     }
 
 
@@ -297,6 +306,9 @@ def coverage(data=None):
                       "by_through": {key: tally(r["status"] for r in old if r["through"] == key) for key in sorted({r["through"] for r in old})}},
         "method": method,
         "audits": audit_counts(rows, audits),
+        "measures": [{"id": m["id"], "name": m["name"], "priority": m["priority"], "first_set": m["first_set"],
+                      "rows": sum(1 for r in rows if r["measure_id"] == m["id"]),
+                      "rows_verified": sum(1 for r in rows if r["measure_id"] == m["id"] and r["status"] in VERIFIED)} for m in measures],
         "panels": read_json(root / "measures" / "panels.json", {}),
         "reason_words": {code: words.get(code) for code in sorted(used)},
         "rules_version": rules.get("version"),

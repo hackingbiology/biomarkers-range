@@ -46,9 +46,9 @@
    "context": [
     {
      "type": "fasting",
-     "code": "non-fasting",
-     "words": "Non-fasting",
-     "negated": false
+     "code": "fasting",
+     "words": "fasting",
+     "negated": true
     }
    ],
    "locator": {
@@ -58,7 +58,49 @@
     "row": "Table 5, Triglycerides, Non-fasting, mmol/L",
     "column": null,
     "pattern": "mmol/L mg/dL a g/L Triglycerides b (?P<low_sign>≥)(?P<low>[0-9.]+) [≥≤][0-9.]+ [≥≤][0-9.]+ [≥≤][0-9.]+ [≥≤][0-9.]+ [≥≤][0-9.]+ Total cholesterol"
-   }
+   },
+   "purpose": "laboratory_flag",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The flags are built on desirable values for people at moderate risk only; the laboratory cannot know the risk of the person.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "based on desirable concentration cut-points for moderate risk only",
+      "column": null,
+      "pattern": "based on desirable concentration cut-points for moderate risk only"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "For people at high and very high risk the flag is in some cases higher than the desirable value.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "These values for flagging in laboratory reports are in some instances higher tha",
+      "column": null,
+      "pattern": "These values for flagging in laboratory reports are in some instances higher than corresponding to recommended desirable values in high and very high risk"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The cut-point supposes an assay corrected for endogenous glycerol; most laboratories measure triglycerides with the glycerol included.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Triglyceride cut-points based on assays with correction for endogenous glycerol",
+      "column": null,
+      "pattern": "Triglyceride cut-points based on assays with correction for endogenous glycerol"
+     }
+    }
+   ]
   },
   {
    "id": "triglycerides.eas-eflm-lipid-profile-2016.dl.flag-fasting",
@@ -82,7 +124,49 @@
     "row": "Table 5, Triglycerides, Fasting, mmol/L",
     "column": null,
     "pattern": "mmol/L mg/dL a g/L Triglycerides b [≥≤][0-9.]+ [≥≤][0-9.]+ [≥≤][0-9.]+ (?P<low_sign>≥)(?P<low>[0-9.]+) [≥≤][0-9.]+ [≥≤][0-9.]+ Total cholesterol"
-   }
+   },
+   "purpose": "laboratory_flag",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The flags are built on desirable values for people at moderate risk only; the laboratory cannot know the risk of the person.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "based on desirable concentration cut-points for moderate risk only",
+      "column": null,
+      "pattern": "based on desirable concentration cut-points for moderate risk only"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "For people at high and very high risk the flag is in some cases higher than the desirable value.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "These values for flagging in laboratory reports are in some instances higher tha",
+      "column": null,
+      "pattern": "These values for flagging in laboratory reports are in some instances higher than corresponding to recommended desirable values in high and very high risk"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The cut-point supposes an assay corrected for endogenous glycerol; most laboratories measure triglycerides with the glycerol included.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Triglyceride cut-points based on assays with correction for endogenous glycerol",
+      "column": null,
+      "pattern": "Triglyceride cut-points based on assays with correction for endogenous glycerol"
+     }
+    }
+   ]
   },
   {
    "id": "ldl-cholesterol.eas-eflm-lipid-profile-2016.dl.flag-non-fasting",
@@ -94,9 +178,9 @@
    "context": [
     {
      "type": "fasting",
-     "code": "non-fasting",
-     "words": "Non-fasting",
-     "negated": false
+     "code": "fasting",
+     "words": "fasting",
+     "negated": true
     }
    ],
    "locator": {
@@ -106,7 +190,36 @@
     "row": "Table 5, LDL cholesterol, Non-fasting, mmol/L",
     "column": null,
     "pattern": "LDL cholesterol (?P<low_sign>≥)(?P<low>[0-9.]+) [≥≤][0-9.]+ [≥≤][0-9.]+ [≥≤][0-9.]+ [≥≤][0-9.]+ [≥≤][0-9.]+ Remnant cholesterol"
-   }
+   },
+   "purpose": "laboratory_flag",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The flags are built on desirable values for people at moderate risk only; the laboratory cannot know the risk of the person.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "based on desirable concentration cut-points for moderate risk only",
+      "column": null,
+      "pattern": "based on desirable concentration cut-points for moderate risk only"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "For people at high and very high risk the flag is in some cases higher than the desirable value.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "These values for flagging in laboratory reports are in some instances higher tha",
+      "column": null,
+      "pattern": "These values for flagging in laboratory reports are in some instances higher than corresponding to recommended desirable values in high and very high risk"
+     }
+    }
+   ]
   },
   {
    "id": "ldl-cholesterol.eas-eflm-lipid-profile-2016.dl.flag-fasting",
@@ -130,7 +243,36 @@
     "row": "Table 5, LDL cholesterol, Fasting, mmol/L",
     "column": null,
     "pattern": "LDL cholesterol [≥≤][0-9.]+ [≥≤][0-9.]+ [≥≤][0-9.]+ (?P<low_sign>≥)(?P<low>[0-9.]+) [≥≤][0-9.]+ [≥≤][0-9.]+ Remnant cholesterol"
-   }
+   },
+   "purpose": "laboratory_flag",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The flags are built on desirable values for people at moderate risk only; the laboratory cannot know the risk of the person.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "based on desirable concentration cut-points for moderate risk only",
+      "column": null,
+      "pattern": "based on desirable concentration cut-points for moderate risk only"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "For people at high and very high risk the flag is in some cases higher than the desirable value.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "These values for flagging in laboratory reports are in some instances higher tha",
+      "column": null,
+      "pattern": "These values for flagging in laboratory reports are in some instances higher than corresponding to recommended desirable values in high and very high risk"
+     }
+    }
+   ]
   },
   {
    "id": "hdl-cholesterol.eas-eflm-lipid-profile-2016.dl.flag-non-fasting",
@@ -142,9 +284,9 @@
    "context": [
     {
      "type": "fasting",
-     "code": "non-fasting",
-     "words": "Non-fasting",
-     "negated": false
+     "code": "fasting",
+     "words": "fasting",
+     "negated": true
     }
    ],
    "locator": {
@@ -154,7 +296,49 @@
     "row": "Table 5, HDL cholesterol, Non-fasting, mmol/L",
     "column": null,
     "pattern": "HDL cholesterol g (?P<high_sign>≤)(?P<high>[0-9.]+) [≥≤][0-9.]+ [≥≤][0-9.]+ [≥≤][0-9.]+ [≥≤][0-9.]+ [≥≤][0-9.]+ Apolipoprotein A1"
-   }
+   },
+   "purpose": "laboratory_flag",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The flags are built on desirable values for people at moderate risk only; the laboratory cannot know the risk of the person.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "based on desirable concentration cut-points for moderate risk only",
+      "column": null,
+      "pattern": "based on desirable concentration cut-points for moderate risk only"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "For people at high and very high risk the flag is in some cases higher than the desirable value.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "These values for flagging in laboratory reports are in some instances higher tha",
+      "column": null,
+      "pattern": "These values for flagging in laboratory reports are in some instances higher than corresponding to recommended desirable values in high and very high risk"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The statement allows cut-points by sex for HDL cholesterol.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Sex-specific cut-points can be used for HDL cholesterol",
+      "column": null,
+      "pattern": "Sex-specific cut-points can be used for HDL cholesterol"
+     }
+    }
+   ]
   },
   {
    "id": "hdl-cholesterol.eas-eflm-lipid-profile-2016.dl.flag-fasting",
@@ -178,7 +362,49 @@
     "row": "Table 5, HDL cholesterol, Fasting, mmol/L",
     "column": null,
     "pattern": "HDL cholesterol g [≥≤][0-9.]+ [≥≤][0-9.]+ [≥≤][0-9.]+ (?P<high_sign>≤)(?P<high>[0-9.]+) [≥≤][0-9.]+ [≥≤][0-9.]+ Apolipoprotein A1"
-   }
+   },
+   "purpose": "laboratory_flag",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The flags are built on desirable values for people at moderate risk only; the laboratory cannot know the risk of the person.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "based on desirable concentration cut-points for moderate risk only",
+      "column": null,
+      "pattern": "based on desirable concentration cut-points for moderate risk only"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "For people at high and very high risk the flag is in some cases higher than the desirable value.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "These values for flagging in laboratory reports are in some instances higher tha",
+      "column": null,
+      "pattern": "These values for flagging in laboratory reports are in some instances higher than corresponding to recommended desirable values in high and very high risk"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The statement allows cut-points by sex for HDL cholesterol.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Sex-specific cut-points can be used for HDL cholesterol",
+      "column": null,
+      "pattern": "Sex-specific cut-points can be used for HDL cholesterol"
+     }
+    }
+   ]
   },
   {
    "id": "apob.eas-eflm-lipid-profile-2016.dl.flag-non-fasting",
@@ -190,9 +416,9 @@
    "context": [
     {
      "type": "fasting",
-     "code": "non-fasting",
-     "words": "Non-fasting",
-     "negated": false
+     "code": "fasting",
+     "words": "fasting",
+     "negated": true
     }
    ],
    "locator": {
@@ -202,7 +428,36 @@
     "row": "Table 5, Apolipoprotein B, Non-fasting, g/L",
     "column": null,
     "pattern": "Apolipoprotein B [≥≤][0-9.]+ (?P<low_sign>≥)(?P<low>[0-9.]+) [≥≤][0-9.]+ [≥≤][0-9.]+ HDL cholesterol g"
-   }
+   },
+   "purpose": "laboratory_flag",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The flags are built on desirable values for people at moderate risk only; the laboratory cannot know the risk of the person.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "based on desirable concentration cut-points for moderate risk only",
+      "column": null,
+      "pattern": "based on desirable concentration cut-points for moderate risk only"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "For people at high and very high risk the flag is in some cases higher than the desirable value.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "These values for flagging in laboratory reports are in some instances higher tha",
+      "column": null,
+      "pattern": "These values for flagging in laboratory reports are in some instances higher than corresponding to recommended desirable values in high and very high risk"
+     }
+    }
+   ]
   },
   {
    "id": "apob.eas-eflm-lipid-profile-2016.dl.flag-fasting",
@@ -226,7 +481,36 @@
     "row": "Table 5, Apolipoprotein B, Fasting, g/L",
     "column": null,
     "pattern": "Apolipoprotein B [≥≤][0-9.]+ [≥≤][0-9.]+ [≥≤][0-9.]+ (?P<low_sign>≥)(?P<low>[0-9.]+) HDL cholesterol g"
-   }
+   },
+   "purpose": "laboratory_flag",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The flags are built on desirable values for people at moderate risk only; the laboratory cannot know the risk of the person.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "based on desirable concentration cut-points for moderate risk only",
+      "column": null,
+      "pattern": "based on desirable concentration cut-points for moderate risk only"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "For people at high and very high risk the flag is in some cases higher than the desirable value.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "These values for flagging in laboratory reports are in some instances higher tha",
+      "column": null,
+      "pattern": "These values for flagging in laboratory reports are in some instances higher than corresponding to recommended desirable values in high and very high risk"
+     }
+    }
+   ]
   },
   {
    "id": "lipoprotein-a.eas-eflm-lipid-profile-2016.dl.flag-non-fasting",
@@ -238,9 +522,9 @@
    "context": [
     {
      "type": "fasting",
-     "code": "non-fasting",
-     "words": "Non-fasting",
-     "negated": false
+     "code": "fasting",
+     "words": "fasting",
+     "negated": true
     }
    ],
    "locator": {
@@ -250,7 +534,49 @@
     "row": "Table 5, Lipoprotein(a), Non-fasting, mg/dL",
     "column": null,
     "pattern": "Lipoprotein\\(a\\) e (?P<low_sign>≥)(?P<low>[0-9.]+) f [≥≤][0-9.]+ e [≥≤][0-9.]+ f [≥≤][0-9.]+ Apolipoprotein B"
-   }
+   },
+   "purpose": "laboratory_flag",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The flags are built on desirable values for people at moderate risk only; the laboratory cannot know the risk of the person.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "based on desirable concentration cut-points for moderate risk only",
+      "column": null,
+      "pattern": "based on desirable concentration cut-points for moderate risk only"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "For people at high and very high risk the flag is in some cases higher than the desirable value.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "These values for flagging in laboratory reports are in some instances higher tha",
+      "column": null,
+      "pattern": "These values for flagging in laboratory reports are in some instances higher than corresponding to recommended desirable values in high and very high risk"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The value should stand for the 80th percentile or above of the Lp(a) assay in use; the statement says that a consensus on a cut-point in molar units is still missing.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Value for lipoprotein(a) should represent ≥80th percentile of the specific lipop",
+      "column": null,
+      "pattern": "Value for lipoprotein\\(a\\) should represent ≥80th percentile of the specific lipoprotein\\(a\\) assay"
+     }
+    }
+   ]
   },
   {
    "id": "lipoprotein-a.eas-eflm-lipid-profile-2016.dl.flag-fasting",
@@ -274,7 +600,49 @@
     "row": "Table 5, Lipoprotein(a), Fasting, mg/dL",
     "column": null,
     "pattern": "Lipoprotein\\(a\\) e [≥≤][0-9.]+ f [≥≤][0-9.]+ e (?P<low_sign>≥)(?P<low>[0-9.]+) f [≥≤][0-9.]+ Apolipoprotein B"
-   }
+   },
+   "purpose": "laboratory_flag",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The flags are built on desirable values for people at moderate risk only; the laboratory cannot know the risk of the person.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "based on desirable concentration cut-points for moderate risk only",
+      "column": null,
+      "pattern": "based on desirable concentration cut-points for moderate risk only"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "For people at high and very high risk the flag is in some cases higher than the desirable value.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "These values for flagging in laboratory reports are in some instances higher tha",
+      "column": null,
+      "pattern": "These values for flagging in laboratory reports are in some instances higher than corresponding to recommended desirable values in high and very high risk"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The value should stand for the 80th percentile or above of the Lp(a) assay in use; the statement says that a consensus on a cut-point in molar units is still missing.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Value for lipoprotein(a) should represent ≥80th percentile of the specific lipop",
+      "column": null,
+      "pattern": "Value for lipoprotein\\(a\\) should represent ≥80th percentile of the specific lipoprotein\\(a\\) assay"
+     }
+    }
+   ]
   },
   {
    "id": "triglycerides.eas-eflm-lipid-profile-2016.cl.chylomicronaemia",
@@ -289,12 +657,41 @@
     "row": "=Triglycerides; Refer patient to a lipid clinic or to a physician with special interest in lipids for further assessment of the following conditions=Chylomicronaemia syndrome with high risk of acute pancreatitis24",
     "column": "Life-threatening concentrations",
     "pattern": "(?P<low_sign>>)(?P<low>[0-9.]+) (?P<unit>mmol/L)>[0-9]+ mg/dLa"
-   }
+   },
+   "purpose": "urgent_action",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The action that the statement asks for is an immediate referral to a lipid clinic or to a physician with a special interest in lipids.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "should trigger an immediate referral to a lipid clinic",
+      "column": null,
+      "pattern": "should trigger an immediate referral to a lipid clinic"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The statement gives this value because of the risk of acute pancreatitis, among its life-threatening concentrations.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "because of risk of acute pancreatitis",
+      "column": null,
+      "pattern": "triglycerides >[0-9]+ mmol/L \\([0-9]+ mg/dL\\) because of risk of acute pancreatitis"
+     }
+    }
+   ]
   },
   {
    "id": "ldl-cholesterol.eas-eflm-lipid-profile-2016.cl.homozygous-fh",
    "measure_id": "ldl-cholesterol",
-   "kind": "critical_limit",
+   "kind": "decision_limit",
    "kind_source_label": "life-threatening or extremely abnormal concentration, with separate reporting and direct referral to a lipid clinic",
    "cohort_id": "eas-eflm-lipid-profile-2016:referral",
    "locator": {
@@ -304,12 +701,41 @@
     "row": "=LDL cholesterol; Refer patient to a lipid clinic or to a physician with special interest in lipids for further assessment of the following conditions=Homozygous familial hypercholesterolaemia with extremely high cardiovascular risk44",
     "column": "Life-threatening concentrations",
     "pattern": "(?P<low_sign>>)(?P<low>[0-9.]+) (?P<unit>mmol/L)>[0-9]+ mg/dLa"
-   }
+   },
+   "purpose": "referral",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The action that the statement asks for is an immediate referral to a lipid clinic or to a physician with a special interest in lipids.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "should trigger an immediate referral to a lipid clinic",
+      "column": null,
+      "pattern": "should trigger an immediate referral to a lipid clinic"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The statement gives this value because of a suspicion of homozygous familial hypercholesterolaemia, an inherited disorder.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "because of suspicious heterozygous and homozygous familial hypercholesterolaemia",
+      "column": null,
+      "pattern": "because of suspicious heterozygous and homozygous familial hypercholesterolaemia"
+     }
+    }
+   ]
   },
   {
    "id": "ldl-cholesterol.eas-eflm-lipid-profile-2016.cl.heterozygous-fh",
    "measure_id": "ldl-cholesterol",
-   "kind": "critical_limit",
+   "kind": "decision_limit",
    "kind_source_label": "life-threatening or extremely abnormal concentration, with separate reporting and direct referral to a lipid clinic",
    "cohort_id": "eas-eflm-lipid-profile-2016:referral",
    "locator": {
@@ -319,12 +745,127 @@
     "row": "=LDL cholesterol; Refer patient to a lipid clinic or to a physician with special interest in lipids for further assessment of the following conditions=Heterozygous familial hypercholesterolaemia with high cardiovascular risk43",
     "column": "Life-threatening concentrations",
     "pattern": "(?P<low_sign>>)(?P<low>[0-9.]+) (?P<unit>mmol/L)>[0-9]+ mg/dLa"
-   }
+   },
+   "age": {
+    "state": "adults",
+    "from": null,
+    "from_included": null,
+    "to": null,
+    "to_included": null,
+    "unit": null
+   },
+   "purpose": "referral",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The action that the statement asks for is an immediate referral to a lipid clinic or to a physician with a special interest in lipids.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "should trigger an immediate referral to a lipid clinic",
+      "column": null,
+      "pattern": "should trigger an immediate referral to a lipid clinic"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "people",
+     "words": "Adults; for children the statement gives a lower value.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "LDL cholesterol in adults or in children",
+      "column": null,
+      "pattern": "LDL cholesterol >5 mmol/L \\(190 mg/dL\\) in adults or >4 mmol/L \\(155 mg/dL\\) in children"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The statement gives this value because of a suspicion of heterozygous familial hypercholesterolaemia, an inherited disorder.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "because of suspicious heterozygous and homozygous familial hypercholesterolaemia",
+      "column": null,
+      "pattern": "because of suspicious heterozygous and homozygous familial hypercholesterolaemia"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ldl-cholesterol.eas-eflm-lipid-profile-2016.cl.heterozygous-fh.children",
+   "measure_id": "ldl-cholesterol",
+   "kind": "decision_limit",
+   "kind_source_label": "life-threatening or extremely abnormal concentration, with separate reporting and direct referral to a lipid clinic",
+   "cohort_id": "eas-eflm-lipid-profile-2016:referral",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "EHW152TB8",
+    "row": "=LDL cholesterol in children; Refer patient to a lipid clinic or to a physician with special interest in lipids for further assessment of the following conditions=Heterozygous familial hypercholesterolaemia with high cardiovascular risk45",
+    "column": "Life-threatening concentrations",
+    "pattern": "(?P<low_sign>>)(?P<low>[0-9.]+) (?P<unit>mmol/L)>[0-9]+ mg/dLa"
+   },
+   "age": {
+    "state": "children",
+    "from": null,
+    "from_included": null,
+    "to": null,
+    "to_included": null,
+    "unit": null
+   },
+   "purpose": "referral",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The action that the statement asks for is an immediate referral to a lipid clinic or to a physician with a special interest in lipids.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "should trigger an immediate referral to a lipid clinic",
+      "column": null,
+      "pattern": "should trigger an immediate referral to a lipid clinic"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "people",
+     "words": "Children; for adults the statement gives a higher value.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "LDL cholesterol in adults or in children",
+      "column": null,
+      "pattern": "LDL cholesterol >5 mmol/L \\(190 mg/dL\\) in adults or >4 mmol/L \\(155 mg/dL\\) in children"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The statement gives this value because of a suspicion of heterozygous familial hypercholesterolaemia, an inherited disorder.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "because of suspicious heterozygous and homozygous familial hypercholesterolaemia",
+      "column": null,
+      "pattern": "because of suspicious heterozygous and homozygous familial hypercholesterolaemia"
+     }
+    }
+   ]
   },
   {
    "id": "lipoprotein-a.eas-eflm-lipid-profile-2016.cl.very-high-risk",
    "measure_id": "lipoprotein-a",
-   "kind": "critical_limit",
+   "kind": "decision_limit",
    "kind_source_label": "life-threatening or extremely abnormal concentration, with separate reporting and direct referral to a lipid clinic",
    "cohort_id": "eas-eflm-lipid-profile-2016:referral",
    "locator": {
@@ -334,7 +875,23 @@
     "row": "=Lipoprotein(a); Refer patient to a lipid clinic or to a physician with special interest in lipids for further assessment of the following conditions=Very high cardiovascular risk, i.e for myocardial infarction and aortic valve stenosis11,46,47",
     "column": "Life-threatening concentrations",
     "pattern": "(?P<low_sign>>)(?P<low>[0-9.]+) (?P<unit>mg/dL)>[0-9]+th percentile"
-   }
+   },
+   "purpose": "referral",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The action that the statement asks for is an immediate referral to a lipid clinic or to a physician with a special interest in lipids.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "should trigger an immediate referral to a lipid clinic",
+      "column": null,
+      "pattern": "should trigger an immediate referral to a lipid clinic"
+     }
+    }
+   ]
   },
   {
    "id": "triglycerides.eas-eflm-lipid-profile-2016.dl.severe-hypertriglyceridaemia",
@@ -354,7 +911,23 @@
     "row": "Severe hypertriglyceridaemia",
     "column": null,
     "pattern": "Definition of hypertriglyceridaemia by European Atherosclerosis Society consensus statement 24 Severe hypertriglyceridaemia (?P<low_sign>>)(?P<low>[0-9.]+) (?P<unit>mmol/L) >[0-9]+ mg/dL"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The same statement flags fasting triglycerides from 1.7 mmol/L in laboratory reports (its table of abnormal concentrations): a lower value than the start of this class.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Abnormal concentrations, Non-fasting, Fasting, Triglycerides",
+      "column": null,
+      "pattern": "Abnormal concentrations Non-fasting Fasting mmol/L mg/dL a g/L mmol/L mg/dL a g/L Triglycerides b ≥[0-9.]+ ≥[0-9.]+ ≥[0-9.]+ ≥[0-9.]+"
+     }
+    }
+   ]
   },
   {
    "id": "triglycerides.eas-eflm-lipid-profile-2016.dl.mild-to-moderate-hypertriglyceridaemia",
@@ -374,7 +947,23 @@
     "row": "Mild-to-moderate hypertriglyceridaemia",
     "column": null,
     "pattern": "consensus statement 24 Severe hypertriglyceridaemia >[0-9]+ mmol/L >[0-9]+ mg/dL Mild-to-moderate hypertriglyceridaemia (?P<low>[0-9.]+)–(?P<high>[0-9.]+) (?P<unit>mmol/L) [0-9]+–[0-9]+ mg/dL"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The same statement flags fasting triglycerides from 1.7 mmol/L in laboratory reports (its table of abnormal concentrations): a lower value than the start of this class.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Abnormal concentrations, Non-fasting, Fasting, Triglycerides",
+      "column": null,
+      "pattern": "Abnormal concentrations Non-fasting Fasting mmol/L mg/dL a g/L mmol/L mg/dL a g/L Triglycerides b ≥[0-9.]+ ≥[0-9.]+ ≥[0-9.]+ ≥[0-9.]+"
+     }
+    }
+   ]
   }
  ],
  "cohorts": [
@@ -706,7 +1295,7 @@
    "measure_id": "ldl-cholesterol",
    "region": "EU",
    "kind": "critical_limit",
-   "result": "found",
+   "result": "not_found",
    "searched": [
     {
      "where": "Europe PMC, full text XML of PMC4929379, table 8",
@@ -714,13 +1303,13 @@
      "day": "2027-01-02"
     }
    ],
-   "note": null
+   "note": "The statement lists this value under 'life-threatening concentrations' and asks for a referral to a lipid clinic, for an inherited disorder or a lifelong high risk. It is stored as a decision limit with the purpose referral: a critical limit is only one that asks for urgent action (DECISIONS D-39)."
   },
   {
    "measure_id": "lipoprotein-a",
    "region": "EU",
    "kind": "critical_limit",
-   "result": "found",
+   "result": "not_found",
    "searched": [
     {
      "where": "Europe PMC, full text XML of PMC4929379, table 8",
@@ -728,7 +1317,7 @@
      "day": "2027-01-02"
     }
    ],
-   "note": null
+   "note": "The statement lists this value under 'life-threatening concentrations' and asks for a referral to a lipid clinic, for an inherited disorder or a lifelong high risk. It is stored as a decision limit with the purpose referral: a critical limit is only one that asks for urgent action (DECISIONS D-39)."
   }
  ],
  "notes": {
@@ -741,6 +1330,9 @@
   "direction": "A flag '≥2' is written as a lower bound that is inside the flagged band; '≤1' (HDL cholesterol) as an upper bound that is inside it.",
   "kind": "Table 8 is written as critical_limit: its column is headed 'Life-threatening concentrations' and the source asks for separate reporting and direct referral. A reviewer may prefer decision_limit for the LDL and lipoprotein(a) lines, which name a high risk and not an emergency.",
   "table 7": "The definition of hypertriglyceridaemia is quoted by the source from another EAS consensus statement (its reference 24), which we did not read. Table 7 has no header row in the XML, so it is read as text. '2–10 mmol/L' has no sign: the inclusion of its ends is left unknown.",
-  "not written": "Table 6 (treatment goals) is quoted from the EAS/ESC guideline of that time (its reference 13), since replaced: not written. Table 5: total, remnant and non-HDL cholesterol and apolipoprotein A1 are not in the first set. Table 8: LDL cholesterol in children (no age stated), and the very low values of LDL cholesterol, apolipoprotein B, HDL cholesterol and apolipoprotein A1."
+  "not written": "Table 6 (treatment goals) is quoted from the EAS/ESC guideline of that time (its reference 13), since replaced: not written. Table 5: total, remnant and non-HDL cholesterol and apolipoprotein A1 are not in the first set. Table 8: LDL cholesterol in children (no age stated), and the very low values of LDL cholesterol, apolipoprotein B, HDL cholesterol and apolipoprotein A1.",
+  "referral": "Table 8 is headed 'Life-threatening concentrations' and asks for referral. For LDL cholesterol and lipoprotein(a) the reason is an inherited disorder or a lifelong high risk, so the rows are decision_limit with the purpose referral (D-39: a critical limit asks for urgent action). Triglycerides above the limit of the chylomicronaemia syndrome stay a critical_limit: the statement names the risk of acute pancreatitis. The limit of LDL cholesterol for suspected heterozygous familial hypercholesterolaemia is printed for adults and, lower, for children: two rows.",
+  "notes of the tables and sentences around the numbers": "The notes under each table, the sentence before and after each number and the warnings of the document were read on 2 January 2027; what they say is in use_notes of each row.",
+  "second reading": "After the second reading: triglycerides above 10 mmol/L has the purpose urgent_action (risk of acute pancreatitis); the LDL limits for referral say the suspicion of familial hypercholesterolaemia; the classes of hypertriglyceridaemia say that the same statement flags fasting values from 1.7 mmol/L."
  }
 }

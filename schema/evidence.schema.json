@@ -20,6 +20,7 @@
   "quote",
   "kind",
   "kind_source_label",
+  "purpose",
   "form",
   "low",
   "low_included",
@@ -33,6 +34,7 @@
   "sex",
   "age",
   "context",
+  "use_notes",
   "stage",
   "stated_by",
   "endpoint",
@@ -203,6 +205,22 @@
    "minLength": 1,
    "description": "What the source itself calls it, in its words, or not_stated."
   },
+  "purpose": {
+   "enum": [
+    "diagnosis",
+    "classification",
+    "risk",
+    "goal",
+    "reference",
+    "screening",
+    "syndrome_criterion",
+    "laboratory_flag",
+    "referral",
+    "urgent_action",
+    null
+   ],
+   "description": "What the document uses the limit for (DECISIONS D-36). diagnosis: it names a disease. classification: a band of a scale, not by itself a disease. risk: it marks a higher risk. goal: what a treatment aims at. reference: where a reference population falls. screening: whom to test further. syndrome_criterion: one of the signs that make up a syndrome. laboratory_flag: the laboratory marks the result. referral: send to a specialist. The last three never answer a general question; they are shown beside it. Null: not read yet (a row taken from another project). urgent_action: a value that asks for urgent action; only such a value is a critical limit."
+  },
   "form": {
    "enum": [
     "two_sided",
@@ -325,7 +343,7 @@
   },
   "context": {
    "type": "array",
-   "description": "Conditions that the source attaches to the value. Empty means the source attaches none, not that none exists.",
+   "description": "Conditions that the source attaches to the value. Empty means the source attaches none, not that none exists. The words are always positive (pregnant, fasting); negated true says that the value is for people without it (not pregnant, not fasting). A word of negation in the words is refused (DECISIONS D-39).",
    "items": {
     "type": "object",
     "additionalProperties": false,
@@ -358,6 +376,117 @@
      },
      "negated": {
       "type": "boolean"
+     }
+    }
+   }
+  },
+  "use_notes": {
+   "type": "array",
+   "description": "The conditions that the document prints around the number: in a note under the table, in the sentence before or after, in the title, in its own warnings (DECISIONS D-36). They travel with the value to every page and to the export. Empty: the notes were read and there are none; for a row with purpose null, nothing was read.",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "type",
+     "of",
+     "words",
+     "place"
+    ],
+    "properties": {
+     "type": {
+      "enum": [
+       "only_for",
+       "not_for",
+       "adjust_for",
+       "confirm_with",
+       "lasting",
+       "together_with",
+       "warning"
+      ],
+      "description": "only_for: the value holds only for these people or this situation. not_for: it does not hold for them. adjust_for: it must be changed for them (altitude, smoking). confirm_with: it needs a second test or another sign. lasting: it counts only when it lasts a stated time. together_with: it is read together with another value. warning: what the document itself warns of."
+     },
+     "of": {
+      "enum": [
+       "disease",
+       "syndrome",
+       "risk_group",
+       "people",
+       "situation",
+       "other",
+       null
+      ],
+      "description": "For only_for and not_for: what the condition is. only_for a disease or a syndrome stops the general answer; only_for a risk group makes it an answer by situation. Null for the other types."
+     },
+     "words": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 300,
+      "description": "The condition in short, in positive words."
+     },
+     "place": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Where the words of the note are in the artifact. A program finds them there again.",
+      "required": [
+       "type",
+       "page",
+       "table",
+       "row",
+       "column",
+       "pattern"
+      ],
+      "properties": {
+       "type": {
+        "enum": [
+         "pdf_text",
+         "pdf_cell",
+         "xml_cell",
+         "html_text",
+         "csv_row",
+         "json_path",
+         "scanned_page"
+        ]
+       },
+       "page": {
+        "type": [
+         "integer",
+         "null"
+        ],
+        "minimum": 0
+       },
+       "table": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "minLength": 1,
+        "description": "Table label or id in the artifact."
+       },
+       "row": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "minLength": 1,
+        "description": "The row header as printed, or the row key."
+       },
+       "column": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "minLength": 1,
+        "description": "The column header as printed, or the column key."
+       },
+       "pattern": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "minLength": 1,
+        "description": "Regular expression with named groups low and high, anchored on the row and column words, not only on the numbers."
+       }
+      }
      }
     }
    }
@@ -605,11 +734,13 @@
     "unit": {
      "enum": [
       "years",
+      "completed_years",
       "months",
       "weeks",
       "days",
       null
-     ]
+     ],
+     "description": "completed_years: the document gives ages in whole completed years, so that \"12 to 14\" holds until the 15th birthday (DECISIONS D-39). years: an age as an exact point, or the document does not say how it counts."
     }
    }
   }

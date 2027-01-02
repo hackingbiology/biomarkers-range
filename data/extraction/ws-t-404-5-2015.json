@@ -12,17 +12,27 @@
   {
    "id": "ws-t-404-5-2015:creatinine",
    "source_id": "ws-t-404-5-2015",
-   "label": "Chinese adults of 20 to 79 years: the multicentre study behind the standard (its annexes A and B, not read in full)",
+   "label": "Healthy Chinese adults of 20 to 79 years, city and country people of six regions: the multicentre study behind the standard (annex A); 1706 men and 2321 women, with no number for each age band",
    "countries": [
     "CN"
    ],
    "recruitment_years": null,
-   "sampling": "not_reported",
-   "health_definition": "not_reported",
-   "exclusions": "not_reported",
-   "n_total": null,
-   "n_unit": null,
-   "fasting": "not_reported",
+   "sampling": "direct",
+   "health_definition": "People who feel healthy, chosen by questionnaire, physical examination and laboratory tests in each centre",
+   "exclusions": "Acute or chronic infection, diseases of the digestive system, kidney, metabolism and nutrition, rheumatic, thyroid and blood diseases, atherosclerosis, heart disease, muscle disease, cancer, burns, obesity or thinness (body mass index of 28 or more, or below 18.5), high blood pressure; surgery within 6 months; blood donation, transfusion or heavy blood loss within 4 months; medicines within 2 weeks; malnutrition, vegetarian diet, heavy drinking, heavy smoking; recent strenuous exercise; pregnancy or breastfeeding; laboratory limits on ALT, total cholesterol, triglycerides, fasting glucose, uric acid, haemoglobin, markers of hepatitis B, hepatitis C and HIV, and protein or glucose in urine. Outliers removed by the Dixon method",
+   "n_total": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 5,
+     "table": null,
+     "row": "六地区最终入选的参考个体共计",
+     "column": null,
+     "pattern": "六地区最终入选的参考个体共计 (?P<value>[0-9]+) 人"
+    },
+    "as": "integer"
+   },
+   "n_unit": "people",
+   "fasting": "fasting",
    "specimen": "serum",
    "assay": {
     "method": "enzymatic and picric acid methods",
@@ -40,7 +50,7 @@
       "from_included": true,
       "to": "59",
       "to_included": true,
-      "unit": "years"
+      "unit": "completed_years"
      },
      "n": null
     },
@@ -53,7 +63,7 @@
       "from_included": true,
       "to": "79",
       "to_included": true,
-      "unit": "years"
+      "unit": "completed_years"
      },
      "n": null
     },
@@ -66,7 +76,7 @@
       "from_included": true,
       "to": "59",
       "to_included": true,
-      "unit": "years"
+      "unit": "completed_years"
      },
      "n": null
     },
@@ -79,7 +89,7 @@
       "from_included": true,
       "to": "79",
       "to_included": true,
-      "unit": "years"
+      "unit": "completed_years"
      },
      "n": null
     }
@@ -89,7 +99,31 @@
  "defaults": {
   "kind_source_label": "参考区间 (reference interval)",
   "cohort_id": "ws-t-404-5-2015:creatinine",
-  "quote": true
+  "quote": true,
+  "quantile_low": {
+   "locator": {
+    "type": "pdf_text",
+    "page": 6,
+    "table": null,
+    "row": "本组参考值的 百分位数 作为参考下限和参考上限",
+    "column": null,
+    "pattern": "本组参考值的(?P<value>[0-9]+\\. [0-9]+) 百分位数和[0-9]+\\. [0-9]+ 百分位数作为参考下限和参考上限"
+   },
+   "as": "fraction_of_100",
+   "join": true
+  },
+  "quantile_high": {
+   "locator": {
+    "type": "pdf_text",
+    "page": 6,
+    "table": null,
+    "row": "本组参考值的 百分位数 作为参考下限和参考上限",
+    "column": null,
+    "pattern": "本组参考值的[0-9]+\\. [0-9]+ 百分位数和(?P<value>[0-9]+\\. [0-9]+) 百分位数作为参考下限和参考上限"
+   },
+   "as": "fraction_of_100",
+   "join": true
+  }
  },
  "rows": [
   {
@@ -102,7 +136,7 @@
     "from_included": true,
     "to": "59",
     "to_included": true,
-    "unit": "years"
+    "unit": "completed_years"
    },
    "locator": {
     "type": "pdf_text",
@@ -111,7 +145,62 @@
     "row": "血清肌酐(Cr), 男(20~59 岁)",
     "column": "参考区间",
     "pattern": "项目 单位 分组 参考区间 .{0,200}?20~59 岁\\) 男\\( (?P<low>[0-9]+)~(?P<high>[0-9]+) 60~79 岁\\) 男\\( [0-9]+~[0-9]+ Cr 血清肌酐\\( a\\) e μmo l/L "
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Laboratories whose creatinine results are traceable to isotope dilution mass spectrometry (ID-MS): the standard allows the interval to these laboratories only.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 4,
+      "table": null,
+      "row": "若能够溯源至 ID-MS 方法则可引用本参考区间",
+      "column": null,
+      "pattern": "若能够溯源至 ID-MS 方法则可引用本 ?参考区间,反之,不适用"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Serum; for plasma the laboratory evaluates first.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 4,
+      "table": null,
+      "row": "本文件的参考区间基于血清的检测结果建立",
+      "column": null,
+      "pattern": "本文件的参考区间基于血清的检测结果建立"
+     }
+    },
+    {
+     "type": "confirm_with",
+     "of": null,
+     "words": "Before use the laboratory verifies or evaluates the interval for its own method and people.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 4,
+      "table": null,
+      "row": "使用本文件的参考区间前应进行必要的验证或评估",
+      "column": null,
+      "pattern": "使用本文件的参考区间前应进行必要的验证或评估"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The picric acid method is less specific than the enzymatic one and differs between systems: the laboratory checks the trueness of its creatinine results at several levels.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 4,
+      "table": null,
+      "row": "苦味酸法原理为无机化学反应",
+      "column": null,
+      "pattern": "苦味酸法原理为无机化学反应"
+     }
+    }
+   ]
   },
   {
    "id": "creatinine.ws-t-404-5-2015.ri.male-60",
@@ -123,7 +212,7 @@
     "from_included": true,
     "to": "79",
     "to_included": true,
-    "unit": "years"
+    "unit": "completed_years"
    },
    "locator": {
     "type": "pdf_text",
@@ -132,7 +221,62 @@
     "row": "血清肌酐(Cr), 男(60~79 岁)",
     "column": "参考区间",
     "pattern": "项目 单位 分组 参考区间 .{0,200}?20~59 岁\\) 男\\( [0-9]+~[0-9]+ 60~79 岁\\) 男\\( (?P<low>[0-9]+)~(?P<high>[0-9]+) Cr 血清肌酐\\( a\\) e μmo l/L "
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Laboratories whose creatinine results are traceable to isotope dilution mass spectrometry (ID-MS): the standard allows the interval to these laboratories only.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 4,
+      "table": null,
+      "row": "若能够溯源至 ID-MS 方法则可引用本参考区间",
+      "column": null,
+      "pattern": "若能够溯源至 ID-MS 方法则可引用本 ?参考区间,反之,不适用"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Serum; for plasma the laboratory evaluates first.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 4,
+      "table": null,
+      "row": "本文件的参考区间基于血清的检测结果建立",
+      "column": null,
+      "pattern": "本文件的参考区间基于血清的检测结果建立"
+     }
+    },
+    {
+     "type": "confirm_with",
+     "of": null,
+     "words": "Before use the laboratory verifies or evaluates the interval for its own method and people.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 4,
+      "table": null,
+      "row": "使用本文件的参考区间前应进行必要的验证或评估",
+      "column": null,
+      "pattern": "使用本文件的参考区间前应进行必要的验证或评估"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The picric acid method is less specific than the enzymatic one and differs between systems: the laboratory checks the trueness of its creatinine results at several levels.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 4,
+      "table": null,
+      "row": "苦味酸法原理为无机化学反应",
+      "column": null,
+      "pattern": "苦味酸法原理为无机化学反应"
+     }
+    }
+   ]
   },
   {
    "id": "creatinine.ws-t-404-5-2015.ri.female-20",
@@ -144,7 +288,7 @@
     "from_included": true,
     "to": "59",
     "to_included": true,
-    "unit": "years"
+    "unit": "completed_years"
    },
    "locator": {
     "type": "pdf_text",
@@ -153,7 +297,62 @@
     "row": "血清肌酐(Cr), 女(20~59 岁)",
     "column": "参考区间",
     "pattern": "项目 单位 分组 参考区间 .{0,200}?Cr 血清肌酐\\( a\\) e μmo l/L 20~59 岁\\) 女\\( (?P<low>[0-9]+)~(?P<high>[0-9]+) 60~79 岁\\) 女\\("
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Laboratories whose creatinine results are traceable to isotope dilution mass spectrometry (ID-MS): the standard allows the interval to these laboratories only.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 4,
+      "table": null,
+      "row": "若能够溯源至 ID-MS 方法则可引用本参考区间",
+      "column": null,
+      "pattern": "若能够溯源至 ID-MS 方法则可引用本 ?参考区间,反之,不适用"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Serum; for plasma the laboratory evaluates first.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 4,
+      "table": null,
+      "row": "本文件的参考区间基于血清的检测结果建立",
+      "column": null,
+      "pattern": "本文件的参考区间基于血清的检测结果建立"
+     }
+    },
+    {
+     "type": "confirm_with",
+     "of": null,
+     "words": "Before use the laboratory verifies or evaluates the interval for its own method and people.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 4,
+      "table": null,
+      "row": "使用本文件的参考区间前应进行必要的验证或评估",
+      "column": null,
+      "pattern": "使用本文件的参考区间前应进行必要的验证或评估"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The picric acid method is less specific than the enzymatic one and differs between systems: the laboratory checks the trueness of its creatinine results at several levels.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 4,
+      "table": null,
+      "row": "苦味酸法原理为无机化学反应",
+      "column": null,
+      "pattern": "苦味酸法原理为无机化学反应"
+     }
+    }
+   ]
   },
   {
    "id": "creatinine.ws-t-404-5-2015.ri.female-60",
@@ -165,7 +364,7 @@
     "from_included": true,
     "to": "79",
     "to_included": true,
-    "unit": "years"
+    "unit": "completed_years"
    },
    "locator": {
     "type": "pdf_text",
@@ -174,7 +373,62 @@
     "row": "血清肌酐(Cr), 女(60~79 岁)",
     "column": "参考区间",
     "pattern": "项目 单位 分组 参考区间 .{0,200}?Cr 血清肌酐\\( a\\) e μmo l/L 20~59 岁\\) 女\\( [0-9]+~[0-9]+ 60~79 岁\\) 女\\( (?P<low>[0-9]+)~(?P<high>[0-9]+) 2 中国成年人群"
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Laboratories whose creatinine results are traceable to isotope dilution mass spectrometry (ID-MS): the standard allows the interval to these laboratories only.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 4,
+      "table": null,
+      "row": "若能够溯源至 ID-MS 方法则可引用本参考区间",
+      "column": null,
+      "pattern": "若能够溯源至 ID-MS 方法则可引用本 ?参考区间,反之,不适用"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Serum; for plasma the laboratory evaluates first.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 4,
+      "table": null,
+      "row": "本文件的参考区间基于血清的检测结果建立",
+      "column": null,
+      "pattern": "本文件的参考区间基于血清的检测结果建立"
+     }
+    },
+    {
+     "type": "confirm_with",
+     "of": null,
+     "words": "Before use the laboratory verifies or evaluates the interval for its own method and people.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 4,
+      "table": null,
+      "row": "使用本文件的参考区间前应进行必要的验证或评估",
+      "column": null,
+      "pattern": "使用本文件的参考区间前应进行必要的验证或评估"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The picric acid method is less specific than the enzymatic one and differs between systems: the laboratory checks the trueness of its creatinine results at several levels.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 4,
+      "table": null,
+      "row": "苦味酸法原理为无机化学反应",
+      "column": null,
+      "pattern": "苦味酸法原理为无机化学反应"
+     }
+    }
+   ]
   }
  ],
  "proofs": [
@@ -221,11 +475,46 @@
     "column": null,
     "pattern": "本文件的参考区间基于血清的检测结果建立"
    }
+  },
+  {
+   "what": "the people of the study: six regions, 20 to 79 years, men and women",
+   "locator": {
+    "type": "pdf_text",
+    "page": 5,
+    "table": null,
+    "row": "六地区最终入选的参考个体共计 4027 人,其中男性为 1706 人",
+    "column": null,
+    "pattern": "六地区最终入选的参考个体共计 4027 人,其中男性为 1706 人"
+   }
+  },
+  {
+   "what": "fasting 8 to 14 hours",
+   "locator": {
+    "type": "pdf_text",
+    "page": 6,
+    "table": null,
+    "row": "禁食时间 8h~14h",
+    "column": null,
+    "pattern": "禁食时间 8h~14h"
+   }
+  },
+  {
+   "what": "non-parametric, middle 95%",
+   "locator": {
+    "type": "pdf_text",
+    "page": 6,
+    "table": null,
+    "row": "采用中间 95% 区间做参考区间",
+    "column": null,
+    "pattern": "采用中间 95% 区间做参考区间"
+   }
   }
  ],
  "notes": {
   "layout": "The text layer of table 1 prints the two rows of the men before the label 'Cr 血清肌酐' and the two rows of the women after it, because the label stands in the middle of its four rows; urea is printed the same way before it. The patterns are anchored on that label and on the header of the table.",
   "unit": "Printed μmol/L (the text layer breaks it as 'μmo l/L'); the rows keep umol/L of the migrated rows.",
-  "cohort": "Annex A (how the intervals were made) and annex B (traceability) were not read in full: people, selection and size are not_reported here."
+  "cohort": "Annex A was read: people, selection, fasting, percentiles. It gives the number of men and of women, and none for the four groups by age and sex, so the strata have no n. The percentiles are printed '2. 5' and '97. 5' in the text layer; the program joins the broken number.",
+  "ages": "20~59 岁 and 60~79 岁 are ages in completed years (D-39).",
+  "notes of the tables and sentences around the numbers": "The notes under each table, the sentence before and after each number and the warnings of the document were read on 2 January 2027; what they say is in use_notes of each row."
  }
 }

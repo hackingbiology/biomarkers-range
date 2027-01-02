@@ -391,7 +391,49 @@
     "row": "促甲状腺激素(TSH)",
     "column": "罗氏 分析系统",
     "pattern": "罗氏 贝克曼 雅培 西门子 迈瑞 安图 迈克 新产业 (?:分析系统 ){8}(?:[0-9.]+～ ){8}游离甲状腺素\\(fT4\\) pmol/L (?:[0-9.]+ ){8}(?:[0-9.]+～ ){0}(?P<low>[0-9.]+)～ (?:[0-9.]+～ ){7}促甲状腺激素\\(TSH\\) (?P<unit>mIU/L) (?:[0-9.]+ ){0}(?P<high>[0-9.]+) (?:[0-9.]+ ){7}注1"
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Laboratories that use the analyser system of the row, after they verified the interval; results differ between systems.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 5,
+      "table": null,
+      "row": "实验室应选择与本实验室相同品牌和型号分析系统的参考区间，并在进行参考区间验证通过后使用",
+      "column": null,
+      "pattern": "实验室应选择与本实验室相同品牌和型号分析系统的参考区间，并在进行参考区间验证通过后使用"
+     }
+    },
+    {
+     "type": "not_for",
+     "of": "people",
+     "words": "Children and adolescents under 18 years, and pregnant women.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 5,
+      "table": null,
+      "row": "本参考区间不适用于儿童、青少年（年龄＜18岁）以及妊娠女性",
+      "column": null,
+      "pattern": "本参考区间不适用于儿童、青少年（年龄＜18岁）以及妊娠女性"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Fresh serum; for plasma the laboratory evaluates first.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 5,
+      "table": null,
+      "row": "本参考区间基于新鲜血清标本检测结果建立",
+      "column": null,
+      "pattern": "本参考区间基于新鲜血清标本检测结果建立"
+     }
+    }
+   ]
   },
   {
    "id": "tsh.ws-t-404-10-2022.ri.beckman",
@@ -411,7 +453,49 @@
     "row": "促甲状腺激素(TSH)",
     "column": "贝克曼 分析系统",
     "pattern": "罗氏 贝克曼 雅培 西门子 迈瑞 安图 迈克 新产业 (?:分析系统 ){8}(?:[0-9.]+～ ){8}游离甲状腺素\\(fT4\\) pmol/L (?:[0-9.]+ ){8}(?:[0-9.]+～ ){1}(?P<low>[0-9.]+)～ (?:[0-9.]+～ ){6}促甲状腺激素\\(TSH\\) (?P<unit>mIU/L) (?:[0-9.]+ ){1}(?P<high>[0-9.]+) (?:[0-9.]+ ){6}注1"
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Laboratories that use the analyser system of the row, after they verified the interval; results differ between systems.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 5,
+      "table": null,
+      "row": "实验室应选择与本实验室相同品牌和型号分析系统的参考区间，并在进行参考区间验证通过后使用",
+      "column": null,
+      "pattern": "实验室应选择与本实验室相同品牌和型号分析系统的参考区间，并在进行参考区间验证通过后使用"
+     }
+    },
+    {
+     "type": "not_for",
+     "of": "people",
+     "words": "Children and adolescents under 18 years, and pregnant women.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 5,
+      "table": null,
+      "row": "本参考区间不适用于儿童、青少年（年龄＜18岁）以及妊娠女性",
+      "column": null,
+      "pattern": "本参考区间不适用于儿童、青少年（年龄＜18岁）以及妊娠女性"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Fresh serum; for plasma the laboratory evaluates first.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 5,
+      "table": null,
+      "row": "本参考区间基于新鲜血清标本检测结果建立",
+      "column": null,
+      "pattern": "本参考区间基于新鲜血清标本检测结果建立"
+     }
+    }
+   ]
   },
   {
    "id": "tsh.ws-t-404-10-2022.ri.abbott",
@@ -431,7 +515,49 @@
     "row": "促甲状腺激素(TSH)",
     "column": "雅培 分析系统",
     "pattern": "罗氏 贝克曼 雅培 西门子 迈瑞 安图 迈克 新产业 (?:分析系统 ){8}(?:[0-9.]+～ ){8}游离甲状腺素\\(fT4\\) pmol/L (?:[0-9.]+ ){8}(?:[0-9.]+～ ){2}(?P<low>[0-9.]+)～ (?:[0-9.]+～ ){5}促甲状腺激素\\(TSH\\) (?P<unit>mIU/L) (?:[0-9.]+ ){2}(?P<high>[0-9.]+) (?:[0-9.]+ ){5}注1"
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Laboratories that use the analyser system of the row, after they verified the interval; results differ between systems.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 5,
+      "table": null,
+      "row": "实验室应选择与本实验室相同品牌和型号分析系统的参考区间，并在进行参考区间验证通过后使用",
+      "column": null,
+      "pattern": "实验室应选择与本实验室相同品牌和型号分析系统的参考区间，并在进行参考区间验证通过后使用"
+     }
+    },
+    {
+     "type": "not_for",
+     "of": "people",
+     "words": "Children and adolescents under 18 years, and pregnant women.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 5,
+      "table": null,
+      "row": "本参考区间不适用于儿童、青少年（年龄＜18岁）以及妊娠女性",
+      "column": null,
+      "pattern": "本参考区间不适用于儿童、青少年（年龄＜18岁）以及妊娠女性"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Fresh serum; for plasma the laboratory evaluates first.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 5,
+      "table": null,
+      "row": "本参考区间基于新鲜血清标本检测结果建立",
+      "column": null,
+      "pattern": "本参考区间基于新鲜血清标本检测结果建立"
+     }
+    }
+   ]
   },
   {
    "id": "tsh.ws-t-404-10-2022.ri.siemens",
@@ -451,7 +577,49 @@
     "row": "促甲状腺激素(TSH)",
     "column": "西门子 分析系统",
     "pattern": "罗氏 贝克曼 雅培 西门子 迈瑞 安图 迈克 新产业 (?:分析系统 ){8}(?:[0-9.]+～ ){8}游离甲状腺素\\(fT4\\) pmol/L (?:[0-9.]+ ){8}(?:[0-9.]+～ ){3}(?P<low>[0-9.]+)～ (?:[0-9.]+～ ){4}促甲状腺激素\\(TSH\\) (?P<unit>mIU/L) (?:[0-9.]+ ){3}(?P<high>[0-9.]+) (?:[0-9.]+ ){4}注1"
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Laboratories that use the analyser system of the row, after they verified the interval; results differ between systems.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 5,
+      "table": null,
+      "row": "实验室应选择与本实验室相同品牌和型号分析系统的参考区间，并在进行参考区间验证通过后使用",
+      "column": null,
+      "pattern": "实验室应选择与本实验室相同品牌和型号分析系统的参考区间，并在进行参考区间验证通过后使用"
+     }
+    },
+    {
+     "type": "not_for",
+     "of": "people",
+     "words": "Children and adolescents under 18 years, and pregnant women.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 5,
+      "table": null,
+      "row": "本参考区间不适用于儿童、青少年（年龄＜18岁）以及妊娠女性",
+      "column": null,
+      "pattern": "本参考区间不适用于儿童、青少年（年龄＜18岁）以及妊娠女性"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Fresh serum; for plasma the laboratory evaluates first.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 5,
+      "table": null,
+      "row": "本参考区间基于新鲜血清标本检测结果建立",
+      "column": null,
+      "pattern": "本参考区间基于新鲜血清标本检测结果建立"
+     }
+    }
+   ]
   },
   {
    "id": "tsh.ws-t-404-10-2022.ri.mindray",
@@ -471,7 +639,49 @@
     "row": "促甲状腺激素(TSH)",
     "column": "迈瑞 分析系统",
     "pattern": "罗氏 贝克曼 雅培 西门子 迈瑞 安图 迈克 新产业 (?:分析系统 ){8}(?:[0-9.]+～ ){8}游离甲状腺素\\(fT4\\) pmol/L (?:[0-9.]+ ){8}(?:[0-9.]+～ ){4}(?P<low>[0-9.]+)～ (?:[0-9.]+～ ){3}促甲状腺激素\\(TSH\\) (?P<unit>mIU/L) (?:[0-9.]+ ){4}(?P<high>[0-9.]+) (?:[0-9.]+ ){3}注1"
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Laboratories that use the analyser system of the row, after they verified the interval; results differ between systems.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 5,
+      "table": null,
+      "row": "实验室应选择与本实验室相同品牌和型号分析系统的参考区间，并在进行参考区间验证通过后使用",
+      "column": null,
+      "pattern": "实验室应选择与本实验室相同品牌和型号分析系统的参考区间，并在进行参考区间验证通过后使用"
+     }
+    },
+    {
+     "type": "not_for",
+     "of": "people",
+     "words": "Children and adolescents under 18 years, and pregnant women.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 5,
+      "table": null,
+      "row": "本参考区间不适用于儿童、青少年（年龄＜18岁）以及妊娠女性",
+      "column": null,
+      "pattern": "本参考区间不适用于儿童、青少年（年龄＜18岁）以及妊娠女性"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Fresh serum; for plasma the laboratory evaluates first.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 5,
+      "table": null,
+      "row": "本参考区间基于新鲜血清标本检测结果建立",
+      "column": null,
+      "pattern": "本参考区间基于新鲜血清标本检测结果建立"
+     }
+    }
+   ]
   },
   {
    "id": "tsh.ws-t-404-10-2022.ri.autobio",
@@ -491,7 +701,49 @@
     "row": "促甲状腺激素(TSH)",
     "column": "安图 分析系统",
     "pattern": "罗氏 贝克曼 雅培 西门子 迈瑞 安图 迈克 新产业 (?:分析系统 ){8}(?:[0-9.]+～ ){8}游离甲状腺素\\(fT4\\) pmol/L (?:[0-9.]+ ){8}(?:[0-9.]+～ ){5}(?P<low>[0-9.]+)～ (?:[0-9.]+～ ){2}促甲状腺激素\\(TSH\\) (?P<unit>mIU/L) (?:[0-9.]+ ){5}(?P<high>[0-9.]+) (?:[0-9.]+ ){2}注1"
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Laboratories that use the analyser system of the row, after they verified the interval; results differ between systems.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 5,
+      "table": null,
+      "row": "实验室应选择与本实验室相同品牌和型号分析系统的参考区间，并在进行参考区间验证通过后使用",
+      "column": null,
+      "pattern": "实验室应选择与本实验室相同品牌和型号分析系统的参考区间，并在进行参考区间验证通过后使用"
+     }
+    },
+    {
+     "type": "not_for",
+     "of": "people",
+     "words": "Children and adolescents under 18 years, and pregnant women.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 5,
+      "table": null,
+      "row": "本参考区间不适用于儿童、青少年（年龄＜18岁）以及妊娠女性",
+      "column": null,
+      "pattern": "本参考区间不适用于儿童、青少年（年龄＜18岁）以及妊娠女性"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Fresh serum; for plasma the laboratory evaluates first.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 5,
+      "table": null,
+      "row": "本参考区间基于新鲜血清标本检测结果建立",
+      "column": null,
+      "pattern": "本参考区间基于新鲜血清标本检测结果建立"
+     }
+    }
+   ]
   },
   {
    "id": "tsh.ws-t-404-10-2022.ri.maccura",
@@ -511,7 +763,49 @@
     "row": "促甲状腺激素(TSH)",
     "column": "迈克 分析系统",
     "pattern": "罗氏 贝克曼 雅培 西门子 迈瑞 安图 迈克 新产业 (?:分析系统 ){8}(?:[0-9.]+～ ){8}游离甲状腺素\\(fT4\\) pmol/L (?:[0-9.]+ ){8}(?:[0-9.]+～ ){6}(?P<low>[0-9.]+)～ (?:[0-9.]+～ ){1}促甲状腺激素\\(TSH\\) (?P<unit>mIU/L) (?:[0-9.]+ ){6}(?P<high>[0-9.]+) (?:[0-9.]+ ){1}注1"
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Laboratories that use the analyser system of the row, after they verified the interval; results differ between systems.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 5,
+      "table": null,
+      "row": "实验室应选择与本实验室相同品牌和型号分析系统的参考区间，并在进行参考区间验证通过后使用",
+      "column": null,
+      "pattern": "实验室应选择与本实验室相同品牌和型号分析系统的参考区间，并在进行参考区间验证通过后使用"
+     }
+    },
+    {
+     "type": "not_for",
+     "of": "people",
+     "words": "Children and adolescents under 18 years, and pregnant women.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 5,
+      "table": null,
+      "row": "本参考区间不适用于儿童、青少年（年龄＜18岁）以及妊娠女性",
+      "column": null,
+      "pattern": "本参考区间不适用于儿童、青少年（年龄＜18岁）以及妊娠女性"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Fresh serum; for plasma the laboratory evaluates first.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 5,
+      "table": null,
+      "row": "本参考区间基于新鲜血清标本检测结果建立",
+      "column": null,
+      "pattern": "本参考区间基于新鲜血清标本检测结果建立"
+     }
+    }
+   ]
   },
   {
    "id": "tsh.ws-t-404-10-2022.ri.snibe",
@@ -531,7 +825,49 @@
     "row": "促甲状腺激素(TSH)",
     "column": "新产业 分析系统",
     "pattern": "罗氏 贝克曼 雅培 西门子 迈瑞 安图 迈克 新产业 (?:分析系统 ){8}(?:[0-9.]+～ ){8}游离甲状腺素\\(fT4\\) pmol/L (?:[0-9.]+ ){8}(?:[0-9.]+～ ){7}(?P<low>[0-9.]+)～ (?:[0-9.]+～ ){0}促甲状腺激素\\(TSH\\) (?P<unit>mIU/L) (?:[0-9.]+ ){7}(?P<high>[0-9.]+) (?:[0-9.]+ ){0}注1"
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Laboratories that use the analyser system of the row, after they verified the interval; results differ between systems.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 5,
+      "table": null,
+      "row": "实验室应选择与本实验室相同品牌和型号分析系统的参考区间，并在进行参考区间验证通过后使用",
+      "column": null,
+      "pattern": "实验室应选择与本实验室相同品牌和型号分析系统的参考区间，并在进行参考区间验证通过后使用"
+     }
+    },
+    {
+     "type": "not_for",
+     "of": "people",
+     "words": "Children and adolescents under 18 years, and pregnant women.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 5,
+      "table": null,
+      "row": "本参考区间不适用于儿童、青少年（年龄＜18岁）以及妊娠女性",
+      "column": null,
+      "pattern": "本参考区间不适用于儿童、青少年（年龄＜18岁）以及妊娠女性"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Fresh serum; for plasma the laboratory evaluates first.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 5,
+      "table": null,
+      "row": "本参考区间基于新鲜血清标本检测结果建立",
+      "column": null,
+      "pattern": "本参考区间基于新鲜血清标本检测结果建立"
+     }
+    }
+   ]
   }
  ],
  "proofs": [
@@ -681,7 +1017,8 @@
   "sex": "Table 1 names 'Chinese adults (≥18 years)' and prints one interval; annex A names women and men among the reference people (proof 'women and men among the reference people'). So the reference people are stated to include both sexes: sex is all, as the standard states it (DECISIONS D-26, last sentence).",
   "n": "The standard gives no number of reference people.",
   "not written": "T3, T4, fT3 and fT4 of the same table: not in the first set.",
-  "copy": "The file is a copy on caivd-org.cn and was not compared with the file of the National Health Commission, which was not found: relation copy_of, naming the source itself (DECISIONS D-31)."
+  "copy": "The file is a copy on caivd-org.cn and was not compared with the file of the National Health Commission, which was not found: relation copy_of, naming the source itself (DECISIONS D-31).",
+  "notes of the tables and sentences around the numbers": "The notes under each table, the sentence before and after each number and the warnings of the document were read on 2 January 2027; what they say is in use_notes of each row."
  },
  "artifact_id": "ws-t-404-10-2022@889416bde910"
 }

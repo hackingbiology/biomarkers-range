@@ -58,6 +58,9 @@ A signature holds for one exact version of the method. When the method changes, 
 |---|---|
 | `measure_id`, `loinc` | our id; the LOINC code when the measure has exactly one, else null (then the row is named in the report) |
 | `kind` | what the number means; see `method/rules-v2.json` |
+| `kind_source_label` | what the document itself calls the value, in its words. Since `schema_version` 6 |
+| `purpose` | what the document uses the limit for: `diagnosis`, `classification` (a band of a scale, not a disease by itself), `risk`, `goal`, `reference`, `screening`, `syndrome_criterion`, `laboratory_flag`, `referral`, `urgent_action`. A row with `syndrome_criterion`, `laboratory_flag` or `referral` never answers a question: it has no decision, and is shown beside the answer with its purpose. A critical limit answers only with `urgent_action`. Since `schema_version` 6 |
+| `use_notes` | the conditions that the document prints around the number, each with `type` (`only_for`, `not_for`, `adjust_for`, `confirm_with`, `lasting`, `together_with`, `warning`), `of`, the `words` in short and the `place`. They are shown with the value: a limit that needs a second test, or that does not hold at altitude, says so. Since `schema_version` 6 |
 | `region` | for a chosen row, the region of the question (`WORLD`, `EU`, `US`, `CN`); for a side-by-side row, where the issuer sits |
 | `countries` | where the people were sampled, when the source says |
 | `sex` | `F`, `M`; null only for a side-by-side row that its source gives for both |

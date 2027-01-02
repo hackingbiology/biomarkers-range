@@ -185,6 +185,30 @@ The same unit written in another way is accepted, each pair listed in `scripts/u
 Two documents that share every cut point of the shorter scale, with the same side for the exact value, agree; the longer scale is given and both are named (fasting glucose: WHO 2006 adds a step to WHO 2019). Two that put the exact value on different sides disagree, also when it is one point only (albumin-to-creatinine ratio in the United States: is 30 mg/g normal?): that stays a conflict, shown with both.
 "Venous blood" for hemoglobin is whole blood: no part of it is separated before the measure.
 
+### D-36 The conditions printed around a number are part of it
+The second reading (two readers, another AI model, 253 rows) found every number, unit and sign right, and 163 rows without a condition that the document prints nearby: in a note under the table, in the next sentence, in the title. So each row now has:
+- **`purpose`**: what the document uses the limit for: `diagnosis`, `classification`, `risk`, `goal`, `reference`, `screening`, `syndrome_criterion` (one of the signs that make up a syndrome), `laboratory_flag` (the laboratory marks the result), `referral` (send to a specialist). The last three never answer a general question. They are shown beside it, with their purpose.
+- **`use_notes`**: each condition with its type, the words in short, and the place: `only_for`, `not_for`, `adjust_for`, `confirm_with`, `lasting`, `together_with`, `warning`. They travel with the value to every page and to the export. `only_for` a disease or a syndrome stops the general answer, except for a goal, which is always for somebody and is given with its people (D-33); `only_for` a risk group makes it an answer by situation.
+Whoever adds a source must read the notes of the table, the sentence before and the one after, and the document's own warnings, and say so in the extraction file, also when there are none.
+
+### D-37 A better filled form does not win
+If a conditional source says something else than a full one, for the same question, both are shown as a disagreement. Before, the full one hid the other: for Lp(a) in Europe a summary hid the consensus of specialists.
+
+### D-38 For whom a region speaks
+- A study of some countries of Europe answers for Europe with the countries named ("five Nordic countries").
+- A report signed by societies of two regions answers for those two, not for the world.
+- One document has one source record. Two records of the same paper share their independence cluster.
+
+### D-39 Written so that it cannot be misread
+- A value not included is written so: "from 3.4 to below 4.1", never "3.4 to 4.1".
+- Ages that a document gives in completed years stay so: "12 to 14 years" holds until the 15th birthday.
+- "Not pregnant" is written in positive words, and never beside "without".
+- The reference interval of LDL, total cholesterol and triglycerides says where healthy people fall, with the warning that it is not a goal: in many countries the usual value is higher than the one that guidelines hold to be desirable.
+- A critical limit is only one that asks for urgent action.
+
+### D-40 The one who said it first answers
+Inside one independence cluster (the same data, or one body repeating another) the document of the body that first states the limit answers; the others are listed as repeating it. The same number with a slightly different sign ("less than 7%", "around 7% or less") inside one cluster is not a disagreement: the other wording is shown beside. Example: the United States Preventive Services Task Force repeats the limits of the ADA, so the ADA answers, with its normal band.
+
 ## Part 2. Errors and contradictions found in the Knowledge Base
 
 Each with the evidence. The KB is not edited: it stays as received.

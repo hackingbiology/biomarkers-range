@@ -91,7 +91,9 @@
     "row": "urine albumin result, normal",
     "column": "Urine albumin-to-creatinine ratio (UACR)",
     "pattern": "Urine albumin-to-creatinine ratio \\(UACR\\)\\. .{0,400}?A urine albumin result of (?P<high>[0-9]+) (?P<unit>mg/g) (?P<high_sign>or less) is normal"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": []
   },
   {
    "id": "uacr.niddk-ckd-tests.dl.sign-of-kidney-disease",
@@ -111,7 +113,23 @@
     "row": "urine albumin result, sign of kidney disease",
     "column": "Urine albumin-to-creatinine ratio (UACR)",
     "pattern": "Urine albumin-to-creatinine ratio \\(UACR\\)\\. .{0,450}?is normal (?P<low_sign>more than) (?P<low>[0-9]+) (?P<unit>mg/g) may be a sign of kidney disease"
-   }
+   },
+   "purpose": "risk",
+   "use_notes": [
+    {
+     "type": "confirm_with",
+     "of": null,
+     "words": "With albumin in the urine the test may be repeated one or two more times to confirm the result.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "your provider may want you to repeat the urine test one or two more times to con",
+      "column": null,
+      "pattern": "your provider may want you to repeat the urine test one or two more times to confirm the results"
+     }
+    }
+   ]
   }
  ],
  "proofs": [
@@ -173,6 +191,7 @@
   "other page": "'Explaining Your Kidney Test Results' (Last Reviewed August 2014) says 'A urine albumin result below 30 is normal' and 'above 30 may mean kidney disease', without a unit: not written. Note that this page says 'below 30' and the page read here says '30 mg/g or less'.",
   "people": "No people, sex or age are named. Urine is named.",
   "status": "unknown: the page is on the site on 2 January 2027 and says 'Last Reviewed October 2016'.",
-  "web page": "stable is false."
+  "web page": "stable is false.",
+  "notes of the tables and sentences around the numbers": "The notes under each table, the sentence before and after each number and the warnings of the document were read on 2 January 2027; what they say is in use_notes of each row."
  }
 }

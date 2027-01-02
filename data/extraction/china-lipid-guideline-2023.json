@@ -139,7 +139,36 @@
     "row": "Classification=Ideal level",
     "column": "LDL-C",
     "pattern": "LDL\\-C: (?P<high_sign><)(?P<high>[0-9.]+)"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "risk_group",
+     "words": "People at low risk, in primary prevention of atherosclerotic cardiovascular disease (ASCVD).",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Reference standard for ASCVD, primary prevention low-risk population only",
+      "column": null,
+      "pattern": "Reference standard for ASCVD, primary prevention low-risk population only"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Lipids measured after a 12-hour fast, before any intervention.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Values listed in the table are lipid levels measured at 12-h fasting before the ",
+      "column": null,
+      "pattern": "Values listed in the table are lipid levels measured at 12-h fasting before the intervention"
+     }
+    }
+   ]
   },
   {
    "id": "ldl-cholesterol.china-lipid-guideline-2023.dl.reasonable",
@@ -161,7 +190,36 @@
     "row": "Classification=Reasonable level",
     "column": "LDL-C",
     "pattern": "LDL\\-C: (?P<high_sign><)(?P<high>[0-9.]+)"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "risk_group",
+     "words": "People at low risk, in primary prevention of atherosclerotic cardiovascular disease (ASCVD).",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Reference standard for ASCVD, primary prevention low-risk population only",
+      "column": null,
+      "pattern": "Reference standard for ASCVD, primary prevention low-risk population only"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Lipids measured after a 12-hour fast, before any intervention.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Values listed in the table are lipid levels measured at 12-h fasting before the ",
+      "column": null,
+      "pattern": "Values listed in the table are lipid levels measured at 12-h fasting before the intervention"
+     }
+    }
+   ]
   },
   {
    "id": "ldl-cholesterol.china-lipid-guideline-2023.dl.slight-elevation",
@@ -183,7 +241,36 @@
     "row": "Classification=Slight elevation",
     "column": "LDL-C",
     "pattern": "LDL\\-C: (?P<low_sign>≥)(?P<low>[0-9.]+)&(?P<high_sign><)(?P<high>[0-9.]+)"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "risk_group",
+     "words": "People at low risk, in primary prevention of atherosclerotic cardiovascular disease (ASCVD).",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Reference standard for ASCVD, primary prevention low-risk population only",
+      "column": null,
+      "pattern": "Reference standard for ASCVD, primary prevention low-risk population only"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Lipids measured after a 12-hour fast, before any intervention.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Values listed in the table are lipid levels measured at 12-h fasting before the ",
+      "column": null,
+      "pattern": "Values listed in the table are lipid levels measured at 12-h fasting before the intervention"
+     }
+    }
+   ]
   },
   {
    "id": "ldl-cholesterol.china-lipid-guideline-2023.dl.elevation",
@@ -205,7 +292,36 @@
     "row": "Classification=Elevation",
     "column": "LDL-C",
     "pattern": "LDL\\-C: (?P<low_sign>≥)(?P<low>[0-9.]+)"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "risk_group",
+     "words": "People at low risk, in primary prevention of atherosclerotic cardiovascular disease (ASCVD).",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Reference standard for ASCVD, primary prevention low-risk population only",
+      "column": null,
+      "pattern": "Reference standard for ASCVD, primary prevention low-risk population only"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Lipids measured after a 12-hour fast, before any intervention.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Values listed in the table are lipid levels measured at 12-h fasting before the ",
+      "column": null,
+      "pattern": "Values listed in the table are lipid levels measured at 12-h fasting before the intervention"
+     }
+    }
+   ]
   },
   {
    "id": "total-cholesterol.china-lipid-guideline-2023.dl.reasonable",
@@ -227,7 +343,36 @@
     "row": "Classification=Reasonable level",
     "column": "TC",
     "pattern": "TC: (?P<high_sign><)(?P<high>[0-9.]+)"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "risk_group",
+     "words": "People at low risk, in primary prevention of atherosclerotic cardiovascular disease (ASCVD).",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Reference standard for ASCVD, primary prevention low-risk population only",
+      "column": null,
+      "pattern": "Reference standard for ASCVD, primary prevention low-risk population only"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Lipids measured after a 12-hour fast, before any intervention.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Values listed in the table are lipid levels measured at 12-h fasting before the ",
+      "column": null,
+      "pattern": "Values listed in the table are lipid levels measured at 12-h fasting before the intervention"
+     }
+    }
+   ]
   },
   {
    "id": "total-cholesterol.china-lipid-guideline-2023.dl.slight-elevation",
@@ -249,7 +394,36 @@
     "row": "Classification=Slight elevation",
     "column": "TC",
     "pattern": "TC: (?P<low_sign>≥)(?P<low>[0-9.]+)&(?P<high_sign><)(?P<high>[0-9.]+)"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "risk_group",
+     "words": "People at low risk, in primary prevention of atherosclerotic cardiovascular disease (ASCVD).",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Reference standard for ASCVD, primary prevention low-risk population only",
+      "column": null,
+      "pattern": "Reference standard for ASCVD, primary prevention low-risk population only"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Lipids measured after a 12-hour fast, before any intervention.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Values listed in the table are lipid levels measured at 12-h fasting before the ",
+      "column": null,
+      "pattern": "Values listed in the table are lipid levels measured at 12-h fasting before the intervention"
+     }
+    }
+   ]
   },
   {
    "id": "total-cholesterol.china-lipid-guideline-2023.dl.elevation",
@@ -271,7 +445,36 @@
     "row": "Classification=Elevation",
     "column": "TC",
     "pattern": "TC: (?P<low_sign>≥)(?P<low>[0-9.]+)"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "risk_group",
+     "words": "People at low risk, in primary prevention of atherosclerotic cardiovascular disease (ASCVD).",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Reference standard for ASCVD, primary prevention low-risk population only",
+      "column": null,
+      "pattern": "Reference standard for ASCVD, primary prevention low-risk population only"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Lipids measured after a 12-hour fast, before any intervention.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Values listed in the table are lipid levels measured at 12-h fasting before the ",
+      "column": null,
+      "pattern": "Values listed in the table are lipid levels measured at 12-h fasting before the intervention"
+     }
+    }
+   ]
   },
   {
    "id": "triglycerides.china-lipid-guideline-2023.dl.reasonable",
@@ -293,7 +496,36 @@
     "row": "Classification=Reasonable level",
     "column": "TG",
     "pattern": "TG: (?P<high_sign><)(?P<high>[0-9.]+)"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "risk_group",
+     "words": "People at low risk, in primary prevention of atherosclerotic cardiovascular disease (ASCVD).",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Reference standard for ASCVD, primary prevention low-risk population only",
+      "column": null,
+      "pattern": "Reference standard for ASCVD, primary prevention low-risk population only"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Lipids measured after a 12-hour fast, before any intervention.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Values listed in the table are lipid levels measured at 12-h fasting before the ",
+      "column": null,
+      "pattern": "Values listed in the table are lipid levels measured at 12-h fasting before the intervention"
+     }
+    }
+   ]
   },
   {
    "id": "triglycerides.china-lipid-guideline-2023.dl.slight-elevation",
@@ -315,7 +547,36 @@
     "row": "Classification=Slight elevation",
     "column": "TG",
     "pattern": "TG: (?P<low_sign>≥)(?P<low>[0-9.]+)&(?P<high_sign><)(?P<high>[0-9.]+)"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "risk_group",
+     "words": "People at low risk, in primary prevention of atherosclerotic cardiovascular disease (ASCVD).",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Reference standard for ASCVD, primary prevention low-risk population only",
+      "column": null,
+      "pattern": "Reference standard for ASCVD, primary prevention low-risk population only"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Lipids measured after a 12-hour fast, before any intervention.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Values listed in the table are lipid levels measured at 12-h fasting before the ",
+      "column": null,
+      "pattern": "Values listed in the table are lipid levels measured at 12-h fasting before the intervention"
+     }
+    }
+   ]
   },
   {
    "id": "triglycerides.china-lipid-guideline-2023.dl.elevation",
@@ -337,7 +598,36 @@
     "row": "Classification=Elevation",
     "column": "TG",
     "pattern": "TG: (?P<low_sign>≥)(?P<low>[0-9.]+)"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "risk_group",
+     "words": "People at low risk, in primary prevention of atherosclerotic cardiovascular disease (ASCVD).",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Reference standard for ASCVD, primary prevention low-risk population only",
+      "column": null,
+      "pattern": "Reference standard for ASCVD, primary prevention low-risk population only"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Lipids measured after a 12-hour fast, before any intervention.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Values listed in the table are lipid levels measured at 12-h fasting before the ",
+      "column": null,
+      "pattern": "Values listed in the table are lipid levels measured at 12-h fasting before the intervention"
+     }
+    }
+   ]
   },
   {
    "id": "hdl-cholesterol.china-lipid-guideline-2023.dl.reduction",
@@ -359,7 +649,49 @@
     "row": "Classification=Reduction",
     "column": "HDL-C",
     "pattern": "HDL\\-C: (?P<high_sign><)(?P<high>[0-9.]+)"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "risk_group",
+     "words": "People at low risk, in primary prevention of atherosclerotic cardiovascular disease (ASCVD).",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Reference standard for ASCVD, primary prevention low-risk population only",
+      "column": null,
+      "pattern": "Reference standard for ASCVD, primary prevention low-risk population only"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Lipids measured after a 12-hour fast, before any intervention.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Values listed in the table are lipid levels measured at 12-h fasting before the ",
+      "column": null,
+      "pattern": "Values listed in the table are lipid levels measured at 12-h fasting before the intervention"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "This limit bounds HDL cholesterol from below: the class 'Reduction' is a value under the limit, and the table gives HDL cholesterol a class on this side only.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Reduction, HDL-C",
+      "column": null,
+      "pattern": "Reduction - - <[0-9.]+ - - - TC: total cholesterol"
+     }
+    }
+   ]
   },
   {
    "id": "lipoprotein-a.china-lipid-guideline-2023.dl.reasonable",
@@ -381,7 +713,36 @@
     "row": "Classification=Reasonable level",
     "column": "Lp(a)",
     "pattern": "Lp\\(a\\): (?P<high_sign><)(?P<high>[0-9.]+)"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "risk_group",
+     "words": "People at low risk, in primary prevention of atherosclerotic cardiovascular disease (ASCVD).",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Reference standard for ASCVD, primary prevention low-risk population only",
+      "column": null,
+      "pattern": "Reference standard for ASCVD, primary prevention low-risk population only"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Lipids measured after a 12-hour fast, before any intervention.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Values listed in the table are lipid levels measured at 12-h fasting before the ",
+      "column": null,
+      "pattern": "Values listed in the table are lipid levels measured at 12-h fasting before the intervention"
+     }
+    }
+   ]
   },
   {
    "id": "lipoprotein-a.china-lipid-guideline-2023.dl.elevation",
@@ -403,7 +764,36 @@
     "row": "Classification=Elevation",
     "column": "Lp(a)",
     "pattern": "Lp\\(a\\): (?P<low_sign>≥)(?P<low>[0-9.]+)"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "risk_group",
+     "words": "People at low risk, in primary prevention of atherosclerotic cardiovascular disease (ASCVD).",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Reference standard for ASCVD, primary prevention low-risk population only",
+      "column": null,
+      "pattern": "Reference standard for ASCVD, primary prevention low-risk population only"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Lipids measured after a 12-hour fast, before any intervention.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Values listed in the table are lipid levels measured at 12-h fasting before the ",
+      "column": null,
+      "pattern": "Values listed in the table are lipid levels measured at 12-h fasting before the intervention"
+     }
+    }
+   ]
   },
   {
    "id": "ldl-cholesterol.china-lipid-guideline-2023.tt.low-risk",
@@ -429,7 +819,23 @@
     "row": "Risk level=Low risk",
     "column": "LDL-C recommended target values (mmol/L)",
     "pattern": "LDL\\-C\\ recommended\\ target\\ values\\ \\(mmol/L\\): (?P<high_sign><)(?P<high>[0-9.]+) \\(.*"
-   }
+   },
+   "purpose": "goal",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "risk_group",
+     "words": "The goal is for the risk level of the row; the guideline gives a goal for each level.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Target values of lipid-lowering targets",
+      "column": null,
+      "pattern": "Target values of lipid-lowering targets"
+     }
+    }
+   ]
   },
   {
    "id": "ldl-cholesterol.china-lipid-guideline-2023.tt.medium-and-high-risk",
@@ -455,7 +861,36 @@
     "row": "Risk level=Medium and high riska",
     "column": "LDL-C recommended target values (mmol/L)",
     "pattern": "LDL\\-C\\ recommended\\ target\\ values\\ \\(mmol/L\\): (?P<high_sign><)(?P<high>[0-9.]+) \\(.*"
-   }
+   },
+   "purpose": "goal",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "risk_group",
+     "words": "The goal is for the risk level of the row; the guideline gives a goal for each level.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Target values of lipid-lowering targets",
+      "column": null,
+      "pattern": "Target values of lipid-lowering targets"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "For people with diabetes at high risk the guideline gives other goals in its section on diabetes.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "See the section on diabetes in special populations for lipid targets in ASCVD, h",
+      "column": null,
+      "pattern": "See the section on diabetes in special populations for lipid targets in ASCVD, high-risk patients with comorbid diabetes"
+     }
+    }
+   ]
   },
   {
    "id": "ldl-cholesterol.china-lipid-guideline-2023.tt.very-high-risk",
@@ -481,7 +916,36 @@
     "row": "Risk level=Very high risk",
     "column": "LDL-C recommended target values (mmol/L)",
     "pattern": "LDL\\-C\\ recommended\\ target\\ values\\ \\(mmol/L\\): (?P<high_sign><)(?P<high>[0-9.]+) and >50% reduction from baseline \\(.*"
-   }
+   },
+   "purpose": "goal",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "risk_group",
+     "words": "The goal is for the risk level of the row; the guideline gives a goal for each level.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Target values of lipid-lowering targets",
+      "column": null,
+      "pattern": "Target values of lipid-lowering targets"
+     }
+    },
+    {
+     "type": "together_with",
+     "of": null,
+     "words": "Together with a reduction of more than 50% from the value before treatment.",
+     "locator": {
+      "type": "xml_cell",
+      "page": null,
+      "table": "T6",
+      "row": "Risk level=Very high risk",
+      "column": "LDL-C recommended target values (mmol/L)",
+      "pattern": "LDL\\-C\\ recommended\\ target\\ values\\ \\(mmol/L\\): (?P<high_sign><)(?P<high>[0-9.]+) and >50% reduction from baseline \\(.*"
+     }
+    }
+   ]
   },
   {
    "id": "ldl-cholesterol.china-lipid-guideline-2023.tt.ultra-high-risk",
@@ -507,7 +971,36 @@
     "row": "Risk level=Ultra-high risk",
     "column": "LDL-C recommended target values (mmol/L)",
     "pattern": "LDL\\-C\\ recommended\\ target\\ values\\ \\(mmol/L\\): (?P<high_sign><)(?P<high>[0-9.]+) and >50% reduction from baseline \\(.*"
-   }
+   },
+   "purpose": "goal",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "risk_group",
+     "words": "The goal is for the risk level of the row; the guideline gives a goal for each level.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Target values of lipid-lowering targets",
+      "column": null,
+      "pattern": "Target values of lipid-lowering targets"
+     }
+    },
+    {
+     "type": "together_with",
+     "of": null,
+     "words": "Together with a reduction of more than 50% from the value before treatment.",
+     "locator": {
+      "type": "xml_cell",
+      "page": null,
+      "table": "T6",
+      "row": "Risk level=Ultra-high risk",
+      "column": "LDL-C recommended target values (mmol/L)",
+      "pattern": "LDL\\-C\\ recommended\\ target\\ values\\ \\(mmol/L\\): (?P<high_sign><)(?P<high>[0-9.]+) and >50% reduction from baseline \\(.*"
+     }
+    }
+   ]
   }
  ],
  "proofs": [
@@ -664,7 +1157,9 @@
   "sex and age": "Table 2 names 'low-risk groups for primary prevention of ASCVD in China' and table 6 names risk levels, without a sex and with one value: sex all with SEX_NOT_SPLIT_BY_SOURCE (D-26). No age is stated in the tables: not_reported.",
   "specimen": "Not stated in the tables: not_reported.",
   "steps": "The names of the steps are those of table 2. stage_kind is band_of_a_scale for all: the program does not judge which step is a disease. 'Ideal level' and 'Reasonable level' overlap as printed.",
-  "targets": "The targets for very high and ultra-high risk also ask for a reduction of more than 50% from baseline: it is in the words of the context. Non-HDL cholesterol and the targets of people with diabetes are not written."
+  "targets": "The targets for very high and ultra-high risk also ask for a reduction of more than 50% from baseline: it is in the words of the context. Non-HDL cholesterol and the targets of people with diabetes are not written.",
+  "notes of the tables and sentences around the numbers": "The notes under each table, the sentence before and after each number and the warnings of the document were read on 2 January 2027; what they say is in use_notes of each row.",
+  "second reading": "After the second reading: the HDL row says that its limit is a lower one."
  },
  "artifact_id": "china-lipid-guideline-2023@34ac8c088c2c"
 }

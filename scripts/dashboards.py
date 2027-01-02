@@ -13,6 +13,7 @@ source whose terms say `not_published` is on no page.
 import argparse
 import html
 import json
+import re
 import sqlite3
 import sys
 from pathlib import Path
@@ -94,6 +95,16 @@ FATES = {"eligible": "Pass every rule for a question", "conditional": "In an ans
 UNSAID = {"SPECIMEN_UNKNOWN": "in which material", "SEX_NOT_REPORTED": "for which sex", "AGE_NOT_REPORTED": "for which ages",
           "AGE_BOUND_INCLUSION_UNKNOWN": "whether the first or last age is inside", "BOUND_INCLUSION_UNKNOWN": "whether the limit itself is inside",
           "TRACEABILITY_NOT_REPORTED": "to which reference method the measurements are traceable", "PARTITION_NOT_DESCRIBED": "how it splits people by age and sex"}
+PURPOSES = {"diagnosis": "to name a disease", "classification": "a band of a scale, not a disease by itself", "risk": "to mark a higher risk", "goal": "a goal of treatment",
+            "reference": "to say where a reference population falls", "screening": "to say whom to test further",
+            "syndrome_criterion": "one of the signs of a syndrome; it is shown beside the answer and is not the answer",
+            "laboratory_flag": "the laboratory marks the result; it is shown beside the answer and is not the answer",
+            "referral": "to send a person to a specialist; it is shown beside the answer and is not the answer",
+            "urgent_action": "a value that asks for urgent action", None: "not read yet"}
+USE_NOTES = {"only_for": "Only for", "not_for": "Not for", "adjust_for": "To be adjusted for", "confirm_with": "To be confirmed with", "lasting": "Only when it lasts",
+             "together_with": "Read together with", "warning": "The document warns"}
+SECOND_READING = {"read": "Read a second time by an independent AI: no remark is open", "remark": "Read a second time by an independent AI: a remark is open",
+                  "older_revision": "Changed since the second reading: this revision is not yet read a second time", None: "Not yet read a second time"}
 AGE_AS_PRINTED = {"adults": "adults (as printed, no age in numbers)", "children": "children (as printed, no age in numbers)",
                   "older_persons": "older persons (as printed, no age in numbers)"}
 SECONDARY = {"summary_of": "A summary, not the original document", "copy_of": "A copy on another site, not compared with the official file"}
@@ -116,13 +127,18 @@ SHORT = {
     "RANGE_OF_A_LIMIT": "a range of the limit, not a band of values", "ORIGINAL_TO_BE_READ": "a summary or a copy; the original must be read",
     "AGE_GROUP_OTHER": "for children or older persons, as printed",
     "NOT_PREGNANT_AS_PRINTED": "for people who are not pregnant", "SITUATION_AS_PRINTED": "printed for one situation or group, shown with the value",
-    "VALUES_BY_SITUATION": "different values by situation", "SOURCES_DIFFER_BY_STEP_OR_SIGN": "sources differ by a step or a sign: to be looked at",
+    "VALUES_BY_SITUATION": "different values by situation", "SOURCES_DIFFER_BY_STEP_OR_SIGN": "sources put the exact value on different sides", "LONGER_SCALE_GIVEN": "the longer of two scales that agree",
     "SOURCES_NOT_COMPARABLE": "sources cannot be set side by side",
+    "PURPOSE_TO_BE_READ": "what the limit is for was not read", "PURPOSE_NOT_GENERAL": "a flag, a sign of a syndrome or a limit for referral",
+    "ONLY_FOR_A_DISEASE": "only for people with a disease", "REFERENCE_INTERVAL_NOT_A_GOAL": "where healthy people fall, not a goal",
+    "SOME_COUNTRIES_OF_EUROPE": "from some countries of Europe, named with the source",
+    "REPEATS_ANOTHER_DOCUMENT": "repeats the limits of the document that answers", "SIGN_WORDED_OTHERWISE": "another document of the same body words the sign otherwise",
+    "CRITICAL_ONLY_IF_URGENT": "not a value that asks for urgent action",
     "SEX_OTHER": "for the other sex", "SPECIMEN_DIFFERS": "measured in another material", "SOURCE_SUPERSEDED": "a later version exists",
 }
 JSON_COLUMNS = {
     "measure": ("loinc", "never_convert_to", "aliases"), "source": ("countries_of_collection", "jurisdiction", "relations", "rights"),
-    "evidence": ("locator", "low_ci", "high_ci", "context", "stage", "stated_by", "derivation", "verification", "ai_review", "reasons"),
+    "evidence": ("locator", "low_ci", "high_ci", "context", "use_notes", "stage", "stated_by", "derivation", "verification", "ai_review", "reasons"),
     "cohort": ("countries", "assay"), "artifact": ("extractor",), "search": ("searched", "source_ids"),
 }
 FILTER_SCRIPT = ("<script>document.querySelectorAll('[data-filter]').forEach(function(box){var input=box.querySelector('input'),"
@@ -313,6 +329,11 @@ def state_parts(with_signed_pair):
 # ---- words for a value
 
 
+def outside(flag):
+    """True when the source says that the limit itself is not inside. The release stores a flag as 0 or 1."""
+    return flag is not None and not flag
+
+
 def value_words(row):
     low, high, unit = row["low"], row["high"], esc(row["unit"])
     if "RANGE_OF_A_LIMIT" in row["reasons"]:
@@ -320,7 +341,11 @@ def value_words(row):
         return (f'the limit lies between <span class="val">{esc(low)}</span> and <span class="val">{esc(high)}</span> {unit} '
                 '<span class="soft">(the range in which the source puts the limit, not a band of normal values)</span>')
     if row["form"] == "two_sided":
-        return f'<span class="val">{esc(low)} to {esc(high)}</span> {unit}'
+        # DECISIONS D-39: an end that is not inside is written so: "from 3.4 to below 4.1", never "3.4 to 4.1"
+        start = "above" if outside(row["low_included"]) else "from"
+        end = "to below" if outside(row["high_included"]) else "to"
+        unsaid = ' <span class="soft">(an end inside or not: unknown)</span>' if None in (row["low_included"], row["high_included"]) else ""
+        return f'{start} <span class="val">{esc(low)}</span> {end} <span class="val">{esc(high)}</span> {unit}{unsaid}'
     if row["form"] == "point":
         return f'<span class="val">{esc(low if low is not None else high)}</span> {unit}'
     bound, included, words = (high, row["high_included"], ("below", "or below", "up to")) if row["form"] == "upper_only" else (low, row["low_included"], ("above", "or above", "from"))
@@ -337,15 +362,86 @@ def age_words(row):
     if row["age_state"] != "stated":
         return "age not reported" if row["age_state"] == "not_reported" else "age unknown"
     start, end, unit = row["age_from"], row["age_to"], row["age_unit"]
+    if unit == "completed_years":
+        # DECISIONS D-39: "12 to 14 years" in completed years holds until the 15th birthday
+        until = f" (completed years: until the {ordinal(int(end) + 1)} birthday)" if end is not None and row["age_to_included"] != 0 and end.isdigit() else " (completed years)"
+        unit = "years" + until
+    # DECISIONS D-39: a last age that is not inside is written so: "10 to below 20 years" beside "20 to 59 years"
+    to = "to below" if outside(row.get("age_to_included")) else "to"
+    first = "above" if outside(row.get("age_from_included")) else "from"
     if start is not None and end is not None:
-        return f"{start} to {end} {unit}"
-    return f"from {start} {unit}" if start is not None else f"up to {end} {unit}"
+        return f"{start} {to} {end} {unit}" if first == "from" else f"above {start} {to} {end} {unit}"
+    return f"{first} {start} {unit}" if start is not None else f"{'below' if to == 'to below' else 'up to'} {end} {unit}"
+
+
+def ordinal(number):
+    last = "th" if 10 <= number % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(number % 10, "th")
+    return f"{number}{last}"
 
 
 def who_words(row):
     sex = {"female": "women", "male": "men", "all": "women and men", "not_reported": "sex not reported", "unknown": "sex unknown", "not_applicable": "sex does not apply"}[row["sex"]]
-    context = "".join(f'; {"without" if c["negated"] else "with"} {esc(c["words"])}' for c in row["context"])
-    return f"{sex}, {esc(age_words(row))}{context}"
+    return f"{sex}, {esc(age_words(row))}" + "".join(f"; {context_words(c)}" for c in row["context"])
+
+
+def context_words(item):
+    """DECISIONS D-39: the words of a context are positive, and "not" is written once: "not pregnant", never "without nonpregnant"."""
+    words = esc(item["words"])
+    if item["type"] == "method":
+        # an analyser named in another script is shown with the name that the document prints in Latin letters
+        latin = " ".join(re.findall(r"[A-Za-z][A-Za-z0-9.+-]*(?: [A-Za-z0-9.+-]+)*", item["words"]))
+        return f"with the analyser {esc(latin)} ({words})" if latin and latin != item["words"] else f"with the analyser {words}"
+    if item["type"] in ("pregnancy", "fasting"):
+        return f"not {words}" if item["negated"] else words
+    words = words.removeprefix("with ")
+    return f"without {words}" if item["negated"] else f"with {words}"
+
+
+def group_words(row):
+    """For an answer by situation the group is named first: "For people with diabetes: ..." (DECISIONS D-33, D-36)."""
+    # the name of the group is what the row itself attaches; a note that only says "the group of the row" is not a name
+    def named(types):
+        return [item["words"] for item in row["context"] if item["type"] in types and not item["negated"]]
+    # a risk level is named by the row; for a disease the note of the document says it better than the words of the context
+    groups = named(("risk_group",)) or [note["words"] for note in row["use_notes"] if note["type"] == "only_for" and note["of"] in ("risk_group", "disease", "syndrome")]
+    groups = groups or named(("condition", "medicine"))
+    return f'<b>For {esc("; ".join(words.rstrip(".") for words in groups))}:</b> ' if groups else ""
+
+
+LISTED = (("REPEATS_ANOTHER_DOCUMENT", "repeats the limits of the document that answers"), ("SOURCES_DIFFER_BY_STEP_OR_SIGN", "puts the exact value on another side, or shares only some cut points"),
+          ("SOURCES_DIFFER_NO_APPROVED_METHOD", "states other values"), ("SOURCES_AGREE", "says the same"),
+          ("SOURCES_NOT_COMPARABLE", "cannot be set side by side with it: other people, another situation or another unit"),
+          ("CURRENTNESS_UNKNOWN", "not known whether it is in force"))
+
+
+def beside_words(release, decision, by_id):
+    """Every other source that could answer is listed beside the answer, with its values and why it is not the answer."""
+    by_source = {}
+    for candidate in decision["candidates"]:
+        if candidate["disposition"] == "alternative" and candidate["evidence_id"] in by_id:
+            by_source.setdefault(by_id[candidate["evidence_id"]]["source_id"], []).append(candidate)
+    out = []
+    for source_id in sorted(by_source):
+        why = next((words for code, words in LISTED if any(code in c["reasons"] for c in by_source[source_id])), "also could answer")
+        values = "; ".join(f'{group_words(by_id[c["evidence_id"]])}{value_words(by_id[c["evidence_id"]])}{stage_words(by_id[c["evidence_id"]])}' for c in by_source[source_id])
+        head = "One of the sources that disagree" if decision["state"] == "conflict" else "Listed beside it"
+        out.append(f'<div class="beside"><span class="why"><b>{head}:</b> {esc(release["sources"][source_id]["title"])}: {esc(why)}</span>{values}</div>')
+    return "".join(out)
+
+
+def purpose_words(row):
+    return f'<span class="why"><b>What the document uses it for:</b> {esc(PURPOSES[row["purpose"]])}</span>'
+
+
+def notes_words(row):
+    """The conditions printed around the number (DECISIONS D-36), each with its type in words."""
+    return "".join(f'<span class="why note"><b>{esc(USE_NOTES[note["type"]])}:</b> {esc(note["words"])}</span>' for note in row["use_notes"])
+
+
+def second_reading_words(release, row):
+    if row["status"] != "machine_verified":
+        return ""
+    return f'<span class="why">{esc(SECOND_READING[release["coverage"]["audits"]["rows"].get(row["id"])])}</span>'
 
 
 def stage_words(row):
@@ -516,8 +612,8 @@ def evidence_row(release, row, with_measure=False):
     reasons = f'<span class="why">{reasons_list(release["coverage"], row["reasons"])}</span>' if row["reasons"] else ""
     quote = f'<span class="why">“{esc(row["quote"])}”</span>' if row["quote"] else ""
     label = "" if row["kind_source_label"] in ("not_stated", "") else f'<span class="why">the source calls it: {esc(row["kind_source_label"])}</span>'
-    cells = [f'{value_words(row)}{quote}', f'{esc(KINDS[row["kind"]])}{label}', who_words(row), source_words(release, row["source_id"]),
-             f'{esc(STATUS[row["status"]])}<span class="why">{esc(THROUGH[row["through"]])}; {place_words(row)}</span>{reasons}']
+    cells = [f'{value_words(row)}{quote}{notes_words(row)}', f'{esc(KINDS[row["kind"]])}{label}{purpose_words(row)}', who_words(row), source_words(release, row["source_id"]),
+             f'{esc(STATUS[row["status"]])}<span class="why">{esc(THROUGH[row["through"]])}; {place_words(row)}</span>{second_reading_words(release, row)}{reasons}']
     if with_measure:
         cells.insert(0, row_head(f'<a href="marker-{esc(row["measure_id"])}.html">{esc(release["measures"][row["measure_id"]]["name"])}</a>'))
     return cells
@@ -542,11 +638,12 @@ def page_marker(release, measure_id):
             same = len(group) == 2 and all(group[0][k] == group[1][k] for k in ("state", "reasons", "caveats", "selected_evidence_ids"))
             for d in group[:1] if same else group:
                 whom = "women and men" if same else "women" if d["scope"]["sex"] == "female" else "men"
-                chosen = "".join(f'<div>{value_words(by_id[i])} <span class="soft">{who_words(by_id[i])}{stage_words(by_id[i])}</span></div>' for i in d["selected_evidence_ids"] if i in by_id)
+                chosen = "".join(f'<div>{group_words(by_id[i])}{value_words(by_id[i])} <span class="soft">{who_words(by_id[i])}{stage_words(by_id[i])}</span>{notes_words(by_id[i])}</div>'
+                                 for i in d["selected_evidence_ids"] if i in by_id)
                 who = "".join(f'<span class="why">{esc(release["sources"][s]["title"])}</span>' for s in d["selected_source_ids"] if s in release["sources"])
                 ids = "".join(f'<span class="why id">{esc(x["id"])}</span>' for x in (group if same else [d]))
                 decided.append([row_head(f'{esc(KINDS[kind])}<span class="why">{esc(REGIONS[region])}, {whom}</span>'), state(d["state"]),
-                                chosen + who or '<span class="soft">nothing chosen</span>', f'{reasons_summary(cov, d["reasons"])}{caveat_words(cov, d["caveats"])}{ids}'])
+                                (chosen + who or '<span class="soft">nothing chosen</span>') + beside_words(release, d, by_id), f'{reasons_summary(cov, d["reasons"])}{caveat_words(cov, d["caveats"])}{ids}'])
     voices = []
     for voice, words in VOICES:
         mine = [r for r in rows if release["sources"][r["source_id"]]["voice"] == voice and not r["stage"] and r["kind"] != "stated_optimal"]
@@ -625,7 +722,7 @@ def page_evidence(release):
 <section>
 <h2>The second reading</h2>
 <p>Nobody reads each value. So a second, independent AI reads the values that the program found, and looks for mistakes of kind, people, unit and sign. Its remark can only stop a value, never admit one: a remark is settled by reading the document again.</p>
-<p>{number(cov, "audits.rows_read")} of {number(cov, "audits.of")} values found again by a program were read a second time. {number(cov, "audits.rows_stopped")} are stopped by a remark.</p>
+<p>{number(cov, "audits.rows_read")} of {number(cov, "audits.of")} values found again by a program were read a second time. {number(cov, "audits.rows_stopped")} are stopped by a remark. {number(cov, "audits.rows_changed_since")} were changed since their second reading: the new revision is not yet read a second time, and says so on its line.</p>
 {counts_table(cov, "audits.remarks", AUDIT_STATUS, "Remarks of the second reading, by how they stand", "Remark")}
 </section>
 <section>

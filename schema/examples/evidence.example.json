@@ -20,6 +20,7 @@
  "quote": null,
  "kind": "reference_interval",
  "kind_source_label": "reference interval",
+ "purpose": "reference",
  "form": "two_sided",
  "low": "10.0",
  "low_included": true,
@@ -40,6 +41,21 @@
   "unit": "years"
  },
  "context": [],
+ "use_notes": [
+  {
+   "type": "warning",
+   "of": null,
+   "words": "each laboratory should check that the interval fits its own people",
+   "place": {
+    "type": "pdf_text",
+    "page": 3,
+    "table": null,
+    "row": "Note under Table 1 (invented)",
+    "column": null,
+    "pattern": "each laboratory should check that the interval fits"
+   }
+  }
+ ],
  "stage": null,
  "stated_by": null,
  "endpoint": null,

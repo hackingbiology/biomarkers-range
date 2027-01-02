@@ -4,11 +4,11 @@ Ticket [#13](https://github.com/hackingbiology/biomarkers-range/issues/13). This
 
 Where this page differs from METHOD, GOALS, ROADMAP or `method/rules.json`, this page wins, because the owner decided that the Knowledge Base is more authoritative than what was done before. Those pages are aligned by work package I.
 
-**Not medical advice. Nothing here is clinically validated. No person with medical training has read any value yet.**
+**Not medical advice. Nothing here is clinically validated. Values are found and checked by a program in the original document. People review the method, not each value.**
 
 ## 1. Purpose
 
-Biomarkers Range is an open evidence database of reference values. It keeps every claim of every source, with the exact place where a program finds the number again. For one exact question it then gives one of four answers: the set of one source, several sets by context, a conflict, or not enough evidence. Each answer comes with its reasons. The first user is biohack.it.
+Biomarkers Range is an open evidence database of reference values. It keeps every claim of every source, with the exact place where a program finds the number again. For one exact question it then gives one of five answers: the set of one source, that set with a condition when the document leaves something unsaid, several sets by situation or context, a conflict, or not enough evidence. Each answer comes with its reasons. The first user is biohack.it.
 
 The first catalog showed every value side by side and decided nothing. That stays true for the evidence. The new part is the answer for a scope, made by rules that a program applies.
 
@@ -31,14 +31,14 @@ Each outcome is a number that a program computes from the data. The dashboards s
 |---|---|---|
 | O1 | The database is rebuilt offline, twice, with the same result | `make check` builds twice in two empty folders and compares the digest of every table and the bytes of every JSONL and CSV file. Exit 0 |
 | O2 | Every scope of the first set has a stated result | `scripts/coverage.py`: scopes of the first set whose decision state is not `not_evaluated`, over all scopes of the first set. Shown by state |
-| O3 | Share of evidence that a program found again in the original | rows with status `machine_verified` or `human_reviewed`, over all rows, by kind and by `through`. On the first catalog: 13 of 912 |
+| O3 | Share of evidence that a program found again in the original | rows with status `machine_verified`, over all rows, by kind and by `through`. On the first catalog: 13 of 912 |
 | O4 | Every exported row can be traced | rows of the export with `artifact_sha256`, `locator` and `checked_on` set, over all rows of the export. Must be 1 |
 | O5 | No number without a way back | rows with status `machine_verified` for which `scripts/extract.py --check` does not find the numbers at the locator. Must be 0 |
 | O6 | biohack.it can load the export | the contract test passes on the fixture; count of exported rows by `review_state` |
 | O7 | Published methods give their published numbers | tests of `tests/test_methods.py` that pass, over the published examples listed in `method/partition/registry.json` |
 | O8 | Every decision explains itself | candidates with at least one reason code or disposition `selected`, over all candidates. Must be 1 |
 | O9 | Every old row is accounted for | the 912 rows of the old catalog and the 510 rows of LifeFrom that map to exactly one evidence record, over 1,422. Must be 1 |
-| O10 | Signed by a person | decisions in state `selected` or `multiple_contextual`, and rows `human_reviewed`. Today 0. It is shown, never hidden |
+| O10 | The method is signed | whether a named person signed exactly this version of the method, by whom, and which version. One signature, not one for each result. It is shown, never hidden |
 | O11 | Independent sources, not rows | independence clusters with at least one eligible row, for each marker and region |
 
 ## 4. Glossary
@@ -61,15 +61,16 @@ One kind is never used in place of another. The definitions are in `method/rules
 The old kind `optimal` becomes `stated_optimal`, `therapeutic_target` or `outcome_association`.
 
 ### States of an evidence row
-`imported_unverified` → `machine_verified` → `human_reviewed`. Beside them: `contested`, `withdrawn`, `superseded`.
+`imported_unverified` → `machine_verified`. Beside them: `contested`, `withdrawn`, `superseded`.
 - **`machine_verified`** means only this: a program found exactly these numbers at the stated row and column of a file with the stated hash. It says nothing on whether the value is right for a person.
-- **`human_reviewed`** exists only with the name of the person, the role and the day.
+- No row is reviewed by a person. A second, independent AI may read a value again and leave a remark in `data/audits/`; an open remark or a confirmed mistake stops the row, and a remark can never admit one.
 - What AIs said is in the field `ai_review`. It is never a state.
 
 ### States of a decision
-`not_evaluated`, `insufficient_evidence`, `conflict`, `not_applicable`, `machine_candidate`, `selected`, `multiple_contextual`, `withdrawn`.
-- **`machine_candidate`** means: every gate that a program can check passes, and no person has signed. The field `pending_state` says what it becomes with a signature.
-- **`selected`** and **`multiple_contextual`** exist only with a signoff on exactly that content.
+`not_evaluated`, `insufficient_evidence`, `conflict`, `not_applicable`, `machine_candidate`, `conditional_candidate`, `selected`, `multiple_contextual`, `conditional`, `withdrawn`.
+- **`machine_candidate`** means: every gate passes, and this version of the method is not signed by a person. The field `pending_state` says what it becomes when the method is signed.
+- **`conditional_candidate`** means: no gate fails, the number was found in the original document of a guideline, a standard or a harmonised study, and some gate answers "unknown" (for which people, which ages, which material, whether a limit is inside, to which method the measurements are traceable). The answer carries each condition in words, and nothing is filled in. A full answer always comes before one with a condition.
+- **`selected`**, **`multiple_contextual`** and **`conditional`** mean the same results, made by a program with a method that a named person signed. `multiple_contextual` is several sets by context, or the set of one source that prints different values by situation (fasting, material, analyser, or the group that a goal is for). `conditional` never becomes `selected`.
 
 ### Other words
 - **Scope**: the exact question. Measure, kind, region, sex, context.
@@ -93,7 +94,7 @@ Why: arch 3. Test: `python3 scripts/validate.py` writes every file again in memo
 **FR-2 Schema validation with the standard library.** Every record is valid against its schema in `schema/`. The validator is our own small module and supports only the keywords that the schemas use.
 Why: arch 12 phase 1; owner: no dependency. Test: `python3 scripts/validate.py` exits 0; `tests/test_schema.py` proves that each example in `schema/examples/` passes and that each of its mutated copies fails.
 
-**FR-3 Cross-field checks.** `validate.py` runs the checks X1 to X12 of [PLAN](PLAN.md#checks-x1-to-x12).
+**FR-3 Cross-field checks.** `validate.py` runs the checks X1 to X13 of [PLAN](PLAN.md#checks-x1-to-x13).
 Why: arch 12 lists the faults to catch. Test: `tests/test_validate.py` has one fixture for each fault of that list: swapped bounds, `>` against `>=`, truncated source, stale hash, missing age, unknown specimen, conflicting units, duplicate publication, wrong source type, no lower bound, a misleading number in the next cell. Each must fail with its check.
 
 **FR-4 Deterministic release.** `make build` reads no clock and no network, and writes `build/release/`: `reference.sqlite`, `evidence.csv`, `decisions.csv`, `decisions.jsonl`, `runs.jsonl`, `coverage.json`, `manifest.json`.
@@ -122,17 +123,20 @@ Why: old rule N2; arch 2 "upgrade the value validator". Test: `python3 scripts/e
 **FR-11 A number is proved at its place.** A row is `machine_verified` only if `scripts/extract.py` finds its low and high at the locator: the pattern is anchored on the words of the row and of the column, not only on the numbers. A number that is merely somewhere in a quotation is not enough.
 Why: arch 2, 9.3. Test: the fixture "misleading number in the next cell" fails; O5 is 0.
 
-**FR-12 Original first.** A row taken from another project counts for a decision only after its original was fetched and the numbers found there. Then it is a new revision with `through` unchanged and a locator in the original.
-Why: old rule S3; arch 6. Test: gate PROVENANCE gives `unknown` with `ORIGINAL_NOT_READ` for every row with `through` other than `own` and no artifact.
+**FR-12 Original first.** A row taken from another project counts for a decision only after its original was fetched and the numbers found there. Then it is a new revision with `through` unchanged and a locator in the original. A summary by the authors of a guideline, the account that a body gives of its own earlier opinion, and a copy of an official document on another site are stored as such. They answer only when the original is not at hand, and then say so beside the value. A source that is superseded is kept and never answers as current. Two numbers that are the range in which a source puts one limit are shown as that, never as a band of values, and answer no question.
+Why: old rule S3; arch 6; owner. Test: gate PROVENANCE gives `unknown` with `ORIGINAL_NOT_READ` for every row with `through` other than `own` and no artifact.
 
 **FR-13 Primary sources of the first set.** For each of the 20 markers and each of the four regions, the primary harmonised sources and official standards are read in the original, and every interval is stored with source, cohort, stratum, locator and hash. Where nothing is found, a written "not found" with the search is stored.
 Why: arch 6, 12 phase 2: "20 of 20 evidence inventory with explicit gaps; do not promise 20 of 20 validated selection". Test: O2; `coverage.json` has a cell for each marker, region and decided kind, and no cell is `not_searched` when the release is tagged.
 
-**FR-14 Four states for what is missing.** Sex, age, specimen, fasting and assay say `not_reported`, `unknown`, `not_applicable` or `all` in words. An empty field is not allowed. A missing lower bound is never zero. A missing age is never "adult".
-Why: arch 3; policy NO_MISSING_INFERENCE. Test: schema; invariant NO_MISSING_INFERENCE.
+**FR-14 Four states for what is missing.** Sex, age, specimen, fasting and assay say `not_reported`, `unknown`, `not_applicable` or `all` in words. An empty field is not allowed. A missing lower bound is never zero. A missing age is never "adult". An age that the document prints as a word ("adults", "children", "older persons") is stored as that word, read at its place, and never turned into a number. A source that names its people without a sex and prints one value holds for women and men, and says so beside the value; for a reference interval the reference people must be stated to include both. What stays unknown makes an answer conditional and is named in it.
+Why: arch 3; policy NO_MISSING_INFERENCE; owner. Test: schema; invariant NO_MISSING_INFERENCE; `tests/test_gates.py`, `tests/test_extract.py`.
 
-**FR-15 Kind as printed and kind assigned.** Each row keeps what the source calls its number (`kind_source_label`) and the kind we assign (`kind`).
-Why: arch 1. Test: schema; gate KIND.
+**FR-15 Kind as printed, kind assigned, and what the limit is for.** Each row keeps what the source calls its number (`kind_source_label`), the kind we assign (`kind`), and what the document uses it for (`purpose`): to name a disease, as a band of a scale, to mark a risk, as a goal, as a reference, for screening, as one sign of a syndrome, as a flag of the laboratory, for referral to a specialist, or because the value asks for urgent action. A sign of a syndrome, a flag and a referral never answer a general question; they are shown beside the answer with their purpose. A critical limit answers only when the document asks for urgent action at that value. A band of a scale is shown as a band, not as a disease. A number whose purpose nobody read answers nothing.
+Why: arch 1; the second reading found limits shown without what they are for. Test: schema; gates KIND and SCOPE; `tests/test_gates.py`, class `Purpose`.
+
+**FR-15b The conditions printed around a number are part of it.** Each row carries `use_notes`: what the document prints in a note under the table, in the sentence before or after, in the title, and in its own warnings. Each note has a type (only for, not for, to be adjusted for, to be confirmed with, only when it lasts, read together with, warning), the words in short and the place, which a program finds again. Whoever adds a source says so also when there are none. The notes travel with the value to every page and to the export. A limit that holds only for a disease or a syndrome does not answer the general question; a value only for a risk group, and a goal for a disease or a group, is an answer by situation with the group named first.
+Why: the second reading by an independent AI found every number, unit and sign right, and many rows without a condition printed nearby. Test: `tests/test_extract.py` (a row without its notes is refused; a note is found again); `tests/test_gates.py`; `tests/test_export.py`.
 
 **FR-16 Steps between normal and disease.** A decision limit that is one step of a scale carries `stage`: its name, its kind (risk of a disease, disease without symptoms, band of a scale, disease, normal) and its order. The steps of one source for one marker form one set.
 Why: owner's earlier wish; `knowledge/stages.json` already has them. Test: `tests/test_migrate.py`: every row of `knowledge/stages.json` with a source is an evidence record with `stage`.
@@ -162,20 +166,25 @@ Why: policy `benchmark_status: pending`, `preselected_winner: null`. Test: `regi
 **FR-23 Gates.** For each scope, `scripts/decide.py` answers the gates of `method/rules-v2.json` for each evidence row of the measure and stores the answers with reason codes.
 Why: arch 4; policy. Test: `tests/test_gates.py`, one invented fixture for each gate and each answer.
 
-**FR-24 States.** The decision table of `rules-v2.json` gives the state. `selected` and `multiple_contextual` need a signoff whose hash equals the hash of the decision. Without it the state is `machine_candidate`.
-Why: arch 4 route E "no release selected without review"; owner: work is never blocked. Test: `tests/test_gates.py`: without a signoff no decision is `selected`; with a signoff on an older content the reason is `SIGNOFF_OUTDATED`.
+**FR-24 States.** The decision table of `rules-v2.json` gives the state. A set with a gate that fails never answers; neither does a number that no program found in the original, a superseded source, one study, one laboratory, a survey or a copied list. A full set gives `machine_candidate`; a set with unknown answers gives `conditional_candidate`. They become `selected`, `multiple_contextual` or `conditional` when one signature in `method/signoffs.jsonl` carries the hash of the method files. A change of the method makes the signature void; a change of the data does not.
+Why: owner: people review the method, not each value; the Knowledge Base tells an unresolved question from a failed one. Test: `tests/test_gates.py`: without a signed method no decision is `selected`; a signature on another version of the method gives `METHOD_SIGNOFF_OUTDATED`; an unknown gives a conditional answer that carries its condition; a fail always stops.
 
 **FR-25 A set is taken whole.** A decision chooses the rows of one source for the scope, with the age bands that the source publishes. It never joins strata of two sources and never makes a new split.
 Why: arch 4 route A "adopt intact", arch 5, policy PARTITION. Test: invariant NO_AVERAGE; gate PARTITION.
 
-**FR-26 No choice between sources that differ.** When eligible sets of independent sources differ and no approved method settles it, the state is `conflict` and all are alternatives.
-Why: old rule D1; policy CONFLICT. Test: `tests/test_gates.py` fixture with two invented standards.
+**FR-26 No choice between sources that differ.** When eligible sets of independent sources differ and no approved method settles it, the state is `conflict` and all are alternatives, each given with what its document leaves unsaid. Like is compared with like: the same situation, a sex and ages that meet, units with a stored factor or another name of the same unit, and steps of a scale as scales. A longer scale that holds every cut point of a shorter one, with the exact value on the same side, agrees with it, and the longer is given. Two scales that put the exact value on different sides disagree, also for one point. One source that prints different values by situation gives one answer, the whole set.
+Why: old rule D1; policy CONFLICT; owner. Test: `tests/test_gates.py`: two invented standards; scales with a step more; the same value on another side.
+
+**FR-26c One body, one voice; no source vanishes.** Inside one independence cluster the document that states a limit first answers; a document that repeats it (it derives from, adopts, quotes or translates the first, or shares its issuer) is listed as repeating, also when it is the better filled one. The same number with another wording of the sign ("less than" beside "or less") is not a conflict: the other wording is a caveat. Every source that could answer is in the decision: chosen, one of those that disagree, or listed beside the answer as repeating, saying the same, or not comparable (D-40).
+
+**FR-26b A better filled form does not win.** A full answer comes before one with a condition only when the two say the same, or speak of other people. A conditional source that says something else than a full one, for the same question, is shown beside it as a disagreement.
+Why: owner: a summary must not hide a consensus of specialists because its form is better filled. Test: `tests/test_gates.py`, class `Conditional`.
 
 **FR-27 AI agreement changes nothing.** No state depends on `ai_review`.
 Why: owner; policy NO_AI_VOTE. Test: invariant NO_AI_VOTE.
 
-**FR-28 Regions.** Scopes are made for WORLD, EU, US and CN. Evidence keeps its real countries. A source of another country is kept and shown, and does not answer one of the four.
-Why: owner; arch 2. Test: gate TRANSFER gives `REGION_NOT_COVERED` for an invented Canadian source in an EU scope.
+**FR-28 Regions.** Scopes are made for WORLD, EU, US and CN. Evidence keeps its real countries. A source of another country is kept and shown, and does not answer one of the four. A study of some countries of Europe answers for Europe with the countries named. A report signed by bodies of two regions answers for those two, not for the world. One document has one source record; two records of the same paper share their independence cluster.
+Why: owner; arch 2. Test: gate TRANSFER gives `REGION_NOT_COVERED` for an invented Canadian source in an EU scope; a joint report answers for its regions only; check X1.
 
 ### Dashboards
 
@@ -185,16 +194,19 @@ Why: owner asks for intermediate dashboards; the Knowledge Base only says they a
 **FR-30 What they show.** Coverage (marker by region and kind, with the state), evidence (rows by status, kind, origin, cluster), decisions (state and reasons for each scope), gates (which gate stops how many rows), sources (rights, hash, in force or not, reached or not), methods (runs by status), migration (old rows by fate), outcomes O1 to O11.
 Why: arch 7. Test: `tests/test_dashboards.py`: every number on a page equals the number in `coverage.json`.
 
-**FR-31 Readable by everybody.** Pages work from 320 px, say nothing by colour alone, and each state is a word. Each page says at the top: not medical advice, and how many values a person has signed.
+**FR-31 Readable by everybody.** Pages work from 320 px, say nothing by colour alone, and each state is a word. Each page says at the top: not medical advice; "Found and checked by a program in the original document. People review the method, not each value."; and whether this version of the method is signed, and by whom.
 Why: rules of biohack.it, which this site shares. Test: `tests/test_dashboards.py` looks for the notice and for the word of each state beside its mark.
+
+**FR-31b Written so that it cannot be misread.** A value that is not included is written so: "from 3.4 to below 4.1", never "3.4 to 4.1". "Not pregnant" is written once and in positive words. The reference interval of LDL cholesterol, total cholesterol and triglycerides says where healthy people fall, with the warning that it is not a goal. A critical limit is only one that asks for urgent action. Each value says whether it was read a second time by an independent AI; a revision changed after that reading says that it is not yet read a second time, and a remark on an older revision does not stop the newer one.
+Why: owner; the remarks of the second reading. Test: `tests/test_dashboards.py`.
 
 ### Export to biohack.it
 
-**FR-32 One file.** `make export` writes `export/biohackit/ranges.json`, valid against `schema/biohackit_export.schema.json`. It holds only rows whose evidence is `machine_verified` or `human_reviewed`, and never a row of the voice `commercial`.
+**FR-32 One file.** `make export` writes `export/biohackit/ranges.json`, valid against `schema/biohackit_export.schema.json`. It holds only rows whose evidence is `machine_verified`, and never a row of the voice `commercial`.
 Why: owner; `docs/research/biomarkers-range.md` of biohack.it. Test: `tests/test_export.py`; O4.
 
-**FR-33 True review state.** Each row says `review_state`: `machine_verified` or `human_approved`. `human_approved` needs a signoff, and then `signed_by` is set.
-Why: owner. Test: `tests/test_export.py`: with an empty `data/signoffs.jsonl` no row is `human_approved`.
+**FR-33 True review state.** Each row says `review_state`: `machine_verified`, or `method_approved` when a named person signed the version of the method that made its decision; then `signed_by` is set. A row with a condition, and each value of a conflict, carries in `caveats` and `caveat_words` what its document leaves unsaid.
+Why: owner. Test: `tests/test_export.py`: without a signed method no row is `method_approved`; a conditional row without its condition breaks the contract.
 
 **FR-34 What biohack.it can load.** The row has the fields that its tables and its loader take: LOINC code, bounds as text with `low_included` and `high_included`, unit as printed and UCUM code, sex as `F`, `M` or null, age limits in whole years with `age_from_included` and `age_to_included`, population, method, and a source with name, version, licence, address and day.
 Why: `backend/terminology/models.py`, `seed/README.md` and MVP 1 design 4 of biohack.it. Test: the contract test in `tests/test_export.py` repeats, on the fixture, the checks that need only the file: one code for one measure, bounds in order, at least one bound, age below age, no two rows of one region that fit the same person equally well.
@@ -224,7 +236,7 @@ Why: owner's pause; AGENTS. Test: none by program; stated in AGENTS.md.
 | DR-2 | A source has a type, a voice, a status, the region of its issuer, the countries of its people, its jurisdiction, an independence cluster, its relations and its rights | arch 3 | `schema/source.schema.json` |
 | DR-3 | An artifact has an address, a SHA-256, a size, the day it was taken and the hash of its text | arch 3; REPRODUCIBILITY 2 | `schema/artifact.schema.json`; `extract.py --check` |
 | DR-4 | A cohort says who the people are, how they were chosen, how many, and its strata | arch 3 | `schema/cohort.schema.json` |
-| DR-5 | An evidence row has bounds as printed, inclusion of each bound, unit, quantiles and confidence limits when the source gives them, sex, age, context, locator, status | arch 3 | `schema/evidence.schema.json`; X3, X4, X10 |
+| DR-5 | An evidence row has bounds as printed, inclusion of each bound, unit, quantiles and confidence limits when the source gives them, sex, age, context, purpose, use notes, locator, status. The words of a context and of a note are positive, and a flag says "not": "pregnant" with `negated`, never "nonpregnant" or "without". An age that the document gives in completed years says so, and "12 to 14" then holds until the 15th birthday | arch 3; owner | `schema/evidence.schema.json`; X3, X4, X10, X13 |
 | DR-6 | A derived row names one parent and a stored factor with its source | arch 3; old rule N1 | X9 |
 | DR-7 | An id is stable through corrections; a correction is a new revision; the old one stays | arch 3, 11 | X1; `tests/test_diff.py` |
 | DR-8 | A decision holds every candidate with gates and reasons, and a hash of its content | arch 3, 11 | `schema/decision.schema.json`; X12 |
@@ -283,7 +295,7 @@ Why: owner's pause; AGENTS. Test: none by program; stated in AGENTS.md.
 | The voice guessed from the words of the source | `source.type` and `source.voice` as data | the guess was approximate |
 | Four region codes for every source | real countries on the evidence; four regions on the scope | a source of Canada or Brazil had no place |
 | The kind `optimal` | three kinds | a goal of a guideline, a band of a study and an opinion are three things |
-| Two people for a review | one named person who signs an exact content | a signature must bind to what was read |
+| Two people for a review of each value | one named person who signs one exact version of the method | nobody reads the single values; the signed method is what judges the data |
 | The state table of the roadmap, counted from reviews | counted from decisions and coverage | one source of truth |
 | biohack.it reads `catalog.json` | biohack.it reads `export/biohackit/ranges.json` | a contract with a schema and a fixture |
 
@@ -300,16 +312,14 @@ Why: owner's pause; AGENTS. Test: none by program; stated in AGENTS.md.
 | The Knowledge Base holds errors | each fact on which a requirement rests is read again in the original; errors found are in DECISIONS |
 | The schema grows with each new source | a field enters only with a requirement that uses it |
 | biohack.it cannot hold what the export gives | the changes needed there are listed in PLAN, package G, before any code here depends on them |
-| No reviewer is found | the release is useful without one; O10 shows 0 and says so |
+| Nobody signs the method | the release is useful without a signature; O10 says "not signed" and every result stays a candidate |
 
 ## 10. Open questions for the owner
 
-> **Questions 1 and 2 are answered** (2 January 2027): people review the method, not the values. See [D-29](DECISIONS.md). Where this page asks for a signature on a decision or a row, read: a signature on the version of the method.
-
 Each has a default, so that work goes on.
 
-1. **May biohack.it show a value that only a program checked, with that label, before a person signs?** Its own documents disagree: MVP 1 design D3 accepts a second AI run as the review; R1 says that a person checks each number. Today it shows only `reviewed` rows, so it shows nothing. *Default: the export carries both states. The loader of biohack.it takes a lowest accepted state, set to `human_approved` until you answer, so nothing changes there by itself. We recommend to accept `machine_verified` during the private test phase, always with the words "checked by a program, not read by a person".*
-2. **Who may sign?** *Default: the people listed in `method/reviewers.json`, each with name and role. The file starts empty, so no signoff is accepted until you name somebody.*
+1. **Answered.** biohack.it may show these values, with the sentence "Found and checked by a program in the original document. People review the method, not each value." No value waits for a person.
+2. **Answered.** A person signs one exact version of the method, not a value. Who may sign is listed in `method/reviewers.json`, each with name and role. The file is empty, so the method is not signed.
 3. **Quotations of sources that are not open.** The old catalog printed short quotations of any source. The Knowledge Base asks for a quotation only where the licence allows it. *Default: quotation only for open licences, public standards and public-domain pages; for the others numbers, locator and hash. biohack.it then needs to accept a row without a quotation.*
 4. **Sources of other countries** (Canada, Australia and New Zealand, Brazil, Israel, Kenya). The Knowledge Base gives them high priority; you asked for world, Europe, United States and China first. *Default: they are stored and shown as evidence of their country, after the four regions are done for the first set, and they never answer a scope of the four.*
 5. **Order after the first set.** *Default: the four blood tests of priority 1 that are not in the first set (total cholesterol, creatinine, cystatin C, potassium), then the eight measures of priority 1 that are not blood tests, then priority 2.*

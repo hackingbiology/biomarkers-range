@@ -28,6 +28,8 @@ LOINC_NOTICE = ("This material contains content from LOINC (https://loinc.org), 
 VERIFIED = ("machine_verified",)
 DECIDED = ("reference_interval", "decision_limit", "therapeutic_target", "critical_limit")
 CONDITIONAL = ("conditional_candidate", "conditional")
+# DECISIONS D-36: purposes that never answer a question; their rows are given beside the answers, without a decision
+BESIDE = ("syndrome_criterion", "laboratory_flag", "referral")
 IN_USE = ("machine_candidate", "selected", "multiple_contextual") + CONDITIONAL
 WITH_ROWS = IN_USE + ("conflict",)
 # what a conditional answer may leave unknown: the row is written, and its caveats say what the document does not say
@@ -116,6 +118,8 @@ def base_row(row, tables, conditional=False):
         raise LeftOut("SEX_NOT_REPORTED")
     if artifact is None or row["verification"] is None or row["locator"] is None:
         raise LeftOut("NO_PROOF")
+    if row["purpose"] is None:
+        raise LeftOut("PURPOSE_NOT_READ")
     age_from, age_from_included, age_to, age_to_included = age(row, conditional)
     assay = cohort.get("assay") or {}
     stated = row["stated_by"] and {**row["stated_by"], "disclosures": source["disclosures"]}
@@ -123,7 +127,7 @@ def base_row(row, tables, conditional=False):
         "id": f"{row['id']}@{row['revision']}",
         "measure_id": row["measure_id"],
         "loinc": measure["loinc"][0]["code"] if len(measure["loinc"]) == 1 else None,
-        "kind": row["kind"],
+        "kind": row["kind"], "kind_source_label": row["kind_source_label"], "purpose": row["purpose"],
         "region": source["issuer_region"],
         "countries": cohort.get("countries") or source["countries_of_collection"],
         "sex": SEX.get(row["sex"]),
@@ -138,6 +142,7 @@ def base_row(row, tables, conditional=False):
         "method": assay.get("method") or assay.get("platform"),
         "specimen": cohort.get("specimen") if cohort.get("specimen") not in (None, "not_reported") else None,
         "context": [{k: c[k] for k in ("type", "code", "words", "negated")} for c in row["context"]],
+        "use_notes": [{"type": n["type"], "of": n["of"], "words": n["words"], "place": locator_words(n["place"])} for n in row["use_notes"]],
         "stage": row["stage"], "stated_by": stated, "endpoint": row["endpoint"],
         "voice": source["voice"],
         "source": {"name": source["title"], "version": artifact["version_label"] or "",
@@ -193,19 +198,22 @@ def export(release, panels_path):
     rows, with_rows = [], set()
     for row in tables["current"]:
         key = (row["id"], row["revision"])
-        if row["kind"] in DECIDED and key not in chosen:
+        # a flag, a sign of a syndrome or a limit for referral has no decision: it is given beside the answers
+        beside = row["kind"] in DECIDED and key not in chosen and row["purpose"] in BESIDE
+        if row["kind"] in DECIDED and key not in chosen and not beside:
             continue
         ident = f"{row['id']}@{row['revision']}"
         if row["status"] not in VERIFIED:
             notes["left_out"].append((ident, row["kind"], "NOT_VERIFIED"))
             continue
-        conditional = row["kind"] in DECIDED and all(d["state"] in CONDITIONAL for d in chosen[key])
+        # in a conditional answer, and among the values that differ, a row may leave the sex or the age unsaid
+        conditional = row["kind"] in DECIDED and not beside and all(d["state"] in CONDITIONAL + ("conflict",) for d in chosen[key])
         try:
             base = base_row(row, tables, conditional)
         except LeftOut as why:
             notes["left_out"].append((ident, row["kind"], str(why)))
             continue
-        if row["kind"] in DECIDED:
+        if row["kind"] in DECIDED and not beside:
             new = decided(base, chosen[key], words)
             with_rows |= {d["id"] for d in chosen[key]}
         else:
@@ -232,7 +240,7 @@ def export(release, panels_path):
         if measure["panel"] is not None:
             panels.setdefault(measure["panel"], []).append(measure["id"])
     document = {
-        "schema_version": 5, "release": manifest["release"], "rules_version": manifest["rules_version"],
+        "schema_version": 6, "release": manifest["release"], "rules_version": manifest["rules_version"],
         "notice": NOTICE, "loinc_notice": LOINC_NOTICE,
         "panels": [{"id": key, "name": names.get(key, {}).get("name", key), "measures": sorted(ids)}
                    for key, ids in sorted(panels.items())],
@@ -288,11 +296,11 @@ def contract_problems(document):
         for word in ("low", "high"):
             if row[word] is not None and not fits_column(row[word]):
                 found.append(f"{name}: {word} {row[word]} cannot be stored without rounding")
-            unsaid = row["decision_state"] in CONDITIONAL and "BOUND_INCLUSION_UNKNOWN" in row["caveats"] and row[f"{word}_included"] is None
+            unsaid = row["decision_state"] in CONDITIONAL + ("conflict",) and "BOUND_INCLUSION_UNKNOWN" in row["caveats"] and row[f"{word}_included"] is None
             if (row[word] is None) != (row[f"{word}_included"] is None) and not unsaid:
                 found.append(f"{name}: {word} and {word}_included do not agree")
         for word in ("from", "to"):
-            unsaid = row["decision_state"] in CONDITIONAL and "AGE_BOUND_INCLUSION_UNKNOWN" in row["caveats"] and row[f"age_{word}_included"] is None
+            unsaid = row["decision_state"] in CONDITIONAL + ("conflict",) and "AGE_BOUND_INCLUSION_UNKNOWN" in row["caveats"] and row[f"age_{word}_included"] is None
             if (row[f"age_{word}"] is None) != (row[f"age_{word}_included"] is None) and not unsaid:
                 found.append(f"{name}: age_{word} and age_{word}_included do not agree")
         if row["decision_state"] in CONDITIONAL and not row["caveats"]:
@@ -309,7 +317,7 @@ def contract_problems(document):
             found.append(f"{name}: method_approved and signed_by do not agree")
         if row["review_state"] == "method_approved" and row["decision_state"] not in ("selected", "multiple_contextual", "conditional"):
             found.append(f"{name}: method_approved without a decision made with a signed method")
-        if (row["kind"] in DECIDED) != (row["decision_id"] is not None):
+        if (row["kind"] in DECIDED and row["purpose"] not in BESIDE) != (row["decision_id"] is not None):
             found.append(f"{name}: decision_id does not fit the kind")
         if row["kind"] == "stated_optimal" and row["stated_by"] is None:
             found.append(f"{name}: stated_optimal without stated_by")

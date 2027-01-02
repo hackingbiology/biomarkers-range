@@ -64,7 +64,11 @@ ROW_KEYS = {
     "id", "measure_id", "cohort_id", "stratum_id", "kind", "kind_source_label", "unit", "unit_from", "sex",
     "age", "context", "stage", "stated_by", "endpoint", "locator", "legacy_id", "low_included",
     "high_included", "sign_map", "quantile_low", "quantile_high", "quote", "reasons", "note", "corrects",
+    "purpose", "use_notes",
 }
+NOTE_KEYS = {"type", "of", "words", "locator"}
+# DECISIONS D-39: the words of a context and of a note are positive; the flag `negated` (or the type not_for) says no
+NEGATION = re.compile(r"(?i)\b(not|no|non|never|without|except)\b|\bnon[- ]?(pregnan|fasting|diabet|smok)")
 FILE_KEYS = {"source_id", "artifact_id", "artifact", "source", "cohorts", "ages", "defaults", "rows", "proofs", "searches", "notes"}
 LOCATOR_KEYS = ("type", "page", "table", "row", "column", "pattern")
 REFUSING = (401, 403, 429, 451)
@@ -482,6 +486,9 @@ def fact(path, fmt, spec):
     text = groups.get("value")
     if text is None:
         raise Refused("a fact needs the group or the column named value")
+    if spec.get("join"):
+        # a text layer that breaks a number after its point ("2. 5"): the pieces are joined, nothing else is changed
+        text = re.sub(r"(?<=[0-9])\. (?=[0-9])", ".", text)
     how = spec.get("as", "text")
     if how == "integer":
         if not re.fullmatch(r"[0-9]{1,3}(,[0-9]{3})+|[0-9]+", text):
@@ -499,7 +506,7 @@ def fact(path, fmt, spec):
 def resolve(node, path, fmt):
     """The node with every {"locator": ...} replaced by what the file says there."""
     if isinstance(node, dict):
-        if "locator" in node and set(node) <= {"locator", "as"}:
+        if "locator" in node and set(node) <= {"locator", "as", "join"}:
             return fact(path, fmt, node)
         return {k: resolve(v, path, fmt) for k, v in node.items()}
     if isinstance(node, list):
@@ -765,6 +772,39 @@ def inclusion(bound, groups, row):
     return read
 
 
+def positive_words(context):
+    """Refuse a context whose words hold a negation: "pregnant" with negated true, never "not pregnant" or "nonpregnant"."""
+    for item in context:
+        if NEGATION.search(item.get("words", "")):
+            raise Refused(f"context {item.get('code')!r}: the words {item['words']!r} hold a negation: write them positive and set negated to true")
+
+
+def use_notes(row, path, fmt):
+    """The conditions printed around the number (DECISIONS D-36): each is found again at its place in the file.
+
+    The row must say `use_notes`, also as an empty list: whoever writes it has read the notes of the table, the
+    sentence before and the one after, and the warnings of the document.
+    """
+    if "use_notes" not in row:
+        raise Refused("use_notes is missing: read the notes of the table, the sentences around the number and the warnings of the document, "
+                      "and write them, or an empty list when there are none")
+    found = []
+    for note in row["use_notes"]:
+        extra = set(note) - NOTE_KEYS
+        if extra or "locator" not in note:
+            raise Refused(f"a use note has the keys {', '.join(sorted(NOTE_KEYS))}; found {sorted(note)}")
+        if note.get("type") in ("only_for", "not_for") and note.get("of") is None:
+            raise Refused(f"use note {note.get('words')!r}: only_for and not_for say of what: disease, syndrome, risk_group, people, situation or other")
+        if NEGATION.search(note.get("words", "")):
+            raise Refused(f"use note {note.get('words')!r}: the words hold a negation: write them positive; the type not_for says no")
+        try:
+            locate(path, fmt, note["locator"])
+        except Refused as why:
+            raise Refused(f"use note {note.get('words')!r}: {why}") from why
+        found.append({"type": note.get("type"), "of": note.get("of"), "words": note.get("words"), "place": {k: note["locator"].get(k) for k in LOCATOR_KEYS}})
+    return found
+
+
 INHERITED = ("measure_id", "cohort_id", "stratum_id", "kind", "kind_source_label", "unit", "sex", "age", "context",
              "stage", "stated_by", "endpoint", "low_included", "high_included", "quantile_low", "quantile_high")
 
@@ -806,6 +846,11 @@ def evidence_row(row, ex, artifact, path, source, strata, adopted, day):
         age = age if age is not None else strata[key]["age"]
     low_in = inclusion("low", groups, row) if low is not None else None
     high_in = inclusion("high", groups, row) if high is not None else None
+    if row.get("purpose") is None:
+        raise Refused("purpose is missing: say what the document uses the limit for (diagnosis, classification, risk, goal, reference, screening, "
+                      "syndrome_criterion, laboratory_flag, referral, urgent_action)")
+    positive_words(row.get("context", []))
+    notes = use_notes(row, path, artifact["format"])
     reasons = list(row.get("reasons", []))
     if (low is not None and low_in is None) or (high is not None and high_in is None):
         reasons.append("BOUND_INCLUSION_UNKNOWN")
@@ -824,12 +869,12 @@ def evidence_row(row, ex, artifact, path, source, strata, adopted, day):
         "legacy_id": old.get("legacy_id") if old else row.get("legacy_id"),
         "locator": {k: locator[k] for k in LOCATOR_KEYS},
         "quote": words if row.get("quote") and source["rights"]["quote_allowed"] else None,
-        "kind": row["kind"], "kind_source_label": row["kind_source_label"],
+        "kind": row["kind"], "kind_source_label": row["kind_source_label"], "purpose": row["purpose"],
         "form": "two_sided" if low is not None and high is not None else "upper_only" if low is None else "lower_only",
         "low": low, "low_included": low_in, "high": high, "high_included": high_in, "unit": unit,
         "quantile_low": row.get("quantile_low"), "quantile_high": row.get("quantile_high"),
         "low_ci": None, "high_ci": None, "sex": sex, "age": age,
-        "context": row.get("context", []), "stage": row.get("stage"), "stated_by": row.get("stated_by"),
+        "context": row.get("context", []), "use_notes": notes, "stage": row.get("stage"), "stated_by": row.get("stated_by"),
         "endpoint": row.get("endpoint"),
         "derivation": {"type": "source_assertion", "parents": [], "factor": None, "factor_source": None},
         "status": "machine_verified",
@@ -915,7 +960,7 @@ def _without_day(record):
 def merge_stored(stored, rows, mode):
     """Keep the day of an unchanged row. A changed row needs a word from the person: revise or rewrite."""
     latest = {r["id"]: r for r in brlib.current(stored)}
-    out, changed = [r for r in stored if r["status"] == "superseded"], []
+    out, changed = [{"purpose": None, "use_notes": [], **r} for r in stored if r["status"] == "superseded"], []
     for row in rows:
         old = latest.get(row["id"])
         if old is None or mode == "rewrite":
@@ -923,13 +968,17 @@ def merge_stored(stored, rows, mode):
         elif _without_day({**row, "revision": old["revision"], "supersedes": old["supersedes"]}) == _without_day(old):
             out.append(old)
         elif mode == "revise":
-            out.append({**old, "status": "superseded"})
+            # an old revision written before purpose and use_notes existed says: not read (null, no notes)
+            out.append({"purpose": None, "use_notes": [], **old, "status": "superseded"})
             out.append({**row, "revision": old["revision"] + 1, "supersedes": old["revision"]})
         else:
             changed.append(row["id"])
             out.append(old)
     if mode == "rewrite":
         out = [r for r in out if r["status"] != "superseded"]
+    # a stored row that was not built this time (refused, or no longer in the extraction file) stays: --check reports it
+    built = {row["id"] for row in rows}
+    out += [old for rid, old in latest.items() if rid not in built]
     return out, changed
 
 

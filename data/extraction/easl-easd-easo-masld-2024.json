@@ -60,7 +60,23 @@
     "SEX_NOT_SPLIT_BY_SOURCE"
    ],
    "low_included": true,
-   "high_included": true
+   "high_included": true,
+   "purpose": "syndrome_criterion",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "syndrome",
+     "words": "One of the cardiometabolic risk factors that, together with fat in the liver, make the diagnosis MASLD; the guideline uses the limit as a criterion of that syndrome.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "MASLD is defined as the presence of excess triglyceride storage in the liver in ",
+      "column": null,
+      "pattern": "MASLD is defined as the presence of excess triglyceride storage in the liver in the presence of at least one cardiometabolic risk factor"
+     }
+    }
+   ]
   },
   {
    "id": "hba1c.easl-easd-easo-masld-2024.dl.prediabetes.ngsp",
@@ -86,7 +102,23 @@
     "SEX_NOT_SPLIT_BY_SOURCE"
    ],
    "low_included": true,
-   "high_included": true
+   "high_included": true,
+   "purpose": "syndrome_criterion",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "syndrome",
+     "words": "One of the cardiometabolic risk factors that, together with fat in the liver, make the diagnosis MASLD; the guideline uses the limit as a criterion of that syndrome.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "MASLD is defined as the presence of excess triglyceride storage in the liver in ",
+      "column": null,
+      "pattern": "MASLD is defined as the presence of excess triglyceride storage in the liver in the presence of at least one cardiometabolic risk factor"
+     }
+    }
+   ]
   },
   {
    "id": "hba1c.easl-easd-easo-masld-2024.dl.type-2-diabetes.ifcc",
@@ -110,6 +142,35 @@
    },
    "reasons": [
     "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "purpose": "syndrome_criterion",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "syndrome",
+     "words": "One of the cardiometabolic risk factors that, together with fat in the liver, make the diagnosis MASLD; the guideline uses the limit as a criterion of that syndrome.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "MASLD is defined as the presence of excess triglyceride storage in the liver in ",
+      "column": null,
+      "pattern": "MASLD is defined as the presence of excess triglyceride storage in the liver in the presence of at least one cardiometabolic risk factor"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "Treatment for type 2 diabetes also meets the criterion.",
+     "locator": {
+      "type": "xml_cell",
+      "page": null,
+      "table": "T3",
+      "row": "Metabolic risk factor=Dysglycaemia or type 2 diabetes",
+      "column": "Adult criteria",
+      "pattern": ".*orType 2 diabetes: HbA1c (?P<low_sign>≥)(?P<low>[0-9]+) (?P<unit>mmol/mol) \\(≥[0-9.]+%\\) or fasting plasma glucose.*"
+     }
+    }
    ]
   },
   {
@@ -134,6 +195,35 @@
    },
    "reasons": [
     "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "purpose": "syndrome_criterion",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "syndrome",
+     "words": "One of the cardiometabolic risk factors that, together with fat in the liver, make the diagnosis MASLD; the guideline uses the limit as a criterion of that syndrome.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "MASLD is defined as the presence of excess triglyceride storage in the liver in ",
+      "column": null,
+      "pattern": "MASLD is defined as the presence of excess triglyceride storage in the liver in the presence of at least one cardiometabolic risk factor"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "Treatment for type 2 diabetes also meets the criterion.",
+     "locator": {
+      "type": "xml_cell",
+      "page": null,
+      "table": "T3",
+      "row": "Metabolic risk factor=Dysglycaemia or type 2 diabetes",
+      "column": "Adult criteria",
+      "pattern": ".*orType 2 diabetes: HbA1c ≥[0-9]+ mmol/mol \\((?P<low_sign>≥)(?P<low>[0-9.]+)(?P<unit>%)\\) or fasting plasma glucose.*"
+     }
+    }
    ]
   },
   {
@@ -160,7 +250,23 @@
     "SEX_NOT_SPLIT_BY_SOURCE"
    ],
    "low_included": true,
-   "high_included": true
+   "high_included": true,
+   "purpose": "syndrome_criterion",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "syndrome",
+     "words": "One of the cardiometabolic risk factors that, together with fat in the liver, make the diagnosis MASLD; the guideline uses the limit as a criterion of that syndrome.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "MASLD is defined as the presence of excess triglyceride storage in the liver in ",
+      "column": null,
+      "pattern": "MASLD is defined as the presence of excess triglyceride storage in the liver in the presence of at least one cardiometabolic risk factor"
+     }
+    }
+   ]
   },
   {
    "id": "fasting-glucose.easl-easd-easo-masld-2024.dl.type-2-diabetes",
@@ -184,6 +290,35 @@
    },
    "reasons": [
     "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "purpose": "syndrome_criterion",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "syndrome",
+     "words": "One of the cardiometabolic risk factors that, together with fat in the liver, make the diagnosis MASLD; the guideline uses the limit as a criterion of that syndrome.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "MASLD is defined as the presence of excess triglyceride storage in the liver in ",
+      "column": null,
+      "pattern": "MASLD is defined as the presence of excess triglyceride storage in the liver in the presence of at least one cardiometabolic risk factor"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "Treatment for type 2 diabetes also meets the criterion.",
+     "locator": {
+      "type": "xml_cell",
+      "page": null,
+      "table": "T3",
+      "row": "Metabolic risk factor=Dysglycaemia or type 2 diabetes",
+      "column": "Adult criteria",
+      "pattern": ".*orType 2 diabetes: HbA1c [^)]*\\) or fasting plasma glucose (?P<low_sign>≥)(?P<low>[0-9.]+) (?P<unit>mmol/L) \\(≥[0-9]+ mg/dl\\) or 2-h.*"
+     }
+    }
    ]
   },
   {
@@ -203,6 +338,35 @@
    },
    "reasons": [
     "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "purpose": "syndrome_criterion",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "syndrome",
+     "words": "One of the cardiometabolic risk factors that, together with fat in the liver, make the diagnosis MASLD; the guideline uses the limit as a criterion of that syndrome.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "MASLD is defined as the presence of excess triglyceride storage in the liver in ",
+      "column": null,
+      "pattern": "MASLD is defined as the presence of excess triglyceride storage in the liver in the presence of at least one cardiometabolic risk factor"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The cell writes the limit in two ways: 'at least' in mmol/L and 'more than' in mg/dl. Lipid-lowering treatment also meets the criterion.",
+     "locator": {
+      "type": "xml_cell",
+      "page": null,
+      "table": "T3",
+      "row": "Metabolic risk factor=Plasma triglycerides",
+      "column": "Adult criteria",
+      "pattern": "(?P<low_sign>≥)(?P<low>[0-9.]+) (?P<unit>mmol/L) \\(>[0-9]+ mg/dl\\) or lipid-lowering treatment"
+     }
+    }
    ]
   },
   {
@@ -219,7 +383,36 @@
     "row": "Metabolic risk factor=HDL-cholesterol",
     "column": "Adult criteria",
     "pattern": "(?P<high_sign>≤)(?P<high>[0-9.]+) (?P<unit>mmol/L) \\(<[0-9]+ mg/dl\\) in men and .*"
-   }
+   },
+   "purpose": "syndrome_criterion",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "syndrome",
+     "words": "One of the cardiometabolic risk factors that, together with fat in the liver, make the diagnosis MASLD; the guideline uses the limit as a criterion of that syndrome.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "MASLD is defined as the presence of excess triglyceride storage in the liver in ",
+      "column": null,
+      "pattern": "MASLD is defined as the presence of excess triglyceride storage in the liver in the presence of at least one cardiometabolic risk factor"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The cell writes the limit in two ways: 'at most' in mmol/L and 'less than' in mg/dl. Lipid-lowering treatment also meets the criterion.",
+     "locator": {
+      "type": "xml_cell",
+      "page": null,
+      "table": "T3",
+      "row": "Metabolic risk factor=HDL-cholesterol",
+      "column": "Adult criteria",
+      "pattern": "(?P<high_sign>≤)(?P<high>[0-9.]+) (?P<unit>mmol/L) \\(<[0-9]+ mg/dl\\) in men and .*"
+     }
+    }
+   ]
   },
   {
    "id": "hdl-cholesterol.easl-easd-easo-masld-2024.dl.risk-factor.women",
@@ -235,7 +428,36 @@
     "row": "Metabolic risk factor=HDL-cholesterol",
     "column": "Adult criteria",
     "pattern": ".* in men and (?P<high_sign>≤)(?P<high>[0-9.]+) (?P<unit>mmol/L) \\(<[0-9]+ mg/dl\\) in women or lipid-lowering treatment"
-   }
+   },
+   "purpose": "syndrome_criterion",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "syndrome",
+     "words": "One of the cardiometabolic risk factors that, together with fat in the liver, make the diagnosis MASLD; the guideline uses the limit as a criterion of that syndrome.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "MASLD is defined as the presence of excess triglyceride storage in the liver in ",
+      "column": null,
+      "pattern": "MASLD is defined as the presence of excess triglyceride storage in the liver in the presence of at least one cardiometabolic risk factor"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The cell writes the limit in two ways: 'at most' in mmol/L and 'less than' in mg/dl. Lipid-lowering treatment also meets the criterion.",
+     "locator": {
+      "type": "xml_cell",
+      "page": null,
+      "table": "T3",
+      "row": "Metabolic risk factor=HDL-cholesterol",
+      "column": "Adult criteria",
+      "pattern": ".* in men and (?P<high_sign>≤)(?P<high>[0-9.]+) (?P<unit>mmol/L) \\(<[0-9]+ mg/dl\\) in women or lipid-lowering treatment"
+     }
+    }
+   ]
   },
   {
    "id": "alt.easl-easd-easo-masld-2024.dl.elevated.males",
@@ -251,7 +473,36 @@
     "row": "elevated liver enzymes, alanine aminotransferase (ALT), males",
     "column": null,
     "pattern": "alanine aminotransferase \\(ALT\\) is (?P<low_sign>>)(?P<low>[0-9]+) (?P<unit>U/L) in males and >[0-9]+ U/L in females"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline introduces these limits as lower thresholds that have been proposed, below the ones in use.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Notably, lower thresholds than the ones currently in place have been proposed",
+      "column": null,
+      "pattern": "Notably, lower thresholds than the ones currently in place have been proposed"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "A normal aminotransferase leaves room for significant steatohepatitis and advanced fibrosis in people with MASLD.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "individuals with MASLD and normal aminotransferase levels can still have signifi",
+      "column": null,
+      "pattern": "individuals with MASLD and normal aminotransferase levels can still have significant steatohepatitis"
+     }
+    }
+   ]
   },
   {
    "id": "alt.easl-easd-easo-masld-2024.dl.elevated.females",
@@ -267,7 +518,36 @@
     "row": "elevated liver enzymes, alanine aminotransferase (ALT), females",
     "column": null,
     "pattern": "alanine aminotransferase \\(ALT\\) is >[0-9]+ U/L in males and (?P<low_sign>>)(?P<low>[0-9]+) (?P<unit>U/L) in females"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline introduces these limits as lower thresholds that have been proposed, below the ones in use.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Notably, lower thresholds than the ones currently in place have been proposed",
+      "column": null,
+      "pattern": "Notably, lower thresholds than the ones currently in place have been proposed"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "A normal aminotransferase leaves room for significant steatohepatitis and advanced fibrosis in people with MASLD.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "individuals with MASLD and normal aminotransferase levels can still have signifi",
+      "column": null,
+      "pattern": "individuals with MASLD and normal aminotransferase levels can still have significant steatohepatitis"
+     }
+    }
+   ]
   }
  ],
  "cohorts": [
@@ -612,6 +892,8 @@
   "bands": "'39-47', '5.7-6.4' and '5.6-6.9' are bands next to '≥48', '≥6.5' and '≥7.0': both ends are inside.",
   "treatment": "Each criterion also holds with treatment ('or lipid-lowering treatment', 'or Treatment for type 2 diabetes'): that part is not a number and is not written.",
   "not written": "2-h plasma glucose during OGTT, body mass index, waist and blood pressure (not in the first set). Table 6 (non-invasive tests) was not read for markers of the first set.",
-  "age": "The column of table 3 is headed 'Adult criteria' and gives no age in numbers: the age of those rows is the printed word adults, read at the header (DECISIONS D-30). The ALT sentence says 'an individual', males and females, and names no age: not_reported."
- }
+  "age": "The column of table 3 is headed 'Adult criteria' and gives no age in numbers: the age of those rows is the printed word adults, read at the header (DECISIONS D-30). The ALT sentence says 'an individual', males and females, and names no age: not_reported.",
+  "notes of the tables and sentences around the numbers": "The notes under each table, the sentence before and after each number and the warnings of the document were read on 2 January 2027; what they say is in use_notes of each row."
+ },
+ "defaults": {}
 }

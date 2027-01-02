@@ -93,6 +93,7 @@ class Case(unittest.TestCase):
 
     def row(self, rid, loc, **more):
         return {"id": rid, "measure_id": "marker-b", "kind": "reference_interval", "kind_source_label": "reference interval",
+                "purpose": "reference", "use_notes": [],
                 "unit": "mg/dL", "sex": "female", "age": ADULT, "low_included": True, "high_included": True, "locator": loc, **more}
 
     def evidence(self, sid):
@@ -176,6 +177,15 @@ class XmlCell(Case):
         self.assertEqual(extract.locate(self.paths.cache / self.XML, "xml", loc)[0], {"high": "15.0"})
         loc["pattern"] = r"Limits / LL: (?P<high>[0-9.]+)"
         self.refused(self.paths.cache / self.XML, "xml", loc, "does not match the pattern")
+
+    def test_a_number_broken_by_the_text_layer_is_joined_only_when_asked(self):
+        path = self.paths.cache / "broken-h-0000.html"
+        path.write_text("<p>Invented: the limits are the 2. 5 and the 97. 5 percentiles of Marker B.</p>", encoding="utf-8")
+        spec = {"locator": locator("html_text", "the limits are percentiles", r"limits are the (?P<value>[0-9]+\. [0-9]+) and the"), "as": "fraction_of_100"}
+        with self.assertRaises(extract.Refused) as caught:
+            extract.fact(path, "html", spec)
+        self.assertIn("'2. 5' is not a number", str(caught.exception))
+        self.assertEqual(extract.fact(path, "html", {**spec, "join": True}), "0.025")
 
     def test_a_key_that_finds_two_rows_is_refused(self):
         self.refused(self.paths.cache / self.XML, "xml", self.cell("Analyte=Marker D (mg/dL); Sex=F"), "finds 2 rows")
@@ -380,6 +390,27 @@ class Files(Case):
         self.assertEqual([(r["revision"], r["supersedes"], r["sex"], r["status"]) for r in self.evidence("standard-c-0000")],
                          [(1, None, "female", "superseded"), (2, 1, "all", "machine_verified")])
 
+    def test_a_row_that_is_refused_later_stays_stored_and_keeps_its_revision(self):
+        self.build()
+        ex = json.loads(self.paths.extraction("standard-c-0000").read_text(encoding="utf-8"))
+        ex["rows"][0]["locator"]["column"] = "Survey range"  # now the wrong column: the row is refused
+        self.paths.extraction("standard-c-0000").write_text(json.dumps(ex), encoding="utf-8")
+        self.assertEqual(extract.read(self.paths, "standard-c-0000", "2000-01-03", mode="revise", say=self.say), 1)
+        self.assertEqual([(r["id"], r["revision"], r["status"]) for r in self.evidence("standard-c-0000")], [(self.RID, 1, "machine_verified")])
+        self.assertEqual(self.check(), 1)
+
+    def test_an_old_revision_from_before_the_notes_says_that_nothing_was_read(self):
+        self.build()
+        rows = self.evidence("standard-c-0000")
+        for key in ("purpose", "use_notes"):
+            del rows[0][key]
+        brlib.write_jsonl(self.paths.own("evidence", "standard-c-0000"), rows)
+        self.assertEqual(extract.read(self.paths, "standard-c-0000", "2000-01-03", mode="revise", say=self.say), 0)
+        old, new = self.evidence("standard-c-0000")
+        self.assertEqual((old["revision"], old["status"], old["purpose"], old["use_notes"]), (1, "superseded", None, []))
+        self.assertEqual((new["revision"], new["supersedes"], new["purpose"]), (2, 1, "reference"))
+        self.assertEqual(brlib.errors(old, "evidence"), [])
+
     def test_reading_again_keeps_the_day(self):
         self.build()
         extract.read(self.paths, "standard-c-0000", "2000-02-02", say=self.say)
@@ -397,11 +428,15 @@ class Files(Case):
         old = {**self.row(self.RID, None), "id": "marker-b.standard-c-0000.ri.old-name", "revision": 1, "supersedes": None, "source_id": "standard-c-0000",
                "artifact_id": None, "cohort_id": None, "stratum_id": None, "through": "own", "legacy_id": "marker-b-old-row", "quote": None,
                "form": "two_sided", "low": "10.0", "high": "20.0", "quantile_low": None, "quantile_high": None, "low_ci": None, "high_ci": None,
-               "context": [], "stage": None, "stated_by": None, "endpoint": None,
+               "context": [], "stage": None, "stated_by": None, "endpoint": None, "purpose": None,
                "derivation": {"type": "source_assertion", "parents": [], "factor": None, "factor_source": None},
                "status": "imported_unverified", "verification": None, "ai_review": None, "human_review": None, "reasons": ["LOCATOR_TO_BE_WRITTEN"]}
         brlib.write_jsonl(self.paths.data / "evidence" / "legacy" / "own.jsonl", [old], "evidence")
         self.file("standard-c-0000", "pdf", [{"id": "any-name", "legacy_id": "marker-b-old-row", "locator": self.WOMEN}])
+        # the old row does not say what the limit is for: the person who proves it must read that too
+        self.assertEqual(extract.read(self.paths, "standard-c-0000", DAY, say=self.say), 1)
+        self.assertTrue(any("purpose is missing" in line for line in self.said), self.said)
+        self.file("standard-c-0000", "pdf", [{"id": "any-name", "legacy_id": "marker-b-old-row", "locator": self.WOMEN, "purpose": "reference", "use_notes": []}])
         self.assertEqual(extract.read(self.paths, "standard-c-0000", DAY, say=self.say), 0, self.said)
         new = self.evidence("standard-c-0000")[0]
         self.assertEqual((new["id"], new["revision"], new["supersedes"], new["legacy_id"], new["status"], new["reasons"], new["sex"]),
@@ -412,6 +447,58 @@ class Files(Case):
         brlib.write_jsonl(self.paths.data / "evidence" / "legacy" / "own.jsonl", [old], "evidence")
         self.assertEqual(extract.read(self.paths, "standard-c-0000", DAY, mode="rewrite", say=self.say), 1)
         self.assertTrue(any("a correction needs" in line for line in self.said), self.said)
+
+    NOTE = locator("pdf_text", "named high in a person who takes Substance A", r"in a person who takes Substance A", page=1)
+
+    def read_row(self, **more):
+        self.file("standard-c-0000", "pdf", [self.row(self.RID, self.WOMEN, **more)])
+        problems = extract.read(self.paths, "standard-c-0000", DAY, mode="rewrite", say=self.say)
+        return problems, (self.evidence("standard-c-0000") or [None])[0]
+
+    def test_a_row_says_what_the_limit_is_for_and_the_conditions_around_it(self):
+        # DECISIONS D-36
+        note = {"type": "only_for", "of": "people", "words": "a person who takes Substance A", "locator": self.NOTE}
+        problems, row = self.read_row(purpose="diagnosis", use_notes=[note])
+        self.assertEqual(problems, 0, self.said)
+        self.assertEqual(row["purpose"], "diagnosis")
+        self.assertEqual(row["use_notes"], [{"type": "only_for", "of": "people", "words": "a person who takes Substance A", "place": self.NOTE}])
+        self.assertEqual(brlib.errors(row, "evidence"), [])
+
+    def test_a_row_without_a_purpose_or_without_its_notes_is_refused(self):
+        for gone, words in (("purpose", "purpose is missing"), ("use_notes", "use_notes is missing")):
+            row = self.row(self.RID, self.WOMEN)
+            del row[gone]
+            self.file("standard-c-0000", "pdf", [row])
+            self.assertEqual(extract.read(self.paths, "standard-c-0000", DAY, mode="rewrite", say=self.say), 1, gone)
+            self.assertTrue(any(words in line for line in self.said), self.said)
+        problems, row = self.read_row(use_notes=[])
+        self.assertEqual((problems, row["use_notes"]), (0, []))
+
+    def test_a_note_is_found_again_in_the_file_or_refused(self):
+        gone = {"type": "warning", "of": None, "words": "invented warning", "locator": locator("pdf_text", "a warning that is not there", r"a warning that is not there", page=1)}
+        self.assertEqual(self.read_row(use_notes=[gone])[0], 1)
+        self.assertTrue(any("use note 'invented warning'" in line for line in self.said), self.said)
+
+    def test_a_note_that_limits_says_of_what_and_in_positive_words(self):
+        for note, words in (({"type": "only_for", "of": None, "words": "a person who takes Substance A", "locator": self.NOTE}, "say of what"),
+                            ({"type": "not_for", "of": "people", "words": "a person who does not take Substance A", "locator": self.NOTE}, "hold a negation"),
+                            ({"type": "warning", "of": None, "words": "invented", "locator": self.NOTE, "page": 1}, "a use note has the keys")):
+            self.assertEqual(self.read_row(use_notes=[note])[0], 1, note)
+            self.assertTrue(any(words in line for line in self.said), (words, self.said))
+
+    def test_the_words_of_a_context_are_positive_and_the_flag_says_no(self):
+        # DECISIONS D-39: never "nonpregnant" beside "without"
+        for words in ("nonpregnant", "not pregnant", "without pregnancy", "non-fasting"):
+            context = [{"type": "pregnancy", "code": "pregnant", "words": words, "negated": True}]
+            self.assertEqual(self.read_row(context=context)[0], 1, words)
+            self.assertTrue(any("hold a negation" in line for line in self.said), self.said)
+        problems, row = self.read_row(context=[{"type": "pregnancy", "code": "pregnant", "words": "pregnant", "negated": True}])
+        self.assertEqual((problems, row["context"][0]["negated"]), (0, True))
+
+    def test_ages_in_completed_years_keep_that_word(self):
+        age = {"state": "stated", "from": "12", "from_included": True, "to": "14", "to_included": True, "unit": "completed_years"}
+        problems, row = self.read_row(age=age)
+        self.assertEqual((problems, row["age"]), (0, age))
 
     def test_a_source_of_another_package_is_not_written_twice(self):
         brlib.write_jsonl(self.paths.data / "sources" / "legacy.jsonl", [source("standard-c-0000", quote=True)], "source")

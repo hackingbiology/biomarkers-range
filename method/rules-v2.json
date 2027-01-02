@@ -1,5 +1,5 @@
 {
- "version": "2.4-draft",
+ "version": "2.7-draft",
  "notice": "Found and checked by a program in the original document. People review the method, not each value.",
  "status": "not_clinically_validated_not_approved",
  "replaces": "method/rules.json version 1.0, which stays in the repository as history",
@@ -67,7 +67,7 @@
    "condition": "The kind of the row, assigned after reading what the source means, equals the kind of the scope.",
    "checks": ["evidence.kind == scope.kind", "evidence.kind_source_label is not empty", "the row does not carry RANGE_OF_A_LIMIT: two numbers that are the range in which the source puts one limit are not a band of values, and no kind here holds that shape"],
    "result_when_unresolved": "excluded from this decision; shown as an alternative of another kind",
-   "reason_codes": {"fail": ["KIND_OTHER"], "unknown": ["KIND_TO_BE_READ", "RANGE_OF_A_LIMIT"]},
+   "reason_codes": {"fail": ["KIND_OTHER", "CRITICAL_ONLY_IF_URGENT"], "unknown": ["KIND_TO_BE_READ", "RANGE_OF_A_LIMIT", "PURPOSE_TO_BE_READ"]},
    "comes_from": ["K1", "policy KIND"]
   },
   {
@@ -103,7 +103,7 @@
    "condition": "Sex, age and context are stated by the source and cover the scope. A missing one is not read as all, zero, adult, fasting, healthy or normal.",
    "checks": ["evidence.sex == scope.sex or evidence.sex == all", "evidence.sex == all with the reason SEX_NOT_SPLIT_BY_SOURCE (the source names its people without a sex and prints one value): pass with that caveat, except for a reference_interval, whose reference people must be stated to include both sexes", "evidence.age.state in (stated, all), or the word adults that the document prints without a number: then pass with the caveat AGE_ADULTS_AS_PRINTED, and no age is put in its place. The printed words children and older_persons are a group of their own and do not answer the general question", "age.from_included and age.to_included are set when the bound is set", "scope.context == general: what the source attaches to the value must belong to the question (DECISIONS D-33). Not pregnant belongs to it (caveat NOT_PREGNANT_AS_PRINTED). Fasting or not, the material and the analyser are situations of one answer. For a therapeutic_target the risk group, disease or medicine is part of the answer. Any other condition is another question: CONTEXT_OTHER. For another scope.context, evidence.context holds it"],
    "result_when_unresolved": "conditional candidate: shown with the missing field named, not selectable",
-   "reason_codes": {"fail": ["SEX_OTHER", "CONTEXT_OTHER", "AGE_GROUP_OTHER"], "unknown": ["SEX_NOT_REPORTED", "AGE_NOT_REPORTED", "AGE_BOUND_INCLUSION_UNKNOWN", "BOUND_INCLUSION_UNKNOWN"], "caveat": ["SEX_NOT_SPLIT_BY_SOURCE", "AGE_ADULTS_AS_PRINTED", "NOT_PREGNANT_AS_PRINTED", "SITUATION_AS_PRINTED"]},
+   "reason_codes": {"fail": ["SEX_OTHER", "CONTEXT_OTHER", "AGE_GROUP_OTHER", "PURPOSE_NOT_GENERAL", "ONLY_FOR_A_DISEASE"], "unknown": ["SEX_NOT_REPORTED", "AGE_NOT_REPORTED", "AGE_BOUND_INCLUSION_UNKNOWN", "BOUND_INCLUSION_UNKNOWN"], "caveat": ["SEX_NOT_SPLIT_BY_SOURCE", "AGE_ADULTS_AS_PRINTED", "NOT_PREGNANT_AS_PRINTED", "SITUATION_AS_PRINTED"]},
    "comes_from": ["P1", "policy SCOPE", "policy NO_MISSING_INFERENCE", "DECISIONS D-26"]
   },
   {
@@ -128,9 +128,9 @@
    "id": "CONFLICT",
    "applies_to": "decision",
    "condition": "After the gates above, the eligible sets belong to one independence cluster, or they state the same bounds in the same unit, or each holds for a different stated context, or an approved method run settles their difference.",
-   "checks": ["count of independence clusters among eligible sets", "like is compared with like: rows for the same situation, a sex and ages that meet, and units with a stored factor; a bound agrees when it is equal, or equal after the factor at the figures that the other source prints", "steps of a scale are compared as scales, by their cut points", "sets that differ only by a step more, or by how a sign or the end of a band is written, are not forced to agree: conflict with SOURCES_DIFFER_BY_STEP_OR_SIGN, for a person to look at", "sets with nothing to set side by side: conflict with SOURCES_NOT_COMPARABLE", "one source with different values by situation: the whole set (VALUES_BY_SITUATION), pending multiple_contextual", "contexts differ by a field of the data (assay, countries, context)", "a statistical_run with status completed exists and its method is listed as approved in method/partition/registry.json"],
+   "checks": ["count of independence clusters among eligible sets", "like is compared with like: rows for the same situation, a sex and ages that meet, and units with a stored factor; a bound agrees when it is equal, or equal after the factor at the figures that the other source prints", "steps of a scale are compared as scales, by their cut points", "a longer scale is not a disagreement (DECISIONS D-35): two scales agree when every cut point of the shorter is one of the longer, with the exact value on the same side; the longer scale is given (LONGER_SCALE_GIVEN) and the other source stays named as an alternative", "scales that put the exact value of a shared cut point on different sides, or that share only some cut points, are not forced to agree: conflict with SOURCES_DIFFER_BY_STEP_OR_SIGN, shown with both", "sets with nothing to set side by side: conflict with SOURCES_NOT_COMPARABLE", "one source with different values by situation: the whole set (VALUES_BY_SITUATION), pending multiple_contextual", "contexts differ by a field of the data (assay, countries, context)", "a statistical_run with status completed exists and its method is listed as approved in method/partition/registry.json"],
    "result_when_unresolved": "conflict: every eligible set is an alternative; nothing is chosen",
-   "reason_codes": {"pass": ["ONLY_ELIGIBLE_CLUSTER", "SOURCES_AGREE", "DIFFERENT_STATED_CONTEXT", "VALUES_BY_SITUATION", "METHOD_RUN_SETTLES"], "fail": ["SOURCES_DIFFER_NO_APPROVED_METHOD", "SOURCES_DIFFER_BY_STEP_OR_SIGN", "SOURCES_NOT_COMPARABLE", "METHOD_INPUTS_MISSING"]},
+   "reason_codes": {"pass": ["ONLY_ELIGIBLE_CLUSTER", "SOURCES_AGREE", "REPEATS_ANOTHER_DOCUMENT", "LONGER_SCALE_GIVEN", "DIFFERENT_STATED_CONTEXT", "VALUES_BY_SITUATION", "METHOD_RUN_SETTLES"], "fail": ["SOURCES_DIFFER_NO_APPROVED_METHOD", "SOURCES_DIFFER_BY_STEP_OR_SIGN", "SOURCES_NOT_COMPARABLE", "METHOD_INPUTS_MISSING"]},
    "note": "No method is approved today: the benchmark is pending. So METHOD_RUN_SETTLES cannot occur yet. Runs are stored and shown, and do not decide.",
    "comes_from": ["D1", "policy CONFLICT", "policy selection_methods"]
   },
@@ -153,7 +153,23 @@
    "comes_from": ["REPRODUCIBILITY rule 3", "policy REVIEW second part", "architecture section 4"]
   }
  ],
+ "purposes": {
+  "diagnosis": "the limit names a disease",
+  "classification": "a band of a scale; by itself not a disease",
+  "risk": "the limit marks a higher risk",
+  "goal": "what a treatment aims at",
+  "reference": "where a reference population falls",
+  "screening": "whom to test further",
+  "syndrome_criterion": "one of the signs that make up a syndrome; never the answer to a general question",
+  "laboratory_flag": "the value at which a laboratory marks the result; never the answer to a general question",
+  "referral": "the value at which a person is sent to a specialist; never the answer to a general question",
+  "urgent_action": "a value that asks for urgent action; only such a value answers as a critical limit"
+ },
+ "reference_interval_is_not_a_goal": ["ldl-cholesterol", "total-cholesterol", "triglycerides"],
+ "reference_interval_is_not_a_goal_rule": "The reference interval of these measures says where healthy people fall. It is not a goal: in many countries the usual value is higher than the one that guidelines hold to be desirable (DECISIONS D-39).",
  "specimen_must_be_stated": ["fasting-glucose"],
+ "specimen_names": {"hemoglobin": {"venous blood": "whole blood"}},
+ "specimen_names_rule": "Other words of a source for the material of a measure, each with its basis. Hemoglobin: venous blood is whole blood, because no part of it is separated before the measure (DECISIONS D-35).",
  "specimen_must_be_stated_rule": "Measures for which a limit differs between serum, plasma and whole blood. For them a guideline that does not state the specimen stays at SPECIMEN_UNKNOWN (DECISIONS D-27).",
  "caveats": {
   "SEX_NOT_SPLIT_BY_SOURCE": "carried by a decision that uses a row whose source names its people without a sex and prints one value (DECISIONS D-26)",
@@ -161,6 +177,9 @@
   "conditions": "SPECIMEN_UNKNOWN, SEX_NOT_REPORTED, AGE_NOT_REPORTED, AGE_BOUND_INCLUSION_UNKNOWN, BOUND_INCLUSION_UNKNOWN, TRACEABILITY_NOT_REPORTED, PARTITION_NOT_DESCRIBED: the conditions of a conditional answer, each what the chosen rows leave unknown (DECISIONS D-32)",
   "NOT_PREGNANT_AS_PRINTED": "carried by a decision that uses a value printed for people who are not pregnant (DECISIONS D-33)",
   "SITUATION_AS_PRINTED": "carried by a decision whose one set is printed for one situation or group (DECISIONS D-33)",
+  "REFERENCE_INTERVAL_NOT_A_GOAL": "carried by a decision that gives the reference interval of LDL cholesterol, total cholesterol or triglycerides (DECISIONS D-39)",
+  "SOME_COUNTRIES_OF_EUROPE": "carried by a decision for Europe that rests on a study of some countries of Europe, which are named (DECISIONS D-38)",
+  "SIGN_WORDED_OTHERWISE": "carried by a decision when another document of the same cluster prints the same number and words the sign otherwise (DECISIONS D-40)",
   "AGE_ADULTS_AS_PRINTED": "carried by a decision that uses a row whose document prints adults and no age in numbers (DECISIONS D-30)",
   "SECONDARY_DOCUMENT": "carried by a decision that uses a summary, because the original could not be reached by our program (DECISIONS D-31)",
   "COPY_NOT_COMPARED": "carried by a decision that uses a copy of an official document taken from another site and not compared with the official file (DECISIONS D-31)",
@@ -228,6 +247,21 @@
   {"gate": "SCOPE", "change": "looser", "now": "not pregnant is part of the general question; fasting, material and analyser are situations of one answer; a goal is given by group", "why": "DECISIONS D-33", "decisions_that_change": "goals of guidelines by risk group; limits printed fasting and non-fasting; intervals by analyser"},
   {"gate": "IDENTITY", "change": "looser", "now": "other names of the same unit, each listed with its basis; a power of ten between two masses; the second scale of HbA1c", "why": "DECISIONS D-34", "decisions_that_change": "TSH, ALT, eGFR, white blood cells, Lp(a) in mg/L, HbA1c in mmol/mol"},
   {"gate": "CONFLICT", "change": "changed", "now": "like is compared with like, through a stored factor and as scales; what differs only by a step or a sign is marked for a person and not forced", "why": "the owner, 2 January 2027", "decisions_that_change": "scopes with more than one eligible source"}
+ ],
+ "changes_from_2_4": [
+  {"gate": "CONFLICT", "change": "looser", "now": "a longer scale that holds every cut point of the shorter, with the exact value on the same side, agrees with it; the longer is given", "why": "DECISIONS D-35", "decisions_that_change": "decision limit of fasting glucose, World (WHO 2006 adds a step to WHO 2019)"},
+  {"gate": "IDENTITY", "change": "looser", "now": "venous blood is whole blood for hemoglobin", "why": "DECISIONS D-35", "decisions_that_change": "decision limit of hemoglobin, World"}
+ ],
+ "changes_from_2_5": [
+  {"gate": "KIND and SCOPE", "change": "stricter", "now": "each row says what the document uses the limit for (purpose) and the conditions printed around it (use notes). A sign of a syndrome, a flag of the laboratory and a limit for referral never answer a general question; a value only for a disease or a syndrome does not either, except a goal: a goal is always for somebody, so its disease or group makes it an answer by situation, named first; a value only for a risk group is an answer by situation. A number whose purpose nobody read does not answer", "why": "DECISIONS D-36: the second reading found the numbers right and the conditions missing", "decisions_that_change": "every decision, until each row has its purpose and notes"},
+  {"gate": "decision table", "change": "stricter", "now": "a conditional source that says something else than a full one is shown beside it as a disagreement", "why": "DECISIONS D-37: a better filled form does not win", "decisions_that_change": "decision limit of Lp(a), Europe"},
+  {"gate": "TRANSFER", "change": "changed", "now": "a report signed by bodies of two regions answers for those two, not for the world; a study of some countries of Europe answers for Europe with the countries named", "why": "DECISIONS D-38", "decisions_that_change": "goals of HbA1c, World"},
+  {"gate": "SCOPE and PARTITION", "change": "changed", "now": "ages in completed years hold until the next birthday; not fasting is a situation like fasting", "why": "DECISIONS D-39", "decisions_that_change": "sets with bands such as 12 to 14 and 15 to 65 years"}
+ ],
+ "changes_from_2_6": [
+  {"gate": "CONFLICT", "change": "changed", "now": "inside one independence cluster the document that states the limit first answers, and one that repeats it (derived_from, adopts, quotes, translates, shares_issuer) is listed as repeating; the same number with another wording of the sign is not a conflict, and the other wording is a caveat", "why": "DECISIONS D-40", "decisions_that_change": "decision limits of glucose and HbA1c and the goal of HbA1c, United States"},
+  {"gate": "decision table", "change": "changed", "now": "an eligible source never vanishes: it is chosen, an alternative, or listed as repeating, agreeing or not comparable. One limit alone is set beside the scale of another source", "why": "the owner: for Lp(a) in Europe a consensus of specialists was dropped without a word", "decisions_that_change": "decision limit of Lp(a), Europe"},
+  {"gate": "KIND", "change": "stricter", "now": "a critical limit answers only with the purpose urgent_action", "why": "DECISIONS D-39", "decisions_that_change": "critical limits of blood fats, Europe"}
  ],
  "default_clinical_use": false
 }

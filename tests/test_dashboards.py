@@ -25,10 +25,12 @@ import brlib  # noqa: E402
 import build_db  # noqa: E402
 import coverage  # noqa: E402
 import dashboards  # noqa: E402
+import roadmap  # noqa: E402
 import decide  # noqa: E402
 
 FIXTURE = ROOT / "tests" / "fixtures" / "gates"
 MEN_A = "marker-b.standard-a-0000.ri.men-18-65"
+GROUPS = {"1": {"Invented group": ["marker-b", "marker-c"]}, "2": {}}
 PANELS = {"lipids": {"name": "Invented lipid panel", "always": ["marker-z", "marker-b", "marker-c"], "rule": "Invented rule."}}
 NUMBER = re.compile(r'<span data-n="([^"]+)">([^<]*)</span>')
 STATE = re.compile(r'<span class="st" data-state="([a-z_]+)"><svg class="mk-([a-z]+)"[^>]*>.*?</svg><span>([^<]+)')
@@ -83,7 +85,7 @@ class Release(unittest.TestCase):
                          "low": "13.5", "high": "14.5", "stated_by": {"name": "Invented Person P", "role": "invented role"}, "artifact_id": None, "cohort_id": None,
                          "locator": None, "status": "imported_unverified", "verification": None, "quote": "an invented quotation of Person P"})
             # the guideline does not say whether the upper end of its first step is inside: its answer is conditional (D-32)
-            next(r for r in rows if r["id"] == "marker-b.guideline-h-0000.dl.step-1").update(reasons=["BOUND_INCLUSION_UNKNOWN", "SEX_NOT_SPLIT_BY_SOURCE"], high_included=None)
+            next(r for r in rows if r["id"] == "marker-b.guideline-h-0000.dl.step-1").update(reasons=["BOUND_INCLUSION_UNKNOWN", "SEX_NOT_SPLIT_BY_SOURCE"], high_included=None, purpose="classification")
             rows.append({**base, "id": "marker-b.secret-s-0000.ri.men-18-65", "source_id": "secret-s-0000", "low": "77.7", "high": "88.8", "artifact_id": None,
                          "locator": None, "status": "imported_unverified", "verification": None})
 
@@ -229,7 +231,7 @@ class Coverage(Release):
 
     def test_sources_methods_and_old_rows(self):
         sources = {s["id"]: s for s in self.coverage["sources"]}
-        self.assertEqual(sources["standard-a-0000"], {"id": "standard-a-0000", "redistribution": "facts_and_locator", "status": "in_force", "artifacts": 1, "rows": 3})
+        self.assertEqual(sources["standard-a-0000"], {"id": "standard-a-0000", "redistribution": "facts_and_locator", "status": "in_force", "artifacts": 1, "rows": 3, "rows_verified": 3})
         self.assertEqual((self.coverage["methods"]["of"], self.coverage["methods"]["by_status"]["not_applicable"]), (1, 1))
         self.assertEqual((self.coverage["migration"]["of"], self.coverage["migration"]["by_fate"]), (1, {"imported_unverified": 1}))
 
@@ -248,6 +250,53 @@ class Coverage(Release):
 
     def test_two_runs_give_the_same_bytes(self):
         self.assertEqual(coverage.text(coverage.coverage(self.data)), coverage.text(self.coverage))
+
+
+class Roadmap(Release):
+    """scripts/roadmap.py: the state in words, every number a count of coverage.json."""
+
+    def test_each_marker_and_region_is_said_in_words(self):
+        text = roadmap.text(self.coverage, GROUPS)
+        line = next(x for x in text.splitlines() if x.startswith("| Marker B (invented) and Marker C (invented) |"))
+        cells = [c.strip() for c in line.strip("|").split("|")][1:]
+        self.assertEqual(cells[0], "nothing yet: no source speaks for this region")
+        self.assertEqual(cells[1], "**sources disagree**: reference interval; **answer**: reference interval")
+        self.assertEqual(cells[3], "**answer with a condition**: decision limit (the document does not say: whether the limit itself is inside)")
+        self.assertIn("1 of 1 markers have an answer in at least one region.", text)
+        self.assertIn("Of 4 pairs of marker and region: 1 with an answer, 1 with an answer that has a condition, 0 where sources disagree, 2 with nothing yet.", text)
+        self.assertIn("9 of 12 stored values were found again by a program", text)
+        self.assertIn("People review the method, not each value.", text)
+
+    def test_the_numbers_follow_coverage(self):
+        changed = json.loads(json.dumps(self.coverage))
+        changed["evidence"]["verified"] = 987654
+        changed["headline"]["pairs_by_state"]["conflict"] = 424242
+        self.assertIn("987654 of 12 stored values", roadmap.text(changed, GROUPS))
+        self.assertIn("424242 where sources disagree", roadmap.text(changed, GROUPS))
+        self.assertIn("| Found again by a program in the original document | 987,654, from", roadmap.today(changed))
+
+    def test_the_table_of_today_says_whether_the_method_is_signed(self):
+        today = roadmap.today(self.coverage)
+        self.assertIn(f"| The method | rules {self.coverage['rules_version']}, not signed by a person yet. People review the method, not each value |", today)
+        signed = json.loads(json.dumps(self.coverage))
+        signed["method"].update(signed=True, reviewer="Invented Reviewer R", day="2000-01-03")
+        self.assertIn("signed by Invented Reviewer R, 2000-01-03", roadmap.today(signed))
+
+    def test_the_priorities_count_what_a_program_found_again(self):
+        text = roadmap.text(self.coverage, GROUPS)
+        self.assertIn("| **1** | 2 | 2 | 2 | 2 |", text)
+        self.assertIn("| Marker B (invented) | yes | 11 | 8 | Europe, China |", text)
+        self.assertIn("| Marker C (invented) | yes | 1 | 1 | none yet |", text)
+
+    def test_only_the_part_between_the_marks_is_written(self):
+        page = self.root / "page.md"
+        page.write_text("before\n<!-- a -->\nold\n<!-- b -->\nafter\n", encoding="utf-8")
+        new, old = roadmap.written(page, "<!-- a -->", "<!-- b -->", "new")
+        self.assertEqual(new, "before\n<!-- a -->\nnew\n<!-- b -->\nafter\n")
+        self.assertEqual(old, "before\n<!-- a -->\nold\n<!-- b -->\nafter\n")
+        page.write_text("no marks here\n", encoding="utf-8")
+        with self.assertRaises(SystemExit):
+            roadmap.written(page, "<!-- a -->", "<!-- b -->", "new")
 
 
 class Pages(Release):
@@ -386,13 +435,13 @@ class Pages(Release):
         page = self.pages["marker-marker-b.html"]
         order = [page.index(f"<h3>{words}</h3>") for words in ("Official bodies", "Research", "Laboratories")]
         self.assertEqual(order, sorted(order))
-        self.assertIn('<span class="val">12.0 to 22.0</span> mg/dL', page)
+        self.assertIn('from <span class="val">12.0</span> to <span class="val">22.0</span> mg/dL', page)
         self.assertIn("1. Invented step before disease", page)
         optimal = page[page.index("Optimal values, by name"):page.index("Runs of published methods")]
         self.assertIn("Invented Person P", optimal)
-        self.assertIn('<span class="val">13.5 to 14.5</span>', optimal)
+        self.assertIn('from <span class="val">13.5</span> to <span class="val">14.5</span>', optimal)
         self.assertIn("an invented quotation of Person P", optimal)
-        self.assertNotIn("13.5 to 14.5", page[:page.index("Optimal values, by name")])
+        self.assertNotIn('<span class="val">13.5</span>', page[:page.index("Optimal values, by name")])
 
     def test_the_marker_page_shows_decisions_with_reasons_and_the_chosen_values(self):
         page = self.pages["marker-marker-b.html"]
@@ -403,7 +452,7 @@ class Pages(Release):
         chosen = rules[:rules.index("marker-b.ri.eu.male.general")]
         chosen = chosen[chosen.rindex("<tr>"):]
         self.assertIn('data-state="machine_candidate"', chosen)
-        self.assertIn("12.0 to 22.0", chosen)
+        self.assertIn('from <span class="val">12.0</span> to <span class="val">22.0</span> mg/dL', chosen)
         self.assertIn("Invented Standard A", chosen)
         self.assertIn("Sources that pass every gate state different values", rules)
 
@@ -417,7 +466,7 @@ class Pages(Release):
         self.assertIn("To know beside the value:", row)
         self.assertIn("The source names its people without a sex", row)
         self.assertIn("The guideline names the test and not the material measured", row)
-        self.assertIn("20.0 to 30.0", row)
+        self.assertIn('from <span class="val">20.0</span> to <span class="val">30.0</span> mg/dL <span class="soft">(an end inside or not: unknown)</span>', row)
         signed = page[:page.index("marker-b.ri.eu.male.general")]
         self.assertNotIn("The guideline names the test", signed[signed.rindex("<tr>"):])
         coverage_page = self.pages["coverage.html"]
@@ -428,7 +477,84 @@ class Pages(Release):
         row = {"low": "29", "high": "33", "unit": "IU/L", "form": "two_sided", "low_included": None, "high_included": None, "reasons": ["RANGE_OF_A_LIMIT"]}
         words = re.sub(r"<[^>]+>", "", dashboards.value_words(row))
         self.assertEqual(words, "the limit lies between 29 and 33 IU/L (the range in which the source puts the limit, not a band of normal values)")
-        self.assertEqual(re.sub(r"<[^>]+>", "", dashboards.value_words({**row, "reasons": []})), "29 to 33 IU/L")
+        self.assertEqual(re.sub(r"<[^>]+>", "", dashboards.value_words({**row, "reasons": []})), "from 29 to 33 IU/L (an end inside or not: unknown)")
+
+    def test_an_end_that_is_not_inside_is_written_so(self):
+        # DECISIONS D-39: "from 3.4 to below 4.1", never "3.4 to 4.1"
+        row = {"low": "3.4", "high": "4.1", "unit": "mmol/L", "form": "two_sided", "low_included": True, "high_included": False, "reasons": []}
+        plain = lambda r: re.sub(r"<[^>]+>", "", dashboards.value_words(r))  # noqa: E731
+        self.assertEqual(plain(row), "from 3.4 to below 4.1 mmol/L")
+        self.assertEqual(plain({**row, "low_included": False, "high_included": True}), "above 3.4 to 4.1 mmol/L")
+        self.assertEqual(plain({**row, "high_included": True}), "from 3.4 to 4.1 mmol/L")
+        self.assertEqual(plain({**row, "form": "upper_only", "low": None, "low_included": None}), "below 4.1 mmol/L")
+        self.assertEqual(plain({**row, "form": "lower_only", "high": None, "high_included": None}), "3.4 mmol/L or above")
+
+    def test_not_pregnant_is_written_in_positive_words_once(self):
+        row = {"sex": "female", "age_state": "all", "context": [{"type": "pregnancy", "code": "pregnant", "words": "pregnant", "negated": True},
+                                                                 {"type": "fasting", "code": "fasting", "words": "fasting", "negated": True},
+                                                                 {"type": "condition", "code": "invented-disease", "words": "invented disease", "negated": False}]}
+        words = dashboards.who_words(row)
+        self.assertEqual(words, "women, all ages; not pregnant; not fasting; with invented disease")
+        self.assertNotIn("without", words)
+
+    def test_ages_in_completed_years_say_until_which_birthday(self):
+        row = {"age_state": "stated", "age_from": "12", "age_to": "14", "age_to_included": 1, "age_unit": "completed_years"}
+        self.assertEqual(dashboards.age_words(row), "12 to 14 years (completed years: until the 15th birthday)")
+        self.assertEqual(dashboards.age_words({**row, "age_to": "20"}), "12 to 20 years (completed years: until the 21st birthday)")
+        self.assertEqual(dashboards.age_words({**row, "age_unit": "years"}), "12 to 14 years")
+        # DECISIONS D-39: a last age that is not inside, beside the band that starts there
+        self.assertEqual(dashboards.age_words({**row, "age_from": "10", "age_to": "20", "age_to_included": 0, "age_unit": "years"}), "10 to below 20 years")
+        self.assertEqual(dashboards.age_words({**row, "age_from": "20", "age_to": "59", "age_unit": "years"}), "20 to 59 years")
+
+    def test_flags_stored_as_zero_and_one_are_read_as_no_and_yes(self):
+        # the release stores a flag as 0 or 1: "not inside" must not be lost on the way to the page
+        row = {"low": "3.4", "high": "4.1", "unit": "mmol/L", "form": "two_sided", "low_included": 1, "high_included": 0, "reasons": []}
+        self.assertEqual(re.sub(r"<[^>]+>", "", dashboards.value_words(row)), "from 3.4 to below 4.1 mmol/L")
+        self.assertEqual(re.sub(r"<[^>]+>", "", dashboards.value_words({**row, "low_included": 0, "high_included": 1})), "above 3.4 to 4.1 mmol/L")
+
+    def test_an_analyser_named_in_another_script_shows_its_latin_name_and_a_group_its_own_name(self):
+        method = {"type": "method", "code": "invented", "words": "发明分析系统 (发明 INVENTED i2000 化学发光免疫分析仪)", "negated": False}
+        self.assertEqual(dashboards.context_words(method), "with the analyser INVENTED i2000 (发明分析系统 (发明 INVENTED i2000 化学发光免疫分析仪))")
+        note = {"type": "only_for", "of": "risk_group", "words": "The goal is for the risk level of the row", "place": {}}
+        context = [{"type": "risk_group", "code": "invented-very-high-risk", "words": "invented very high risk", "negated": False}]
+        self.assertEqual(dashboards.group_words({"use_notes": [note], "context": context}), "<b>For invented very high risk:</b> ")
+        # for a disease the note says who; the words of the context can be a heading of the document
+        disease = {"type": "only_for", "of": "disease", "words": "Most adults with invented condition", "place": {}}
+        heading = {"type": "condition", "code": "invented-condition", "words": "Management of invented condition", "negated": False}
+        self.assertEqual(dashboards.group_words({"use_notes": [disease], "context": [heading]}), "<b>For Most adults with invented condition:</b> ")
+        self.assertEqual(dashboards.group_words({"use_notes": [], "context": [heading]}), "<b>For Management of invented condition:</b> ")
+        self.assertEqual(dashboards.context_words({"type": "state", "code": "invented", "words": "with invented state", "negated": False}), "with invented state")
+
+    def test_each_value_says_what_it_is_for_and_whether_it_was_read_a_second_time(self):
+        # DECISIONS D-36
+        page = self.pages["marker-marker-b.html"]
+        self.assertIn("<b>What the document uses it for:</b> to say where a reference population falls", page)
+        self.assertIn("<b>What the document uses it for:</b> a band of a scale, not a disease by itself", page)
+        self.assertIn("<b>What the document uses it for:</b> not read yet", page)
+        self.assertIn("Read a second time by an independent AI: no remark is open", page)
+        self.assertIn("Not yet read a second time", page)
+        self.assertIn("Read a second time by an independent AI: a remark is open", self.pages["marker-marker-c.html"])
+        self.assertEqual(self.coverage["audits"]["rows"], {MEN_A: "read", "marker-b.standard-a-0000.ri.women-18-65": "read", "marker-c.standard-a-0000.ri.women-18-65": "remark"})
+
+    def test_a_row_changed_since_its_second_reading_says_so(self):
+        release = dashboards.read_release(self.release)
+        row = next(r for r in release["evidence"] if r["id"] == MEN_A)
+        release["coverage"]["audits"]["rows"][MEN_A] = "older_revision"
+        self.assertIn("Changed since the second reading: this revision is not yet read a second time", dashboards.second_reading_words(release, row))
+
+    def test_the_conditions_around_a_number_travel_with_it(self):
+        note = {"type": "confirm_with", "of": None, "words": "a second test on another day", "place": {}}
+        words = dashboards.notes_words({"use_notes": [note, {**note, "type": "not_for", "words": "children"}]})
+        self.assertEqual(re.sub(r"<[^>]+>", "", words), "To be confirmed with: a second test on another dayNot for: children")
+        self.assertEqual(words.count('class="why note"'), 2)
+        self.assertEqual(dashboards.notes_words({"use_notes": []}), "")
+
+    def test_the_group_of_an_answer_by_situation_is_named_first(self):
+        note = {"type": "only_for", "of": "disease", "words": "people with invented disease", "place": {}}
+        self.assertEqual(dashboards.group_words({"use_notes": [note], "context": []}), "<b>For people with invented disease:</b> ")
+        context = [{"type": "risk_group", "code": "invented-group", "words": "invented low risk", "negated": False}]
+        self.assertEqual(dashboards.group_words({"use_notes": [], "context": context}), "<b>For invented low risk:</b> ")
+        self.assertEqual(dashboards.group_words({"use_notes": [{**note, "type": "warning", "of": None}], "context": []}), "")
 
     def test_an_age_printed_as_a_word_is_shown_as_that_word(self):
         row = {"age_state": "adults", "age_from": None, "age_to": None, "age_unit": None}
@@ -468,6 +594,16 @@ class Pages(Release):
         self.assertIn('data-state="conditional_candidate"', row)
         self.assertIn("We do not know whether the limit itself is inside the interval", row)
         self.assertIn("step: Invented step before disease", row)
+
+    def test_the_sources_that_disagree_are_shown_with_their_values(self):
+        # DECISIONS D-35, D-37: a conflict is shown with both; no eligible source vanishes from the page
+        page = self.pages["marker-marker-b.html"]
+        row = page[:page.index("marker-b.ri.eu.female.general")]
+        row = row[row.rindex("<tr>"):]
+        self.assertEqual(row.count("One of the sources that disagree:"), 2)
+        for words in ("Invented Standard A: reference intervals of Marker B: states other values", "Invented Standard C: reference intervals of Marker B: states other values",
+                      'from <span class="val">10.0</span> to <span class="val">20.0</span> mg/dL', 'from <span class="val">11.0</span> to <span class="val">21.0</span> mg/dL'):
+            self.assertIn(words, row)
 
     def test_a_run_that_does_not_count_still_shows_its_figure_and_says_so(self):
         for name in ("methods.html", "marker-marker-b.html"):

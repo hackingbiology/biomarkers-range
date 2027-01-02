@@ -87,13 +87,14 @@ def evidence_lines(row, tables, indent="  "):
     who = f"; stated by {row['stated_by']['name']} ({row['stated_by']['role']})" if row["stated_by"] else ""
     step = f"; step \"{row['stage']['name']}\"" if row["stage"] else ""
     context = "; ".join(("not " if c["negated"] else "") + c["words"] for c in row["context"])
+    notes = [f"{indent}  {note['type'].replace('_', ' ')}: {note['words']}" for note in row["use_notes"]]
     return [
         f"{indent}{row['id']}, revision {row['revision']}: {bounds(row)}{step}",
         f"{indent}  for: sex {row['sex']}; {age(row)}; context {context or 'none stated'}",
         f"{indent}  source: {source['title']} [{source['id']}], {source['type']}, voice {source['voice']}{who}",
-        f"{indent}  status: {row['status']}; the source calls it \"{row['kind_source_label']}\"",
+        f"{indent}  status: {row['status']}; the source calls it \"{row['kind_source_label']}\"; the document uses it for: {(row['purpose'] or 'not read yet').replace('_', ' ')}",
         f"{indent}  {place(row, tables)}",
-    ]
+    ] + notes
 
 
 def codes(values):

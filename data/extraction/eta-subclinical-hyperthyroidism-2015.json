@@ -65,7 +65,23 @@
     "row": "Recommendation 2, grade 1 SHyper, serum TSH",
     "column": null,
     "pattern": "TSH assays should be used to assess the severity of SHyper and to distinguish grade 1 SHyper \\(serum TSH: (?P<low>[0-9.]+)-(?P<high>[0-9.]+) (?P<unit>mIU/l)\\) from grade 2 SHyper \\(serum TSH <[0-9.]+ mIU/l\\)"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "lasting",
+     "of": null,
+     "words": "The diagnosis rests on a TSH that stays below the reference interval, with free thyroid hormones inside their reference intervals.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Its diagnosis is based on a persistently subnormal serum thyroid-stimulating hor",
+      "column": null,
+      "pattern": "Its diagnosis is based on a persistently subnormal serum thyroid-stimulating hormone \\(TSH\\) level with free thyroid hormone levels within their respective reference intervals"
+     }
+    }
+   ]
   },
   {
    "id": "tsh.eta-subclinical-hyperthyroidism-2015.dl.grade-2",
@@ -94,7 +110,23 @@
     "row": "Recommendation 2, grade 2 SHyper, serum TSH",
     "column": null,
     "pattern": "TSH assays should be used to assess the severity of SHyper and to distinguish grade 1 SHyper \\(serum TSH: [0-9.]+-[0-9.]+ mIU/l\\) from grade 2 SHyper \\(serum TSH (?P<high_sign><)(?P<high>[0-9.]+) (?P<unit>mIU/l)\\)"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "lasting",
+     "of": null,
+     "words": "The diagnosis rests on a TSH that stays below the reference interval, with free thyroid hormones inside their reference intervals.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Its diagnosis is based on a persistently subnormal serum thyroid-stimulating hor",
+      "column": null,
+      "pattern": "Its diagnosis is based on a persistently subnormal serum thyroid-stimulating hormone \\(TSH\\) level with free thyroid hormone levels within their respective reference intervals"
+     }
+    }
+   ]
   }
  ],
  "cohorts": [
@@ -185,6 +217,8 @@
   "people": "Recommendation 2 names no sex and no age: both are not_reported and the rows stop at the gate SCOPE. Other recommendations speak of patients older or younger than 65 years for treatment: those are not limits of TSH and are not written.",
   "steps": "stage_kind is band_of_a_scale: the guideline names two grades by the level of TSH. '0.1-0.39' next to '<0.1' is a band with both ends inside.",
   "unit": "mIU/l as printed in recommendation 2 (the introduction prints mU/l once).",
-  "not written": "The guideline gives no reference interval of TSH as a number at a place we found (searched for 'reference range' followed by a value)."
- }
+  "not written": "The guideline gives no reference interval of TSH as a number at a place we found (searched for 'reference range' followed by a value).",
+  "notes of the tables and sentences around the numbers": "The notes under each table, the sentence before and after each number and the warnings of the document were read on 2 January 2027; what they say is in use_notes of each row."
+ },
+ "defaults": {}
 }

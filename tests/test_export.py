@@ -54,7 +54,7 @@ class Case(unittest.TestCase):
 
     def verify(self, row):
         """Make an imported row of the fixture a row that a program found again."""
-        row.update(status="machine_verified", artifact_id="person-e-0000@eeeeeeeeeeee", reasons=[],
+        row.update(status="machine_verified", artifact_id="person-e-0000@eeeeeeeeeeee", reasons=[], purpose="goal",
                    low_included=True, sex="all",
                    age={"state": "all", "from": None, "from_included": None, "to": None, "to_included": None, "unit": None},
                    locator={"type": "html_text", "page": None, "table": None, "row": None, "column": None,
@@ -234,6 +234,34 @@ class FromARelease(Case):
     def test_a_signoff_that_no_longer_holds_is_not_an_approval(self):
         self.assertEqual(self.sign("machine_candidate")[0], ("machine_verified", None, "machine_candidate"))
 
+    def test_a_row_says_what_it_is_for_what_the_source_calls_it_and_its_conditions(self):
+        # DECISIONS D-36
+        note = {"type": "confirm_with", "of": None, "words": "a second test on another day",
+                "place": {"type": "pdf_text", "page": 3, "table": None, "row": "Note under Table 1 (invented)", "column": None, "pattern": "a second test"}}
+        self.evidence("marker-b.standard-a-0000.ri.men-18-65", lambda r: r.update(use_notes=[note]))
+        row = next(r for r in self.export()[0]["rows"] if r["id"] == MEN_EU)
+        self.assertEqual((row["purpose"], row["kind_source_label"]), ("reference", "reference interval"))
+        self.assertEqual(row["use_notes"], [{"type": "confirm_with", "of": None, "words": "a second test on another day", "place": "page 3, row Note under Table 1 (invented)"}])
+
+    def test_a_flag_of_the_laboratory_is_given_beside_the_answers_without_a_decision(self):
+        ident = "marker-b.standard-a-0000.ri.men-18-65"
+        self.evidence(ident, lambda r: r.update(purpose="laboratory_flag"))
+        self.edit("build/decisions.jsonl", "decision", "marker-b.ri.eu.male.general",
+                  lambda d: d.update(state="insufficient_evidence", pending_state=None, selected_evidence_ids=[], selected_source_ids=[], age_coverage=[],
+                                     candidates=[{**c, "disposition": "excluded", "reasons": ["PURPOSE_NOT_GENERAL"]} for c in d["candidates"]]))
+        document, _ = self.export()
+        row = next(r for r in document["rows"] if r["id"] == MEN_EU)
+        self.assertEqual((row["purpose"], row["decision_id"], row["decision_state"], row["review_state"]), ("laboratory_flag", None, None, "machine_verified"))
+        self.assertIn("marker-b.ri.eu.male.general", [a["decision_id"] for a in document["abstentions"]])
+        row["decision_id"] = "marker-b.ri.eu.male.general"
+        self.assertIn(f"{MEN_EU}: decision_id does not fit the kind", exporter.contract_problems(document))
+
+    def test_a_row_whose_purpose_nobody_read_is_left_out(self):
+        self.evidence("marker-b.survey-d-0000.pp.women-18-65", lambda r: r.update(purpose=None))
+        build_db.build(self.root / "data", self.root / "release", "0.0.0-invented")
+        document, notes = exporter.export(self.root / "release", PANELS)
+        self.assertIn(("marker-b.survey-d-0000.pp.women-18-65@1", "population_percentiles", "PURPOSE_NOT_READ"), notes["left_out"])
+
     def test_a_negated_situation_is_given_as_negated(self):
         ident = "marker-b.survey-d-0000.pp.women-18-65"
         self.evidence(ident, lambda r: r.update(context=[{"type": "pregnancy", "code": "pregnant", "words": "pregnant", "negated": True}]))
@@ -271,6 +299,21 @@ class FromARelease(Case):
         self.assertNotIn(MEN_EU, {r["id"] for r in document["rows"]})
         self.assertIn((MEN_EU, "reference_interval", "AGE_NOT_REPORTED"), notes["left_out"])
 
+    def test_the_values_that_differ_reach_the_file_also_when_the_sex_is_not_stated(self):
+        # DECISIONS D-35: a conflict is shown with both, each with what its document leaves unsaid
+        ident = "marker-b.ri.eu.female.general"
+        decision = next(d for d in brlib.read_jsonl(self.root / "build" / "decisions.jsonl") if d["id"] == ident)
+        alternatives = [c["evidence_id"] for c in decision["candidates"] if c["disposition"] == "alternative"]
+        self.assertEqual((decision["state"], len(alternatives)), ("conflict", 2))
+        self.evidence(alternatives[0], lambda r: r.update(sex="not_reported"))
+        self.edit("build/decisions.jsonl", "decision", ident, lambda d: d.update(caveats=["SEX_NOT_REPORTED"]))
+        document, notes = self.export()
+        rows = [r for r in document["rows"] if r["decision_id"] == ident]
+        self.assertEqual(sorted(r["id"].split("@")[0] for r in rows), sorted(alternatives))
+        self.assertEqual({(r["decision_state"], r["sex"], tuple(r["caveats"])) for r in rows}, {("conflict", "F", ("SEX_NOT_REPORTED",))})
+        self.assertEqual({len(r["caveat_words"]) for r in rows}, {1})
+        self.assertNotIn(ident, [a["decision_id"] for a in document["abstentions"]])
+
     def test_a_conditional_row_without_its_condition_breaks_the_contract(self):
         self.conditional()
         document, _ = self.export()
@@ -299,7 +342,7 @@ class FromARelease(Case):
         self.edit("build/decisions.jsonl", "decision", ident, lambda d: d.update(caveats=caveats))
         document, _ = self.export()
         self.assertEqual(brlib.errors(document, "biohackit_export"), [])
-        self.assertEqual(document["schema_version"], 5)
+        self.assertEqual(document["schema_version"], 6)
         for row in document["rows"]:
             self.assertEqual(row["caveats"], caveats if row["decision_id"] == ident else row["caveats"])
             if row["decision_id"] is None:

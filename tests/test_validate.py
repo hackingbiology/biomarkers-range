@@ -193,6 +193,36 @@ class OtherChecks(Case):
         self.change("sources/invented.jsonl", "standard-a-0000", lambda r: r.update(relations=[{"type": "summary_of", "target": "invented-original-0000"}]))
         self.assert_only("X1", "standard-a-0000", "'invented-original-0000' is not a source")
 
+    def test_x4_a_verified_row_says_what_the_limit_is_for(self):
+        # DECISIONS D-36
+        self.change(EVIDENCE, MEN, lambda r: r.update(purpose=None))
+        self.assert_only("X4", f"{MEN}@1", "without a purpose")
+
+    def test_x13_words_are_positive_and_a_note_that_limits_says_of_what(self):
+        # DECISIONS D-36, D-39
+        place = {"type": "pdf_text", "page": 3, "table": None, "row": "invented note", "column": None, "pattern": "invented note"}
+        self.change(EVIDENCE, MEN, lambda r: r.update(context=[{"type": "pregnancy", "code": "pregnant", "words": "pregnant", "negated": True}],
+                                                      use_notes=[{"type": "not_for", "of": "people", "words": "children", "place": place}]))
+        self.assertEqual(self.problems(), [])
+        for context in ("nonpregnant", "not pregnant", "without pregnancy"):
+            self.change(EVIDENCE, MEN, lambda r: r.update(context=[{"type": "pregnancy", "code": "pregnant", "words": context, "negated": True}]))
+            self.assert_only("X13", f"{MEN}@1", "hold a negation")
+        # a superseded revision is history and is not checked
+        self.change(EVIDENCE, MEN, lambda r: r.update(status="superseded"))
+        self.assertNotIn("X13", {p[2] for p in self.problems()})
+        self.change(EVIDENCE, MEN, lambda r: r.update(status="machine_verified"))
+        self.change(EVIDENCE, MEN, lambda r: r.update(context=[], use_notes=[{"type": "only_for", "of": None, "words": "invented group", "place": place}]))
+        self.assert_only("X13", f"{MEN}@1", "does not say of what")
+        self.change(EVIDENCE, MEN, lambda r: r.update(use_notes=[{"type": "not_for", "of": "people", "words": "people who are not invented", "place": place}]))
+        self.assert_only("X13", f"{MEN}@1", "the type not_for says no")
+
+    def test_x1_bodies_of_two_regions_name_their_regions(self):
+        # DECISIONS D-38
+        self.change("sources/invented.jsonl", "standard-a-0000", lambda r: r.update(issuer_region="JOINT", jurisdiction=["US", "EU"]))
+        self.assertEqual(self.problems(), [])
+        self.change("sources/invented.jsonl", "standard-a-0000", lambda r: r.update(jurisdiction=[]))
+        self.assert_only("X1", "standard-a-0000", "JOINT without the regions")
+
     def test_x1_a_dismissed_remark_needs_its_place(self):
         self.add("audits/invented.jsonl", self.audit(MEN, status="dismissed", reason="invented reason"))
         self.assert_only("X1", f"{MEN}@1", "without the place")

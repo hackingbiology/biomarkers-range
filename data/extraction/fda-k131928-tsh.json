@@ -137,7 +137,23 @@
     "row": "reference range for the FREND TSH assay",
     "column": null,
     "pattern": "The reference range for the FREND TSH assay is (?P<low>[0-9.]+) – (?P<high>[0-9.]+) (?P<unit>mIU/L) based on the central"
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Results of the FREND TSH assay on the FREND system: the range was measured with this one assay.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 9,
+      "table": null,
+      "row": "were assayed on 3 lots of the FRENDS TSH assay using a single FREND system",
+      "column": null,
+      "pattern": "were assayed on 3 lots of the FRENDS TSH assay using a single FREND system"
+     }
+    }
+   ]
   }
  ],
  "proofs": [
@@ -229,6 +245,7 @@
   "people": "386 people, 191 females and 195 males: read in the file. No age, no country, no years. The maker is NanoEnTek Inc.; where the samples were taken is not stated: countries is empty, and the range is not known to be of people of the United States.",
   "quantiles": "The file says 'central 95% of the frequency distribution' and prints no percentile: quantile_low and quantile_high stay empty. Which end is inside is not stated: BOUND_INCLUSION_UNKNOWN.",
   "assay": "Traceable to the WHO standard 81/565 (page 6 of the file).",
-  "one of several": "Chosen because the web search returned it first. It is not better than the others."
+  "one of several": "Chosen because the web search returned it first. It is not better than the others.",
+  "notes of the tables and sentences around the numbers": "The notes under each table, the sentence before and after each number and the warnings of the document were read on 2 January 2027; what they say is in use_notes of each row."
  }
 }

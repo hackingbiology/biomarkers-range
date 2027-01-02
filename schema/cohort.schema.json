@@ -256,11 +256,13 @@
     "unit": {
      "enum": [
       "years",
+      "completed_years",
       "months",
       "weeks",
       "days",
       null
-     ]
+     ],
+     "description": "completed_years: the document gives ages in whole completed years, so that \"12 to 14\" holds until the 15th birthday (DECISIONS D-39). years: an age as an exact point, or the document does not say how it counts."
     }
    }
   }

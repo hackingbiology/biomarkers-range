@@ -128,12 +128,20 @@ def bounds(low, high, low_included, high_included):
 
 # DECISIONS D-31: sources of the old catalog that are a summary of another document. Words, no number.
 # esc-lipids-2025 is the two-page "10 commandments" by the chairs of the task force, not the focused update itself.
-SECONDARY = {"esc-lipids-2025": [{"type": "summary_of", "target": "esc-eas-dyslipidaemias-update-2025"}]}
+# ws-t-404-9-2026 was read in a copy on another site, not compared with the file of the National Health Commission.
+SECONDARY = {"esc-lipids-2025": [{"type": "summary_of", "target": "esc-eas-dyslipidaemias-update-2025"}],
+             "ws-t-404-9-2026": [{"type": "copy_of", "target": "ws-t-404-9-2026"}]}
+# Facts of a source of the old catalog that were read in its file since: each is found again at the place named in
+# the proofs of data/extraction/<source>.json ("date and DOI of the paper"; "published and in force").
+READ_IN_THE_FILE = {
+    "esc-lipids-2025": {"published": "2026-02-07", "doi": "10.1093/eurheartj/ehaf919"},
+    "ws-t-404-9-2026": {"published": "2026-05-25", "status": "in_force"},
+}
 
 
 def evidence(**fields):
     base = {"revision": 1, "supersedes": None, "artifact_id": None, "cohort_id": None, "stratum_id": None, "locator": None, "quote": None,
-            "quantile_low": None, "quantile_high": None, "low_ci": None, "high_ci": None, "context": [], "stage": None, "stated_by": None, "endpoint": None,
+            "quantile_low": None, "quantile_high": None, "low_ci": None, "high_ci": None, "context": [], "use_notes": [], "purpose": None, "stage": None, "stated_by": None, "endpoint": None,
             "derivation": {"type": "source_assertion", "parents": [], "factor": None, "factor_source": None},
             "status": "imported_unverified", "verification": None, "ai_review": None, "human_review": None, "reasons": []}
     return {**base, **fields}
@@ -649,6 +657,9 @@ def build(inp):
     for name, relations in SECONDARY.items():
         if name in out.sources:
             out.sources[name] = {**out.sources[name], "relations": out.sources[name]["relations"] + relations}
+    for name, facts in READ_IN_THE_FILE.items():
+        if name in out.sources:
+            out.sources[name] = {**out.sources[name], **facts}
     out.files["data/sources/legacy.jsonl"] = list(out.sources.values())
     out.files["data/cohorts/legacy.jsonl"] = list(out.cohorts.values())
     old = [r["id"] if r["through"] == "own" else raw_hash(r) for r in inp["catalog"]["rows"]] + [legacy for legacy, _ in lifefrom_rows(inp["lifefrom"])]

@@ -97,6 +97,22 @@
    },
    "reasons": [
     "RANGE_OF_A_LIMIT"
+   ],
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline says that levels above this range should be assessed; it gives a range for the upper end of a healthy ALT, lower than the limits of many laboratories.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 1,
+      "table": null,
+      "row": "and levels above this should be assessed",
+      "column": null,
+      "pattern": "and levels above this should be assessed"
+     }
+    }
    ]
   },
   {
@@ -113,6 +129,22 @@
    },
    "reasons": [
     "RANGE_OF_A_LIMIT"
+   ],
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline says that levels above this range should be assessed; it gives a range for the upper end of a healthy ALT, lower than the limits of many laboratories.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 1,
+      "table": null,
+      "row": "and levels above this should be assessed",
+      "column": null,
+      "pattern": "and levels above this should be assessed"
+     }
+    }
    ]
   }
  ],
@@ -173,6 +205,7 @@
   "people": "Sex is stated (males, females). No age. Serum is named in the abstract (page 1).",
   "status": "in_force: the guideline is listed on https://gi.org/guidelines/ on 2 January 2027 ('Liver: Abnormal Liver Chemistries - Guideline January 2017'); no newer ACG guideline on the subject is listed there.",
   "not written": "GGT: recommendation 13 gives no value. Multiples of the upper limit (ALT above 15 times, 10,000 IU/l) are not limits of the measure for a person in health.",
-  "secondary document": "This is the guideline summary on the site of the ACG, not the guideline in the journal (Am J Gastroenterol, DOI read on page 1), which was not tried and has no record here: relation summary_of, naming the source itself (DECISIONS D-31)."
+  "secondary document": "This is the guideline summary on the site of the ACG, not the guideline in the journal (Am J Gastroenterol, DOI read on page 1), which was not tried and has no record here: relation summary_of, naming the source itself (DECISIONS D-31).",
+  "notes of the tables and sentences around the numbers": "The notes under each table, the sentence before and after each number and the warnings of the document were read on 2 January 2027; what they say is in use_notes of each row."
  }
 }

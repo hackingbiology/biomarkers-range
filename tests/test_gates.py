@@ -45,6 +45,7 @@ def fresh_context():
                     "SAME_UNIT": [{"for": {"measure": "marker-b"}, "names": ["mg/dL", "invented mg in a dL"], "basis": "invented basis"}],
                     "SECOND_SCALE": {"marker-b": {"unit": "invented scale", "basis": "invented basis"}}}
     ctx["masses"] = {"invented substance": {"molar_mass": "100"}}
+    ctx["specimen_names"] = {"marker-b": {"invented blood word": "serum"}}
     return ctx
 
 
@@ -514,13 +515,33 @@ class Conditional(unittest.TestCase):
         self.assertEqual((decision["state"], decision["pending_state"]), ("conditional", None))
         self.assertEqual(decision["caveats"][0], "SEX_NOT_REPORTED")
 
-    def test_a_full_answer_comes_before_a_conditional_one(self):
+    def second(self, **changes):
         self.world.add(WOMEN_A, WOMEN_C, source_id="standard-c-0000", cohort_id="standard-c-0000:reference-people", artifact_id="standard-c-0000@cccccccccccc",
-                       verification__artifact_sha256="c" * 64, low="11.0", sex="not_reported")
+                       verification__artifact_sha256="c" * 64, **changes)
+
+    def test_a_full_answer_comes_before_a_conditional_one_that_says_the_same(self):
+        self.second(sex="not_reported")
         decision = self.world.decide()
         self.assertEqual((decision["state"], decision["selected_source_ids"]), ("machine_candidate", ["standard-a-0000"]))
-        self.assertEqual(candidate(decision, WOMEN_C)["disposition"], "excluded")
+        # it is not chosen, and it does not vanish: it is listed beside the answer as saying the same
+        self.assertEqual(candidate(decision, WOMEN_C)["disposition"], "alternative")
         self.assertIn("SEX_NOT_REPORTED", candidate(decision, WOMEN_C)["reasons"])
+        self.assertIn("SOURCES_AGREE", candidate(decision, WOMEN_C)["reasons"])
+
+    def test_a_better_filled_form_does_not_win(self):
+        # DECISIONS D-37: a conditional source that says something else is shown beside the full one, as a disagreement
+        self.second(sex="not_reported", low="11.0")
+        decision = self.world.decide()
+        self.assertEqual((decision["state"], decision["selected_source_ids"]), ("conflict", []))
+        self.assertEqual({candidate(decision, i)["disposition"] for i in (WOMEN_A, WOMEN_C)}, {"alternative"})
+        self.assertEqual(decision["caveats"][0], "SEX_NOT_REPORTED")
+
+    def test_a_conditional_source_for_other_people_does_not_disturb_the_full_one(self):
+        self.second(sex="not_reported", low="11.0", age={"state": "stated", "from": "70", "from_included": True, "to": "80", "to_included": False, "unit": "years"})
+        decision = self.world.decide()
+        self.assertEqual((decision["state"], decision["selected_source_ids"]), ("machine_candidate", ["standard-a-0000"]))
+        self.assertEqual(candidate(decision, WOMEN_C)["disposition"], "alternative")
+        self.assertIn("SOURCES_NOT_COMPARABLE", candidate(decision, WOMEN_C)["reasons"])
 
     def test_conditional_answers_that_disagree_are_a_conflict(self):
         self.world.row(WOMEN_A)["sex"] = "not_reported"
@@ -691,9 +712,26 @@ class LikeWithLike(unittest.TestCase):
         self.scale("j", [("20.0", "30.0"), ("30.0", None)])
         self.assertEqual(self.states(kind="decision_limit", region="CN"), ("machine_candidate", ["SOURCES_AGREE", "METHOD_NOT_SIGNED"]))
 
-    def test_a_scale_with_a_step_more_is_for_a_person_to_look_at(self):
+    def test_a_longer_scale_with_every_cut_point_of_the_shorter_agrees_and_is_given(self):
+        # DECISIONS D-35
         self.world.row(STEP_1)["high_included"] = False
         self.scale("j", [(None, "20.0"), ("20.0", "30.0"), ("30.0", "40.0"), ("40.0", None)])
+        decision = self.world.decide(kind="decision_limit", region="CN")
+        self.assertEqual((decision["state"], decision["reasons"]), ("machine_candidate", ["SOURCES_AGREE", "LONGER_SCALE_GIVEN", "METHOD_NOT_SIGNED"]))
+        self.assertEqual((decision["selected_source_ids"], len(decision["selected_evidence_ids"])), (["guideline-j-0000"], 4))
+        self.assertEqual(candidate(decision, STEP_1)["disposition"], "alternative")
+        self.assertIn("SOURCES_AGREE", candidate(decision, STEP_1)["reasons"])
+
+    def test_the_exact_value_on_different_sides_is_a_conflict_also_for_one_point(self):
+        # DECISIONS D-35: is 30.0 in the lower step or in the upper one?
+        self.world.row(STEP_1).update(high_included=True)
+        self.world.row(STEP_2).update(low_included=False)
+        self.scale("j", [("20.0", "30.0"), ("30.0", None)])
+        self.assertEqual(self.states(kind="decision_limit", region="CN"), ("conflict", ["SOURCES_DIFFER_NO_APPROVED_METHOD", "SOURCES_DIFFER_BY_STEP_OR_SIGN"]))
+
+    def test_scales_that_share_only_some_cut_points_are_not_forced(self):
+        self.world.row(STEP_1)["high_included"] = False
+        self.scale("j", [("20.0", "35.0"), ("35.0", None)])
         self.assertEqual(self.states(kind="decision_limit", region="CN"), ("conflict", ["SOURCES_DIFFER_NO_APPROVED_METHOD", "SOURCES_DIFFER_BY_STEP_OR_SIGN"]))
 
     def test_a_band_written_with_another_end_is_for_a_person_to_look_at(self):
@@ -701,9 +739,237 @@ class LikeWithLike(unittest.TestCase):
         self.scale("j", [("20.0", "29.9"), ("30.0", None)])
         self.assertEqual(self.states(kind="decision_limit", region="CN"), ("conflict", ["SOURCES_DIFFER_NO_APPROVED_METHOD", "SOURCES_DIFFER_BY_STEP_OR_SIGN"]))
 
+    def test_one_limit_alone_is_set_beside_the_scale_of_another_source(self):
+        # DECISIONS D-37: a summary that gives one limit does not hide a scale that puts it elsewhere
+        self.world.drop(STEP_2)
+        self.world.row(STEP_1).update(stage=None, low="35.0", high=None, high_included=None, form="lower_only")
+        self.scale("j", [(None, "20.0"), ("20.0", "30.0"), ("30.0", None)])
+        self.assertEqual(self.states(kind="decision_limit", region="CN"), ("conflict", ["SOURCES_DIFFER_NO_APPROVED_METHOD"]))
+        self.world.row(STEP_1).update(low="30.0")
+        self.assertEqual(self.states(kind="decision_limit", region="CN")[0], "machine_candidate")
+        self.world.row(STEP_1).update(low_included=False)
+        self.assertEqual(self.states(kind="decision_limit", region="CN"), ("conflict", ["SOURCES_DIFFER_NO_APPROVED_METHOD", "SOURCES_DIFFER_BY_STEP_OR_SIGN"]))
+
     def test_scales_with_no_cut_point_in_common_differ(self):
         self.scale("j", [("21.0", "31.0"), ("31.0", None)])
         self.assertEqual(self.states(kind="decision_limit", region="CN"), ("conflict", ["SOURCES_DIFFER_NO_APPROVED_METHOD"]))
+
+
+class Purpose(unittest.TestCase):
+    """DECISIONS D-36, D-38, D-39: what a limit is for, the conditions around it, for whom a region speaks, ages."""
+
+    def setUp(self):
+        self.world = World()
+        self.world.drop(WOMEN_C)
+
+    def note(self, kind, of, words="invented words"):
+        return {"type": kind, "of": of, "words": words, "place": {"type": "pdf_text", "page": 3, "table": None, "row": "invented note", "column": None, "pattern": "invented note"}}
+
+    def test_a_flag_a_sign_of_a_syndrome_and_a_limit_for_referral_never_answer(self):
+        for purpose in gates.BESIDE_PURPOSES:
+            world = World()
+            world.drop(WOMEN_C)
+            world.row(WOMEN_A)["purpose"] = purpose
+            decision = world.decide()
+            found = candidate(decision, WOMEN_A)
+            self.assertEqual((decision["state"], found["disposition"], found["gates"]["SCOPE"]), ("insufficient_evidence", "excluded", "fail"), purpose)
+            self.assertIn("PURPOSE_NOT_GENERAL", found["reasons"])
+        for purpose in ("diagnosis", "classification", "risk", "goal", "reference", "screening"):
+            world = World()
+            world.drop(WOMEN_C)
+            world.row(WOMEN_A)["purpose"] = purpose
+            self.assertEqual(world.decide()["state"], "machine_candidate", purpose)
+
+    def test_a_row_of_another_purpose_does_not_break_the_set_of_its_source(self):
+        self.world.add(WOMEN_A, "marker-b.standard-a-0000.ri.women-18-65.flag", purpose="laboratory_flag", high="18.0")
+        decision = self.world.decide()
+        self.assertEqual((decision["state"], decision["selected_evidence_ids"]), ("machine_candidate", [WOMEN_A]))
+
+    def test_a_number_whose_purpose_nobody_read_does_not_answer(self):
+        self.world.row(WOMEN_A)["purpose"] = None
+        decision = self.world.decide()
+        self.assertEqual(decision["state"], "insufficient_evidence")
+        self.assertEqual(candidate(decision, WOMEN_A)["gates"]["KIND"], "unknown")
+        self.assertIn("PURPOSE_TO_BE_READ", candidate(decision, WOMEN_A)["reasons"])
+
+    def test_only_for_a_disease_stops_the_general_answer(self):
+        for of in ("disease", "syndrome"):
+            self.world.row(WOMEN_A)["use_notes"] = [self.note("only_for", of)]
+            decision = self.world.decide()
+            self.assertEqual(decision["state"], "insufficient_evidence", of)
+            self.assertIn("ONLY_FOR_A_DISEASE", candidate(decision, WOMEN_A)["reasons"])
+
+    def test_a_goal_for_a_disease_or_a_group_is_an_answer_by_situation(self):
+        # DECISIONS D-33 holds inside D-36: a goal is always for somebody
+        for step, words in ((STEP_1, "invented disease"), (STEP_2, "invented other disease")):
+            self.world.row(step).update(kind="therapeutic_target", purpose="goal", stage=None, use_notes=[self.note("only_for", "disease", words)])
+        decision = self.world.decide(kind="therapeutic_target", region="CN")
+        self.assertEqual((decision["state"], decision["pending_state"], len(decision["selected_evidence_ids"])), ("machine_candidate", "multiple_contextual", 2))
+        self.assertIn("VALUES_BY_SITUATION", decision["reasons"])
+        self.assertNotIn("ONLY_FOR_A_DISEASE", candidate(decision, STEP_1)["reasons"])
+        self.world.drop(STEP_2)
+        alone = self.world.decide(kind="therapeutic_target", region="CN")
+        self.assertEqual((alone["pending_state"], alone["caveats"]), ("selected", ["SITUATION_AS_PRINTED"]))
+        # the same note on a limit still stops it
+        self.world.row(STEP_1).update(kind="decision_limit", purpose="diagnosis")
+        self.assertIn("ONLY_FOR_A_DISEASE", candidate(self.world.decide(kind="decision_limit", region="CN"), STEP_1)["reasons"])
+
+    def test_only_for_a_risk_group_is_an_answer_by_situation(self):
+        self.world.row(WOMEN_A)["use_notes"] = [self.note("only_for", "risk_group", "invented low risk")]
+        alone = self.world.decide()
+        self.assertEqual((alone["pending_state"], alone["caveats"]), ("selected", ["SITUATION_AS_PRINTED", "AGE_COVERAGE_PARTIAL"]))
+        self.world.add(WOMEN_A, "marker-b.standard-a-0000.ri.women-18-65.high-risk", use_notes=[self.note("only_for", "risk_group", "invented high risk")], high="15.0")
+        decision = self.world.decide()
+        self.assertEqual((decision["pending_state"], len(decision["selected_evidence_ids"])), ("multiple_contextual", 2))
+        self.assertIn("VALUES_BY_SITUATION", decision["reasons"])
+
+    def test_the_other_notes_travel_and_do_not_stop(self):
+        self.world.row(WOMEN_A)["use_notes"] = [self.note(kind, None) for kind in ("adjust_for", "confirm_with", "lasting", "together_with", "warning")] + [self.note("not_for", "people")]
+        self.assertEqual(self.world.decide()["state"], "machine_candidate")
+
+    def test_not_fasting_is_a_situation_like_fasting(self):
+        fasting = {"type": "fasting", "code": "fasting", "words": "fasting", "negated": False}
+        self.world.row(WOMEN_A)["context"] = [fasting]
+        self.world.add(WOMEN_A, "marker-b.standard-a-0000.ri.women-18-65.not-fasting", context=[{**fasting, "negated": True}], high="24.0")
+        decision = self.world.decide()
+        self.assertEqual((decision["state"], decision["pending_state"], len(decision["selected_evidence_ids"])), ("machine_candidate", "multiple_contextual", 2))
+
+    def test_a_report_of_bodies_of_two_regions_answers_for_those_two_and_not_for_the_world(self):
+        # DECISIONS D-38
+        self.world.source_of(WOMEN_A).update(issuer_region="JOINT", jurisdiction=["US", "EU"])
+        states = {region: self.world.decide(region=region)["state"] for region in gates.REGIONS}
+        self.assertEqual(states, {"WORLD": "insufficient_evidence", "EU": "machine_candidate", "US": "machine_candidate", "CN": "insufficient_evidence"})
+
+    def test_a_study_of_some_countries_of_europe_answers_for_europe_with_the_countries_named(self):
+        self.world.source_of(WOMEN_A).update(jurisdiction=["DK", "FI", "IS", "NO", "SE"])
+        decision = self.world.decide()
+        self.assertEqual((decision["state"], decision["caveats"]), ("machine_candidate", ["SOME_COUNTRIES_OF_EUROPE", "AGE_COVERAGE_PARTIAL"]))
+        self.world.source_of(WOMEN_A).update(jurisdiction=["EU"])
+        self.assertEqual(self.world.decide()["caveats"], ["AGE_COVERAGE_PARTIAL"])
+
+    def test_the_reference_interval_of_a_blood_fat_says_that_it_is_not_a_goal(self):
+        # DECISIONS D-39
+        self.assertEqual(rules()["reference_interval_is_not_a_goal"], ["ldl-cholesterol", "total-cholesterol", "triglycerides"])
+        self.world.ctx["not_a_goal"] = ("marker-b",)
+        self.assertEqual(self.world.decide()["caveats"], ["REFERENCE_INTERVAL_NOT_A_GOAL", "AGE_COVERAGE_PARTIAL"])
+        limit = self.world.decide(kind="decision_limit", region="CN")
+        self.assertNotIn("REFERENCE_INTERVAL_NOT_A_GOAL", limit["caveats"])
+
+    def completed(self, start, end):
+        return {"state": "stated", "from": start, "from_included": True, "to": end, "to_included": True, "unit": "completed_years"}
+
+    def test_ages_in_completed_years_hold_until_the_next_birthday(self):
+        self.world.row(WOMEN_A)["age"] = self.completed("12", "14")
+        self.world.add(WOMEN_A, "marker-b.standard-a-0000.ri.women-15-65", age=self.completed("15", "65"), high="24.0")
+        decision = self.world.decide()
+        self.assertEqual((decision["state"], decision["age_coverage"]), ("machine_candidate", [{"from": "12", "to": "66"}]))
+        self.assertEqual(gates.band(self.world.row(WOMEN_A)), (brlib.D("12"), True, brlib.D("15"), False))
+
+    def test_the_same_numbers_as_exact_ages_leave_a_gap(self):
+        exact = {**self.completed("12", "14"), "unit": "years"}
+        self.world.row(WOMEN_A)["age"] = exact
+        self.world.add(WOMEN_A, "marker-b.standard-a-0000.ri.women-15-65", age={**self.completed("15", "65"), "unit": "years"}, high="24.0")
+        self.assertEqual(self.world.decide()["age_coverage"], [{"from": "12", "to": "14"}, {"from": "15", "to": "65"}])
+
+    def test_bands_in_completed_years_that_share_a_year_overlap(self):
+        self.world.row(WOMEN_A)["age"] = self.completed("12", "15")
+        self.world.add(WOMEN_A, "marker-b.standard-a-0000.ri.women-15-65", age=self.completed("15", "65"), high="24.0")
+        self.assertIn("STRATA_OVERLAP", self.world.decide()["reasons"])
+
+
+class OneCluster(unittest.TestCase):
+    """DECISIONS D-40: inside one cluster the document that states the limit first answers; an eligible source never vanishes."""
+
+    def setUp(self):
+        self.world = World()
+        # standard C is a document of the same cluster that takes its limits from standard A
+        self.world.source_of(WOMEN_C).update(independence_cluster="standard-a", relations=[{"type": "derived_from", "target": "standard-a-0000"}])
+        self.world.row(WOMEN_C).update(low="10.0", high="20.0")
+
+    def test_the_document_that_repeats_is_listed_and_the_first_one_answers(self):
+        decision = self.world.decide()
+        self.assertEqual((decision["state"], decision["selected_source_ids"], decision["reasons"]), ("machine_candidate", ["standard-a-0000"], ["ONLY_ELIGIBLE_CLUSTER", "METHOD_NOT_SIGNED"]))
+        found = candidate(decision, WOMEN_C)
+        self.assertEqual(found["disposition"], "alternative")
+        self.assertIn("REPEATS_ANOTHER_DOCUMENT", found["reasons"])
+        self.assertNotIn("SIGN_WORDED_OTHERWISE", decision["caveats"])
+
+    def test_the_first_one_answers_also_when_only_the_repeating_one_is_known_to_be_in_force(self):
+        # the normal band of the first document must not be lost because a later document is better filled
+        self.world.source_of(WOMEN_A)["status"] = "unknown"
+        self.world.add(WOMEN_A, "marker-b.standard-a-0000.ri.women-65-80", age__from="65", age__to="80")
+        decision = self.world.decide()
+        self.assertEqual((decision["selected_source_ids"], len(decision["selected_evidence_ids"])), (["standard-a-0000"], 2))
+        self.assertIn("CURRENTNESS_UNKNOWN", decision["caveats"])
+        self.assertEqual(candidate(decision, WOMEN_C)["disposition"], "alternative")
+
+    def test_the_same_number_with_another_wording_of_the_sign_is_not_a_conflict(self):
+        self.world.row(WOMEN_C).update(high_included=False)
+        decision = self.world.decide()
+        self.assertEqual((decision["state"], decision["selected_source_ids"]), ("machine_candidate", ["standard-a-0000"]))
+        self.assertEqual(decision["caveats"], ["SIGN_WORDED_OTHERWISE", "AGE_COVERAGE_PARTIAL"])
+        self.assertIn("REPEATS_ANOTHER_DOCUMENT", candidate(decision, WOMEN_C)["reasons"])
+
+    def test_a_shared_issuer_makes_the_joint_document_repeat_the_body_s_own(self):
+        self.world.source_of(WOMEN_C)["relations"] = [{"type": "shares_issuer", "target": "standard-a-0000"}]
+        self.world.row(WOMEN_C).update(high_included=False, context=[{"type": "state", "code": "invented-state", "words": "invented state", "negated": False}])
+        self.world.row(WOMEN_A)["kind"] = self.world.row(WOMEN_C)["kind"] = "therapeutic_target"
+        decision = self.world.decide(kind="therapeutic_target")
+        self.assertEqual((decision["state"], decision["selected_source_ids"]), ("machine_candidate", ["standard-a-0000"]))
+        self.assertIn("SIGN_WORDED_OTHERWISE", decision["caveats"])
+
+    def test_another_number_in_the_same_cluster_is_still_a_disagreement(self):
+        self.world.row(WOMEN_C).update(high="21.0")
+        decision = self.world.decide()
+        self.assertEqual(decision["state"], "conflict")
+        self.assertEqual({candidate(decision, i)["disposition"] for i in (WOMEN_A, WOMEN_C)}, {"alternative"})
+
+    def test_without_the_relation_or_in_another_cluster_nothing_is_called_repeating(self):
+        self.world.source_of(WOMEN_C)["relations"] = []
+        self.assertNotIn("REPEATS_ANOTHER_DOCUMENT", candidate(self.world.decide(), WOMEN_C)["reasons"])
+        self.setUp()
+        self.world.source_of(WOMEN_C)["independence_cluster"] = "standard-c"
+        decision = self.world.decide()
+        self.assertEqual(decision["reasons"][0], "SOURCES_AGREE")
+        self.assertNotIn("REPEATS_ANOTHER_DOCUMENT", candidate(decision, WOMEN_C)["reasons"])
+
+    def test_an_eligible_source_never_vanishes(self):
+        """Every source that could answer is chosen or listed: as an alternative, as agreeing, as not comparable or as repeating."""
+        def check(world, **scope):
+            line = {**BASE_SCOPE, **scope}
+            rows = sorted((r for r in world.ctx["evidence"].values() if r["measure_id"] == line["measure_id"]), key=lambda r: r["id"])
+            fresh = copy.deepcopy(world)
+            _, full, conditional = decide.eligible_sets(rows, line, fresh.ctx)
+            decision = world.decide(**scope)
+            for source_id, members in {**full, **conditional}.items():
+                for row in members:
+                    found = candidate(decision, row["id"])
+                    self.assertIn(found["disposition"], ("selected", "alternative"), (scope, row["id"]))
+                    self.assertTrue(found["reasons"], row["id"])
+            return len(full) + len(conditional)
+        seen = check(self.world)
+        for change in ({"sex": "not_reported"}, {"low": "11.0", "sex": "not_reported"}, {"age": {"state": "stated", "from": "70", "from_included": True, "to": "80", "to_included": False, "unit": "years"}},
+                       {"unit": "invented scale"}, {"high_included": False}):
+            world = World()
+            world.row(WOMEN_C).update(change)
+            seen += check(world)
+            world.source_of(WOMEN_C)["status"] = "unknown"
+            seen += check(world)
+        world = World()
+        seen += check(world, kind="decision_limit", region="CN")
+        self.assertGreater(seen, 15)
+
+    def test_a_critical_limit_answers_only_when_it_asks_for_urgent_action(self):
+        # DECISIONS D-39
+        world = World()
+        for step in (STEP_1, STEP_2):
+            world.row(step).update(kind="critical_limit", stage=None)
+        world.drop(STEP_2)
+        decision = world.decide(kind="critical_limit", region="CN")
+        self.assertEqual(decision["state"], "insufficient_evidence")
+        self.assertIn("CRITICAL_ONLY_IF_URGENT", candidate(decision, STEP_1)["reasons"])
+        world.row(STEP_1)["purpose"] = "urgent_action"
+        self.assertEqual(world.decide(kind="critical_limit", region="CN")["state"], "machine_candidate")
 
 
 class Files(unittest.TestCase):
@@ -802,7 +1068,7 @@ class Files(unittest.TestCase):
         def only_the_row_without_age(row):
             if row["id"] == "marker-b.compilation-k-0000.ri.age-missing":
                 donor = brlib.index(brlib.read_jsonl(FIXTURE / "data" / "evidence" / "invented.jsonl"))[WOMEN_C]
-                row.update({k: donor[k] for k in ("source_id", "artifact_id", "cohort_id", "through", "locator", "status", "verification")})
+                row.update({k: donor[k] for k in ("source_id", "artifact_id", "cohort_id", "through", "locator", "status", "verification", "purpose")})
         self.rewrite("evidence", only_the_row_without_age)
         self.rewrite("evidence", lambda row: row.update(id="marker-b.standard-c-0000.ri.gone") if row["id"] in (WOMEN_C,) else None)
         self.rewrite("evidence", lambda row: row.update(sex="male") if row["id"] == "marker-b.standard-c-0000.ri.gone" else None)
@@ -962,6 +1228,11 @@ class Files(unittest.TestCase):
         self.assertEqual(self.provenance(MEN_A)[0], "unknown")
         (self.data / "audits" / "invented.jsonl").unlink()
         self.audit(MEN_A, "dismissed", reason="invented reason", place="page 3 (invented)")
+        self.assertEqual(self.provenance(MEN_A)[:2], ("pass", "selected"))
+
+    def test_a_remark_on_an_older_revision_does_not_stop_the_newer_one(self):
+        self.audit(MEN_A, "open")
+        self.rewrite("evidence", lambda row: row.update(revision=2, supersedes=1) if row["id"] == MEN_A else None)
         self.assertEqual(self.provenance(MEN_A)[:2], ("pass", "selected"))
 
     def test_a_second_reading_without_a_remark_changes_nothing(self):

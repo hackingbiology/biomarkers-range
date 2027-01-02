@@ -44,11 +44,13 @@ VERIFIED = ("machine_verified",)
 PROVENANCE_ROW_REASONS = ("LOCATOR_TO_BE_WRITTEN", "SCANNED_PAGE_ONE_READER", "BOUND_DERIVED_FROM_QUOTATION")
 # LOINC system, as a measure gives it, to the words that a cohort uses
 SPECIMEN_WORDS = {"ser": "serum", "plas": "plasma", "bld": "whole blood", "urine": "urine"}
-DAYS = {"years": D("365.25"), "months": D("30.4375"), "weeks": D("7"), "days": D("1")}
+DAYS = {"years": D("365.25"), "completed_years": D("365.25"), "months": D("30.4375"), "weeks": D("7"), "days": D("1")}
 _SEVERITY = {"fail": 0, "unknown": 1, "pass": 2}
 GUIDELINE_KINDS = ("decision_limit", "therapeutic_target")
 # DECISIONS D-30: an age that the document prints as a word, without a number
 AGE_WORDS = ("adults", "children", "older_persons")
+# DECISIONS D-36: purposes that never answer a general question; they are shown beside it
+BESIDE_PURPOSES = ("syndrome_criterion", "laboratory_flag", "referral")
 # DECISIONS D-33: what makes several situations of one answer, and what a goal is stated for
 SITUATION_TYPES = ("fasting", "method")
 GROUP_TYPES = ("risk_group", "condition", "medicine", "supplement", "state")
@@ -151,10 +153,12 @@ def _specimen_word(part, words):
     return next((word for word in sorted(words, key=len, reverse=True) if text.endswith(word)), text)
 
 
-def _specimen(measure, cohort):
+def _specimen(measure, cohort, ctx):
     if cohort is None or measure["specimen"] == "unknown" or cohort["specimen"] == "not_reported":
         return [("unknown", "SPECIMEN_UNKNOWN")]
     words = set(SPECIMEN_WORDS.values())
+    names = ctx.get("specimen_names", {}).get(measure["id"], {})
+    cohort = {**cohort, "specimen": names.get(cohort["specimen"].strip().lower(), cohort["specimen"])}
     parts = [part.strip().lower() for part in measure["specimen"].split("/")]
     allowed = {part if part in words else SPECIMEN_WORDS.get(part) for part in parts}
     stated = {_specimen_word(part, words) for part in re.split(r"/|,| or | and ", re.sub(r"\(.*?\)", "", cohort["specimen"]))}
@@ -169,11 +173,17 @@ def _specimen(measure, cohort):
 def gate_kind(evidence, scope):
     if "KIND_TO_BE_READ" in evidence["reasons"] or not evidence["kind_source_label"].strip():
         return _answer([("unknown", "KIND_TO_BE_READ")])
+    if evidence["purpose"] is None and evidence["status"] in VERIFIED:
+        # DECISIONS D-36: the number was found, and nobody read what the document uses it for
+        return _answer([("unknown", "PURPOSE_TO_BE_READ")])
     if "RANGE_OF_A_LIMIT" in evidence["reasons"]:
         # the two numbers are the range in which the source puts one limit, not a band of values: no kind here holds that shape
         return _answer([("unknown", "RANGE_OF_A_LIMIT")])
     if evidence["kind"] != scope["kind"]:
         return _answer([("fail", "KIND_OTHER")])
+    if evidence["kind"] == "critical_limit" and evidence["purpose"] != "urgent_action":
+        # DECISIONS D-39: a critical limit is only one that asks for urgent action
+        return _answer([("fail", "CRITICAL_ONLY_IF_URGENT")])
     return _answer([])
 
 
@@ -192,7 +202,7 @@ def gate_identity(evidence, ctx):
         elif parent["measure_id"] in measure["never_convert_to"]:
             found.append(("fail", "FORBIDDEN_CONVERSION"))
     if not specimen_not_stated_by_guideline(evidence, ctx):
-        found += _specimen(measure, ctx["cohorts"].get(evidence["cohort_id"]))
+        found += _specimen(measure, ctx["cohorts"].get(evidence["cohort_id"]), ctx)
     return _answer(found)
 
 
@@ -222,6 +232,11 @@ def caveats(evidence, ctx):
         found.append("NOT_PREGNANT_AS_PRINTED")
     if secondary(evidence, ctx)[0]:
         found.append(secondary(evidence, ctx)[0])
+    if evidence["kind"] == "reference_interval" and evidence["measure_id"] in ctx.get("not_a_goal", ()):
+        found.append("REFERENCE_INTERVAL_NOT_A_GOAL")
+    source = ctx["sources"][evidence["source_id"]]
+    if "EU" not in (source["jurisdiction"] or [source["issuer_region"]]) and covers("EU", source["jurisdiction"], ctx.get("europe", ())):
+        found.append("SOME_COUNTRIES_OF_EUROPE")
     return found
 
 
@@ -314,6 +329,13 @@ def gate_scope(evidence, scope):
         found.append(("unknown", "BOUND_INCLUSION_UNKNOWN"))
     if not context_fits(evidence, scope):
         found.append(("fail", "CONTEXT_OTHER"))
+    if scope["context"] == "general":
+        # DECISIONS D-36: a sign of a syndrome, a flag of the laboratory and a limit for referral never answer the general question
+        if evidence["purpose"] in BESIDE_PURPOSES:
+            found.append(("fail", "PURPOSE_NOT_GENERAL"))
+        # a goal is always for somebody (DECISIONS D-33): its disease or group makes it an answer by situation, not another question
+        if scope["kind"] != "therapeutic_target" and any(note["type"] == "only_for" and note["of"] in ("disease", "syndrome") for note in evidence["use_notes"]):
+            found.append(("fail", "ONLY_FOR_A_DISEASE"))
     return _answer(found)
 
 
@@ -328,7 +350,8 @@ def context_fits(evidence, scope):
         return any(item["code"] == scope["context"] and not item["negated"] for item in evidence["context"])
     for item in evidence["context"]:
         if item["negated"]:
-            if item["type"] != "pregnancy":
+            # not pregnant is part of the general question; not fasting is a situation of it
+            if item["type"] not in ("pregnancy", "fasting"):
                 return False
         elif item["type"] not in SITUATION_TYPES and not (scope["kind"] == "therapeutic_target" and item["type"] in GROUP_TYPES):
             return False
@@ -338,8 +361,11 @@ def context_fits(evidence, scope):
 def situation(evidence, ctx):
     """In which situation the source prints the value: what it attaches to it, and the material measured."""
     cohort = ctx["cohorts"].get(evidence["cohort_id"])
-    attached = sorted((item["type"], item["code"]) for item in evidence["context"] if not item["negated"])
-    return (tuple(attached), _spelling(cohort["specimen"]) if cohort else None)
+    attached = [(item["type"], item["code"], item["negated"]) for item in evidence["context"] if not (item["negated"] and item["type"] == "pregnancy")]
+    # DECISIONS D-36: a value that holds only for a risk group is an answer by situation; so is a goal for a disease (D-33)
+    attached += [("only_for", _spelling(note["words"]), False) for note in evidence["use_notes"]
+                 if note["type"] == "only_for" and note["of"] in ("risk_group", "disease", "syndrome")]
+    return (tuple(sorted(attached)), _spelling(cohort["specimen"]) if cohort else None)
 
 
 def covers(region, codes, europe):
@@ -398,7 +424,11 @@ def band(evidence):
     if age["state"] != "stated":
         # all ages; a printed word has no numbers, so it is compared as if it could hold any age
         return (None, True, None, True)
-    return (years(age["from"], age["unit"]), age["from_included"] is not False, years(age["to"], age["unit"]), age["to_included"] is not False)
+    start, end = years(age["from"], age["unit"]), years(age["to"], age["unit"])
+    if age["unit"] == "completed_years" and end is not None and age["to_included"] is not False:
+        # DECISIONS D-39: "12 to 14" in completed years holds until the 15th birthday
+        return (start, age["from_included"] is not False, end + 1, False)
+    return (start, age["from_included"] is not False, end, age["to_included"] is not False)
 
 
 def _wholly_before(end, end_included, start, start_included):
@@ -456,4 +486,6 @@ def context(data=None):
         "masses": json.loads((ROOT / "measures" / "molar-masses.json").read_text(encoding="utf-8")),
         "europe": tuple(sorted(json.loads(countries.read_text(encoding="utf-8")))),
         "specimen_must_be_stated": tuple(json.loads(rules.read_text(encoding="utf-8")).get("specimen_must_be_stated", ())),
+        "specimen_names": json.loads(rules.read_text(encoding="utf-8")).get("specimen_names", {}),
+        "not_a_goal": tuple(json.loads(rules.read_text(encoding="utf-8")).get("reference_interval_is_not_a_goal", ())),
     }

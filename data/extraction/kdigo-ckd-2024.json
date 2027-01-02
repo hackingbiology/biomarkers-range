@@ -137,7 +137,49 @@
    "sign_map": {
     "$": "≥"
    },
-   "note": "The text layer of the file prints the sign ≥ as $ (the same happens in 'ACR $30 mg/g' of table 1 on this page)."
+   "note": "The text layer of the file prints the sign ≥ as $ (the same happens in 'ACR $30 mg/g' of table 1 on this page).",
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "confirm_with",
+     "of": null,
+     "words": "G1 and G2 fulfil the criteria for chronic kidney disease only with evidence of kidney damage.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 22,
+      "table": null,
+      "row": "In the absence of evidence of kidney damage",
+      "column": null,
+      "pattern": "In the absence of evidence of kidney damage"
+     }
+    },
+    {
+     "type": "lasting",
+     "of": null,
+     "words": "Chronic kidney disease is an abnormality present for a minimum of 3 months.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 22,
+      "table": null,
+      "row": "present for a minimum of 3 months",
+      "column": null,
+      "pattern": "structure or function, present for a minimum of 3 months,"
+     }
+    },
+    {
+     "type": "together_with",
+     "of": null,
+     "words": "The classification uses cause, GFR category and albuminuria category together.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 22,
+      "table": null,
+      "row": "CKD is classified based on Cause, GFR",
+      "column": null,
+      "pattern": "CKD is classiﬁed based on Cause, GFR"
+     }
+    }
+   ]
   },
   {
    "id": "egfr.kdigo-ckd-2024.dl.g2",
@@ -159,7 +201,49 @@
     "pattern": "\\sG2\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s+Mildly decreased"
    },
    "low_included": true,
-   "high_included": true
+   "high_included": true,
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "confirm_with",
+     "of": null,
+     "words": "G1 and G2 fulfil the criteria for chronic kidney disease only with evidence of kidney damage.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 22,
+      "table": null,
+      "row": "In the absence of evidence of kidney damage",
+      "column": null,
+      "pattern": "In the absence of evidence of kidney damage"
+     }
+    },
+    {
+     "type": "lasting",
+     "of": null,
+     "words": "Chronic kidney disease is an abnormality present for a minimum of 3 months.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 22,
+      "table": null,
+      "row": "present for a minimum of 3 months",
+      "column": null,
+      "pattern": "structure or function, present for a minimum of 3 months,"
+     }
+    },
+    {
+     "type": "together_with",
+     "of": null,
+     "words": "The classification uses cause, GFR category and albuminuria category together.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 22,
+      "table": null,
+      "row": "CKD is classified based on Cause, GFR",
+      "column": null,
+      "pattern": "CKD is classiﬁed based on Cause, GFR"
+     }
+    }
+   ]
   },
   {
    "id": "egfr.kdigo-ckd-2024.dl.g3a",
@@ -181,7 +265,36 @@
     "pattern": "\\sG3a\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s+Mildly to moderately decreased"
    },
    "low_included": true,
-   "high_included": true
+   "high_included": true,
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "lasting",
+     "of": null,
+     "words": "Chronic kidney disease is an abnormality present for a minimum of 3 months.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 22,
+      "table": null,
+      "row": "present for a minimum of 3 months",
+      "column": null,
+      "pattern": "structure or function, present for a minimum of 3 months,"
+     }
+    },
+    {
+     "type": "together_with",
+     "of": null,
+     "words": "The classification uses cause, GFR category and albuminuria category together.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 22,
+      "table": null,
+      "row": "CKD is classified based on Cause, GFR",
+      "column": null,
+      "pattern": "CKD is classiﬁed based on Cause, GFR"
+     }
+    }
+   ]
   },
   {
    "id": "egfr.kdigo-ckd-2024.dl.g3b",
@@ -203,7 +316,36 @@
     "pattern": "\\sG3b\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s+Moderately to severely decreased"
    },
    "low_included": true,
-   "high_included": true
+   "high_included": true,
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "lasting",
+     "of": null,
+     "words": "Chronic kidney disease is an abnormality present for a minimum of 3 months.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 22,
+      "table": null,
+      "row": "present for a minimum of 3 months",
+      "column": null,
+      "pattern": "structure or function, present for a minimum of 3 months,"
+     }
+    },
+    {
+     "type": "together_with",
+     "of": null,
+     "words": "The classification uses cause, GFR category and albuminuria category together.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 22,
+      "table": null,
+      "row": "CKD is classified based on Cause, GFR",
+      "column": null,
+      "pattern": "CKD is classiﬁed based on Cause, GFR"
+     }
+    }
+   ]
   },
   {
    "id": "egfr.kdigo-ckd-2024.dl.g4",
@@ -225,7 +367,36 @@
     "pattern": "\\sG4\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s+Severely decreased"
    },
    "low_included": true,
-   "high_included": true
+   "high_included": true,
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "lasting",
+     "of": null,
+     "words": "Chronic kidney disease is an abnormality present for a minimum of 3 months.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 22,
+      "table": null,
+      "row": "present for a minimum of 3 months",
+      "column": null,
+      "pattern": "structure or function, present for a minimum of 3 months,"
+     }
+    },
+    {
+     "type": "together_with",
+     "of": null,
+     "words": "The classification uses cause, GFR category and albuminuria category together.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 22,
+      "table": null,
+      "row": "CKD is classified based on Cause, GFR",
+      "column": null,
+      "pattern": "CKD is classiﬁed based on Cause, GFR"
+     }
+    }
+   ]
   },
   {
    "id": "egfr.kdigo-ckd-2024.dl.g5",
@@ -245,7 +416,36 @@
     "row": "G5",
     "column": "GFR (ml/min",
     "pattern": "\\sG5\\s+(?P<high_sign><)(?P<high>[0-9]+)\\s+Kidney failure"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "lasting",
+     "of": null,
+     "words": "Chronic kidney disease is an abnormality present for a minimum of 3 months.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 22,
+      "table": null,
+      "row": "present for a minimum of 3 months",
+      "column": null,
+      "pattern": "structure or function, present for a minimum of 3 months,"
+     }
+    },
+    {
+     "type": "together_with",
+     "of": null,
+     "words": "The classification uses cause, GFR category and albuminuria category together.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 22,
+      "table": null,
+      "row": "CKD is classified based on Cause, GFR",
+      "column": null,
+      "pattern": "CKD is classiﬁed based on Cause, GFR"
+     }
+    }
+   ]
   },
   {
    "id": "uacr.kdigo-ckd-2024.dl.a1",
@@ -265,7 +465,36 @@
     "row": "A1",
     "column": "ACR (approximately / (mg/g)",
     "pattern": "\\sA1\\s+<[0-9]+\\s+<[0-9]+\\s+(?P<high_sign><)(?P<high>[0-9]+)\\s+Normal to mildly"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "together_with",
+     "of": null,
+     "words": "The classification uses cause, GFR category and albuminuria category together.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 22,
+      "table": null,
+      "row": "CKD is classified based on Cause, GFR",
+      "column": null,
+      "pattern": "CKD is classiﬁed based on Cause, GFR"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The same page of the guideline writes the limit of 30 mg/g also as 'more than 30', where table 1 and table 3 count 30 itself as raised.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 22,
+      "table": null,
+      "row": "ACR mg/g the classification system",
+      "column": null,
+      "pattern": "\\(ACR\\) >30 mg/g \\[>3 mg/mmol\\], the classiﬁcation system"
+     }
+    }
+   ]
   },
   {
    "id": "uacr.kdigo-ckd-2024.dl.a2",
@@ -287,7 +516,75 @@
     "pattern": "\\sA2\\s+[0-9]+–[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s+Moderately increased"
    },
    "low_included": true,
-   "high_included": true
+   "high_included": true,
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "lasting",
+     "of": null,
+     "words": "Chronic kidney disease is an abnormality present for a minimum of 3 months.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 22,
+      "table": null,
+      "row": "present for a minimum of 3 months",
+      "column": null,
+      "pattern": "structure or function, present for a minimum of 3 months,"
+     }
+    },
+    {
+     "type": "confirm_with",
+     "of": null,
+     "words": "A raised ratio is confirmed on a second urine sample, a first morning one.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 39,
+      "table": null,
+      "row": "Confirm ACR on a random untimed urine",
+      "column": null,
+      "pattern": "Conﬁrm ACR ‡30 mg/g \\(‡3 mg/mmol\\) on a random untimed urine with a subsequent"
+     }
+    },
+    {
+     "type": "together_with",
+     "of": null,
+     "words": "The classification uses cause, GFR category and albuminuria category together.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 22,
+      "table": null,
+      "row": "CKD is classified based on Cause, GFR",
+      "column": null,
+      "pattern": "CKD is classiﬁed based on Cause, GFR"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The same page of the guideline writes the limit of 30 mg/g also as 'more than 30', where table 1 and table 3 count 30 itself as raised.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 22,
+      "table": null,
+      "row": "ACR mg/g the classification system",
+      "column": null,
+      "pattern": "\\(ACR\\) >30 mg/g \\[>3 mg/mmol\\], the classiﬁcation system"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "Figures of the same guideline put the value 300 mg/g in the upper band ('30–299' and '300+'), where table 3 puts it in the middle band.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 30,
+      "table": null,
+      "row": "eGFRcr All-cause mortality: 82 cohorts",
+      "column": null,
+      "pattern": "eGFRcr <10 10–29 30–299 300–999 1000\\+ <10 10–29 30–299 300–999 1000\\+ All-cause mortality: 82 cohorts"
+     }
+    }
+   ]
   },
   {
    "id": "uacr.kdigo-ckd-2024.dl.a3",
@@ -307,7 +604,62 @@
     "row": "A3",
     "column": "ACR (approximately / (mg/g)",
     "pattern": "\\sA3\\s+>[0-9]+\\s+>[0-9]+\\s+(?P<low_sign>>)(?P<low>[0-9]+)\\s+Severely increased"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "lasting",
+     "of": null,
+     "words": "Chronic kidney disease is an abnormality present for a minimum of 3 months.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 22,
+      "table": null,
+      "row": "present for a minimum of 3 months",
+      "column": null,
+      "pattern": "structure or function, present for a minimum of 3 months,"
+     }
+    },
+    {
+     "type": "confirm_with",
+     "of": null,
+     "words": "A raised ratio is confirmed on a second urine sample, a first morning one.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 39,
+      "table": null,
+      "row": "Confirm ACR on a random untimed urine",
+      "column": null,
+      "pattern": "Conﬁrm ACR ‡30 mg/g \\(‡3 mg/mmol\\) on a random untimed urine with a subsequent"
+     }
+    },
+    {
+     "type": "together_with",
+     "of": null,
+     "words": "The classification uses cause, GFR category and albuminuria category together.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 22,
+      "table": null,
+      "row": "CKD is classified based on Cause, GFR",
+      "column": null,
+      "pattern": "CKD is classiﬁed based on Cause, GFR"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "Figures of the same guideline put the value 300 mg/g in the upper band ('30–299' and '300+'), where table 3 puts it in the middle band.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 30,
+      "table": null,
+      "row": "eGFRcr All-cause mortality: 82 cohorts",
+      "column": null,
+      "pattern": "eGFRcr <10 10–29 30–299 300–999 1000\\+ <10 10–29 30–299 300–999 1000\\+ All-cause mortality: 82 cohorts"
+     }
+    }
+   ]
   }
  ],
  "proofs": [
@@ -402,6 +754,7 @@
   "specimen": "Table 2 names no specimen for GFR: not_reported. For albuminuria the guideline asks for urine ACR (page 39 of the file).",
   "stage_kind": "band_of_a_scale for every category: the program does not judge which category is a disease. The footnote of table 2 says that G1 and G2 alone do not fulfil the criteria for CKD.",
   "not written": "Table 3 also gives the categories in mg/mmol and as albumin excretion rate in mg/24 h: not written, to keep one unit for one measure.",
-  "bounds of a band": "60–89 and the like are bands of whole numbers: both ends are inside. The text layer prints ≥ as $."
+  "bounds of a band": "60–89 and the like are bands of whole numbers: both ends are inside. The text layer prints ≥ as $.",
+  "notes of the tables and sentences around the numbers": "The notes under each table, the sentence before and after each number and the warnings of the document were read on 2 January 2027; what they say is in use_notes of each row."
  }
 }

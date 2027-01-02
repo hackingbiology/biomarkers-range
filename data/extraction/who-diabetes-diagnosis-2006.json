@@ -89,7 +89,36 @@
     "column": null,
     "pattern": "diagnostic criteria for diabetes and intermediate hyperglycaemia\\. .{0,400}?Impaired Fasting Glucose \\(IFG\\) Fasting plasma glucose (?P<low>[0-9.]+) to (?P<high>[0-9.]+)(?P<unit>mmol/l) 2–h plasma glucose\\*"
    },
-   "note": "The same cell adds: and, if measured, 2-hour plasma glucose below the limit of impaired glucose tolerance."
+   "note": "The same cell adds: and, if measured, 2-hour plasma glucose below the limit of impaired glucose tolerance.",
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "together_with",
+     "of": null,
+     "words": "Impaired fasting glucose also asks, if it is measured, for a 2-hour plasma glucose below the limit of impaired glucose tolerance.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 9,
+      "table": null,
+      "row": "2–h plasma glucose and (if measured)",
+      "column": null,
+      "pattern": "\\(110mg/dl to 125mg/dl\\) and \\(if measured\\) <7\\.8mmol/l"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "When only the fasting glucose is measured, the status stays uncertain: diabetes or impaired glucose tolerance remain possible.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 9,
+      "table": null,
+      "row": "If 2–h plasma glucose is not measured, status is uncertain as diabetes",
+      "column": null,
+      "pattern": "If 2–h plasma glucose is not measured, status is uncertain as diabetes"
+     }
+    }
+   ]
   },
   {
    "id": "fasting-glucose.who-diabetes-diagnosis-2006.dl.diabetes",
@@ -105,7 +134,23 @@
     "row": "Diabetes, Fasting plasma glucose",
     "column": null,
     "pattern": "diagnostic criteria for diabetes and intermediate hyperglycaemia\\. Diabetes Fasting plasma glucose (?P<low_sign>≥)(?P<low>[0-9.]+)(?P<unit>mmol/l) \\([0-9]+mg/dl\\) 2–h plasma glucose\\* or"
-   }
+   },
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "confirm_with",
+     "of": null,
+     "words": "A diagnosis in a person free of symptoms asks for a second test on another day; one test is enough only with symptoms and a clearly raised glucose.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "retesting on another day unless the person is symptomatic and the plasma glucose",
+      "column": null,
+      "pattern": "retesting on another day unless the person is symptomatic and the plasma glucose is unequivocally elevated"
+     }
+    }
+   ]
   }
  ],
  "proofs": [
@@ -153,7 +198,8 @@
   "people": "The table names no people: sex and age are not_reported and the rows stop at the gate SCOPE.",
   "version in force": "Not checked whether WHO replaced these criteria; the classification of 2019 repeats the limit of diabetes. Status unknown.",
   "unit": "Printed mmol/l; the values in mg/dl printed beside them are not written.",
-  "not written": "The 2-hour values of the glucose tolerance test and impaired glucose tolerance: no measure of the first set."
+  "not written": "The 2-hour values of the glucose tolerance test and impaired glucose tolerance: no measure of the first set.",
+  "notes of the tables and sentences around the numbers": "The notes under each table, the sentence before and after each number and the warnings of the document were read on 2 January 2027; what they say is in use_notes of each row."
  },
  "artifact_id": "who-diabetes-diagnosis-2006@ae658daa4370"
 }

@@ -90,7 +90,23 @@
     "row": "Lower than, normal",
     "column": null,
     "pattern": "(?P<high_sign>Lower than) (?P<high>[0-9]+) (?P<unit>mg/g) A uACR in this range is considered .normal. or .at goal."
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "confirm_with",
+     "of": null,
+     "words": "The test often needs to be repeated one or more times to confirm the result; decisions are rarely made on one sample.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "this test often needs to be repeated one or more times to confirm the results",
+      "column": null,
+      "pattern": "this test often needs to be repeated one or more times to confirm the results"
+     }
+    }
+   ]
   },
   {
    "id": "uacr.nkf-uacr.dl.moderately-increased",
@@ -108,7 +124,23 @@
     "row": "moderately increased",
     "column": null,
     "pattern": "(?P<low>[0-9]+) to (?P<high>[0-9]+) (?P<unit>mg/g) A uACR in this range is considered .moderately increased."
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "confirm_with",
+     "of": null,
+     "words": "The test often needs to be repeated one or more times to confirm the result; decisions are rarely made on one sample.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "this test often needs to be repeated one or more times to confirm the results",
+      "column": null,
+      "pattern": "this test often needs to be repeated one or more times to confirm the results"
+     }
+    }
+   ]
   },
   {
    "id": "uacr.nkf-uacr.dl.severely-increased",
@@ -124,7 +156,23 @@
     "row": "severely increased",
     "column": null,
     "pattern": "(?P<low>[0-9]+) (?P<unit>mg/g) (?P<low_sign>or higher) A uACR in this range is considered .severely increased."
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "confirm_with",
+     "of": null,
+     "words": "The test often needs to be repeated one or more times to confirm the result; decisions are rarely made on one sample.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "this test often needs to be repeated one or more times to confirm the results",
+      "column": null,
+      "pattern": "this test often needs to be repeated one or more times to confirm the results"
+     }
+    }
+   ]
   }
  ],
  "proofs": [
@@ -172,6 +220,7 @@
   "signs": "'Lower than 30 mg/g' is mapped to < with sign_map. '30 to 299 mg/g' lies between 'lower than 30' and '300 mg/g or higher': both ends inside, stated in the row.",
   "eGFR page": "The page https://www.kidney.org/kidney-topics/estimated-glomerular-filtration-rate-egfr gives results and stages of eGFR (90 or higher, 60-89, 45-59, 30-44, 15-29, less than 15) and an average eGFR by age, all without a unit ('mL/min' is not on the page): not written.",
   "status": "unknown: the page is on the site on 2 January 2027 and says 'Last updated: May 01, 2023'; that day is stored as the day of publication.",
-  "web page": "stable is false."
+  "web page": "stable is false.",
+  "notes of the tables and sentences around the numbers": "The notes under each table, the sentence before and after each number and the warnings of the document were read on 2 January 2027; what they say is in use_notes of each row."
  }
 }

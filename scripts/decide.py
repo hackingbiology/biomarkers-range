@@ -41,7 +41,7 @@ CONDITIONS = ("SPECIMEN_UNKNOWN", "SEX_NOT_REPORTED", "AGE_NOT_REPORTED", "AGE_B
               "TRACEABILITY_NOT_REPORTED", "PARTITION_NOT_DESCRIBED")
 CANDIDATE_STATES = ("machine_candidate", "conditional_candidate")
 # reasons that put a row outside the question, so that it is no part of the set of its source
-OUTSIDE = ("SEX_OTHER", "CONTEXT_OTHER", "AGE_GROUP_OTHER")
+OUTSIDE = ("SEX_OTHER", "CONTEXT_OTHER", "AGE_GROUP_OTHER", "PURPOSE_NOT_GENERAL", "ONLY_FOR_A_DISEASE")
 
 
 def read_json(path, default):
@@ -111,25 +111,49 @@ def compare_bands(a, b, measure, ctx):
     return "agree" if flags else "by_hand"
 
 
-def compare_scales(a_rows, b_rows, measure, ctx):
-    """Steps of a scale are compared as scales: the cut points of one beside those of the other."""
-    def cuts(rows):
-        return [side(row, name) for row in rows for name in ("low", "high") if row[name] is not None]
-
-    def found_in(cut, others):
-        answers = [same_value(cut, other, measure, ctx) for other in others]
-        return None if answers and all(answer is None for answer in answers) else any(answers)
-    first, second = cuts(a_rows), cuts(b_rows)
-    a_in_b, b_in_a = [found_in(c, second) for c in first], [found_in(c, first) for c in second]
-    if None in a_in_b or None in b_in_a:
+def upper_side(row, name):
+    """Does the exact value of this bound belong to the step above it? None when the source does not say."""
+    included = row[f"{name}_included"]
+    if included is None:
         return None
-    if all(a_in_b) and all(b_in_a):
-        flags = {(str(brlib.D(r[n])), r[f"{n}_included"]) for r in a_rows for n in ("low", "high") if r[n] is not None and r["unit"] == b_rows[0]["unit"]}
-        other = {(str(brlib.D(r[n])), r[f"{n}_included"]) for r in b_rows for n in ("low", "high") if r[n] is not None}
-        values = {v for v, _ in flags} & {v for v, _ in other}
-        return "agree" if {f for f in flags if f[0] in values} == {f for f in other if f[0] in values} else "by_hand"
-    # one scale has a step more, or writes a band with another end (6.4 beside "below 6.5"): a person must look
-    return "by_hand" if any(a_in_b) or any(b_in_a) else "differ"
+    return included if name == "low" else not included
+
+
+def compare_scales(a_rows, b_rows, measure, ctx):
+    """Steps of a scale are compared as scales: the cut points of one beside those of the other (DECISIONS D-35).
+
+    agree: every cut point of the shorter scale is one of the longer, with the exact value on the same side.
+    by_hand: a shared cut point puts the exact value on different sides, or the scales share only some cut points.
+    differ: no cut point in common. None: the units have no stored factor between them.
+    """
+    def cuts(rows):
+        return [(side(row, name), upper_side(row, name)) for row in rows for name in ("low", "high") if row[name] is not None]
+
+    def matches(cut, others):
+        answers = [(same_value(cut[0], other[0], measure, ctx), other[1]) for other in others]
+        if answers and all(answer is None for answer, _ in answers):
+            return None
+        return [where for answer, where in answers if answer]
+    first, second = cuts(a_rows), cuts(b_rows)
+    found = {"a": [matches(cut, second) for cut in first], "b": [matches(cut, first) for cut in second]}
+    if None in found["a"] or None in found["b"]:
+        return None
+    if not any(found["a"]):
+        return "differ"
+    if not (all(found["a"]) or all(found["b"])):
+        return "by_hand"
+    # every cut point of one scale is in the other: do they put the exact value on the same side?
+    sides = {}
+    for scale, own in (("a", first), ("b", second)):
+        for (value, where), shared in zip(own, found[scale]):
+            if shared:
+                key = next(k for k in list(sides) + [value] if same_value(k, value, measure, ctx))
+                sides.setdefault(key, {"a": set(), "b": set()})[scale].add(where)
+    for held in sides.values():
+        known = [held[scale] - {None} for scale in ("a", "b")]
+        if known[0] and known[1] and known[0] != known[1]:
+            return "by_hand"
+    return "agree"
 
 
 def compare_sets(a_rows, b_rows, measure, ctx):
@@ -143,10 +167,14 @@ def compare_sets(a_rows, b_rows, measure, ctx):
             like = gates.situation(a, ctx)[0] == gates.situation(b, ctx)[0] and gates.sexes_meet(a, b) and gates.bands_overlap(gates.band(a), gates.band(b))
             if like and a["stage"] is None and b["stage"] is None:
                 found.append(compare_bands(a, b, measure, ctx))
-    staged = [[row for row in rows if row["stage"] is not None] for rows in (a_rows, b_rows)]
-    if staged[0] and staged[1]:
-        for unit in sorted({row["unit"] for row in staged[0]}):
-            found.append(compare_scales([r for r in staged[0] if r["unit"] == unit], staged[1], measure, ctx))
+    # a scale is compared as a scale, also with one limit alone of the other source: does that limit fall on a cut point?
+    if any(row["stage"] is not None for row in a_rows + b_rows):
+        for unit in sorted({row["unit"] for row in a_rows}):
+            mine = [row for row in a_rows if row["unit"] == unit]
+            theirs = [b for b in b_rows if any(gates.situation(a, ctx)[0] == gates.situation(b, ctx)[0] and gates.sexes_meet(a, b)
+                                               and gates.bands_overlap(gates.band(a), gates.band(b)) for a in mine)]
+            if theirs and any(row["stage"] is not None for row in mine + theirs):
+                found.append(compare_scales(mine, theirs, measure, ctx))
     found = [answer for answer in found if answer is not None]
     if not found:
         return "not_comparable"
@@ -324,11 +352,15 @@ def conflict(kept, ctx, runs, measure):
     clusters = {ctx["sources"][s]["independence_cluster"] for s in source_ids}
     if answers <= {"agree"}:
         code = "ONLY_ELIGIBLE_CLUSTER" if len(clusters) == 1 else "SOURCES_AGREE"
-        situations = {gates.situation(row, ctx) for row in sets[0]}
+        # DECISIONS D-35: among scales that agree the longer one is given; the others stay named as alternatives
+        steps = {s: sum(1 for row in kept[s] if row["stage"] is not None) for s in source_ids}
+        chosen = min(source_ids, key=lambda s: (-steps[s], s))
+        reasons = [code] + (["LONGER_SCALE_GIVEN"] if len(set(steps.values())) > 1 else [])
+        situations = {gates.situation(row, ctx) for row in kept[chosen]}
         if len(situations) > 1:
             # DECISIONS D-33: one source, different values by situation: the whole set, never one of them alone
-            return "machine_candidate", "multiple_contextual", [code, "VALUES_BY_SITUATION"], source_ids[:1]
-        return "machine_candidate", "selected", [code], source_ids[:1]
+            return "machine_candidate", "multiple_contextual", reasons + ["VALUES_BY_SITUATION"], [chosen]
+        return "machine_candidate", "selected", reasons, [chosen]
     if len(clusters) == len(source_ids) and contexts_differ(sets, ctx):
         return "machine_candidate", "multiple_contextual", ["DIFFERENT_STATED_CONTEXT"], source_ids
     reasons = ["SOURCES_DIFFER_NO_APPROVED_METHOD"]
@@ -337,6 +369,43 @@ def conflict(kept, ctx, runs, measure):
     if runs and all("METHOD_INPUTS_MISSING" in run["reasons"] for run in runs):
         reasons.append("METHOD_INPUTS_MISSING")
     return "conflict", None, reasons, []
+
+
+REPEATS = ("derived_from", "adopts", "quotes", "translates", "shares_issuer")
+
+
+def repeating(eligible, ctx, measure):
+    """DECISIONS D-40: {source that repeats: {"of": the source it repeats, "other_sign": it words a sign otherwise}}.
+
+    A source repeats another when its record says so (derived_from, adopts, quotes, translates, shares_issuer), both are
+    of one independence cluster, both could answer, and every limit of it that can be set beside the other is one of
+    the other's limits. The same number with another wording of the sign is still the same limit.
+    """
+    found = {}
+    for source_id, members in eligible.items():
+        source = ctx["sources"][source_id]
+        for relation in source["relations"]:
+            other = relation["target"]
+            if relation["type"] not in REPEATS or other not in eligible or other == source_id or other in found:
+                continue
+            if ctx["sources"][other]["independence_cluster"] != source["independence_cluster"]:
+                continue
+            theirs = [(side(row, name), upper_side(row, name)) for row in eligible[other] for name in ("low", "high") if row[name] is not None]
+            matches = []
+            for row in members:
+                for name in ("low", "high"):
+                    if row[name] is None:
+                        continue
+                    answers = [(same_value(side(row, name), cut, measure, ctx), where) for cut, where in theirs]
+                    if all(answer is None for answer, _ in answers):
+                        continue  # another scale or unit: nothing to set beside it
+                    sides = {where for answer, where in answers if answer}
+                    mine = upper_side(row, name)
+                    matches.append((bool(sides), mine is not None and bool(sides - {None}) and mine not in sides))
+            if matches and all(hit for hit, _ in matches):
+                found[source_id] = {"of": other, "other_sign": any(other_sign for _, other_sign in matches)}
+                break
+    return found
 
 
 def runs_of(kept, runs):
@@ -356,16 +425,28 @@ def decide_scope(line, rows, ctx, rules, runs):
         return decision
     candidates, full, conditional = eligible_sets(rows, scope, ctx)
     decision["candidates"] = [candidates[row["id"]] for row in rows]
+    measure = ctx["measures"][scope["measure_id"]]
+    eligible = {**full, **conditional}
+    # DECISIONS D-40: inside one cluster the document that states the limit first answers; one that repeats it is listed
+    echoes = repeating(eligible, ctx, measure)
+    full = {s: members for s, members in full.items() if s not in echoes}
+    conditional = {s: members for s, members in conditional.items() if s not in echoes}
     # DECISIONS D-32: a full answer always comes before a conditional one
     kept, caveats = in_force_first(full, candidates)
     whole = bool(kept)
+    weaker, weaker_caveats = in_force_first(conditional, candidates)
     if not kept:
-        kept, caveats = in_force_first(conditional, candidates)
+        kept, caveats = weaker, weaker_caveats
+    else:
+        # DECISIONS D-37: a better filled form does not win. A conditional source that says something else is shown beside the full one
+        against = {s: rows for s, rows in weaker.items() if any(compare_sets(rows, other, measure, ctx) in ("differ", "by_hand") for other in kept.values())}
+        if against:
+            kept, whole = {**kept, **against}, False
     if not kept:
         decision["reasons"] = why_nothing(decision["candidates"], rows)
         return decision
     used = runs_of(kept, runs)
-    state, pending, reasons, chosen = conflict(kept, ctx, used, ctx["measures"][scope["measure_id"]])
+    state, pending, reasons, chosen = conflict(kept, ctx, used, measure)
     if state == "machine_candidate" and not whole:
         state, pending = "conditional_candidate", "conditional"
     carried = []
@@ -375,11 +456,29 @@ def decide_scope(line, rows, ctx, rules, runs):
             candidate["disposition"] = "selected" if source_id in chosen else "alternative"
             own = gates.caveats(row, ctx)
             candidate["reasons"] += [code for code in reasons + own if code not in candidate["reasons"]]
-            carried += [code for code in own if code not in carried]
+            if source_id in chosen or not chosen:
+                carried += [code for code in own if code not in carried]
+    # an eligible source never vanishes: what is not chosen is listed beside the answer, with the reason
+    for source_id, members in eligible.items():
+        if source_id in kept:
+            continue
+        if source_id in echoes:
+            why = ["REPEATS_ANOTHER_DOCUMENT"]
+            if echoes[source_id]["other_sign"] and echoes[source_id]["of"] in (chosen or kept) and "SIGN_WORDED_OTHERWISE" not in carried:
+                carried.append("SIGN_WORDED_OTHERWISE")
+        elif source_id in full or source_id in weaker or not whole:
+            answers = {compare_sets(members, other, measure, ctx) for other in kept.values()}
+            why = ["SOURCES_AGREE"] if answers <= {"agree"} else ["SOURCES_NOT_COMPARABLE"]
+        else:
+            why = []  # a source of which we do not know whether it is in force, beside one that is: its reason says so
+        for row in members:
+            candidate = candidates[row["id"]]
+            candidate["disposition"] = "alternative"
+            candidate["reasons"] += [code for code in why if code not in candidate["reasons"]]
     selected = [row for source_id in chosen for row in kept[source_id]]
     # the conditions of a conditional answer: what the chosen rows leave unknown, in the order of the gates
     conditions = []
-    for row in selected if not whole else []:
+    for row in [] if whole else selected or [row for members in kept.values() for row in members]:
         conditions += [code for code in candidates[row["id"]]["reasons"] if code in CONDITIONS and code not in conditions]
     if len({gates.situation(row, ctx) for row in selected}) == 1 and selected and gates.situation(selected[0], ctx)[0]:
         carried.append("SITUATION_AS_PRINTED")

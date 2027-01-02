@@ -90,7 +90,7 @@
       "from_included": true,
       "to": "11",
       "to_included": true,
-      "unit": "years"
+      "unit": "completed_years"
      },
      "n": null
     },
@@ -103,7 +103,7 @@
       "from_included": true,
       "to": "14",
       "to_included": true,
-      "unit": "years"
+      "unit": "completed_years"
      },
      "n": null
     },
@@ -116,7 +116,7 @@
       "from_included": true,
       "to": "14",
       "to_included": true,
-      "unit": "years"
+      "unit": "completed_years"
      },
      "n": null
     },
@@ -129,7 +129,7 @@
       "from_included": true,
       "to": "65",
       "to_included": true,
-      "unit": "years"
+      "unit": "completed_years"
      },
      "n": null
     },
@@ -142,7 +142,7 @@
       "from_included": true,
       "to": "65",
       "to_included": true,
-      "unit": "years"
+      "unit": "completed_years"
      },
      "n": null
     },
@@ -194,7 +194,49 @@
     "row": "Children, 6–23 months",
     "column": "Haemoglobin concentration (g/L) / No anaemia",
     "pattern": "Children, 6–23 months\\s+(?P<low_sign>≥)(?P<low>[0-9]+)\\s"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.children-6-23-months.mild-anaemia",
@@ -218,7 +260,62 @@
     "pattern": "Children, 6–23 months\\s+≥[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s"
    },
    "low_included": true,
-   "high_included": true
+   "high_included": true,
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline kept the earlier way of setting severity, for lack of evidence: the steps apply guidance of 1989 to the new cutoffs.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 31,
+      "table": null,
+      "row": "Changes to current methodology for establishing cutoffs to indicate the severity",
+      "column": null,
+      "pattern": "Changes to current methodology for establishing cutoffs to indicate the severity of anaemia"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.children-6-23-months.moderate-anaemia",
@@ -242,7 +339,62 @@
     "pattern": "Children, 6–23 months\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s"
    },
    "low_included": true,
-   "high_included": true
+   "high_included": true,
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline kept the earlier way of setting severity, for lack of evidence: the steps apply guidance of 1989 to the new cutoffs.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 31,
+      "table": null,
+      "row": "Changes to current methodology for establishing cutoffs to indicate the severity",
+      "column": null,
+      "pattern": "Changes to current methodology for establishing cutoffs to indicate the severity of anaemia"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.children-6-23-months.severe-anaemia",
@@ -264,7 +416,62 @@
     "row": "Children, 6–23 months",
     "column": "Haemoglobin concentration (g/L) / Severe anaemia",
     "pattern": "Children, 6–23 months\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<high_sign><)(?P<high>[0-9]+)"
-   }
+   },
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline kept the earlier way of setting severity, for lack of evidence: the steps apply guidance of 1989 to the new cutoffs.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 31,
+      "table": null,
+      "row": "Changes to current methodology for establishing cutoffs to indicate the severity",
+      "column": null,
+      "pattern": "Changes to current methodology for establishing cutoffs to indicate the severity of anaemia"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.children-24-59-months.no-anaemia",
@@ -286,7 +493,49 @@
     "row": "Children, 24–59 months",
     "column": "Haemoglobin concentration (g/L) / No anaemia",
     "pattern": "Children, 24–59 months\\s+(?P<low_sign>≥)(?P<low>[0-9]+)\\s"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.children-24-59-months.mild-anaemia",
@@ -310,7 +559,62 @@
     "pattern": "Children, 24–59 months\\s+≥[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s"
    },
    "low_included": true,
-   "high_included": true
+   "high_included": true,
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline kept the earlier way of setting severity, for lack of evidence: the steps apply guidance of 1989 to the new cutoffs.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 31,
+      "table": null,
+      "row": "Changes to current methodology for establishing cutoffs to indicate the severity",
+      "column": null,
+      "pattern": "Changes to current methodology for establishing cutoffs to indicate the severity of anaemia"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.children-24-59-months.moderate-anaemia",
@@ -334,7 +638,62 @@
     "pattern": "Children, 24–59 months\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s"
    },
    "low_included": true,
-   "high_included": true
+   "high_included": true,
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline kept the earlier way of setting severity, for lack of evidence: the steps apply guidance of 1989 to the new cutoffs.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 31,
+      "table": null,
+      "row": "Changes to current methodology for establishing cutoffs to indicate the severity",
+      "column": null,
+      "pattern": "Changes to current methodology for establishing cutoffs to indicate the severity of anaemia"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.children-24-59-months.severe-anaemia",
@@ -356,7 +715,62 @@
     "row": "Children, 24–59 months",
     "column": "Haemoglobin concentration (g/L) / Severe anaemia",
     "pattern": "Children, 24–59 months\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<high_sign><)(?P<high>[0-9]+)"
-   }
+   },
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline kept the earlier way of setting severity, for lack of evidence: the steps apply guidance of 1989 to the new cutoffs.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 31,
+      "table": null,
+      "row": "Changes to current methodology for establishing cutoffs to indicate the severity",
+      "column": null,
+      "pattern": "Changes to current methodology for establishing cutoffs to indicate the severity of anaemia"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.children-5-11-years.no-anaemia",
@@ -378,7 +792,49 @@
     "row": "Children, 5–11 years",
     "column": "Haemoglobin concentration (g/L) / No anaemia",
     "pattern": "Children, 5–11 years\\s+(?P<low_sign>≥)(?P<low>[0-9]+)\\s"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.children-5-11-years.mild-anaemia",
@@ -402,7 +858,62 @@
     "pattern": "Children, 5–11 years\\s+≥[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s"
    },
    "low_included": true,
-   "high_included": true
+   "high_included": true,
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline kept the earlier way of setting severity, for lack of evidence: the steps apply guidance of 1989 to the new cutoffs.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 31,
+      "table": null,
+      "row": "Changes to current methodology for establishing cutoffs to indicate the severity",
+      "column": null,
+      "pattern": "Changes to current methodology for establishing cutoffs to indicate the severity of anaemia"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.children-5-11-years.moderate-anaemia",
@@ -426,7 +937,62 @@
     "pattern": "Children, 5–11 years\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s"
    },
    "low_included": true,
-   "high_included": true
+   "high_included": true,
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline kept the earlier way of setting severity, for lack of evidence: the steps apply guidance of 1989 to the new cutoffs.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 31,
+      "table": null,
+      "row": "Changes to current methodology for establishing cutoffs to indicate the severity",
+      "column": null,
+      "pattern": "Changes to current methodology for establishing cutoffs to indicate the severity of anaemia"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.children-5-11-years.severe-anaemia",
@@ -448,7 +1014,62 @@
     "row": "Children, 5–11 years",
     "column": "Haemoglobin concentration (g/L) / Severe anaemia",
     "pattern": "Children, 5–11 years\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<high_sign><)(?P<high>[0-9]+)"
-   }
+   },
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline kept the earlier way of setting severity, for lack of evidence: the steps apply guidance of 1989 to the new cutoffs.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 31,
+      "table": null,
+      "row": "Changes to current methodology for establishing cutoffs to indicate the severity",
+      "column": null,
+      "pattern": "Changes to current methodology for establishing cutoffs to indicate the severity of anaemia"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.girls-12-14-years.no-anaemia",
@@ -462,8 +1083,8 @@
    "context": [
     {
      "type": "pregnancy",
-     "code": "pregnancy",
-     "words": "nonpregnant",
+     "code": "pregnant",
+     "words": "pregnant",
      "negated": true
     }
    ],
@@ -475,7 +1096,49 @@
     "row": "Children, 12–14 years, nonpregnant girls",
     "column": "Haemoglobin concentration (g/L) / No anaemia",
     "pattern": "Children, 12–14 years,\\n\\s+(?P<low_sign>≥)(?P<low>[0-9]+)\\s[^\\n]*\\n\\s+nonpregnant girls"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.girls-12-14-years.mild-anaemia",
@@ -489,8 +1152,8 @@
    "context": [
     {
      "type": "pregnancy",
-     "code": "pregnancy",
-     "words": "nonpregnant",
+     "code": "pregnant",
+     "words": "pregnant",
      "negated": true
     }
    ],
@@ -504,7 +1167,62 @@
     "pattern": "Children, 12–14 years,\\n\\s+≥[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s[^\\n]*\\n\\s+nonpregnant girls"
    },
    "low_included": true,
-   "high_included": true
+   "high_included": true,
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline kept the earlier way of setting severity, for lack of evidence: the steps apply guidance of 1989 to the new cutoffs.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 31,
+      "table": null,
+      "row": "Changes to current methodology for establishing cutoffs to indicate the severity",
+      "column": null,
+      "pattern": "Changes to current methodology for establishing cutoffs to indicate the severity of anaemia"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.girls-12-14-years.moderate-anaemia",
@@ -518,8 +1236,8 @@
    "context": [
     {
      "type": "pregnancy",
-     "code": "pregnancy",
-     "words": "nonpregnant",
+     "code": "pregnant",
+     "words": "pregnant",
      "negated": true
     }
    ],
@@ -533,7 +1251,62 @@
     "pattern": "Children, 12–14 years,\\n\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s[^\\n]*\\n\\s+nonpregnant girls"
    },
    "low_included": true,
-   "high_included": true
+   "high_included": true,
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline kept the earlier way of setting severity, for lack of evidence: the steps apply guidance of 1989 to the new cutoffs.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 31,
+      "table": null,
+      "row": "Changes to current methodology for establishing cutoffs to indicate the severity",
+      "column": null,
+      "pattern": "Changes to current methodology for establishing cutoffs to indicate the severity of anaemia"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.girls-12-14-years.severe-anaemia",
@@ -547,8 +1320,8 @@
    "context": [
     {
      "type": "pregnancy",
-     "code": "pregnancy",
-     "words": "nonpregnant",
+     "code": "pregnant",
+     "words": "pregnant",
      "negated": true
     }
    ],
@@ -560,7 +1333,62 @@
     "row": "Children, 12–14 years, nonpregnant girls",
     "column": "Haemoglobin concentration (g/L) / Severe anaemia",
     "pattern": "Children, 12–14 years,\\n\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<high_sign><)(?P<high>[0-9]+)[^\\n]*\\n\\s+nonpregnant girls"
-   }
+   },
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline kept the earlier way of setting severity, for lack of evidence: the steps apply guidance of 1989 to the new cutoffs.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 31,
+      "table": null,
+      "row": "Changes to current methodology for establishing cutoffs to indicate the severity",
+      "column": null,
+      "pattern": "Changes to current methodology for establishing cutoffs to indicate the severity of anaemia"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.boys-12-14-years.no-anaemia",
@@ -580,7 +1408,49 @@
     "row": "Children, 12–14 years, boys",
     "column": "Haemoglobin concentration (g/L) / No anaemia",
     "pattern": "Children, 12–14 years, boys\\s+(?P<low_sign>≥)(?P<low>[0-9]+)\\s"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.boys-12-14-years.mild-anaemia",
@@ -602,7 +1472,62 @@
     "pattern": "Children, 12–14 years, boys\\s+≥[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s"
    },
    "low_included": true,
-   "high_included": true
+   "high_included": true,
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline kept the earlier way of setting severity, for lack of evidence: the steps apply guidance of 1989 to the new cutoffs.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 31,
+      "table": null,
+      "row": "Changes to current methodology for establishing cutoffs to indicate the severity",
+      "column": null,
+      "pattern": "Changes to current methodology for establishing cutoffs to indicate the severity of anaemia"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.boys-12-14-years.moderate-anaemia",
@@ -624,7 +1549,62 @@
     "pattern": "Children, 12–14 years, boys\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s"
    },
    "low_included": true,
-   "high_included": true
+   "high_included": true,
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline kept the earlier way of setting severity, for lack of evidence: the steps apply guidance of 1989 to the new cutoffs.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 31,
+      "table": null,
+      "row": "Changes to current methodology for establishing cutoffs to indicate the severity",
+      "column": null,
+      "pattern": "Changes to current methodology for establishing cutoffs to indicate the severity of anaemia"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.boys-12-14-years.severe-anaemia",
@@ -644,7 +1624,62 @@
     "row": "Children, 12–14 years, boys",
     "column": "Haemoglobin concentration (g/L) / Severe anaemia",
     "pattern": "Children, 12–14 years, boys\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<high_sign><)(?P<high>[0-9]+)"
-   }
+   },
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline kept the earlier way of setting severity, for lack of evidence: the steps apply guidance of 1989 to the new cutoffs.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 31,
+      "table": null,
+      "row": "Changes to current methodology for establishing cutoffs to indicate the severity",
+      "column": null,
+      "pattern": "Changes to current methodology for establishing cutoffs to indicate the severity of anaemia"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.women-15-65-years.no-anaemia",
@@ -658,8 +1693,8 @@
    "context": [
     {
      "type": "pregnancy",
-     "code": "pregnancy",
-     "words": "nonpregnant",
+     "code": "pregnant",
+     "words": "pregnant",
      "negated": true
     }
    ],
@@ -671,7 +1706,49 @@
     "row": "Adults, 15–65 years, nonpregnant women",
     "column": "Haemoglobin concentration (g/L) / No anaemia",
     "pattern": "Adults, 15–65 years,\\n\\s+(?P<low_sign>≥)(?P<low>[0-9]+)\\s[^\\n]*\\n\\s+nonpregnant women"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.women-15-65-years.mild-anaemia",
@@ -685,8 +1762,8 @@
    "context": [
     {
      "type": "pregnancy",
-     "code": "pregnancy",
-     "words": "nonpregnant",
+     "code": "pregnant",
+     "words": "pregnant",
      "negated": true
     }
    ],
@@ -700,7 +1777,62 @@
     "pattern": "Adults, 15–65 years,\\n\\s+≥[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s[^\\n]*\\n\\s+nonpregnant women"
    },
    "low_included": true,
-   "high_included": true
+   "high_included": true,
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline kept the earlier way of setting severity, for lack of evidence: the steps apply guidance of 1989 to the new cutoffs.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 31,
+      "table": null,
+      "row": "Changes to current methodology for establishing cutoffs to indicate the severity",
+      "column": null,
+      "pattern": "Changes to current methodology for establishing cutoffs to indicate the severity of anaemia"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.women-15-65-years.moderate-anaemia",
@@ -714,8 +1846,8 @@
    "context": [
     {
      "type": "pregnancy",
-     "code": "pregnancy",
-     "words": "nonpregnant",
+     "code": "pregnant",
+     "words": "pregnant",
      "negated": true
     }
    ],
@@ -729,7 +1861,62 @@
     "pattern": "Adults, 15–65 years,\\n\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s[^\\n]*\\n\\s+nonpregnant women"
    },
    "low_included": true,
-   "high_included": true
+   "high_included": true,
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline kept the earlier way of setting severity, for lack of evidence: the steps apply guidance of 1989 to the new cutoffs.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 31,
+      "table": null,
+      "row": "Changes to current methodology for establishing cutoffs to indicate the severity",
+      "column": null,
+      "pattern": "Changes to current methodology for establishing cutoffs to indicate the severity of anaemia"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.women-15-65-years.severe-anaemia",
@@ -743,8 +1930,8 @@
    "context": [
     {
      "type": "pregnancy",
-     "code": "pregnancy",
-     "words": "nonpregnant",
+     "code": "pregnant",
+     "words": "pregnant",
      "negated": true
     }
    ],
@@ -756,7 +1943,62 @@
     "row": "Adults, 15–65 years, nonpregnant women",
     "column": "Haemoglobin concentration (g/L) / Severe anaemia",
     "pattern": "Adults, 15–65 years,\\n\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<high_sign><)(?P<high>[0-9]+)[^\\n]*\\n\\s+nonpregnant women"
-   }
+   },
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline kept the earlier way of setting severity, for lack of evidence: the steps apply guidance of 1989 to the new cutoffs.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 31,
+      "table": null,
+      "row": "Changes to current methodology for establishing cutoffs to indicate the severity",
+      "column": null,
+      "pattern": "Changes to current methodology for establishing cutoffs to indicate the severity of anaemia"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.men-15-65-years.no-anaemia",
@@ -776,7 +2018,49 @@
     "row": "Adults, 15–65 years, men",
     "column": "Haemoglobin concentration (g/L) / No anaemia",
     "pattern": "Adults, 15–65 years, men\\s+(?P<low_sign>≥)(?P<low>[0-9]+)\\s"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.men-15-65-years.mild-anaemia",
@@ -798,7 +2082,62 @@
     "pattern": "Adults, 15–65 years, men\\s+≥[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s"
    },
    "low_included": true,
-   "high_included": true
+   "high_included": true,
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline kept the earlier way of setting severity, for lack of evidence: the steps apply guidance of 1989 to the new cutoffs.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 31,
+      "table": null,
+      "row": "Changes to current methodology for establishing cutoffs to indicate the severity",
+      "column": null,
+      "pattern": "Changes to current methodology for establishing cutoffs to indicate the severity of anaemia"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.men-15-65-years.moderate-anaemia",
@@ -820,7 +2159,62 @@
     "pattern": "Adults, 15–65 years, men\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s"
    },
    "low_included": true,
-   "high_included": true
+   "high_included": true,
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline kept the earlier way of setting severity, for lack of evidence: the steps apply guidance of 1989 to the new cutoffs.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 31,
+      "table": null,
+      "row": "Changes to current methodology for establishing cutoffs to indicate the severity",
+      "column": null,
+      "pattern": "Changes to current methodology for establishing cutoffs to indicate the severity of anaemia"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.men-15-65-years.severe-anaemia",
@@ -840,7 +2234,62 @@
     "row": "Adults, 15–65 years, men",
     "column": "Haemoglobin concentration (g/L) / Severe anaemia",
     "pattern": "Adults, 15–65 years, men\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<high_sign><)(?P<high>[0-9]+)"
-   }
+   },
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline kept the earlier way of setting severity, for lack of evidence: the steps apply guidance of 1989 to the new cutoffs.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 31,
+      "table": null,
+      "row": "Changes to current methodology for establishing cutoffs to indicate the severity",
+      "column": null,
+      "pattern": "Changes to current methodology for establishing cutoffs to indicate the severity of anaemia"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.ctx.pregnancy-first-trimester.no-anaemia",
@@ -867,7 +2316,49 @@
     "row": "Pregnancy, First trimester",
     "column": "Haemoglobin concentration (g/L) / No anaemia",
     "pattern": "\\n\\s+First trimester\\s+(?P<low_sign>≥)(?P<low>[0-9]+)\\s"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.ctx.pregnancy-first-trimester.mild-anaemia",
@@ -896,7 +2387,62 @@
     "pattern": "\\n\\s+First trimester\\s+≥[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s"
    },
    "low_included": true,
-   "high_included": true
+   "high_included": true,
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline kept the earlier way of setting severity, for lack of evidence: the steps apply guidance of 1989 to the new cutoffs.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 31,
+      "table": null,
+      "row": "Changes to current methodology for establishing cutoffs to indicate the severity",
+      "column": null,
+      "pattern": "Changes to current methodology for establishing cutoffs to indicate the severity of anaemia"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.ctx.pregnancy-first-trimester.moderate-anaemia",
@@ -925,7 +2471,62 @@
     "pattern": "\\n\\s+First trimester\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s"
    },
    "low_included": true,
-   "high_included": true
+   "high_included": true,
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline kept the earlier way of setting severity, for lack of evidence: the steps apply guidance of 1989 to the new cutoffs.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 31,
+      "table": null,
+      "row": "Changes to current methodology for establishing cutoffs to indicate the severity",
+      "column": null,
+      "pattern": "Changes to current methodology for establishing cutoffs to indicate the severity of anaemia"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.ctx.pregnancy-first-trimester.severe-anaemia",
@@ -952,7 +2553,62 @@
     "row": "Pregnancy, First trimester",
     "column": "Haemoglobin concentration (g/L) / Severe anaemia",
     "pattern": "\\n\\s+First trimester\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<high_sign><)(?P<high>[0-9]+)"
-   }
+   },
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline kept the earlier way of setting severity, for lack of evidence: the steps apply guidance of 1989 to the new cutoffs.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 31,
+      "table": null,
+      "row": "Changes to current methodology for establishing cutoffs to indicate the severity",
+      "column": null,
+      "pattern": "Changes to current methodology for establishing cutoffs to indicate the severity of anaemia"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.ctx.pregnancy-second-trimester.no-anaemia",
@@ -979,7 +2635,49 @@
     "row": "Pregnancy, Second trimester",
     "column": "Haemoglobin concentration (g/L) / No anaemia",
     "pattern": "\\n\\s+Second trimester\\s+(?P<low_sign>≥)(?P<low>[0-9]+)\\s"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.ctx.pregnancy-second-trimester.mild-anaemia",
@@ -1008,7 +2706,62 @@
     "pattern": "\\n\\s+Second trimester\\s+≥[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s"
    },
    "low_included": true,
-   "high_included": true
+   "high_included": true,
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline kept the earlier way of setting severity, for lack of evidence: the steps apply guidance of 1989 to the new cutoffs.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 31,
+      "table": null,
+      "row": "Changes to current methodology for establishing cutoffs to indicate the severity",
+      "column": null,
+      "pattern": "Changes to current methodology for establishing cutoffs to indicate the severity of anaemia"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.ctx.pregnancy-second-trimester.moderate-anaemia",
@@ -1037,7 +2790,62 @@
     "pattern": "\\n\\s+Second trimester\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s"
    },
    "low_included": true,
-   "high_included": true
+   "high_included": true,
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline kept the earlier way of setting severity, for lack of evidence: the steps apply guidance of 1989 to the new cutoffs.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 31,
+      "table": null,
+      "row": "Changes to current methodology for establishing cutoffs to indicate the severity",
+      "column": null,
+      "pattern": "Changes to current methodology for establishing cutoffs to indicate the severity of anaemia"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.ctx.pregnancy-second-trimester.severe-anaemia",
@@ -1064,7 +2872,62 @@
     "row": "Pregnancy, Second trimester",
     "column": "Haemoglobin concentration (g/L) / Severe anaemia",
     "pattern": "\\n\\s+Second trimester\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<high_sign><)(?P<high>[0-9]+)"
-   }
+   },
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline kept the earlier way of setting severity, for lack of evidence: the steps apply guidance of 1989 to the new cutoffs.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 31,
+      "table": null,
+      "row": "Changes to current methodology for establishing cutoffs to indicate the severity",
+      "column": null,
+      "pattern": "Changes to current methodology for establishing cutoffs to indicate the severity of anaemia"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.ctx.pregnancy-third-trimester.no-anaemia",
@@ -1091,7 +2954,49 @@
     "row": "Pregnancy, Third trimester",
     "column": "Haemoglobin concentration (g/L) / No anaemia",
     "pattern": "\\n\\s+Third trimester\\s+(?P<low_sign>≥)(?P<low>[0-9]+)\\s"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.ctx.pregnancy-third-trimester.mild-anaemia",
@@ -1120,7 +3025,62 @@
     "pattern": "\\n\\s+Third trimester\\s+≥[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s"
    },
    "low_included": true,
-   "high_included": true
+   "high_included": true,
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline kept the earlier way of setting severity, for lack of evidence: the steps apply guidance of 1989 to the new cutoffs.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 31,
+      "table": null,
+      "row": "Changes to current methodology for establishing cutoffs to indicate the severity",
+      "column": null,
+      "pattern": "Changes to current methodology for establishing cutoffs to indicate the severity of anaemia"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.ctx.pregnancy-third-trimester.moderate-anaemia",
@@ -1149,7 +3109,62 @@
     "pattern": "\\n\\s+Third trimester\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s"
    },
    "low_included": true,
-   "high_included": true
+   "high_included": true,
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline kept the earlier way of setting severity, for lack of evidence: the steps apply guidance of 1989 to the new cutoffs.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 31,
+      "table": null,
+      "row": "Changes to current methodology for establishing cutoffs to indicate the severity",
+      "column": null,
+      "pattern": "Changes to current methodology for establishing cutoffs to indicate the severity of anaemia"
+     }
+    }
+   ]
   },
   {
    "id": "hemoglobin.who-haemoglobin-cutoffs-2024.ctx.pregnancy-third-trimester.severe-anaemia",
@@ -1176,7 +3191,62 @@
     "row": "Pregnancy, Third trimester",
     "column": "Haemoglobin concentration (g/L) / Severe anaemia",
     "pattern": "\\n\\s+Third trimester\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<high_sign><)(?P<high>[0-9]+)"
-   }
+   },
+   "purpose": "diagnosis",
+   "use_notes": [
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Elevation of residence above sea level: subtract from the measured haemoglobin 4 g/L at 500 to 999 m, rising by steps of 500 m to 33 g/L at 4500 to 4999 m, before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": null,
+      "row": "Adjustments are the amount subtracted from an individual’s observed haemoglobin level",
+      "column": null,
+      "pattern": "1–499 0 500–999 [0-9]+ 1000–1499 [0-9]+ 1500–1999 [0-9]+ 2000–2499 [0-9]+ 2500–2999 [0-9]+ 3000–3499 [0-9]+ 3500–3999 [0-9]+ 4000–4499 [0-9]+ 4500–4999 [0-9]+ a Adjustments are the amount subtracted from an individual’s observed haemoglobin level"
+     }
+    },
+    {
+     "type": "adjust_for",
+     "of": null,
+     "words": "Smoking: subtract from the measured haemoglobin 3 g/L (under 10 cigarettes a day, or quantity unknown), 5 g/L (10 to 19) or 6 g/L (printed as more than 20), before the cutoff is applied (or add the same to the cutoff).",
+     "locator": {
+      "type": "pdf_text",
+      "page": 15,
+      "table": null,
+      "row": "Smoker, quantity unknown; added to the haemoglobin cutoff or subtracted from the observed level",
+      "column": null,
+      "pattern": "Smoker, quantity unknown [0-9]+ <10 [0-9]+ 10–19 [0-9]+ >20 [0-9]+ a The adjustment consists in the corresponding value in the table added to the haemoglobin cutoff"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline recommends venous blood and an automated analyser; capillary blood gives other values.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 41,
+      "table": null,
+      "row": "Use of venous blood, automated haematology analysers and high-quality control me",
+      "column": null,
+      "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The guideline kept the earlier way of setting severity, for lack of evidence: the steps apply guidance of 1989 to the new cutoffs.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 31,
+      "table": null,
+      "row": "Changes to current methodology for establishing cutoffs to indicate the severity",
+      "column": null,
+      "pattern": "Changes to current methodology for establishing cutoffs to indicate the severity of anaemia"
+     }
+    }
+   ]
   }
  ],
  "proofs": [
@@ -1233,10 +3303,12 @@
  "notes": {
   "steps": "No anaemia, mild, moderate and severe anaemia are the words of table 3. No anaemia has stage_kind normal, the three others disease.",
   "sex": "Rows for 'Children' of 6 months to 11 years name the people without a sex and print one value: sex all with SEX_NOT_SPLIT_BY_SOURCE (D-26). From 12 years the table itself names girls, boys, women and men.",
-  "pregnancy": "Rows for pregnancy are context_limit with the trimester. 'Nonpregnant' is kept as a context with negated true. The table gives no age for pregnancy: not_reported.",
-  "ages": "As printed: 6–23 months, 24–59 months, 5–11 years, 12–14 years, 15–65 years, both ends inside.",
+  "pregnancy": "Rows for pregnancy are context_limit with the trimester. For girls and women the table says that they are not pregnant: the context is 'pregnant' with negated true (D-39). The table gives no age for pregnancy: not_reported.",
+  "ages": "As printed: 6–23 months, 24–59 months, 5–11 years, 12–14 years, 15–65 years. They are ages in completed months and years: '12–14 years' holds until the 15th birthday (D-39).",
   "not written": "Table 2 (the cutoff of anaemia alone: the same numbers as the column 'No anaemia'); the adjustments for elevation (table 4) and smoking (table 5), which the guideline asks to apply before the cutoffs; table 6 on populations.",
-  "specimen": "The guideline recommends venous blood (normative statement 3) and says that capillary blood differs."
+  "specimen": "The guideline recommends venous blood (normative statement 3) and says that capillary blood differs.",
+  "notes of the tables and sentences around the numbers": "The notes under each table, the sentence before and after each number and the warnings of the document were read on 2 January 2027; what they say is in use_notes of each row.",
+  "second reading": "After the second reading: the two adjustments say their direction and size, read in tables 4 and 5."
  },
  "artifact_id": "who-haemoglobin-cutoffs-2024@315a402cb68e"
 }

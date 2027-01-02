@@ -15,7 +15,7 @@ The old catalog and LifeFrom lab-reference-ranges became evidence records. **Eve
 | measures/measures.json | 97506f6425afd63bcc3527ea1a4b707e4152a6eba5aba121cdee5cb11e3107b4 |
 | measures/panels.json | 5fb7566d021fb6de4d6f70681e9096a20fe5ebfda9affe7386a6a9f801135d06 |
 | measures/priorities.json | 756c45211d6f6284714ac50a1c06a859412e24a705f6f3f9a34331740c160249 |
-| method/rules-v2.json | fe3ff45c0232180276ae702147444736bc7127058584e800a8cac389052e4859 |
+| method/rules-v2.json | 9ff7f37b6623361f2fa0f6e4b96f106eee04f2fbf4b9c3737293469796750428 |
 | sources/china.json | 959e640fcd1a9f8fa869cc197dbd13f24c37f9fdaaf72504e9c58cba2df12814 |
 | sources/europe.json | ece304f48a85af8b0d1c7ca1a14c126c549949735dba055ea8c69e80e229ca62 |
 | sources/international.json | 44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a |

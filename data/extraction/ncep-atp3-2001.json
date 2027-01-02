@@ -197,7 +197,23 @@
     "row": "LDL Cholesterol: Optimal",
     "column": null,
     "pattern": "and HDL Cholesterol \\((?P<unit>[^)]+)\\) LDL Cholesterol (?P<high_sign><)(?P<high>[0-9]+) Optimal"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "A fasting lipoprotein profile; from a sample taken after a meal only total and HDL cholesterol are usable.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 13,
+      "table": null,
+      "row": "If the testing oppor- tunity is nonfasting, only the values for total cholestero",
+      "column": null,
+      "pattern": "If the testing oppor- tunity is nonfasting, only the values for total cholesterol and HDL choles- terol will be usable"
+     }
+    }
+   ]
   },
   {
    "id": "ldl-cholesterol.ncep-atp3-2001.dl.near-optimal",
@@ -223,7 +239,23 @@
     "pattern": "and HDL Cholesterol \\((?P<unit>[^)]+)\\) LDL Cholesterol <[0-9]+ Optimal (?P<low>[0-9]+)-(?P<high>[0-9]+) Near optimal/above optimal"
    },
    "low_included": true,
-   "high_included": true
+   "high_included": true,
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "A fasting lipoprotein profile; from a sample taken after a meal only total and HDL cholesterol are usable.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 13,
+      "table": null,
+      "row": "If the testing oppor- tunity is nonfasting, only the values for total cholestero",
+      "column": null,
+      "pattern": "If the testing oppor- tunity is nonfasting, only the values for total cholesterol and HDL choles- terol will be usable"
+     }
+    }
+   ]
   },
   {
    "id": "ldl-cholesterol.ncep-atp3-2001.dl.borderline-high",
@@ -249,7 +281,23 @@
     "pattern": "and HDL Cholesterol \\((?P<unit>[^)]+)\\) LDL Cholesterol <[0-9]+ Optimal [0-9]+-[0-9]+ Near optimal/above optimal (?P<low>[0-9]+)-(?P<high>[0-9]+) Borderline high"
    },
    "low_included": true,
-   "high_included": true
+   "high_included": true,
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "A fasting lipoprotein profile; from a sample taken after a meal only total and HDL cholesterol are usable.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 13,
+      "table": null,
+      "row": "If the testing oppor- tunity is nonfasting, only the values for total cholestero",
+      "column": null,
+      "pattern": "If the testing oppor- tunity is nonfasting, only the values for total cholesterol and HDL choles- terol will be usable"
+     }
+    }
+   ]
   },
   {
    "id": "ldl-cholesterol.ncep-atp3-2001.dl.high",
@@ -275,7 +323,23 @@
     "pattern": "and HDL Cholesterol \\((?P<unit>[^)]+)\\) LDL Cholesterol <[0-9]+ Optimal [0-9]+-[0-9]+ Near optimal/above optimal [0-9]+-[0-9]+ Borderline high (?P<low>[0-9]+)-(?P<high>[0-9]+) High"
    },
    "low_included": true,
-   "high_included": true
+   "high_included": true,
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "A fasting lipoprotein profile; from a sample taken after a meal only total and HDL cholesterol are usable.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 13,
+      "table": null,
+      "row": "If the testing oppor- tunity is nonfasting, only the values for total cholestero",
+      "column": null,
+      "pattern": "If the testing oppor- tunity is nonfasting, only the values for total cholesterol and HDL choles- terol will be usable"
+     }
+    }
+   ]
   },
   {
    "id": "ldl-cholesterol.ncep-atp3-2001.dl.very-high",
@@ -299,7 +363,23 @@
     "row": "LDL Cholesterol: Very high",
     "column": null,
     "pattern": "and HDL Cholesterol \\((?P<unit>[^)]+)\\) LDL Cholesterol <[0-9]+ Optimal [0-9]+-[0-9]+ Near optimal/above optimal [0-9]+-[0-9]+ Borderline high [0-9]+-[0-9]+ High (?P<low_sign>≥)(?P<low>[0-9]+) Very high"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "A fasting lipoprotein profile; from a sample taken after a meal only total and HDL cholesterol are usable.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 13,
+      "table": null,
+      "row": "If the testing oppor- tunity is nonfasting, only the values for total cholestero",
+      "column": null,
+      "pattern": "If the testing oppor- tunity is nonfasting, only the values for total cholesterol and HDL choles- terol will be usable"
+     }
+    }
+   ]
   },
   {
    "id": "hdl-cholesterol.ncep-atp3-2001.dl.low",
@@ -323,7 +403,9 @@
     "row": "HDL Cholesterol: Low",
     "column": null,
     "pattern": "and HDL Cholesterol \\((?P<unit>[^)]+)\\) LDL Cholesterol <[0-9]+ Optimal [0-9]+-[0-9]+ Near optimal/above optimal [0-9]+-[0-9]+ Borderline high [0-9]+-[0-9]+ High ≥[0-9]+ Very high Total Cholesterol <[0-9]+ Desirable [0-9]+-[0-9]+ Borderline high ≥[0-9]+ High HDL Cholesterol (?P<high_sign><)(?P<high>[0-9]+) Low"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": []
   },
   {
    "id": "hdl-cholesterol.ncep-atp3-2001.dl.high",
@@ -347,7 +429,9 @@
     "row": "HDL Cholesterol: High",
     "column": null,
     "pattern": "and HDL Cholesterol \\((?P<unit>[^)]+)\\) LDL Cholesterol <[0-9]+ Optimal [0-9]+-[0-9]+ Near optimal/above optimal [0-9]+-[0-9]+ Borderline high [0-9]+-[0-9]+ High ≥[0-9]+ Very high Total Cholesterol <[0-9]+ Desirable [0-9]+-[0-9]+ Borderline high ≥[0-9]+ High HDL Cholesterol <[0-9]+ Low (?P<low_sign>≥)(?P<low>[0-9]+) High"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": []
   },
   {
    "id": "triglycerides.ncep-atp3-2001.dl.normal",
@@ -371,7 +455,23 @@
     "row": "Normal triglycerides",
     "column": "classification of serum triglycerides",
     "pattern": "Normal triglycerides: (?P<high_sign><)(?P<high>[0-9]+) (?P<unit>mg/dL)"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "A fasting lipoprotein profile; from a sample taken after a meal only total and HDL cholesterol are usable.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 13,
+      "table": null,
+      "row": "If the testing oppor- tunity is nonfasting, only the values for total cholestero",
+      "column": null,
+      "pattern": "If the testing oppor- tunity is nonfasting, only the values for total cholesterol and HDL choles- terol will be usable"
+     }
+    }
+   ]
   },
   {
    "id": "triglycerides.ncep-atp3-2001.dl.borderline-high",
@@ -397,7 +497,23 @@
     "pattern": "Borderline-high triglycerides: (?P<low>[0-9]+)-(?P<high>[0-9]+) (?P<unit>mg/dL)"
    },
    "low_included": true,
-   "high_included": true
+   "high_included": true,
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "A fasting lipoprotein profile; from a sample taken after a meal only total and HDL cholesterol are usable.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 13,
+      "table": null,
+      "row": "If the testing oppor- tunity is nonfasting, only the values for total cholestero",
+      "column": null,
+      "pattern": "If the testing oppor- tunity is nonfasting, only the values for total cholesterol and HDL choles- terol will be usable"
+     }
+    }
+   ]
   },
   {
    "id": "triglycerides.ncep-atp3-2001.dl.high",
@@ -423,7 +539,23 @@
     "pattern": "High triglycerides: (?P<low>[0-9]+)-(?P<high>[0-9]+) (?P<unit>mg/dL)"
    },
    "low_included": true,
-   "high_included": true
+   "high_included": true,
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "A fasting lipoprotein profile; from a sample taken after a meal only total and HDL cholesterol are usable.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 13,
+      "table": null,
+      "row": "If the testing oppor- tunity is nonfasting, only the values for total cholestero",
+      "column": null,
+      "pattern": "If the testing oppor- tunity is nonfasting, only the values for total cholesterol and HDL choles- terol will be usable"
+     }
+    }
+   ]
   },
   {
    "id": "triglycerides.ncep-atp3-2001.dl.very-high",
@@ -447,7 +579,23 @@
     "row": "Very high triglycerides",
     "column": "classification of serum triglycerides",
     "pattern": "Very high triglycerides: (?P<low_sign>≥)(?P<low>[0-9]+) (?P<unit>mg/dL)"
-   }
+   },
+   "purpose": "classification",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "A fasting lipoprotein profile; from a sample taken after a meal only total and HDL cholesterol are usable.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 13,
+      "table": null,
+      "row": "If the testing oppor- tunity is nonfasting, only the values for total cholestero",
+      "column": null,
+      "pattern": "If the testing oppor- tunity is nonfasting, only the values for total cholesterol and HDL choles- terol will be usable"
+     }
+    }
+   ]
   },
   {
    "id": "ldl-cholesterol.ncep-atp3-2001.tt.chd-and-risk-equivalents",
@@ -474,7 +622,23 @@
     "row": "CHD and CHD risk equivalents",
     "column": "LDL Goal (mg/dL)",
     "pattern": "LDL Goal \\((?P<unit>[^)]+)\\) CHD and CHD risk equivalents (?P<high_sign><)(?P<high>[0-9]+)"
-   }
+   },
+   "purpose": "goal",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "risk_group",
+     "words": "The goal is for the risk category of the row; the report gives a goal for each category.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": "Table 4. Three Categories of Risk that Modify LDL Cholesterol Goals",
+      "row": "CHD and CHD risk equivalents",
+      "column": "LDL Goal (mg/dL)",
+      "pattern": "LDL Goal \\((?P<unit>[^)]+)\\) CHD and CHD risk equivalents (?P<high_sign><)(?P<high>[0-9]+)"
+     }
+    }
+   ]
   },
   {
    "id": "ldl-cholesterol.ncep-atp3-2001.tt.multiple-risk-factors",
@@ -501,7 +665,23 @@
     "row": "Multiple (2+) risk factors",
     "column": "LDL Goal (mg/dL)",
     "pattern": "LDL Goal \\((?P<unit>[^)]+)\\) CHD and CHD risk equivalents <[0-9]+ Multiple \\(2\\+\\) risk factors\\* (?P<high_sign><)(?P<high>[0-9]+)"
-   }
+   },
+   "purpose": "goal",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "risk_group",
+     "words": "The goal is for the risk category of the row; the report gives a goal for each category.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": "Table 4. Three Categories of Risk that Modify LDL Cholesterol Goals",
+      "row": "Multiple (2+) risk factors",
+      "column": "LDL Goal (mg/dL)",
+      "pattern": "LDL Goal \\((?P<unit>[^)]+)\\) CHD and CHD risk equivalents <[0-9]+ Multiple \\(2\\+\\) risk factors\\* (?P<high_sign><)(?P<high>[0-9]+)"
+     }
+    }
+   ]
   },
   {
    "id": "ldl-cholesterol.ncep-atp3-2001.tt.zero-to-one-risk-factor",
@@ -528,7 +708,23 @@
     "row": "Zero to one risk factor",
     "column": "LDL Goal (mg/dL)",
     "pattern": "LDL Goal \\((?P<unit>[^)]+)\\) CHD and CHD risk equivalents <[0-9]+ Multiple \\(2\\+\\) risk factors\\* <[0-9]+ Zero to one risk factor (?P<high_sign><)(?P<high>[0-9]+)"
-   }
+   },
+   "purpose": "goal",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "risk_group",
+     "words": "The goal is for the risk category of the row; the report gives a goal for each category.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 14,
+      "table": "Table 4. Three Categories of Risk that Modify LDL Cholesterol Goals",
+      "row": "Zero to one risk factor",
+      "column": "LDL Goal (mg/dL)",
+      "pattern": "LDL Goal \\((?P<unit>[^)]+)\\) CHD and CHD risk equivalents <[0-9]+ Multiple \\(2\\+\\) risk factors\\* <[0-9]+ Zero to one risk factor (?P<high_sign><)(?P<high>[0-9]+)"
+     }
+    }
+   ]
   },
   {
    "id": "triglycerides.ncep-atp3-2001.dl.metabolic-syndrome",
@@ -560,7 +756,36 @@
     "row": "Triglycerides",
     "column": "Defining Level",
     "pattern": "Risk Factor Defining Level .{0,150}?Triglycerides (?P<low_sign>≥)(?P<low>[0-9]+) (?P<unit>mg/dL) HDL cholesterol Men"
-   }
+   },
+   "purpose": "syndrome_criterion",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "syndrome",
+     "words": "One of the risk determinants used to identify the metabolic syndrome.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 26,
+      "table": null,
+      "row": "Clinical Identification of the Metabolic Syndrome Risk Factor Defining Level",
+      "column": null,
+      "pattern": "Clinical Identification of the Metabolic Syndrome Risk Factor Defining Level"
+     }
+    },
+    {
+     "type": "together_with",
+     "of": null,
+     "words": "The metabolic syndrome is diagnosed when three or more of the risk determinants of the table are present; one alone is one sign.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 26,
+      "table": null,
+      "row": "the diagnosis of the metabolic syndrome is made when three or more of the risk d",
+      "column": null,
+      "pattern": "the diagnosis of the metabolic syndrome is made when three or more of the risk determinants shown in Table 8 are present"
+     }
+    }
+   ]
   },
   {
    "id": "hdl-cholesterol.ncep-atp3-2001.dl.metabolic-syndrome.men",
@@ -589,7 +814,36 @@
     "row": "HDL cholesterol: Men",
     "column": "Defining Level",
     "pattern": "Risk Factor Defining Level .{0,150}?Triglycerides ≥[0-9]+ mg/dL HDL cholesterol Men (?P<high_sign><)(?P<high>[0-9]+) (?P<unit>mg/dL) Women"
-   }
+   },
+   "purpose": "syndrome_criterion",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "syndrome",
+     "words": "One of the risk determinants used to identify the metabolic syndrome.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 26,
+      "table": null,
+      "row": "Clinical Identification of the Metabolic Syndrome Risk Factor Defining Level",
+      "column": null,
+      "pattern": "Clinical Identification of the Metabolic Syndrome Risk Factor Defining Level"
+     }
+    },
+    {
+     "type": "together_with",
+     "of": null,
+     "words": "The metabolic syndrome is diagnosed when three or more of the risk determinants of the table are present; one alone is one sign.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 26,
+      "table": null,
+      "row": "the diagnosis of the metabolic syndrome is made when three or more of the risk d",
+      "column": null,
+      "pattern": "the diagnosis of the metabolic syndrome is made when three or more of the risk determinants shown in Table 8 are present"
+     }
+    }
+   ]
   },
   {
    "id": "hdl-cholesterol.ncep-atp3-2001.dl.metabolic-syndrome.women",
@@ -618,7 +872,36 @@
     "row": "HDL cholesterol: Women",
     "column": "Defining Level",
     "pattern": "Risk Factor Defining Level .{0,150}?Triglycerides ≥[0-9]+ mg/dL HDL cholesterol Men <[0-9]+ mg/dL Women (?P<high_sign><)(?P<high>[0-9]+) (?P<unit>mg/dL) Blood pressure"
-   }
+   },
+   "purpose": "syndrome_criterion",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "syndrome",
+     "words": "One of the risk determinants used to identify the metabolic syndrome.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 26,
+      "table": null,
+      "row": "Clinical Identification of the Metabolic Syndrome Risk Factor Defining Level",
+      "column": null,
+      "pattern": "Clinical Identification of the Metabolic Syndrome Risk Factor Defining Level"
+     }
+    },
+    {
+     "type": "together_with",
+     "of": null,
+     "words": "The metabolic syndrome is diagnosed when three or more of the risk determinants of the table are present; one alone is one sign.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 26,
+      "table": null,
+      "row": "the diagnosis of the metabolic syndrome is made when three or more of the risk d",
+      "column": null,
+      "pattern": "the diagnosis of the metabolic syndrome is made when three or more of the risk determinants shown in Table 8 are present"
+     }
+    }
+   ]
   },
   {
    "id": "fasting-glucose.ncep-atp3-2001.dl.metabolic-syndrome",
@@ -650,7 +933,36 @@
     "row": "Fasting glucose",
     "column": "Defining Level",
     "pattern": "Risk Factor Defining Level .{0,150}?Triglycerides ≥[0-9]+ mg/dL HDL cholesterol Men <[0-9]+ mg/dL Women <[0-9]+ mg/dL Blood pressure ≥[0-9]+/≥[0-9]+ mmHg Fasting glucose (?P<low_sign>≥)(?P<low>[0-9]+) (?P<unit>mg/dL)"
-   }
+   },
+   "purpose": "syndrome_criterion",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "syndrome",
+     "words": "One of the risk determinants used to identify the metabolic syndrome.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 26,
+      "table": null,
+      "row": "Clinical Identification of the Metabolic Syndrome Risk Factor Defining Level",
+      "column": null,
+      "pattern": "Clinical Identification of the Metabolic Syndrome Risk Factor Defining Level"
+     }
+    },
+    {
+     "type": "together_with",
+     "of": null,
+     "words": "The metabolic syndrome is diagnosed when three or more of the risk determinants of the table are present; one alone is one sign.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 26,
+      "table": null,
+      "row": "the diagnosis of the metabolic syndrome is made when three or more of the risk d",
+      "column": null,
+      "pattern": "the diagnosis of the metabolic syndrome is made when three or more of the risk determinants shown in Table 8 are present"
+     }
+    }
+   ]
   }
  ],
  "proofs": [
@@ -779,6 +1091,7 @@
   "bounds of a band": "100-129 and the like are bands of whole numbers between '<100' and '≥190': both ends are inside, stated in the rows.",
   "stage": "band_of_a_scale for every class: the program does not judge which class is a disease. The rows of table 8 are levels that define a risk factor of the metabolic syndrome: risk_of_disease, with the context.",
   "not written": "Total cholesterol of table 2 (not among the 20 markers). The full report (NIH Publication No. 02-5215) and the update of 2004 were not read. Waist and blood pressure of table 8. Table 5 (LDL levels at which to start treatment) and the goal for non-HDL cholesterol.",
-  "order of the text": "pdf_text is used because table 2 has no column header: the pattern walks the lines of the table from its title to the class."
+  "order of the text": "pdf_text is used because table 2 has no column header: the pattern walks the lines of the table from its title to the class.",
+  "notes of the tables and sentences around the numbers": "The notes under each table, the sentence before and after each number and the warnings of the document were read on 2 January 2027; what they say is in use_notes of each row."
  }
 }

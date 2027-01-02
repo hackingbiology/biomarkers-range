@@ -8,9 +8,22 @@ Ticket [#13](https://github.com/hackingbiology/biomarkers-range/issues/13). How 
 |---|---|
 | Knowledge Base imported, prototype run again | done |
 | Requirements, decisions, this plan | written; the work goes on with the defaults of REQUIREMENTS section 10 |
-| Schemas in `schema/`, one invented example each | written; the examples are valid, and a broken copy of each is refused |
-| Rules `method/rules-v2.json` | written as a draft |
-| Code, data under `data/`, tests, dashboards, export | not started |
+| Schemas in `schema/`, one invented example each | written; the examples are valid, and a broken copy of each is refused. Added since: `audit` (a remark of a second reading) |
+| Rules `method/rules-v2.json` | a draft with a version and the list of its changes; not signed by a person |
+| A. Core: `brlib`, `validate`, `build_db`, `diff`, `explain` | written, with tests |
+| B. Migration of the first catalog and of LifeFrom | done: every old row is one stored value, none lost |
+| C. Sources read in the original | `extract.py` written; the documents read are listed on the dashboard "Sources"; the searches without a result are written in `data/searches.jsonl` |
+| D. Published methods | written; runs are stored and shown, none decides, no method is approved |
+| E. Gates and decisions | written: full answers, answers with a condition, answers by situation, conflicts; one signature on the method instead of one on each value |
+| F. Coverage and dashboards | written; `dash/` is part of the site |
+| G. File for biohack.it | written with its contract; the changes needed in biohack.it are in the contract and in an issue there |
+| H. Dossier for an AI, leads | written; no model is run by a program. A second reading writes its remarks in `data/audits/` |
+| I. Makefile, checks on every push, documents, roadmap | written; the state in `docs/ROADMAP.md` and in `README.md` is counted by `scripts/roadmap.py` |
+| The numbers of today | on the [dashboards](../dash/index.html) and in the [roadmap](ROADMAP.md), counted at each build; none is typed here |
+
+| Second reading by an independent AI | done once on the rows read in the original: the numbers, units and signs were right; the conditions printed around them were missing. Each row now says what its limit is for and carries those conditions, read again in the document |
+
+Where a package below says something that a later decision changed, [DECISIONS](DECISIONS.md) D-26 to D-40 and [REQUIREMENTS](REQUIREMENTS.md) say what holds now.
 
 ## Rules for every package
 
@@ -33,7 +46,9 @@ data/cohorts/legacy.jsonl      B      data/cohorts/primary.jsonl      C
 data/evidence/legacy/*.jsonl   B      data/evidence/primary/<source>.jsonl   C
 data/extraction/<source>.json  C      what to read where (the input of extract.py)
 data/searches.jsonl        C
-data/scopes.jsonl, data/signoffs.jsonl   E
+data/scopes.jsonl          E
+data/audits/<source>.jsonl remarks of a second reading; they can stop a value, never admit one
+method/signoffs.jsonl      the signature of a named person on one version of the method (empty today)
 method/rules-v2.json       frozen by this plan
 method/reason-codes.json, method/reviewers.json   E
 method/partition/registry.json   D
@@ -54,7 +69,7 @@ A source record lives in one file only. Package C adds artifacts and evidence fo
 | Name | What it does |
 |---|---|
 | `ROOT` | the folder of the repository |
-| `load(kind)` | all records of `measures`, `sources`, `artifacts`, `cohorts`, `evidence`, `searches`, `scopes` or `signoffs`, from every file of that kind under `data/`, sorted by `id` (evidence by `id`, `revision`) |
+| `load(kind)` | all records of `measures`, `sources`, `artifacts`, `cohorts`, `evidence`, `searches`, `scopes` or `audits`, from every file of that kind under `data/`, sorted by `id` (evidence by `id`, `revision`) |
 | `current(evidence)` | for each id, the highest revision whose status is not `superseded` |
 | `read_jsonl(path)`, `write_jsonl(path, records, schema_name)` | one record for each line; keys in the order of `required` in the schema; sorted; `json.dumps(record, ensure_ascii=False)`; line feed |
 | `errors(record, schema_name)` | list of messages; empty when the record is valid. Knows the keywords listed in DECISIONS D-14 |
@@ -74,17 +89,17 @@ Files that programs pass to each other, all JSONL with the schema named:
 
 Order of `make build`: `validate` → `compare` → `decide` → `coverage` → `build_db`. Each step reads only `data/`, `method/`, `measures/`, `schema/` and the files of the steps before.
 
-### Checks X1 to X12
+### Checks X1 to X13
 
 Run by `scripts/validate.py` after the schema. Each has a fixture that breaks it.
 
 | # | Check |
 |---|---|
-| X1 | ids are unique within a kind; every reference resolves: evidence to measure, source, artifact, cohort and stratum; artifact and cohort to source; signoff and scope to what they name |
+| X1 | ids are unique within a kind; every reference resolves: evidence to measure, source, artifact, cohort and stratum; artifact and cohort to source; a scope to its measure; a remark of a second reading to its evidence row and revision; a summary or a copy to the source it is of |
 | X2 | each file, written again by `write_jsonl`, has the same bytes |
 | X3 | bounds: `low` is below `high` when both are set; `form` agrees with the bounds that are null; a set bound has its `_included` flag, or the row has the reason `BOUND_INCLUSION_UNKNOWN` |
-| X4 | status `machine_verified` or `human_reviewed`: `artifact_id`, `locator` and `verification` are set, and `verification.artifact_sha256` equals the hash of the artifact |
-| X5 | status `human_reviewed`: `human_review` is set with verdict `confirmed` and a reviewer listed in `method/reviewers.json`. Status `contested`: `reasons` is not empty |
+| X4 | status `machine_verified`: `artifact_id`, `locator` and `verification` are set, and `verification.artifact_sha256` equals the hash of the artifact |
+| X5 | status `contested`: `reasons` is not empty. No row is reviewed by a person: `human_review` is always null |
 | X6 | a source of type `named_person` gives only `stated_optimal`; every `stated_optimal` has `stated_by` |
 | X7 | a source of type `population_survey` gives only `population_percentiles`; a `commercial_list` has the voice `commercial` |
 | X8 | `quote` is set only when `rights.quote_allowed`; `committed` is true only when `rights.redistribution` is `open` |
@@ -92,6 +107,7 @@ Run by `scripts/validate.py` after the schema. Each has a fixture that breaks it
 | X10 | age: state `stated` has `from` or `to`, and a unit; the other states have both null |
 | X11 | each panel of `measures/panels.json` names measures that exist and carry that panel; the panel `lipids` holds `apob` and `lipoprotein-a`; the first set is the list of `measures/priorities.json` |
 | X12 | every reason code used in `data/` and `build/` is in `method/reason-codes.json`; no id under `tests/` is an id of `data/` |
+| X13 | the words of a context and of a use note hold no negation; a note `only_for` or `not_for` says of what; a row whose purpose was not read has no notes. A verified row has a purpose (X4) |
 
 ## The packages
 
@@ -112,7 +128,7 @@ Run by `scripts/validate.py` after the schema. Each has a fixture that breaks it
 **Inputs.** `schema/`, this page.
 **Owns.** `scripts/brlib.py`, `scripts/validate.py`, `scripts/build_db.py`, `scripts/diff.py`, `scripts/explain.py`, `tests/test_schema.py`, `tests/test_validate.py`, `tests/test_build.py`, `tests/test_diff.py`, `tests/test_explain.py`, `tests/fixtures/core/` (a small invented dataset and the release built from it, which F, G and H also read).
 **Interface.**
-- `validate.py [--data DIR]`: schema, then X1 to X12. One line for each problem: file, id, check, words. Exit 1 when any.
+- `validate.py [--data DIR]`: schema, then X1 to X13. One line for each problem: file, id, check, words. Exit 1 when any.
 - `build_db.py --out build/release [--release 0.1.0]`: writes
   - `reference.sqlite` with the tables `measure`, `source`, `artifact`, `cohort`, `stratum`, `evidence`, `search`, `decision`, `candidate`, `run`, `manifest`. A column for each scalar field of the schema, same name. `age` is the columns `age_state`, `age_from`, `age_from_included`, `age_to`, `age_to_included`, `age_unit`. Lists and other objects are one column of JSON text. Rows inserted in the order of `load`. Foreign keys on. Views: `v_first_set` (evidence of the first set with source and status), `v_decision` (decision with its chosen rows).
   - `evidence.csv`, `decisions.csv`: the same columns, for people who do not program.
@@ -152,6 +168,7 @@ Run by `scripts/validate.py` after the schema. Each has a fixture that breaks it
 - `extract.py --check [--cached]`: reads again and compares with the stored rows (O5). This replaces `scripts/sources.py`, which stays until package B's 13 rows have locators.
 - Locator types: `xml_cell` (table id, row key, column key in JATS XML), `csv_row`, `json_path`, `pdf_cell` (page, then a pattern anchored on the words of the row and of the column in `pdftotext -layout`), `pdf_text`, `html_text`, `scanned_page` (no reading by program; needs two readers and stays `imported_unverified` until then).
 - A locator must find exactly one place. The pattern must hold at least one word of the row header and one of the column header or of the table title.
+- Each row of an extraction file says `purpose` (what the document uses the limit for) and `use_notes` (the conditions printed around the number, each with its type, its words and a locator that finds them again), also as an empty list. A row without them is refused. The words of a context and of a note are positive; `negated`, or the type `not_for`, says no. An age that the document gives in completed years has the unit `completed_years`. A report of bodies of two regions has `issuer_region` `JOINT` and its regions in `jurisdiction`.
 **Tests.** Invented files: a PDF text with two rows that hold the same numbers in the next cell (must refuse the wrong one), an XML table, a changed file (stale hash), a truncated file, `>` against `≥`, a missing lower bound, mixed units in one table.
 **Done when.** For each marker of the first set and each region, `data/searches.jsonl` says `found`, `not_found` or `not_reachable`; every `found` has rows that `extract.py --check` proves.
 
@@ -198,12 +215,12 @@ This package splits well: one engineer for each source, each with its own three 
 ### E. Gates and decisions
 
 **Inputs.** `method/rules-v2.json`, schemas `evidence`, `decision`.
-**Owns.** `scripts/gates.py`, `scripts/decide.py`, `data/scopes.jsonl`, `data/signoffs.jsonl` (empty), `method/reviewers.json` (empty list), `method/reason-codes.json` (every code with one plain sentence), `tests/test_gates.py`, `tests/fixtures/gates/`.
+**Owns.** `scripts/gates.py`, `scripts/decide.py`, `data/scopes.jsonl`, `method/signoffs.jsonl` (empty), `method/reviewers.json` (empty list), `schema/audit.schema.json`, `method/reason-codes.json` (every code with one plain sentence), `tests/test_gates.py`, `tests/fixtures/gates/`.
 **Interface.**
-- `gates.evaluate(evidence, scope, ctx) -> (gates: dict, reasons: list)` for KIND, IDENTITY, PROVENANCE, CURRENT, SCOPE, TRANSFER; `gates.partition(rows_of_one_source, scope, ctx)`; `ctx` is the dictionaries of measures, sources, artifacts, cohorts by id. No gate reads `ai_review` or `population_descriptors`.
-- `decide.py`: for each line of `data/scopes.jsonl`, in order: candidates are all current evidence rows of the measure; gates; sets by source; CONFLICT by the decision table of the rules; `content_sha256` over the record without `content_sha256` and `signoff`; then the signoff with the same hash, if any. Writes `build/decisions.jsonl`.
+- `gates.evaluate(evidence, scope, ctx) -> (gates: dict, reasons: list)` for KIND, IDENTITY, PROVENANCE, CURRENT, SCOPE, TRANSFER; `gates.partition(rows_of_one_source, scope, ctx)`; `ctx` is the dictionaries of measures, sources, artifacts, cohorts by id, the remarks of a second reading, the unit names and the lists of the rules. No gate reads `ai_review` or `population_descriptors`. A remark in `data/audits/` can stop a row and never admit one.
+- `decide.py`: for each line of `data/scopes.jsonl`: candidates are all current evidence rows of the measure; gates; sets by source, each taken whole; full sets first, then sets with a condition; CONFLICT by the decision table of the rules, like compared with like; then REVIEW: one signature in `method/signoffs.jsonl` on the hash of the method files (`rules-v2.json`, `partition/registry.json`, `search/countries.json`). Writes `build/decisions.jsonl`.
 - `data/scopes.jsonl` is written by `decide.py --scopes`: for each measure of the first set, each decided kind, each region, `female` and `male`, context `general`. A line may carry `"not_applicable": "<reason code>"`, typed by a person, for a kind that has no meaning for a measure.
-**Tests.** One fixture for each gate and answer; the rows of the decision table; the invariants of the rules (change every `ai_review`: same output; a `not_reported` age is never selected; every selected bound is a bound of one evidence row; two invented standards that differ give `conflict`; without signoff nothing is `selected`; a signoff on an older hash gives `SIGNOFF_OUTDATED`; a source of another country gives `REGION_NOT_COVERED`).
+**Tests.** One fixture for each gate and answer; the rows of the decision table; the invariants of the rules (change every `ai_review`: same output; a `not_reported` age is selected only in an answer with a condition that names it, and stays not reported; every selected bound is a bound of one evidence row; two invented standards that differ give `conflict`; without a signed method nothing is `selected`; a signature on another version of the method gives `METHOD_SIGNOFF_OUTDATED`; a change of the data does not end a signature; a source of another country gives `REGION_NOT_COVERED`; a fail always stops; one study, one laboratory, a survey or a list never answers).
 **Done when.** `decide.py` gives a state other than `not_evaluated` for every scope of the first set on the real data of B and C, and O8 is 1.
 
 ### F. Coverage and dashboards
@@ -222,15 +239,15 @@ This package splits well: one engineer for each source, each with its own three 
 **Inputs.** `schema/biohackit_export.schema.json`; in biohack.it, read only: `backend/terminology/models.py`, `seed/README.md`, `openspec/changes/mvp1-first-release/design.md` sections 3 to 8, `openspec/changes/r1-optimal-ranges/`.
 **Owns.** `scripts/export_biohackit.py`, `export/biohackit/ranges.json` (generated), `export/biohackit/README.md` (the contract), `tests/test_export.py`, `tests/fixtures/export/`.
 **Interface.** `export_biohackit.py` reads the release and writes the file. Rules:
-- a row for each evidence row that is `machine_verified` or `human_reviewed` and is either chosen in a decision that is `machine_candidate`, `selected`, `multiple_contextual`, or an alternative of a `conflict`, or is of a side-by-side kind. Never the voice `commercial`. Never a source whose rights say `not_published`.
+- a row for each evidence row that is `machine_verified` and is either chosen in a decision that is `machine_candidate`, `conditional_candidate`, `selected`, `multiple_contextual` or `conditional`, or an alternative of a `conflict`, or is of a side-by-side kind. Never the voice `commercial`. Never a source whose rights say `not_published`.
 - `loinc`: the code when the measure has exactly one; else null, and the row is named in the report.
-- `sex`: `female` → `F`, `male` → `M`, `all` → null. Other states are not exported.
-- ages: only whole years. A band in months, weeks or days is not exported and is counted in the report.
+- `sex`: the sex of the question for a row with a decision; for a side-by-side row `female` → `F`, `male` → `M`, `all` → null, and other states are not exported.
+- ages: only whole years. A band in months, weeks or days is not exported and is counted in the report. An age printed as a word is given as `age_words`. In an answer with a condition, or among the values of a conflict, a sex or an age that the document does not state is named in `caveats` and `caveat_words`, and nothing is filled in.
 - `quote` only when the rights allow it; `locator` always, as one readable sentence.
-- `review_state` is `human_approved` only with a signoff (or, for a side-by-side row, with `human_review`); then `signed_by` is the name.
+- `review_state` is `machine_verified`, or `method_approved` when a named person signed the version of the method that made the decision; then `signed_by` is the name. No value is reviewed by a person.
 - `abstentions`: every scope of the first set that gives no row.
 - The report, printed and stored as `export/biohackit/REPORT.md`: rows by kind, region and review state; what was left out and why.
-**Tests.** The fixture is valid against the schema. Contract checks that need only the file: one code for one measure; at least one bound; `low` not above `high`; `age_from` below `age_to`; within one region, kind and measure no two rows fit one sex and one age equally well; rows and abstentions cover every scope; no row is `human_approved` with an empty `data/signoffs.jsonl`; no commercial voice.
+**Tests.** The fixture is valid against the schema. Contract checks that need only the file: one code for one measure; at least one bound; `low` not above `high`; `age_from` below `age_to`; within one region, kind and measure no two rows fit one sex and one age equally well; rows and abstentions cover every scope; no row is `method_approved` without a signed method; a row with a condition carries it; no commercial voice.
 **Done when.** The file is built from the real release, and the list below is an issue in biohack.it opened by the coordinator (this package writes nothing there).
 
 **What must change in biohack.it before it can load and show the export.** Read in its code on 2 January 2027.
@@ -261,7 +278,7 @@ This package splits well: one engineer for each source, each with its own three 
 
 ```
 make fetch        network: imports at their commit, artifacts into .cache/    (fetch.py, extract.py fetch)
-make validate     schema and checks X1 to X12, offline
+make validate     schema and checks X1 to X13, offline
 make test         python3 -m unittest discover -s tests
 make build        validate, compare, decide, coverage, build_db
 make check        build twice and compare; every --check of generated files

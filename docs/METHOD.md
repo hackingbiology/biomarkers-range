@@ -27,7 +27,8 @@ Kinds are never mixed:
 2. The file is fixed by its fingerprint.
 3. A person or an AI writes **where** to read: page, table, row, column. Never the number.
 4. A program reads the number there. If it finds nothing, or finds two places, no value is stored.
-5. What the document does not say about sex, age, tube or people stays "not reported". It is never filled in.
+5. The conditions printed around the number (notes under the table, the sentence after it: "not in pregnancy", "only at low risk", "confirm with a second test") are stored with it and travel with it.
+6. What the document does not say about sex, age, tube or people stays "not reported". It is never filled in.
 
 Values that came from other projects are kept, and count for nothing until their original has been read in this way.
 
@@ -46,6 +47,8 @@ Each value meets the same questions. The answers are pass, fail, unknown or does
 | Conflict | do independent sources that pass agree? |
 | Review | is this version of the method signed? |
 
+When documents repeat each other, the one that said it first answers.
+
 ## 4. The answer
 - **One source passes, or those that pass agree:** we give its values, whole, as it prints them.
 - **Sources that pass disagree:** we say "sources disagree" and show them all. We never average and never vote.
@@ -54,7 +57,7 @@ Each value meets the same questions. The answers are pass, fail, unknown or does
 - **None passes:** we say "no result yet", and which gate stopped each value.
 
 ## 5. The second reading
-Since nobody reads each number, an independent AI reads again each document and each stored row, and looks for mistakes: the wrong kind, the wrong people, a wrong unit, a sign turned round, an old version. It can only **stop** a value, never let one in. A remark is closed by reading the document again at that place. An AI that agrees proves nothing.
+Since nobody reads each number, an independent AI reads again each document and each stored row, and looks for mistakes: the wrong kind, the wrong people, a wrong unit, a sign turned round, an old version. It can only **stop** a value, never let one in. The first time, on 2 January 2027, it read 253 values: every number, unit and sign was right, and 163 lacked a condition that the document prints nearby. All were corrected. A value that changes is read again. A remark is closed by reading the document again at that place. An AI that agrees proves nothing.
 
 ## 6. The choices that are ours: please look here first
 No method removes every choice. These can be wrong, and a reviewer should weigh them one by one.
@@ -64,7 +67,7 @@ No method removes every choice. These can be wrong, and a reviewer should weigh 
 | 1 | "Adults", with one value for all, is read as women and men (D-26). For a healthy group the document must say that both were in it | a limit may hold for one sex in practice |
 | 2 | A guideline that names the test but not the material (serum, plasma, blood) is accepted with a warning, except for glucose (D-27) | the Knowledge Base is stricter |
 | 3 | An interval of one study or one laboratory does not answer for a region, even when the study is large | good studies stay out; many questions stay without an answer |
-| 4 | A document whose version in force we could not confirm is accepted with a warning | it may be out of date |
+| 4 | A document whose current version we could not confirm is accepted with a warning | it may be out of date |
 | 5 | When sources that pass disagree we stop, because no published method is ready to settle it: four of six give the numbers of their papers again, none was tried on data of real people | a specialist could often settle it |
 | 6 | World, Europe, United States and China come first | other countries have good work (Canada, Australia, Japan) |
 | 7 | A reading by a program and a second one by an AI replace a person for each value (D-29) | a mistake that both make stays |

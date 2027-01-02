@@ -17,7 +17,7 @@
  ],
  "properties": {
   "schema_version": {
-   "const": 5
+   "const": 6
   },
   "release": {
    "type": "string",
@@ -154,6 +154,8 @@
     "measure_id",
     "loinc",
     "kind",
+    "kind_source_label",
+    "purpose",
     "region",
     "countries",
     "sex",
@@ -172,6 +174,7 @@
     "method",
     "specimen",
     "context",
+    "use_notes",
     "stage",
     "stated_by",
     "endpoint",
@@ -221,14 +224,36 @@
       "stated_optimal"
      ]
     },
+    "kind_source_label": {
+     "type": "string",
+     "minLength": 1,
+     "description": "What the document itself calls the value, in its words, or not_stated."
+    },
+    "purpose": {
+     "enum": [
+      "diagnosis",
+      "classification",
+      "risk",
+      "goal",
+      "reference",
+      "screening",
+      "syndrome_criterion",
+      "laboratory_flag",
+      "referral",
+      "urgent_action"
+     ],
+     "description": "What the document uses the limit for. classification: a band of a scale, not a disease by itself. syndrome_criterion, laboratory_flag and referral never answer a question: such a row has no decision and is shown beside the answer, with its purpose. urgent_action: a value that asks for urgent action; only such a value is a critical limit."
+    },
     "region": {
      "enum": [
       "WORLD",
       "EU",
       "US",
       "CN",
-      "OTHER"
-     ]
+      "OTHER",
+      "JOINT"
+     ],
+     "description": "JOINT, on a row without a decision: bodies of more than one region sign the document together."
     },
     "countries": {
      "type": "array",
@@ -366,6 +391,54 @@
        "negated": {
         "type": "boolean",
         "description": "True: the value is printed for people without this (not pregnant)."
+       }
+      }
+     }
+    },
+    "use_notes": {
+     "type": "array",
+     "description": "The conditions that the document prints around the number. They are shown with the value.",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "type",
+       "of",
+       "words",
+       "place"
+      ],
+      "properties": {
+       "type": {
+        "enum": [
+         "only_for",
+         "not_for",
+         "adjust_for",
+         "confirm_with",
+         "lasting",
+         "together_with",
+         "warning"
+        ]
+       },
+       "of": {
+        "enum": [
+         "disease",
+         "syndrome",
+         "risk_group",
+         "people",
+         "situation",
+         "other",
+         null
+        ]
+       },
+       "words": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 300
+       },
+       "place": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Readable: page, table, row, column."
        }
       }
      }

@@ -20,11 +20,19 @@
   "published": "2022-09-24",
   "status": "unknown",
   "superseded_by": null,
-  "issuer_region": "WORLD",
+  "issuer_region": "JOINT",
   "countries_of_collection": [],
-  "jurisdiction": [],
-  "independence_cluster": "ada-easd-hyperglycaemia-2022",
-  "relations": [],
+  "jurisdiction": [
+   "US",
+   "EU"
+  ],
+  "independence_cluster": "ada-standards-of-care",
+  "relations": [
+   {
+    "type": "shares_issuer",
+    "target": "ada-glycemic-targets"
+   }
+  ],
   "rights": {
    "licence": "© American Diabetes Association and the European Association for the Study of Diabetes 2022; Springer Nature holds exclusive rights. Free to read in the PMC Open Access Subset",
    "redistribution": "facts_and_locator",
@@ -82,7 +90,7 @@
    "id": "hba1c.ada-easd-hyperglycaemia-2022.tt.most-adults.ifcc",
    "measure_id": "hba1c",
    "kind": "therapeutic_target",
-   "kind_source_label": "a reasonable HbA1c target for most non-pregnant adults",
+   "kind_source_label": "a reasonable HbA1c target: 'around' the value 'or less'",
    "cohort_id": "ada-easd-hyperglycaemia-2022:adults-type-2-diabetes",
    "stratum_id": "adults",
    "reasons": [
@@ -98,7 +106,7 @@
     {
      "type": "pregnancy",
      "code": "pregnant",
-     "words": "non-pregnant adults",
+     "words": "pregnant",
      "negated": true
     },
     {
@@ -119,13 +127,55 @@
     "row": "A reasonable HbA1c target for most non-pregnant adults",
     "column": null,
     "pattern": "A reasonable HbA 1c target for most non-pregnant adults with sufficient life expectancy to see microvascular benefits \\(generally ∼10 years\\) is around (?P<high>[0-9.]+) (?P<unit>mmol/mol) \\([0-9.]+%\\) (?P<high_sign>or less) \\[ 2 \\]"
-   }
+   },
+   "purpose": "goal",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "disease",
+     "words": "Most adults with type 2 diabetes who have enough life expectancy (about 10 years) to see microvascular benefits.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "A reasonable HbA 1c target for most non-pregnant adults with sufficient life exp",
+      "column": null,
+      "pattern": "A reasonable HbA 1c target for most non-pregnant adults with sufficient life expectancy to see microvascular benefits"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The goal is 'around' the value 'or less'. A lower goal may have value if it is reached safely.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Aiming for a lower HbA 1c level than this may have value if it can be achieved s",
+      "column": null,
+      "pattern": "Aiming for a lower HbA 1c level than this may have value if it can be achieved safely"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "Higher goals can be appropriate with limited life expectancy or advanced complications.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Higher targets can be appropriate in cases of limited life expectancy, advanced ",
+      "column": null,
+      "pattern": "Higher targets can be appropriate in cases of limited life expectancy, advanced complications"
+     }
+    }
+   ]
   },
   {
    "id": "hba1c.ada-easd-hyperglycaemia-2022.tt.most-adults.ngsp",
    "measure_id": "hba1c",
    "kind": "therapeutic_target",
-   "kind_source_label": "a reasonable HbA1c target for most non-pregnant adults",
+   "kind_source_label": "a reasonable HbA1c target: 'around' the value 'or less'",
    "cohort_id": "ada-easd-hyperglycaemia-2022:adults-type-2-diabetes",
    "stratum_id": "adults",
    "reasons": [
@@ -141,7 +191,7 @@
     {
      "type": "pregnancy",
      "code": "pregnant",
-     "words": "non-pregnant adults",
+     "words": "pregnant",
      "negated": true
     },
     {
@@ -162,7 +212,49 @@
     "row": "A reasonable HbA1c target for most non-pregnant adults",
     "column": null,
     "pattern": "A reasonable HbA 1c target for most non-pregnant adults with sufficient life expectancy to see microvascular benefits \\(generally ∼10 years\\) is around [0-9.]+ mmol/mol \\((?P<high>[0-9.]+)(?P<unit>%)\\) (?P<high_sign>or less) \\[ 2 \\]"
-   }
+   },
+   "purpose": "goal",
+   "use_notes": [
+    {
+     "type": "only_for",
+     "of": "disease",
+     "words": "Most adults with type 2 diabetes who have enough life expectancy (about 10 years) to see microvascular benefits.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "A reasonable HbA 1c target for most non-pregnant adults with sufficient life exp",
+      "column": null,
+      "pattern": "A reasonable HbA 1c target for most non-pregnant adults with sufficient life expectancy to see microvascular benefits"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The goal is 'around' the value 'or less'. A lower goal may have value if it is reached safely.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Aiming for a lower HbA 1c level than this may have value if it can be achieved s",
+      "column": null,
+      "pattern": "Aiming for a lower HbA 1c level than this may have value if it can be achieved safely"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "Higher goals can be appropriate with limited life expectancy or advanced complications.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Higher targets can be appropriate in cases of limited life expectancy, advanced ",
+      "column": null,
+      "pattern": "Higher targets can be appropriate in cases of limited life expectancy, advanced complications"
+     }
+    }
+   ]
   }
  ],
  "proofs": [
@@ -206,11 +298,14 @@
   }
  ],
  "notes": {
-  "region": "Two issuers, one of the United States and one of Europe. The source schema has one issuer_region: WORLD is written ('a body that speaks for no single country or union'). A reviewer may prefer another reading.",
+  "region": "The report is signed by an American and a European body: issuer_region JOINT, jurisdiction US and EU. It answers for those two regions and for no other (D-38).",
   "in force": "status unknown: we did not check whether the two associations published a later consensus report.",
   "people": "'most non-pregnant adults' with enough life expectancy; the report is on type 2 diabetes. One value and no sex: sex all with the reason SEX_NOT_SPLIT_BY_SOURCE (DECISIONS D-26). No age in years: not_reported.",
   "sign": "'around 53 mmol/mol (7%) or less': 'or less' is not a sign that extract.py knows, so sign_map reads it as ≤. Both units are written, as the source prints both (.ifcc and .ngsp).",
   "not written": "The sentence on the ambulatory glucose profile repeats the level as '<53 mmol/mol (<7%)' for many: it is about time in range, and is not a second row. Other parts of the report were not read for values.",
-  "age": "The document prints this word and gives no age in numbers. The word is stored as printed and is read at its place in the file (DECISIONS D-30); no number is put in its place."
- }
+  "age": "The document prints this word and gives no age in numbers. The word is stored as printed and is read at its place in the file (DECISIONS D-30); no number is put in its place.",
+  "notes of the tables and sentences around the numbers": "The notes under each table, the sentence before and after each number and the warnings of the document were read on 2 January 2027; what they say is in use_notes of each row.",
+  "cluster": "The American Diabetes Association signs this report and also states its own goal on its page (source ada-glycemic-targets). Both are of one independence cluster; for the United States the page of the ADA answers, and this report is listed as repeating it (relation shares_issuer, DECISIONS D-40)."
+ },
+ "defaults": {}
 }

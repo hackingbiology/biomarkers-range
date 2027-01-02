@@ -124,7 +124,36 @@
     "row": "Lp(a) levels as CV risk-enhancing factor, commandment 6",
     "column": null,
     "pattern": "lifetime, and consider levels (?P<low_sign>>)(?P<low>[0-9.]+) (?P<unit>mg/dL) \\(>[0-9]+ nmol/L\\) as"
-   }
+   },
+   "purpose": "risk",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The text is a one-page summary of the key messages of the focused update of 2025, written by its authors; the update itself was left unread.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 2,
+      "table": null,
+      "row": "summarizing the key messages",
+      "column": null,
+      "pattern": "summarizing the key messages"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The summary asks to measure Lp(a) at least once in the lifetime of every adult.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 2,
+      "table": null,
+      "row": "Measure Lp(a) at least once in every adult’s lifetime",
+      "column": null,
+      "pattern": "Measure Lp\\(a\\) at least once in every adult’s lifetime"
+     }
+    }
+   ]
   },
   {
    "id": "lipoprotein-a-molar.esc-lipids-2025.dl.risk-enhancing",
@@ -143,7 +172,36 @@
     "row": "Lp(a) levels as CV risk-enhancing factor, commandment 6",
     "column": null,
     "pattern": "lifetime, and consider levels >[0-9.]+ mg/dL \\((?P<low_sign>>)(?P<low>[0-9.]+) (?P<unit>nmol/L)\\) as"
-   }
+   },
+   "purpose": "risk",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The text is a one-page summary of the key messages of the focused update of 2025, written by its authors; the update itself was left unread.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 2,
+      "table": null,
+      "row": "summarizing the key messages",
+      "column": null,
+      "pattern": "summarizing the key messages"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The summary asks to measure Lp(a) at least once in the lifetime of every adult.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 2,
+      "table": null,
+      "row": "Measure Lp(a) at least once in every adult’s lifetime",
+      "column": null,
+      "pattern": "Measure Lp\\(a\\) at least once in every adult’s lifetime"
+     }
+    }
+   ]
   },
   {
    "id": "hs-crp.esc-lipids-2025.dl.risk-modifier",
@@ -170,7 +228,23 @@
     "row": "hs-CRP, risk modifier, commandment 2",
     "column": null,
     "pattern": "hs-CRP (?P<low_sign>>)(?P<low>[0-9.]+) (?P<unit>mg/L) and lipoprotein\\(a\\) \\[Lp\\(a\\)\\] >[0-9]+ mg/dL"
-   }
+   },
+   "purpose": "risk",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The text is a one-page summary of the key messages of the focused update of 2025, written by its authors; the update itself was left unread.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 2,
+      "table": null,
+      "row": "summarizing the key messages",
+      "column": null,
+      "pattern": "summarizing the key messages"
+     }
+    }
+   ]
   },
   {
    "id": "triglycerides.esc-lipids-2025.dl.moderately-elevated",
@@ -203,7 +277,23 @@
     "row": "moderately elevated triglycerides, commandment 7",
     "column": null,
     "pattern": "moderately elevated triglycerides \\((?P<low>[0-9.]+)–(?P<high>[0-9.]+) (?P<unit>mmol/L) or [0-9]+–"
-   }
+   },
+   "purpose": "risk",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The text is a one-page summary of the key messages of the focused update of 2025, written by its authors; the update itself was left unread.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 2,
+      "table": null,
+      "row": "summarizing the key messages",
+      "column": null,
+      "pattern": "summarizing the key messages"
+     }
+    }
+   ]
   }
  ],
  "proofs": [
@@ -249,6 +339,17 @@
     "row": "Published by Oxford University Press on behalf of the European Society of Cardiology. All rights reserved",
     "column": null,
     "pattern": "Published by Oxford University Press on behalf of the European Society of Cardiology\\. All rights reserved"
+   }
+  },
+  {
+   "what": "date and DOI of the paper",
+   "locator": {
+    "type": "pdf_text",
+    "page": 1,
+    "table": null,
+    "row": "Published: 07/02/2026 DOI (link to publisher): 10.1093/eurheartj/ehaf919",
+    "column": null,
+    "pattern": "Published: 07/02/2026 DOI \\(link to publisher\\): 10\\.1093/eurheartj/ehaf919"
    }
   }
  ],
@@ -312,13 +413,15 @@
  ],
  "notes": {
   "what this file is": "Not the guideline. It is the two-page 'ESC News' in which the three chairs of the task force give ten key messages of the 2025 Focused Update (Eur Heart J 2025;46:4359, DOI 10.1093/eurheartj/ehaf190). The update itself is at academic.oup.com, which answers 403 to programs. A reviewer may hold that a summary is not a primary document: then these four rows go, and the searches fall back to not_reachable.",
-  "source record": "The source record is the one of package B in data/sources/legacy.jsonl (status unknown there). The first page of the file is a cover sheet of the repository.",
+  "source record": "The source record esc-lipids-2025 is written by scripts/migrate.py in data/sources/legacy.jsonl. What the file says on its first page: published 07/02/2026 in the European Heart Journal, 47(6), 658-659, DOI 10.1093/eurheartj/ehaf919; the record has the year 2025 and no DOI.",
   "layout": "Page 2 is printed in two columns; the text layer gives them line by line, side by side. Each pattern stays inside one printed line of one column.",
   "people": "Commandment 6 speaks of every adult; commandment 2 of moderate-risk individuals or those around the treatment threshold; commandment 7 of high-risk or very-high-risk patients on a statin. No sex is named and one value is given: sex all with the reason SEX_NOT_SPLIT_BY_SOURCE (DECISIONS D-26). No age in years: not_reported.",
   "lipoprotein(a)": "The source prints '>50 mg/dL (>105 nmol/L)'. Both are written, each in its own measure; nothing is converted by us. The EAS statement of 2022 prints another molar value next to 50 mg/dL.",
   "triglycerides": "'1.52–5.63 mmol/L or 135–499 mg/dL': the SI value is written; the inclusion of the ends is not stated.",
   "not in the file": "No LDL cholesterol goal by risk group, no ApoB and no HDL value are printed in this summary.",
   "age": "Commandment 6 says 'every adult' and gives no age in numbers: the age of the two Lp(a) rows is the printed word adults (DECISIONS D-30). The other commandments name individuals and patients, without an age: not_reported.",
-  "secondary document": "The source record, written by scripts/migrate.py, names this file as a summary of the focused update (relation summary_of, DECISIONS D-31)."
- }
+  "secondary document": "The source record, written by scripts/migrate.py, names this file as a summary of the focused update (relation summary_of, DECISIONS D-31).",
+  "notes of the tables and sentences around the numbers": "The notes under each table, the sentence before and after each number and the warnings of the document were read on 2 January 2027; what they say is in use_notes of each row."
+ },
+ "defaults": {}
 }

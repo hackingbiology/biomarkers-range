@@ -3,7 +3,7 @@
 # Biomarkers Range — open catalog of reference and optimal values
 # Copyright (C) 2026 Associazione Hacking Biology — https://biohack.it
 # Full license text: https://www.gnu.org/licenses/agpl-3.0.html
-"""Check the canonical files: schema, then the checks X1 to X12 of docs/PLAN.md.
+"""Check the canonical files: schema, then the checks X1 to X13 of docs/PLAN.md.
 
     python3 scripts/validate.py [--data DIR]
 
@@ -147,6 +147,8 @@ def x1_references(found, ctx, report):
     for path, scope in found["scopes"]:
         need(path, scope, "measure_id", ctx["measures"], "measure")
     for path, source in found["sources"]:
+        if source.get("issuer_region") == "JOINT" and not source.get("jurisdiction"):
+            report.add(path, name(source), "X1", "issuer_region JOINT without the regions in jurisdiction")
         for relation in source.get("relations", []):
             if relation.get("type") in ("summary_of", "copy_of") and relation.get("target") not in ctx["sources"]:
                 report.add(path, name(source), "X1", f"relation {relation['type']}: {relation.get('target')!r} is not a source")
@@ -212,10 +214,34 @@ def x4_proof(path, row, ctx, report):
     artifact = ctx["artifacts"].get(row["artifact_id"])
     if artifact and row["verification"].get("artifact_sha256") != artifact.get("sha256"):
         report.add(path, name(row), "X4", "verification.artifact_sha256 is not the hash of the artifact")
+    if row.get("purpose") is None:
+        report.add(path, name(row), "X4", f"status {row['status']} without a purpose: what the document uses the limit for was not read")
     pattern = row["locator"].get("pattern")
     if pattern is not None and not anchored(pattern):
         report.add(path, name(row), "X4",
                    "locator.pattern must name the group low or high and hold a word of the row or column")
+
+
+NEGATION = re.compile(r"(?i)\b(not|no|non|never|without|except)\b|\bnon[- ]?(pregnan|fasting|diabet|smok)")
+
+
+def x13_words(path, row, report):
+    """DECISIONS D-36, D-39: words are positive and a flag says no; a note that limits says of what.
+
+    A superseded revision is history: it stays as it was written and is not checked here.
+    """
+    if row.get("status") == "superseded":
+        return
+    for item in row.get("context", []):
+        if NEGATION.search(item.get("words", "")):
+            report.add(path, name(row), "X13", f"context {item.get('code')!r}: the words {item.get('words')!r} hold a negation; write them positive and set negated")
+    for note in row.get("use_notes", []):
+        if NEGATION.search(note.get("words", "")):
+            report.add(path, name(row), "X13", f"use note {note.get('words')!r}: the words hold a negation; the type not_for says no")
+        if note.get("type") in ("only_for", "not_for") and note.get("of") is None:
+            report.add(path, name(row), "X13", f"use note {note.get('words')!r}: {note['type']} does not say of what")
+    if row.get("purpose") is None and row.get("use_notes"):
+        report.add(path, name(row), "X13", "use notes on a row whose purpose was not read")
 
 
 def x5_review(path, row, ctx, report):
@@ -361,6 +387,7 @@ def validate(data):
     for path, row in found["evidence"]:
         x3_bounds(path, row, report)
         x4_proof(path, row, ctx, report)
+        x13_words(path, row, report)
         x5_review(path, row, ctx, report)
         x6_x7_x8_voice_and_rights(path, row, ctx, report)
         x9_derived(path, row, ctx, report)

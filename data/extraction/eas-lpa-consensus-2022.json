@@ -22,7 +22,7 @@
   "issuer_region": "EU",
   "countries_of_collection": [],
   "jurisdiction": [],
-  "independence_cluster": "eas-lpa-consensus-2022",
+  "independence_cluster": "eas-lpa-2022",
   "relations": [],
   "rights": {
    "licence": "CC-BY-NC-4.0",
@@ -86,7 +86,36 @@
     "row": "Lp(a) cut-offs, rule out",
     "column": null,
     "pattern": "This consensus panel suggests a pragmatic approach, with Lp\\(a\\) cut-offs to ‘rule out’ \\((?P<high_sign><)(?P<high>[0-9]+) (?P<unit>mg/dL) or <[0-9]+ nmol/L\\)"
-   }
+   },
+   "purpose": "risk",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The panel calls its approach pragmatic: cut-offs depend on the assay, and results are reported in the unit in which the assay is calibrated.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "This consensus panel suggests a pragmatic approach",
+      "column": null,
+      "pattern": "This consensus panel suggests a pragmatic approach"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The risk rises continuously with the level of Lp(a): the cut-offs are marks on a continuum.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "causal and continuous association between Lp(a) concentration and cardiovascular outcomes",
+      "column": null,
+      "pattern": "strongly support a causal and continuous association between Lp\\(a\\) concentration and cardiovascular outcomes"
+     }
+    }
+   ]
   },
   {
    "id": "lipoprotein-a.eas-lpa-consensus-2022.dl.grey-zone",
@@ -105,7 +134,49 @@
     "pattern": "This consensus panel suggests a pragmatic approach, with Lp\\(a\\) cut-offs to ‘rule out’ \\(.{0,80}?The interim grey zone \\(i\\.e\\. (?P<low>[0-9]+)–(?P<high>[0-9]+) (?P<unit>mg/dL); [0-9]+–[0-9]+ nmol/l\\)"
    },
    "low_included": true,
-   "high_included": true
+   "high_included": true,
+   "purpose": "risk",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The panel calls its approach pragmatic: cut-offs depend on the assay, and results are reported in the unit in which the assay is calibrated.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "This consensus panel suggests a pragmatic approach",
+      "column": null,
+      "pattern": "This consensus panel suggests a pragmatic approach"
+     }
+    },
+    {
+     "type": "together_with",
+     "of": null,
+     "words": "The grey zone is read together with the other risk factors of the person.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "is relevant when considering Lp(a)-attributable risk in the presence of other ri",
+      "column": null,
+      "pattern": "is relevant when considering Lp\\(a\\)-attributable risk in the presence of other risk factors"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The risk rises continuously with the level of Lp(a): the cut-offs are marks on a continuum.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "causal and continuous association between Lp(a) concentration and cardiovascular outcomes",
+      "column": null,
+      "pattern": "strongly support a causal and continuous association between Lp\\(a\\) concentration and cardiovascular outcomes"
+     }
+    }
+   ]
   },
   {
    "id": "lipoprotein-a.eas-lpa-consensus-2022.dl.rule-in",
@@ -122,7 +193,49 @@
     "row": "Lp(a) cut-offs, rule in",
     "column": null,
     "pattern": "This consensus panel suggests a pragmatic approach, with Lp\\(a\\) cut-offs to ‘rule out’ \\(<[0-9]+ mg/dL or <[0-9]+ nmol/L\\) or ‘rule-in’ \\((?P<low_sign>>)(?P<low>[0-9]+) (?P<unit>mg/dL) or >[0-9]+ nmol/L\\)"
-   }
+   },
+   "purpose": "risk",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The panel calls its approach pragmatic: cut-offs depend on the assay, and results are reported in the unit in which the assay is calibrated.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "This consensus panel suggests a pragmatic approach",
+      "column": null,
+      "pattern": "This consensus panel suggests a pragmatic approach"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The statement writes this limit in two ways: 'more than' in the suggestion of the panel, 'at least' in its clinical guidance.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "rule-in rule-out cardiovascular risk",
+      "column": null,
+      "pattern": "to either rule-in \\(≥50 mg/dL; 125 nmol/L\\) or rule-out \\(<30 mg/dL; 75 nmol/L\\) cardiovascular risk"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The risk rises continuously with the level of Lp(a): the cut-offs are marks on a continuum.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "causal and continuous association between Lp(a) concentration and cardiovascular outcomes",
+      "column": null,
+      "pattern": "strongly support a causal and continuous association between Lp\\(a\\) concentration and cardiovascular outcomes"
+     }
+    }
+   ]
   },
   {
    "id": "lipoprotein-a-molar.eas-lpa-consensus-2022.dl.rule-out",
@@ -139,7 +252,36 @@
     "row": "Lp(a) cut-offs, rule out",
     "column": null,
     "pattern": "This consensus panel suggests a pragmatic approach, with Lp\\(a\\) cut-offs to ‘rule out’ \\(<[0-9]+ mg/dL or (?P<high_sign><)(?P<high>[0-9]+) (?P<unit>nmol/L)\\)"
-   }
+   },
+   "purpose": "risk",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The panel calls its approach pragmatic: cut-offs depend on the assay, and results are reported in the unit in which the assay is calibrated.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "This consensus panel suggests a pragmatic approach",
+      "column": null,
+      "pattern": "This consensus panel suggests a pragmatic approach"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The risk rises continuously with the level of Lp(a): the cut-offs are marks on a continuum.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "causal and continuous association between Lp(a) concentration and cardiovascular outcomes",
+      "column": null,
+      "pattern": "strongly support a causal and continuous association between Lp\\(a\\) concentration and cardiovascular outcomes"
+     }
+    }
+   ]
   },
   {
    "id": "lipoprotein-a-molar.eas-lpa-consensus-2022.dl.grey-zone",
@@ -160,7 +302,49 @@
    "low_included": true,
    "high_included": true,
    "unit": "nmol/L",
-   "note": "This sentence prints the unit as nmol/l; the row gives nmol/L as the sentence before it does."
+   "note": "This sentence prints the unit as nmol/l; the row gives nmol/L as the sentence before it does.",
+   "purpose": "risk",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The panel calls its approach pragmatic: cut-offs depend on the assay, and results are reported in the unit in which the assay is calibrated.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "This consensus panel suggests a pragmatic approach",
+      "column": null,
+      "pattern": "This consensus panel suggests a pragmatic approach"
+     }
+    },
+    {
+     "type": "together_with",
+     "of": null,
+     "words": "The grey zone is read together with the other risk factors of the person.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "is relevant when considering Lp(a)-attributable risk in the presence of other ri",
+      "column": null,
+      "pattern": "is relevant when considering Lp\\(a\\)-attributable risk in the presence of other risk factors"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The risk rises continuously with the level of Lp(a): the cut-offs are marks on a continuum.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "causal and continuous association between Lp(a) concentration and cardiovascular outcomes",
+      "column": null,
+      "pattern": "strongly support a causal and continuous association between Lp\\(a\\) concentration and cardiovascular outcomes"
+     }
+    }
+   ]
   },
   {
    "id": "lipoprotein-a-molar.eas-lpa-consensus-2022.dl.rule-in",
@@ -177,7 +361,49 @@
     "row": "Lp(a) cut-offs, rule in",
     "column": null,
     "pattern": "This consensus panel suggests a pragmatic approach, with Lp\\(a\\) cut-offs to ‘rule out’ \\(<[0-9]+ mg/dL or <[0-9]+ nmol/L\\) or ‘rule-in’ \\(>[0-9]+ mg/dL or (?P<low_sign>>)(?P<low>[0-9]+) (?P<unit>nmol/L)\\)"
-   }
+   },
+   "purpose": "risk",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The panel calls its approach pragmatic: cut-offs depend on the assay, and results are reported in the unit in which the assay is calibrated.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "This consensus panel suggests a pragmatic approach",
+      "column": null,
+      "pattern": "This consensus panel suggests a pragmatic approach"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The statement writes this limit in two ways: 'more than' in the suggestion of the panel, 'at least' in its clinical guidance.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "rule-in rule-out cardiovascular risk",
+      "column": null,
+      "pattern": "to either rule-in \\(≥50 mg/dL; 125 nmol/L\\) or rule-out \\(<30 mg/dL; 75 nmol/L\\) cardiovascular risk"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The risk rises continuously with the level of Lp(a): the cut-offs are marks on a continuum.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "causal and continuous association between Lp(a) concentration and cardiovascular outcomes",
+      "column": null,
+      "pattern": "strongly support a causal and continuous association between Lp\\(a\\) concentration and cardiovascular outcomes"
+     }
+    }
+   ]
   }
  ],
  "proofs": [
@@ -227,7 +453,10 @@
   "region": "The issuer is a European society: issuer_region EU. It does not answer a scope WORLD.",
   "two wordings": "The panel's suggestion says rule-in '>50 mg/dL or >125 nmol/L'; a later sentence says '≥50 mg/dL; 125 nmol/L'. The rows keep the first, which is the suggestion itself; the second is a proof, so that the difference stays visible.",
   "people": "The sentence names no people: sex and age are not_reported, and the rows stop at the gate SCOPE.",
-  "steps": "stage_kind is band_of_a_scale: the statement speaks of ruling risk out or in, not of a disease."
+  "steps": "stage_kind is band_of_a_scale: the statement speaks of ruling risk out or in, not of a disease.",
+  "one paper, two records": "The same paper has a record eas-lpa-2022, written by the migration from knowledge/stages.json. Both records share the independence cluster eas-lpa-2022 (D-38).",
+  "notes of the tables and sentences around the numbers": "The notes under each table, the sentence before and after each number and the warnings of the document were read on 2 January 2027; what they say is in use_notes of each row.",
+  "second reading": "After the second reading: each row says that the statement finds a continuous association of Lp(a) with cardiovascular outcomes."
  },
  "artifact_id": "eas-lpa-consensus-2022@c86277430b56"
 }

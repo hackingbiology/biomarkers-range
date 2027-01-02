@@ -1,5 +1,5 @@
 {
- "schema_version": 5,
+ "schema_version": 6,
  "release": "0.0.0-invented",
  "rules_version": "2.0",
  "notice": "Not medical advice. Found and checked by a program in the original document. People review the method, not each value. A row says method_approved when a named person signed the version of the method that made it.",
@@ -19,6 +19,8 @@
    "measure_id": "marker-b",
    "loinc": "0000-0",
    "kind": "reference_interval",
+   "kind_source_label": "reference interval",
+   "purpose": "reference",
    "region": "EU",
    "countries": [],
    "sex": "F",
@@ -37,6 +39,7 @@
    "method": null,
    "specimen": "serum",
    "context": [],
+   "use_notes": [],
    "stage": null,
    "stated_by": null,
    "endpoint": null,

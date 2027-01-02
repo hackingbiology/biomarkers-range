@@ -22,7 +22,97 @@
     "row": "Creatininium, F",
     "column": "Suggestions / Serum",
     "pattern": "Creatininium2[^\\n]*\\sF\\s+§18\\s[^\\n]*\\s(?P<low>[0-9]+)\\s+(?P<high>[0-9]+)\\n"
-   }
+   },
+   "cohort_id": "norip-2004:creatinine",
+   "stratum_id": "female-18-plus",
+   "sex": "female",
+   "age": {
+    "state": "stated",
+    "from": "18",
+    "from_included": true,
+    "to": null,
+    "to_included": null,
+    "unit": "years"
+   },
+   "low_included": true,
+   "high_included": true,
+   "quantile_low": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as (?P<value>[0-9.]+) and [0-9.]+ percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "quantile_high": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as [0-9.]+ and (?P<value>[0-9.]+) percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 3,
+      "table": null,
+      "row": "Common reference intervals for the Nordic countries suggested by NORIP project g",
+      "column": null,
+      "pattern": "Common reference intervals for the Nordic countries suggested by NORIP project group"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The values were corrected to the level of the reference method of the calibrator (isotope dilution GC-MS), whatever the method used.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 10,
+      "table": null,
+      "row": "reference method value of CAL (isotope dilution GC-MS reference method)",
+      "column": null,
+      "pattern": "level corresponding to the reference method value of CAL \\(isotope dilution GC-MS refer- ence method\\) irrespective of the method used"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The project group recommends one interval whatever the method, as long as the trueness of the method is at the level of the enzymatic method; for the Jaffé method the correction fits less well.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 11,
+      "table": null,
+      "row": "the project group recommends common reference intervals for creatininium (Table II) irrespective of the method used",
+      "column": null,
+      "pattern": "ence intervals for creatininium \\(Table II\\) irre- spective of the method used as long as the trueness of the method is according to CAL"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The paper gives the intervals of the three method groups (enzymatic, Vitros, Jaffé) apart in its table II; the footnote of table I names a table III by a misprint.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 11,
+      "table": null,
+      "row": "TABLE II. Creatininium reference intervals with 90% confidence limits for the three method groups",
+      "column": null,
+      "pattern": "TABLE II\\. Creatininium reference intervals with 90% confidence limits for the three method groups"
+     }
+    }
+   ]
   },
   {
    "id": "creatinine.norip-2004.ri.male",
@@ -34,7 +124,97 @@
     "row": "Creatininium, M",
     "column": "Suggestions / Serum",
     "pattern": "Creatininium2[^\\n]*\\n\\s+M\\s+§18\\s[^\\n]*\\s(?P<low>[0-9]+)\\s+(?P<high>[0-9]+)\\n"
-   }
+   },
+   "cohort_id": "norip-2004:creatinine",
+   "stratum_id": "male-18-plus",
+   "sex": "male",
+   "age": {
+    "state": "stated",
+    "from": "18",
+    "from_included": true,
+    "to": null,
+    "to_included": null,
+    "unit": "years"
+   },
+   "low_included": true,
+   "high_included": true,
+   "quantile_low": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as (?P<value>[0-9.]+) and [0-9.]+ percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "quantile_high": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as [0-9.]+ and (?P<value>[0-9.]+) percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 3,
+      "table": null,
+      "row": "Common reference intervals for the Nordic countries suggested by NORIP project g",
+      "column": null,
+      "pattern": "Common reference intervals for the Nordic countries suggested by NORIP project group"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The values were corrected to the level of the reference method of the calibrator (isotope dilution GC-MS), whatever the method used.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 10,
+      "table": null,
+      "row": "reference method value of CAL (isotope dilution GC-MS reference method)",
+      "column": null,
+      "pattern": "level corresponding to the reference method value of CAL \\(isotope dilution GC-MS refer- ence method\\) irrespective of the method used"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The project group recommends one interval whatever the method, as long as the trueness of the method is at the level of the enzymatic method; for the Jaffé method the correction fits less well.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 11,
+      "table": null,
+      "row": "the project group recommends common reference intervals for creatininium (Table II) irrespective of the method used",
+      "column": null,
+      "pattern": "ence intervals for creatininium \\(Table II\\) irre- spective of the method used as long as the trueness of the method is according to CAL"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The paper gives the intervals of the three method groups (enzymatic, Vitros, Jaffé) apart in its table II; the footnote of table I names a table III by a misprint.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 11,
+      "table": null,
+      "row": "TABLE II. Creatininium reference intervals with 90% confidence limits for the three method groups",
+      "column": null,
+      "pattern": "TABLE II\\. Creatininium reference intervals with 90% confidence limits for the three method groups"
+     }
+    }
+   ]
   },
   {
    "id": "albumin.norip-2004.ri.all-18-39",
@@ -73,7 +253,23 @@
     "row": "Albumin, FM, 18 – 39",
     "column": "Suggestions / Serum",
     "pattern": "Albumin\\s+(?P<unit>g/L)[^\\n]*\\sFM\\s+18 – 39\\s[^\\n]*\\s(?P<low>[0-9.]+)\\s+(?P<high>[0-9.]+)\\n"
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 3,
+      "table": null,
+      "row": "Common reference intervals for the Nordic countries suggested by NORIP project g",
+      "column": null,
+      "pattern": "Common reference intervals for the Nordic countries suggested by NORIP project group"
+     }
+    }
+   ]
   },
   {
    "id": "albumin.norip-2004.ri.all-40-69",
@@ -113,7 +309,23 @@
     "column": null,
     "pattern": "Albumin (?P<unit>g/L) [^§]*? (?P<low>[0-9.]+) [0-9]+ 40 – 69 [^§]*? (?P<high>[0-9.]+) §70"
    },
-   "note": "The table prints this limit once for two age or sex groups (a cell that spans two lines); the pattern reads it on the line where it is printed."
+   "note": "The table prints this limit once for two age or sex groups (a cell that spans two lines); the pattern reads it on the line where it is printed.",
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 3,
+      "table": null,
+      "row": "Common reference intervals for the Nordic countries suggested by NORIP project g",
+      "column": null,
+      "pattern": "Common reference intervals for the Nordic countries suggested by NORIP project group"
+     }
+    }
+   ]
   },
   {
    "id": "albumin.norip-2004.ri.all-70-plus",
@@ -153,7 +365,23 @@
     "column": null,
     "pattern": "Albumin (?P<unit>g/L) [^§]*? (?P<high>[0-9.]+) §70 [^B]*? (?P<low>[0-9.]+) Bilirubin"
    },
-   "note": "The table prints this limit once for two age or sex groups (a cell that spans two lines); the pattern reads it on the line where it is printed."
+   "note": "The table prints this limit once for two age or sex groups (a cell that spans two lines); the pattern reads it on the line where it is printed.",
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 3,
+      "table": null,
+      "row": "Common reference intervals for the Nordic countries suggested by NORIP project g",
+      "column": null,
+      "pattern": "Common reference intervals for the Nordic countries suggested by NORIP project group"
+     }
+    }
+   ]
   },
   {
    "id": "fasting-glucose.norip-2004.ri.serum",
@@ -192,7 +420,57 @@
     "row": "Glucose, FM, §18",
     "column": "Suggestions / Serum",
     "pattern": "Glucose\\s+(?P<unit>mmol/L)[^\\n]*\\sFM\\s+§18\\s[^\\n]*\\s(?P<low>[0-9.]+)\\s+(?P<high>[0-9.]+)\\s+[0-9.]+\\s+[0-9.]+\\n"
-   }
+   },
+   "context": [
+    {
+     "type": "fasting",
+     "code": "fasting",
+     "words": "fasting for 12 hours or more",
+     "negated": false
+    }
+   ],
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 3,
+      "table": null,
+      "row": "Common reference intervals for the Nordic countries suggested by NORIP project g",
+      "column": null,
+      "pattern": "Common reference intervals for the Nordic countries suggested by NORIP project group"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "People who fasted for 12 hours or more.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 5,
+      "table": null,
+      "row": "Fasting (12 h)",
+      "column": null,
+      "pattern": "5 Fasting \\(§12 h\\)\\. 6 See Table II"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "For glucose the project also left out people with diabetes in the near family.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 8,
+      "table": null,
+      "row": "diabetes in near family",
+      "column": null,
+      "pattern": "diabetes in near family"
+     }
+    }
+   ]
   },
   {
    "id": "fasting-glucose.norip-2004.ri.plasma",
@@ -231,7 +509,57 @@
     "row": "Glucose, FM, §18",
     "column": "Suggestions / Plasma",
     "pattern": "Glucose\\s+(?P<unit>mmol/L)[^\\n]*\\sFM\\s+§18\\s[^\\n]*\\s[0-9.]+\\s+[0-9.]+\\s+(?P<low>[0-9.]+)\\s+(?P<high>[0-9.]+)\\n"
-   }
+   },
+   "context": [
+    {
+     "type": "fasting",
+     "code": "fasting",
+     "words": "fasting for 12 hours or more",
+     "negated": false
+    }
+   ],
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 3,
+      "table": null,
+      "row": "Common reference intervals for the Nordic countries suggested by NORIP project g",
+      "column": null,
+      "pattern": "Common reference intervals for the Nordic countries suggested by NORIP project group"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "People who fasted for 12 hours or more.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 5,
+      "table": null,
+      "row": "Fasting (12 h)",
+      "column": null,
+      "pattern": "5 Fasting \\(§12 h\\)\\. 6 See Table II"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "For glucose the project also left out people with diabetes in the near family.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 8,
+      "table": null,
+      "row": "diabetes in near family",
+      "column": null,
+      "pattern": "diabetes in near family"
+     }
+    }
+   ]
   },
   {
    "id": "hdl-cholesterol.norip-2004.ri.female",
@@ -270,7 +598,36 @@
     "row": "HDL-cholesterol, F, §18",
     "column": "Suggestions / Serum",
     "pattern": "HDL-\\s+(?P<unit>mmol/L)[^\\n]*\\sF\\s+§18\\s[^\\n]*\\s(?P<low>[0-9.]+)\\s+(?P<high>[0-9.]+)\\n"
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 3,
+      "table": null,
+      "row": "Common reference intervals for the Nordic countries suggested by NORIP project g",
+      "column": null,
+      "pattern": "Common reference intervals for the Nordic countries suggested by NORIP project group"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "For HDL cholesterol the target value of the calibrator is the median of the laboratories of the project, where the other tests have a reference method value.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 5,
+      "table": null,
+      "row": "NORIP: Median of CAL values in NORIP",
+      "column": null,
+      "pattern": "NORIP: Median of CAL values in NORIP"
+     }
+    }
+   ]
   },
   {
    "id": "hdl-cholesterol.norip-2004.ri.male",
@@ -309,7 +666,36 @@
     "row": "HDL-cholesterol, M, §18",
     "column": "Suggestions / Serum",
     "pattern": "HDL-\\s+(?P<unit>mmol/L)[^\\n]*\\ncholesterol\\s*\\n\\s+M\\s+§18\\s[^\\n]*\\s(?P<low>[0-9.]+)\\s+(?P<high>[0-9.]+)\\n"
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 3,
+      "table": null,
+      "row": "Common reference intervals for the Nordic countries suggested by NORIP project g",
+      "column": null,
+      "pattern": "Common reference intervals for the Nordic countries suggested by NORIP project group"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "For HDL cholesterol the target value of the calibrator is the median of the laboratories of the project, where the other tests have a reference method value.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 5,
+      "table": null,
+      "row": "NORIP: Median of CAL values in NORIP",
+      "column": null,
+      "pattern": "NORIP: Median of CAL values in NORIP"
+     }
+    }
+   ]
   },
   {
    "id": "ldl-cholesterol.norip-2004.ri.all-18-29",
@@ -348,7 +734,36 @@
     "row": "LDL-cholesterol, FM, 18 – 29",
     "column": "Suggestions / Serum",
     "pattern": "LDL-\\s+(?P<unit>mmol/L)[^\\n]*\\sFM\\s+18 – 29\\s[^\\n]*\\s(?P<low>[0-9.]+)\\s+(?P<high>[0-9.]+)\\n"
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 3,
+      "table": null,
+      "row": "Common reference intervals for the Nordic countries suggested by NORIP project g",
+      "column": null,
+      "pattern": "Common reference intervals for the Nordic countries suggested by NORIP project group"
+     }
+    },
+    {
+     "type": "together_with",
+     "of": null,
+     "words": "LDL cholesterol is calculated from cholesterol, HDL cholesterol and triglyceride, and only where triglyceride is below 4.0 mmol/L.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 5,
+      "table": null,
+      "row": "LDL-cholesterol cholesterol HDL-cholesterol triglyceride",
+      "column": null,
+      "pattern": "LDL-cholesterol~cholesterol2HDL-cholesterol - triglyceride/2, where triglyceride is v4\\.0 "
+     }
+    }
+   ]
   },
   {
    "id": "ldl-cholesterol.norip-2004.ri.all-30-49",
@@ -387,7 +802,36 @@
     "row": "LDL-cholesterol, FM, 30 – 49",
     "column": "Suggestions / Serum",
     "pattern": "LDL-\\s+(?P<unit>mmol/L)[^\\n]*\\ncholesterol\\s+chol\\.,\\s+30 – 49\\s[^\\n]*\\s(?P<low>[0-9.]+)\\s+(?P<high>[0-9.]+)\\n"
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 3,
+      "table": null,
+      "row": "Common reference intervals for the Nordic countries suggested by NORIP project g",
+      "column": null,
+      "pattern": "Common reference intervals for the Nordic countries suggested by NORIP project group"
+     }
+    },
+    {
+     "type": "together_with",
+     "of": null,
+     "words": "LDL cholesterol is calculated from cholesterol, HDL cholesterol and triglyceride, and only where triglyceride is below 4.0 mmol/L.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 5,
+      "table": null,
+      "row": "LDL-cholesterol cholesterol HDL-cholesterol triglyceride",
+      "column": null,
+      "pattern": "LDL-cholesterol~cholesterol2HDL-cholesterol - triglyceride/2, where triglyceride is v4\\.0 "
+     }
+    }
+   ]
   },
   {
    "id": "ldl-cholesterol.norip-2004.ri.all-50-plus",
@@ -426,7 +870,36 @@
     "row": "LDL-cholesterol, FM, §50",
     "column": "Suggestions / Serum",
     "pattern": "LDL-\\s+(?P<unit>mmol/L)[^\\n]*\\n[^\\n]*\\n\\s+HDL-\\s+§50\\s[^\\n]*\\s(?P<low>[0-9.]+)\\s+(?P<high>[0-9.]+)\\n"
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 3,
+      "table": null,
+      "row": "Common reference intervals for the Nordic countries suggested by NORIP project g",
+      "column": null,
+      "pattern": "Common reference intervals for the Nordic countries suggested by NORIP project group"
+     }
+    },
+    {
+     "type": "together_with",
+     "of": null,
+     "words": "LDL cholesterol is calculated from cholesterol, HDL cholesterol and triglyceride, and only where triglyceride is below 4.0 mmol/L.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 5,
+      "table": null,
+      "row": "LDL-cholesterol cholesterol HDL-cholesterol triglyceride",
+      "column": null,
+      "pattern": "LDL-cholesterol~cholesterol2HDL-cholesterol - triglyceride/2, where triglyceride is v4\\.0 "
+     }
+    }
+   ]
   },
   {
    "id": "triglycerides.norip-2004.ri.all",
@@ -465,7 +938,44 @@
     "row": "Triglyceride, FM, §18",
     "column": "Suggestions / Serum",
     "pattern": "Triglyceride8\\s+(?P<unit>mmol/L)[^\\n]*\\sFM\\s+§18\\s[^\\n]*\\s(?P<low>[0-9.]+)\\s+(?P<high>[0-9.]+)\\n"
-   }
+   },
+   "context": [
+    {
+     "type": "fasting",
+     "code": "fasting",
+     "words": "fasting for 12 hours or more",
+     "negated": false
+    }
+   ],
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 3,
+      "table": null,
+      "row": "Common reference intervals for the Nordic countries suggested by NORIP project g",
+      "column": null,
+      "pattern": "Common reference intervals for the Nordic countries suggested by NORIP project group"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "People who fasted for 12 hours or more.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 5,
+      "table": null,
+      "row": "Fasting (12 h)",
+      "column": null,
+      "pattern": "8 Fasting \\(§12 h\\)\\. 9 Results"
+     }
+    }
+   ]
   },
   {
    "id": "alt.norip-2004.ri.female",
@@ -504,7 +1014,49 @@
     "row": "Alanine transaminase, F, §18",
     "column": "Suggestions / Serum",
     "pattern": "Alanine\\s+(?P<unit>U/L)[^\\n]*\\sF\\s+§18\\s[^\\n]*\\s(?P<low>[0-9.]+)\\s+(?P<high>[0-9.]+)\\n"
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 3,
+      "table": null,
+      "row": "Common reference intervals for the Nordic countries suggested by NORIP project g",
+      "column": null,
+      "pattern": "Common reference intervals for the Nordic countries suggested by NORIP project group"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Enzyme methods at 37 °C that are compatible with and traceable to the IFCC reference methods.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 7,
+      "table": null,
+      "row": "routine assay conditions at 37 C compatible with IFCC reference methods",
+      "column": null,
+      "pattern": "conditions at 37‡C, which were compatible"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The authors warn that their upper limits for ALT, AST, CK and GT are markedly higher than those reported for the IFCC expert panel, and somewhat higher than those in common use.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 11,
+      "table": null,
+      "row": "for ALT, AST, CK and GT are markedly",
+      "column": null,
+      "pattern": "for ALT, AST, CK and GT are markedly"
+     }
+    }
+   ]
   },
   {
    "id": "alt.norip-2004.ri.male",
@@ -544,7 +1096,49 @@
     "column": null,
     "pattern": "Alanine (?P<unit>U/L) [^§]*§18 [^§]*? (?P<low>[0-9.]+) [0-9]+ transaminase M §18 [^§]*? (?P<high>[0-9.]+) Aspartate"
    },
-   "note": "The table prints this limit once for two age or sex groups (a cell that spans two lines); the pattern reads it on the line where it is printed."
+   "note": "The table prints this limit once for two age or sex groups (a cell that spans two lines); the pattern reads it on the line where it is printed.",
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 3,
+      "table": null,
+      "row": "Common reference intervals for the Nordic countries suggested by NORIP project g",
+      "column": null,
+      "pattern": "Common reference intervals for the Nordic countries suggested by NORIP project group"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Enzyme methods at 37 °C that are compatible with and traceable to the IFCC reference methods.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 7,
+      "table": null,
+      "row": "routine assay conditions at 37 C compatible with IFCC reference methods",
+      "column": null,
+      "pattern": "conditions at 37‡C, which were compatible"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The authors warn that their upper limits for ALT, AST, CK and GT are markedly higher than those reported for the IFCC expert panel, and somewhat higher than those in common use.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 11,
+      "table": null,
+      "row": "for ALT, AST, CK and GT are markedly",
+      "column": null,
+      "pattern": "for ALT, AST, CK and GT are markedly"
+     }
+    }
+   ]
   },
   {
    "id": "ggt.norip-2004.ri.female-18-39",
@@ -583,7 +1177,49 @@
     "row": "c-glutamyl-transferase, F, 18 – 39",
     "column": "Suggestions / Serum",
     "pattern": "c-glutamyl-\\s+(?P<unit>U/L)[^\\n]*\\sF\\s+18 – 39\\s[^\\n]*\\s(?P<low>[0-9.]+)\\s+(?P<high>[0-9.]+)\\n"
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 3,
+      "table": null,
+      "row": "Common reference intervals for the Nordic countries suggested by NORIP project g",
+      "column": null,
+      "pattern": "Common reference intervals for the Nordic countries suggested by NORIP project group"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Enzyme methods at 37 °C that are compatible with and traceable to the IFCC reference methods.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 7,
+      "table": null,
+      "row": "routine assay conditions at 37 C compatible with IFCC reference methods",
+      "column": null,
+      "pattern": "conditions at 37‡C, which were compatible"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The authors warn that their upper limits for ALT, AST, CK and GT are markedly higher than those reported for the IFCC expert panel, and somewhat higher than those in common use.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 11,
+      "table": null,
+      "row": "for ALT, AST, CK and GT are markedly",
+      "column": null,
+      "pattern": "for ALT, AST, CK and GT are markedly"
+     }
+    }
+   ]
   },
   {
    "id": "ggt.norip-2004.ri.female-40-plus",
@@ -622,7 +1258,49 @@
     "row": "c-glutamyl-transferase, F, §40",
     "column": "Suggestions / Serum",
     "pattern": "c-glutamyl-\\s+(?P<unit>U/L)[^\\n]*\\ntransferase\\s+F\\s+§40\\s[^\\n]*\\s(?P<low>[0-9.]+)\\s+(?P<high>[0-9.]+)\\n"
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 3,
+      "table": null,
+      "row": "Common reference intervals for the Nordic countries suggested by NORIP project g",
+      "column": null,
+      "pattern": "Common reference intervals for the Nordic countries suggested by NORIP project group"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Enzyme methods at 37 °C that are compatible with and traceable to the IFCC reference methods.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 7,
+      "table": null,
+      "row": "routine assay conditions at 37 C compatible with IFCC reference methods",
+      "column": null,
+      "pattern": "conditions at 37‡C, which were compatible"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The authors warn that their upper limits for ALT, AST, CK and GT are markedly higher than those reported for the IFCC expert panel, and somewhat higher than those in common use.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 11,
+      "table": null,
+      "row": "for ALT, AST, CK and GT are markedly",
+      "column": null,
+      "pattern": "for ALT, AST, CK and GT are markedly"
+     }
+    }
+   ]
   },
   {
    "id": "ggt.norip-2004.ri.male-18-39",
@@ -661,7 +1339,49 @@
     "row": "c-glutamyl-transferase, M, 18 – 39",
     "column": "Suggestions / Serum",
     "pattern": "c-glutamyl-\\s+(?P<unit>U/L)[^\\n]*\\n[^\\n]*\\n\\s+M\\s+18 – 39\\s[^\\n]*\\s(?P<low>[0-9.]+)\\s+(?P<high>[0-9.]+)\\n"
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 3,
+      "table": null,
+      "row": "Common reference intervals for the Nordic countries suggested by NORIP project g",
+      "column": null,
+      "pattern": "Common reference intervals for the Nordic countries suggested by NORIP project group"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Enzyme methods at 37 °C that are compatible with and traceable to the IFCC reference methods.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 7,
+      "table": null,
+      "row": "routine assay conditions at 37 C compatible with IFCC reference methods",
+      "column": null,
+      "pattern": "conditions at 37‡C, which were compatible"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The authors warn that their upper limits for ALT, AST, CK and GT are markedly higher than those reported for the IFCC expert panel, and somewhat higher than those in common use.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 11,
+      "table": null,
+      "row": "for ALT, AST, CK and GT are markedly",
+      "column": null,
+      "pattern": "for ALT, AST, CK and GT are markedly"
+     }
+    }
+   ]
   },
   {
    "id": "ggt.norip-2004.ri.male-40-plus",
@@ -700,7 +1420,49 @@
     "row": "c-glutamyl-transferase, M, §40",
     "column": "Suggestions / Serum",
     "pattern": "c-glutamyl-\\s+(?P<unit>U/L)[^\\n]*\\n[^\\n]*\\n[^\\n]*\\n\\s+M\\s+§40\\s[^\\n]*\\s(?P<low>[0-9.]+)\\s+(?P<high>[0-9.]+)\\s*(?:\\n|$)"
-   }
+   },
+   "purpose": "reference",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 3,
+      "table": null,
+      "row": "Common reference intervals for the Nordic countries suggested by NORIP project g",
+      "column": null,
+      "pattern": "Common reference intervals for the Nordic countries suggested by NORIP project group"
+     }
+    },
+    {
+     "type": "only_for",
+     "of": "situation",
+     "words": "Enzyme methods at 37 °C that are compatible with and traceable to the IFCC reference methods.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 7,
+      "table": null,
+      "row": "routine assay conditions at 37 C compatible with IFCC reference methods",
+      "column": null,
+      "pattern": "conditions at 37‡C, which were compatible"
+     }
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The authors warn that their upper limits for ALT, AST, CK and GT are markedly higher than those reported for the IFCC expert panel, and somewhat higher than those in common use.",
+     "locator": {
+      "type": "pdf_text",
+      "page": 11,
+      "table": null,
+      "row": "for ALT, AST, CK and GT are markedly",
+      "column": null,
+      "pattern": "for ALT, AST, CK and GT are markedly"
+     }
+    }
+   ]
   }
  ],
  "notes": {
@@ -710,9 +1472,11 @@
   "merged cells": "Where two age or sex groups share one limit, the table prints it once (albumin: lower limit of 18-39 and 40-69, upper limit of 40-69 and 70 or more; alanine transaminase: lower limit of women and men). Those three rows are read as text across two lines of the table; the other rows are read as cells with the column 'Suggestions / Serum' checked above them.",
   "people": "One cohort for each component, because table I gives the number of reference values (N, serum; for plasma glucose the N of plasma) for each component and group; these are the n of the strata. n_total is null: the paper gives no single number of people at a place we read. The people are described from the abstract (page 1) and from the inclusion criteria (page 6).",
   "fasting": "Footnotes 5 and 8 of table I say fasting of 12 hours or more for glucose and triglyceride. LDL cholesterol is calculated from cholesterol, HDL cholesterol and triglyceride (footnote of table I), so its cohort is written as fasting; the table does not say so in words for LDL cholesterol. For the other components the fasting state is not_reported here: the paper with the description of the people (its reference 6) was not read.",
-  "traceability": "The abstract says that a serum pool with values traceable to reference methods was used as the calibrator of the project for non-enzymes, to correct the reference values. So traceable_to is set for albumin, glucose, HDL cholesterol and triglyceride, and not for the enzymes (ALT, GGT). For LDL cholesterol, which is calculated, it is left null. The sections on enzymes and on methods (pages 7 to 13) were not read in full.",
+  "traceability": "Non-enzymes: the calibrator CAL has values traceable to reference methods; for HDL cholesterol the target is the median of the project (table I, column Source: NORIP), so traceable_to is null there. Enzymes (ALT, GGT): only methods at 37 °C compatible with and traceable to the IFCC reference methods (Materials and methods, 'Enzymes'; 'Method exclusions'). Creatinine: corrected to the level of the isotope dilution GC-MS reference method of the calibrator, read on page 10 of the file; three method groups in table II. LDL cholesterol is calculated.",
   "page layout": "Pages 6 to 13 are printed in two columns, which the text layer gives side by side: the proofs on those pages are short phrases that stay inside one printed line.",
-  "not written": "The calculated limits with their confidence intervals; the plasma suggestions other than glucose; the components that are not in the first set (bilirubin, calcium, carbamide, cholesterol, iron, magnesium, sodium, phosphate, potassium, protein, TIBC, urate, AST, CK, ALP, amylase, LD)."
+  "not written": "The calculated limits with their confidence intervals; the plasma suggestions other than glucose; the components that are not in the first set (bilirubin, calcium, carbamide, cholesterol, iron, magnesium, sodium, phosphate, potassium, protein, TIBC, urate, AST, CK, ALP, amylase, LD).",
+  "creatinine": "The two creatinine rows have a cohort with the traceability read on page 10 of the file (printed page 280: the values were corrected to the level of the isotope dilution GC-MS reference method of the calibrator), the numbers of reference people read in table I (women and men), and notes on the common interval and on table II, which holds the three method groups (printed page 281). The footnote of table I says 'Table III': a misprint of the paper.",
+  "notes of the tables and sentences around the numbers": "The notes under each table, the sentence before and after each number and the warnings of the document were read on 2 January 2027; what they say is in use_notes of each row."
  },
  "cohorts": [
   {
@@ -826,7 +1590,7 @@
    "recruitment_years": null,
    "sampling": "direct",
    "health_definition": "Subjectively healthy, aged 18 or more, not pregnant or breastfeeding, not in hospital or seriously ill in the past month; for example healthy laboratory staff and their healthy adult relatives",
-   "exclusions": "No more than 24 g of alcohol in the last 24 hours, no blood donation in the past 5 months, no prescribed medicine in the past 2 weeks except oral contraceptives or oestrogens, no smoking in the hour before. Outliers were removed by rule; a fasting glucose of 7.0 mmol/L or more removed all results of the person",
+   "exclusions": "No more than 24 g of alcohol in the last 24 hours, no blood donation in the past 5 months, no prescribed medicine in the past 2 weeks except oral contraceptives or oestrogens, no smoking in the hour before. Outliers were removed by rule; a fasting glucose of 7.0 mmol/L or more removed all results of the person; for glucose also people with diabetes in the near family, and samples taken after less than 12 hours of fasting",
    "n_total": null,
    "n_unit": "people",
    "fasting": "fasting",
@@ -877,7 +1641,7 @@
    "recruitment_years": null,
    "sampling": "direct",
    "health_definition": "Subjectively healthy, aged 18 or more, not pregnant or breastfeeding, not in hospital or seriously ill in the past month; for example healthy laboratory staff and their healthy adult relatives",
-   "exclusions": "No more than 24 g of alcohol in the last 24 hours, no blood donation in the past 5 months, no prescribed medicine in the past 2 weeks except oral contraceptives or oestrogens, no smoking in the hour before. Outliers were removed by rule; a fasting glucose of 7.0 mmol/L or more removed all results of the person",
+   "exclusions": "No more than 24 g of alcohol in the last 24 hours, no blood donation in the past 5 months, no prescribed medicine in the past 2 weeks except oral contraceptives or oestrogens, no smoking in the hour before. Outliers were removed by rule; a fasting glucose of 7.0 mmol/L or more removed all results of the person; for glucose also people with diabetes in the near family, and samples taken after less than 12 hours of fasting",
    "n_total": null,
    "n_unit": "people",
    "fasting": "fasting",
@@ -936,7 +1700,7 @@
    "assay": {
     "method": null,
     "platform": null,
-    "traceable_to": "reference methods, through the serum pool CAL that the project used as calibrator for non-enzymes"
+    "traceable_to": null
    },
    "population_descriptors": [],
    "strata": [
@@ -1005,7 +1769,7 @@
    "exclusions": "No more than 24 g of alcohol in the last 24 hours, no blood donation in the past 5 months, no prescribed medicine in the past 2 weeks except oral contraceptives or oestrogens, no smoking in the hour before. Outliers were removed by rule; a fasting glucose of 7.0 mmol/L or more removed all results of the person",
    "n_total": null,
    "n_unit": "people",
-   "fasting": "fasting",
+   "fasting": "not_reported",
    "specimen": "serum",
    "assay": {
     "method": null,
@@ -1158,7 +1922,7 @@
    "assay": {
     "method": null,
     "platform": null,
-    "traceable_to": null
+    "traceable_to": "IFCC reference methods at 37 °C: only routine methods compatible with and traceable to them were included"
    },
    "population_descriptors": [],
    "strata": [
@@ -1232,7 +1996,7 @@
    "assay": {
     "method": null,
     "platform": null,
-    "traceable_to": null
+    "traceable_to": "IFCC reference methods at 37 °C: only routine methods compatible with and traceable to them were included"
    },
    "population_descriptors": [],
    "strata": [
@@ -1324,6 +2088,90 @@
        "row": "c-glutamyl-transferase, M, §40, serum, N",
        "column": null,
        "pattern": "c-glutamyl- U/L [^§]*§40 [^§]*? M §40 [0-9.]+ [0-9.]+ ?– ?[0-9.]+ [0-9.]+ [0-9.]+ ?– ?[0-9.]+ (?P<value>[0-9]+) "
+      },
+      "as": "integer"
+     }
+    }
+   ]
+  },
+  {
+   "id": "norip-2004:creatinine",
+   "source_id": "norip-2004",
+   "label": "Healthy adults of the Nordic countries, sampled by 102 routine laboratories (NORIP); the people whose creatinine values were used",
+   "countries": [
+    "DK",
+    "FI",
+    "IS",
+    "NO",
+    "SE"
+   ],
+   "recruitment_years": null,
+   "sampling": "direct",
+   "health_definition": "Subjectively healthy, aged 18 or more, not pregnant or breastfeeding, not in hospital or seriously ill in the past month; for example healthy laboratory staff and their healthy adult relatives",
+   "exclusions": "No more than 24 g of alcohol in the last 24 hours, no blood donation in the past 5 months, no prescribed medicine in the past 2 weeks except oral contraceptives or oestrogens, no smoking in the hour before. Outliers were removed by rule; a fasting glucose of 7.0 mmol/L or more removed all results of the person",
+   "n_total": null,
+   "n_unit": "people",
+   "fasting": "not_reported",
+   "specimen": "serum",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": {
+     "locator": {
+      "type": "pdf_text",
+      "page": 10,
+      "table": null,
+      "row": "reference method value of CAL (isotope dilution GC-MS reference method)",
+      "column": null,
+      "pattern": "level corresponding to the reference method value of CAL \\((?P<value>[a-z]+ [a-z]+ [A-Z]+-[A-Z]+) refer- ence method\\) irrespective of the method used"
+     },
+     "as": "text"
+    }
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "female-18-plus",
+     "sex": "female",
+     "age": {
+      "state": "stated",
+      "from": "18",
+      "from_included": true,
+      "to": null,
+      "to_included": null,
+      "unit": "years"
+     },
+     "n": {
+      "locator": {
+       "type": "pdf_text",
+       "page": 3,
+       "table": null,
+       "row": "Creatininium, F, number of reference individuals",
+       "column": null,
+       "pattern": "Creatininium2 mmol/L [0-9.]+ NTP [0-9.]+ [0-9.]+% F §18 [0-9.]+ [0-9.]+ – [0-9.]+ [0-9.]+ [0-9.]+ – [0-9.]+ (?P<value>[0-9]+) "
+      },
+      "as": "integer"
+     }
+    },
+    {
+     "id": "male-18-plus",
+     "sex": "male",
+     "age": {
+      "state": "stated",
+      "from": "18",
+      "from_included": true,
+      "to": null,
+      "to_included": null,
+      "unit": "years"
+     },
+     "n": {
+      "locator": {
+       "type": "pdf_text",
+       "page": 3,
+       "table": null,
+       "row": "Creatininium, M, number of reference individuals",
+       "column": null,
+       "pattern": "Creatininium2 mmol/L [0-9.]+ NTP [0-9.]+ [0-9.]+% F §18 [0-9.]+ [0-9.]+ – [0-9.]+ [0-9.]+ [0-9.]+ – [0-9.]+ [0-9]+ [0-9.]+ [0-9.]+ – [0-9.]+ [0-9.]+ [0-9.]+ – [0-9.]+ [0-9]+ [0-9]+ [0-9]+ M §18 [0-9.]+ [0-9.]+ – [0-9.]+ [0-9.]+ [0-9.]+ – [0-9.]+ (?P<value>[0-9]+) "
       },
       "as": "integer"
      }
@@ -1440,6 +2288,17 @@
     "row": "fasting glucose",
     "column": null,
     "pattern": "fasting glucose §7\\.0 mmol/L"
+   }
+  },
+  {
+   "what": "enzymes: compatible with the IFCC 37 °C reference method",
+   "locator": {
+    "type": "pdf_text",
+    "page": 8,
+    "table": null,
+    "row": "enzyme methods compatible with the IFCC reference",
+    "column": null,
+    "pattern": "Method exclusions: enzyme methods not compatible with the IFCC 37‡C reference"
    }
   }
  ],

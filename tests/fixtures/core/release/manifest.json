@@ -1,6 +1,6 @@
 {
  "release": "0.0.0-invented",
- "schema_version": "9606a7bdc2c1",
+ "schema_version": "ad4be84c6533",
  "rules_version": "0.0-invented",
  "rules_sha256": "a0682da2255103dab9543fc3a32c86cd3268deeac01cf1792e2a4ec62cf2436f",
  "inputs": [
@@ -26,11 +26,11 @@
   },
   {
    "path": "data/evidence/invented/marker-b.jsonl",
-   "sha256": "914b3c22b8a524c88daeca115870fcbe934d2be7425232fdd69a137a0f357123"
+   "sha256": "637f42ee15d04ec7913675aabeb904e3932ea1264d3f3bf2b8be9d73f2c795df"
   },
   {
    "path": "data/evidence/invented/marker-c.jsonl",
-   "sha256": "deec9ab3ab9c93b577f6c065c10f4f0e4e6649cc316152e19e6e5931b5cd4da1"
+   "sha256": "98fcd4e013c53f76a5d45ae57136f9b6b0644e5d4e1893bc37859e8250567ba4"
   },
   {
    "path": "data/measures.jsonl",
@@ -62,7 +62,7 @@
   },
   {
    "path": "schema/biohackit_export.schema.json",
-   "sha256": "46635dc987185935a07407a58f3d5f71424bcda8eb38d2d9b2f9978fd9274a4f"
+   "sha256": "a6ffe5b54589d88c7bd4be0f1637e41489677aac6dbcb8b998438526cbc44c44"
   },
   {
    "path": "schema/change.schema.json",
@@ -70,7 +70,7 @@
   },
   {
    "path": "schema/cohort.schema.json",
-   "sha256": "9733cd491308529d094f7d9d75ba959b3d07e03f5f7fab7b4152ba5e164e4418"
+   "sha256": "9f727eb84e504a7119948fffae8c21f4ec90a04e684b0857683ea5c33c6ed8e4"
   },
   {
    "path": "schema/decision.schema.json",
@@ -78,7 +78,7 @@
   },
   {
    "path": "schema/evidence.schema.json",
-   "sha256": "cb9ce88081a82023581b3efee7300f08f428388f0f6f13f3d99828a1c5a0a737"
+   "sha256": "b59d3b7e9dfc6ce23f4a7c704a2c4aa38f6cd67d616a562a7f117c353a82674d"
   },
   {
    "path": "schema/measure.schema.json",
@@ -90,7 +90,7 @@
   },
   {
    "path": "schema/source.schema.json",
-   "sha256": "5f261e4e99df318848a6a765faee7c3b2ee13c74835e8e73243a6385441afa56"
+   "sha256": "595841d1ba56db58e44a0cd542bed19092d6f339a25c1ed159bb11ab98d8aeaa"
   },
   {
    "path": "schema/statistical_run.schema.json",
@@ -126,7 +126,7 @@
   {
    "name": "evidence",
    "rows": 11,
-   "digest": "5af52a69a74274f84c06fbe700cd43316a66f014422c68f57f24d2ffccf0e15b"
+   "digest": "e9cb84993f800ff911d4c55821f0528c0938d916563fec7d25af417bf7142f4f"
   },
   {
    "name": "search",
@@ -151,7 +151,7 @@
   {
    "name": "manifest",
    "rows": 27,
-   "digest": "422eafb7ec3a4febc831c58be5e3d62d9059f4da99c8debd3b292135de5bd8b9"
+   "digest": "f3b6e1de8946dad0f4a4d3616662b01fe33d274a59ca07ff3c20b07d93ee7be2"
   }
  ],
  "files": [
@@ -169,7 +169,7 @@
   },
   {
    "name": "evidence.csv",
-   "sha256": "09462b180d2f011978bf93cab07b615cca52d51cae749ab7abff4419484a7e7d"
+   "sha256": "15dd5ef44afeae47cc8bc4de3a81d3e0ed07ccbefd641a09826affccfa7b55d2"
   },
   {
    "name": "runs.jsonl",

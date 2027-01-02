@@ -8,7 +8,7 @@ fetch:       ## network: imports at their commit, artifacts into .cache/. Never 
 	python3 scripts/fetch.py
 	python3 scripts/migrate.py --fetch
 	python3 scripts/extract.py fetch
-validate:    ## schema and checks X1 to X12, offline
+validate:    ## schema and checks X1 to X13, offline
 	python3 scripts/validate.py
 test:        ## every test, on invented data
 	python3 -m unittest discover -s tests
@@ -19,6 +19,7 @@ build:       ## the release in build/release: validate, runs of methods, decisio
 	python3 scripts/decide.py
 	python3 scripts/coverage.py
 	python3 scripts/build_db.py --out $(RELEASE)
+	python3 scripts/roadmap.py
 check: build   ## what CI runs: build twice and compare; every generated file is up to date
 	python3 scripts/build_db.py --check-twice
 	python3 scripts/migrate.py --check
@@ -29,6 +30,7 @@ check: build   ## what CI runs: build twice and compare; every generated file is
 	python3 scripts/export_biohackit.py --release $(RELEASE) --check
 	python3 scripts/leads.py --check
 	python3 scripts/site.py --check
+	python3 scripts/roadmap.py --check
 diff:        ## make diff PREVIOUS=<folder of an older release>
 	python3 scripts/diff.py $(PREVIOUS) $(RELEASE) --out $(RELEASE)
 explain:     ## make explain MEASURE=apob KIND=reference_interval REGION=EU SEX=female
@@ -55,12 +57,11 @@ catalog:
 	python3 scripts/stages.py
 	python3 scripts/table.py
 	python3 scripts/overview.py
-	python3 scripts/roadmap.py
 	python3 scripts/market.py
 	python3 scripts/site.py
 eu:          ## the European Union, taken again from the documents (network)
 	python3 scripts/eu.py --fetch
 legacy-check:   ## the checks of the old catalog
-	python3 scripts/units.py && python3 scripts/build.py --check && python3 scripts/inventory.py --check && python3 scripts/eu.py --check && python3 scripts/site.py --check && python3 scripts/table.py --check && python3 scripts/overview.py --check && python3 scripts/evipedia.py --check && python3 scripts/diseases.py --check && python3 scripts/stages.py --check && python3 scripts/roadmap.py --check && python3 scripts/market.py --check
+	python3 scripts/units.py && python3 scripts/build.py --check && python3 scripts/inventory.py --check && python3 scripts/eu.py --check && python3 scripts/site.py --check && python3 scripts/table.py --check && python3 scripts/overview.py --check && python3 scripts/evipedia.py --check && python3 scripts/diseases.py --check && python3 scripts/stages.py --check && python3 scripts/market.py --check
 news:        ## newer versions of the projects we import (network)
 	python3 scripts/fetch.py --news

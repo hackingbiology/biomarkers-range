@@ -107,7 +107,23 @@
     "row": "Lp(a) levels, low risk",
     "column": null,
     "pattern": "Individuals with Lp\\(a\\) levels (?P<high_sign><)(?P<high>[0-9]+) (?P<unit>nmol/L) \\([0-9]+ mg/dL\\) are considered low risk"
-   }
+   },
+   "purpose": "risk",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The statement uses the levels for risk stratification and recommends to measure Lp(a) at least once in every adult.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "to measure Lp(a) levels at least once in every adult for risk stratification",
+      "column": null,
+      "pattern": "to measure Lp\\(a\\) levels at least once in every adult for risk stratification"
+     }
+    }
+   ]
   },
   {
    "id": "lipoprotein-a-molar.nla-lpa-2024.dl.intermediate-risk",
@@ -124,7 +140,23 @@
     "row": "Lp(a) levels, intermediate risk",
     "column": null,
     "pattern": "individuals with Lp\\(a\\) levels between (?P<low>[0-9]+) and (?P<high>[0-9]+) (?P<unit>nmol/L) \\([0-9]+–[0-9]+ mg/dL\\) are at intermediate risk"
-   }
+   },
+   "purpose": "risk",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The statement uses the levels for risk stratification and recommends to measure Lp(a) at least once in every adult.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "to measure Lp(a) levels at least once in every adult for risk stratification",
+      "column": null,
+      "pattern": "to measure Lp\\(a\\) levels at least once in every adult for risk stratification"
+     }
+    }
+   ]
   },
   {
    "id": "lipoprotein-a-molar.nla-lpa-2024.dl.high-risk",
@@ -141,7 +173,23 @@
     "row": "Lp(a) levels, high risk",
     "column": null,
     "pattern": "individuals with Lp\\(a\\) levels (?P<low_sign>≥)(?P<low>[0-9]+) (?P<unit>nmol/L) \\([0-9]+ mg/dL\\) are considered high risk"
-   }
+   },
+   "purpose": "risk",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The statement uses the levels for risk stratification and recommends to measure Lp(a) at least once in every adult.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "to measure Lp(a) levels at least once in every adult for risk stratification",
+      "column": null,
+      "pattern": "to measure Lp\\(a\\) levels at least once in every adult for risk stratification"
+     }
+    }
+   ]
   },
   {
    "id": "lipoprotein-a.nla-lpa-2024.dl.low-risk",
@@ -159,7 +207,23 @@
     "column": null,
     "pattern": "Individuals with Lp\\(a\\) levels (?P<high_sign><)[0-9]+ nmol/L \\((?P<high>[0-9]+) (?P<unit>mg/dL)\\) are considered low risk"
    },
-   "note": "The value in mg/dL stands in brackets after the value in nmol/L, as the source prints it; the sign is the one printed before the value in nmol/L. Nothing is converted by us."
+   "note": "The value in mg/dL stands in brackets after the value in nmol/L, as the source prints it; the sign is the one printed before the value in nmol/L. Nothing is converted by us.",
+   "purpose": "risk",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The statement uses the levels for risk stratification and recommends to measure Lp(a) at least once in every adult.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "to measure Lp(a) levels at least once in every adult for risk stratification",
+      "column": null,
+      "pattern": "to measure Lp\\(a\\) levels at least once in every adult for risk stratification"
+     }
+    }
+   ]
   },
   {
    "id": "lipoprotein-a.nla-lpa-2024.dl.intermediate-risk",
@@ -177,7 +241,23 @@
     "column": null,
     "pattern": "individuals with Lp\\(a\\) levels between [0-9]+ and [0-9]+ nmol/L \\((?P<low>[0-9]+)–(?P<high>[0-9]+) (?P<unit>mg/dL)\\) are at intermediate risk"
    },
-   "note": "The value in mg/dL stands in brackets after the value in nmol/L, as the source prints it; the sign is the one printed before the value in nmol/L. Nothing is converted by us."
+   "note": "The value in mg/dL stands in brackets after the value in nmol/L, as the source prints it; the sign is the one printed before the value in nmol/L. Nothing is converted by us.",
+   "purpose": "risk",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The statement uses the levels for risk stratification and recommends to measure Lp(a) at least once in every adult.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "to measure Lp(a) levels at least once in every adult for risk stratification",
+      "column": null,
+      "pattern": "to measure Lp\\(a\\) levels at least once in every adult for risk stratification"
+     }
+    }
+   ]
   },
   {
    "id": "lipoprotein-a.nla-lpa-2024.dl.high-risk",
@@ -195,7 +275,23 @@
     "column": null,
     "pattern": "individuals with Lp\\(a\\) levels (?P<low_sign>≥)[0-9]+ nmol/L \\((?P<low>[0-9]+) (?P<unit>mg/dL)\\) are considered high risk"
    },
-   "note": "The value in mg/dL stands in brackets after the value in nmol/L, as the source prints it; the sign is the one printed before the value in nmol/L. Nothing is converted by us."
+   "note": "The value in mg/dL stands in brackets after the value in nmol/L, as the source prints it; the sign is the one printed before the value in nmol/L. Nothing is converted by us.",
+   "purpose": "risk",
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The statement uses the levels for risk stratification and recommends to measure Lp(a) at least once in every adult.",
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "to measure Lp(a) levels at least once in every adult for risk stratification",
+      "column": null,
+      "pattern": "to measure Lp\\(a\\) levels at least once in every adult for risk stratification"
+     }
+    }
+   ]
   }
  ],
  "proofs": [
@@ -271,6 +367,7 @@
   "status": "in_force: it is the update of 2024 of the statement of 2019, and no later NLA statement on Lp(a) was found by the web search of 2 January 2027. The ACC/AHA guideline of 2026, which also covers Lp(a), could not be read.",
   "web page": "stable is false: the page may give other bytes at each download.",
   "age": "The document prints this word and gives no age in numbers. The word is stored as printed and is read at its place in the file (DECISIONS D-30); no number is put in its place.",
-  "secondary document": "This is the page of the NLA with the highlights and the abstract, not the statement in the journal, which answered 403 to the program and has no record here: relation summary_of, naming the source itself (DECISIONS D-31)."
+  "secondary document": "This is the page of the NLA with the highlights and the abstract, not the statement in the journal, which answered 403 to the program and has no record here: relation summary_of, naming the source itself (DECISIONS D-31).",
+  "notes of the tables and sentences around the numbers": "The notes under each table, the sentence before and after each number and the warnings of the document were read on 2 January 2027; what they say is in use_notes of each row."
  }
 }
