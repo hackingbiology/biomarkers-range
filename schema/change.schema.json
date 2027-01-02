@@ -1,0 +1,96 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://hackingbiology.github.io/biomarkers-range/schema/change.schema.json",
+ "title": "Change",
+ "description": "One difference between two releases. Written by scripts/diff.py into changes.jsonl.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "release_old",
+  "release_new",
+  "subject_type",
+  "subject_id",
+  "change_type",
+  "fields",
+  "before",
+  "after",
+  "reason",
+  "severity"
+ ],
+ "properties": {
+  "release_old": {
+   "type": "string",
+   "minLength": 1
+  },
+  "release_new": {
+   "type": "string",
+   "minLength": 1
+  },
+  "subject_type": {
+   "enum": [
+    "measure",
+    "source",
+    "artifact",
+    "cohort",
+    "evidence",
+    "decision",
+    "rules"
+   ]
+  },
+  "subject_id": {
+   "type": "string",
+   "minLength": 1
+  },
+  "change_type": {
+   "enum": [
+    "added",
+    "removed",
+    "correction",
+    "new_evidence",
+    "source_updated",
+    "source_withdrawn",
+    "policy",
+    "review",
+    "licence",
+    "editorial"
+   ]
+  },
+  "fields": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1
+   }
+  },
+  "before": {
+   "type": [
+    "object",
+    "null"
+   ]
+  },
+  "after": {
+   "type": [
+    "object",
+    "null"
+   ]
+  },
+  "reason": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "minLength": 1,
+   "description": "From the field change_reason of the record, when the author gave one."
+  },
+  "severity": {
+   "enum": [
+    "none",
+    "label",
+    "scope",
+    "bound",
+    "state"
+   ],
+   "description": "What a reader of the value would notice. Not a measure of risk to health."
+  }
+ }
+}

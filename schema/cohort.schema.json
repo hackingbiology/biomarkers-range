@@ -1,0 +1,265 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://hackingbiology.github.io/biomarkers-range/schema/cohort.schema.json",
+ "title": "Cohort and strata",
+ "description": "The people behind the values of a source, and the groups it splits them into. Files: data/cohorts/*.jsonl.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "id",
+  "source_id",
+  "label",
+  "countries",
+  "recruitment_years",
+  "sampling",
+  "health_definition",
+  "exclusions",
+  "n_total",
+  "n_unit",
+  "fasting",
+  "specimen",
+  "assay",
+  "population_descriptors",
+  "strata"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^[a-z0-9][a-z0-9._:@-]*$"
+  },
+  "source_id": {
+   "type": "string",
+   "pattern": "^[a-z0-9][a-z0-9._:@-]*$"
+  },
+  "label": {
+   "type": "string",
+   "minLength": 1
+  },
+  "countries": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "pattern": "^[A-Z]{2}$"
+   }
+  },
+  "recruitment_years": {
+   "type": [
+    "object",
+    "null"
+   ],
+   "additionalProperties": false,
+   "required": [
+    "from",
+    "to"
+   ],
+   "properties": {
+    "from": {
+     "type": "integer"
+    },
+    "to": {
+     "type": "integer"
+    }
+   }
+  },
+  "sampling": {
+   "enum": [
+    "direct",
+    "indirect",
+    "probability_survey",
+    "not_reported"
+   ]
+  },
+  "health_definition": {
+   "type": "string",
+   "minLength": 1,
+   "description": "How the source defines a healthy reference person, in our words, or not_reported."
+  },
+  "exclusions": {
+   "type": "string",
+   "minLength": 1,
+   "description": "As the source states them, in our words, or not_reported."
+  },
+  "n_total": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "minimum": 0
+  },
+  "n_unit": {
+   "enum": [
+    "people",
+    "samples",
+    null
+   ]
+  },
+  "fasting": {
+   "enum": [
+    "fasting",
+    "non_fasting",
+    "mixed",
+    "not_reported",
+    "not_applicable"
+   ]
+  },
+  "specimen": {
+   "type": "string",
+   "minLength": 1,
+   "description": "serum, plasma, whole blood, urine, or not_reported."
+  },
+  "assay": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "method",
+    "platform",
+    "traceable_to"
+   ],
+   "properties": {
+    "method": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "minLength": 1
+    },
+    "platform": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "minLength": 1
+    },
+    "traceable_to": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "minLength": 1
+    }
+   }
+  },
+  "population_descriptors": {
+   "type": "array",
+   "description": "Ethnicity, ancestry and the like, in the words and taxonomy of the source. For research only: never used to correct a value.",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "taxonomy",
+     "value"
+    ],
+    "properties": {
+     "taxonomy": {
+      "type": "string",
+      "minLength": 1
+     },
+     "value": {
+      "type": "string",
+      "minLength": 1
+     }
+    }
+   }
+  },
+  "strata": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "id",
+     "sex",
+     "age",
+     "n"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._:@-]*$"
+     },
+     "sex": {
+      "enum": [
+       "female",
+       "male",
+       "all",
+       "not_reported",
+       "unknown",
+       "not_applicable"
+      ]
+     },
+     "age": {
+      "$ref": "#/$defs/age"
+     },
+     "n": {
+      "type": [
+       "integer",
+       "null"
+      ],
+      "minimum": 0
+     }
+    }
+   }
+  }
+ },
+ "$defs": {
+  "age": {
+   "type": "object",
+   "additionalProperties": false,
+   "description": "An age band as the source gives it. state says which of the four cases holds; unknown is never read as all.",
+   "required": [
+    "state",
+    "from",
+    "from_included",
+    "to",
+    "to_included",
+    "unit"
+   ],
+   "properties": {
+    "state": {
+     "enum": [
+      "stated",
+      "all",
+      "not_reported",
+      "unknown"
+     ]
+    },
+    "from": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^-?[0-9]+(\\.[0-9]+)?$"
+    },
+    "from_included": {
+     "type": [
+      "boolean",
+      "null"
+     ]
+    },
+    "to": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^-?[0-9]+(\\.[0-9]+)?$"
+    },
+    "to_included": {
+     "type": [
+      "boolean",
+      "null"
+     ]
+    },
+    "unit": {
+     "enum": [
+      "years",
+      "months",
+      "weeks",
+      "days",
+      null
+     ]
+    }
+   }
+  }
+ }
+}

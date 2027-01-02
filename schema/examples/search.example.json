@@ -1,0 +1,16 @@
+{
+ "id": "marker-b.ri.us",
+ "measure_id": "marker-b",
+ "region": "US",
+ "kind": "reference_interval",
+ "result": "not_found",
+ "searched": [
+  {
+   "where": "site of Invented Authority A",
+   "words": "Marker B reference interval",
+   "day": "2000-01-01"
+  }
+ ],
+ "source_ids": [],
+ "note": null
+}

@@ -1,0 +1,225 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://hackingbiology.github.io/biomarkers-range/schema/source.schema.json",
+ "title": "Source",
+ "description": "A work that states values: a standard, a study, a guideline, a dataset, a person. Its files are artifacts. Files: data/sources/*.jsonl.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "id",
+  "title",
+  "issuer",
+  "type",
+  "voice",
+  "url",
+  "doi",
+  "pmid",
+  "published",
+  "status",
+  "superseded_by",
+  "issuer_region",
+  "countries_of_collection",
+  "jurisdiction",
+  "independence_cluster",
+  "relations",
+  "rights",
+  "disclosures",
+  "registry_id"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^[a-z0-9][a-z0-9._:@-]*$"
+  },
+  "title": {
+   "type": "string",
+   "minLength": 1
+  },
+  "issuer": {
+   "type": "string",
+   "minLength": 1
+  },
+  "type": {
+   "enum": [
+    "national_standard",
+    "harmonised_multicentre_study",
+    "guideline",
+    "primary_study",
+    "population_survey",
+    "laboratory_handbook",
+    "compiled_dataset",
+    "named_person",
+    "commercial_list",
+    "method_paper"
+   ]
+  },
+  "voice": {
+   "enum": [
+    "official",
+    "research",
+    "opinion",
+    "laboratory",
+    "commercial"
+   ],
+   "description": "Who speaks. A description, never a score."
+  },
+  "url": {
+   "type": "string",
+   "pattern": "^https?://"
+  },
+  "doi": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "minLength": 1
+  },
+  "pmid": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "minLength": 1
+  },
+  "published": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$"
+  },
+  "status": {
+   "enum": [
+    "in_force",
+    "superseded",
+    "retracted",
+    "unknown"
+   ]
+  },
+  "superseded_by": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^[a-z0-9][a-z0-9._:@-]*$"
+  },
+  "issuer_region": {
+   "enum": [
+    "WORLD",
+    "EU",
+    "US",
+    "CN",
+    "OTHER"
+   ],
+   "description": "Where the body that issues it sits. Not where people were sampled."
+  },
+  "countries_of_collection": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "pattern": "^[A-Z]{2}$"
+   },
+   "description": "Where the people were sampled. Empty when not reported."
+  },
+  "jurisdiction": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "pattern": "^[A-Z]{2}$"
+   },
+   "description": "Countries for which the issuer means it. Empty when none is stated."
+  },
+  "independence_cluster": {
+   "type": "string",
+   "pattern": "^[a-z0-9][a-z0-9._:@-]*$",
+   "description": "Sources that rest on the same data or copy each other share one cluster. Counts use clusters, not rows."
+  },
+  "relations": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "type",
+     "target"
+    ],
+    "properties": {
+     "type": {
+      "enum": [
+       "adopts",
+       "translates",
+       "quotes",
+       "same_cohort",
+       "derived_from",
+       "imported_through"
+      ]
+     },
+     "target": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._:@-]*$"
+     }
+    }
+   }
+  },
+  "rights": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "licence",
+    "redistribution",
+    "quote_allowed",
+    "terms_url",
+    "checked_on"
+   ],
+   "properties": {
+    "licence": {
+     "type": "string",
+     "minLength": 1,
+     "description": "SPDX expression, or the words of the source, or unknown."
+    },
+    "redistribution": {
+     "enum": [
+      "open",
+      "facts_and_locator",
+      "not_published",
+      "unknown"
+     ],
+     "description": "open: the file may be republished. facts_and_locator: only the numbers, where they are and the hash. not_published: nothing leaves the repository. unknown is treated as facts_and_locator."
+    },
+    "quote_allowed": {
+     "type": "boolean"
+    },
+    "terms_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "minLength": 1
+    },
+    "checked_on": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    }
+   }
+  },
+  "disclosures": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "minLength": 1,
+   "description": "For a named person: what they sell or are paid for, as they state it."
+  },
+  "registry_id": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "minLength": 1,
+   "description": "source_id in research/kb-v0.3/pipeline/source_registry.csv, when it is there."
+  }
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "schema_version": 1,
+ "release": "0.0.0-invented",
+ "rules_version": "2.0",
+ "notice": "Not medical advice. A row says machine_verified when only a program checked it, and human_approved only when a person signed.",
+ "loinc_notice": "This material contains content from LOINC (https://loinc.org), copyright Regenstrief Institute, Inc.",
+ "panels": [
+  {
+   "id": "panel-a",
+   "name": "Invented panel A",
+   "measures": [
+    "marker-b"
+   ]
+  }
+ ],
+ "rows": [
+  {
+   "id": "marker-b.standard-a-0000.ri.women-18-65@1",
+   "measure_id": "marker-b",
+   "loinc": "0000-0",
+   "kind": "reference_interval",
+   "region": "EU",
+   "countries": [],
+   "sex": "F",
+   "age_from": 18,
+   "age_from_included": true,
+   "age_to": 65,
+   "age_to_included": false,
+   "low": "10.0",
+   "low_included": true,
+   "high": "20.0",
+   "high_included": true,
+   "unit": "mg/dL",
+   "ucum": "mg/dL",
+   "population": "Invented reference people of Standard A",
+   "method": null,
+   "context": [],
+   "stage": null,
+   "stated_by": null,
+   "endpoint": null,
+   "voice": "official",
+   "source": {
+    "name": "Invented Standard A: reference intervals of Marker B",
+    "version": "invented edition 1",
+    "licence": "unknown",
+    "url": "https://example.org/standard-a.pdf",
+    "retrieved_at": "2000-01-01"
+   },
+   "locator": "page 3, Table 1 (invented), row Marker B, women 18 to 64 years, column Reference interval",
+   "quote": null,
+   "artifact_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "text_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+   "checked_on": "2000-01-02",
+   "evidence_status": "machine_verified",
+   "decision_id": "marker-b.ri.eu.female.general",
+   "decision_state": "machine_candidate",
+   "review_state": "machine_verified",
+   "signed_by": null,
+   "reasons": [
+    "ONLY_ELIGIBLE_CLUSTER",
+    "REVIEW_MISSING"
+   ]
+  }
+ ],
+ "abstentions": [
+  {
+   "decision_id": "marker-b.ri.cn.female.general",
+   "measure_id": "marker-b",
+   "loinc": "0000-0",
+   "kind": "reference_interval",
+   "region": "CN",
+   "sex": "F",
+   "state": "insufficient_evidence",
+   "reasons": [
+    "NO_ELIGIBLE_EVIDENCE"
+   ]
+  }
+ ]
+}

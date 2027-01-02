@@ -1,0 +1,652 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://hackingbiology.github.io/biomarkers-range/schema/evidence.schema.json",
+ "title": "Evidence",
+ "description": "One claim of one source, as printed, with the exact place where a program finds it again. Files: data/evidence/**/*.jsonl.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "id",
+  "revision",
+  "supersedes",
+  "measure_id",
+  "source_id",
+  "artifact_id",
+  "cohort_id",
+  "stratum_id",
+  "through",
+  "legacy_id",
+  "locator",
+  "quote",
+  "kind",
+  "kind_source_label",
+  "form",
+  "low",
+  "low_included",
+  "high",
+  "high_included",
+  "unit",
+  "quantile_low",
+  "quantile_high",
+  "low_ci",
+  "high_ci",
+  "sex",
+  "age",
+  "context",
+  "stage",
+  "stated_by",
+  "endpoint",
+  "derivation",
+  "status",
+  "verification",
+  "ai_review",
+  "human_review",
+  "reasons"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^[a-z0-9][a-z0-9._:@-]*$",
+   "description": "Stable through corrections. <measure>.<source>.<kind short>.<stratum>."
+  },
+  "revision": {
+   "type": "integer",
+   "minimum": 1
+  },
+  "supersedes": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "minimum": 1,
+   "description": "The revision this one replaces. The old one stays in the file with status superseded."
+  },
+  "measure_id": {
+   "type": "string",
+   "pattern": "^[a-z0-9][a-z0-9._:@-]*$"
+  },
+  "source_id": {
+   "type": "string",
+   "pattern": "^[a-z0-9][a-z0-9._:@-]*$"
+  },
+  "artifact_id": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^[a-z0-9][a-z0-9._:@-]*$",
+   "description": "Null only for an imported row whose original was not fetched yet."
+  },
+  "cohort_id": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^[a-z0-9][a-z0-9._:@-]*$"
+  },
+  "stratum_id": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^[a-z0-9][a-z0-9._:@-]*$"
+  },
+  "through": {
+   "enum": [
+    "own",
+    "longevity-ranges",
+    "nhanes-lab-percentiles",
+    "lifefrom-ri"
+   ],
+   "description": "own: read by us in the original. The others: taken from an open project at a fixed commit."
+  },
+  "legacy_id": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "minLength": 1,
+   "description": "Row id or raw-row hash in the old catalog or in the import, so that each old row is accounted for."
+  },
+  "locator": {
+   "type": [
+    "object",
+    "null"
+   ],
+   "additionalProperties": false,
+   "description": "Where the numbers are in the artifact. A program must find exactly these values there.",
+   "required": [
+    "type",
+    "page",
+    "table",
+    "row",
+    "column",
+    "pattern"
+   ],
+   "properties": {
+    "type": {
+     "enum": [
+      "pdf_text",
+      "pdf_cell",
+      "xml_cell",
+      "html_text",
+      "csv_row",
+      "json_path",
+      "scanned_page"
+     ]
+    },
+    "page": {
+     "type": [
+      "integer",
+      "null"
+     ],
+     "minimum": 0
+    },
+    "table": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "minLength": 1,
+     "description": "Table label or id in the artifact."
+    },
+    "row": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "minLength": 1,
+     "description": "The row header as printed, or the row key."
+    },
+    "column": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "minLength": 1,
+     "description": "The column header as printed, or the column key."
+    },
+    "pattern": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "minLength": 1,
+     "description": "Regular expression with named groups low and high, anchored on the row and column words, not only on the numbers."
+    }
+   }
+  },
+  "quote": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "minLength": 1,
+   "description": "Words of the source. Null when the rights of the source do not allow a quotation: then the locator and the hash stand for it."
+  },
+  "kind": {
+   "enum": [
+    "reference_interval",
+    "population_percentiles",
+    "decision_limit",
+    "therapeutic_target",
+    "context_limit",
+    "critical_limit",
+    "analytical_range",
+    "outcome_association",
+    "stated_optimal"
+   ],
+   "description": "The kind we assign after reading what the number means."
+  },
+  "kind_source_label": {
+   "type": "string",
+   "minLength": 1,
+   "description": "What the source itself calls it, in its words, or not_stated."
+  },
+  "form": {
+   "enum": [
+    "two_sided",
+    "upper_only",
+    "lower_only",
+    "point"
+   ],
+   "description": "A missing lower bound is never zero."
+  },
+  "low": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^-?[0-9]+(\\.[0-9]+)?$"
+  },
+  "low_included": {
+   "type": [
+    "boolean",
+    "null"
+   ]
+  },
+  "high": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^-?[0-9]+(\\.[0-9]+)?$"
+  },
+  "high_included": {
+   "type": [
+    "boolean",
+    "null"
+   ]
+  },
+  "unit": {
+   "type": "string",
+   "minLength": 1,
+   "description": "As printed."
+  },
+  "quantile_low": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^-?[0-9]+(\\.[0-9]+)?$",
+   "description": "For example 0.025. Null when the source does not say."
+  },
+  "quantile_high": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^-?[0-9]+(\\.[0-9]+)?$"
+  },
+  "low_ci": {
+   "type": [
+    "object",
+    "null"
+   ],
+   "additionalProperties": false,
+   "required": [
+    "low",
+    "high",
+    "level"
+   ],
+   "properties": {
+    "low": {
+     "type": "string",
+     "pattern": "^-?[0-9]+(\\.[0-9]+)?$"
+    },
+    "high": {
+     "type": "string",
+     "pattern": "^-?[0-9]+(\\.[0-9]+)?$"
+    },
+    "level": {
+     "type": "string",
+     "pattern": "^-?[0-9]+(\\.[0-9]+)?$"
+    }
+   }
+  },
+  "high_ci": {
+   "type": [
+    "object",
+    "null"
+   ],
+   "additionalProperties": false,
+   "required": [
+    "low",
+    "high",
+    "level"
+   ],
+   "properties": {
+    "low": {
+     "type": "string",
+     "pattern": "^-?[0-9]+(\\.[0-9]+)?$"
+    },
+    "high": {
+     "type": "string",
+     "pattern": "^-?[0-9]+(\\.[0-9]+)?$"
+    },
+    "level": {
+     "type": "string",
+     "pattern": "^-?[0-9]+(\\.[0-9]+)?$"
+    }
+   }
+  },
+  "sex": {
+   "enum": [
+    "female",
+    "male",
+    "all",
+    "not_reported",
+    "unknown",
+    "not_applicable"
+   ]
+  },
+  "age": {
+   "$ref": "#/$defs/age"
+  },
+  "context": {
+   "type": "array",
+   "description": "Conditions that the source attaches to the value. Empty means the source attaches none, not that none exists.",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "type",
+     "code",
+     "words",
+     "negated"
+    ],
+    "properties": {
+     "type": {
+      "enum": [
+       "medicine",
+       "supplement",
+       "condition",
+       "state",
+       "method",
+       "risk_group",
+       "fasting",
+       "pregnancy"
+      ]
+     },
+     "code": {
+      "type": "string",
+      "minLength": 1
+     },
+     "words": {
+      "type": "string",
+      "minLength": 1
+     },
+     "negated": {
+      "type": "boolean"
+     }
+    }
+   }
+  },
+  "stage": {
+   "type": [
+    "object",
+    "null"
+   ],
+   "additionalProperties": false,
+   "required": [
+    "name",
+    "stage_kind",
+    "order"
+   ],
+   "description": "For a decision limit that is one step between normal and disease.",
+   "properties": {
+    "name": {
+     "type": "string",
+     "minLength": 1
+    },
+    "stage_kind": {
+     "enum": [
+      "risk_of_disease",
+      "disease_without_symptoms",
+      "band_of_a_scale",
+      "disease",
+      "normal"
+     ]
+    },
+    "order": {
+     "type": "integer",
+     "minimum": 0
+    }
+   }
+  },
+  "stated_by": {
+   "type": [
+    "object",
+    "null"
+   ],
+   "additionalProperties": false,
+   "required": [
+    "name",
+    "role"
+   ],
+   "description": "Mandatory for stated_optimal: the person or body that holds this value to be best.",
+   "properties": {
+    "name": {
+     "type": "string",
+     "minLength": 1
+    },
+    "role": {
+     "type": "string",
+     "minLength": 1
+    }
+   }
+  },
+  "endpoint": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "minLength": 1,
+   "description": "For outcome_association and therapeutic_target: the outcome or the goal, as the source names it."
+  },
+  "derivation": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "type",
+    "parents",
+    "factor",
+    "factor_source"
+   ],
+   "properties": {
+    "type": {
+     "enum": [
+      "source_assertion",
+      "unit_conversion",
+      "read_from_quotation"
+     ]
+    },
+    "parents": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._:@-]*$"
+     }
+    },
+    "factor": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^-?[0-9]+(\\.[0-9]+)?$"
+    },
+    "factor_source": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "minLength": 1
+    }
+   }
+  },
+  "status": {
+   "enum": [
+    "imported_unverified",
+    "machine_verified",
+    "human_reviewed",
+    "contested",
+    "withdrawn",
+    "superseded"
+   ]
+  },
+  "verification": {
+   "type": [
+    "object",
+    "null"
+   ],
+   "additionalProperties": false,
+   "required": [
+    "method",
+    "tool",
+    "artifact_sha256",
+    "checked_on"
+   ],
+   "description": "Written by scripts/extract.py, never by hand.",
+   "properties": {
+    "method": {
+     "enum": [
+      "cell",
+      "pattern",
+      "raw_row",
+      "two_readers"
+     ]
+    },
+    "tool": {
+     "type": "string",
+     "minLength": 1
+    },
+    "artifact_sha256": {
+     "type": "string",
+     "pattern": "^[0-9a-f]{64}$"
+    },
+    "checked_on": {
+     "type": "string",
+     "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    }
+   }
+  },
+  "ai_review": {
+   "type": [
+    "object",
+    "null"
+   ],
+   "additionalProperties": false,
+   "required": [
+    "consensus",
+    "run_ids"
+   ],
+   "description": "What AI runs said. A signal for triage, never a proof and never a status.",
+   "properties": {
+    "consensus": {
+     "enum": [
+      "agreement_verified",
+      "agreement_unverified",
+      "disagreement",
+      "not_found",
+      "out_of_scope"
+     ]
+    },
+    "run_ids": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    }
+   }
+  },
+  "human_review": {
+   "type": [
+    "object",
+    "null"
+   ],
+   "additionalProperties": false,
+   "required": [
+    "reviewer",
+    "role",
+    "day",
+    "verdict",
+    "note"
+   ],
+   "properties": {
+    "reviewer": {
+     "type": "string",
+     "minLength": 1
+    },
+    "role": {
+     "type": "string",
+     "minLength": 1
+    },
+    "day": {
+     "type": "string",
+     "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "verdict": {
+     "enum": [
+      "confirmed",
+      "contested"
+     ]
+    },
+    "note": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "minLength": 1
+    }
+   }
+  },
+  "reasons": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "pattern": "^[A-Z][A-Z0-9_]*$"
+   }
+  }
+ },
+ "$defs": {
+  "age": {
+   "type": "object",
+   "additionalProperties": false,
+   "description": "An age band as the source gives it. state says which of the four cases holds; unknown is never read as all.",
+   "required": [
+    "state",
+    "from",
+    "from_included",
+    "to",
+    "to_included",
+    "unit"
+   ],
+   "properties": {
+    "state": {
+     "enum": [
+      "stated",
+      "all",
+      "not_reported",
+      "unknown"
+     ]
+    },
+    "from": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^-?[0-9]+(\\.[0-9]+)?$"
+    },
+    "from_included": {
+     "type": [
+      "boolean",
+      "null"
+     ]
+    },
+    "to": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^-?[0-9]+(\\.[0-9]+)?$"
+    },
+    "to_included": {
+     "type": [
+      "boolean",
+      "null"
+     ]
+    },
+    "unit": {
+     "enum": [
+      "years",
+      "months",
+      "weeks",
+      "days",
+      null
+     ]
+    }
+   }
+  }
+ }
+}

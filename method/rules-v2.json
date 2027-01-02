@@ -1,0 +1,192 @@
+{
+ "version": "2.0-draft",
+ "status": "not_clinically_validated_not_approved",
+ "replaces": "method/rules.json version 1.0, which stays in the repository as history",
+ "based_on": [
+  "research/kb-v0.3/pipeline/policy_proposal.json version 0.1-proposed",
+  "research/kb-v0.3/pipeline/Biohackit_Reference_Range_Pipeline_Architecture_v0.1.md sections 1, 3, 4, 9, 11",
+  "method/rules.json version 1.0"
+ ],
+ "how_to_read": "A gate is a question with four answers: pass, fail, unknown, not_applicable. A program answers it from fields of the data, never from an opinion. The answers are stored for each evidence row in each decision. No gate gives points, and no gate looks at the name of a journal or of a country. An invariant is a check on the whole data: when it fails, nothing is built.",
+ "layers": {
+  "evidence": "Every claim of every source stays, side by side, also when it is excluded from a decision. Old rule D1 holds here without change.",
+  "decision": "For one exact scope (measure, kind, region, sex, context) the gates give one state. This layer is new. A decision never changes, removes or averages an evidence row."
+ },
+ "kinds": {
+  "reference_interval": "where the central part of a defined reference population falls, as stated by the source (usually 2.5 to 97.5 in 100)",
+  "population_percentiles": "where the people of a survey fall; they are not selected for health",
+  "decision_limit": "from which value a disease or a step before it is named, or an action is taken",
+  "therapeutic_target": "the goal that a guideline gives to a treated person or to a risk group",
+  "context_limit": "a limit that holds only with a medicine, a supplement, a condition or a state",
+  "critical_limit": "a value that asks for urgent action",
+  "analytical_range": "what a method can measure or report; it says nothing about health",
+  "outcome_association": "the band that a study links with the lowest rate of a named outcome; it is not a goal",
+  "stated_optimal": "the value that a named person or body holds to be best"
+ },
+ "kind_migration": {
+  "reference_interval": "reference_interval",
+  "population_percentiles": "population_percentiles",
+  "decision_limit": "decision_limit",
+  "context_limit": "context_limit",
+  "optimal": "stated_optimal when the source is a named person or a body that gives its own view; therapeutic_target when a guideline gives a goal; outcome_association when a study reports the band of lowest risk. A program maps by source type; what it cannot map stays stated_optimal with the reason KIND_TO_BE_READ."
+ },
+ "decided_kinds": ["reference_interval", "decision_limit", "therapeutic_target", "critical_limit"],
+ "side_by_side_kinds": ["population_percentiles", "context_limit", "analytical_range", "outcome_association", "stated_optimal"],
+ "side_by_side_rule": "For these kinds no decision is made. Every row is shown with who states it. Nothing is chosen, ranked or averaged.",
+ "scope_regions": {
+  "WORLD": "a body that speaks for no single country or union: WHO, IFCC, KDIGO and the like",
+  "EU": "the European Union, a European society, or a group of European countries; a single European country is shown with its code",
+  "US": "the United States",
+  "CN": "China"
+ },
+ "region_rule": "Regions are the order in which we ask, not a mark of quality. An evidence row keeps the real countries of its study and of its issuer. A source of another country is kept and shown as such; it does not answer a scope of these four.",
+ "evidence_statuses": {
+  "imported_unverified": "taken from another open project, or typed with its place, and not yet found again in the original by a program",
+  "machine_verified": "a program found exactly these numbers at the stated place of an artifact with the stated hash",
+  "human_reviewed": "machine_verified, and a named person read it and confirmed",
+  "contested": "a person or a program found it wrong; it is kept and not used",
+  "withdrawn": "the source withdrew it",
+  "superseded": "a later revision of the same row exists"
+ },
+ "decision_states": {
+  "not_evaluated": "the scope is listed and the engine has not run on it",
+  "insufficient_evidence": "no evidence row passes the gates; the reasons say which gate stopped each one",
+  "conflict": "eligible rows of independent sources differ, and no approved method settles it; all are shown",
+  "not_applicable": "this kind has no meaning for this measure (a reference interval of a calculated risk category, for example)",
+  "machine_candidate": "the gates KIND to PARTITION pass and CONFLICT is resolved; REVIEW is not. pending_state says what it becomes when a person signs",
+  "selected": "one set of one source, signed by a person",
+  "multiple_contextual": "several sets, each for its stated context, signed by a person",
+  "withdrawn": "a decision that was published and no longer holds"
+ },
+ "gates": [
+  {
+   "id": "KIND",
+   "applies_to": "evidence in a scope",
+   "condition": "The kind of the row, assigned after reading what the source means, equals the kind of the scope.",
+   "checks": ["evidence.kind == scope.kind", "evidence.kind_source_label is not empty"],
+   "result_when_unresolved": "excluded from this decision; shown as an alternative of another kind",
+   "reason_codes": {"fail": ["KIND_OTHER"], "unknown": ["KIND_TO_BE_READ"]},
+   "comes_from": ["K1", "policy KIND"]
+  },
+  {
+   "id": "IDENTITY",
+   "applies_to": "evidence",
+   "condition": "Same analyte, property and specimen as the measure; the unit is known; no conversion between measures that must not be converted.",
+   "checks": ["evidence.measure_id exists", "evidence.unit is listed for the measure in scripts/units.py or equals measure.unit", "evidence.derivation.type != unit_conversion or derivation.factor and factor_source are set", "no parent of the row belongs to a measure in measure.never_convert_to", "cohort.specimen equals measure.specimen, or unknown"],
+   "result_when_unresolved": "conditional candidate: kept, not selectable",
+   "reason_codes": {"fail": ["UNIT_NOT_COMPARABLE", "FORBIDDEN_CONVERSION", "SPECIMEN_DIFFERS"], "unknown": ["SPECIMEN_UNKNOWN", "ASSAY_UNKNOWN"]},
+   "comes_from": ["N1", "policy IDENTITY"]
+  },
+  {
+   "id": "PROVENANCE",
+   "applies_to": "evidence",
+   "condition": "The original is used, and a program found the numbers of the row at its locator in an artifact with a fixed hash.",
+   "checks": ["evidence.status in (machine_verified, human_reviewed)", "evidence.verification.artifact_sha256 == artifact.sha256", "evidence.through == own, or the original of the imported row was fetched and verified", "source.type != commercial_list", "locator.type != scanned_page, or verification.method == two_readers"],
+   "result_when_unresolved": "unverified candidate: kept, labelled, not selectable, not exported",
+   "reason_codes": {"fail": ["NUMBER_NOT_AT_LOCATOR", "ARTIFACT_CHANGED", "SOURCE_NOT_ACCOUNTABLE"], "unknown": ["ORIGINAL_NOT_READ", "SCANNED_PAGE_ONE_READER", "BOUND_DERIVED_FROM_QUOTATION"]},
+   "comes_from": ["S1", "S2", "S3", "N2", "policy PROVENANCE"]
+  },
+  {
+   "id": "CURRENT",
+   "applies_to": "evidence",
+   "condition": "The source is the version in force.",
+   "checks": ["source.status == in_force"],
+   "result_when_unresolved": "kept and labelled; selectable only when no row of a source in force exists for the scope, with the caveat OLDER_VERSION",
+   "reason_codes": {"fail": ["SOURCE_SUPERSEDED", "SOURCE_RETRACTED"], "unknown": ["CURRENTNESS_UNKNOWN"]},
+   "comes_from": ["S4"]
+  },
+  {
+   "id": "SCOPE",
+   "applies_to": "evidence in a scope",
+   "condition": "Sex, age and context are stated by the source and cover the scope. A missing one is not read as all, zero, adult, fasting, healthy or normal.",
+   "checks": ["evidence.sex == scope.sex or evidence.sex == all", "evidence.age.state in (stated, all)", "age.from_included and age.to_included are set when the bound is set", "scope.context == general and evidence.context is empty, or evidence.context holds scope.context"],
+   "result_when_unresolved": "conditional candidate: shown with the missing field named, not selectable",
+   "reason_codes": {"fail": ["SEX_OTHER", "CONTEXT_OTHER"], "unknown": ["SEX_NOT_REPORTED", "AGE_NOT_REPORTED", "AGE_BOUND_INCLUSION_UNKNOWN", "BOUND_INCLUSION_UNKNOWN"]},
+   "comes_from": ["P1", "policy SCOPE", "policy NO_MISSING_INFERENCE"]
+  },
+  {
+   "id": "TRANSFER",
+   "applies_to": "evidence in a scope",
+   "condition": "The source itself means its values for the region of the scope, and says for which methods they hold.",
+   "checks": ["source.type in (national_standard, harmonised_multicentre_study, guideline)", "scope.region is covered by source.jurisdiction, or by source.issuer_region when jurisdiction is empty", "for reference_interval: cohort.assay.traceable_to is set, or the source states that the interval holds across methods (reason TRANSFER_STATED_BY_SOURCE)"],
+   "result_when_unresolved": "unverified candidate: a value of one laboratory, one study or one survey stays a local value",
+   "reason_codes": {"fail": ["LOCAL_LABORATORY_VALUE", "SURVEY_NOT_REFERENCE_POPULATION", "REGION_NOT_COVERED"], "unknown": ["TRACEABILITY_NOT_REPORTED", "JURISDICTION_NOT_STATED"]},
+   "comes_from": ["V4", "policy TRANSFER", "architecture section 4 routes A, B, D"]
+  },
+  {
+   "id": "PARTITION",
+   "applies_to": "the set of rows of one source in a scope",
+   "condition": "The split by age and sex is the one that the source publishes. The set of one source is taken whole. Strata of different sources are never joined, and no new split is made here.",
+   "checks": ["all selected rows share one source_id", "the age bands of the set do not overlap for the sex of the scope", "no row of the set has derivation.type other than source_assertion or unit_conversion"],
+   "result_when_unresolved": "indeterminate: the decision is insufficient_evidence with the reason",
+   "reason_codes": {"fail": ["STRATA_OVERLAP", "STRATA_FROM_SEVERAL_SOURCES"], "unknown": ["PARTITION_NOT_DESCRIBED"]},
+   "comes_from": ["policy PARTITION", "architecture section 5"]
+  },
+  {
+   "id": "CONFLICT",
+   "applies_to": "decision",
+   "condition": "After the gates above, the eligible sets belong to one independence cluster, or they state the same bounds in the same unit, or each holds for a different stated context, or an approved method run settles their difference.",
+   "checks": ["count of independence clusters among eligible sets", "bounds equal as decimals after a stored conversion", "contexts differ by a field of the data (assay, countries, context)", "a statistical_run with status completed exists and its method is listed as approved in method/partition/registry.json"],
+   "result_when_unresolved": "conflict: every eligible set is an alternative; nothing is chosen",
+   "reason_codes": {"pass": ["ONLY_ELIGIBLE_CLUSTER", "SOURCES_AGREE", "DIFFERENT_STATED_CONTEXT", "METHOD_RUN_SETTLES"], "fail": ["SOURCES_DIFFER_NO_APPROVED_METHOD", "METHOD_INPUTS_MISSING"]},
+   "note": "No method is approved today: the benchmark is pending. So METHOD_RUN_SETTLES cannot occur yet. Runs are stored and shown, and do not decide.",
+   "comes_from": ["D1", "policy CONFLICT", "policy selection_methods"]
+  },
+  {
+   "id": "REVIEW",
+   "applies_to": "decision",
+   "condition": "A named person signed exactly this content of the decision.",
+   "checks": ["a line of data/signoffs.jsonl has decision_id, verdict approved and content_sha256 equal to decision.content_sha256", "signoff.reviewer is listed in method/reviewers.json"],
+   "result_when_unresolved": "machine_candidate, with pending_state. Never selected, never multiple_contextual",
+   "reason_codes": {"fail": ["REVIEW_REJECTED"], "unknown": ["REVIEW_MISSING", "SIGNOFF_OUTDATED"]},
+   "comes_from": ["R1", "policy REVIEW", "policy NO_AI_VOTE"]
+  },
+  {
+   "id": "RIGHTS",
+   "applies_to": "source, at publication",
+   "condition": "The terms of the source allow what is published. This gate never changes a decision: rights are not scientific merit.",
+   "checks": ["rights.redistribution == open: the file may be committed and quoted", "facts_and_locator or unknown: numbers, locator and hash only; quote is null unless rights.quote_allowed", "not_published: the row stays out of every public file"],
+   "result_when_unresolved": "treated as facts_and_locator",
+   "reason_codes": {"unknown": ["RIGHTS_NOT_CHECKED"], "fail": ["NOT_PUBLISHED_BY_TERMS"]},
+   "comes_from": ["REPRODUCIBILITY rule 3", "policy REVIEW second part", "architecture section 4"]
+  }
+ ],
+ "decision_table": [
+  {"when": "the measure has no meaning for the kind (listed in data/scopes.jsonl with not_applicable and a reason)", "state": "not_applicable"},
+  {"when": "no set passes KIND, IDENTITY, PROVENANCE, SCOPE, TRANSFER and PARTITION", "state": "insufficient_evidence"},
+  {"when": "eligible sets exist and CONFLICT fails", "state": "conflict"},
+  {"when": "CONFLICT passes with one set (or equal sets) and REVIEW is unresolved", "state": "machine_candidate", "pending_state": "selected"},
+  {"when": "CONFLICT passes by DIFFERENT_STATED_CONTEXT and REVIEW is unresolved", "state": "machine_candidate", "pending_state": "multiple_contextual"},
+  {"when": "as the two lines above and REVIEW passes", "state": "selected or multiple_contextual"},
+  {"when": "CURRENT fails for every eligible set", "state": "as above, with the caveat OLDER_VERSION"}
+ ],
+ "invariants": [
+  {"id": "NO_AI_VOTE", "rule": "No field written by an AI changes a status or a state. evidence.ai_review is read by dashboards and dossiers only. scripts/decide.py and scripts/extract.py do not read it.", "test": "changing every ai_review in a fixture leaves decisions.jsonl identical"},
+  {"id": "NO_MISSING_INFERENCE", "rule": "not_reported and unknown never match a scope. No code path turns a null bound into zero or a missing age into adult.", "test": "fixture rows with age.state not_reported never reach disposition selected"},
+  {"id": "NO_AVERAGE", "rule": "No bound in any output is computed from two evidence rows. A derived row has exactly one parent and a stored factor.", "test": "every low and high in decisions and export equals a low or high of one evidence row, or that value times its stored factor"},
+  {"id": "NO_KIND_SUBSTITUTION", "rule": "A row of one kind is never used to answer a scope of another kind. A survey percentile is never a reference interval; a reference interval is never a decision limit.", "test": "for every selected candidate, evidence.kind == scope.kind"},
+  {"id": "NUMBERS_AS_PRINTED", "rule": "low, high and unit are the characters of the source. Decimals are text. A conversion is a new row that names its parent.", "test": "schema pattern; no float in any file; validate.py check X3"},
+  {"id": "DESCRIPTORS", "rule": "Ethnicity, ancestry and race are kept in cohort.population_descriptors in the words of the source and are never a field of a scope. No value is corrected by them.", "test": "scope schema has no such field; decide.py does not read population_descriptors"},
+  {"id": "VOICES", "rule": "official, research, opinion, laboratory, commercial describe who speaks. A named person gives only stated_optimal. A survey gives only population_percentiles. A commercial list is kept, marked and never published in the export. On a page the order is official, research, experts, laboratories: an order of voices, not a verdict.", "test": "validate.py checks X6 and X7"},
+  {"id": "VERSION", "rule": "A release names the hash of its inputs, rules, schemas and code, and lists every change from the release before with its reason. A rule changes only with a new version of this file and the list of decisions that change with it.", "test": "make check; make diff PREVIOUS=..."}
+ ],
+ "changes_from_1_0": [
+  {"old": "S1", "now": "PROVENANCE check SOURCE_NOT_ACCOUNTABLE and source.type", "change": "kept", "why": "same meaning; the list of accountable types is now a field"},
+  {"old": "S2", "now": "invariant VOICES and PROVENANCE", "change": "kept", "why": "commercial lists stay in the data, marked, unpublished"},
+  {"old": "S3", "now": "PROVENANCE check on through and ORIGINAL_NOT_READ", "change": "stricter", "why": "an imported row no longer counts until its original is read; in 1.0 it was shown beside verified rows"},
+  {"old": "S4", "now": "gate CURRENT", "change": "kept", "why": "now a stored answer with a caveat instead of a sentence"},
+  {"old": "S5", "now": "scope_regions and region_rule", "change": "changed", "why": "the four regions stay the order of work; evidence is no longer forced into one of four codes (Knowledge Base, architecture section 2)"},
+  {"old": "V1-V4", "now": "source.voice and invariant VOICES", "change": "kept as description", "why": "the Knowledge Base forbids ranking by prestige; a voice never was a rank"},
+  {"old": "K1", "now": "gate KIND, invariant NO_KIND_SUBSTITUTION, nine kinds", "change": "extended", "why": "optimal is split in three; the kind printed by the source and the kind we assign are two fields"},
+  {"old": "N1", "now": "invariant NUMBERS_AS_PRINTED", "change": "kept", "why": "unchanged"},
+  {"old": "N2", "now": "gate PROVENANCE with a locator", "change": "stricter", "why": "a number found anywhere in a quotation is not enough: it must be at the row and column named (Knowledge Base, architecture sections 2 and 9.3)"},
+  {"old": "P1", "now": "gate SCOPE, invariant NO_MISSING_INFERENCE", "change": "stricter", "why": "the old page wrote adults when the age was missing; four states replace the empty field"},
+  {"old": "D1", "now": "layer evidence, invariant NO_AVERAGE, gate CONFLICT, side_by_side_rule", "change": "changed", "why": "all rows still stay side by side and nothing is averaged. New: for four kinds a scoped decision may name one set, when it is the only eligible one. The rule still chooses nothing between sources that differ"},
+  {"old": "D2", "now": "invariant VOICES, last sentence", "change": "kept", "why": "display order only"},
+  {"old": "R1", "now": "gate REVIEW and evidence status human_reviewed", "change": "changed", "why": "one named person who signs an exact content, instead of two readers; work goes on without it as machine_candidate; a second reader is asked only for a scanned page"},
+  {"old": "C1", "now": "invariant VERSION", "change": "kept", "why": "now proved by make diff"},
+  {"old": "policy DESCRIPTORS, NO_AI_VOTE, NO_MISSING_INFERENCE, VERSION", "now": "invariants of the same name", "change": "taken as they are", "why": "Knowledge Base"},
+  {"old": "policy budget_proposal", "now": "not in this file", "change": "left out", "why": "a budget is not a rule on values; AI runs are paused by the owner"}
+ ],
+ "default_clinical_use": false
+}

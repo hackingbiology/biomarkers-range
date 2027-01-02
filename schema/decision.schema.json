@@ -1,0 +1,346 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://hackingbiology.github.io/biomarkers-range/schema/decision.schema.json",
+ "title": "Decision",
+ "description": "What the rules give for one scope: the chosen set of one source, several by context, a conflict, or not enough evidence. Written by scripts/decide.py.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "id",
+  "scope",
+  "rules_version",
+  "rules_sha256",
+  "state",
+  "pending_state",
+  "candidates",
+  "selected_evidence_ids",
+  "selected_source_ids",
+  "age_coverage",
+  "run_ids",
+  "reasons",
+  "caveats",
+  "content_sha256",
+  "signoff"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^[a-z0-9][a-z0-9._:@-]*$",
+   "description": "<measure>.<kind short>.<region>.<sex>.<context>, lower case."
+  },
+  "scope": {
+   "$ref": "#/$defs/scope"
+  },
+  "rules_version": {
+   "type": "string",
+   "minLength": 1
+  },
+  "rules_sha256": {
+   "type": "string",
+   "pattern": "^[0-9a-f]{64}$"
+  },
+  "state": {
+   "enum": [
+    "not_evaluated",
+    "insufficient_evidence",
+    "conflict",
+    "not_applicable",
+    "machine_candidate",
+    "selected",
+    "multiple_contextual",
+    "withdrawn"
+   ],
+   "description": "machine_candidate: every gate that a program can check passes, no person has signed. selected and multiple_contextual exist only with a signoff."
+  },
+  "pending_state": {
+   "enum": [
+    "selected",
+    "multiple_contextual",
+    null
+   ],
+   "description": "Set only when state is machine_candidate."
+  },
+  "candidates": {
+   "type": "array",
+   "description": "Every evidence row of the measure, each with its fate and the reasons.",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "evidence_id",
+     "revision",
+     "disposition",
+     "gates",
+     "reasons"
+    ],
+    "properties": {
+     "evidence_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._:@-]*$"
+     },
+     "revision": {
+      "type": "integer",
+      "minimum": 1
+     },
+     "disposition": {
+      "enum": [
+       "selected",
+       "alternative",
+       "excluded"
+      ]
+     },
+     "gates": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "KIND",
+       "IDENTITY",
+       "PROVENANCE",
+       "CURRENT",
+       "SCOPE",
+       "TRANSFER",
+       "PARTITION"
+      ],
+      "properties": {
+       "KIND": {
+        "enum": [
+         "pass",
+         "fail",
+         "unknown",
+         "not_applicable"
+        ]
+       },
+       "IDENTITY": {
+        "enum": [
+         "pass",
+         "fail",
+         "unknown",
+         "not_applicable"
+        ]
+       },
+       "PROVENANCE": {
+        "enum": [
+         "pass",
+         "fail",
+         "unknown",
+         "not_applicable"
+        ]
+       },
+       "CURRENT": {
+        "enum": [
+         "pass",
+         "fail",
+         "unknown",
+         "not_applicable"
+        ]
+       },
+       "SCOPE": {
+        "enum": [
+         "pass",
+         "fail",
+         "unknown",
+         "not_applicable"
+        ]
+       },
+       "TRANSFER": {
+        "enum": [
+         "pass",
+         "fail",
+         "unknown",
+         "not_applicable"
+        ]
+       },
+       "PARTITION": {
+        "enum": [
+         "pass",
+         "fail",
+         "unknown",
+         "not_applicable"
+        ]
+       }
+      }
+     },
+     "reasons": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[A-Z][A-Z0-9_]*$"
+      }
+     }
+    }
+   }
+  },
+  "selected_evidence_ids": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "pattern": "^[a-z0-9][a-z0-9._:@-]*$"
+   }
+  },
+  "selected_source_ids": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "pattern": "^[a-z0-9][a-z0-9._:@-]*$"
+   },
+   "description": "One source for selected. Several for multiple_contextual. Strata of different sources are never mixed in one set."
+  },
+  "age_coverage": {
+   "type": "array",
+   "description": "Ages, in years, that the chosen set covers. What is not listed is not covered.",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "from",
+     "to"
+    ],
+    "properties": {
+     "from": {
+      "type": "string",
+      "pattern": "^-?[0-9]+(\\.[0-9]+)?$"
+     },
+     "to": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "pattern": "^-?[0-9]+(\\.[0-9]+)?$"
+     }
+    }
+   }
+  },
+  "run_ids": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "pattern": "^[a-z0-9][a-z0-9._:@-]*$"
+   }
+  },
+  "reasons": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "pattern": "^[A-Z][A-Z0-9_]*$"
+   }
+  },
+  "caveats": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "pattern": "^[A-Z][A-Z0-9_]*$"
+   }
+  },
+  "content_sha256": {
+   "type": "string",
+   "pattern": "^[0-9a-f]{64}$",
+   "description": "Hash of this record without content_sha256 and signoff. A signoff must carry the same hash."
+  },
+  "signoff": {
+   "anyOf": [
+    {
+     "type": "null"
+    },
+    {
+     "$ref": "#/$defs/signoff"
+    }
+   ]
+  }
+ },
+ "$defs": {
+  "scope": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "measure_id",
+    "kind",
+    "region",
+    "sex",
+    "context"
+   ],
+   "description": "The exact question. One line of data/scopes.jsonl.",
+   "properties": {
+    "measure_id": {
+     "type": "string",
+     "pattern": "^[a-z0-9][a-z0-9._:@-]*$"
+    },
+    "kind": {
+     "enum": [
+      "reference_interval",
+      "decision_limit",
+      "therapeutic_target",
+      "critical_limit"
+     ]
+    },
+    "region": {
+     "enum": [
+      "WORLD",
+      "EU",
+      "US",
+      "CN"
+     ]
+    },
+    "sex": {
+     "enum": [
+      "female",
+      "male"
+     ]
+    },
+    "context": {
+     "type": "string",
+     "minLength": 1,
+     "description": "general, or the code of one context."
+    }
+   }
+  },
+  "signoff": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "decision_id",
+    "content_sha256",
+    "reviewer",
+    "role",
+    "day",
+    "verdict",
+    "note"
+   ],
+   "description": "A person signs one exact content of one decision. One line of data/signoffs.jsonl. When the content changes the signature no longer applies.",
+   "properties": {
+    "decision_id": {
+     "type": "string",
+     "pattern": "^[a-z0-9][a-z0-9._:@-]*$"
+    },
+    "content_sha256": {
+     "type": "string",
+     "pattern": "^[0-9a-f]{64}$"
+    },
+    "reviewer": {
+     "type": "string",
+     "minLength": 1
+    },
+    "role": {
+     "type": "string",
+     "minLength": 1
+    },
+    "day": {
+     "type": "string",
+     "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "verdict": {
+     "enum": [
+      "approved",
+      "rejected"
+     ]
+    },
+    "note": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "minLength": 1
+    }
+   }
+  }
+ }
+}

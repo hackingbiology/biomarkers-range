@@ -1,0 +1,19 @@
+{
+ "id": "standard-a-0000@aaaaaaaaaaaa",
+ "source_id": "standard-a-0000",
+ "url": "https://example.org/standard-a.pdf",
+ "mirror_url": null,
+ "format": "pdf",
+ "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+ "bytes": 1234,
+ "stable": true,
+ "retrieved_on": "2000-01-01",
+ "version_label": "invented edition 1",
+ "text_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+ "extractor": {
+  "tool": "pdftotext-layout",
+  "version": "0.0.0-invented"
+ },
+ "committed": false,
+ "supersedes": null
+}

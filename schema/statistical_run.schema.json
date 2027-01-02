@@ -1,0 +1,199 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://hackingbiology.github.io/biomarkers-range/schema/statistical_run.schema.json",
+ "title": "Statistical run",
+ "description": "One run of one published method on stated inputs. Written by scripts/compare.py into the release; never typed.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "id",
+  "method_id",
+  "method_version",
+  "code_sha256",
+  "inputs",
+  "assumptions",
+  "config",
+  "status",
+  "reasons",
+  "lower",
+  "upper"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^[a-z0-9][a-z0-9._:@-]*$"
+  },
+  "method_id": {
+   "type": "string",
+   "pattern": "^[a-z0-9][a-z0-9._:@-]*$",
+   "description": "Key of method/partition/registry.json, which holds the DOI, the formula place and the threshold with its source."
+  },
+  "method_version": {
+   "type": "string",
+   "minLength": 1
+  },
+  "code_sha256": {
+   "type": "string",
+   "pattern": "^[0-9a-f]{64}$"
+  },
+  "inputs": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "evidence_id",
+     "revision",
+     "role"
+    ],
+    "properties": {
+     "evidence_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._:@-]*$"
+     },
+     "revision": {
+      "type": "integer",
+      "minimum": 1
+     },
+     "role": {
+      "enum": [
+       "a",
+       "b",
+       "pooled",
+       "subgroup"
+      ]
+     }
+    }
+   }
+  },
+  "assumptions": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "code",
+     "verified"
+    ],
+    "properties": {
+     "code": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9_]*$"
+     },
+     "verified": {
+      "type": "boolean"
+     }
+    }
+   }
+  },
+  "config": {
+   "type": "object",
+   "description": "Scale and other settings, all fixed. No seed is needed: no method here draws random numbers.",
+   "additionalProperties": {
+    "type": "string"
+   }
+  },
+  "status": {
+   "enum": [
+    "completed",
+    "not_applicable",
+    "indeterminate",
+    "error"
+   ]
+  },
+  "reasons": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "pattern": "^[A-Z][A-Z0-9_]*$"
+   }
+  },
+  "lower": {
+   "type": [
+    "object",
+    "null"
+   ],
+   "additionalProperties": false,
+   "required": [
+    "statistic",
+    "value",
+    "threshold",
+    "verdict"
+   ],
+   "properties": {
+    "statistic": {
+     "type": "string",
+     "minLength": 1
+    },
+    "value": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^-?[0-9]+(\\.[0-9]+)?$"
+    },
+    "threshold": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^-?[0-9]+(\\.[0-9]+)?$"
+    },
+    "verdict": {
+     "enum": [
+      "pool",
+      "partition",
+      "within_margin",
+      "outside_margin",
+      "indeterminate",
+      "not_applicable"
+     ]
+    }
+   }
+  },
+  "upper": {
+   "type": [
+    "object",
+    "null"
+   ],
+   "additionalProperties": false,
+   "required": [
+    "statistic",
+    "value",
+    "threshold",
+    "verdict"
+   ],
+   "properties": {
+    "statistic": {
+     "type": "string",
+     "minLength": 1
+    },
+    "value": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^-?[0-9]+(\\.[0-9]+)?$"
+    },
+    "threshold": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^-?[0-9]+(\\.[0-9]+)?$"
+    },
+    "verdict": {
+     "enum": [
+      "pool",
+      "partition",
+      "within_margin",
+      "outside_margin",
+      "indeterminate",
+      "not_applicable"
+     ]
+    }
+   }
+  }
+ }
+}

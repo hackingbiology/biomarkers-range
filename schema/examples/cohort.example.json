@@ -1,0 +1,48 @@
+{
+ "id": "standard-a-0000:reference-people",
+ "source_id": "standard-a-0000",
+ "label": "Invented reference people of Standard A",
+ "countries": [],
+ "recruitment_years": null,
+ "sampling": "direct",
+ "health_definition": "not_reported",
+ "exclusions": "not_reported",
+ "n_total": 1000,
+ "n_unit": "people",
+ "fasting": "not_reported",
+ "specimen": "serum",
+ "assay": {
+  "method": null,
+  "platform": null,
+  "traceable_to": null
+ },
+ "population_descriptors": [],
+ "strata": [
+  {
+   "id": "women-18-65",
+   "sex": "female",
+   "age": {
+    "state": "stated",
+    "from": "18",
+    "from_included": true,
+    "to": "65",
+    "to_included": false,
+    "unit": "years"
+   },
+   "n": 500
+  },
+  {
+   "id": "men-18-65",
+   "sex": "male",
+   "age": {
+    "state": "stated",
+    "from": "18",
+    "from_included": true,
+    "to": "65",
+    "to_included": false,
+    "unit": "years"
+   },
+   "n": 500
+  }
+ ]
+}

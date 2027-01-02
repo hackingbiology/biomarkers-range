@@ -1,0 +1,72 @@
+{
+ "id": "marker-b.ri.eu.female.general",
+ "scope": {
+  "measure_id": "marker-b",
+  "kind": "reference_interval",
+  "region": "EU",
+  "sex": "female",
+  "context": "general"
+ },
+ "rules_version": "2.0",
+ "rules_sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+ "state": "machine_candidate",
+ "pending_state": "selected",
+ "candidates": [
+  {
+   "evidence_id": "marker-b.standard-a-0000.ri.women-18-65",
+   "revision": 1,
+   "disposition": "selected",
+   "gates": {
+    "KIND": "pass",
+    "IDENTITY": "pass",
+    "PROVENANCE": "pass",
+    "CURRENT": "pass",
+    "SCOPE": "pass",
+    "TRANSFER": "pass",
+    "PARTITION": "pass"
+   },
+   "reasons": [
+    "ONLY_ELIGIBLE_CLUSTER"
+   ]
+  },
+  {
+   "evidence_id": "marker-b.survey-d-0000.pp.women-18-65",
+   "revision": 1,
+   "disposition": "excluded",
+   "gates": {
+    "KIND": "fail",
+    "IDENTITY": "pass",
+    "PROVENANCE": "pass",
+    "CURRENT": "pass",
+    "SCOPE": "pass",
+    "TRANSFER": "not_applicable",
+    "PARTITION": "not_applicable"
+   },
+   "reasons": [
+    "KIND_OTHER"
+   ]
+  }
+ ],
+ "selected_evidence_ids": [
+  "marker-b.standard-a-0000.ri.women-18-65"
+ ],
+ "selected_source_ids": [
+  "standard-a-0000"
+ ],
+ "age_coverage": [
+  {
+   "from": "18",
+   "to": "65"
+  }
+ ],
+ "run_ids": [],
+ "reasons": [
+  "ONLY_ELIGIBLE_CLUSTER",
+  "REVIEW_MISSING"
+ ],
+ "caveats": [
+  "AGE_GAP_ABOVE_65"
+ ],
+ "content_sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+ "signoff": null
+}

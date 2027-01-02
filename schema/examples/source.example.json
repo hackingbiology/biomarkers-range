@@ -1,0 +1,27 @@
+{
+ "id": "standard-a-0000",
+ "title": "Invented Standard A: reference intervals of Marker B",
+ "issuer": "Invented Authority A",
+ "type": "national_standard",
+ "voice": "official",
+ "url": "https://example.org/standard-a.pdf",
+ "doi": null,
+ "pmid": null,
+ "published": "2000",
+ "status": "in_force",
+ "superseded_by": null,
+ "issuer_region": "EU",
+ "countries_of_collection": [],
+ "jurisdiction": [],
+ "independence_cluster": "standard-a",
+ "relations": [],
+ "rights": {
+  "licence": "unknown",
+  "redistribution": "facts_and_locator",
+  "quote_allowed": false,
+  "terms_url": null,
+  "checked_on": "2000-01-01"
+ },
+ "disclosures": null,
+ "registry_id": null
+}

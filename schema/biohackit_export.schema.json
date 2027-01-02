@@ -1,0 +1,524 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://hackingbiology.github.io/biomarkers-range/schema/biohackit_export.schema.json",
+ "title": "Export for biohack.it",
+ "description": "The file that biohack.it reads at a fixed commit: export/biohackit/ranges.json. It holds only rows whose numbers a program found again in the original.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "schema_version",
+  "release",
+  "rules_version",
+  "notice",
+  "loinc_notice",
+  "panels",
+  "rows",
+  "abstentions"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": 1
+  },
+  "release": {
+   "type": "string",
+   "minLength": 1
+  },
+  "rules_version": {
+   "type": "string",
+   "minLength": 1
+  },
+  "notice": {
+   "const": "Not medical advice. A row says machine_verified when only a program checked it, and human_approved only when a person signed."
+  },
+  "loinc_notice": {
+   "type": "string",
+   "minLength": 1
+  },
+  "panels": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "id",
+     "name",
+     "measures"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._:@-]*$"
+     },
+     "name": {
+      "type": "string",
+      "minLength": 1
+     },
+     "measures": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[a-z0-9][a-z0-9._:@-]*$"
+      },
+      "minItems": 1
+     }
+    }
+   }
+  },
+  "rows": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/row"
+   }
+  },
+  "abstentions": {
+   "type": "array",
+   "description": "Scopes without a value, each with its state and reasons, so that the site can say why nothing is shown.",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "decision_id",
+     "measure_id",
+     "loinc",
+     "kind",
+     "region",
+     "sex",
+     "state",
+     "reasons"
+    ],
+    "properties": {
+     "decision_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._:@-]*$"
+     },
+     "measure_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._:@-]*$"
+     },
+     "loinc": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "kind": {
+      "enum": [
+       "reference_interval",
+       "decision_limit",
+       "therapeutic_target",
+       "critical_limit"
+      ]
+     },
+     "region": {
+      "enum": [
+       "WORLD",
+       "EU",
+       "US",
+       "CN"
+      ]
+     },
+     "sex": {
+      "enum": [
+       "F",
+       "M"
+      ]
+     },
+     "state": {
+      "enum": [
+       "insufficient_evidence",
+       "conflict",
+       "not_applicable",
+       "not_evaluated",
+       "withdrawn"
+      ]
+     },
+     "reasons": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[A-Z][A-Z0-9_]*$"
+      }
+     }
+    }
+   }
+  }
+ },
+ "$defs": {
+  "row": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "id",
+    "measure_id",
+    "loinc",
+    "kind",
+    "region",
+    "countries",
+    "sex",
+    "age_from",
+    "age_from_included",
+    "age_to",
+    "age_to_included",
+    "low",
+    "low_included",
+    "high",
+    "high_included",
+    "unit",
+    "ucum",
+    "population",
+    "method",
+    "context",
+    "stage",
+    "stated_by",
+    "endpoint",
+    "voice",
+    "source",
+    "locator",
+    "quote",
+    "artifact_sha256",
+    "text_sha256",
+    "checked_on",
+    "evidence_status",
+    "decision_id",
+    "decision_state",
+    "review_state",
+    "signed_by",
+    "reasons"
+   ],
+   "properties": {
+    "id": {
+     "type": "string",
+     "minLength": 1,
+     "description": "<evidence id>@<revision>."
+    },
+    "measure_id": {
+     "type": "string",
+     "pattern": "^[a-z0-9][a-z0-9._:@-]*$"
+    },
+    "loinc": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^[0-9]{1,7}-[0-9]$"
+    },
+    "kind": {
+     "enum": [
+      "reference_interval",
+      "population_percentiles",
+      "decision_limit",
+      "therapeutic_target",
+      "context_limit",
+      "critical_limit",
+      "analytical_range",
+      "outcome_association",
+      "stated_optimal"
+     ]
+    },
+    "region": {
+     "enum": [
+      "WORLD",
+      "EU",
+      "US",
+      "CN",
+      "OTHER"
+     ]
+    },
+    "countries": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$"
+     }
+    },
+    "sex": {
+     "enum": [
+      "F",
+      "M",
+      null
+     ],
+     "description": "Null: the source says that the value holds for both."
+    },
+    "age_from": {
+     "type": [
+      "integer",
+      "null"
+     ],
+     "minimum": 0
+    },
+    "age_from_included": {
+     "type": [
+      "boolean",
+      "null"
+     ]
+    },
+    "age_to": {
+     "type": [
+      "integer",
+      "null"
+     ],
+     "minimum": 0
+    },
+    "age_to_included": {
+     "type": [
+      "boolean",
+      "null"
+     ]
+    },
+    "low": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^-?[0-9]+(\\.[0-9]+)?$"
+    },
+    "low_included": {
+     "type": [
+      "boolean",
+      "null"
+     ]
+    },
+    "high": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^-?[0-9]+(\\.[0-9]+)?$"
+    },
+    "high_included": {
+     "type": [
+      "boolean",
+      "null"
+     ]
+    },
+    "unit": {
+     "type": "string",
+     "minLength": 1
+    },
+    "ucum": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "minLength": 1
+    },
+    "population": {
+     "type": "string",
+     "minLength": 1,
+     "description": "As the source says, in our words."
+    },
+    "method": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "minLength": 1,
+     "description": "Assay or platform when the value is tied to one."
+    },
+    "context": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "type",
+       "code",
+       "words"
+      ],
+      "properties": {
+       "type": {
+        "type": "string",
+        "minLength": 1
+       },
+       "code": {
+        "type": "string",
+        "minLength": 1
+       },
+       "words": {
+        "type": "string",
+        "minLength": 1
+       }
+      }
+     }
+    },
+    "stage": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "additionalProperties": false,
+     "required": [
+      "name",
+      "stage_kind",
+      "order"
+     ],
+     "properties": {
+      "name": {
+       "type": "string",
+       "minLength": 1
+      },
+      "stage_kind": {
+       "type": "string",
+       "minLength": 1
+      },
+      "order": {
+       "type": "integer"
+      }
+     }
+    },
+    "stated_by": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "additionalProperties": false,
+     "required": [
+      "name",
+      "role",
+      "disclosures"
+     ],
+     "properties": {
+      "name": {
+       "type": "string",
+       "minLength": 1
+      },
+      "role": {
+       "type": "string",
+       "minLength": 1
+      },
+      "disclosures": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "minLength": 1
+      }
+     }
+    },
+    "endpoint": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "minLength": 1
+    },
+    "voice": {
+     "enum": [
+      "official",
+      "research",
+      "opinion",
+      "laboratory"
+     ]
+    },
+    "source": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "name",
+      "version",
+      "licence",
+      "url",
+      "retrieved_at"
+     ],
+     "description": "The five fields that terminology.Source of biohack.it takes.",
+     "properties": {
+      "name": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 200
+      },
+      "version": {
+       "type": "string",
+       "maxLength": 64
+      },
+      "licence": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 200
+      },
+      "url": {
+       "type": "string",
+       "pattern": "^https?://",
+       "maxLength": 500
+      },
+      "retrieved_at": {
+       "type": "string",
+       "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+      }
+     }
+    },
+    "locator": {
+     "type": "string",
+     "minLength": 1,
+     "description": "Readable: page, table, row, column."
+    },
+    "quote": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "minLength": 1
+    },
+    "artifact_sha256": {
+     "type": "string",
+     "pattern": "^[0-9a-f]{64}$"
+    },
+    "text_sha256": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^[0-9a-f]{64}$"
+    },
+    "checked_on": {
+     "type": "string",
+     "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "evidence_status": {
+     "enum": [
+      "machine_verified",
+      "human_reviewed"
+     ]
+    },
+    "decision_id": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^[a-z0-9][a-z0-9._:@-]*$",
+     "description": "Null for kinds that are shown side by side and never chosen."
+    },
+    "decision_state": {
+     "enum": [
+      "machine_candidate",
+      "selected",
+      "multiple_contextual",
+      "conflict",
+      null
+     ]
+    },
+    "review_state": {
+     "enum": [
+      "machine_verified",
+      "human_approved"
+     ],
+     "description": "human_approved only when a person signed: the decision, or for a side-by-side row the evidence itself."
+    },
+    "signed_by": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "minLength": 1
+    },
+    "reasons": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9_]*$"
+     }
+    }
+   }
+  }
+ }
+}

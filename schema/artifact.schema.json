@@ -1,0 +1,126 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://hackingbiology.github.io/biomarkers-range/schema/artifact.schema.json",
+ "title": "Artifact",
+ "description": "One exact file of a source, fixed by its hash. Never changed: a new file is a new artifact. Files: data/artifacts/*.jsonl.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "id",
+  "source_id",
+  "url",
+  "mirror_url",
+  "format",
+  "sha256",
+  "bytes",
+  "stable",
+  "retrieved_on",
+  "version_label",
+  "text_sha256",
+  "extractor",
+  "committed",
+  "supersedes"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^[a-z0-9][a-z0-9._:@-]*$",
+   "description": "<source_id>@<first 12 hex of sha256>."
+  },
+  "source_id": {
+   "type": "string",
+   "pattern": "^[a-z0-9][a-z0-9._:@-]*$"
+  },
+  "url": {
+   "type": "string",
+   "pattern": "^https?://"
+  },
+  "mirror_url": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^https?://"
+  },
+  "format": {
+   "enum": [
+    "pdf",
+    "pdf_scanned",
+    "html",
+    "xml",
+    "csv",
+    "json"
+   ]
+  },
+  "sha256": {
+   "type": "string",
+   "pattern": "^[0-9a-f]{64}$"
+  },
+  "bytes": {
+   "type": "integer",
+   "minimum": 1
+  },
+  "stable": {
+   "type": "boolean",
+   "description": "False for a web page whose bytes change at each download: then only text_sha256 and the extracted numbers are compared."
+  },
+  "retrieved_on": {
+   "type": "string",
+   "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+   "description": "The day the file was taken. An input that is recorded, never the time of a build."
+  },
+  "version_label": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "minLength": 1
+  },
+  "text_sha256": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^[0-9a-f]{64}$",
+   "description": "Hash of the text taken out of the file, with runs of white space made one space."
+  },
+  "extractor": {
+   "type": [
+    "object",
+    "null"
+   ],
+   "additionalProperties": false,
+   "required": [
+    "tool",
+    "version"
+   ],
+   "properties": {
+    "tool": {
+     "enum": [
+      "pdftotext",
+      "pdftotext-layout",
+      "xml",
+      "html",
+      "csv",
+      "json"
+     ]
+    },
+    "version": {
+     "type": "string",
+     "minLength": 1
+    }
+   }
+  },
+  "committed": {
+   "type": "boolean",
+   "description": "True only when rights.redistribution of the source is open and the file is in the repository."
+  },
+  "supersedes": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^[a-z0-9][a-z0-9._:@-]*$"
+  }
+ }
+}

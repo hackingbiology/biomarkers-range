@@ -1,0 +1,19 @@
+{
+ "release_old": "0.1.0",
+ "release_new": "0.2.0",
+ "subject_type": "decision",
+ "subject_id": "marker-b.ri.eu.female.general",
+ "change_type": "new_evidence",
+ "fields": [
+  "state",
+  "selected_evidence_ids"
+ ],
+ "before": {
+  "state": "insufficient_evidence"
+ },
+ "after": {
+  "state": "machine_candidate"
+ },
+ "reason": "Invented Standard A was read.",
+ "severity": "state"
+}

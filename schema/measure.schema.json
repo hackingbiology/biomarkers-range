@@ -1,0 +1,137 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://hackingbiology.github.io/biomarkers-range/schema/measure.schema.json",
+ "title": "Measure",
+ "description": "One thing that is measured, with its exact identity. File: data/measures.jsonl.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "id",
+  "name",
+  "domain",
+  "panel",
+  "loinc",
+  "property",
+  "specimen",
+  "unit",
+  "ucum",
+  "never_convert_to",
+  "priority",
+  "first_set",
+  "aliases"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^[a-z0-9][a-z0-9._:@-]*$"
+  },
+  "name": {
+   "type": "string",
+   "minLength": 1
+  },
+  "domain": {
+   "type": "string",
+   "minLength": 1
+  },
+  "panel": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "minLength": 1,
+   "description": "Key of measures/panels.json. Measures of one panel are always shown together."
+  },
+  "loinc": {
+   "type": "array",
+   "description": "Codes looked up in a LOINC release, never recalled. Empty when none was verified.",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "code",
+     "release"
+    ],
+    "properties": {
+     "code": {
+      "type": "string",
+      "pattern": "^[0-9]{1,7}-[0-9]$"
+     },
+     "release": {
+      "type": "string",
+      "minLength": 1
+     }
+    }
+   }
+  },
+  "property": {
+   "enum": [
+    "mass_concentration",
+    "substance_concentration",
+    "catalytic_activity",
+    "number_concentration",
+    "fraction",
+    "ratio",
+    "rate",
+    "other",
+    "unknown"
+   ]
+  },
+  "specimen": {
+   "type": "string",
+   "minLength": 1,
+   "description": "As LOINC system, or the word unknown."
+  },
+  "unit": {
+   "type": "string",
+   "minLength": 1,
+   "description": "The unit in which this project shows the measure."
+  },
+  "ucum": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "minLength": 1
+  },
+  "never_convert_to": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "pattern": "^[a-z0-9][a-z0-9._:@-]*$"
+   },
+   "description": "Measures that look alike and must never be converted into this one (Lp(a) mass and molar)."
+  },
+  "priority": {
+   "enum": [
+    1,
+    2,
+    3
+   ]
+  },
+  "first_set": {
+   "type": "boolean",
+   "description": "True for the 20 markers of the Knowledge Base, worked first."
+  },
+  "aliases": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "text",
+     "lang"
+    ],
+    "properties": {
+     "text": {
+      "type": "string",
+      "minLength": 1
+     },
+     "lang": {
+      "type": "string",
+      "pattern": "^[a-z]{2}$"
+     }
+    }
+   }
+  }
+ }
+}

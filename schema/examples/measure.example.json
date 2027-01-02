@@ -1,0 +1,25 @@
+{
+ "id": "marker-b",
+ "name": "Marker B (invented)",
+ "domain": "blood",
+ "panel": null,
+ "loinc": [
+  {
+   "code": "0000-0",
+   "release": "0.00-invented"
+  }
+ ],
+ "property": "mass_concentration",
+ "specimen": "serum",
+ "unit": "mg/dL",
+ "ucum": "mg/dL",
+ "never_convert_to": [],
+ "priority": 1,
+ "first_set": true,
+ "aliases": [
+  {
+   "text": "Marker B",
+   "lang": "en"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "id": "run.haeckel-2016.marker-b.standard-a-vs-standard-c.women",
+ "method_id": "haeckel-2016-equivalence",
+ "method_version": "1",
+ "code_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+ "inputs": [
+  {
+   "evidence_id": "marker-b.standard-a-0000.ri.women-18-65",
+   "revision": 1,
+   "role": "a"
+  },
+  {
+   "evidence_id": "marker-b.standard-c-0000.ri.women-18-65",
+   "revision": 1,
+   "role": "b"
+  }
+ ],
+ "assumptions": [
+  {
+   "code": "LOGNORMAL",
+   "verified": false
+  },
+  {
+   "code": "SAME_ANALYTICAL_BIAS",
+   "verified": false
+  }
+ ],
+ "config": {
+  "scale": "log"
+ },
+ "status": "not_applicable",
+ "reasons": [
+  "ASSUMPTION_NOT_VERIFIED"
+ ],
+ "lower": null,
+ "upper": null
+}
