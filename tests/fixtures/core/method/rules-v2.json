@@ -1,0 +1,18 @@
+{
+ "version": "0.0-invented",
+ "status": "invented_for_tests",
+ "decided_kinds": [
+  "reference_interval",
+  "decision_limit",
+  "therapeutic_target",
+  "critical_limit"
+ ],
+ "side_by_side_kinds": [
+  "population_percentiles",
+  "context_limit",
+  "analytical_range",
+  "outcome_association",
+  "stated_optimal"
+ ],
+ "note": "Invented rules of the fixture. The real rules are method/rules-v2.json."
+}

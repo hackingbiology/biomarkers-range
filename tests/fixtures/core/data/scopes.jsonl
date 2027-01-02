@@ -1,0 +1,11 @@
+{"measure_id": "marker-b", "kind": "reference_interval", "region": "CN", "sex": "female", "context": "general"}
+{"measure_id": "marker-b", "kind": "reference_interval", "region": "CN", "sex": "male", "context": "general"}
+{"measure_id": "marker-b", "kind": "reference_interval", "region": "EU", "sex": "female", "context": "general"}
+{"measure_id": "marker-b", "kind": "reference_interval", "region": "EU", "sex": "male", "context": "general"}
+{"measure_id": "marker-b", "kind": "reference_interval", "region": "US", "sex": "female", "context": "general"}
+{"measure_id": "marker-b", "kind": "reference_interval", "region": "US", "sex": "male", "context": "general"}
+{"measure_id": "marker-b", "kind": "reference_interval", "region": "WORLD", "sex": "female", "context": "general"}
+{"measure_id": "marker-b", "kind": "reference_interval", "region": "WORLD", "sex": "male", "context": "general"}
+{"measure_id": "marker-c", "kind": "decision_limit", "region": "WORLD", "sex": "female", "context": "general"}
+{"measure_id": "marker-c", "kind": "decision_limit", "region": "WORLD", "sex": "male", "context": "general"}
+{"measure_id": "marker-c", "kind": "reference_interval", "region": "EU", "sex": "female", "context": "general", "not_applicable": "KIND_WITHOUT_MEANING"}

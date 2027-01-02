@@ -1,0 +1,16 @@
+{
+ "BOUND_INCLUSION_UNKNOWN": "The source does not say whether the bound itself is inside.",
+ "KIND_OTHER": "The row is of another kind than the scope.",
+ "KIND_WITHOUT_MEANING": "This kind has no meaning for this measure (invented code of the fixture).",
+ "ORIGINAL_NOT_READ": "The row was imported and not yet found in the original by a program.",
+ "SOURCE_NOT_ACCOUNTABLE": "The source is a commercial list.",
+ "SEX_OTHER": "The row is for the other sex.",
+ "SEX_NOT_REPORTED": "The source does not say the sex.",
+ "REGION_NOT_COVERED": "The source does not speak for the region of the scope.",
+ "ONLY_ELIGIBLE_CLUSTER": "One independent source passes every gate.",
+ "SETS_DIFFER": "Eligible sets of independent sources differ (invented code of the fixture).",
+ "NO_ELIGIBLE_EVIDENCE": "No row passes every gate.",
+ "REVIEW_MISSING": "No person has signed.",
+ "AGE_GAP_ABOVE_65": "The chosen set says nothing above 65 years.",
+ "ASSUMPTION_NOT_VERIFIED": "The method needs an assumption that nobody verified."
+}

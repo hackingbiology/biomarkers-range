@@ -1,0 +1,184 @@
+{
+ "release": "0.0.0-invented",
+ "schema_version": "106a6a1a4137",
+ "rules_version": "0.0-invented",
+ "rules_sha256": "a0682da2255103dab9543fc3a32c86cd3268deeac01cf1792e2a4ec62cf2436f",
+ "inputs": [
+  {
+   "path": "build/coverage.json",
+   "sha256": "d3dea3bd2ee36515d8330d38d8ea49f3055f5ecca6a10240c6dd48119b5408a6"
+  },
+  {
+   "path": "build/decisions.jsonl",
+   "sha256": "b3c363f91d9c930fef33e5fc98626da52fa2c4f7924c7c25b212674a98dc3c34"
+  },
+  {
+   "path": "build/runs.jsonl",
+   "sha256": "ab6bb30ee73580ab5b61f34336d5f80ebf2e313e6cc3c4a02f45ba8c3001d8bb"
+  },
+  {
+   "path": "data/artifacts/invented.jsonl",
+   "sha256": "50f016eb7f7dc5dc3931a6a9ed6ce00359174fdf1d032b5536963b3eef2e0d5e"
+  },
+  {
+   "path": "data/cohorts/invented.jsonl",
+   "sha256": "57a6aee668c1d4090ac0a49631aa4cace035fbede4fb4681278fc074e53504e4"
+  },
+  {
+   "path": "data/evidence/invented/marker-b.jsonl",
+   "sha256": "914b3c22b8a524c88daeca115870fcbe934d2be7425232fdd69a137a0f357123"
+  },
+  {
+   "path": "data/evidence/invented/marker-c.jsonl",
+   "sha256": "deec9ab3ab9c93b577f6c065c10f4f0e4e6649cc316152e19e6e5931b5cd4da1"
+  },
+  {
+   "path": "data/measures.jsonl",
+   "sha256": "90a065ff5619c91a824053760812a4e02c881864e4714d692baf73a54b1e3f43"
+  },
+  {
+   "path": "data/scopes.jsonl",
+   "sha256": "ccd2753c44e8f26fb7c438b05ff144c48ee53434532c9d2c2ba20fe13b795a4a"
+  },
+  {
+   "path": "data/searches.jsonl",
+   "sha256": "011f8df5035532a3bba7f4504ee8f6da943f41d4fd3b695bb0c06c77019b9ae7"
+  },
+  {
+   "path": "data/signoffs.jsonl",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "data/sources/invented.jsonl",
+   "sha256": "eb1ac8275048113c686a47244e0207d726287e10dd724cc93d38a05ff2113518"
+  },
+  {
+   "path": "method/rules-v2.json",
+   "sha256": "a0682da2255103dab9543fc3a32c86cd3268deeac01cf1792e2a4ec62cf2436f"
+  },
+  {
+   "path": "schema/artifact.schema.json",
+   "sha256": "1a5e0c4089ba660416b847bec4edaaaef31ef34ba35f80647baf282c09970d4f"
+  },
+  {
+   "path": "schema/biohackit_export.schema.json",
+   "sha256": "e7e6c29b519070ea467d977d08c0e252597598e8730cc834a81b4f784dd85341"
+  },
+  {
+   "path": "schema/change.schema.json",
+   "sha256": "aee9c1ae1eed1b9482319debe160f078571614647c3c53cacd27cb8c4e0ae5ae"
+  },
+  {
+   "path": "schema/cohort.schema.json",
+   "sha256": "969e605ec90b1074a5331b5dc7a2795682fb4cff57e605c759b71b2124a26793"
+  },
+  {
+   "path": "schema/decision.schema.json",
+   "sha256": "1b6b863c9453619b6acbce0899d4ccf20f7db3343d7ea8a6c8293a60132949fc"
+  },
+  {
+   "path": "schema/evidence.schema.json",
+   "sha256": "3fc0c1f671514fa3d39f693eefbd2e0a1e3bc474cc3c12dc91b1cc5a566b7b63"
+  },
+  {
+   "path": "schema/measure.schema.json",
+   "sha256": "36b2eec11eb6e3d9bfb85f06f8f355544ff88faef2265b0f94bc3f5c5e6ce174"
+  },
+  {
+   "path": "schema/search.schema.json",
+   "sha256": "1545237352121946c88b229c35d5ffae6a7c6a47b67de8d1fcb66671249fc6aa"
+  },
+  {
+   "path": "schema/source.schema.json",
+   "sha256": "5f0410c508471b358178ad7d43107c0d610645d8c7fbc3229f32ed2870a7873f"
+  },
+  {
+   "path": "schema/statistical_run.schema.json",
+   "sha256": "1d4b9121b54e076842fee1d41cdaae5db6e5a0f3c806a0e1614f6437a8c6677e"
+  }
+ ],
+ "tables": [
+  {
+   "name": "measure",
+   "rows": 3,
+   "digest": "adbb1dc1fa219f0a5a04429d4258e932ac10d7a664302378260830c2c060d29a"
+  },
+  {
+   "name": "source",
+   "rows": 7,
+   "digest": "c809993cf3855f80abda57870f80d3072ce5ef1d341bd62ca737b04b553c796d"
+  },
+  {
+   "name": "artifact",
+   "rows": 6,
+   "digest": "fc5f8aac30e01159140e7d116e1db8172b46e1576b1e070df564c9542399e284"
+  },
+  {
+   "name": "cohort",
+   "rows": 4,
+   "digest": "07a93cb470d4eaec11c621d784f7093a489c6bd56d349cbf77f2e8a57d5c1c7b"
+  },
+  {
+   "name": "stratum",
+   "rows": 6,
+   "digest": "dcc8ce5695d496d0a64423c07f508afa2a831b69ade9031c196ed6ef34631a3a"
+  },
+  {
+   "name": "evidence",
+   "rows": 11,
+   "digest": "5af52a69a74274f84c06fbe700cd43316a66f014422c68f57f24d2ffccf0e15b"
+  },
+  {
+   "name": "search",
+   "rows": 5,
+   "digest": "4076fe1ca4eeefd3426f39d78be6a46244095c861535835ec1e2fd1099c9551e"
+  },
+  {
+   "name": "decision",
+   "rows": 11,
+   "digest": "98680ac995c79aac8682d95dd4a15e7a7f7b271f28efd9be280568eab13f9384"
+  },
+  {
+   "name": "candidate",
+   "rows": 68,
+   "digest": "c8c5efd198150081736e099951581412c088d9b3a07f7ad053ec560f1f676a82"
+  },
+  {
+   "name": "run",
+   "rows": 1,
+   "digest": "7ff2ecfb80a0de56e05900cd62d4a5906603d39b4f1b939c90d05b7b462a98c3"
+  },
+  {
+   "name": "manifest",
+   "rows": 27,
+   "digest": "0e7ba2a1c0035b7ac7d2a4b716b9c7ec5c4c90ecea68c995a51377652ad6dc5b"
+  }
+ ],
+ "files": [
+  {
+   "name": "coverage.json",
+   "sha256": "d3dea3bd2ee36515d8330d38d8ea49f3055f5ecca6a10240c6dd48119b5408a6"
+  },
+  {
+   "name": "decisions.csv",
+   "sha256": "1b7f84ffeb9702b41827e1acc199e2d49909af443026e7dfcad345f368b5d194"
+  },
+  {
+   "name": "decisions.jsonl",
+   "sha256": "b3c363f91d9c930fef33e5fc98626da52fa2c4f7924c7c25b212674a98dc3c34"
+  },
+  {
+   "name": "evidence.csv",
+   "sha256": "09462b180d2f011978bf93cab07b615cca52d51cae749ab7abff4419484a7e7d"
+  },
+  {
+   "name": "runs.jsonl",
+   "sha256": "ab6bb30ee73580ab5b61f34336d5f80ebf2e313e6cc3c4a02f45ba8c3001d8bb"
+  }
+ ],
+ "tools": {
+  "python": "3.12.3",
+  "sqlite": "3.45.1",
+  "pdftotext": "24.02.0"
+ }
+}
