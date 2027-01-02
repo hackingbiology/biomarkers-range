@@ -1,0 +1,26 @@
+{
+ "rule": {
+  "1": "It is used to name, grade or prevent one of the conditions that take the most years of healthy life (heart and vessels, diabetes, kidney, liver, anaemia, thyroid, loss of fitness), or it describes fitness or sleep as a whole; it can be measured almost anywhere; and something can be done about it.",
+  "2": "It completes the picture: it explains a result of priority 1, finds a lack or an excess, follows hormones, bone or muscle, or is a usual safety check for medicines and supplements. All the tests of the first release of biohack.it that are not in priority 1 are here.",
+  "3": "Everything else: specialised, rarely measured, without an agreed method, or not yet comparable between providers."
+ },
+ "basis": "Editorial choice by rule, made with the help of an AI on 2027-01-02. It is not a ranking taken from a study, and no person with medical training has reviewed it. Priority says what we work on first, not how important a test is for one person.",
+ "1": {
+  "Heart and vessels": ["systolic-blood-pressure", "diastolic-blood-pressure", "apob", "ldl-cholesterol", "lipoprotein-a", "total-cholesterol", "hdl-cholesterol", "triglycerides", "resting-heart-rate"],
+  "Sugar": ["hba1c", "fasting-glucose"],
+  "Kidney": ["egfr", "creatinine", "cystatin-c", "uacr"],
+  "Liver": ["alt"],
+  "Inflammation, blood, thyroid, salts": ["hs-crp", "hemoglobin", "tsh", "potassium"],
+  "Body, fitness, sleep": ["waist-circumference", "bmi", "vo2max", "grip-strength", "sleep-duration"]
+ },
+ "2": {
+  "Heart and vessels": ["nt-probnp", "homocysteine", "omega-3-index", "coronary-artery-calcium", "pulse-wave-velocity"],
+  "Sugar": ["fasting-insulin"],
+  "Kidney": ["blood-urea-nitrogen", "uric-acid"],
+  "Liver": ["ast", "ggt", "alp", "total-bilirubin", "albumin"],
+  "Blood count and iron": ["hematocrit", "red-blood-cells", "mcv", "rdw", "white-blood-cells", "neutrophils", "lymphocytes", "platelets", "ferritin", "serum-iron", "tibc"],
+  "Vitamins and minerals": ["vitamin-d", "vitamin-b12", "folate", "sodium", "calcium", "magnesium", "zinc", "phosphorus", "parathyroid-hormone"],
+  "Hormones and prostate": ["free-t4", "free-t3", "total-testosterone", "free-testosterone", "shbg", "estradiol", "igf-1", "dhea-s", "cortisol", "psa-total"],
+  "Muscle, bone, body": ["creatine-kinase", "body-weight", "body-fat-percentage", "visceral-adipose-tissue", "appendicular-lean-mass-index", "bone-mineral-density", "gait-speed"]
+ }
+}
