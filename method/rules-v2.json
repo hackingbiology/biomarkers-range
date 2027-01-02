@@ -1,5 +1,5 @@
 {
- "version": "2.7-draft",
+ "version": "2.9-draft",
  "notice": "Found and checked by a program in the original document. People review the method, not each value.",
  "status": "not_clinically_validated_not_approved",
  "replaces": "method/rules.json version 1.0, which stays in the repository as history",
@@ -130,7 +130,7 @@
    "condition": "After the gates above, the eligible sets belong to one independence cluster, or they state the same bounds in the same unit, or each holds for a different stated context, or an approved method run settles their difference.",
    "checks": ["count of independence clusters among eligible sets", "like is compared with like: rows for the same situation, a sex and ages that meet, and units with a stored factor; a bound agrees when it is equal, or equal after the factor at the figures that the other source prints", "steps of a scale are compared as scales, by their cut points", "a longer scale is not a disagreement (DECISIONS D-35): two scales agree when every cut point of the shorter is one of the longer, with the exact value on the same side; the longer scale is given (LONGER_SCALE_GIVEN) and the other source stays named as an alternative", "scales that put the exact value of a shared cut point on different sides, or that share only some cut points, are not forced to agree: conflict with SOURCES_DIFFER_BY_STEP_OR_SIGN, shown with both", "sets with nothing to set side by side: conflict with SOURCES_NOT_COMPARABLE", "one source with different values by situation: the whole set (VALUES_BY_SITUATION), pending multiple_contextual", "contexts differ by a field of the data (assay, countries, context)", "a statistical_run with status completed exists and its method is listed as approved in method/partition/registry.json"],
    "result_when_unresolved": "conflict: every eligible set is an alternative; nothing is chosen",
-   "reason_codes": {"pass": ["ONLY_ELIGIBLE_CLUSTER", "SOURCES_AGREE", "REPEATS_ANOTHER_DOCUMENT", "LONGER_SCALE_GIVEN", "DIFFERENT_STATED_CONTEXT", "VALUES_BY_SITUATION", "METHOD_RUN_SETTLES"], "fail": ["SOURCES_DIFFER_NO_APPROVED_METHOD", "SOURCES_DIFFER_BY_STEP_OR_SIGN", "SOURCES_NOT_COMPARABLE", "METHOD_INPUTS_MISSING"]},
+   "reason_codes": {"pass": ["ONLY_ELIGIBLE_CLUSTER", "SOURCES_AGREE", "REPEATS_ANOTHER_DOCUMENT", "LONGER_SCALE_GIVEN", "ORIGINAL_BEFORE_SUMMARY", "DIFFERENT_STATED_CONTEXT", "VALUES_BY_SITUATION", "METHOD_RUN_SETTLES"], "fail": ["SOURCES_DIFFER_NO_APPROVED_METHOD", "SOURCES_DIFFER_BY_STEP_OR_SIGN", "SOURCES_NOT_COMPARABLE", "METHOD_INPUTS_MISSING"]},
    "note": "No method is approved today: the benchmark is pending. So METHOD_RUN_SETTLES cannot occur yet. Runs are stored and shown, and do not decide.",
    "comes_from": ["D1", "policy CONFLICT", "policy selection_methods"]
   },
@@ -262,6 +262,12 @@
   {"gate": "CONFLICT", "change": "changed", "now": "inside one independence cluster the document that states the limit first answers, and one that repeats it (derived_from, adopts, quotes, translates, shares_issuer) is listed as repeating; the same number with another wording of the sign is not a conflict, and the other wording is a caveat", "why": "DECISIONS D-40", "decisions_that_change": "decision limits of glucose and HbA1c and the goal of HbA1c, United States"},
   {"gate": "decision table", "change": "changed", "now": "an eligible source never vanishes: it is chosen, an alternative, or listed as repeating, agreeing or not comparable. One limit alone is set beside the scale of another source", "why": "the owner: for Lp(a) in Europe a consensus of specialists was dropped without a word", "decisions_that_change": "decision limit of Lp(a), Europe"},
   {"gate": "KIND", "change": "stricter", "now": "a critical limit answers only with the purpose urgent_action", "why": "DECISIONS D-39", "decisions_that_change": "critical limits of blood fats, Europe"}
+ ],
+ "changes_from_2_7": [
+  {"gate": "CONFLICT", "change": "changed", "now": "among sources that say the same the longer scale is given, then an original before a summary, also when the longer scale or the original is the conditional one: the answer is then conditional and the full source is listed as saying the same", "why": "DECISIONS D-35 and D-31: a two-page summary answered for Lp(a) in Europe and the consensus with the longer scale was only listed", "decisions_that_change": "decision limit of Lp(a) in mass, Europe"}
+ ],
+ "changes_from_2_8": [
+  {"gate": "decision table", "change": "changed", "now": "the reasons of a question without a result come only from sources that speak for its region; when none does, the only reason is that no source speaks for the region. The caveat that a reference interval is not a goal comes first", "why": "the owner: reasons of sources of other places were shown for a region, and the warning was read after the numbers", "decisions_that_change": "reasons of questions without a result; order of caveats of the reference intervals of blood fats"}
  ],
  "default_clinical_use": false
 }

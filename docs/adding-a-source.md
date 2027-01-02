@@ -132,7 +132,8 @@ A second reading of 253 rows found every number right and 163 rows without a con
 | `confirm_with` | it needs a second test, or another sign |
 | `lasting` | it counts only when it lasts a stated time |
 | `together_with` | it is read together with another value or condition |
-| `warning` | what the document itself warns of: two wordings of one limit, a doubtful unit, "not a goal", limits that differ between methods |
+| `warning` | what the document itself warns of or says about the value: "not a goal", limits that differ between methods |
+| `remark` | what you remark on reading it, which the document does not say: two wordings of one limit, a doubtful unit, a misprint, another place of the document that says something else. The page shows it as "Our remark" |
 
 - `words` are short, yours, and **positive**: "pregnant women" under `not_for`, never "not pregnant". The program refuses not, no, non, never, without, except. The same holds for the words of a `context`: write `pregnant` or `fasting` with `"negated": true`.
 - `locator` is the place of the words in the file, found once, like every locator. When the condition is in the cell or the sentence of the row itself, give the locator of the row.

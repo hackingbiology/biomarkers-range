@@ -1548,7 +1548,7 @@
      }
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "Doubt on the unit: the same paper prints ApoB in g/L in table 4 and in nmol/L in tables 3, 5 and 6, with numbers of the same size. The row keeps nmol/L as table 6 prints it.",
      "locator": {

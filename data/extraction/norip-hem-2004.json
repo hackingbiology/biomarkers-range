@@ -184,7 +184,7 @@
      }
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The abstract prints B-EVF as a fraction, with the unit left out; the unit L/L is the one of the old catalog.",
      "locator": {
@@ -235,7 +235,7 @@
      }
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The abstract prints B-EVF as a fraction, with the unit left out; the unit L/L is the one of the old catalog.",
      "locator": {

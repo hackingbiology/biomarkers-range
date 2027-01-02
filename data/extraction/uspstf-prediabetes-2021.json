@@ -193,7 +193,7 @@
    "purpose": "classification",
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The limits stand in a recommendation on screening adults of 35 to 70 years with overweight or obesity; the age and the weight say whom to screen; the limits themselves are printed free of both.",
      "locator": {
@@ -206,7 +206,7 @@
      }
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The limits are those of the American Diabetes Association, which the statement cites for them; they are the limits of that association, repeated here.",
      "locator": {
@@ -257,7 +257,7 @@
      }
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The limits stand in a recommendation on screening adults of 35 to 70 years with overweight or obesity; the age and the weight say whom to screen; the limits themselves are printed free of both.",
      "locator": {
@@ -270,7 +270,7 @@
      }
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The limits are those of the American Diabetes Association, which the statement cites for them; they are the limits of that association, repeated here.",
      "locator": {
@@ -307,7 +307,7 @@
    "purpose": "classification",
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The limits stand in a recommendation on screening adults of 35 to 70 years with overweight or obesity; the age and the weight say whom to screen; the limits themselves are printed free of both.",
      "locator": {
@@ -320,7 +320,7 @@
      }
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The limits are those of the American Diabetes Association, which the statement cites for them; they are the limits of that association, repeated here.",
      "locator": {
@@ -371,7 +371,7 @@
      }
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The limits stand in a recommendation on screening adults of 35 to 70 years with overweight or obesity; the age and the weight say whom to screen; the limits themselves are printed free of both.",
      "locator": {
@@ -384,7 +384,7 @@
      }
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The limits are those of the American Diabetes Association, which the statement cites for them; they are the limits of that association, repeated here.",
      "locator": {

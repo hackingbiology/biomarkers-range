@@ -264,11 +264,14 @@ def method_review(root):
     return found
 
 
+FIRST_CAVEATS = ("REFERENCE_INTERVAL_NOT_A_GOAL",)
+
+
 def why_nothing(candidates, rows):
     """Reasons of a scope without an eligible set. First what stops the rows that come closest to passing, then the rest.
 
     Among equals the order is that of the gates, so a row whose original was not read says that before its age.
-    Only rows of the right kind and sex count. A reason of the gate CURRENT is left out when another is there: that gate
+    Only rows of the right kind and sex, of sources that speak for the region, count. A reason of the gate CURRENT is left out when another is there: that gate
     labels a row and does not stop it.
     """
     if not rows:
@@ -276,6 +279,10 @@ def why_nothing(candidates, rows):
     in_play = [c for c in candidates if c["gates"]["KIND"] == "pass" and not set(c["reasons"]) & {"SEX_OTHER", "AGE_GROUP_OTHER"}]
     if not in_play:
         return ["NO_EVIDENCE_OF_KIND"]
+    # the reasons of a region come from the sources of that region: what a source of another place lacks says nothing here
+    in_play = [c for c in in_play if "REGION_NOT_COVERED" not in c["reasons"]]
+    if not in_play:
+        return ["REGION_NOT_COVERED"]
 
     def stopped(candidate):
         return sum(1 for gate in gates.MUST_PASS if candidate["gates"][gate] in ("fail", "unknown"))
@@ -344,6 +351,12 @@ def in_force_first(eligible, candidates):
     return eligible, ["CURRENTNESS_UNKNOWN"]
 
 
+def precedence(source_id, members, ctx):
+    """Among sets that say the same: the longer scale first (D-35), then an original before a summary (D-31)."""
+    summary = any(relation["type"] == "summary_of" for relation in ctx["sources"][source_id]["relations"])
+    return (-sum(1 for row in members if row["stage"] is not None), summary)
+
+
 def conflict(kept, ctx, runs, measure):
     """CONFLICT for the eligible sets: (state, pending_state, reason codes, chosen source ids)."""
     source_ids = sorted(kept)
@@ -353,9 +366,12 @@ def conflict(kept, ctx, runs, measure):
     if answers <= {"agree"}:
         code = "ONLY_ELIGIBLE_CLUSTER" if len(clusters) == 1 else "SOURCES_AGREE"
         # DECISIONS D-35: among scales that agree the longer one is given; the others stay named as alternatives
-        steps = {s: sum(1 for row in kept[s] if row["stage"] is not None) for s in source_ids}
-        chosen = min(source_ids, key=lambda s: (-steps[s], s))
-        reasons = [code] + (["LONGER_SCALE_GIVEN"] if len(set(steps.values())) > 1 else [])
+        order = {s: precedence(s, kept[s], ctx) for s in source_ids}
+        chosen = min(source_ids, key=lambda s: (order[s], s))
+        reasons = [code] + (["LONGER_SCALE_GIVEN"] if len({steps for steps, _ in order.values()}) > 1 else [])
+        if any(steps == order[chosen][0] and summary for steps, summary in order.values()) and not order[chosen][1]:
+            # DECISIONS D-31: with scales of one length the original comes before the summary
+            reasons.append("ORIGINAL_BEFORE_SUMMARY")
         situations = {gates.situation(row, ctx) for row in kept[chosen]}
         if len(situations) > 1:
             # DECISIONS D-33: one source, different values by situation: the whole set, never one of them alone
@@ -440,13 +456,18 @@ def decide_scope(line, rows, ctx, rules, runs):
     else:
         # DECISIONS D-37: a better filled form does not win. A conditional source that says something else is shown beside the full one
         against = {s: rows for s, rows in weaker.items() if any(compare_sets(rows, other, measure, ctx) in ("differ", "by_hand") for other in kept.values())}
-        if against:
-            kept, whole = {**kept, **against}, False
+        if not against:
+            # DECISIONS D-35, D-31: nor does it hide a longer scale that says the same, or an original behind its summary
+            best = min(precedence(s, members, ctx) for s, members in kept.items())
+            against = {s: rows for s, rows in weaker.items() if precedence(s, rows, ctx) < best
+                       and all(compare_sets(rows, other, measure, ctx) == "agree" for other in kept.values())}
+        kept = {**kept, **against}
     if not kept:
         decision["reasons"] = why_nothing(decision["candidates"], rows)
         return decision
     used = runs_of(kept, runs)
     state, pending, reasons, chosen = conflict(kept, ctx, used, measure)
+    whole = all(source_id in full for source_id in chosen or kept)
     if state == "machine_candidate" and not whole:
         state, pending = "conditional_candidate", "conditional"
     carried = []
@@ -483,6 +504,8 @@ def decide_scope(line, rows, ctx, rules, runs):
     if len({gates.situation(row, ctx) for row in selected}) == 1 and selected and gates.situation(selected[0], ctx)[0]:
         carried.append("SITUATION_AS_PRINTED")
     caveats = conditions + sorted(carried) + caveats
+    # what must be read before the numbers comes first, on every page and in the export
+    caveats = [code for code in caveats if code in FIRST_CAVEATS] + [code for code in caveats if code not in FIRST_CAVEATS]
     decision.update(state=state, pending_state=pending, run_ids=sorted(run["id"] for run in used),
                     selected_evidence_ids=sorted(row["id"] for row in selected), selected_source_ids=chosen,
                     age_coverage=age_coverage(selected) if selected else [],

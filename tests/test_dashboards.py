@@ -497,6 +497,108 @@ class Pages(Release):
         self.assertEqual(words, "women, all ages; not pregnant; not fasting; with invented disease")
         self.assertNotIn("without", words)
 
+    @staticmethod
+    def invented(ident, **changes):
+        """An invented row as the release stores it."""
+        row = {"id": ident, "source_id": "standard-a-0000", "low": "10", "high": "20", "unit": "mg/dL", "form": "two_sided", "low_included": 1, "high_included": 1, "reasons": [],
+               "sex": "all", "age_state": "stated", "age_from": "18", "age_to": None, "age_from_included": 1, "age_to_included": None, "age_unit": "years", "context": [], "stage": None,
+               "use_notes": [], "status": "machine_verified", "purpose": "reference", "kind": "reference_interval"}
+        return {**row, **changes}
+
+    def test_values_are_in_order_adults_first_and_steps_from_the_lowest(self):
+        step = lambda order, name: {"name": name, "order": order, "stage_kind": "band_of_a_scale"}  # noqa: E731
+        rows = [self.invented("z-child", age_from="5", age_to="10"), self.invented("c-high", low="30", high=None, form="lower_only", stage=step(3, "Invented high")),
+                self.invented("a-low", low=None, high="20", form="upper_only", high_included=0, stage=step(1, "Invented low")),
+                self.invented("b-middle", low="20", high="30", stage=step(2, "Invented middle")), self.invented("y-baby", age_from="6", age_to="23", age_unit="months"),
+                self.invented("d-printed-adults", age_state="adults", age_from=None, low="1", high="2")]
+        self.assertEqual([row["id"] for row in dashboards.in_order(rows)], ["d-printed-adults", "a-low", "b-middle", "c-high", "y-baby", "z-child"])
+        self.assertEqual([row["id"] for row in dashboards.in_order(rows[::-1])], ["d-printed-adults", "a-low", "b-middle", "c-high", "y-baby", "z-child"])
+
+    def test_a_note_of_every_value_is_written_once_and_a_remark_of_ours_is_not_the_document_s(self):
+        shared = {"type": "warning", "of": None, "words": "Invented warning of the document", "place": {}}
+        own = {"type": "remark", "of": None, "words": "Invented remark on two wordings", "place": {}}
+        rows = [self.invented("a", use_notes=[shared, own]), self.invented("b", low="20", high="30", use_notes=[shared])]
+        words = dashboards.values_words(rows)
+        self.assertEqual(words.count("Invented warning of the document"), 1)
+        self.assertIn('<b>For all of these values:</b></span><span class="why note"><b>The document warns:</b> Invented warning of the document', words)
+        self.assertIn("<b>Our remark:</b> Invented remark on two wordings", words)
+        self.assertNotIn("The document warns:</b> Invented remark", words)
+        # one value alone keeps its notes beside it
+        alone = dashboards.values_words(rows[:1])
+        self.assertNotIn("For all of these values", alone)
+        self.assertIn("Invented warning of the document", alone)
+
+    def not_a_goal(self, **flag):
+        row = self.invented("marker-b.standard-a-0000.ri.all")
+        goal = self.invented("marker-b.guideline-h-0000.tt.goal", source_id="guideline-h-0000", low=None, high="15", form="upper_only", high_included=0, **{"purpose": "goal", "kind": "therapeutic_target", **flag})
+        candidate = {"evidence_id": goal["id"], "gates": {"KIND": "pass"}, "reasons": ["ONLY_FOR_A_DISEASE"], "disposition": "excluded"}
+        scope = {"region": "EU", "kind": "reference_interval"}
+        decision = {"scope": scope, "caveats": ["REFERENCE_INTERVAL_NOT_A_GOAL", "CURRENTNESS_UNKNOWN"], "candidates": []}
+        other = {"scope": {"region": "EU", "kind": "therapeutic_target"}, "caveats": [], "candidates": [candidate]}
+        release = {"sources": {"guideline-h-0000": {"title": "Invented Guideline H"}}}
+        return release, decision, other, {row["id"]: row, goal["id"]: goal}, candidate
+
+    def test_a_reference_interval_that_is_not_a_goal_says_so_and_shows_the_goals_of_the_region(self):
+        release, decision, other, by_id, candidate = self.not_a_goal()
+        words = dashboards.beside_a_reference(release, decision, [decision, other], by_id)
+        for part in ("Flags and goals stated for Europe", 'below <span class="val">15</span> mg/dL', "<b>A goal of treatment</b>, not an answer to this question", "Invented Guideline H"):
+            self.assertIn(part, words)
+        # the sentence is in the size of the text: its class has no smaller font
+        self.assertRegex(dashboards.TEMPLATE.read_text(encoding="utf-8"), r"\.plain\{[^}]*font-weight")
+        self.assertNotRegex(dashboards.TEMPLATE.read_text(encoding="utf-8"), r"\.plain\{[^}]*font-size")
+        # a goal of another region, of a replaced source, or a value that nobody found again is not shown as one of the region
+        for reason in ("REGION_NOT_COVERED", "SOURCE_SUPERSEDED"):
+            candidate["reasons"] = [reason]
+            self.assertIn("No flag and no goal", dashboards.beside_a_reference(release, decision, [decision, other], by_id))
+        for change in ({"status": "imported_unverified"}, {"purpose": "diagnosis"}, {"purpose": None}):
+            release, decision, other, by_id, _ = self.not_a_goal(**change)
+            self.assertIn("No flag and no goal", dashboards.beside_a_reference(release, decision, [decision, other], by_id), change)
+        release, decision, other, by_id, _ = self.not_a_goal(purpose="laboratory_flag")
+        self.assertIn("<b>A flag of the laboratory", dashboards.beside_a_reference(release, decision, [decision, other], by_id))
+        other["scope"]["region"] = "US"
+        release, decision, _, by_id, _ = self.not_a_goal()
+        self.assertIn("No flag and no goal", dashboards.beside_a_reference(release, decision, [decision, other], by_id))
+
+    def test_not_a_goal_stands_directly_under_the_numbers_before_any_note(self):
+        note = {"type": "warning", "of": None, "words": "Invented warning of the document", "place": {}}
+        rows = [self.invented("a", use_notes=[note]), self.invented("b", low="20", high="30", use_notes=[note])]
+        words = dashboards.values_words(rows, "<span>UNDER</span>")
+        self.assertLess(words.rindex('<span class="val">'), words.index("UNDER"))
+        self.assertLess(words.index("UNDER"), words.index("Invented warning of the document"))
+        # on the page: the sentence is there for the measures of the rule and for no other
+        rules = json.loads((ROOT / "method" / "rules-v2.json").read_text(encoding="utf-8"))
+        self.assertEqual(rules["reference_interval_is_not_a_goal"], ["ldl-cholesterol", "total-cholesterol", "triglycerides"])
+        self.assertNotIn(dashboards.NOT_A_GOAL + "</span>", self.pages["marker-marker-b.html"])
+        release = dashboards.read_release(self.release)
+        marked = [d for d in release["decisions"] if d["scope"]["measure_id"] == "marker-b" and d["selected_evidence_ids"]]
+        self.assertTrue(marked)
+        for decision in marked:
+            decision["caveats"] = ["REFERENCE_INTERVAL_NOT_A_GOAL"] + decision["caveats"]
+        page = dashboards.page_marker(release, "marker-b")[2]
+        self.assertGreaterEqual(page.count(f'<span class="plain">{dashboards.NOT_A_GOAL}</span>'), 1)
+        self.assertRegex(page, r'</span></div><span class="plain">This is where people of that group fall\. It is not a goal\.</span>')
+        self.assertIn("to read beside it", page)
+
+    def test_a_conflict_shows_the_notes_of_each_side(self):
+        note = lambda words: {"type": "warning", "of": None, "words": words, "place": {}}  # noqa: E731
+        rows = {"a": self.invented("a", use_notes=[note("Invented note of standard A")]),
+                "c": self.invented("c", source_id="standard-c-0000", low="11", high="21", use_notes=[note("Invented note of standard C")])}
+        decision = {"state": "conflict", "candidates": [{"evidence_id": i, "disposition": "alternative", "reasons": ["SOURCES_DIFFER_NO_APPROVED_METHOD"]} for i in rows]}
+        release = {"sources": {"standard-a-0000": {"title": "Invented Standard A"}, "standard-c-0000": {"title": "Invented Standard C"}}}
+        words = dashboards.beside_words(release, decision, rows)
+        self.assertLess(words.index("Invented Standard A"), words.index("Invented note of standard A"))
+        self.assertLess(words.index("Invented note of standard A"), words.index("Invented Standard C"))
+        self.assertIn("Invented note of standard C", words)
+        # a source that is only listed beside an answer shows its values and keeps its notes in its own table
+        self.assertNotIn("Invented note", dashboards.beside_words(release, {**decision, "state": "machine_candidate"}, rows))
+
+    def test_no_page_says_in_which_unit_the_values_are_shown(self):
+        # each source prints its own unit: a page that names one unit for all says something false
+        for name, page in self.pages.items():
+            if name.startswith("marker-"):
+                self.assertNotRegex(page, r"\), shown in |, shown in [^ ]+\. Every", name)
+                self.assertIn("Each value is shown in the unit that its source prints", page, name)
+
     def test_ages_in_completed_years_say_until_which_birthday(self):
         row = {"age_state": "stated", "age_from": "12", "age_to": "14", "age_to_included": 1, "age_unit": "completed_years"}
         self.assertEqual(dashboards.age_words(row), "12 to 14 years (completed years: until the 15th birthday)")

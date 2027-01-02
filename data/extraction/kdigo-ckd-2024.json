@@ -482,7 +482,7 @@
      }
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The same page of the guideline writes the limit of 30 mg/g also as 'more than 30', where table 1 and table 3 count 30 itself as raised.",
      "locator": {
@@ -559,7 +559,7 @@
      }
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The same page of the guideline writes the limit of 30 mg/g also as 'more than 30', where table 1 and table 3 count 30 itself as raised.",
      "locator": {
@@ -572,7 +572,7 @@
      }
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "Figures of the same guideline put the value 300 mg/g in the upper band ('30–299' and '300+'), where table 3 puts it in the middle band.",
      "locator": {
@@ -647,7 +647,7 @@
      }
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "Figures of the same guideline put the value 300 mg/g in the upper band ('30–299' and '300+'), where table 3 puts it in the middle band.",
      "locator": {

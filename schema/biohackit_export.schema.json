@@ -416,7 +416,8 @@
          "confirm_with",
          "lasting",
          "together_with",
-         "warning"
+         "warning",
+         "remark"
         ]
        },
        "of": {

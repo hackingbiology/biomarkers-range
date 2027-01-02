@@ -23,9 +23,9 @@ Counted from the data by a program at each build.
 | Found again by a program in the original document | 252, from 31 documents |
 | Taken from other open projects, original not read yet | 1,407; they are shown and answer no question |
 | First set: markers with an answer in at least one region | 16 of 20 |
-| First set: marker and region | 14 with an answer, 14 with an answer that has a condition, 1 where sources disagree, 51 with nothing yet, of 80 |
-| Read a second time by an independent AI | 196 of 252 values found by the program |
-| The method | rules 2.7-draft, not signed by a person yet. People review the method, not each value |
+| First set: marker and region | 13 with an answer, 15 with an answer that has a condition, 1 where sources disagree, 51 with nothing yet, of 80 |
+| Read a second time by an independent AI | 204 of 252 values found by the program |
+| The method | rules 2.9-draft, not signed by a person yet. People review the method, not each value |
 | Regions asked | World, Europe, United States, China |
 <!-- end of today -->
 

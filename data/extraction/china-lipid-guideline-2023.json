@@ -679,7 +679,7 @@
      }
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "This limit bounds HDL cholesterol from below: the class 'Reduction' is a value under the limit, and the table gives HDL cholesterol a class on this side only.",
      "locator": {

@@ -401,9 +401,10 @@
        "confirm_with",
        "lasting",
        "together_with",
-       "warning"
+       "warning",
+       "remark"
       ],
-      "description": "only_for: the value holds only for these people or this situation. not_for: it does not hold for them. adjust_for: it must be changed for them (altitude, smoking). confirm_with: it needs a second test or another sign. lasting: it counts only when it lasts a stated time. together_with: it is read together with another value. warning: what the document itself warns of."
+      "description": "only_for: the value holds only for these people or this situation. not_for: it does not hold for them. adjust_for: it must be changed for them (altitude, smoking). confirm_with: it needs a second test or another sign. lasting: it counts only when it lasts a stated time. together_with: it is read together with another value. warning: what the document itself warns of or says about the value. remark: what we remark on reading it, in our words: two wordings of one limit, a doubtful unit, a misprint, what another place of the document says."
      },
      "of": {
       "enum": [

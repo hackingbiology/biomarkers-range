@@ -177,6 +177,8 @@ Why: old rule D1; policy CONFLICT; owner. Test: `tests/test_gates.py`: two inven
 
 **FR-26c One body, one voice; no source vanishes.** Inside one independence cluster the document that states a limit first answers; a document that repeats it (it derives from, adopts, quotes or translates the first, or shares its issuer) is listed as repeating, also when it is the better filled one. The same number with another wording of the sign ("less than" beside "or less") is not a conflict: the other wording is a caveat. Every source that could answer is in the decision: chosen, one of those that disagree, or listed beside the answer as repeating, saying the same, or not comparable (D-40).
 
+**FR-26d The longer scale and the original come first.** Among sources that say the same, the longer scale is given, then an original before a summary, also when that one is the source with a condition: the answer is then one with a condition, and the fuller form is listed as saying the same (D-35, D-31).
+
 **FR-26b A better filled form does not win.** A full answer comes before one with a condition only when the two say the same, or speak of other people. A conditional source that says something else than a full one, for the same question, is shown beside it as a disagreement.
 Why: owner: a summary must not hide a consensus of specialists because its form is better filled. Test: `tests/test_gates.py`, class `Conditional`.
 
@@ -196,6 +198,8 @@ Why: arch 7. Test: `tests/test_dashboards.py`: every number on a page equals the
 
 **FR-31 Readable by everybody.** Pages work from 320 px, say nothing by colour alone, and each state is a word. Each page says at the top: not medical advice; "Found and checked by a program in the original document. People review the method, not each value."; and whether this version of the method is signed, and by whom.
 Why: rules of biohack.it, which this site shares. Test: `tests/test_dashboards.py` looks for the notice and for the word of each state beside its mark.
+
+**FR-31c What a reader sees first.** Under a reference interval of LDL cholesterol, total cholesterol or triglycerides the page says, in the size of the text, "This is where people of that group fall. It is not a goal.", and lists beside it the flags and goals of the same region with their purpose, also when they do not answer; the same caveat is the first of the export. A value is shown in the unit that its source prints. The chosen values are in order: adults first, then the other ages, and the steps of a scale from the lowest. A note shared by every value is written once. The reasons of a question without a result come only from sources of its region. "The document warns" is only for what the document says; what we remark is "Our remark". A conflict shows the notes of each side.
 
 **FR-31b Written so that it cannot be misread.** A value that is not included is written so: "from 3.4 to below 4.1", never "3.4 to 4.1". "Not pregnant" is written once and in positive words. The reference interval of LDL cholesterol, total cholesterol and triglycerides says where healthy people fall, with the warning that it is not a goal. A critical limit is only one that asks for urgent action. Each value says whether it was read a second time by an independent AI; a revision changed after that reading says that it is not yet read a second time, and a remark on an older revision does not stop the newer one.
 Why: owner; the remarks of the second reading. Test: `tests/test_dashboards.py`.

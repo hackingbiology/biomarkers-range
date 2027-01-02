@@ -355,9 +355,22 @@
      }
     },
     {
+     "type": "remark",
+     "of": null,
+     "words": "The cell writes the limit in two ways: 'at least' in mmol/L and 'more than' in mg/dl.",
+     "locator": {
+      "type": "xml_cell",
+      "page": null,
+      "table": "T3",
+      "row": "Metabolic risk factor=Plasma triglycerides",
+      "column": "Adult criteria",
+      "pattern": "(?P<low_sign>≥)(?P<low>[0-9.]+) (?P<unit>mmol/L) \\(>[0-9]+ mg/dl\\) or lipid-lowering treatment"
+     }
+    },
+    {
      "type": "warning",
      "of": null,
-     "words": "The cell writes the limit in two ways: 'at least' in mmol/L and 'more than' in mg/dl. Lipid-lowering treatment also meets the criterion.",
+     "words": "Lipid-lowering treatment also meets the criterion.",
      "locator": {
       "type": "xml_cell",
       "page": null,
@@ -400,9 +413,22 @@
      }
     },
     {
+     "type": "remark",
+     "of": null,
+     "words": "The cell writes the limit in two ways: 'at most' in mmol/L and 'less than' in mg/dl.",
+     "locator": {
+      "type": "xml_cell",
+      "page": null,
+      "table": "T3",
+      "row": "Metabolic risk factor=HDL-cholesterol",
+      "column": "Adult criteria",
+      "pattern": "(?P<high_sign>≤)(?P<high>[0-9.]+) (?P<unit>mmol/L) \\(<[0-9]+ mg/dl\\) in men and .*"
+     }
+    },
+    {
      "type": "warning",
      "of": null,
-     "words": "The cell writes the limit in two ways: 'at most' in mmol/L and 'less than' in mg/dl. Lipid-lowering treatment also meets the criterion.",
+     "words": "Lipid-lowering treatment also meets the criterion.",
      "locator": {
       "type": "xml_cell",
       "page": null,
@@ -445,9 +471,22 @@
      }
     },
     {
+     "type": "remark",
+     "of": null,
+     "words": "The cell writes the limit in two ways: 'at most' in mmol/L and 'less than' in mg/dl.",
+     "locator": {
+      "type": "xml_cell",
+      "page": null,
+      "table": "T3",
+      "row": "Metabolic risk factor=HDL-cholesterol",
+      "column": "Adult criteria",
+      "pattern": ".* in men and (?P<high_sign>≤)(?P<high>[0-9.]+) (?P<unit>mmol/L) \\(<[0-9]+ mg/dl\\) in women or lipid-lowering treatment"
+     }
+    },
+    {
      "type": "warning",
      "of": null,
-     "words": "The cell writes the limit in two ways: 'at most' in mmol/L and 'less than' in mg/dl. Lipid-lowering treatment also meets the criterion.",
+     "words": "Lipid-lowering treatment also meets the criterion.",
      "locator": {
       "type": "xml_cell",
       "page": null,

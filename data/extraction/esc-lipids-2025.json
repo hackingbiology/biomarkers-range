@@ -128,7 +128,7 @@
    "purpose": "risk",
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The text is a one-page summary of the key messages of the focused update of 2025, written by its authors; the update itself was left unread.",
      "locator": {
@@ -176,7 +176,7 @@
    "purpose": "risk",
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The text is a one-page summary of the key messages of the focused update of 2025, written by its authors; the update itself was left unread.",
      "locator": {
@@ -232,7 +232,7 @@
    "purpose": "risk",
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The text is a one-page summary of the key messages of the focused update of 2025, written by its authors; the update itself was left unread.",
      "locator": {
@@ -281,7 +281,7 @@
    "purpose": "risk",
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The text is a one-page summary of the key messages of the focused update of 2025, written by its authors; the update itself was left unread.",
      "locator": {

@@ -1,10 +1,10 @@
 # Export for biohack.it: report
 
-Release 0.1.0, rules 2.7-draft. Written by `scripts/export_biohackit.py`; the contract is [README](README.md).
+Release 0.1.0, rules 2.9-draft. Written by `scripts/export_biohackit.py`; the contract is [README](README.md).
 
-- Rows: 205, of 123 evidence rows.
-- Made with a method that a named person signed (`method_approved`): 0 of 205. People review the method, not each value.
-- Checked by a program only (`machine_verified`): 205 of 205.
+- Rows: 209, of 125 evidence rows.
+- Made with a method that a named person signed (`method_approved`): 0 of 209. People review the method, not each value.
+- Checked by a program only (`machine_verified`): 209 of 209.
 - Scopes without a row (abstentions): 600.
 
 ## Rows by kind, region and review state
@@ -14,9 +14,9 @@ Release 0.1.0, rules 2.7-draft. Written by `scripts/export_biohackit.py`; the co
 | context_limit | WORLD | side by side | machine_verified | 8 |
 | critical_limit | EU | conditional_candidate | machine_verified | 2 |
 | decision_limit | CN | conditional_candidate | machine_verified | 20 |
-| decision_limit | EU | conditional_candidate | machine_verified | 6 |
+| decision_limit | EU | conditional_candidate | machine_verified | 12 |
 | decision_limit | EU | conflict | machine_verified | 8 |
-| decision_limit | EU | machine_candidate | machine_verified | 4 |
+| decision_limit | EU | machine_candidate | machine_verified | 2 |
 | decision_limit | EU | side by side | machine_verified | 9 |
 | decision_limit | US | conditional_candidate | machine_verified | 24 |
 | decision_limit | US | conflict | machine_verified | 10 |

@@ -1,6 +1,6 @@
 {
  "release": "0.0.0-invented",
- "schema_version": "ad4be84c6533",
+ "schema_version": "443f0e88861b",
  "rules_version": "0.0-invented",
  "rules_sha256": "a0682da2255103dab9543fc3a32c86cd3268deeac01cf1792e2a4ec62cf2436f",
  "inputs": [
@@ -62,7 +62,7 @@
   },
   {
    "path": "schema/biohackit_export.schema.json",
-   "sha256": "a6ffe5b54589d88c7bd4be0f1637e41489677aac6dbcb8b998438526cbc44c44"
+   "sha256": "97522cf02d667f5b7fc6fe52205ae5f6c8c192718053590d28ba87e3617cc067"
   },
   {
    "path": "schema/change.schema.json",
@@ -78,7 +78,7 @@
   },
   {
    "path": "schema/evidence.schema.json",
-   "sha256": "b59d3b7e9dfc6ce23f4a7c704a2c4aa38f6cd67d616a562a7f117c353a82674d"
+   "sha256": "60bb9f0c5deff85810f7e67de9550f05635a3a401d6cb3ed703329c1110fc425"
   },
   {
    "path": "schema/measure.schema.json",
@@ -151,7 +151,7 @@
   {
    "name": "manifest",
    "rows": 27,
-   "digest": "f3b6e1de8946dad0f4a4d3616662b01fe33d274a59ca07ff3c20b07d93ee7be2"
+   "digest": "36435ede2c0a56cbab0c47b2806fdd0e5d25162b1a9a43fcfcd36ab9ea6b9147"
   }
  ],
  "files": [

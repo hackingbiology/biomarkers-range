@@ -16,6 +16,7 @@ import json
 import re
 import sqlite3
 import sys
+from decimal import Decimal as D
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -102,7 +103,8 @@ PURPOSES = {"diagnosis": "to name a disease", "classification": "a band of a sca
             "referral": "to send a person to a specialist; it is shown beside the answer and is not the answer",
             "urgent_action": "a value that asks for urgent action", None: "not read yet"}
 USE_NOTES = {"only_for": "Only for", "not_for": "Not for", "adjust_for": "To be adjusted for", "confirm_with": "To be confirmed with", "lasting": "Only when it lasts",
-             "together_with": "Read together with", "warning": "The document warns"}
+             "together_with": "Read together with", "warning": "The document warns", "remark": "Our remark"}
+NOT_A_GOAL = "This is where people of that group fall. It is not a goal."
 SECOND_READING = {"read": "Read a second time by an independent AI: no remark is open", "remark": "Read a second time by an independent AI: a remark is open",
                   "older_revision": "Changed since the second reading: this revision is not yet read a second time", None: "Not yet read a second time"}
 AGE_AS_PRINTED = {"adults": "adults (as printed, no age in numbers)", "children": "children (as printed, no age in numbers)",
@@ -127,7 +129,7 @@ SHORT = {
     "RANGE_OF_A_LIMIT": "a range of the limit, not a band of values", "ORIGINAL_TO_BE_READ": "a summary or a copy; the original must be read",
     "AGE_GROUP_OTHER": "for children or older persons, as printed",
     "NOT_PREGNANT_AS_PRINTED": "for people who are not pregnant", "SITUATION_AS_PRINTED": "printed for one situation or group, shown with the value",
-    "VALUES_BY_SITUATION": "different values by situation", "SOURCES_DIFFER_BY_STEP_OR_SIGN": "sources put the exact value on different sides", "LONGER_SCALE_GIVEN": "the longer of two scales that agree",
+    "VALUES_BY_SITUATION": "different values by situation", "SOURCES_DIFFER_BY_STEP_OR_SIGN": "sources put the exact value on different sides", "LONGER_SCALE_GIVEN": "the longer of two scales that agree", "ORIGINAL_BEFORE_SUMMARY": "the original, before a summary that says the same",
     "SOURCES_NOT_COMPARABLE": "sources cannot be set side by side",
     "PURPOSE_TO_BE_READ": "what the limit is for was not read", "PURPOSE_NOT_GENERAL": "a flag, a sign of a syndrome or a limit for referral",
     "ONLY_FOR_A_DISEASE": "only for people with a disease", "REFERENCE_INTERVAL_NOT_A_GOAL": "where healthy people fall, not a goal",
@@ -423,7 +425,9 @@ def beside_words(release, decision, by_id):
     out = []
     for source_id in sorted(by_source):
         why = next((words for code, words in LISTED if any(code in c["reasons"] for c in by_source[source_id])), "also could answer")
-        values = "; ".join(f'{group_words(by_id[c["evidence_id"]])}{value_words(by_id[c["evidence_id"]])}{stage_words(by_id[c["evidence_id"]])}' for c in by_source[source_id])
+        rows = [by_id[c["evidence_id"]] for c in by_source[source_id]]
+        # a conflict shows each side as an answer would be shown, with its notes; a listed source shows its values
+        values = values_words(rows) if decision["state"] == "conflict" else "; ".join(f'{group_words(row)}{value_words(row)}{stage_words(row)}' for row in in_order(rows))
         head = "One of the sources that disagree" if decision["state"] == "conflict" else "Listed beside it"
         out.append(f'<div class="beside"><span class="why"><b>{head}:</b> {esc(release["sources"][source_id]["title"])}: {esc(why)}</span>{values}</div>')
     return "".join(out)
@@ -433,9 +437,68 @@ def purpose_words(row):
     return f'<span class="why"><b>What the document uses it for:</b> {esc(PURPOSES[row["purpose"]])}</span>'
 
 
-def notes_words(row):
-    """The conditions printed around the number (DECISIONS D-36), each with its type in words."""
-    return "".join(f'<span class="why note"><b>{esc(USE_NOTES[note["type"]])}:</b> {esc(note["words"])}</span>' for note in row["use_notes"])
+def note_key(note):
+    return (note["type"], note["words"])
+
+
+def notes_words(row, said=()):
+    """The conditions printed around the number (DECISIONS D-36), each with its type in words; `said` are written elsewhere."""
+    return "".join(f'<span class="why note"><b>{esc(USE_NOTES[note["type"]])}:</b> {esc(note["words"])}</span>' for note in row["use_notes"] if note_key(note) not in said)
+
+
+def shared_notes(rows):
+    """The notes that every one of several values carries: they are written once, under the values."""
+    if len(rows) < 2:
+        return []
+    return [note for note in rows[0]["use_notes"] if all(note_key(note) in {note_key(n) for n in row["use_notes"]} for row in rows[1:])]
+
+
+AGE_IN_YEARS = {"years": D(1), "completed_years": D(1), "months": D(1) / 12, "weeks": D(7) / D("365.25"), "days": D(1) / D("365.25")}
+
+
+def in_order(rows):
+    """Adults first, then the other ages from the youngest; inside one group of people the steps from the lowest."""
+    def key(row):
+        start = D(row["age_from"]) * AGE_IN_YEARS[row["age_unit"]] if row["age_state"] == "stated" and row["age_from"] is not None else None
+        end = D(row["age_to"]) * AGE_IN_YEARS[row["age_unit"]] if row["age_state"] == "stated" and row["age_to"] is not None else None
+        young = row["age_state"] == "children" or (start is not None and start < 18) or (start is None and end is not None and end <= 18)
+        older = row["age_state"] == "older_persons"
+        bound = row["low"] if row["low"] is not None else row["high"]
+        return (2 if young else 1 if older else 0, start or D(0), row["sex"], who_words(row), row["unit"],
+                row["stage"]["order"] if row["stage"] else 0, row["low"] is not None, D(bound) if bound is not None else D(0), row["id"])
+    return sorted(rows, key=key)
+
+
+def values_words(rows, under=""):
+    """Several values of one source: in order, each with its own notes, and the notes of all of them once.
+
+    `under` is written directly under the numbers, before any note.
+    """
+    rows = in_order(rows)
+    shared = shared_notes(rows)
+    said = {note_key(note) for note in shared}
+    out = "".join(f'<div>{group_words(row)}{value_words(row)} <span class="soft">{who_words(row)}{stage_words(row)}</span>{notes_words(row, said)}</div>' for row in rows)
+    return out + under + (f'<div class="shared"><span class="why"><b>For all of these values:</b></span>{notes_words({"use_notes": shared})}</div>' if shared else "")
+
+
+BESIDE_A_REFERENCE = {"goal": "A goal of treatment", "laboratory_flag": "A flag of the laboratory"}
+
+
+def beside_a_reference(release, decision, decisions, by_id):
+    """Beside a reference interval that is not a goal: the flags and goals of the same region with their purpose, also when they do not answer."""
+    region, found = decision["scope"]["region"], {}
+    for other in decisions:
+        if other["scope"]["region"] == region and other["scope"]["kind"] in ("decision_limit", "therapeutic_target"):
+            for candidate in other["candidates"]:
+                row = by_id.get(candidate["evidence_id"])
+                if row and row["status"] == "machine_verified" and row["purpose"] in BESIDE_A_REFERENCE and candidate["gates"]["KIND"] == "pass" \
+                        and not {"REGION_NOT_COVERED", "SOURCE_SUPERSEDED"} & set(candidate["reasons"]):
+                    found[row["id"]] = row
+    lines = "".join(f'<div>{group_words(row)}{value_words(row)} <span class="soft">{who_words(row)}{stage_words(row)}</span>'
+                    f'<span class="why"><b>{esc(BESIDE_A_REFERENCE[row["purpose"]])}</b>, not an answer to this question · {esc(release["sources"][row["source_id"]]["title"])}</span></div>'
+                    for row in in_order(found.values()))
+    return f'<div class="beside"><span class="why"><b>Flags and goals stated for {esc(REGIONS[region])}, to read beside it:</b></span>{lines}</div>' if lines else \
+        f'<div class="beside"><span class="why">No flag and no goal of a source for {esc(REGIONS[region])} is stored to read beside it.</span></div>'
 
 
 def second_reading_words(release, row):
@@ -638,8 +701,9 @@ def page_marker(release, measure_id):
             same = len(group) == 2 and all(group[0][k] == group[1][k] for k in ("state", "reasons", "caveats", "selected_evidence_ids"))
             for d in group[:1] if same else group:
                 whom = "women and men" if same else "women" if d["scope"]["sex"] == "female" else "men"
-                chosen = "".join(f'<div>{group_words(by_id[i])}{value_words(by_id[i])} <span class="soft">{who_words(by_id[i])}{stage_words(by_id[i])}</span>{notes_words(by_id[i])}</div>'
-                                 for i in d["selected_evidence_ids"] if i in by_id)
+                picked = [by_id[i] for i in d["selected_evidence_ids"] if i in by_id]
+                warned = bool(picked) and "REFERENCE_INTERVAL_NOT_A_GOAL" in d["caveats"]
+                chosen = values_words(picked, f'<span class="plain">{esc(NOT_A_GOAL)}</span>' if warned else "") + (beside_a_reference(release, d, decisions, by_id) if warned else "")
                 who = "".join(f'<span class="why">{esc(release["sources"][s]["title"])}</span>' for s in d["selected_source_ids"] if s in release["sources"])
                 ids = "".join(f'<span class="why id">{esc(x["id"])}</span>' for x in (group if same else [d]))
                 decided.append([row_head(f'{esc(KINDS[kind])}<span class="why">{esc(REGIONS[region])}, {whom}</span>'), state(d["state"]),
@@ -649,14 +713,14 @@ def page_marker(release, measure_id):
         mine = [r for r in rows if release["sources"][r["source_id"]]["voice"] == voice and not r["stage"] and r["kind"] != "stated_optimal"]
         if mine:
             voices.append(f"<h3>{esc(words)}</h3>\n" + table(EVIDENCE_HEAD, [evidence_row(release, r) for r in mine], f"{esc(measure['name'])}: values stated by {esc(words.lower())}"))
-    steps = sorted((r for r in rows if r["stage"]), key=lambda r: (r["source_id"], r["stage"]["order"], r["id"]))
+    steps = [r for source_id in sorted({r["source_id"] for r in rows if r["stage"]}) for r in in_order([x for x in rows if x["stage"] and x["source_id"] == source_id])]
     step_rows = [[row_head(f'{r["stage"]["order"]}. {esc(r["stage"]["name"])}<span class="why">{esc(r["stage"]["stage_kind"].replace("_", " "))}</span>')] + evidence_row(release, r) for r in steps]
     optimal = [r for r in rows if r["kind"] == "stated_optimal"]
     optimal_rows = [[row_head(f'{esc(r["stated_by"]["name"])}<span class="why">{esc(r["stated_by"]["role"])}</span>' if r["stated_by"] else "name not stored")] + evidence_row(release, r) for r in optimal]
     runs = [run for run in release["runs"] if any(i["evidence_id"] in by_id for i in run["inputs"])]
     body = f"""
 <section>
-<p>{esc(measure["name"])}, shown in {esc(measure["unit"])}. Every value that is stored, side by side, with who says it and for whom; then what the rules give for each question. Nothing is averaged and nothing is hidden.</p>
+<p>{esc(measure["name"])}. Each value is shown in the unit that its source prints; nothing is converted. Every value that is stored, side by side, with who says it and for whom; then what the rules give for each question. Nothing is averaged and nothing is hidden.</p>
 <p class="soft small">Measure <span class="id">{esc(measure_id)}</span> · <a href="coverage.html#{esc(measure_id)}">its line on the page Coverage</a></p>
 </section>
 <section>

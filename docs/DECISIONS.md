@@ -209,6 +209,8 @@ If a conditional source says something else than a full one, for the same questi
 ### D-40 The one who said it first answers
 Inside one independence cluster (the same data, or one body repeating another) the document of the body that first states the limit answers; the others are listed as repeating it. The same number with a slightly different sign ("less than 7%", "around 7% or less") inside one cluster is not a disagreement: the other wording is shown beside. Example: the United States Preventive Services Task Force repeats the limits of the ADA, so the ADA answers, with its normal band.
 
+Between independent sources that agree, the longer scale is given, and with scales of the same length an original comes before a summary, also when it is the one with a condition (Lp(a) in Europe: the consensus of the EAS, with the summary of the ESC saying the same).
+
 ## Part 2. Errors and contradictions found in the Knowledge Base
 
 Each with the evidence. The KB is not edited: it stays as received.

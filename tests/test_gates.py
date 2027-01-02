@@ -217,15 +217,18 @@ class DecisionTable(unittest.TestCase):
         self.assertEqual(decision["selected_evidence_ids"], [])
         self.assertTrue(all(c["disposition"] == "excluded" for c in decision["candidates"]))
 
-    def test_insufficient_says_first_what_stops_the_row_that_comes_closest(self):
-        self.world.drop(WOMEN_A, WOMEN_C, "marker-b.laboratory-e-0000.ri.women-18-65")
-        self.world.source_of("marker-b.standard-f-0000.ri.women-18-65")["status"] = "unknown"
+    def test_insufficient_gives_only_the_reasons_of_sources_of_the_region(self):
+        # the laboratory is of the region; the compiled list and standard F are of other places and say nothing here
+        self.world.drop(WOMEN_A, WOMEN_C)
         for n in range(3):
             self.world.add("marker-b.compilation-k-0000.ri.age-missing", f"marker-b.compilation-k-0000.ri.age-missing-{n}")
         reasons = self.world.decide()["reasons"]
-        self.assertEqual(reasons[0], "REGION_NOT_COVERED")
-        self.assertIn("ORIGINAL_NOT_READ", reasons)
-        self.assertNotIn("CURRENTNESS_UNKNOWN", reasons)
+        self.assertEqual(reasons[0], "LOCAL_LABORATORY_VALUE")
+        for code in ("REGION_NOT_COVERED", "ORIGINAL_NOT_READ", "AGE_NOT_REPORTED", "CURRENTNESS_UNKNOWN"):
+            self.assertNotIn(code, reasons)
+        # no source of the region at all: that is the only reason
+        self.world.drop("marker-b.laboratory-e-0000.ri.women-18-65")
+        self.assertEqual(self.world.decide()["reasons"], ["REGION_NOT_COVERED"])
 
     def test_insufficient_names_a_kind_without_rows(self):
         self.assertEqual(self.world.decide(kind="therapeutic_target")["reasons"], ["NO_EVIDENCE_OF_KIND"])
@@ -528,6 +531,20 @@ class Conditional(unittest.TestCase):
         self.assertIn("SEX_NOT_REPORTED", candidate(decision, WOMEN_C)["reasons"])
         self.assertIn("SOURCES_AGREE", candidate(decision, WOMEN_C)["reasons"])
 
+    def test_an_original_with_a_condition_comes_before_a_full_summary_that_says_the_same(self):
+        # DECISIONS D-31: the summary is the better filled form; the original answers, with its condition
+        self.second(sex="not_reported")
+        self.world.source_of(WOMEN_A)["relations"] = [{"type": "summary_of", "target": "standard-a-0000"}]
+        decision = self.world.decide()
+        self.assertEqual((decision["state"], decision["selected_source_ids"]), ("conditional_candidate", ["standard-c-0000"]))
+        self.assertEqual(decision["reasons"][:2], ["SOURCES_AGREE", "ORIGINAL_BEFORE_SUMMARY"])
+        self.assertIn("SEX_NOT_REPORTED", decision["caveats"])
+        self.assertEqual(candidate(decision, WOMEN_A)["disposition"], "alternative")
+        self.assertIn("SOURCES_AGREE", candidate(decision, WOMEN_A)["reasons"])
+        # two summaries, or two originals: the full one stays the answer
+        self.world.source_of(WOMEN_C)["relations"] = [{"type": "summary_of", "target": "standard-c-0000"}]
+        self.assertEqual(self.world.decide()["selected_source_ids"], ["standard-a-0000"])
+
     def test_a_better_filled_form_does_not_win(self):
         # DECISIONS D-37: a conditional source that says something else is shown beside the full one, as a disagreement
         self.second(sex="not_reported", low="11.0")
@@ -706,6 +723,25 @@ class LikeWithLike(unittest.TestCase):
                            low_included=True if low else None, high_included=False if high else None,
                            form="two_sided" if low and high else "lower_only" if low else "upper_only",
                            stage={"name": f"Invented step {order}", "stage_kind": "band_of_a_scale", "order": order})
+
+    def test_a_longer_scale_with_a_condition_comes_before_a_full_shorter_one_that_says_the_same(self):
+        # DECISIONS D-35 across the two tiers: the longer scale answers, conditional; the full source is listed as agreeing
+        self.world.row(STEP_1)["high_included"] = False
+        self.scale("j", [(None, "20.0"), ("20.0", "30.0"), ("30.0", "40.0"), ("40.0", None)])
+        for order in (1, 2, 3, 4):
+            self.world.row(f"marker-b.guideline-j-0000.dl.step-{order}")["sex"] = "not_reported"
+        decision = self.world.decide(kind="decision_limit", region="CN")
+        self.assertEqual((decision["state"], decision["selected_source_ids"]), ("conditional_candidate", ["guideline-j-0000"]))
+        self.assertEqual(decision["reasons"][:2], ["SOURCES_AGREE", "LONGER_SCALE_GIVEN"])
+        self.assertIn("SEX_NOT_REPORTED", decision["caveats"])
+        for step in (STEP_1, STEP_2):
+            self.assertEqual(candidate(decision, step)["disposition"], "alternative")
+        # a conditional scale that is not longer stays listed, and the full one answers
+        for order in (3, 4):
+            self.world.drop(f"marker-b.guideline-j-0000.dl.step-{order}")
+        self.world.row("marker-b.guideline-j-0000.dl.step-2")["high"] = None
+        decision = self.world.decide(kind="decision_limit", region="CN")
+        self.assertEqual((decision["state"], decision["selected_source_ids"]), ("machine_candidate", ["guideline-h-0000"]))
 
     def test_scales_with_the_same_cut_points_agree(self):
         self.world.row(STEP_1)["high_included"] = False
@@ -970,6 +1006,22 @@ class OneCluster(unittest.TestCase):
         self.assertIn("CRITICAL_ONLY_IF_URGENT", candidate(decision, STEP_1)["reasons"])
         world.row(STEP_1)["purpose"] = "urgent_action"
         self.assertEqual(world.decide(kind="critical_limit", region="CN")["state"], "machine_candidate")
+
+
+class FirstCaveat(unittest.TestCase):
+    def test_not_a_goal_is_the_first_caveat_of_the_decision_and_so_of_the_export(self):
+        world = World()
+        world.ctx["not_a_goal"] = ("marker-b",)
+        world.source_of(WOMEN_A)["status"] = "unknown"
+        world.row(WOMEN_A)["sex"] = "not_reported"
+        world.drop(WOMEN_C)
+        decision = world.decide()
+        self.assertEqual(decision["state"], "conditional_candidate")
+        self.assertIn("SEX_NOT_REPORTED", decision["caveats"][1:])
+        self.assertEqual(decision["caveats"][0], "REFERENCE_INTERVAL_NOT_A_GOAL")
+        self.assertIn("CURRENTNESS_UNKNOWN", decision["caveats"][1:])
+        sentence = json.loads((ROOT / "method" / "reason-codes.json").read_text(encoding="utf-8"))["REFERENCE_INTERVAL_NOT_A_GOAL"]
+        self.assertTrue(sentence.startswith("This is where people of that group fall. It is not a goal"))
 
 
 class Files(unittest.TestCase):

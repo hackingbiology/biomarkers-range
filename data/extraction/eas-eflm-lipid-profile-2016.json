@@ -915,7 +915,7 @@
    "purpose": "classification",
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The same statement flags fasting triglycerides from 1.7 mmol/L in laboratory reports (its table of abnormal concentrations): a lower value than the start of this class.",
      "locator": {
@@ -951,7 +951,7 @@
    "purpose": "classification",
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The same statement flags fasting triglycerides from 1.7 mmol/L in laboratory reports (its table of abnormal concentrations): a lower value than the start of this class.",
      "locator": {

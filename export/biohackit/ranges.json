@@ -1,7 +1,7 @@
 {
  "schema_version": 6,
  "release": "0.1.0",
- "rules_version": "2.7-draft",
+ "rules_version": "2.9-draft",
  "notice": "Not medical advice. Found and checked by a program in the original document. People review the method, not each value. A row says method_approved when a named person signed the version of the method that made it.",
  "loinc_notice": "This material contains content from LOINC (https://loinc.org), copyright Regenstrief Institute, Inc.",
  "panels": [
@@ -20,7 +20,7 @@
  ],
  "rows": [
   {
-   "id": "albumin.norip-2004.ri.all-18-39@2",
+   "id": "albumin.norip-2004.ri.all-18-39@3",
    "measure_id": "albumin",
    "loinc": "1751-7",
    "kind": "reference_interval",
@@ -52,7 +52,7 @@
    "context": [],
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
      "place": "page 3, row Common reference intervals for the Nordic countries suggested by NORIP project g"
@@ -95,7 +95,7 @@
    ]
   },
   {
-   "id": "albumin.norip-2004.ri.all-18-39@2",
+   "id": "albumin.norip-2004.ri.all-18-39@3",
    "measure_id": "albumin",
    "loinc": "1751-7",
    "kind": "reference_interval",
@@ -127,7 +127,7 @@
    "context": [],
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
      "place": "page 3, row Common reference intervals for the Nordic countries suggested by NORIP project g"
@@ -170,7 +170,7 @@
    ]
   },
   {
-   "id": "albumin.norip-2004.ri.all-40-69@2",
+   "id": "albumin.norip-2004.ri.all-40-69@3",
    "measure_id": "albumin",
    "loinc": "1751-7",
    "kind": "reference_interval",
@@ -202,7 +202,7 @@
    "context": [],
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
      "place": "page 3, row Common reference intervals for the Nordic countries suggested by NORIP project g"
@@ -245,7 +245,7 @@
    ]
   },
   {
-   "id": "albumin.norip-2004.ri.all-40-69@2",
+   "id": "albumin.norip-2004.ri.all-40-69@3",
    "measure_id": "albumin",
    "loinc": "1751-7",
    "kind": "reference_interval",
@@ -277,7 +277,7 @@
    "context": [],
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
      "place": "page 3, row Common reference intervals for the Nordic countries suggested by NORIP project g"
@@ -320,7 +320,7 @@
    ]
   },
   {
-   "id": "albumin.norip-2004.ri.all-70-plus@2",
+   "id": "albumin.norip-2004.ri.all-70-plus@3",
    "measure_id": "albumin",
    "loinc": "1751-7",
    "kind": "reference_interval",
@@ -352,7 +352,7 @@
    "context": [],
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
      "place": "page 3, row Common reference intervals for the Nordic countries suggested by NORIP project g"
@@ -395,7 +395,7 @@
    ]
   },
   {
-   "id": "albumin.norip-2004.ri.all-70-plus@2",
+   "id": "albumin.norip-2004.ri.all-70-plus@3",
    "measure_id": "albumin",
    "loinc": "1751-7",
    "kind": "reference_interval",
@@ -427,7 +427,7 @@
    "context": [],
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
      "place": "page 3, row Common reference intervals for the Nordic countries suggested by NORIP project g"
@@ -616,7 +616,7 @@
    ]
   },
   {
-   "id": "alt.norip-2004.ri.female@2",
+   "id": "alt.norip-2004.ri.female@3",
    "measure_id": "alt",
    "loinc": "1742-6",
    "kind": "reference_interval",
@@ -648,7 +648,7 @@
    "context": [],
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
      "place": "page 3, row Common reference intervals for the Nordic countries suggested by NORIP project g"
@@ -703,7 +703,7 @@
    ]
   },
   {
-   "id": "alt.norip-2004.ri.male@2",
+   "id": "alt.norip-2004.ri.male@3",
    "measure_id": "alt",
    "loinc": "1742-6",
    "kind": "reference_interval",
@@ -735,7 +735,7 @@
    "context": [],
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
      "place": "page 3, row Common reference intervals for the Nordic countries suggested by NORIP project g"
@@ -2399,7 +2399,7 @@
    "caveat_words": []
   },
   {
-   "id": "fasting-glucose.norip-2004.ri.plasma@2",
+   "id": "fasting-glucose.norip-2004.ri.plasma@3",
    "measure_id": "fasting-glucose",
    "loinc": "1558-6",
    "kind": "reference_interval",
@@ -2438,7 +2438,7 @@
    ],
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
      "place": "page 3, row Common reference intervals for the Nordic countries suggested by NORIP project g"
@@ -2494,7 +2494,7 @@
    ]
   },
   {
-   "id": "fasting-glucose.norip-2004.ri.plasma@2",
+   "id": "fasting-glucose.norip-2004.ri.plasma@3",
    "measure_id": "fasting-glucose",
    "loinc": "1558-6",
    "kind": "reference_interval",
@@ -2533,7 +2533,7 @@
    ],
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
      "place": "page 3, row Common reference intervals for the Nordic countries suggested by NORIP project g"
@@ -2589,7 +2589,7 @@
    ]
   },
   {
-   "id": "fasting-glucose.norip-2004.ri.serum@2",
+   "id": "fasting-glucose.norip-2004.ri.serum@3",
    "measure_id": "fasting-glucose",
    "loinc": "1558-6",
    "kind": "reference_interval",
@@ -2628,7 +2628,7 @@
    ],
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
      "place": "page 3, row Common reference intervals for the Nordic countries suggested by NORIP project g"
@@ -2684,7 +2684,7 @@
    ]
   },
   {
-   "id": "fasting-glucose.norip-2004.ri.serum@2",
+   "id": "fasting-glucose.norip-2004.ri.serum@3",
    "measure_id": "fasting-glucose",
    "loinc": "1558-6",
    "kind": "reference_interval",
@@ -2723,7 +2723,7 @@
    ],
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
      "place": "page 3, row Common reference intervals for the Nordic countries suggested by NORIP project g"
@@ -3407,7 +3407,7 @@
    "caveat_words": []
   },
   {
-   "id": "ferritin.who-ferritin-guideline-summary.ctx.children-5-9-years.deficiency-with-inflammation@3",
+   "id": "ferritin.who-ferritin-guideline-summary.ctx.children-5-9-years.deficiency-with-inflammation@4",
    "measure_id": "ferritin",
    "loinc": "2276-4",
    "kind": "context_limit",
@@ -3452,7 +3452,7 @@
      "place": "page 3, row Markers of inflammation should be assessed along with the ferritin concentration"
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "Recommendation 1.2 of the same document says below 30 µg/L for children with infection or inflammation; table 1 prints this other value for children of 5 to 9 years.",
      "place": "page 2, row 1.2. In individuals with infection or inflammation, a ferritin concentration below 30 µg/L in children"
@@ -3490,7 +3490,7 @@
    "caveat_words": []
   },
   {
-   "id": "ferritin.who-ferritin-guideline-summary.ctx.children-5-9-years.overload-non-healthy@2",
+   "id": "ferritin.who-ferritin-guideline-summary.ctx.children-5-9-years.overload-non-healthy@3",
    "measure_id": "ferritin",
    "loinc": "2276-4",
    "kind": "context_limit",
@@ -3541,7 +3541,7 @@
      "place": "page 3, row Ferritin concentration should not be used alone to identify risk of iron overloa"
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The note to this cell and the recommendation speak of adults who are ill; this row is for children.",
      "place": "page 3, row In adult, non-healthy populations, a ferritin concentration exceeding 500 µg/L m"
@@ -3901,7 +3901,7 @@
    ]
   },
   {
-   "id": "ferritin.who-ferritin-guideline-summary.dl.adolescents-10-19-years.overload-female@2",
+   "id": "ferritin.who-ferritin-guideline-summary.dl.adolescents-10-19-years.overload-female@3",
    "measure_id": "ferritin",
    "loinc": "2276-4",
    "kind": "decision_limit",
@@ -3945,7 +3945,7 @@
      "place": "page 3, row Markers of inflammation should be assessed along with the ferritin concentration"
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The recommendation gives the lower limit to menstruating women only; to all other women it gives the limit of men. The table says only females and males.",
      "place": "page 3, row ferritin concentration exceeding in menstruating women and in men"
@@ -4243,7 +4243,7 @@
    ]
   },
   {
-   "id": "ferritin.who-ferritin-guideline-summary.dl.adults-20-59-years.overload-female@2",
+   "id": "ferritin.who-ferritin-guideline-summary.dl.adults-20-59-years.overload-female@3",
    "measure_id": "ferritin",
    "loinc": "2276-4",
    "kind": "decision_limit",
@@ -4287,7 +4287,7 @@
      "place": "page 3, row Markers of inflammation should be assessed along with the ferritin concentration"
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The recommendation gives the lower limit to menstruating women only; to all other women it gives the limit of men. The table says only females and males.",
      "place": "page 3, row ferritin concentration exceeding in menstruating women and in men"
@@ -4585,7 +4585,7 @@
    ]
   },
   {
-   "id": "ferritin.who-ferritin-guideline-summary.dl.children-5-9-years.overload-female@2",
+   "id": "ferritin.who-ferritin-guideline-summary.dl.children-5-9-years.overload-female@3",
    "measure_id": "ferritin",
    "loinc": "2276-4",
    "kind": "decision_limit",
@@ -4629,7 +4629,7 @@
      "place": "page 3, row Markers of inflammation should be assessed along with the ferritin concentration"
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The recommendation gives the lower limit to menstruating women only; to all other women it gives the limit of men. The table says only females and males.",
      "place": "page 3, row ferritin concentration exceeding in menstruating women and in men"
@@ -4927,7 +4927,7 @@
    ]
   },
   {
-   "id": "ferritin.who-ferritin-guideline-summary.dl.older-60-years.overload-female@2",
+   "id": "ferritin.who-ferritin-guideline-summary.dl.older-60-years.overload-female@3",
    "measure_id": "ferritin",
    "loinc": "2276-4",
    "kind": "decision_limit",
@@ -4971,7 +4971,7 @@
      "place": "page 3, row Markers of inflammation should be assessed along with the ferritin concentration"
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The recommendation gives the lower limit to menstruating women only; to all other women it gives the limit of men. The table says only females and males.",
      "place": "page 3, row ferritin concentration exceeding in menstruating women and in men"
@@ -5107,7 +5107,7 @@
    ]
   },
   {
-   "id": "ggt.norip-2004.ri.female-18-39@2",
+   "id": "ggt.norip-2004.ri.female-18-39@3",
    "measure_id": "ggt",
    "loinc": "2324-2",
    "kind": "reference_interval",
@@ -5139,7 +5139,7 @@
    "context": [],
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
      "place": "page 3, row Common reference intervals for the Nordic countries suggested by NORIP project g"
@@ -5194,7 +5194,7 @@
    ]
   },
   {
-   "id": "ggt.norip-2004.ri.female-40-plus@2",
+   "id": "ggt.norip-2004.ri.female-40-plus@3",
    "measure_id": "ggt",
    "loinc": "2324-2",
    "kind": "reference_interval",
@@ -5226,7 +5226,7 @@
    "context": [],
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
      "place": "page 3, row Common reference intervals for the Nordic countries suggested by NORIP project g"
@@ -5281,7 +5281,7 @@
    ]
   },
   {
-   "id": "ggt.norip-2004.ri.male-18-39@2",
+   "id": "ggt.norip-2004.ri.male-18-39@3",
    "measure_id": "ggt",
    "loinc": "2324-2",
    "kind": "reference_interval",
@@ -5313,7 +5313,7 @@
    "context": [],
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
      "place": "page 3, row Common reference intervals for the Nordic countries suggested by NORIP project g"
@@ -5368,7 +5368,7 @@
    ]
   },
   {
-   "id": "ggt.norip-2004.ri.male-40-plus@2",
+   "id": "ggt.norip-2004.ri.male-40-plus@3",
    "measure_id": "ggt",
    "loinc": "2324-2",
    "kind": "reference_interval",
@@ -5400,7 +5400,7 @@
    "context": [],
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
      "place": "page 3, row Common reference intervals for the Nordic countries suggested by NORIP project g"
@@ -7329,7 +7329,7 @@
    ]
   },
   {
-   "id": "hdl-cholesterol.china-lipid-guideline-2023.dl.reduction@3",
+   "id": "hdl-cholesterol.china-lipid-guideline-2023.dl.reduction@4",
    "measure_id": "hdl-cholesterol",
    "loinc": "2085-9",
    "kind": "decision_limit",
@@ -7367,7 +7367,7 @@
      "place": "row Values listed in the table are lipid levels measured at 12-h fasting before the "
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "This limit bounds HDL cholesterol from below: the class 'Reduction' is a value under the limit, and the table gives HDL cholesterol a class on this side only.",
      "place": "row Reduction, HDL-C"
@@ -7418,7 +7418,7 @@
    ]
   },
   {
-   "id": "hdl-cholesterol.china-lipid-guideline-2023.dl.reduction@3",
+   "id": "hdl-cholesterol.china-lipid-guideline-2023.dl.reduction@4",
    "measure_id": "hdl-cholesterol",
    "loinc": "2085-9",
    "kind": "decision_limit",
@@ -7456,7 +7456,7 @@
      "place": "row Values listed in the table are lipid levels measured at 12-h fasting before the "
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "This limit bounds HDL cholesterol from below: the class 'Reduction' is a value under the limit, and the table gives HDL cholesterol a class on this side only.",
      "place": "row Reduction, HDL-C"
@@ -7507,7 +7507,7 @@
    ]
   },
   {
-   "id": "hdl-cholesterol.easl-easd-easo-masld-2024.dl.risk-factor.men@2",
+   "id": "hdl-cholesterol.easl-easd-easo-masld-2024.dl.risk-factor.men@3",
    "measure_id": "hdl-cholesterol",
    "loinc": "2085-9",
    "kind": "decision_limit",
@@ -7539,9 +7539,15 @@
      "place": "row MASLD is defined as the presence of excess triglyceride storage in the liver in "
     },
     {
+     "type": "remark",
+     "of": null,
+     "words": "The cell writes the limit in two ways: 'at most' in mmol/L and 'less than' in mg/dl.",
+     "place": "T3, row Metabolic risk factor=HDL-cholesterol, column Adult criteria"
+    },
+    {
      "type": "warning",
      "of": null,
-     "words": "The cell writes the limit in two ways: 'at most' in mmol/L and 'less than' in mg/dl. Lipid-lowering treatment also meets the criterion.",
+     "words": "Lipid-lowering treatment also meets the criterion.",
      "place": "T3, row Metabolic risk factor=HDL-cholesterol, column Adult criteria"
     }
    ],
@@ -7571,7 +7577,7 @@
    "caveat_words": []
   },
   {
-   "id": "hdl-cholesterol.easl-easd-easo-masld-2024.dl.risk-factor.women@2",
+   "id": "hdl-cholesterol.easl-easd-easo-masld-2024.dl.risk-factor.women@3",
    "measure_id": "hdl-cholesterol",
    "loinc": "2085-9",
    "kind": "decision_limit",
@@ -7603,9 +7609,15 @@
      "place": "row MASLD is defined as the presence of excess triglyceride storage in the liver in "
     },
     {
+     "type": "remark",
+     "of": null,
+     "words": "The cell writes the limit in two ways: 'at most' in mmol/L and 'less than' in mg/dl.",
+     "place": "T3, row Metabolic risk factor=HDL-cholesterol, column Adult criteria"
+    },
+    {
      "type": "warning",
      "of": null,
-     "words": "The cell writes the limit in two ways: 'at most' in mmol/L and 'less than' in mg/dl. Lipid-lowering treatment also meets the criterion.",
+     "words": "Lipid-lowering treatment also meets the criterion.",
      "place": "T3, row Metabolic risk factor=HDL-cholesterol, column Adult criteria"
     }
    ],
@@ -7785,7 +7797,7 @@
    "caveat_words": []
   },
   {
-   "id": "hdl-cholesterol.norip-2004.ri.female@2",
+   "id": "hdl-cholesterol.norip-2004.ri.female@3",
    "measure_id": "hdl-cholesterol",
    "loinc": "2085-9",
    "kind": "reference_interval",
@@ -7817,7 +7829,7 @@
    "context": [],
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
      "place": "page 3, row Common reference intervals for the Nordic countries suggested by NORIP project g"
@@ -7868,7 +7880,7 @@
    ]
   },
   {
-   "id": "hdl-cholesterol.norip-2004.ri.male@2",
+   "id": "hdl-cholesterol.norip-2004.ri.male@3",
    "measure_id": "hdl-cholesterol",
    "loinc": "2085-9",
    "kind": "reference_interval",
@@ -7900,7 +7912,7 @@
    "context": [],
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
      "place": "page 3, row Common reference intervals for the Nordic countries suggested by NORIP project g"
@@ -9437,7 +9449,7 @@
    ]
   },
   {
-   "id": "ldl-cholesterol.norip-2004.ri.all-18-29@2",
+   "id": "ldl-cholesterol.norip-2004.ri.all-18-29@3",
    "measure_id": "ldl-cholesterol",
    "loinc": "2089-1",
    "kind": "reference_interval",
@@ -9469,7 +9481,7 @@
    "context": [],
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
      "place": "page 3, row Common reference intervals for the Nordic countries suggested by NORIP project g"
@@ -9507,22 +9519,22 @@
     "METHOD_NOT_SIGNED"
    ],
    "caveats": [
-    "TRACEABILITY_NOT_REPORTED",
     "REFERENCE_INTERVAL_NOT_A_GOAL",
+    "TRACEABILITY_NOT_REPORTED",
     "SOME_COUNTRIES_OF_EUROPE",
     "CURRENTNESS_UNKNOWN",
     "AGE_COVERAGE_PARTIAL"
    ],
    "caveat_words": [
+    "This is where people of that group fall. It is not a goal: in many countries the usual value is higher than the one that guidelines hold to be desirable.",
     "The source does not say to which reference method its measurements are traceable, nor that the interval holds across methods.",
-    "This interval says where healthy people fall. It is not a goal: in many countries the usual value is higher than the one that guidelines hold to be desirable.",
     "The value comes from a study of some countries of Europe, which are named; it answers for Europe with those countries.",
     "We do not know whether this is the version of the source in force.",
     "The chosen set does not cover every age; the decision lists the ages it covers."
    ]
   },
   {
-   "id": "ldl-cholesterol.norip-2004.ri.all-18-29@2",
+   "id": "ldl-cholesterol.norip-2004.ri.all-18-29@3",
    "measure_id": "ldl-cholesterol",
    "loinc": "2089-1",
    "kind": "reference_interval",
@@ -9554,7 +9566,7 @@
    "context": [],
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
      "place": "page 3, row Common reference intervals for the Nordic countries suggested by NORIP project g"
@@ -9592,22 +9604,22 @@
     "METHOD_NOT_SIGNED"
    ],
    "caveats": [
-    "TRACEABILITY_NOT_REPORTED",
     "REFERENCE_INTERVAL_NOT_A_GOAL",
+    "TRACEABILITY_NOT_REPORTED",
     "SOME_COUNTRIES_OF_EUROPE",
     "CURRENTNESS_UNKNOWN",
     "AGE_COVERAGE_PARTIAL"
    ],
    "caveat_words": [
+    "This is where people of that group fall. It is not a goal: in many countries the usual value is higher than the one that guidelines hold to be desirable.",
     "The source does not say to which reference method its measurements are traceable, nor that the interval holds across methods.",
-    "This interval says where healthy people fall. It is not a goal: in many countries the usual value is higher than the one that guidelines hold to be desirable.",
     "The value comes from a study of some countries of Europe, which are named; it answers for Europe with those countries.",
     "We do not know whether this is the version of the source in force.",
     "The chosen set does not cover every age; the decision lists the ages it covers."
    ]
   },
   {
-   "id": "ldl-cholesterol.norip-2004.ri.all-30-49@2",
+   "id": "ldl-cholesterol.norip-2004.ri.all-30-49@3",
    "measure_id": "ldl-cholesterol",
    "loinc": "2089-1",
    "kind": "reference_interval",
@@ -9639,7 +9651,7 @@
    "context": [],
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
      "place": "page 3, row Common reference intervals for the Nordic countries suggested by NORIP project g"
@@ -9677,22 +9689,22 @@
     "METHOD_NOT_SIGNED"
    ],
    "caveats": [
-    "TRACEABILITY_NOT_REPORTED",
     "REFERENCE_INTERVAL_NOT_A_GOAL",
+    "TRACEABILITY_NOT_REPORTED",
     "SOME_COUNTRIES_OF_EUROPE",
     "CURRENTNESS_UNKNOWN",
     "AGE_COVERAGE_PARTIAL"
    ],
    "caveat_words": [
+    "This is where people of that group fall. It is not a goal: in many countries the usual value is higher than the one that guidelines hold to be desirable.",
     "The source does not say to which reference method its measurements are traceable, nor that the interval holds across methods.",
-    "This interval says where healthy people fall. It is not a goal: in many countries the usual value is higher than the one that guidelines hold to be desirable.",
     "The value comes from a study of some countries of Europe, which are named; it answers for Europe with those countries.",
     "We do not know whether this is the version of the source in force.",
     "The chosen set does not cover every age; the decision lists the ages it covers."
    ]
   },
   {
-   "id": "ldl-cholesterol.norip-2004.ri.all-30-49@2",
+   "id": "ldl-cholesterol.norip-2004.ri.all-30-49@3",
    "measure_id": "ldl-cholesterol",
    "loinc": "2089-1",
    "kind": "reference_interval",
@@ -9724,7 +9736,7 @@
    "context": [],
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
      "place": "page 3, row Common reference intervals for the Nordic countries suggested by NORIP project g"
@@ -9762,22 +9774,22 @@
     "METHOD_NOT_SIGNED"
    ],
    "caveats": [
-    "TRACEABILITY_NOT_REPORTED",
     "REFERENCE_INTERVAL_NOT_A_GOAL",
+    "TRACEABILITY_NOT_REPORTED",
     "SOME_COUNTRIES_OF_EUROPE",
     "CURRENTNESS_UNKNOWN",
     "AGE_COVERAGE_PARTIAL"
    ],
    "caveat_words": [
+    "This is where people of that group fall. It is not a goal: in many countries the usual value is higher than the one that guidelines hold to be desirable.",
     "The source does not say to which reference method its measurements are traceable, nor that the interval holds across methods.",
-    "This interval says where healthy people fall. It is not a goal: in many countries the usual value is higher than the one that guidelines hold to be desirable.",
     "The value comes from a study of some countries of Europe, which are named; it answers for Europe with those countries.",
     "We do not know whether this is the version of the source in force.",
     "The chosen set does not cover every age; the decision lists the ages it covers."
    ]
   },
   {
-   "id": "ldl-cholesterol.norip-2004.ri.all-50-plus@2",
+   "id": "ldl-cholesterol.norip-2004.ri.all-50-plus@3",
    "measure_id": "ldl-cholesterol",
    "loinc": "2089-1",
    "kind": "reference_interval",
@@ -9809,7 +9821,7 @@
    "context": [],
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
      "place": "page 3, row Common reference intervals for the Nordic countries suggested by NORIP project g"
@@ -9847,22 +9859,22 @@
     "METHOD_NOT_SIGNED"
    ],
    "caveats": [
-    "TRACEABILITY_NOT_REPORTED",
     "REFERENCE_INTERVAL_NOT_A_GOAL",
+    "TRACEABILITY_NOT_REPORTED",
     "SOME_COUNTRIES_OF_EUROPE",
     "CURRENTNESS_UNKNOWN",
     "AGE_COVERAGE_PARTIAL"
    ],
    "caveat_words": [
+    "This is where people of that group fall. It is not a goal: in many countries the usual value is higher than the one that guidelines hold to be desirable.",
     "The source does not say to which reference method its measurements are traceable, nor that the interval holds across methods.",
-    "This interval says where healthy people fall. It is not a goal: in many countries the usual value is higher than the one that guidelines hold to be desirable.",
     "The value comes from a study of some countries of Europe, which are named; it answers for Europe with those countries.",
     "We do not know whether this is the version of the source in force.",
     "The chosen set does not cover every age; the decision lists the ages it covers."
    ]
   },
   {
-   "id": "ldl-cholesterol.norip-2004.ri.all-50-plus@2",
+   "id": "ldl-cholesterol.norip-2004.ri.all-50-plus@3",
    "measure_id": "ldl-cholesterol",
    "loinc": "2089-1",
    "kind": "reference_interval",
@@ -9894,7 +9906,7 @@
    "context": [],
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
      "place": "page 3, row Common reference intervals for the Nordic countries suggested by NORIP project g"
@@ -9932,15 +9944,15 @@
     "METHOD_NOT_SIGNED"
    ],
    "caveats": [
-    "TRACEABILITY_NOT_REPORTED",
     "REFERENCE_INTERVAL_NOT_A_GOAL",
+    "TRACEABILITY_NOT_REPORTED",
     "SOME_COUNTRIES_OF_EUROPE",
     "CURRENTNESS_UNKNOWN",
     "AGE_COVERAGE_PARTIAL"
    ],
    "caveat_words": [
+    "This is where people of that group fall. It is not a goal: in many countries the usual value is higher than the one that guidelines hold to be desirable.",
     "The source does not say to which reference method its measurements are traceable, nor that the interval holds across methods.",
-    "This interval says where healthy people fall. It is not a goal: in many countries the usual value is higher than the one that guidelines hold to be desirable.",
     "The value comes from a study of some countries of Europe, which are named; it answers for Europe with those countries.",
     "We do not know whether this is the version of the source in force.",
     "The chosen set does not cover every age; the decision lists the ages it covers."
@@ -10131,7 +10143,7 @@
    ]
   },
   {
-   "id": "lipoprotein-a-molar.eas-lpa-consensus-2022.dl.rule-in@3",
+   "id": "lipoprotein-a-molar.eas-lpa-consensus-2022.dl.rule-in@4",
    "measure_id": "lipoprotein-a-molar",
    "loinc": "43583-4",
    "kind": "decision_limit",
@@ -10163,7 +10175,7 @@
      "place": "row This consensus panel suggests a pragmatic approach"
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The statement writes this limit in two ways: 'more than' in the suggestion of the panel, 'at least' in its clinical guidance.",
      "place": "row rule-in rule-out cardiovascular risk"
@@ -10223,7 +10235,7 @@
    ]
   },
   {
-   "id": "lipoprotein-a-molar.eas-lpa-consensus-2022.dl.rule-in@3",
+   "id": "lipoprotein-a-molar.eas-lpa-consensus-2022.dl.rule-in@4",
    "measure_id": "lipoprotein-a-molar",
    "loinc": "43583-4",
    "kind": "decision_limit",
@@ -10255,7 +10267,7 @@
      "place": "row This consensus panel suggests a pragmatic approach"
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The statement writes this limit in two ways: 'more than' in the suggestion of the panel, 'at least' in its clinical guidance.",
      "place": "row rule-in rule-out cardiovascular risk"
@@ -10487,7 +10499,7 @@
    ]
   },
   {
-   "id": "lipoprotein-a-molar.esc-lipids-2025.dl.risk-enhancing@2",
+   "id": "lipoprotein-a-molar.esc-lipids-2025.dl.risk-enhancing@3",
    "measure_id": "lipoprotein-a-molar",
    "loinc": "43583-4",
    "kind": "decision_limit",
@@ -10513,7 +10525,7 @@
    "context": [],
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The text is a one-page summary of the key messages of the focused update of 2025, written by its authors; the update itself was left unread.",
      "place": "page 2, row summarizing the key messages"
@@ -10569,7 +10581,7 @@
    ]
   },
   {
-   "id": "lipoprotein-a-molar.esc-lipids-2025.dl.risk-enhancing@2",
+   "id": "lipoprotein-a-molar.esc-lipids-2025.dl.risk-enhancing@3",
    "measure_id": "lipoprotein-a-molar",
    "loinc": "43583-4",
    "kind": "decision_limit",
@@ -10595,7 +10607,7 @@
    "context": [],
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The text is a one-page summary of the key messages of the focused update of 2025, written by its authors; the update itself was left unread.",
      "place": "page 2, row summarizing the key messages"
@@ -11445,11 +11457,11 @@
    ]
   },
   {
-   "id": "lipoprotein-a.esc-lipids-2025.dl.risk-enhancing@2",
+   "id": "lipoprotein-a.eas-lpa-consensus-2022.dl.grey-zone@3",
    "measure_id": "lipoprotein-a",
    "loinc": "10835-7",
    "kind": "decision_limit",
-   "kind_source_label": "level to consider as cardiovascular risk-enhancing factor",
+   "kind_source_label": "Lp(a) cut-offs to rule out or rule in risk",
    "purpose": "risk",
    "region": "EU",
    "countries": [],
@@ -11458,75 +11470,86 @@
    "age_from_included": null,
    "age_to": null,
    "age_to_included": null,
-   "age_words": "adults",
-   "low": "50",
-   "low_included": false,
-   "high": null,
-   "high_included": null,
+   "age_words": null,
+   "low": "30",
+   "low_included": true,
+   "high": "50",
+   "high_included": true,
    "unit": "mg/dL",
    "ucum": "mg/dL",
-   "population": "Every adult, as commandment 6 says ('at least once in every adult's lifetime'); plasma levels of Lp(a). No age in years",
+   "population": "The sentence that gives the cut-offs names no people, no sex, no age and no specimen",
    "method": null,
-   "specimen": "plasma",
+   "specimen": null,
    "context": [],
    "use_notes": [
     {
      "type": "warning",
      "of": null,
-     "words": "The text is a one-page summary of the key messages of the focused update of 2025, written by its authors; the update itself was left unread.",
-     "place": "page 2, row summarizing the key messages"
+     "words": "The panel calls its approach pragmatic: cut-offs depend on the assay, and results are reported in the unit in which the assay is calibrated.",
+     "place": "row This consensus panel suggests a pragmatic approach"
+    },
+    {
+     "type": "together_with",
+     "of": null,
+     "words": "The grey zone is read together with the other risk factors of the person.",
+     "place": "row is relevant when considering Lp(a)-attributable risk in the presence of other ri"
     },
     {
      "type": "warning",
      "of": null,
-     "words": "The summary asks to measure Lp(a) at least once in the lifetime of every adult.",
-     "place": "page 2, row Measure Lp(a) at least once in every adult’s lifetime"
+     "words": "The risk rises continuously with the level of Lp(a): the cut-offs are marks on a continuum.",
+     "place": "row causal and continuous association between Lp(a) concentration and cardiovascular outcomes"
     }
    ],
-   "stage": null,
+   "stage": {
+    "name": "grey zone",
+    "stage_kind": "band_of_a_scale",
+    "order": 2
+   },
    "stated_by": null,
    "endpoint": null,
    "voice": "official",
    "source": {
-    "name": "The 10 commandments for the 2025 focused update on dyslipidaemias",
-    "version": "European Heart Journal (2026) 47, 658–659; publisher's PDF in the repository of Erasmus University Rotterdam",
-    "licence": "unknown",
-    "url": "https://pure.eur.nl/ws/files/229107946/ehaf919.pdf",
+    "name": "Lipoprotein(a) in atherosclerotic cardiovascular disease and aortic stenosis: a European Atherosclerosis Society consensus statement",
+    "version": "Europe PMC full text XML, PMC9639807",
+    "licence": "CC-BY-NC-4.0",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9639807/",
     "retrieved_at": "2027-01-02"
    },
-   "locator": "page 2, row Lp(a) levels as CV risk-enhancing factor, commandment 6",
+   "locator": "row Lp(a) cut-offs, grey zone",
    "quote": null,
-   "artifact_sha256": "d72681f408c64184d5c16a0cdd12d414a253437b6e5dea9b54335cd73d170da9",
-   "text_sha256": "4e8e36b5b8b13615bef40b6b1842e146c7613a544c83a56796d44440d3f20757",
+   "artifact_sha256": "c86277430b56fedae27ed68b9b5efc6177aa7b6c22df094d4e3ad9e159183c6b",
+   "text_sha256": "e740609f0d7f1822b9b9a65beeae08e1bb97f050c5f4e357c55ede09efc9daf0",
    "checked_on": "2027-01-02",
    "evidence_status": "machine_verified",
    "decision_id": "lipoprotein-a.dl.eu.female.general",
-   "decision_state": "machine_candidate",
+   "decision_state": "conditional_candidate",
    "review_state": "machine_verified",
    "signed_by": null,
    "reasons": [
-    "ONLY_ELIGIBLE_CLUSTER",
+    "SOURCES_AGREE",
+    "LONGER_SCALE_GIVEN",
     "METHOD_NOT_SIGNED"
    ],
    "caveats": [
-    "AGE_ADULTS_AS_PRINTED",
-    "SECONDARY_DOCUMENT",
-    "SEX_NOT_SPLIT_BY_SOURCE",
+    "SEX_NOT_REPORTED",
+    "AGE_NOT_REPORTED",
+    "SPECIMEN_NOT_STATED_BY_GUIDELINE",
     "CURRENTNESS_UNKNOWN"
    ],
    "caveat_words": [
-    "The document says adults and gives no age in numbers. The word is kept as printed; from which age somebody counts as an adult is decided by the software that shows the value, which says so.",
-    "The value was read in a summary, or in the account a body gives of its own earlier opinion, because our program could not reach the original document.",
-    "The source names its people without a sex (adults, for example) and prints one value: it is read as holding for women and men.",
+    "The source does not say for which sex the value holds.",
+    "The source does not say for which ages the value holds. A missing age is never read as adult.",
+    "The guideline names the test and not the material measured (serum, plasma, whole blood): the limit is taken for the test as laboratories report it.",
     "We do not know whether this is the version of the source in force."
    ]
   },
   {
-   "id": "lipoprotein-a.esc-lipids-2025.dl.risk-enhancing@2",
+   "id": "lipoprotein-a.eas-lpa-consensus-2022.dl.grey-zone@3",
    "measure_id": "lipoprotein-a",
    "loinc": "10835-7",
    "kind": "decision_limit",
-   "kind_source_label": "level to consider as cardiovascular risk-enhancing factor",
+   "kind_source_label": "Lp(a) cut-offs to rule out or rule in risk",
    "purpose": "risk",
    "region": "EU",
    "countries": [],
@@ -11535,66 +11558,417 @@
    "age_from_included": null,
    "age_to": null,
    "age_to_included": null,
-   "age_words": "adults",
+   "age_words": null,
+   "low": "30",
+   "low_included": true,
+   "high": "50",
+   "high_included": true,
+   "unit": "mg/dL",
+   "ucum": "mg/dL",
+   "population": "The sentence that gives the cut-offs names no people, no sex, no age and no specimen",
+   "method": null,
+   "specimen": null,
+   "context": [],
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The panel calls its approach pragmatic: cut-offs depend on the assay, and results are reported in the unit in which the assay is calibrated.",
+     "place": "row This consensus panel suggests a pragmatic approach"
+    },
+    {
+     "type": "together_with",
+     "of": null,
+     "words": "The grey zone is read together with the other risk factors of the person.",
+     "place": "row is relevant when considering Lp(a)-attributable risk in the presence of other ri"
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The risk rises continuously with the level of Lp(a): the cut-offs are marks on a continuum.",
+     "place": "row causal and continuous association between Lp(a) concentration and cardiovascular outcomes"
+    }
+   ],
+   "stage": {
+    "name": "grey zone",
+    "stage_kind": "band_of_a_scale",
+    "order": 2
+   },
+   "stated_by": null,
+   "endpoint": null,
+   "voice": "official",
+   "source": {
+    "name": "Lipoprotein(a) in atherosclerotic cardiovascular disease and aortic stenosis: a European Atherosclerosis Society consensus statement",
+    "version": "Europe PMC full text XML, PMC9639807",
+    "licence": "CC-BY-NC-4.0",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9639807/",
+    "retrieved_at": "2027-01-02"
+   },
+   "locator": "row Lp(a) cut-offs, grey zone",
+   "quote": null,
+   "artifact_sha256": "c86277430b56fedae27ed68b9b5efc6177aa7b6c22df094d4e3ad9e159183c6b",
+   "text_sha256": "e740609f0d7f1822b9b9a65beeae08e1bb97f050c5f4e357c55ede09efc9daf0",
+   "checked_on": "2027-01-02",
+   "evidence_status": "machine_verified",
+   "decision_id": "lipoprotein-a.dl.eu.male.general",
+   "decision_state": "conditional_candidate",
+   "review_state": "machine_verified",
+   "signed_by": null,
+   "reasons": [
+    "SOURCES_AGREE",
+    "LONGER_SCALE_GIVEN",
+    "METHOD_NOT_SIGNED"
+   ],
+   "caveats": [
+    "SEX_NOT_REPORTED",
+    "AGE_NOT_REPORTED",
+    "SPECIMEN_NOT_STATED_BY_GUIDELINE",
+    "CURRENTNESS_UNKNOWN"
+   ],
+   "caveat_words": [
+    "The source does not say for which sex the value holds.",
+    "The source does not say for which ages the value holds. A missing age is never read as adult.",
+    "The guideline names the test and not the material measured (serum, plasma, whole blood): the limit is taken for the test as laboratories report it.",
+    "We do not know whether this is the version of the source in force."
+   ]
+  },
+  {
+   "id": "lipoprotein-a.eas-lpa-consensus-2022.dl.rule-in@4",
+   "measure_id": "lipoprotein-a",
+   "loinc": "10835-7",
+   "kind": "decision_limit",
+   "kind_source_label": "Lp(a) cut-offs to rule out or rule in risk",
+   "purpose": "risk",
+   "region": "EU",
+   "countries": [],
+   "sex": "F",
+   "age_from": null,
+   "age_from_included": null,
+   "age_to": null,
+   "age_to_included": null,
+   "age_words": null,
    "low": "50",
    "low_included": false,
    "high": null,
    "high_included": null,
    "unit": "mg/dL",
    "ucum": "mg/dL",
-   "population": "Every adult, as commandment 6 says ('at least once in every adult's lifetime'); plasma levels of Lp(a). No age in years",
+   "population": "The sentence that gives the cut-offs names no people, no sex, no age and no specimen",
    "method": null,
-   "specimen": "plasma",
+   "specimen": null,
    "context": [],
    "use_notes": [
     {
      "type": "warning",
      "of": null,
-     "words": "The text is a one-page summary of the key messages of the focused update of 2025, written by its authors; the update itself was left unread.",
-     "place": "page 2, row summarizing the key messages"
+     "words": "The panel calls its approach pragmatic: cut-offs depend on the assay, and results are reported in the unit in which the assay is calibrated.",
+     "place": "row This consensus panel suggests a pragmatic approach"
+    },
+    {
+     "type": "remark",
+     "of": null,
+     "words": "The statement writes this limit in two ways: 'more than' in the suggestion of the panel, 'at least' in its clinical guidance.",
+     "place": "row rule-in rule-out cardiovascular risk"
     },
     {
      "type": "warning",
      "of": null,
-     "words": "The summary asks to measure Lp(a) at least once in the lifetime of every adult.",
-     "place": "page 2, row Measure Lp(a) at least once in every adult’s lifetime"
+     "words": "The risk rises continuously with the level of Lp(a): the cut-offs are marks on a continuum.",
+     "place": "row causal and continuous association between Lp(a) concentration and cardiovascular outcomes"
     }
    ],
-   "stage": null,
+   "stage": {
+    "name": "rule in",
+    "stage_kind": "band_of_a_scale",
+    "order": 3
+   },
    "stated_by": null,
    "endpoint": null,
    "voice": "official",
    "source": {
-    "name": "The 10 commandments for the 2025 focused update on dyslipidaemias",
-    "version": "European Heart Journal (2026) 47, 658–659; publisher's PDF in the repository of Erasmus University Rotterdam",
-    "licence": "unknown",
-    "url": "https://pure.eur.nl/ws/files/229107946/ehaf919.pdf",
+    "name": "Lipoprotein(a) in atherosclerotic cardiovascular disease and aortic stenosis: a European Atherosclerosis Society consensus statement",
+    "version": "Europe PMC full text XML, PMC9639807",
+    "licence": "CC-BY-NC-4.0",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9639807/",
     "retrieved_at": "2027-01-02"
    },
-   "locator": "page 2, row Lp(a) levels as CV risk-enhancing factor, commandment 6",
+   "locator": "row Lp(a) cut-offs, rule in",
    "quote": null,
-   "artifact_sha256": "d72681f408c64184d5c16a0cdd12d414a253437b6e5dea9b54335cd73d170da9",
-   "text_sha256": "4e8e36b5b8b13615bef40b6b1842e146c7613a544c83a56796d44440d3f20757",
+   "artifact_sha256": "c86277430b56fedae27ed68b9b5efc6177aa7b6c22df094d4e3ad9e159183c6b",
+   "text_sha256": "e740609f0d7f1822b9b9a65beeae08e1bb97f050c5f4e357c55ede09efc9daf0",
    "checked_on": "2027-01-02",
    "evidence_status": "machine_verified",
-   "decision_id": "lipoprotein-a.dl.eu.male.general",
-   "decision_state": "machine_candidate",
+   "decision_id": "lipoprotein-a.dl.eu.female.general",
+   "decision_state": "conditional_candidate",
    "review_state": "machine_verified",
    "signed_by": null,
    "reasons": [
-    "ONLY_ELIGIBLE_CLUSTER",
+    "SOURCES_AGREE",
+    "LONGER_SCALE_GIVEN",
     "METHOD_NOT_SIGNED"
    ],
    "caveats": [
-    "AGE_ADULTS_AS_PRINTED",
-    "SECONDARY_DOCUMENT",
-    "SEX_NOT_SPLIT_BY_SOURCE",
+    "SEX_NOT_REPORTED",
+    "AGE_NOT_REPORTED",
+    "SPECIMEN_NOT_STATED_BY_GUIDELINE",
     "CURRENTNESS_UNKNOWN"
    ],
    "caveat_words": [
-    "The document says adults and gives no age in numbers. The word is kept as printed; from which age somebody counts as an adult is decided by the software that shows the value, which says so.",
-    "The value was read in a summary, or in the account a body gives of its own earlier opinion, because our program could not reach the original document.",
-    "The source names its people without a sex (adults, for example) and prints one value: it is read as holding for women and men.",
+    "The source does not say for which sex the value holds.",
+    "The source does not say for which ages the value holds. A missing age is never read as adult.",
+    "The guideline names the test and not the material measured (serum, plasma, whole blood): the limit is taken for the test as laboratories report it.",
+    "We do not know whether this is the version of the source in force."
+   ]
+  },
+  {
+   "id": "lipoprotein-a.eas-lpa-consensus-2022.dl.rule-in@4",
+   "measure_id": "lipoprotein-a",
+   "loinc": "10835-7",
+   "kind": "decision_limit",
+   "kind_source_label": "Lp(a) cut-offs to rule out or rule in risk",
+   "purpose": "risk",
+   "region": "EU",
+   "countries": [],
+   "sex": "M",
+   "age_from": null,
+   "age_from_included": null,
+   "age_to": null,
+   "age_to_included": null,
+   "age_words": null,
+   "low": "50",
+   "low_included": false,
+   "high": null,
+   "high_included": null,
+   "unit": "mg/dL",
+   "ucum": "mg/dL",
+   "population": "The sentence that gives the cut-offs names no people, no sex, no age and no specimen",
+   "method": null,
+   "specimen": null,
+   "context": [],
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The panel calls its approach pragmatic: cut-offs depend on the assay, and results are reported in the unit in which the assay is calibrated.",
+     "place": "row This consensus panel suggests a pragmatic approach"
+    },
+    {
+     "type": "remark",
+     "of": null,
+     "words": "The statement writes this limit in two ways: 'more than' in the suggestion of the panel, 'at least' in its clinical guidance.",
+     "place": "row rule-in rule-out cardiovascular risk"
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The risk rises continuously with the level of Lp(a): the cut-offs are marks on a continuum.",
+     "place": "row causal and continuous association between Lp(a) concentration and cardiovascular outcomes"
+    }
+   ],
+   "stage": {
+    "name": "rule in",
+    "stage_kind": "band_of_a_scale",
+    "order": 3
+   },
+   "stated_by": null,
+   "endpoint": null,
+   "voice": "official",
+   "source": {
+    "name": "Lipoprotein(a) in atherosclerotic cardiovascular disease and aortic stenosis: a European Atherosclerosis Society consensus statement",
+    "version": "Europe PMC full text XML, PMC9639807",
+    "licence": "CC-BY-NC-4.0",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9639807/",
+    "retrieved_at": "2027-01-02"
+   },
+   "locator": "row Lp(a) cut-offs, rule in",
+   "quote": null,
+   "artifact_sha256": "c86277430b56fedae27ed68b9b5efc6177aa7b6c22df094d4e3ad9e159183c6b",
+   "text_sha256": "e740609f0d7f1822b9b9a65beeae08e1bb97f050c5f4e357c55ede09efc9daf0",
+   "checked_on": "2027-01-02",
+   "evidence_status": "machine_verified",
+   "decision_id": "lipoprotein-a.dl.eu.male.general",
+   "decision_state": "conditional_candidate",
+   "review_state": "machine_verified",
+   "signed_by": null,
+   "reasons": [
+    "SOURCES_AGREE",
+    "LONGER_SCALE_GIVEN",
+    "METHOD_NOT_SIGNED"
+   ],
+   "caveats": [
+    "SEX_NOT_REPORTED",
+    "AGE_NOT_REPORTED",
+    "SPECIMEN_NOT_STATED_BY_GUIDELINE",
+    "CURRENTNESS_UNKNOWN"
+   ],
+   "caveat_words": [
+    "The source does not say for which sex the value holds.",
+    "The source does not say for which ages the value holds. A missing age is never read as adult.",
+    "The guideline names the test and not the material measured (serum, plasma, whole blood): the limit is taken for the test as laboratories report it.",
+    "We do not know whether this is the version of the source in force."
+   ]
+  },
+  {
+   "id": "lipoprotein-a.eas-lpa-consensus-2022.dl.rule-out@3",
+   "measure_id": "lipoprotein-a",
+   "loinc": "10835-7",
+   "kind": "decision_limit",
+   "kind_source_label": "Lp(a) cut-offs to rule out or rule in risk",
+   "purpose": "risk",
+   "region": "EU",
+   "countries": [],
+   "sex": "F",
+   "age_from": null,
+   "age_from_included": null,
+   "age_to": null,
+   "age_to_included": null,
+   "age_words": null,
+   "low": null,
+   "low_included": null,
+   "high": "30",
+   "high_included": false,
+   "unit": "mg/dL",
+   "ucum": "mg/dL",
+   "population": "The sentence that gives the cut-offs names no people, no sex, no age and no specimen",
+   "method": null,
+   "specimen": null,
+   "context": [],
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The panel calls its approach pragmatic: cut-offs depend on the assay, and results are reported in the unit in which the assay is calibrated.",
+     "place": "row This consensus panel suggests a pragmatic approach"
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The risk rises continuously with the level of Lp(a): the cut-offs are marks on a continuum.",
+     "place": "row causal and continuous association between Lp(a) concentration and cardiovascular outcomes"
+    }
+   ],
+   "stage": {
+    "name": "rule out",
+    "stage_kind": "band_of_a_scale",
+    "order": 1
+   },
+   "stated_by": null,
+   "endpoint": null,
+   "voice": "official",
+   "source": {
+    "name": "Lipoprotein(a) in atherosclerotic cardiovascular disease and aortic stenosis: a European Atherosclerosis Society consensus statement",
+    "version": "Europe PMC full text XML, PMC9639807",
+    "licence": "CC-BY-NC-4.0",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9639807/",
+    "retrieved_at": "2027-01-02"
+   },
+   "locator": "row Lp(a) cut-offs, rule out",
+   "quote": null,
+   "artifact_sha256": "c86277430b56fedae27ed68b9b5efc6177aa7b6c22df094d4e3ad9e159183c6b",
+   "text_sha256": "e740609f0d7f1822b9b9a65beeae08e1bb97f050c5f4e357c55ede09efc9daf0",
+   "checked_on": "2027-01-02",
+   "evidence_status": "machine_verified",
+   "decision_id": "lipoprotein-a.dl.eu.female.general",
+   "decision_state": "conditional_candidate",
+   "review_state": "machine_verified",
+   "signed_by": null,
+   "reasons": [
+    "SOURCES_AGREE",
+    "LONGER_SCALE_GIVEN",
+    "METHOD_NOT_SIGNED"
+   ],
+   "caveats": [
+    "SEX_NOT_REPORTED",
+    "AGE_NOT_REPORTED",
+    "SPECIMEN_NOT_STATED_BY_GUIDELINE",
+    "CURRENTNESS_UNKNOWN"
+   ],
+   "caveat_words": [
+    "The source does not say for which sex the value holds.",
+    "The source does not say for which ages the value holds. A missing age is never read as adult.",
+    "The guideline names the test and not the material measured (serum, plasma, whole blood): the limit is taken for the test as laboratories report it.",
+    "We do not know whether this is the version of the source in force."
+   ]
+  },
+  {
+   "id": "lipoprotein-a.eas-lpa-consensus-2022.dl.rule-out@3",
+   "measure_id": "lipoprotein-a",
+   "loinc": "10835-7",
+   "kind": "decision_limit",
+   "kind_source_label": "Lp(a) cut-offs to rule out or rule in risk",
+   "purpose": "risk",
+   "region": "EU",
+   "countries": [],
+   "sex": "M",
+   "age_from": null,
+   "age_from_included": null,
+   "age_to": null,
+   "age_to_included": null,
+   "age_words": null,
+   "low": null,
+   "low_included": null,
+   "high": "30",
+   "high_included": false,
+   "unit": "mg/dL",
+   "ucum": "mg/dL",
+   "population": "The sentence that gives the cut-offs names no people, no sex, no age and no specimen",
+   "method": null,
+   "specimen": null,
+   "context": [],
+   "use_notes": [
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The panel calls its approach pragmatic: cut-offs depend on the assay, and results are reported in the unit in which the assay is calibrated.",
+     "place": "row This consensus panel suggests a pragmatic approach"
+    },
+    {
+     "type": "warning",
+     "of": null,
+     "words": "The risk rises continuously with the level of Lp(a): the cut-offs are marks on a continuum.",
+     "place": "row causal and continuous association between Lp(a) concentration and cardiovascular outcomes"
+    }
+   ],
+   "stage": {
+    "name": "rule out",
+    "stage_kind": "band_of_a_scale",
+    "order": 1
+   },
+   "stated_by": null,
+   "endpoint": null,
+   "voice": "official",
+   "source": {
+    "name": "Lipoprotein(a) in atherosclerotic cardiovascular disease and aortic stenosis: a European Atherosclerosis Society consensus statement",
+    "version": "Europe PMC full text XML, PMC9639807",
+    "licence": "CC-BY-NC-4.0",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9639807/",
+    "retrieved_at": "2027-01-02"
+   },
+   "locator": "row Lp(a) cut-offs, rule out",
+   "quote": null,
+   "artifact_sha256": "c86277430b56fedae27ed68b9b5efc6177aa7b6c22df094d4e3ad9e159183c6b",
+   "text_sha256": "e740609f0d7f1822b9b9a65beeae08e1bb97f050c5f4e357c55ede09efc9daf0",
+   "checked_on": "2027-01-02",
+   "evidence_status": "machine_verified",
+   "decision_id": "lipoprotein-a.dl.eu.male.general",
+   "decision_state": "conditional_candidate",
+   "review_state": "machine_verified",
+   "signed_by": null,
+   "reasons": [
+    "SOURCES_AGREE",
+    "LONGER_SCALE_GIVEN",
+    "METHOD_NOT_SIGNED"
+   ],
+   "caveats": [
+    "SEX_NOT_REPORTED",
+    "AGE_NOT_REPORTED",
+    "SPECIMEN_NOT_STATED_BY_GUIDELINE",
+    "CURRENTNESS_UNKNOWN"
+   ],
+   "caveat_words": [
+    "The source does not say for which sex the value holds.",
+    "The source does not say for which ages the value holds. A missing age is never read as adult.",
+    "The guideline names the test and not the material measured (serum, plasma, whole blood): the limit is taken for the test as laboratories report it.",
     "We do not know whether this is the version of the source in force."
    ]
   },
@@ -12709,7 +13083,7 @@
    ]
   },
   {
-   "id": "triglycerides.eas-eflm-lipid-profile-2016.dl.mild-to-moderate-hypertriglyceridaemia@3",
+   "id": "triglycerides.eas-eflm-lipid-profile-2016.dl.mild-to-moderate-hypertriglyceridaemia@4",
    "measure_id": "triglycerides",
    "loinc": "2571-8",
    "kind": "decision_limit",
@@ -12735,7 +13109,7 @@
    "context": [],
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The same statement flags fasting triglycerides from 1.7 mmol/L in laboratory reports (its table of abnormal concentrations): a lower value than the start of this class.",
      "place": "row Abnormal concentrations, Non-fasting, Fasting, Triglycerides"
@@ -12784,7 +13158,7 @@
    ]
   },
   {
-   "id": "triglycerides.eas-eflm-lipid-profile-2016.dl.mild-to-moderate-hypertriglyceridaemia@3",
+   "id": "triglycerides.eas-eflm-lipid-profile-2016.dl.mild-to-moderate-hypertriglyceridaemia@4",
    "measure_id": "triglycerides",
    "loinc": "2571-8",
    "kind": "decision_limit",
@@ -12810,7 +13184,7 @@
    "context": [],
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The same statement flags fasting triglycerides from 1.7 mmol/L in laboratory reports (its table of abnormal concentrations): a lower value than the start of this class.",
      "place": "row Abnormal concentrations, Non-fasting, Fasting, Triglycerides"
@@ -12859,7 +13233,7 @@
    ]
   },
   {
-   "id": "triglycerides.eas-eflm-lipid-profile-2016.dl.severe-hypertriglyceridaemia@3",
+   "id": "triglycerides.eas-eflm-lipid-profile-2016.dl.severe-hypertriglyceridaemia@4",
    "measure_id": "triglycerides",
    "loinc": "2571-8",
    "kind": "decision_limit",
@@ -12885,7 +13259,7 @@
    "context": [],
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The same statement flags fasting triglycerides from 1.7 mmol/L in laboratory reports (its table of abnormal concentrations): a lower value than the start of this class.",
      "place": "row Abnormal concentrations, Non-fasting, Fasting, Triglycerides"
@@ -12934,7 +13308,7 @@
    ]
   },
   {
-   "id": "triglycerides.eas-eflm-lipid-profile-2016.dl.severe-hypertriglyceridaemia@3",
+   "id": "triglycerides.eas-eflm-lipid-profile-2016.dl.severe-hypertriglyceridaemia@4",
    "measure_id": "triglycerides",
    "loinc": "2571-8",
    "kind": "decision_limit",
@@ -12960,7 +13334,7 @@
    "context": [],
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The same statement flags fasting triglycerides from 1.7 mmol/L in laboratory reports (its table of abnormal concentrations): a lower value than the start of this class.",
      "place": "row Abnormal concentrations, Non-fasting, Fasting, Triglycerides"
@@ -13009,7 +13383,7 @@
    ]
   },
   {
-   "id": "triglycerides.easl-easd-easo-masld-2024.dl.risk-factor@2",
+   "id": "triglycerides.easl-easd-easo-masld-2024.dl.risk-factor@3",
    "measure_id": "triglycerides",
    "loinc": "2571-8",
    "kind": "decision_limit",
@@ -13041,9 +13415,15 @@
      "place": "row MASLD is defined as the presence of excess triglyceride storage in the liver in "
     },
     {
+     "type": "remark",
+     "of": null,
+     "words": "The cell writes the limit in two ways: 'at least' in mmol/L and 'more than' in mg/dl.",
+     "place": "T3, row Metabolic risk factor=Plasma triglycerides, column Adult criteria"
+    },
+    {
      "type": "warning",
      "of": null,
-     "words": "The cell writes the limit in two ways: 'at least' in mmol/L and 'more than' in mg/dl. Lipid-lowering treatment also meets the criterion.",
+     "words": "Lipid-lowering treatment also meets the criterion.",
      "place": "T3, row Metabolic risk factor=Plasma triglycerides, column Adult criteria"
     }
    ],
@@ -13152,7 +13532,7 @@
    "caveat_words": []
   },
   {
-   "id": "triglycerides.norip-2004.ri.all@2",
+   "id": "triglycerides.norip-2004.ri.all@3",
    "measure_id": "triglycerides",
    "loinc": "2571-8",
    "kind": "reference_interval",
@@ -13191,7 +13571,7 @@
    ],
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
      "place": "page 3, row Common reference intervals for the Nordic countries suggested by NORIP project g"
@@ -13236,7 +13616,7 @@
     "AGE_COVERAGE_PARTIAL"
    ],
    "caveat_words": [
-    "This interval says where healthy people fall. It is not a goal: in many countries the usual value is higher than the one that guidelines hold to be desirable.",
+    "This is where people of that group fall. It is not a goal: in many countries the usual value is higher than the one that guidelines hold to be desirable.",
     "The document prints the value for one situation or group, which is shown with it (fasting, a material, an analyser, or the group a goal is for).",
     "The value comes from a study of some countries of Europe, which are named; it answers for Europe with those countries.",
     "We do not know whether this is the version of the source in force.",
@@ -13244,7 +13624,7 @@
    ]
   },
   {
-   "id": "triglycerides.norip-2004.ri.all@2",
+   "id": "triglycerides.norip-2004.ri.all@3",
    "measure_id": "triglycerides",
    "loinc": "2571-8",
    "kind": "reference_interval",
@@ -13283,7 +13663,7 @@
    ],
    "use_notes": [
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The row is the rounded interval that the project group suggests for common use, beside the calculated limits of the same table.",
      "place": "page 3, row Common reference intervals for the Nordic countries suggested by NORIP project g"
@@ -13328,7 +13708,7 @@
     "AGE_COVERAGE_PARTIAL"
    ],
    "caveat_words": [
-    "This interval says where healthy people fall. It is not a goal: in many countries the usual value is higher than the one that guidelines hold to be desirable.",
+    "This is where people of that group fall. It is not a goal: in many countries the usual value is higher than the one that guidelines hold to be desirable.",
     "The document prints the value for one situation or group, which is shown with it (fasting, a material, an analyser, or the group a goal is for).",
     "The value comes from a study of some countries of Europe, which are named; it answers for Europe with those countries.",
     "We do not know whether this is the version of the source in force.",
@@ -15082,7 +15462,7 @@
    ]
   },
   {
-   "id": "uacr.kdigo-ckd-2024.dl.a1@2",
+   "id": "uacr.kdigo-ckd-2024.dl.a1@3",
    "measure_id": "uacr",
    "loinc": "9318-7",
    "kind": "decision_limit",
@@ -15114,7 +15494,7 @@
      "place": "page 22, row CKD is classified based on Cause, GFR"
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The same page of the guideline writes the limit of 30 mg/g also as 'more than 30', where table 1 and table 3 count 30 itself as raised.",
      "place": "page 22, row ACR mg/g the classification system"
@@ -15157,7 +15537,7 @@
    ]
   },
   {
-   "id": "uacr.kdigo-ckd-2024.dl.a1@2",
+   "id": "uacr.kdigo-ckd-2024.dl.a1@3",
    "measure_id": "uacr",
    "loinc": "9318-7",
    "kind": "decision_limit",
@@ -15189,7 +15569,7 @@
      "place": "page 22, row CKD is classified based on Cause, GFR"
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The same page of the guideline writes the limit of 30 mg/g also as 'more than 30', where table 1 and table 3 count 30 itself as raised.",
      "place": "page 22, row ACR mg/g the classification system"
@@ -15232,7 +15612,7 @@
    ]
   },
   {
-   "id": "uacr.kdigo-ckd-2024.dl.a2@2",
+   "id": "uacr.kdigo-ckd-2024.dl.a2@3",
    "measure_id": "uacr",
    "loinc": "9318-7",
    "kind": "decision_limit",
@@ -15276,13 +15656,13 @@
      "place": "page 22, row CKD is classified based on Cause, GFR"
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The same page of the guideline writes the limit of 30 mg/g also as 'more than 30', where table 1 and table 3 count 30 itself as raised.",
      "place": "page 22, row ACR mg/g the classification system"
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "Figures of the same guideline put the value 300 mg/g in the upper band ('30–299' and '300+'), where table 3 puts it in the middle band.",
      "place": "page 30, row eGFRcr All-cause mortality: 82 cohorts"
@@ -15325,7 +15705,7 @@
    ]
   },
   {
-   "id": "uacr.kdigo-ckd-2024.dl.a2@2",
+   "id": "uacr.kdigo-ckd-2024.dl.a2@3",
    "measure_id": "uacr",
    "loinc": "9318-7",
    "kind": "decision_limit",
@@ -15369,13 +15749,13 @@
      "place": "page 22, row CKD is classified based on Cause, GFR"
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The same page of the guideline writes the limit of 30 mg/g also as 'more than 30', where table 1 and table 3 count 30 itself as raised.",
      "place": "page 22, row ACR mg/g the classification system"
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "Figures of the same guideline put the value 300 mg/g in the upper band ('30–299' and '300+'), where table 3 puts it in the middle band.",
      "place": "page 30, row eGFRcr All-cause mortality: 82 cohorts"
@@ -15418,7 +15798,7 @@
    ]
   },
   {
-   "id": "uacr.kdigo-ckd-2024.dl.a3@2",
+   "id": "uacr.kdigo-ckd-2024.dl.a3@3",
    "measure_id": "uacr",
    "loinc": "9318-7",
    "kind": "decision_limit",
@@ -15462,7 +15842,7 @@
      "place": "page 22, row CKD is classified based on Cause, GFR"
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "Figures of the same guideline put the value 300 mg/g in the upper band ('30–299' and '300+'), where table 3 puts it in the middle band.",
      "place": "page 30, row eGFRcr All-cause mortality: 82 cohorts"
@@ -15505,7 +15885,7 @@
    ]
   },
   {
-   "id": "uacr.kdigo-ckd-2024.dl.a3@2",
+   "id": "uacr.kdigo-ckd-2024.dl.a3@3",
    "measure_id": "uacr",
    "loinc": "9318-7",
    "kind": "decision_limit",
@@ -15549,7 +15929,7 @@
      "place": "page 22, row CKD is classified based on Cause, GFR"
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "Figures of the same guideline put the value 300 mg/g in the upper band ('30–299' and '300+'), where table 3 puts it in the middle band.",
      "place": "page 30, row eGFRcr All-cause mortality: 82 cohorts"
@@ -16806,15 +17186,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "TRACEABILITY_NOT_REPORTED",
-    "LOCAL_LABORATORY_VALUE",
-    "AGE_NOT_REPORTED",
-    "SPECIMEN_UNKNOWN",
-    "AGE_BOUND_INCLUSION_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -16826,15 +17198,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "TRACEABILITY_NOT_REPORTED",
-    "LOCAL_LABORATORY_VALUE",
-    "AGE_NOT_REPORTED",
-    "SPECIMEN_UNKNOWN",
-    "AGE_BOUND_INCLUSION_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -16846,15 +17210,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "TRACEABILITY_NOT_REPORTED",
-    "LOCAL_LABORATORY_VALUE",
-    "AGE_NOT_REPORTED",
-    "SPECIMEN_UNKNOWN",
-    "AGE_BOUND_INCLUSION_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -16866,15 +17222,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "TRACEABILITY_NOT_REPORTED",
-    "LOCAL_LABORATORY_VALUE",
-    "AGE_NOT_REPORTED",
-    "SPECIMEN_UNKNOWN",
-    "AGE_BOUND_INCLUSION_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -16886,15 +17234,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "TRACEABILITY_NOT_REPORTED",
-    "LOCAL_LABORATORY_VALUE",
-    "AGE_NOT_REPORTED",
-    "SPECIMEN_UNKNOWN",
-    "AGE_BOUND_INCLUSION_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -16906,15 +17246,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "TRACEABILITY_NOT_REPORTED",
-    "LOCAL_LABORATORY_VALUE",
-    "AGE_NOT_REPORTED",
-    "SPECIMEN_UNKNOWN",
-    "AGE_BOUND_INCLUSION_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -17118,7 +17450,6 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "AGE_NOT_REPORTED",
     "REGION_NOT_COVERED"
    ]
   },
@@ -17131,7 +17462,6 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "AGE_NOT_REPORTED",
     "REGION_NOT_COVERED"
    ]
   },
@@ -17144,7 +17474,6 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "AGE_NOT_REPORTED",
     "REGION_NOT_COVERED"
    ]
   },
@@ -17157,7 +17486,6 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "AGE_NOT_REPORTED",
     "REGION_NOT_COVERED"
    ]
   },
@@ -17170,7 +17498,6 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "AGE_NOT_REPORTED",
     "REGION_NOT_COVERED"
    ]
   },
@@ -17183,7 +17510,6 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "AGE_NOT_REPORTED",
     "REGION_NOT_COVERED"
    ]
   },
@@ -17196,15 +17522,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "LOCAL_LABORATORY_VALUE",
-    "TRACEABILITY_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "SPECIMEN_UNKNOWN",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "SEX_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -17216,15 +17534,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "LOCAL_LABORATORY_VALUE",
-    "TRACEABILITY_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "SPECIMEN_UNKNOWN",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "SEX_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -17236,15 +17546,11 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
     "ORIGINAL_NOT_READ",
-    "LOCAL_LABORATORY_VALUE",
-    "TRACEABILITY_NOT_REPORTED",
     "AGE_NOT_REPORTED",
     "BOUND_INCLUSION_UNKNOWN",
-    "SPECIMEN_UNKNOWN",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "SEX_NOT_REPORTED"
+    "LOCAL_LABORATORY_VALUE",
+    "TRACEABILITY_NOT_REPORTED"
    ]
   },
   {
@@ -17256,15 +17562,11 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
     "ORIGINAL_NOT_READ",
-    "LOCAL_LABORATORY_VALUE",
-    "TRACEABILITY_NOT_REPORTED",
     "AGE_NOT_REPORTED",
     "BOUND_INCLUSION_UNKNOWN",
-    "SPECIMEN_UNKNOWN",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "SEX_NOT_REPORTED"
+    "LOCAL_LABORATORY_VALUE",
+    "TRACEABILITY_NOT_REPORTED"
    ]
   },
   {
@@ -17276,15 +17578,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "LOCAL_LABORATORY_VALUE",
-    "TRACEABILITY_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "SPECIMEN_UNKNOWN",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "SEX_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -17296,15 +17590,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "LOCAL_LABORATORY_VALUE",
-    "TRACEABILITY_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "SPECIMEN_UNKNOWN",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "SEX_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -17508,9 +17794,6 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "PURPOSE_NOT_GENERAL",
     "REGION_NOT_COVERED"
    ]
   },
@@ -17523,9 +17806,6 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "PURPOSE_NOT_GENERAL",
     "REGION_NOT_COVERED"
    ]
   },
@@ -17566,9 +17846,6 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "PURPOSE_NOT_GENERAL",
     "REGION_NOT_COVERED"
    ]
   },
@@ -17581,9 +17858,6 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "PURPOSE_NOT_GENERAL",
     "REGION_NOT_COVERED"
    ]
   },
@@ -17596,9 +17870,6 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "PURPOSE_NOT_GENERAL",
     "REGION_NOT_COVERED"
    ]
   },
@@ -17611,9 +17882,6 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "PURPOSE_NOT_GENERAL",
     "REGION_NOT_COVERED"
    ]
   },
@@ -17654,10 +17922,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "UNIT_NOT_COMPARABLE",
-    "LOCAL_LABORATORY_VALUE",
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -17669,10 +17934,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "UNIT_NOT_COMPARABLE",
-    "LOCAL_LABORATORY_VALUE",
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -17684,10 +17946,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "UNIT_NOT_COMPARABLE",
-    "LOCAL_LABORATORY_VALUE",
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -17699,10 +17958,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "UNIT_NOT_COMPARABLE",
-    "LOCAL_LABORATORY_VALUE",
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -17714,10 +17970,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "UNIT_NOT_COMPARABLE",
-    "LOCAL_LABORATORY_VALUE",
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -17729,10 +17982,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "UNIT_NOT_COMPARABLE",
-    "LOCAL_LABORATORY_VALUE",
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -17936,12 +18186,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "LOCATOR_TO_BE_WRITTEN",
-    "ORIGINAL_NOT_READ",
-    "BOUND_INCLUSION_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -17953,12 +18198,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "LOCATOR_TO_BE_WRITTEN",
-    "ORIGINAL_NOT_READ",
-    "BOUND_INCLUSION_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -17970,12 +18210,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "LOCATOR_TO_BE_WRITTEN",
-    "ORIGINAL_NOT_READ",
-    "BOUND_INCLUSION_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -17987,12 +18222,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "LOCATOR_TO_BE_WRITTEN",
-    "ORIGINAL_NOT_READ",
-    "BOUND_INCLUSION_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -18004,12 +18234,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "LOCATOR_TO_BE_WRITTEN",
-    "ORIGINAL_NOT_READ",
-    "BOUND_INCLUSION_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -18021,12 +18246,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "LOCATOR_TO_BE_WRITTEN",
-    "ORIGINAL_NOT_READ",
-    "BOUND_INCLUSION_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -18134,10 +18354,6 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
     "REGION_NOT_COVERED"
    ]
   },
@@ -18150,10 +18366,6 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
     "REGION_NOT_COVERED"
    ]
   },
@@ -18166,10 +18378,6 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
     "REGION_NOT_COVERED"
    ]
   },
@@ -18182,10 +18390,6 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
     "REGION_NOT_COVERED"
    ]
   },
@@ -18198,10 +18402,6 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
     "REGION_NOT_COVERED"
    ]
   },
@@ -18214,10 +18414,6 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
     "REGION_NOT_COVERED"
    ]
   },
@@ -18230,10 +18426,6 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
     "REGION_NOT_COVERED"
    ]
   },
@@ -18246,10 +18438,6 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
     "REGION_NOT_COVERED"
    ]
   },
@@ -18358,18 +18546,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "AGE_NOT_REPORTED",
-    "SEX_NOT_REPORTED",
-    "PURPOSE_NOT_GENERAL",
-    "ONLY_FOR_A_DISEASE",
-    "SPECIMEN_UNKNOWN",
-    "ORIGINAL_NOT_READ",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "LOCATOR_TO_BE_WRITTEN",
-    "SOURCE_SUPERSEDED",
-    "CONTEXT_OTHER"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -18381,18 +18558,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "AGE_NOT_REPORTED",
-    "SEX_NOT_REPORTED",
-    "PURPOSE_NOT_GENERAL",
-    "ONLY_FOR_A_DISEASE",
-    "SPECIMEN_UNKNOWN",
-    "ORIGINAL_NOT_READ",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "LOCATOR_TO_BE_WRITTEN",
-    "SOURCE_SUPERSEDED",
-    "CONTEXT_OTHER"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -18405,17 +18571,7 @@
    "state": "insufficient_evidence",
    "reasons": [
     "PURPOSE_NOT_GENERAL",
-    "ONLY_FOR_A_DISEASE",
-    "REGION_NOT_COVERED",
-    "AGE_NOT_REPORTED",
-    "SEX_NOT_REPORTED",
-    "SPECIMEN_UNKNOWN",
-    "ORIGINAL_NOT_READ",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "LOCATOR_TO_BE_WRITTEN",
-    "SOURCE_SUPERSEDED",
-    "CONTEXT_OTHER"
+    "ONLY_FOR_A_DISEASE"
    ]
   },
   {
@@ -18428,17 +18584,7 @@
    "state": "insufficient_evidence",
    "reasons": [
     "PURPOSE_NOT_GENERAL",
-    "ONLY_FOR_A_DISEASE",
-    "REGION_NOT_COVERED",
-    "AGE_NOT_REPORTED",
-    "SEX_NOT_REPORTED",
-    "SPECIMEN_UNKNOWN",
-    "ORIGINAL_NOT_READ",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "LOCATOR_TO_BE_WRITTEN",
-    "SOURCE_SUPERSEDED",
-    "CONTEXT_OTHER"
+    "ONLY_FOR_A_DISEASE"
    ]
   },
   {
@@ -18451,14 +18597,7 @@
    "state": "insufficient_evidence",
    "reasons": [
     "LOCAL_LABORATORY_VALUE",
-    "TRACEABILITY_NOT_REPORTED",
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "AGE_NOT_REPORTED",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "SPECIMEN_UNKNOWN"
+    "TRACEABILITY_NOT_REPORTED"
    ]
   },
   {
@@ -18471,14 +18610,7 @@
    "state": "insufficient_evidence",
    "reasons": [
     "LOCAL_LABORATORY_VALUE",
-    "TRACEABILITY_NOT_REPORTED",
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "AGE_NOT_REPORTED",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "SPECIMEN_UNKNOWN"
+    "TRACEABILITY_NOT_REPORTED"
    ]
   },
   {
@@ -18490,15 +18622,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "LOCAL_LABORATORY_VALUE",
-    "TRACEABILITY_NOT_REPORTED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "AGE_NOT_REPORTED",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "SPECIMEN_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -18510,15 +18634,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "LOCAL_LABORATORY_VALUE",
-    "TRACEABILITY_NOT_REPORTED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "AGE_NOT_REPORTED",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "SPECIMEN_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -18530,15 +18646,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "LOCAL_LABORATORY_VALUE",
-    "TRACEABILITY_NOT_REPORTED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "AGE_NOT_REPORTED",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "SPECIMEN_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -18550,15 +18658,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "LOCAL_LABORATORY_VALUE",
-    "TRACEABILITY_NOT_REPORTED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "AGE_NOT_REPORTED",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "SPECIMEN_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -19146,9 +19246,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "AGE_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -19160,9 +19258,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "AGE_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -19174,9 +19270,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "AGE_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -19188,9 +19282,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "AGE_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -19202,9 +19294,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "AGE_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -19216,9 +19306,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "AGE_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -19230,16 +19318,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "AGE_NOT_REPORTED",
-    "SPECIMEN_UNKNOWN",
-    "SEX_NOT_REPORTED",
-    "UNIT_NOT_COMPARABLE"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -19251,16 +19330,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "AGE_NOT_REPORTED",
-    "SPECIMEN_UNKNOWN",
-    "SEX_NOT_REPORTED",
-    "UNIT_NOT_COMPARABLE"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -19272,16 +19342,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "AGE_NOT_REPORTED",
-    "SPECIMEN_UNKNOWN",
-    "SEX_NOT_REPORTED",
-    "UNIT_NOT_COMPARABLE"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -19293,16 +19354,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "AGE_NOT_REPORTED",
-    "SPECIMEN_UNKNOWN",
-    "SEX_NOT_REPORTED",
-    "UNIT_NOT_COMPARABLE"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -19315,15 +19367,12 @@
    "state": "insufficient_evidence",
    "reasons": [
     "ORIGINAL_NOT_READ",
+    "AGE_NOT_REPORTED",
     "BOUND_INCLUSION_UNKNOWN",
     "LOCAL_LABORATORY_VALUE",
     "TRACEABILITY_NOT_REPORTED",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "REGION_NOT_COVERED",
-    "AGE_NOT_REPORTED",
     "SPECIMEN_UNKNOWN",
-    "SEX_NOT_REPORTED",
-    "UNIT_NOT_COMPARABLE"
+    "AGE_BOUND_INCLUSION_UNKNOWN"
    ]
   },
   {
@@ -19336,15 +19385,12 @@
    "state": "insufficient_evidence",
    "reasons": [
     "ORIGINAL_NOT_READ",
+    "AGE_NOT_REPORTED",
     "BOUND_INCLUSION_UNKNOWN",
     "LOCAL_LABORATORY_VALUE",
     "TRACEABILITY_NOT_REPORTED",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "REGION_NOT_COVERED",
-    "AGE_NOT_REPORTED",
     "SPECIMEN_UNKNOWN",
-    "SEX_NOT_REPORTED",
-    "UNIT_NOT_COMPARABLE"
+    "AGE_BOUND_INCLUSION_UNKNOWN"
    ]
   },
   {
@@ -19356,16 +19402,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "AGE_NOT_REPORTED",
-    "SPECIMEN_UNKNOWN",
-    "SEX_NOT_REPORTED",
-    "UNIT_NOT_COMPARABLE"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -19377,16 +19414,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "AGE_NOT_REPORTED",
-    "SPECIMEN_UNKNOWN",
-    "SEX_NOT_REPORTED",
-    "UNIT_NOT_COMPARABLE"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -19398,9 +19426,6 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
     "REGION_NOT_COVERED"
    ]
   },
@@ -19413,9 +19438,6 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
     "REGION_NOT_COVERED"
    ]
   },
@@ -19428,9 +19450,6 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
     "REGION_NOT_COVERED"
    ]
   },
@@ -19443,9 +19462,6 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
     "REGION_NOT_COVERED"
    ]
   },
@@ -19458,9 +19474,6 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
     "REGION_NOT_COVERED"
    ]
   },
@@ -19473,9 +19486,6 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
     "REGION_NOT_COVERED"
    ]
   },
@@ -19488,9 +19498,6 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
     "REGION_NOT_COVERED"
    ]
   },
@@ -19503,9 +19510,6 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
     "REGION_NOT_COVERED"
    ]
   },
@@ -19710,14 +19714,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "LOCAL_LABORATORY_VALUE",
-    "TRACEABILITY_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "AGE_NOT_REPORTED",
-    "SPECIMEN_UNKNOWN",
-    "AGE_BOUND_INCLUSION_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -19729,14 +19726,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "LOCAL_LABORATORY_VALUE",
-    "TRACEABILITY_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "AGE_NOT_REPORTED",
-    "SPECIMEN_UNKNOWN",
-    "AGE_BOUND_INCLUSION_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -19748,14 +19738,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "LOCAL_LABORATORY_VALUE",
-    "TRACEABILITY_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "AGE_NOT_REPORTED",
-    "SPECIMEN_UNKNOWN",
-    "AGE_BOUND_INCLUSION_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -19767,14 +19750,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "LOCAL_LABORATORY_VALUE",
-    "TRACEABILITY_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "AGE_NOT_REPORTED",
-    "SPECIMEN_UNKNOWN",
-    "AGE_BOUND_INCLUSION_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -19786,14 +19762,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "LOCAL_LABORATORY_VALUE",
-    "TRACEABILITY_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "AGE_NOT_REPORTED",
-    "SPECIMEN_UNKNOWN",
-    "AGE_BOUND_INCLUSION_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -19805,14 +19774,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "LOCAL_LABORATORY_VALUE",
-    "TRACEABILITY_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "AGE_NOT_REPORTED",
-    "SPECIMEN_UNKNOWN",
-    "AGE_BOUND_INCLUSION_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -20016,15 +19978,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "AGE_NOT_REPORTED",
-    "SEX_NOT_REPORTED",
-    "PURPOSE_NOT_GENERAL",
-    "ONLY_FOR_A_DISEASE",
-    "ORIGINAL_NOT_READ",
-    "LOCAL_LABORATORY_VALUE",
-    "LOCATOR_TO_BE_WRITTEN",
-    "AGE_BOUND_INCLUSION_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -20036,15 +19990,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "AGE_NOT_REPORTED",
-    "SEX_NOT_REPORTED",
-    "PURPOSE_NOT_GENERAL",
-    "ONLY_FOR_A_DISEASE",
-    "ORIGINAL_NOT_READ",
-    "LOCAL_LABORATORY_VALUE",
-    "LOCATOR_TO_BE_WRITTEN",
-    "AGE_BOUND_INCLUSION_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -20057,14 +20003,7 @@
    "state": "insufficient_evidence",
    "reasons": [
     "PURPOSE_NOT_GENERAL",
-    "ONLY_FOR_A_DISEASE",
-    "REGION_NOT_COVERED",
-    "AGE_NOT_REPORTED",
-    "SEX_NOT_REPORTED",
-    "ORIGINAL_NOT_READ",
-    "LOCAL_LABORATORY_VALUE",
-    "LOCATOR_TO_BE_WRITTEN",
-    "AGE_BOUND_INCLUSION_UNKNOWN"
+    "ONLY_FOR_A_DISEASE"
    ]
   },
   {
@@ -20077,14 +20016,7 @@
    "state": "insufficient_evidence",
    "reasons": [
     "PURPOSE_NOT_GENERAL",
-    "ONLY_FOR_A_DISEASE",
-    "REGION_NOT_COVERED",
-    "AGE_NOT_REPORTED",
-    "SEX_NOT_REPORTED",
-    "ORIGINAL_NOT_READ",
-    "LOCAL_LABORATORY_VALUE",
-    "LOCATOR_TO_BE_WRITTEN",
-    "AGE_BOUND_INCLUSION_UNKNOWN"
+    "ONLY_FOR_A_DISEASE"
    ]
   },
   {
@@ -20096,15 +20028,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "TRACEABILITY_NOT_REPORTED",
-    "UNIT_NOT_COMPARABLE",
-    "SPECIMEN_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -20116,15 +20040,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "TRACEABILITY_NOT_REPORTED",
-    "UNIT_NOT_COMPARABLE",
-    "SPECIMEN_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -20136,15 +20052,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "TRACEABILITY_NOT_REPORTED",
-    "UNIT_NOT_COMPARABLE",
-    "SPECIMEN_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -20156,15 +20064,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "TRACEABILITY_NOT_REPORTED",
-    "UNIT_NOT_COMPARABLE",
-    "SPECIMEN_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -20176,15 +20076,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "TRACEABILITY_NOT_REPORTED",
-    "UNIT_NOT_COMPARABLE",
-    "SPECIMEN_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -20196,15 +20088,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "TRACEABILITY_NOT_REPORTED",
-    "UNIT_NOT_COMPARABLE",
-    "SPECIMEN_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -20361,15 +20245,9 @@
    "state": "insufficient_evidence",
    "reasons": [
     "PURPOSE_NOT_GENERAL",
-    "SOURCE_SUPERSEDED",
-    "REGION_NOT_COVERED",
     "SEX_NOT_REPORTED",
     "AGE_NOT_REPORTED",
-    "ONLY_FOR_A_DISEASE",
-    "ORIGINAL_NOT_READ",
-    "CONTEXT_OTHER",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE"
+    "ONLY_FOR_A_DISEASE"
    ]
   },
   {
@@ -20382,15 +20260,9 @@
    "state": "insufficient_evidence",
    "reasons": [
     "PURPOSE_NOT_GENERAL",
-    "SOURCE_SUPERSEDED",
-    "REGION_NOT_COVERED",
     "SEX_NOT_REPORTED",
     "AGE_NOT_REPORTED",
-    "ONLY_FOR_A_DISEASE",
-    "ORIGINAL_NOT_READ",
-    "CONTEXT_OTHER",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE"
+    "ONLY_FOR_A_DISEASE"
    ]
   },
   {
@@ -20403,15 +20275,9 @@
    "state": "insufficient_evidence",
    "reasons": [
     "SOURCE_SUPERSEDED",
-    "REGION_NOT_COVERED",
-    "PURPOSE_NOT_GENERAL",
-    "AGE_NOT_REPORTED",
-    "SEX_NOT_REPORTED",
-    "ORIGINAL_NOT_READ",
-    "ONLY_FOR_A_DISEASE",
     "CONTEXT_OTHER",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE"
+    "PURPOSE_NOT_GENERAL",
+    "ONLY_FOR_A_DISEASE"
    ]
   },
   {
@@ -20424,15 +20290,9 @@
    "state": "insufficient_evidence",
    "reasons": [
     "SOURCE_SUPERSEDED",
-    "REGION_NOT_COVERED",
-    "PURPOSE_NOT_GENERAL",
-    "AGE_NOT_REPORTED",
-    "SEX_NOT_REPORTED",
-    "ORIGINAL_NOT_READ",
-    "ONLY_FOR_A_DISEASE",
     "CONTEXT_OTHER",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE"
+    "PURPOSE_NOT_GENERAL",
+    "ONLY_FOR_A_DISEASE"
    ]
   },
   {
@@ -20444,16 +20304,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "SOURCE_SUPERSEDED",
-    "REGION_NOT_COVERED",
-    "PURPOSE_NOT_GENERAL",
-    "AGE_NOT_REPORTED",
-    "SEX_NOT_REPORTED",
-    "ORIGINAL_NOT_READ",
-    "ONLY_FOR_A_DISEASE",
-    "CONTEXT_OTHER",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -20465,16 +20316,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "SOURCE_SUPERSEDED",
-    "REGION_NOT_COVERED",
-    "PURPOSE_NOT_GENERAL",
-    "AGE_NOT_REPORTED",
-    "SEX_NOT_REPORTED",
-    "ORIGINAL_NOT_READ",
-    "ONLY_FOR_A_DISEASE",
-    "CONTEXT_OTHER",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -20486,13 +20328,8 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "TRACEABILITY_NOT_REPORTED",
     "LOCAL_LABORATORY_VALUE",
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "SPECIMEN_UNKNOWN"
+    "TRACEABILITY_NOT_REPORTED"
    ]
   },
   {
@@ -20504,13 +20341,8 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "TRACEABILITY_NOT_REPORTED",
     "LOCAL_LABORATORY_VALUE",
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "SPECIMEN_UNKNOWN"
+    "TRACEABILITY_NOT_REPORTED"
    ]
   },
   {
@@ -20522,13 +20354,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED",
-    "LOCAL_LABORATORY_VALUE",
-    "ORIGINAL_NOT_READ",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "SPECIMEN_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -20540,13 +20366,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED",
-    "LOCAL_LABORATORY_VALUE",
-    "ORIGINAL_NOT_READ",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "SPECIMEN_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -20558,13 +20378,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED",
-    "LOCAL_LABORATORY_VALUE",
-    "ORIGINAL_NOT_READ",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "SPECIMEN_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -20576,13 +20390,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED",
-    "LOCAL_LABORATORY_VALUE",
-    "ORIGINAL_NOT_READ",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "SPECIMEN_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -20884,15 +20692,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED",
-    "ORIGINAL_NOT_READ",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "AGE_NOT_REPORTED",
-    "SPECIMEN_UNKNOWN",
-    "SEX_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -20904,15 +20704,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED",
-    "ORIGINAL_NOT_READ",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "AGE_NOT_REPORTED",
-    "SPECIMEN_UNKNOWN",
-    "SEX_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -20924,15 +20716,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED",
-    "ORIGINAL_NOT_READ",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "AGE_NOT_REPORTED",
-    "SPECIMEN_UNKNOWN",
-    "SEX_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -20944,15 +20728,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED",
-    "ORIGINAL_NOT_READ",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "AGE_NOT_REPORTED",
-    "SPECIMEN_UNKNOWN",
-    "SEX_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -20964,15 +20740,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED",
-    "ORIGINAL_NOT_READ",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "AGE_NOT_REPORTED",
-    "SPECIMEN_UNKNOWN",
-    "SEX_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -20984,15 +20752,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED",
-    "ORIGINAL_NOT_READ",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "AGE_NOT_REPORTED",
-    "SPECIMEN_UNKNOWN",
-    "SEX_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -21196,11 +20956,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "AGE_NOT_REPORTED",
-    "CONTEXT_OTHER",
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -21212,11 +20968,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "AGE_NOT_REPORTED",
-    "CONTEXT_OTHER",
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -21229,10 +20981,7 @@
    "state": "insufficient_evidence",
    "reasons": [
     "AGE_NOT_REPORTED",
-    "CONTEXT_OTHER",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "REGION_NOT_COVERED"
+    "CONTEXT_OTHER"
    ]
   },
   {
@@ -21245,10 +20994,7 @@
    "state": "insufficient_evidence",
    "reasons": [
     "AGE_NOT_REPORTED",
-    "CONTEXT_OTHER",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "REGION_NOT_COVERED"
+    "CONTEXT_OTHER"
    ]
   },
   {
@@ -21260,11 +21006,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "AGE_NOT_REPORTED",
-    "CONTEXT_OTHER",
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -21276,11 +21018,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "AGE_NOT_REPORTED",
-    "CONTEXT_OTHER",
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -21292,11 +21030,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "AGE_NOT_REPORTED",
-    "CONTEXT_OTHER",
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -21308,11 +21042,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "AGE_NOT_REPORTED",
-    "CONTEXT_OTHER",
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -21420,10 +21150,6 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
     "REGION_NOT_COVERED"
    ]
   },
@@ -21436,10 +21162,6 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
     "REGION_NOT_COVERED"
    ]
   },
@@ -21452,10 +21174,6 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
     "REGION_NOT_COVERED"
    ]
   },
@@ -21468,10 +21186,6 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
     "REGION_NOT_COVERED"
    ]
   },
@@ -21484,10 +21198,6 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
     "REGION_NOT_COVERED"
    ]
   },
@@ -21500,10 +21210,6 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
     "REGION_NOT_COVERED"
    ]
   },
@@ -21516,10 +21222,6 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
     "REGION_NOT_COVERED"
    ]
   },
@@ -21532,10 +21234,6 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
     "REGION_NOT_COVERED"
    ]
   },
@@ -21644,12 +21342,9 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "SOURCE_SUPERSEDED",
-    "REGION_NOT_COVERED",
     "SEX_NOT_REPORTED",
     "PURPOSE_NOT_GENERAL",
-    "AGE_NOT_REPORTED",
-    "ORIGINAL_NOT_READ"
+    "AGE_NOT_REPORTED"
    ]
   },
   {
@@ -21661,12 +21356,9 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "SOURCE_SUPERSEDED",
-    "REGION_NOT_COVERED",
     "SEX_NOT_REPORTED",
     "PURPOSE_NOT_GENERAL",
-    "AGE_NOT_REPORTED",
-    "ORIGINAL_NOT_READ"
+    "AGE_NOT_REPORTED"
    ]
   },
   {
@@ -21678,12 +21370,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "SOURCE_SUPERSEDED",
-    "REGION_NOT_COVERED",
-    "AGE_NOT_REPORTED",
-    "SEX_NOT_REPORTED",
-    "PURPOSE_NOT_GENERAL",
-    "ORIGINAL_NOT_READ"
+    "SOURCE_SUPERSEDED"
    ]
   },
   {
@@ -21695,12 +21382,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "SOURCE_SUPERSEDED",
-    "REGION_NOT_COVERED",
-    "AGE_NOT_REPORTED",
-    "SEX_NOT_REPORTED",
-    "PURPOSE_NOT_GENERAL",
-    "ORIGINAL_NOT_READ"
+    "SOURCE_SUPERSEDED"
    ]
   },
   {
@@ -21712,12 +21394,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "SOURCE_SUPERSEDED",
-    "REGION_NOT_COVERED",
-    "AGE_NOT_REPORTED",
-    "SEX_NOT_REPORTED",
-    "PURPOSE_NOT_GENERAL",
-    "ORIGINAL_NOT_READ"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -21729,12 +21406,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "SOURCE_SUPERSEDED",
-    "REGION_NOT_COVERED",
-    "AGE_NOT_REPORTED",
-    "SEX_NOT_REPORTED",
-    "PURPOSE_NOT_GENERAL",
-    "ORIGINAL_NOT_READ"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -21746,13 +21418,8 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "TRACEABILITY_NOT_REPORTED",
-    "REGION_NOT_COVERED",
     "LOCAL_LABORATORY_VALUE",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "BOUND_INCLUSION_UNKNOWN"
+    "TRACEABILITY_NOT_REPORTED"
    ]
   },
   {
@@ -21764,13 +21431,8 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "TRACEABILITY_NOT_REPORTED",
-    "REGION_NOT_COVERED",
     "LOCAL_LABORATORY_VALUE",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "BOUND_INCLUSION_UNKNOWN"
+    "TRACEABILITY_NOT_REPORTED"
    ]
   },
   {
@@ -21782,13 +21444,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED",
-    "LOCAL_LABORATORY_VALUE",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "BOUND_INCLUSION_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -21800,13 +21456,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED",
-    "LOCAL_LABORATORY_VALUE",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "BOUND_INCLUSION_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -21818,13 +21468,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED",
-    "LOCAL_LABORATORY_VALUE",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "BOUND_INCLUSION_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -21836,13 +21480,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED",
-    "LOCAL_LABORATORY_VALUE",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "BOUND_INCLUSION_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -21854,13 +21492,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "SOURCE_SUPERSEDED",
-    "REGION_NOT_COVERED",
-    "AGE_NOT_REPORTED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "BOUND_DERIVED_FROM_QUOTATION"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -21872,13 +21504,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "SOURCE_SUPERSEDED",
-    "REGION_NOT_COVERED",
-    "AGE_NOT_REPORTED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "BOUND_DERIVED_FROM_QUOTATION"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -21890,13 +21516,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "SOURCE_SUPERSEDED",
-    "AGE_NOT_REPORTED",
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "BOUND_DERIVED_FROM_QUOTATION"
+    "SOURCE_SUPERSEDED"
    ]
   },
   {
@@ -21908,13 +21528,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "SOURCE_SUPERSEDED",
-    "AGE_NOT_REPORTED",
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "BOUND_DERIVED_FROM_QUOTATION"
+    "SOURCE_SUPERSEDED"
    ]
   },
   {
@@ -21926,13 +21540,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "SOURCE_SUPERSEDED",
-    "REGION_NOT_COVERED",
-    "AGE_NOT_REPORTED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "BOUND_DERIVED_FROM_QUOTATION"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -21944,13 +21552,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "SOURCE_SUPERSEDED",
-    "REGION_NOT_COVERED",
-    "AGE_NOT_REPORTED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "BOUND_DERIVED_FROM_QUOTATION"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -22058,13 +21660,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "SPECIMEN_UNKNOWN",
-    "ORIGINAL_NOT_READ",
-    "LOCAL_LABORATORY_VALUE"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -22076,13 +21672,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "SPECIMEN_UNKNOWN",
-    "ORIGINAL_NOT_READ",
-    "LOCAL_LABORATORY_VALUE"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -22094,13 +21684,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "SPECIMEN_UNKNOWN",
-    "ORIGINAL_NOT_READ",
-    "LOCAL_LABORATORY_VALUE"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -22112,13 +21696,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "SPECIMEN_UNKNOWN",
-    "ORIGINAL_NOT_READ",
-    "LOCAL_LABORATORY_VALUE"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -22418,15 +21996,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "AGE_NOT_REPORTED",
-    "SEX_NOT_REPORTED",
-    "PURPOSE_NOT_GENERAL",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCATOR_TO_BE_WRITTEN",
-    "SPECIMEN_UNKNOWN",
-    "ORIGINAL_NOT_READ",
-    "LOCAL_LABORATORY_VALUE"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -22438,15 +22008,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "AGE_NOT_REPORTED",
-    "SEX_NOT_REPORTED",
-    "PURPOSE_NOT_GENERAL",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCATOR_TO_BE_WRITTEN",
-    "SPECIMEN_UNKNOWN",
-    "ORIGINAL_NOT_READ",
-    "LOCAL_LABORATORY_VALUE"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -23034,8 +22596,6 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
     "REGION_NOT_COVERED"
    ]
   },
@@ -23048,8 +22608,6 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
     "REGION_NOT_COVERED"
    ]
   },
@@ -23062,8 +22620,6 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
     "REGION_NOT_COVERED"
    ]
   },
@@ -23076,8 +22632,6 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
     "REGION_NOT_COVERED"
    ]
   },
@@ -23090,8 +22644,6 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
     "REGION_NOT_COVERED"
    ]
   },
@@ -23104,8 +22656,6 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
     "REGION_NOT_COVERED"
    ]
   },
@@ -23119,16 +22669,9 @@
    "state": "insufficient_evidence",
    "reasons": [
     "SOURCE_SUPERSEDED",
-    "REGION_NOT_COVERED",
-    "AGE_NOT_REPORTED",
-    "SEX_NOT_REPORTED",
-    "PURPOSE_NOT_GENERAL",
-    "BOUND_INCLUSION_UNKNOWN",
-    "ORIGINAL_NOT_READ",
     "CONTEXT_OTHER",
-    "ONLY_FOR_A_DISEASE",
-    "LOCAL_LABORATORY_VALUE",
-    "SPECIMEN_UNKNOWN"
+    "PURPOSE_NOT_GENERAL",
+    "ONLY_FOR_A_DISEASE"
    ]
   },
   {
@@ -23141,16 +22684,9 @@
    "state": "insufficient_evidence",
    "reasons": [
     "SOURCE_SUPERSEDED",
-    "REGION_NOT_COVERED",
-    "AGE_NOT_REPORTED",
-    "SEX_NOT_REPORTED",
-    "PURPOSE_NOT_GENERAL",
-    "BOUND_INCLUSION_UNKNOWN",
-    "ORIGINAL_NOT_READ",
     "CONTEXT_OTHER",
-    "ONLY_FOR_A_DISEASE",
-    "LOCAL_LABORATORY_VALUE",
-    "SPECIMEN_UNKNOWN"
+    "PURPOSE_NOT_GENERAL",
+    "ONLY_FOR_A_DISEASE"
    ]
   },
   {
@@ -23162,17 +22698,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "SOURCE_SUPERSEDED",
-    "REGION_NOT_COVERED",
-    "AGE_NOT_REPORTED",
-    "SEX_NOT_REPORTED",
-    "PURPOSE_NOT_GENERAL",
-    "BOUND_INCLUSION_UNKNOWN",
-    "ORIGINAL_NOT_READ",
-    "CONTEXT_OTHER",
-    "ONLY_FOR_A_DISEASE",
-    "LOCAL_LABORATORY_VALUE",
-    "SPECIMEN_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -23184,17 +22710,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "SOURCE_SUPERSEDED",
-    "REGION_NOT_COVERED",
-    "AGE_NOT_REPORTED",
-    "SEX_NOT_REPORTED",
-    "PURPOSE_NOT_GENERAL",
-    "BOUND_INCLUSION_UNKNOWN",
-    "ORIGINAL_NOT_READ",
-    "CONTEXT_OTHER",
-    "ONLY_FOR_A_DISEASE",
-    "LOCAL_LABORATORY_VALUE",
-    "SPECIMEN_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -23207,12 +22723,7 @@
    "state": "insufficient_evidence",
    "reasons": [
     "LOCAL_LABORATORY_VALUE",
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN"
+    "TRACEABILITY_NOT_REPORTED"
    ]
   },
   {
@@ -23225,12 +22736,7 @@
    "state": "insufficient_evidence",
    "reasons": [
     "LOCAL_LABORATORY_VALUE",
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN"
+    "TRACEABILITY_NOT_REPORTED"
    ]
   },
   {
@@ -23242,13 +22748,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "LOCAL_LABORATORY_VALUE",
-    "TRACEABILITY_NOT_REPORTED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -23260,13 +22760,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "LOCAL_LABORATORY_VALUE",
-    "TRACEABILITY_NOT_REPORTED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -23278,13 +22772,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "LOCAL_LABORATORY_VALUE",
-    "TRACEABILITY_NOT_REPORTED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -23296,13 +22784,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "LOCAL_LABORATORY_VALUE",
-    "TRACEABILITY_NOT_REPORTED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -23506,11 +22988,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "CONTEXT_OTHER",
-    "REGION_NOT_COVERED",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -23522,11 +23000,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "CONTEXT_OTHER",
-    "REGION_NOT_COVERED",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -23568,11 +23042,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "CONTEXT_OTHER",
-    "REGION_NOT_COVERED",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -23584,11 +23054,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "CONTEXT_OTHER",
-    "REGION_NOT_COVERED",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -23600,11 +23066,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "CONTEXT_OTHER",
-    "REGION_NOT_COVERED",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -23616,11 +23078,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "CONTEXT_OTHER",
-    "REGION_NOT_COVERED",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "BOUND_INCLUSION_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -23632,16 +23090,14 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "SEX_NOT_REPORTED",
-    "LOCAL_LABORATORY_VALUE",
-    "TRACEABILITY_NOT_REPORTED",
-    "ORIGINAL_NOT_READ",
     "AGE_NOT_REPORTED",
-    "SPECIMEN_UNKNOWN",
+    "BOUND_INCLUSION_UNKNOWN",
+    "LOCAL_LABORATORY_VALUE",
+    "UNIT_NOT_COMPARABLE",
+    "ORIGINAL_NOT_READ",
+    "SEX_NOT_REPORTED",
     "AGE_BOUND_INCLUSION_UNKNOWN",
-    "UNIT_NOT_COMPARABLE"
+    "TRACEABILITY_NOT_REPORTED"
    ]
   },
   {
@@ -23653,16 +23109,14 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "SEX_NOT_REPORTED",
-    "LOCAL_LABORATORY_VALUE",
-    "TRACEABILITY_NOT_REPORTED",
-    "ORIGINAL_NOT_READ",
     "AGE_NOT_REPORTED",
-    "SPECIMEN_UNKNOWN",
+    "BOUND_INCLUSION_UNKNOWN",
+    "LOCAL_LABORATORY_VALUE",
+    "UNIT_NOT_COMPARABLE",
+    "ORIGINAL_NOT_READ",
+    "SEX_NOT_REPORTED",
     "AGE_BOUND_INCLUSION_UNKNOWN",
-    "UNIT_NOT_COMPARABLE"
+    "TRACEABILITY_NOT_REPORTED"
    ]
   },
   {
@@ -23674,16 +23128,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "SEX_NOT_REPORTED",
-    "LOCAL_LABORATORY_VALUE",
-    "TRACEABILITY_NOT_REPORTED",
-    "ORIGINAL_NOT_READ",
-    "AGE_NOT_REPORTED",
-    "SPECIMEN_UNKNOWN",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "UNIT_NOT_COMPARABLE"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -23695,16 +23140,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "BOUND_INCLUSION_UNKNOWN",
-    "SEX_NOT_REPORTED",
-    "LOCAL_LABORATORY_VALUE",
-    "TRACEABILITY_NOT_REPORTED",
-    "ORIGINAL_NOT_READ",
-    "AGE_NOT_REPORTED",
-    "SPECIMEN_UNKNOWN",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "UNIT_NOT_COMPARABLE"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -23716,7 +23152,6 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "BOUND_INCLUSION_UNKNOWN",
     "REGION_NOT_COVERED"
    ]
   },
@@ -23729,7 +23164,6 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "BOUND_INCLUSION_UNKNOWN",
     "REGION_NOT_COVERED"
    ]
   },
@@ -23742,7 +23176,6 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "BOUND_INCLUSION_UNKNOWN",
     "REGION_NOT_COVERED"
    ]
   },
@@ -23755,7 +23188,6 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "BOUND_INCLUSION_UNKNOWN",
     "REGION_NOT_COVERED"
    ]
   },
@@ -23768,7 +23200,6 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "BOUND_INCLUSION_UNKNOWN",
     "REGION_NOT_COVERED"
    ]
   },
@@ -23781,7 +23212,6 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "BOUND_INCLUSION_UNKNOWN",
     "REGION_NOT_COVERED"
    ]
   },
@@ -23890,10 +23320,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "ORIGINAL_NOT_READ"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -23905,10 +23332,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "ORIGINAL_NOT_READ"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -23920,10 +23344,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "ORIGINAL_NOT_READ"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -23935,10 +23356,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "ORIGINAL_NOT_READ"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -24238,12 +23656,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "LOCAL_LABORATORY_VALUE",
-    "SPECIMEN_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -24255,12 +23668,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "LOCAL_LABORATORY_VALUE",
-    "SPECIMEN_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -24272,12 +23680,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "LOCAL_LABORATORY_VALUE",
-    "SPECIMEN_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -24289,12 +23692,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "LOCAL_LABORATORY_VALUE",
-    "SPECIMEN_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -24306,12 +23704,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "LOCAL_LABORATORY_VALUE",
-    "SPECIMEN_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -24323,12 +23716,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_NOT_REPORTED",
-    "LOCAL_LABORATORY_VALUE",
-    "SPECIMEN_UNKNOWN"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -24340,13 +23728,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -24358,13 +23740,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -24376,13 +23752,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -24394,13 +23764,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -24412,13 +23776,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -24430,13 +23788,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -24448,13 +23800,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -24466,13 +23812,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "ORIGINAL_NOT_READ",
-    "SEX_NOT_REPORTED",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -24772,15 +24112,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED",
-    "UNIT_NOT_COMPARABLE",
-    "ORIGINAL_NOT_READ",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "SEX_NOT_REPORTED",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "AGE_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -24792,15 +24124,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED",
-    "UNIT_NOT_COMPARABLE",
-    "ORIGINAL_NOT_READ",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "SEX_NOT_REPORTED",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "AGE_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -24812,15 +24136,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED",
-    "UNIT_NOT_COMPARABLE",
-    "ORIGINAL_NOT_READ",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "SEX_NOT_REPORTED",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "AGE_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -24832,15 +24148,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED",
-    "UNIT_NOT_COMPARABLE",
-    "ORIGINAL_NOT_READ",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "SEX_NOT_REPORTED",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "AGE_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -24852,15 +24160,7 @@
    "sex": "F",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED",
-    "UNIT_NOT_COMPARABLE",
-    "ORIGINAL_NOT_READ",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "SEX_NOT_REPORTED",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "AGE_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {
@@ -24872,15 +24172,7 @@
    "sex": "M",
    "state": "insufficient_evidence",
    "reasons": [
-    "REGION_NOT_COVERED",
-    "TRACEABILITY_NOT_REPORTED",
-    "UNIT_NOT_COMPARABLE",
-    "ORIGINAL_NOT_READ",
-    "BOUND_INCLUSION_UNKNOWN",
-    "LOCAL_LABORATORY_VALUE",
-    "SEX_NOT_REPORTED",
-    "AGE_BOUND_INCLUSION_UNKNOWN",
-    "AGE_NOT_REPORTED"
+    "REGION_NOT_COVERED"
    ]
   },
   {

@@ -336,7 +336,7 @@
      }
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The document prints the people as 'older patients (>70-75 years)' and the goal as 'around' the two values.",
      "locator": {

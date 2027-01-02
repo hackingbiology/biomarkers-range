@@ -592,7 +592,7 @@
      }
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "Recommendation 1.2 of the same document says below 30 µg/L for children with infection or inflammation; table 1 prints this other value for children of 5 to 9 years.",
      "locator": {
@@ -667,7 +667,7 @@
      }
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The recommendation gives the lower limit to menstruating women only; to all other women it gives the limit of men. The table says only females and males.",
      "locator": {
@@ -815,7 +815,7 @@
      }
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The note to this cell and the recommendation speak of adults who are ill; this row is for children.",
      "locator": {
@@ -1002,7 +1002,7 @@
      }
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The recommendation gives the lower limit to menstruating women only; to all other women it gives the limit of men. The table says only females and males.",
      "locator": {
@@ -1324,7 +1324,7 @@
      }
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The recommendation gives the lower limit to menstruating women only; to all other women it gives the limit of men. The table says only females and males.",
      "locator": {
@@ -1646,7 +1646,7 @@
      }
     },
     {
-     "type": "warning",
+     "type": "remark",
      "of": null,
      "words": "The recommendation gives the lower limit to menstruating women only; to all other women it gives the limit of men. The table says only females and males.",
      "locator": {
