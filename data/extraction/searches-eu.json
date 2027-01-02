@@ -1,0 +1,1090 @@
+{
+ "source_id": "searches-eu",
+ "searches": [
+  {
+   "measure_id": "apob",
+   "region": "EU",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "files of the NORIP project on nyenga.net, main paper (Scand J Clin Lab Invest 2004;64:271), table I",
+     "words": "the whole table was read: it has no line for this test",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"reference interval*\" AND (TITLE:\"apolipoprotein B\" OR TITLE:\"lipoprotein(a)\") AND (Europe OR Nordic OR German OR Dutch): 0 hits",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"reference intervals\" AND TITLE:harmonised AND (TITLE:adult OR TITLE:adults): 1 hit, Australian; TITLE:\"common reference intervals\" AND (TITLE:Europe OR TITLE:European OR TITLE:Nordic OR TITLE:Netherlands): 2 hits, both on NORIP; TITLE:\"Pathology Harmony\": 5 hits, none with open full text",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "pathologyharmony.co.uk and the page of PMC3428257 ('The Approach to Pathology Harmony in the UK') at PubMed Central",
+     "words": "the site redirects to a parked address; PubMed Central answered with a browser check and was not tried again",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "lipoprotein-a",
+   "region": "EU",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "files of the NORIP project on nyenga.net, main paper (Scand J Clin Lab Invest 2004;64:271), table I",
+     "words": "the whole table was read: it has no line for this test",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"reference interval*\" AND (TITLE:\"apolipoprotein B\" OR TITLE:\"lipoprotein(a)\") AND (Europe OR Nordic OR German OR Dutch): 0 hits",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"reference intervals\" AND TITLE:harmonised AND (TITLE:adult OR TITLE:adults): 1 hit, Australian; TITLE:\"common reference intervals\" AND (TITLE:Europe OR TITLE:European OR TITLE:Nordic OR TITLE:Netherlands): 2 hits, both on NORIP; TITLE:\"Pathology Harmony\": 5 hits, none with open full text",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "pathologyharmony.co.uk and the page of PMC3428257 ('The Approach to Pathology Harmony in the UK') at PubMed Central",
+     "words": "the site redirects to a parked address; PubMed Central answered with a browser check and was not tried again",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "lipoprotein-a-molar",
+   "region": "EU",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "files of the NORIP project on nyenga.net, main paper (Scand J Clin Lab Invest 2004;64:271), table I",
+     "words": "the whole table was read: it has no line for this test",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"reference interval*\" AND (TITLE:\"apolipoprotein B\" OR TITLE:\"lipoprotein(a)\") AND (Europe OR Nordic OR German OR Dutch): 0 hits",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"reference intervals\" AND TITLE:harmonised AND (TITLE:adult OR TITLE:adults): 1 hit, Australian; TITLE:\"common reference intervals\" AND (TITLE:Europe OR TITLE:European OR TITLE:Nordic OR TITLE:Netherlands): 2 hits, both on NORIP; TITLE:\"Pathology Harmony\": 5 hits, none with open full text",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "pathologyharmony.co.uk and the page of PMC3428257 ('The Approach to Pathology Harmony in the UK') at PubMed Central",
+     "words": "the site redirects to a parked address; PubMed Central answered with a browser check and was not tried again",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "hba1c",
+   "region": "EU",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "files of the NORIP project on nyenga.net, main paper (Scand J Clin Lab Invest 2004;64:271), table I",
+     "words": "the whole table was read: it has no line for this test",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"reference intervals\" AND (TITLE:Nordic OR TITLE:European OR TITLE:Europe) AND (TITLE:ferritin OR TITLE:\"vitamin D\" OR TITLE:TSH OR TITLE:thyrotropin OR TITLE:HbA1c OR TITLE:insulin OR TITLE:\"C-reactive\"): 0 hits",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"reference intervals\" AND (TITLE:Dutch OR TITLE:Netherlands OR TITLE:Germany OR TITLE:German OR TITLE:\"United Kingdom\" OR TITLE:Nordic OR TITLE:Danish OR TITLE:Denmark) AND (TITLE:ferritin OR TITLE:\"vitamin D\" OR TITLE:thyrotropin OR TITLE:TSH OR TITLE:insulin OR TITLE:\"apolipoprotein\" OR TITLE:\"HbA1c\" OR TITLE:\"CRP\" OR TITLE:\"distribution width\"): 3 hits, none with open full text, each of one or two countries",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"reference intervals\" AND TITLE:harmonised AND (TITLE:adult OR TITLE:adults): 1 hit, Australian; TITLE:\"common reference intervals\" AND (TITLE:Europe OR TITLE:European OR TITLE:Nordic OR TITLE:Netherlands): 2 hits, both on NORIP; TITLE:\"Pathology Harmony\": 5 hits, none with open full text",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "pathologyharmony.co.uk and the page of PMC3428257 ('The Approach to Pathology Harmony in the UK') at PubMed Central",
+     "words": "the site redirects to a parked address; PubMed Central answered with a browser check and was not tried again",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "hs-crp",
+   "region": "EU",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "files of the NORIP project on nyenga.net, main paper (Scand J Clin Lab Invest 2004;64:271), table I",
+     "words": "the whole table was read: it has no line for this test",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"reference intervals\" AND (TITLE:Nordic OR TITLE:European OR TITLE:Europe) AND (TITLE:ferritin OR TITLE:\"vitamin D\" OR TITLE:TSH OR TITLE:thyrotropin OR TITLE:HbA1c OR TITLE:insulin OR TITLE:\"C-reactive\"): 0 hits",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"reference intervals\" AND (TITLE:Dutch OR TITLE:Netherlands OR TITLE:Germany OR TITLE:German OR TITLE:\"United Kingdom\" OR TITLE:Nordic OR TITLE:Danish OR TITLE:Denmark) AND (TITLE:ferritin OR TITLE:\"vitamin D\" OR TITLE:thyrotropin OR TITLE:TSH OR TITLE:insulin OR TITLE:\"apolipoprotein\" OR TITLE:\"HbA1c\" OR TITLE:\"CRP\" OR TITLE:\"distribution width\"): 3 hits, none with open full text, each of one or two countries",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"reference intervals\" AND TITLE:harmonised AND (TITLE:adult OR TITLE:adults): 1 hit, Australian; TITLE:\"common reference intervals\" AND (TITLE:Europe OR TITLE:European OR TITLE:Nordic OR TITLE:Netherlands): 2 hits, both on NORIP; TITLE:\"Pathology Harmony\": 5 hits, none with open full text",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "pathologyharmony.co.uk and the page of PMC3428257 ('The Approach to Pathology Harmony in the UK') at PubMed Central",
+     "words": "the site redirects to a parked address; PubMed Central answered with a browser check and was not tried again",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "ferritin",
+   "region": "EU",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "files of the NORIP project on nyenga.net, main paper (Scand J Clin Lab Invest 2004;64:271), table I",
+     "words": "the whole table was read: it has no line for this test",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"reference intervals\" AND (TITLE:Nordic OR TITLE:European OR TITLE:Europe) AND (TITLE:ferritin OR TITLE:\"vitamin D\" OR TITLE:TSH OR TITLE:thyrotropin OR TITLE:HbA1c OR TITLE:insulin OR TITLE:\"C-reactive\"): 0 hits",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"reference intervals\" AND (TITLE:Dutch OR TITLE:Netherlands OR TITLE:Germany OR TITLE:German OR TITLE:\"United Kingdom\" OR TITLE:Nordic OR TITLE:Danish OR TITLE:Denmark) AND (TITLE:ferritin OR TITLE:\"vitamin D\" OR TITLE:thyrotropin OR TITLE:TSH OR TITLE:insulin OR TITLE:\"apolipoprotein\" OR TITLE:\"HbA1c\" OR TITLE:\"CRP\" OR TITLE:\"distribution width\"): 3 hits, none with open full text, each of one or two countries",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"reference intervals\" AND TITLE:harmonised AND (TITLE:adult OR TITLE:adults): 1 hit, Australian; TITLE:\"common reference intervals\" AND (TITLE:Europe OR TITLE:European OR TITLE:Nordic OR TITLE:Netherlands): 2 hits, both on NORIP; TITLE:\"Pathology Harmony\": 5 hits, none with open full text",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "pathologyharmony.co.uk and the page of PMC3428257 ('The Approach to Pathology Harmony in the UK') at PubMed Central",
+     "words": "the site redirects to a parked address; PubMed Central answered with a browser check and was not tried again",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "NORIP has iron, iron saturation and iron-binding capacity, and no ferritin."
+  },
+  {
+   "measure_id": "vitamin-d",
+   "region": "EU",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "files of the NORIP project on nyenga.net, main paper (Scand J Clin Lab Invest 2004;64:271), table I",
+     "words": "the whole table was read: it has no line for this test",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"reference intervals\" AND (TITLE:Nordic OR TITLE:European OR TITLE:Europe) AND (TITLE:ferritin OR TITLE:\"vitamin D\" OR TITLE:TSH OR TITLE:thyrotropin OR TITLE:HbA1c OR TITLE:insulin OR TITLE:\"C-reactive\"): 0 hits",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"reference intervals\" AND (TITLE:Dutch OR TITLE:Netherlands OR TITLE:Germany OR TITLE:German OR TITLE:\"United Kingdom\" OR TITLE:Nordic OR TITLE:Danish OR TITLE:Denmark) AND (TITLE:ferritin OR TITLE:\"vitamin D\" OR TITLE:thyrotropin OR TITLE:TSH OR TITLE:insulin OR TITLE:\"apolipoprotein\" OR TITLE:\"HbA1c\" OR TITLE:\"CRP\" OR TITLE:\"distribution width\"): 3 hits, none with open full text, each of one or two countries",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"reference intervals\" AND TITLE:harmonised AND (TITLE:adult OR TITLE:adults): 1 hit, Australian; TITLE:\"common reference intervals\" AND (TITLE:Europe OR TITLE:European OR TITLE:Nordic OR TITLE:Netherlands): 2 hits, both on NORIP; TITLE:\"Pathology Harmony\": 5 hits, none with open full text",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "pathologyharmony.co.uk and the page of PMC3428257 ('The Approach to Pathology Harmony in the UK') at PubMed Central",
+     "words": "the site redirects to a parked address; PubMed Central answered with a browser check and was not tried again",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "fasting-insulin",
+   "region": "EU",
+   "kind": "reference_interval",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "files of the NORIP project on nyenga.net, main paper (Scand J Clin Lab Invest 2004;64:271), table I",
+     "words": "the whole table was read: it has no line for this test",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"reference intervals\" AND (TITLE:Dutch OR TITLE:Netherlands OR TITLE:Germany OR TITLE:German OR TITLE:\"United Kingdom\" OR TITLE:Nordic OR TITLE:Danish OR TITLE:Denmark) AND (TITLE:ferritin OR TITLE:\"vitamin D\" OR TITLE:thyrotropin OR TITLE:TSH OR TITLE:insulin OR TITLE:\"apolipoprotein\" OR TITLE:\"HbA1c\" OR TITLE:\"CRP\" OR TITLE:\"distribution width\"): 3 hits, none with open full text, each of one or two countries",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"fasting insulin\" AND TITLE:\"reference\" AND (Europe OR European): 1 hit, a study in Nepal",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "A lead: 'Reference intervals for C-peptide and insulin derived from a general adult Danish population' (Clin Biochem 2017), one country, no open full text at Europe PMC; the site of the journal was not tried."
+  },
+  {
+   "measure_id": "egfr",
+   "region": "EU",
+   "kind": "reference_interval",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"estimated glomerular filtration rate\" AND TITLE:\"reference\" AND (TITLE:Europe* OR TITLE:Nordic OR TITLE:Dutch OR TITLE:German*): 1 hit, without open full text",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "A lead: 'Age- and sex-specific reference values of estimated glomerular filtration rate for European adults' (Kidney Int 2025), no open full text at Europe PMC; the site of the journal was not tried."
+  },
+  {
+   "measure_id": "uacr",
+   "region": "EU",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "files of the NORIP project on nyenga.net, main paper (Scand J Clin Lab Invest 2004;64:271), table I",
+     "words": "the whole table was read: it has no line for this test",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "NORIP measured serum and plasma, no urine."
+  },
+  {
+   "measure_id": "rdw",
+   "region": "EU",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"reference interval*\" AND TITLE:\"red cell distribution width\": 0 hits",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"reference intervals\" AND (TITLE:Dutch OR TITLE:Netherlands OR TITLE:Germany OR TITLE:German OR TITLE:\"United Kingdom\" OR TITLE:Nordic OR TITLE:Danish OR TITLE:Denmark) AND (TITLE:ferritin OR TITLE:\"vitamin D\" OR TITLE:thyrotropin OR TITLE:TSH OR TITLE:insulin OR TITLE:\"apolipoprotein\" OR TITLE:\"HbA1c\" OR TITLE:\"CRP\" OR TITLE:\"distribution width\"): 3 hits, none with open full text, each of one or two countries",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"reference intervals\" AND TITLE:harmonised AND (TITLE:adult OR TITLE:adults): 1 hit, Australian; TITLE:\"common reference intervals\" AND (TITLE:Europe OR TITLE:European OR TITLE:Nordic OR TITLE:Netherlands): 2 hits, both on NORIP; TITLE:\"Pathology Harmony\": 5 hits, none with open full text",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "pathologyharmony.co.uk and the page of PMC3428257 ('The Approach to Pathology Harmony in the UK') at PubMed Central",
+     "words": "the site redirects to a parked address; PubMed Central answered with a browser check and was not tried again",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "One hit of the second search is a paper on haematology intervals (Scand J Clin Lab Invest 2022) without open full text: whether it holds RDW is unknown."
+  },
+  {
+   "measure_id": "tsh",
+   "region": "EU",
+   "kind": "reference_interval",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"reference intervals\" AND (TITLE:Dutch OR TITLE:Netherlands OR TITLE:Germany OR TITLE:German OR TITLE:\"United Kingdom\" OR TITLE:Nordic OR TITLE:Danish OR TITLE:Denmark) AND (TITLE:ferritin OR TITLE:\"vitamin D\" OR TITLE:thyrotropin OR TITLE:TSH OR TITLE:insulin OR TITLE:\"apolipoprotein\" OR TITLE:\"HbA1c\" OR TITLE:\"CRP\" OR TITLE:\"distribution width\"): 3 hits, none with open full text, each of one or two countries",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "A lead next to the statement of the ETA guideline: 'Indirect reference intervals of plasma and serum thyrotropin (TSH) concentrations from intra-laboratory data bases from several German and Italian medical centres' (Clin Chem Lab Med 2011), no open full text at Europe PMC."
+  },
+  {
+   "measure_id": "albumin",
+   "region": "EU",
+   "kind": "reference_interval",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"reference intervals\" AND TITLE:harmonised AND (TITLE:adult OR TITLE:adults): 1 hit, Australian; TITLE:\"common reference intervals\" AND (TITLE:Europe OR TITLE:European OR TITLE:Nordic OR TITLE:Netherlands): 2 hits, both on NORIP; TITLE:\"Pathology Harmony\": 5 hits, none with open full text",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "pathologyharmony.co.uk and the page of PMC3428257 ('The Approach to Pathology Harmony in the UK') at PubMed Central",
+     "words": "the site redirects to a parked address; PubMed Central answered with a browser check and was not tried again",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "Other European harmonisation next to NORIP: the harmonised ranges of UK Pathology Harmony could not be reached. German and Dutch harmonised intervals were not found by these searches."
+  },
+  {
+   "measure_id": "alt",
+   "region": "EU",
+   "kind": "reference_interval",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"reference intervals\" AND TITLE:harmonised AND (TITLE:adult OR TITLE:adults): 1 hit, Australian; TITLE:\"common reference intervals\" AND (TITLE:Europe OR TITLE:European OR TITLE:Nordic OR TITLE:Netherlands): 2 hits, both on NORIP; TITLE:\"Pathology Harmony\": 5 hits, none with open full text",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "pathologyharmony.co.uk and the page of PMC3428257 ('The Approach to Pathology Harmony in the UK') at PubMed Central",
+     "words": "the site redirects to a parked address; PubMed Central answered with a browser check and was not tried again",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "Other European harmonisation next to NORIP: the harmonised ranges of UK Pathology Harmony could not be reached. German and Dutch harmonised intervals were not found by these searches."
+  },
+  {
+   "measure_id": "ggt",
+   "region": "EU",
+   "kind": "reference_interval",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"reference intervals\" AND TITLE:harmonised AND (TITLE:adult OR TITLE:adults): 1 hit, Australian; TITLE:\"common reference intervals\" AND (TITLE:Europe OR TITLE:European OR TITLE:Nordic OR TITLE:Netherlands): 2 hits, both on NORIP; TITLE:\"Pathology Harmony\": 5 hits, none with open full text",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "pathologyharmony.co.uk and the page of PMC3428257 ('The Approach to Pathology Harmony in the UK') at PubMed Central",
+     "words": "the site redirects to a parked address; PubMed Central answered with a browser check and was not tried again",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "Other European harmonisation next to NORIP: the harmonised ranges of UK Pathology Harmony could not be reached. German and Dutch harmonised intervals were not found by these searches."
+  },
+  {
+   "measure_id": "hemoglobin",
+   "region": "EU",
+   "kind": "reference_interval",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"reference intervals\" AND TITLE:harmonised AND (TITLE:adult OR TITLE:adults): 1 hit, Australian; TITLE:\"common reference intervals\" AND (TITLE:Europe OR TITLE:European OR TITLE:Nordic OR TITLE:Netherlands): 2 hits, both on NORIP; TITLE:\"Pathology Harmony\": 5 hits, none with open full text",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "pathologyharmony.co.uk and the page of PMC3428257 ('The Approach to Pathology Harmony in the UK') at PubMed Central",
+     "words": "the site redirects to a parked address; PubMed Central answered with a browser check and was not tried again",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "Other European harmonisation next to NORIP: the harmonised ranges of UK Pathology Harmony could not be reached. German and Dutch harmonised intervals were not found by these searches."
+  },
+  {
+   "measure_id": "white-blood-cells",
+   "region": "EU",
+   "kind": "reference_interval",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"reference intervals\" AND TITLE:harmonised AND (TITLE:adult OR TITLE:adults): 1 hit, Australian; TITLE:\"common reference intervals\" AND (TITLE:Europe OR TITLE:European OR TITLE:Nordic OR TITLE:Netherlands): 2 hits, both on NORIP; TITLE:\"Pathology Harmony\": 5 hits, none with open full text",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "pathologyharmony.co.uk and the page of PMC3428257 ('The Approach to Pathology Harmony in the UK') at PubMed Central",
+     "words": "the site redirects to a parked address; PubMed Central answered with a browser check and was not tried again",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "Other European harmonisation next to NORIP: the harmonised ranges of UK Pathology Harmony could not be reached. German and Dutch harmonised intervals were not found by these searches."
+  },
+  {
+   "measure_id": "fasting-insulin",
+   "region": "EU",
+   "kind": "decision_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"fasting insulin\" AND TITLE:\"reference\" AND (Europe OR European): 1 hit, a study in Nepal",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "egfr",
+   "region": "EU",
+   "kind": "decision_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"European Renal Best Practice\" AND (TITLE:KDIGO OR TITLE:\"chronic kidney disease\"): 17 hits",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The categories used in Europe are those of KDIGO (region WORLD). A lead: the commentary of European Renal Best Practice on the KDIGO guideline of 2024 (PMC11792658, open), found by the search and not read."
+  },
+  {
+   "measure_id": "uacr",
+   "region": "EU",
+   "kind": "decision_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"European Renal Best Practice\" AND (TITLE:KDIGO OR TITLE:\"chronic kidney disease\"): 17 hits",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The categories used in Europe are those of KDIGO (region WORLD). A lead: the commentary of European Renal Best Practice on the KDIGO guideline of 2024 (PMC11792658, open), found by the search and not read."
+  },
+  {
+   "measure_id": "ggt",
+   "region": "EU",
+   "kind": "decision_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "albumin",
+   "region": "EU",
+   "kind": "decision_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "rdw",
+   "region": "EU",
+   "kind": "decision_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "white-blood-cells",
+   "region": "EU",
+   "kind": "decision_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "hemoglobin",
+   "region": "EU",
+   "kind": "decision_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"European\" AND (TITLE:guideline OR TITLE:guidelines OR TITLE:consensus) AND (TITLE:\"iron deficiency\" OR TITLE:anaemia OR TITLE:anemia) AND OPEN_ACCESS:y: 6 hits",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "A lead: the commentary of European Renal Best Practice on the KDIGO guideline of 2026 on anaemia in kidney disease (PMC13423824, open), found by the search and not read."
+  },
+  {
+   "measure_id": "ferritin",
+   "region": "EU",
+   "kind": "decision_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"European\" AND (TITLE:guideline OR TITLE:guidelines OR TITLE:consensus) AND (TITLE:\"iron deficiency\" OR TITLE:anaemia OR TITLE:anemia) AND OPEN_ACCESS:y: 6 hits",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "Leads found and not read: the commentary of European Renal Best Practice on the KDIGO guideline of 2026 on anaemia (PMC13423824, open); the European consensus on iron deficiency and anaemia in inflammatory bowel diseases (J Crohns Colitis 2015, DOI 10.1093/ecco-jcc/jju009, no open full text at Europe PMC)."
+  },
+  {
+   "measure_id": "vitamin-d",
+   "region": "EU",
+   "kind": "decision_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"European\" AND (TITLE:guideline OR TITLE:consensus) AND TITLE:\"vitamin D\" AND OPEN_ACCESS:y: 3 hits",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "A lead: 'Clinical Practice in the Prevention, Diagnosis and Treatment of Vitamin D Deficiency: A Central and Eastern European Expert Consensus Statement' (Nutrients 2022, PMC9002638, open), a consensus of experts of a part of Europe, not read."
+  },
+  {
+   "measure_id": "fasting-insulin",
+   "region": "EU",
+   "kind": "therapeutic_target",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "hs-crp",
+   "region": "EU",
+   "kind": "therapeutic_target",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "egfr",
+   "region": "EU",
+   "kind": "therapeutic_target",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "uacr",
+   "region": "EU",
+   "kind": "therapeutic_target",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "alt",
+   "region": "EU",
+   "kind": "therapeutic_target",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "ggt",
+   "region": "EU",
+   "kind": "therapeutic_target",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "albumin",
+   "region": "EU",
+   "kind": "therapeutic_target",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "hemoglobin",
+   "region": "EU",
+   "kind": "therapeutic_target",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "rdw",
+   "region": "EU",
+   "kind": "therapeutic_target",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "white-blood-cells",
+   "region": "EU",
+   "kind": "therapeutic_target",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "ferritin",
+   "region": "EU",
+   "kind": "therapeutic_target",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "apob",
+   "region": "EU",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"critical\" AND TITLE:\"laboratory\" AND (TITLE:\"European\" OR TITLE:\"EFLM\"): 5 hits, none on critical limits of laboratory results",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "lipoprotein-a-molar",
+   "region": "EU",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"critical\" AND TITLE:\"laboratory\" AND (TITLE:\"European\" OR TITLE:\"EFLM\"): 5 hits, none on critical limits of laboratory results",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "hdl-cholesterol",
+   "region": "EU",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"critical\" AND TITLE:\"laboratory\" AND (TITLE:\"European\" OR TITLE:\"EFLM\"): 5 hits, none on critical limits of laboratory results",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "hba1c",
+   "region": "EU",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"critical\" AND TITLE:\"laboratory\" AND (TITLE:\"European\" OR TITLE:\"EFLM\"): 5 hits, none on critical limits of laboratory results",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "fasting-glucose",
+   "region": "EU",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"critical\" AND TITLE:\"laboratory\" AND (TITLE:\"European\" OR TITLE:\"EFLM\"): 5 hits, none on critical limits of laboratory results",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "fasting-insulin",
+   "region": "EU",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"critical\" AND TITLE:\"laboratory\" AND (TITLE:\"European\" OR TITLE:\"EFLM\"): 5 hits, none on critical limits of laboratory results",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "hs-crp",
+   "region": "EU",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"critical\" AND TITLE:\"laboratory\" AND (TITLE:\"European\" OR TITLE:\"EFLM\"): 5 hits, none on critical limits of laboratory results",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "egfr",
+   "region": "EU",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"critical\" AND TITLE:\"laboratory\" AND (TITLE:\"European\" OR TITLE:\"EFLM\"): 5 hits, none on critical limits of laboratory results",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "uacr",
+   "region": "EU",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"critical\" AND TITLE:\"laboratory\" AND (TITLE:\"European\" OR TITLE:\"EFLM\"): 5 hits, none on critical limits of laboratory results",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "alt",
+   "region": "EU",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"critical\" AND TITLE:\"laboratory\" AND (TITLE:\"European\" OR TITLE:\"EFLM\"): 5 hits, none on critical limits of laboratory results",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "ggt",
+   "region": "EU",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"critical\" AND TITLE:\"laboratory\" AND (TITLE:\"European\" OR TITLE:\"EFLM\"): 5 hits, none on critical limits of laboratory results",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "albumin",
+   "region": "EU",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"critical\" AND TITLE:\"laboratory\" AND (TITLE:\"European\" OR TITLE:\"EFLM\"): 5 hits, none on critical limits of laboratory results",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "hemoglobin",
+   "region": "EU",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"critical\" AND TITLE:\"laboratory\" AND (TITLE:\"European\" OR TITLE:\"EFLM\"): 5 hits, none on critical limits of laboratory results",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "rdw",
+   "region": "EU",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"critical\" AND TITLE:\"laboratory\" AND (TITLE:\"European\" OR TITLE:\"EFLM\"): 5 hits, none on critical limits of laboratory results",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "white-blood-cells",
+   "region": "EU",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"critical\" AND TITLE:\"laboratory\" AND (TITLE:\"European\" OR TITLE:\"EFLM\"): 5 hits, none on critical limits of laboratory results",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "ferritin",
+   "region": "EU",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"critical\" AND TITLE:\"laboratory\" AND (TITLE:\"European\" OR TITLE:\"EFLM\"): 5 hits, none on critical limits of laboratory results",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "tsh",
+   "region": "EU",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"critical\" AND TITLE:\"laboratory\" AND (TITLE:\"European\" OR TITLE:\"EFLM\"): 5 hits, none on critical limits of laboratory results",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "vitamin-d",
+   "region": "EU",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "the European documents read for ticket #16: NORIP 2004 (two papers), EAS/EFLM 2016, EASL-EASD-EASO 2024, ETA 2013 and 2015, EFSA 2023, ADA/EASD 2022, the summary of the ESC/EAS update of 2025",
+     "words": "no value of this kind for this test in the parts read",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, search",
+     "words": "TITLE:\"critical\" AND TITLE:\"laboratory\" AND (TITLE:\"European\" OR TITLE:\"EFLM\"): 5 hits, none on critical limits of laboratory results",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  }
+ ],
+ "notes": {
+  "what this file is": "Searches for Europe (ticket #16) that ended without a readable source, and leads. No artifact, no rows. The searches that found something are in the file of each source; sources that are known and could not be fetched have their own file without an artifact (esc-eas-dyslipidaemias-2019, esc-eas-dyslipidaemias-update-2025, esc-diabetes-2023, esc-heart-failure-2021, efsa-vitamin-d-drv-2016).",
+  "how wide": "The searches are title searches at Europe PMC and the reading of the documents named. No search engine of the web was used, and no site of a national society (Germany, United Kingdom, Netherlands) was read. 'not_found' means: not found by these searches.",
+  "sites that refuse programs": "academic.oup.com and escardio.org (403), efsa.onlinelibrary.wiley.com (403). PubMed Central allows /articles/ in its robots.txt and served the two ETA pages; on another request it answered with a browser check, which was not tried again.",
+  "EFLM": "No document of the EFLM with a reference interval or a limit was found by these searches, other than the joint statement with the EAS of 2016 (source eas-eflm-lipid-profile-2016). The later joint statement (Clin Chem Lab Med 2020, DOI 10.1515/cclm-2019-1253) has no open full text at Europe PMC and was not read."
+ }
+}

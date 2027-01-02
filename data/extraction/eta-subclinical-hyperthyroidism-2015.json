@@ -1,0 +1,190 @@
+{
+ "source_id": "eta-subclinical-hyperthyroidism-2015",
+ "artifact_id": "eta-subclinical-hyperthyroidism-2015@a1bb279ce9e1",
+ "artifact": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4637513/",
+  "mirror_url": null,
+  "format": "html",
+  "stable": false,
+  "version_label": "PubMed Central, PMC4637513"
+ },
+ "source": {
+  "id": "eta-subclinical-hyperthyroidism-2015",
+  "title": "The 2015 European Thyroid Association Guidelines on Diagnosis and Treatment of Endogenous Subclinical Hyperthyroidism",
+  "issuer": "European Thyroid Association (ETA)",
+  "type": "guideline",
+  "voice": "official",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4637513/",
+  "doi": "10.1159/000438750",
+  "pmid": "26558232",
+  "published": "2015-08-26",
+  "status": "in_force",
+  "superseded_by": null,
+  "issuer_region": "EU",
+  "countries_of_collection": [],
+  "jurisdiction": [],
+  "independence_cluster": "eta-subclinical-hyperthyroidism-2015",
+  "relations": [],
+  "rights": {
+   "licence": "Copyright © 2015 European Thyroid Association, published by S. Karger AG, Basel",
+   "redistribution": "facts_and_locator",
+   "quote_allowed": false,
+   "terms_url": "https://pmc.ncbi.nlm.nih.gov/about/copyright/",
+   "checked_on": "2027-01-02"
+  },
+  "disclosures": null,
+  "registry_id": null
+ },
+ "rows": [
+  {
+   "id": "tsh.eta-subclinical-hyperthyroidism-2015.dl.grade-1",
+   "measure_id": "tsh",
+   "kind": "decision_limit",
+   "kind_source_label": "grade of endogenous subclinical hyperthyroidism by the serum TSH level",
+   "cohort_id": "eta-subclinical-hyperthyroidism-2015:people",
+   "stratum_id": "not-reported",
+   "context": [
+    {
+     "type": "condition",
+     "code": "thyroid-hormones-normal",
+     "words": "with normal levels of free thyroxine (FT4), triiodothyronine (TT3) and/or free triiodothyronine (FT3)",
+     "negated": false
+    }
+   ],
+   "low_included": true,
+   "high_included": true,
+   "stage": {
+    "name": "Grade 1 subclinical hyperthyroidism, low but detectable TSH",
+    "stage_kind": "band_of_a_scale",
+    "order": 1
+   },
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Recommendation 2, grade 1 SHyper, serum TSH",
+    "column": null,
+    "pattern": "TSH assays should be used to assess the severity of SHyper and to distinguish grade 1 SHyper \\(serum TSH: (?P<low>[0-9.]+)-(?P<high>[0-9.]+) (?P<unit>mIU/l)\\) from grade 2 SHyper \\(serum TSH <[0-9.]+ mIU/l\\)"
+   }
+  },
+  {
+   "id": "tsh.eta-subclinical-hyperthyroidism-2015.dl.grade-2",
+   "measure_id": "tsh",
+   "kind": "decision_limit",
+   "kind_source_label": "grade of endogenous subclinical hyperthyroidism by the serum TSH level",
+   "cohort_id": "eta-subclinical-hyperthyroidism-2015:people",
+   "stratum_id": "not-reported",
+   "context": [
+    {
+     "type": "condition",
+     "code": "thyroid-hormones-normal",
+     "words": "with normal levels of free thyroxine (FT4), triiodothyronine (TT3) and/or free triiodothyronine (FT3)",
+     "negated": false
+    }
+   ],
+   "stage": {
+    "name": "Grade 2 subclinical hyperthyroidism, suppressed TSH",
+    "stage_kind": "band_of_a_scale",
+    "order": 2
+   },
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Recommendation 2, grade 2 SHyper, serum TSH",
+    "column": null,
+    "pattern": "TSH assays should be used to assess the severity of SHyper and to distinguish grade 1 SHyper \\(serum TSH: [0-9.]+-[0-9.]+ mIU/l\\) from grade 2 SHyper \\(serum TSH (?P<high_sign><)(?P<high>[0-9.]+) (?P<unit>mIU/l)\\)"
+   }
+  }
+ ],
+ "cohorts": [
+  {
+   "id": "eta-subclinical-hyperthyroidism-2015:people",
+   "source_id": "eta-subclinical-hyperthyroidism-2015",
+   "label": "The people the guideline speaks for. Recommendation 2 names no sex and no age",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_applicable",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "not_reported",
+   "specimen": "serum",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "not-reported",
+     "sex": "not_reported",
+     "age": "not_reported",
+     "n": null
+    }
+   ]
+  }
+ ],
+ "proofs": [
+  {
+   "what": "definition of subclinical hyperthyroidism",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "defined biochemically by a subnormal serum thyroid-stimulating hormone (TSH) level",
+    "column": null,
+    "pattern": "is defined biochemically by a subnormal serum thyroid-stimulating hormone \\(TSH\\) level, with normal levels of free thyroxine \\(FT 4 \\), triiodothyronine \\(TT 3 \\) and/or free triiodothyronine \\(FT 3 \\)"
+   }
+  },
+  {
+   "what": "the two grades in the introduction",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "grade 1 SHyper, low but detectable serum TSH levels",
+    "column": null,
+    "pattern": "grade 1 SHyper, which has low but detectable serum TSH levels \\(e\\.g\\. TSH [0-9.]+-[0-9.]+ mU/l\\), and grade 2 SHyper, which has suppressed serum TSH levels \\(<[0-9.]+ mIU/l\\)"
+   }
+  },
+  {
+   "what": "rights",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Copyright European Thyroid Association Published by S. Karger AG, Basel",
+    "column": null,
+    "pattern": "Copyright © 2015 European Thyroid Association Published by S\\. Karger AG, Basel"
+   }
+  }
+ ],
+ "searches": [
+  {
+   "measure_id": "tsh",
+   "region": "EU",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "PubMed Central, page of PMC4637513, recommendation 2",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  }
+ ],
+ "notes": {
+  "in force": "The list of guidelines on the site of the European Thyroid Association (eurothyroid.com/guidelines/eta_guidelines.html), read on 2027-01-02, still shows this guideline, and shows no later guideline of the association on the same subject. That is the ground for status in_force; the association does not print the words 'in force'.",
+  "file": "The page of PubMed Central is read (its robots.txt allows /articles/). The full text XML of Europe PMC is not given for this article (answer 500). A web page can change its bytes: stable is false.",
+  "rights": "Copyright 2015 European Thyroid Association, published by S. Karger AG; free to read at PubMed Central, no open licence found on the page: numbers and locator only.",
+  "people": "Recommendation 2 names no sex and no age: both are not_reported and the rows stop at the gate SCOPE. Other recommendations speak of patients older or younger than 65 years for treatment: those are not limits of TSH and are not written.",
+  "steps": "stage_kind is band_of_a_scale: the guideline names two grades by the level of TSH. '0.1-0.39' next to '<0.1' is a band with both ends inside.",
+  "unit": "mIU/l as printed in recommendation 2 (the introduction prints mU/l once).",
+  "not written": "The guideline gives no reference interval of TSH as a number at a place we found (searched for 'reference range' followed by a value)."
+ }
+}

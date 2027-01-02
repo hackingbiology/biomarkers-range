@@ -35,7 +35,7 @@ import methods
 REGISTRY = brlib.ROOT / "method" / "partition" / "registry.json"
 OUT = brlib.ROOT / "build" / "runs.jsonl"
 SCHEMA = "statistical_run"
-VERIFIED = ("machine_verified", "human_reviewed")
+VERIFIED = ("machine_verified",)
 SEXES = ("female", "male", "all")
 NOT_VERIFIED = "ASSUMPTION_NOT_VERIFIED"
 METHOD_KEYS = ("id", "version", "title", "doi", "estimand", "applies_to", "needs", "assumptions",

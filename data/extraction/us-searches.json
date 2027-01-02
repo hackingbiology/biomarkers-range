@@ -1,0 +1,1047 @@
+{
+ "source_id": "us-searches",
+ "searches": [
+  {
+   "measure_id": "apob",
+   "region": "US",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "Europe PMC, open access articles",
+     "words": "title 'reference interval(s)', 'reference range(s)', 'reference limits' or 'reference values'; the marker in title or abstract; 'United States' or NHANES in title or abstract",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "No open study of the United States found (0 results). Lim 2015 (PMC4578165, reference intervals by race and ethnicity from NHANES 2011-2012) is not in the open access set: Europe PMC gave no full text (error 500) and ncbi.nlm.nih.gov shows a check for browsers."
+  },
+  {
+   "measure_id": "apob",
+   "region": "US",
+   "kind": "decision_limit",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "jacc.org, ahajournals.org, professional.heart.org",
+     "words": "2026 ACC/AHA guideline on the management of dyslipidemia",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The ACC/AHA guideline on the management of dyslipidemia of March 2026 (J Am Coll Cardiol, DOI 10.1016/j.jacc.2025.11.016; Circulation, DOI 10.1161/CIR.0000000000001423, as given by the web search) replaces the one of 2018, as the ACC reports. jacc.org, ahajournals.org and professional.heart.org answered 403 to the program; no copy was found at Europe PMC."
+  },
+  {
+   "measure_id": "apob",
+   "region": "US",
+   "kind": "therapeutic_target",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "jacc.org, ahajournals.org, professional.heart.org",
+     "words": "2026 ACC/AHA guideline on the management of dyslipidemia",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The ACC/AHA guideline on the management of dyslipidemia of March 2026 (J Am Coll Cardiol, DOI 10.1016/j.jacc.2025.11.016; Circulation, DOI 10.1161/CIR.0000000000001423, as given by the web search) replaces the one of 2018, as the ACC reports. jacc.org, ahajournals.org and professional.heart.org answered 403 to the program; no copy was found at Europe PMC."
+  },
+  {
+   "measure_id": "apob",
+   "region": "US",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "United States official body list of laboratory critical values (CAP, CLSI GP47, Joint Commission NPSG.02.03.01)",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The web search found no official body of the United States that publishes numbers: the Joint Commission lets each organisation define its critical values; the lists found are of single hospitals and of a survey (Kost). None of these pages was read by the program."
+  },
+  {
+   "measure_id": "ldl-cholesterol",
+   "region": "US",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "Europe PMC, open access articles",
+     "words": "title 'reference interval(s)', 'reference range(s)', 'reference limits' or 'reference values'; the marker in title or abstract; 'United States' or NHANES in title or abstract",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The 2 results are not studies of the United States on LDL cholesterol. Lim 2015 (PMC4578165, reference intervals by race and ethnicity from NHANES 2011-2012) is not in the open access set: Europe PMC gave no full text (error 500) and ncbi.nlm.nih.gov shows a check for browsers."
+  },
+  {
+   "measure_id": "ldl-cholesterol",
+   "region": "US",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "United States official body list of laboratory critical values (CAP, CLSI GP47, Joint Commission NPSG.02.03.01)",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The web search found no official body of the United States that publishes numbers: the Joint Commission lets each organisation define its critical values; the lists found are of single hospitals and of a survey (Kost). None of these pages was read by the program."
+  },
+  {
+   "measure_id": "ldl-cholesterol",
+   "region": "US",
+   "kind": "therapeutic_target",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "jacc.org, ahajournals.org, professional.heart.org",
+     "words": "2026 ACC/AHA guideline on the management of dyslipidemia",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The ACC/AHA guideline on the management of dyslipidemia of March 2026 (J Am Coll Cardiol, DOI 10.1016/j.jacc.2025.11.016; Circulation, DOI 10.1161/CIR.0000000000001423, as given by the web search) replaces the one of 2018, as the ACC reports. jacc.org, ahajournals.org and professional.heart.org answered 403 to the program; no copy was found at Europe PMC. A page of the ACC about the guideline (acc.org, 'Number Check') was reachable and prints no value in mg/dL."
+  },
+  {
+   "measure_id": "lipoprotein-a",
+   "region": "US",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "Europe PMC, open access articles",
+     "words": "title 'reference interval(s)', 'reference range(s)', 'reference limits' or 'reference values'; the marker in title or abstract; 'United States' or NHANES in title or abstract",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "No reference interval of the United States found; the one result is on another subject. The NLA states risk classes, not a reference interval."
+  },
+  {
+   "measure_id": "lipoprotein-a",
+   "region": "US",
+   "kind": "therapeutic_target",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "site of the National Lipid Association, page of the focused update of 2024",
+     "words": "the page was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The abstract of the NLA gives risk classes and no goal for Lp(a)."
+  },
+  {
+   "measure_id": "lipoprotein-a",
+   "region": "US",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "United States official body list of laboratory critical values (CAP, CLSI GP47, Joint Commission NPSG.02.03.01)",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The web search found no official body of the United States that publishes numbers: the Joint Commission lets each organisation define its critical values; the lists found are of single hospitals and of a survey (Kost). None of these pages was read by the program."
+  },
+  {
+   "measure_id": "lipoprotein-a-molar",
+   "region": "US",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "Europe PMC, open access articles",
+     "words": "title 'reference interval(s)', 'reference range(s)', 'reference limits' or 'reference values'; the marker in title or abstract; 'United States' or NHANES in title or abstract",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "No reference interval of the United States found; the one result is on another subject. The NLA states risk classes, not a reference interval."
+  },
+  {
+   "measure_id": "lipoprotein-a-molar",
+   "region": "US",
+   "kind": "therapeutic_target",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "site of the National Lipid Association, page of the focused update of 2024",
+     "words": "the page was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The abstract of the NLA gives risk classes and no goal for Lp(a)."
+  },
+  {
+   "measure_id": "lipoprotein-a-molar",
+   "region": "US",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "United States official body list of laboratory critical values (CAP, CLSI GP47, Joint Commission NPSG.02.03.01)",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The web search found no official body of the United States that publishes numbers: the Joint Commission lets each organisation define its critical values; the lists found are of single hospitals and of a survey (Kost). None of these pages was read by the program."
+  },
+  {
+   "measure_id": "triglycerides",
+   "region": "US",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "Europe PMC, open access articles",
+     "words": "title 'reference interval(s)', 'reference range(s)', 'reference limits' or 'reference values'; the marker in title or abstract; 'United States' or NHANES in title or abstract",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The one result is a study of Ethiopia. Lim 2015 (PMC4578165, reference intervals by race and ethnicity from NHANES 2011-2012) is not in the open access set: Europe PMC gave no full text (error 500) and ncbi.nlm.nih.gov shows a check for browsers."
+  },
+  {
+   "measure_id": "triglycerides",
+   "region": "US",
+   "kind": "therapeutic_target",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "jacc.org, ahajournals.org, professional.heart.org",
+     "words": "2026 ACC/AHA guideline on the management of dyslipidemia",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The ACC/AHA guideline on the management of dyslipidemia of March 2026 (J Am Coll Cardiol, DOI 10.1016/j.jacc.2025.11.016; Circulation, DOI 10.1161/CIR.0000000000001423, as given by the web search) replaces the one of 2018, as the ACC reports. jacc.org, ahajournals.org and professional.heart.org answered 403 to the program; no copy was found at Europe PMC."
+  },
+  {
+   "measure_id": "triglycerides",
+   "region": "US",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "United States official body list of laboratory critical values (CAP, CLSI GP47, Joint Commission NPSG.02.03.01)",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The web search found no official body of the United States that publishes numbers: the Joint Commission lets each organisation define its critical values; the lists found are of single hospitals and of a survey (Kost). None of these pages was read by the program."
+  },
+  {
+   "measure_id": "hdl-cholesterol",
+   "region": "US",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "Europe PMC, open access articles",
+     "words": "title 'reference interval(s)', 'reference range(s)', 'reference limits' or 'reference values'; the marker in title or abstract; 'United States' or NHANES in title or abstract",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "No open study of the United States found (0 results). Lim 2015 (PMC4578165, reference intervals by race and ethnicity from NHANES 2011-2012) is not in the open access set: Europe PMC gave no full text (error 500) and ncbi.nlm.nih.gov shows a check for browsers."
+  },
+  {
+   "measure_id": "hdl-cholesterol",
+   "region": "US",
+   "kind": "therapeutic_target",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "site of the NHLBI, executive summary of ATP III",
+     "words": "pages 12 to 14, 26 and 28 were read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "ATP III classes HDL cholesterol and gives no goal for it in the pages read."
+  },
+  {
+   "measure_id": "hdl-cholesterol",
+   "region": "US",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "United States official body list of laboratory critical values (CAP, CLSI GP47, Joint Commission NPSG.02.03.01)",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The web search found no official body of the United States that publishes numbers: the Joint Commission lets each organisation define its critical values; the lists found are of single hospitals and of a survey (Kost). None of these pages was read by the program."
+  },
+  {
+   "measure_id": "hba1c",
+   "region": "US",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "Europe PMC, open access articles",
+     "words": "title 'reference interval(s)', 'reference range(s)', 'reference limits' or 'reference values'; the marker in title or abstract; 'United States' or NHANES in title or abstract",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "No open study of the United States found (0 results)."
+  },
+  {
+   "measure_id": "hba1c",
+   "region": "US",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "United States official body list of laboratory critical values (CAP, CLSI GP47, Joint Commission NPSG.02.03.01)",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The web search found no official body of the United States that publishes numbers: the Joint Commission lets each organisation define its critical values; the lists found are of single hospitals and of a survey (Kost). None of these pages was read by the program."
+  },
+  {
+   "measure_id": "fasting-glucose",
+   "region": "US",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "Europe PMC, open access articles",
+     "words": "title 'reference interval(s)', 'reference range(s)', 'reference limits' or 'reference values'; the marker in title or abstract; 'United States' or NHANES in title or abstract",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "No open study of the United States found (0 results). Lim 2015 (PMC4578165, reference intervals by race and ethnicity from NHANES 2011-2012) is not in the open access set: Europe PMC gave no full text (error 500) and ncbi.nlm.nih.gov shows a check for browsers."
+  },
+  {
+   "measure_id": "fasting-glucose",
+   "region": "US",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "United States official body list of laboratory critical values (CAP, CLSI GP47, Joint Commission NPSG.02.03.01)",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The web search found no official body of the United States that publishes numbers: the Joint Commission lets each organisation define its critical values; the lists found are of single hospitals and of a survey (Kost). None of these pages was read by the program."
+  },
+  {
+   "measure_id": "fasting-insulin",
+   "region": "US",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "Europe PMC, open access articles",
+     "words": "title 'reference interval(s)', 'reference range(s)', 'reference limits' or 'reference values'; the marker in title or abstract; 'United States' or NHANES in title or abstract",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "No open study of the United States found (0 results)."
+  },
+  {
+   "measure_id": "fasting-insulin",
+   "region": "US",
+   "kind": "decision_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "site of the American Diabetes Association, page on diagnosis; site of the US Preventive Services Task Force, statement of 2021",
+     "words": "the pages were read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "Neither page gives a limit for fasting insulin. No other body of the United States was searched for this marker."
+  },
+  {
+   "measure_id": "fasting-insulin",
+   "region": "US",
+   "kind": "therapeutic_target",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "site of the American Diabetes Association, page 'checking your blood sugar'",
+     "words": "the page was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The page gives no goal for insulin. No guideline of the United States with a goal for this marker was looked for beyond the documents named in the other searches of this region."
+  },
+  {
+   "measure_id": "fasting-insulin",
+   "region": "US",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "United States official body list of laboratory critical values (CAP, CLSI GP47, Joint Commission NPSG.02.03.01)",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The web search found no official body of the United States that publishes numbers: the Joint Commission lets each organisation define its critical values; the lists found are of single hospitals and of a survey (Kost). None of these pages was read by the program."
+  },
+  {
+   "measure_id": "hs-crp",
+   "region": "US",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "Europe PMC, open access articles",
+     "words": "title 'reference interval(s)', 'reference range(s)', 'reference limits' or 'reference values'; the marker in title or abstract; 'United States' or NHANES in title or abstract",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "No open study of the United States found (0 results)."
+  },
+  {
+   "measure_id": "hs-crp",
+   "region": "US",
+   "kind": "decision_limit",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "ahajournals.org",
+     "words": "AHA/CDC scientific statement 2003, markers of inflammation and cardiovascular disease",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "medlineplus.gov, page on the C-reactive protein test",
+     "words": "reachable; it is a secondary page and was not used",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The AHA/CDC statement of 2003 (Pearson, Circulation, https://www.ahajournals.org/doi/10.1161/01.CIR.0000052939.59093.45) answered 403 to the program; cdc.gov answered 403 to the program; the ACC/AHA guideline of 2026 could not be read either."
+  },
+  {
+   "measure_id": "hs-crp",
+   "region": "US",
+   "kind": "therapeutic_target",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "ahajournals.org",
+     "words": "AHA/CDC scientific statement 2003",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "No document with a goal for hs-CRP is known to us; the statement of 2003 was not reachable."
+  },
+  {
+   "measure_id": "hs-crp",
+   "region": "US",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "United States official body list of laboratory critical values (CAP, CLSI GP47, Joint Commission NPSG.02.03.01)",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The web search found no official body of the United States that publishes numbers: the Joint Commission lets each organisation define its critical values; the lists found are of single hospitals and of a survey (Kost). None of these pages was read by the program."
+  },
+  {
+   "measure_id": "egfr",
+   "region": "US",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "Europe PMC, open access articles",
+     "words": "title 'reference interval(s)', 'reference range(s)', 'reference limits' or 'reference values'; the marker in title or abstract; 'United States' or NHANES in title or abstract",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "No open study of the United States found (0 results). The page of the National Kidney Foundation on eGFR gives an average eGFR by age without a unit and without saying how it was measured: not written."
+  },
+  {
+   "measure_id": "egfr",
+   "region": "US",
+   "kind": "therapeutic_target",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "sites of the NIDDK and of the National Kidney Foundation, pages on GFR",
+     "words": "the pages were read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The pages give no goal for eGFR."
+  },
+  {
+   "measure_id": "egfr",
+   "region": "US",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "United States official body list of laboratory critical values (CAP, CLSI GP47, Joint Commission NPSG.02.03.01)",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The web search found no official body of the United States that publishes numbers: the Joint Commission lets each organisation define its critical values; the lists found are of single hospitals and of a survey (Kost). None of these pages was read by the program."
+  },
+  {
+   "measure_id": "uacr",
+   "region": "US",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "Europe PMC, open access articles",
+     "words": "title 'reference interval(s)', 'reference range(s)', 'reference limits' or 'reference values'; the marker in title or abstract; 'United States' or NHANES in title or abstract",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "No open study of the United States found (0 results)."
+  },
+  {
+   "measure_id": "uacr",
+   "region": "US",
+   "kind": "therapeutic_target",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "site of the National Kidney Foundation, page on uACR",
+     "words": "the page was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The page calls a uACR lower than 30 mg/g 'normal' or 'at goal'; it is stored as a decision limit, not as a goal of treatment."
+  },
+  {
+   "measure_id": "uacr",
+   "region": "US",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "United States official body list of laboratory critical values (CAP, CLSI GP47, Joint Commission NPSG.02.03.01)",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The web search found no official body of the United States that publishes numbers: the Joint Commission lets each organisation define its critical values; the lists found are of single hospitals and of a survey (Kost). None of these pages was read by the program."
+  },
+  {
+   "measure_id": "alt",
+   "region": "US",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "Europe PMC, open access articles",
+     "words": "title 'reference interval(s)', 'reference range(s)', 'reference limits' or 'reference values'; the marker in title or abstract; 'United States' or NHANES in title or abstract",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The one result is on another subject (reference intervals and gender-affirming hormones). Lim 2015 (PMC4578165, reference intervals by race and ethnicity from NHANES 2011-2012) is not in the open access set: Europe PMC gave no full text (error 500) and ncbi.nlm.nih.gov shows a check for browsers."
+  },
+  {
+   "measure_id": "alt",
+   "region": "US",
+   "kind": "therapeutic_target",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "site of the American College of Gastroenterology, guideline summary of 2017",
+     "words": "the summary was searched for ALT",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The summary gives no goal."
+  },
+  {
+   "measure_id": "alt",
+   "region": "US",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "United States official body list of laboratory critical values (CAP, CLSI GP47, Joint Commission NPSG.02.03.01)",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The web search found no official body of the United States that publishes numbers: the Joint Commission lets each organisation define its critical values; the lists found are of single hospitals and of a survey (Kost). None of these pages was read by the program."
+  },
+  {
+   "measure_id": "ggt",
+   "region": "US",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "Europe PMC, open access articles",
+     "words": "title 'reference interval(s)', 'reference range(s)', 'reference limits' or 'reference values'; the marker in title or abstract; 'United States' or NHANES in title or abstract",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "No open study of the United States found (0 results). Lim 2015 (PMC4578165, reference intervals by race and ethnicity from NHANES 2011-2012) is not in the open access set: Europe PMC gave no full text (error 500) and ncbi.nlm.nih.gov shows a check for browsers."
+  },
+  {
+   "measure_id": "ggt",
+   "region": "US",
+   "kind": "decision_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "site of the American College of Gastroenterology, guideline summary of 2017",
+     "words": "the summary was searched for GGT",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "Recommendation 13 names GGT and gives no value."
+  },
+  {
+   "measure_id": "ggt",
+   "region": "US",
+   "kind": "therapeutic_target",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "site of the American College of Gastroenterology, guideline summary of 2017",
+     "words": "the summary was searched for GGT",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "No goal."
+  },
+  {
+   "measure_id": "ggt",
+   "region": "US",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "United States official body list of laboratory critical values (CAP, CLSI GP47, Joint Commission NPSG.02.03.01)",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The web search found no official body of the United States that publishes numbers: the Joint Commission lets each organisation define its critical values; the lists found are of single hospitals and of a survey (Kost). None of these pages was read by the program."
+  },
+  {
+   "measure_id": "albumin",
+   "region": "US",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "Europe PMC, open access articles",
+     "words": "title 'reference interval(s)', 'reference range(s)', 'reference limits' or 'reference values'; the marker in title or abstract; 'United States' or NHANES in title or abstract",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The one result (PMC8142683, 152 biomarker reference intervals and mortality in a survey of the United States) was not read: a lead. Lim 2015 (PMC4578165, reference intervals by race and ethnicity from NHANES 2011-2012) is not in the open access set: Europe PMC gave no full text (error 500) and ncbi.nlm.nih.gov shows a check for browsers."
+  },
+  {
+   "measure_id": "albumin",
+   "region": "US",
+   "kind": "decision_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "Europe PMC, open access articles",
+     "words": "title 'reference interval(s)', 'reference range(s)', 'reference limits' or 'reference values'; the marker in title or abstract; 'United States' or NHANES in title or abstract",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "No guideline of the United States with a limit for serum albumin was searched by name: this search is weak."
+  },
+  {
+   "measure_id": "albumin",
+   "region": "US",
+   "kind": "therapeutic_target",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "Europe PMC, open access articles",
+     "words": "title 'reference interval(s)', 'reference range(s)', 'reference limits' or 'reference values'; the marker in title or abstract; 'United States' or NHANES in title or abstract",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "No guideline of the United States with a goal for this marker was looked for beyond the documents named in the other searches of this region."
+  },
+  {
+   "measure_id": "albumin",
+   "region": "US",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "United States official body list of laboratory critical values (CAP, CLSI GP47, Joint Commission NPSG.02.03.01)",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The web search found no official body of the United States that publishes numbers: the Joint Commission lets each organisation define its critical values; the lists found are of single hospitals and of a survey (Kost). None of these pages was read by the program."
+  },
+  {
+   "measure_id": "hemoglobin",
+   "region": "US",
+   "kind": "reference_interval",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "Europe PMC, open access articles",
+     "words": "title 'reference interval(s)', 'reference range(s)', 'reference limits' or 'reference values'; the marker in title or abstract; 'United States' or NHANES in title or abstract",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "cdc.gov (Vital and Health Statistics series 11 number 247, https://www.cdc.gov/nchs/data/series/sr_11/sr11_247.pdf) answered 403 to the program",
+     "words": "reference data of NHANES III",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The reference data of NHANES III for haematology and iron (Vital and Health Statistics 11(247)) are known and not reachable. Of the 8 results, PMC6306047 ('Establishing Pediatric and Adult RBC Reference Intervals With NHANES Data Using Piecewise Regression', 2019) was not read: a lead. Lim 2015 (PMC4578165, reference intervals by race and ethnicity from NHANES 2011-2012) is not in the open access set: Europe PMC gave no full text (error 500) and ncbi.nlm.nih.gov shows a check for browsers."
+  },
+  {
+   "measure_id": "hemoglobin",
+   "region": "US",
+   "kind": "decision_limit",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "cdc.gov",
+     "words": "criteria for anemia",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "cdc.gov answered 403 to the program. No other body of the United States was searched."
+  },
+  {
+   "measure_id": "hemoglobin",
+   "region": "US",
+   "kind": "therapeutic_target",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "Europe PMC, open access articles",
+     "words": "title 'reference interval(s)', 'reference range(s)', 'reference limits' or 'reference values'; the marker in title or abstract; 'United States' or NHANES in title or abstract",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "No guideline of the United States with a goal for this marker was looked for beyond the documents named in the other searches of this region."
+  },
+  {
+   "measure_id": "hemoglobin",
+   "region": "US",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "United States official body list of laboratory critical values (CAP, CLSI GP47, Joint Commission NPSG.02.03.01)",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The web search found no official body of the United States that publishes numbers: the Joint Commission lets each organisation define its critical values; the lists found are of single hospitals and of a survey (Kost). None of these pages was read by the program."
+  },
+  {
+   "measure_id": "rdw",
+   "region": "US",
+   "kind": "reference_interval",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "Europe PMC, open access articles",
+     "words": "title 'reference interval(s)', 'reference range(s)', 'reference limits' or 'reference values'; the marker in title or abstract; 'United States' or NHANES in title or abstract",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "cdc.gov (Vital and Health Statistics series 11 number 247, https://www.cdc.gov/nchs/data/series/sr_11/sr11_247.pdf) answered 403 to the program",
+     "words": "reference data of NHANES III",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "wwwn.cdc.gov, NHANES 2017-2018, documentation of the file CBC_J",
+     "words": "'reference range' and 'reference interval' were looked for",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The reference data of NHANES III for haematology and iron (Vital and Health Statistics 11(247)) are known and not reachable. Of the 3 results, PMC6306047 and PMC13238249 ('Reference Range of Red Cell Distribution Width-to-Albumin Ratio in Healthy US Adults', 2026, a ratio and not RDW) were not read. The documentation of NHANES for the blood count of 2017-2018 (wwwn.cdc.gov) was read and gives no reference interval."
+  },
+  {
+   "measure_id": "rdw",
+   "region": "US",
+   "kind": "decision_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "Europe PMC, open access articles",
+     "words": "title 'reference interval(s)', 'reference range(s)', 'reference limits' or 'reference values'; the marker in title or abstract; 'United States' or NHANES in title or abstract",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "No guideline of the United States with a limit for RDW is known to us."
+  },
+  {
+   "measure_id": "rdw",
+   "region": "US",
+   "kind": "therapeutic_target",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "Europe PMC, open access articles",
+     "words": "title 'reference interval(s)', 'reference range(s)', 'reference limits' or 'reference values'; the marker in title or abstract; 'United States' or NHANES in title or abstract",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "No guideline of the United States with a goal for this marker was looked for beyond the documents named in the other searches of this region."
+  },
+  {
+   "measure_id": "rdw",
+   "region": "US",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "United States official body list of laboratory critical values (CAP, CLSI GP47, Joint Commission NPSG.02.03.01)",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The web search found no official body of the United States that publishes numbers: the Joint Commission lets each organisation define its critical values; the lists found are of single hospitals and of a survey (Kost). None of these pages was read by the program."
+  },
+  {
+   "measure_id": "white-blood-cells",
+   "region": "US",
+   "kind": "reference_interval",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "Europe PMC, open access articles",
+     "words": "title 'reference interval(s)', 'reference range(s)', 'reference limits' or 'reference values'; the marker in title or abstract; 'United States' or NHANES in title or abstract",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "cdc.gov (Vital and Health Statistics series 11 number 247, https://www.cdc.gov/nchs/data/series/sr_11/sr11_247.pdf) answered 403 to the program",
+     "words": "reference data of NHANES III",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The reference data of NHANES III for haematology and iron (Vital and Health Statistics 11(247)) are known and not reachable. No open study found (0 results). Lim 2015 (PMC4578165, reference intervals by race and ethnicity from NHANES 2011-2012) is not in the open access set: Europe PMC gave no full text (error 500) and ncbi.nlm.nih.gov shows a check for browsers."
+  },
+  {
+   "measure_id": "white-blood-cells",
+   "region": "US",
+   "kind": "decision_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "Europe PMC, open access articles",
+     "words": "title 'reference interval(s)', 'reference range(s)', 'reference limits' or 'reference values'; the marker in title or abstract; 'United States' or NHANES in title or abstract",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "No guideline of the United States with a limit for the white cell count was searched by name: this search is weak."
+  },
+  {
+   "measure_id": "white-blood-cells",
+   "region": "US",
+   "kind": "therapeutic_target",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "Europe PMC, open access articles",
+     "words": "title 'reference interval(s)', 'reference range(s)', 'reference limits' or 'reference values'; the marker in title or abstract; 'United States' or NHANES in title or abstract",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "No guideline of the United States with a goal for this marker was looked for beyond the documents named in the other searches of this region."
+  },
+  {
+   "measure_id": "white-blood-cells",
+   "region": "US",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "United States official body list of laboratory critical values (CAP, CLSI GP47, Joint Commission NPSG.02.03.01)",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The web search found no official body of the United States that publishes numbers: the Joint Commission lets each organisation define its critical values; the lists found are of single hospitals and of a survey (Kost). None of these pages was read by the program."
+  },
+  {
+   "measure_id": "ferritin",
+   "region": "US",
+   "kind": "reference_interval",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "Europe PMC, open access articles",
+     "words": "title 'reference interval(s)', 'reference range(s)', 'reference limits' or 'reference values'; the marker in title or abstract; 'United States' or NHANES in title or abstract",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "cdc.gov (Vital and Health Statistics series 11 number 247, https://www.cdc.gov/nchs/data/series/sr_11/sr11_247.pdf) answered 403 to the program",
+     "words": "reference data of NHANES III",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The reference data of NHANES III for haematology and iron (Vital and Health Statistics 11(247)) are known and not reachable. No open study found (0 results)."
+  },
+  {
+   "measure_id": "ferritin",
+   "region": "US",
+   "kind": "decision_limit",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "cdc.gov",
+     "words": "ferritin, iron deficiency",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "cdc.gov answered 403 to the program. No other body of the United States was searched."
+  },
+  {
+   "measure_id": "ferritin",
+   "region": "US",
+   "kind": "therapeutic_target",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "Europe PMC, open access articles",
+     "words": "title 'reference interval(s)', 'reference range(s)', 'reference limits' or 'reference values'; the marker in title or abstract; 'United States' or NHANES in title or abstract",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "No guideline of the United States with a goal for this marker was looked for beyond the documents named in the other searches of this region."
+  },
+  {
+   "measure_id": "ferritin",
+   "region": "US",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "United States official body list of laboratory critical values (CAP, CLSI GP47, Joint Commission NPSG.02.03.01)",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The web search found no official body of the United States that publishes numbers: the Joint Commission lets each organisation define its critical values; the lists found are of single hospitals and of a survey (Kost). None of these pages was read by the program."
+  },
+  {
+   "measure_id": "tsh",
+   "region": "US",
+   "kind": "decision_limit",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "site of the American Thyroid Association, list of guidelines and page on thyroid function tests",
+     "words": "the pages were read",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, PMC4267409 (guidelines for the treatment of hypothyroidism, 2014)",
+     "words": "full text XML asked",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The page of the ATA on thyroid function tests gives no number for TSH. The guidelines of the ATA are in the journal Thyroid; the one of 2014 (PMC4267409, CC BY) gave no full text at Europe PMC (error 500) and ncbi.nlm.nih.gov shows a check for browsers. Hollowell 2002 (academic.oup.com) answered 403 to the program."
+  },
+  {
+   "measure_id": "tsh",
+   "region": "US",
+   "kind": "therapeutic_target",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "Europe PMC, PMC4267409 (guidelines for the treatment of hypothyroidism, 2014)",
+     "words": "full text XML asked",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The guideline of the ATA of 2014 on treatment could not be read (error 500 at Europe PMC)."
+  },
+  {
+   "measure_id": "tsh",
+   "region": "US",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "United States official body list of laboratory critical values (CAP, CLSI GP47, Joint Commission NPSG.02.03.01)",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The web search found no official body of the United States that publishes numbers: the Joint Commission lets each organisation define its critical values; the lists found are of single hospitals and of a survey (Kost). None of these pages was read by the program."
+  },
+  {
+   "measure_id": "vitamin-d",
+   "region": "US",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "Europe PMC, open access articles",
+     "words": "title 'reference interval(s)', 'reference range(s)', 'reference limits' or 'reference values'; the marker in title or abstract; 'United States' or NHANES in title or abstract",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "No open study of the United States found (0 results)."
+  },
+  {
+   "measure_id": "vitamin-d",
+   "region": "US",
+   "kind": "decision_limit",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "ods.od.nih.gov; nap.nationalacademies.org; www.nationalacademies.org; ncbi.nlm.nih.gov/books/NBK56070",
+     "words": "Dietary Reference Intakes for Calcium and Vitamin D (2011); vitamin D fact sheet for health professionals",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "site of the Endocrine Society, page of the guideline 'Vitamin D for the Prevention of Disease' (2024)",
+     "words": "the page was read; ng/mL, nmol/L and 'threshold' were looked for",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "ods.od.nih.gov answered 403 to the program (as before); nap.nationalacademies.org and www.nationalacademies.org answered 403 to the program; the copy of the report of 2011 at ncbi.nlm.nih.gov (NBK56070) shows a check for browsers. The guideline of the Endocrine Society of 2024 (academic.oup.com) answered 403 to the program; its page on endocrine.org was read: it replaces the guideline of 2011, suggests against routine testing of 25(OH)D in the general population and says that levels of 25(OH)D with a benefit 'have not been established': it gives no limit."
+  },
+  {
+   "measure_id": "vitamin-d",
+   "region": "US",
+   "kind": "therapeutic_target",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "site of the Endocrine Society, page of the guideline 'Vitamin D for the Prevention of Disease' (2024)",
+     "words": "the page was read; ng/mL, nmol/L and 'threshold' were looked for",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The guideline of 2024 gives no level of 25(OH)D to reach: 'levels that provide outcome-specific benefits have not been established in clinical trials'."
+  },
+  {
+   "measure_id": "vitamin-d",
+   "region": "US",
+   "kind": "critical_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "United States official body list of laboratory critical values (CAP, CLSI GP47, Joint Commission NPSG.02.03.01)",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The web search found no official body of the United States that publishes numbers: the Joint Commission lets each organisation define its critical values; the lists found are of single hospitals and of a survey (Kost). None of these pages was read by the program."
+  }
+ ],
+ "notes": {
+  "what this file is": "Searches of 2 January 2027 for the United States that ended without a file to read. It has no artifact and no rows. The searches that found rows are in the files of their sources.",
+  "how the program searched": "Every address was asked once with scripts/extract.py's own download (its name as a program, robots.txt respected). A site that answered 403 or showed a check for browsers was not asked again and not worked around.",
+  "Europe PMC": "One query for each marker on 2 January 2027, open access only: title 'reference interval(s)', 'reference range(s)', 'reference limits' or 'reference values'; the marker in title or abstract; 'United States' or NHANES in title or abstract. A second, narrower query (marker in the title) gave fewer results. The results were judged by their titles; none was read.",
+  "not reachable, by site": "403: cdc.gov, stacks.cdc.gov, ods.od.nih.gov, nap.nationalacademies.org, www.nationalacademies.org, diabetesjournals.org, ahajournals.org, jacc.org, professional.heart.org, www.heart.org, academic.oup.com, lipidjournal.com. Check for browsers: www.ncbi.nlm.nih.gov. Error 500 for the full text at Europe PMC: PMC4267409, PMC4578165, PMC10725812, PMC7403606 (not in the open access set). 404: the address of the NLA PDF on lipid.org and two addresses that were guesses (a NIDDK quick reference, the VA/DoD diabetes guideline).",
+  "leads not read": "PMC6306047 and PMC8142683 (open access, NHANES). Seven more FDA decision summaries of TSH assays. CLSI GP47 on critical values. The VA/DoD guidelines. The Endocrine Society guideline on hypertriglyceridemia. AACE guidelines.",
+  "critical limits": "One web search for all markers, not one for each."
+ }
+}

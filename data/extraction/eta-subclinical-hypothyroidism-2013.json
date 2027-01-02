@@ -1,0 +1,376 @@
+{
+ "source_id": "eta-subclinical-hypothyroidism-2013",
+ "artifact_id": "eta-subclinical-hypothyroidism-2013@0a3d0f3974f3",
+ "artifact": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3923601/",
+  "mirror_url": null,
+  "format": "html",
+  "stable": false,
+  "version_label": "PubMed Central, PMC3923601"
+ },
+ "source": {
+  "id": "eta-subclinical-hypothyroidism-2013",
+  "title": "2013 ETA Guideline: Management of Subclinical Hypothyroidism",
+  "issuer": "European Thyroid Association (ETA)",
+  "type": "guideline",
+  "voice": "official",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3923601/",
+  "doi": "10.1159/000356507",
+  "pmid": "24783053",
+  "published": "2013-11-27",
+  "status": "in_force",
+  "superseded_by": null,
+  "issuer_region": "EU",
+  "countries_of_collection": [],
+  "jurisdiction": [],
+  "independence_cluster": "eta-subclinical-hypothyroidism-2013",
+  "relations": [],
+  "rights": {
+   "licence": "Copyright © 2013 by S. Karger AG, Basel",
+   "redistribution": "facts_and_locator",
+   "quote_allowed": false,
+   "terms_url": "https://pmc.ncbi.nlm.nih.gov/about/copyright/",
+   "checked_on": "2027-01-02"
+  },
+  "disclosures": null,
+  "registry_id": null
+ },
+ "rows": [
+  {
+   "id": "tsh.eta-subclinical-hypothyroidism-2013.ri.general-adult-population",
+   "measure_id": "tsh",
+   "kind": "reference_interval",
+   "kind_source_label": "reference range for serum TSH in the general adult population",
+   "cohort_id": "eta-subclinical-hypothyroidism-2013:general-adult-population",
+   "stratum_id": "not-reported",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "reference range for serum TSH in the general adult population",
+    "column": null,
+    "pattern": "Although the reference range for serum TSH in the general adult population is between (?P<low>[0-9.]+) and (?P<high>[0-9.]+) (?P<unit>mU/l)"
+   }
+  },
+  {
+   "id": "tsh.eta-subclinical-hypothyroidism-2013.dl.mildly-increased",
+   "measure_id": "tsh",
+   "kind": "decision_limit",
+   "kind_source_label": "category of subclinical hypothyroidism according to the elevation in serum TSH level",
+   "cohort_id": "eta-subclinical-hypothyroidism-2013:adults",
+   "stratum_id": "adults",
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "context": [
+    {
+     "type": "condition",
+     "code": "thyroid-hormones-within-reference-range",
+     "words": "with circulating thyroxine (T4) and tri-iodothyronine (T3) concentrations within the population reference range",
+     "negated": false
+    }
+   ],
+   "high_included": true,
+   "stage": {
+    "name": "Subclinical hypothyroidism, mildly increased TSH",
+    "stage_kind": "band_of_a_scale",
+    "order": 1
+   },
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Recommendation 1, mildly increased TSH levels",
+    "column": null,
+    "pattern": "Recommendations \\(1\\) There are two categories of SCH according to the elevation in serum TSH level: mildly increased TSH levels \\((?P<low>[0-9.]+)-(?P<high>[0-9.]+) (?P<unit>mU/l)\\), and more severely increased TSH value \\(>[0-9]+ mU/l\\)"
+   }
+  },
+  {
+   "id": "tsh.eta-subclinical-hypothyroidism-2013.dl.severely-increased",
+   "measure_id": "tsh",
+   "kind": "decision_limit",
+   "kind_source_label": "category of subclinical hypothyroidism according to the elevation in serum TSH level",
+   "cohort_id": "eta-subclinical-hypothyroidism-2013:adults",
+   "stratum_id": "adults",
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "context": [
+    {
+     "type": "condition",
+     "code": "thyroid-hormones-within-reference-range",
+     "words": "with circulating thyroxine (T4) and tri-iodothyronine (T3) concentrations within the population reference range",
+     "negated": false
+    }
+   ],
+   "stage": {
+    "name": "Subclinical hypothyroidism, more severely increased TSH",
+    "stage_kind": "band_of_a_scale",
+    "order": 2
+   },
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Recommendation 1, more severely increased TSH value",
+    "column": null,
+    "pattern": "Recommendations \\(1\\) There are two categories of SCH according to the elevation in serum TSH level: mildly increased TSH levels \\([0-9.]+-[0-9.]+ mU/l\\), and more severely increased TSH value \\((?P<low_sign>>)(?P<low>[0-9.]+) (?P<unit>mU/l)\\)"
+   }
+  },
+  {
+   "id": "tsh.eta-subclinical-hypothyroidism-2013.tt.most-adults",
+   "measure_id": "tsh",
+   "kind": "therapeutic_target",
+   "kind_source_label": "the aim for most adults: a stable serum TSH in the lower half of the reference range",
+   "cohort_id": "eta-subclinical-hypothyroidism-2013:adults",
+   "stratum_id": "adults",
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "context": [
+    {
+     "type": "medicine",
+     "code": "levothyroxine",
+     "words": "after starting L-thyroxine therapy",
+     "negated": false
+    },
+    {
+     "type": "condition",
+     "code": "subclinical-hypothyroidism",
+     "words": "treatment of subclinical hypothyroidism (SCH)",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Recommendation 20, the aim for most adults, serum TSH",
+    "column": null,
+    "pattern": "The aim for most adults should be to reach a stable serum TSH in the lower half of the reference range \\((?P<low>[0-9.]+)-(?P<high>[0-9.]+) (?P<unit>mU/l)\\)\\. 2W \\(21\\)"
+   }
+  },
+  {
+   "id": "tsh.eta-subclinical-hypothyroidism-2013.tt.older-patients",
+   "measure_id": "tsh",
+   "kind": "therapeutic_target",
+   "kind_source_label": "a higher treatment target for serum TSH, acceptable for older patients",
+   "cohort_id": "eta-subclinical-hypothyroidism-2013:adults",
+   "stratum_id": "adults",
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "context": [
+    {
+     "type": "medicine",
+     "code": "levothyroxine",
+     "words": "after starting L-thyroxine therapy",
+     "negated": false
+    },
+    {
+     "type": "condition",
+     "code": "subclinical-hypothyroidism",
+     "words": "treatment of subclinical hypothyroidism (SCH)",
+     "negated": false
+    },
+    {
+     "type": "state",
+     "code": "older-patients",
+     "words": "older patients (>70-75 years)",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Recommendation 22, older patients, treatment target for serum TSH",
+    "column": null,
+    "pattern": "\\(22\\) For older patients \\(>70-75 years\\), a higher treatment target for serum TSH \\(around (?P<low>[0-9.]+)-(?P<high>[0-9.]+) (?P<unit>mU/l)\\) is acceptable"
+   }
+  }
+ ],
+ "cohorts": [
+  {
+   "id": "eta-subclinical-hypothyroidism-2013:adults",
+   "source_id": "eta-subclinical-hypothyroidism-2013",
+   "label": "Adults: the guideline says that it is on the management of subclinical hypothyroidism in adults, and that children and pregnancy are not covered. No age in years",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_applicable",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "not_reported",
+   "specimen": "serum",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "adults",
+     "sex": "all",
+     "age": {
+      "printed": {
+       "locator": {
+        "type": "html_text",
+        "page": null,
+        "table": null,
+        "row": "guidelines on the management of SCH in adults",
+        "column": null,
+        "pattern": "with the aim of drawing up guidelines on the management of SCH in (?P<value>[a-z]+)\\. A specific guideline"
+       },
+       "as": "text"
+      }
+     },
+     "n": null
+    }
+   ]
+  },
+  {
+   "id": "eta-subclinical-hypothyroidism-2013:general-adult-population",
+   "source_id": "eta-subclinical-hypothyroidism-2013",
+   "label": "'The general adult population', as the sentence on the reference range says. No sex, no age in years, no study is named at that place",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_applicable",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "not_reported",
+   "specimen": "serum",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "not-reported",
+     "sex": "not_reported",
+     "age": "not_reported",
+     "n": null
+    }
+   ]
+  }
+ ],
+ "proofs": [
+  {
+   "what": "the guideline is for adults",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "guidelines on the management of SCH in adults",
+    "column": null,
+    "pattern": "with the aim of drawing up guidelines on the management of SCH in adults\\. A specific guideline on the management of SCH in children and in pregnancy will be prepared separately"
+   }
+  },
+  {
+   "what": "definition of subclinical hypothyroidism",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Subclinical hypothyroidism (SCH) is defined",
+    "column": null,
+    "pattern": "Subclinical hypothyroidism \\(SCH\\) is defined as a state of increased serum thyroid-stimulating hormone \\(TSH\\) levels, with circulating thyroxine \\(T 4 \\) and tri-iodothyronine \\(T 3 \\) concentrations within the population reference range"
+   }
+  },
+  {
+   "what": "the aim holds under L-thyroxine",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "re-checked 2 months after starting L-thyroxine therapy",
+    "column": null,
+    "pattern": "\\(20\\) The serum TSH should be re-checked 2 months after starting L -thyroxine therapy"
+   }
+  },
+  {
+   "what": "another lower half in the running text",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "lower half of the reference range (0.3-2.5 mU/l)",
+    "column": null,
+    "pattern": "aiming for a serum TSH in the lower half of the reference range \\([0-9.]+-[0-9.]+ mU/l\\) \\[ 17 \\]"
+   }
+  },
+  {
+   "what": "rights",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Copyright by S. Karger AG, Basel",
+    "column": null,
+    "pattern": "Copyright © 2013 by S\\. Karger AG, Basel"
+   }
+  }
+ ],
+ "searches": [
+  {
+   "measure_id": "tsh",
+   "region": "EU",
+   "kind": "reference_interval",
+   "result": "found",
+   "searched": [
+    {
+     "where": "PubMed Central, page of PMC3923601, section on diagnosis",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "tsh",
+   "region": "EU",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "PubMed Central, page of PMC3923601, recommendation 1",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "tsh",
+   "region": "EU",
+   "kind": "therapeutic_target",
+   "result": "found",
+   "searched": [
+    {
+     "where": "PubMed Central, page of PMC3923601, recommendations 20 and 22",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  }
+ ],
+ "notes": {
+  "in force": "The list of guidelines on the site of the European Thyroid Association (eurothyroid.com/guidelines/eta_guidelines.html), read on 2027-01-02, still shows this guideline, and shows no later guideline of the association on the same subject. That is the ground for status in_force; the association does not print the words 'in force'.",
+  "file": "The page of PubMed Central is read (its robots.txt allows /articles/). The full text XML of Europe PMC is not given for this article (answer 500: it is not in the open access subset). A web page can change its bytes: stable is false.",
+  "rights": "Copyright 2013 S. Karger AG, free to read at PubMed Central, no open licence found on the page: numbers and locator only.",
+  "people": "The guideline says that it is for adults and does not cover children and pregnancy. It gives no age in years: age is not_reported, because a record cannot say 'adult' without a number. One value for adults without a sex is sex all with the reason SEX_NOT_SPLIT_BY_SOURCE (DECISIONS D-26).",
+  "reference range": "The sentence 'the reference range for serum TSH in the general adult population is between 0.4 and 4.0 mU/l' is a statement of the guideline, with no study named at that place. It is written as reference_interval with sex and age not_reported and 'between' read as bounds whose inclusion is unknown. It is not a measured interval of this source.",
+  "two lower halves": "Recommendation 20 and the abstract print the lower half of the reference range as 0.4-2.5 mU/l; the running text of the section on treatment prints 0.3-2.5 mU/l with reference 17. The row keeps the recommendation; the other wording is a proof.",
+  "older patients": "Recommendation 22 prints '>70-75 years' and 'around 1-5 mU/l'. The age has two numbers, so it is not written as an age bound: it is a context with the words of the source. 'around' is not a sign: the inclusion of the ends is unknown.",
+  "steps": "stage_kind is band_of_a_scale: the guideline names two categories by the level of TSH. 4.0-10.0 next to >10: the upper end is inside; the lower end is not stated.",
+  "unit": "mU/l as printed.",
+  "age": "The document prints this word and gives no age in numbers. The word is stored as printed and is read at its place in the file (DECISIONS D-30); no number is put in its place."
+ }
+}

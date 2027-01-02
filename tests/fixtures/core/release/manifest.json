@@ -1,6 +1,6 @@
 {
  "release": "0.0.0-invented",
- "schema_version": "73f19a47484a",
+ "schema_version": "9606a7bdc2c1",
  "rules_version": "0.0-invented",
  "rules_sha256": "a0682da2255103dab9543fc3a32c86cd3268deeac01cf1792e2a4ec62cf2436f",
  "inputs": [
@@ -10,7 +10,7 @@
   },
   {
    "path": "build/decisions.jsonl",
-   "sha256": "b3c363f91d9c930fef33e5fc98626da52fa2c4f7924c7c25b212674a98dc3c34"
+   "sha256": "5d962711258d0d492ab328ca0e990446a3a5d494319c1eca68a978921359a52d"
   },
   {
    "path": "build/runs.jsonl",
@@ -45,10 +45,6 @@
    "sha256": "011f8df5035532a3bba7f4504ee8f6da943f41d4fd3b695bb0c06c77019b9ae7"
   },
   {
-   "path": "data/signoffs.jsonl",
-   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "path": "data/sources/invented.jsonl",
    "sha256": "eb1ac8275048113c686a47244e0207d726287e10dd724cc93d38a05ff2113518"
   },
@@ -61,8 +57,12 @@
    "sha256": "1a5e0c4089ba660416b847bec4edaaaef31ef34ba35f80647baf282c09970d4f"
   },
   {
+   "path": "schema/audit.schema.json",
+   "sha256": "c735b8751ed041ceef7925b9c6d62eaaa4fda98f757d50cfbefc81dbbe9d5485"
+  },
+  {
    "path": "schema/biohackit_export.schema.json",
-   "sha256": "85bedbeccf056dfb191b874a8cd531f68587acbd945623d11755e898954a611b"
+   "sha256": "46635dc987185935a07407a58f3d5f71424bcda8eb38d2d9b2f9978fd9274a4f"
   },
   {
    "path": "schema/change.schema.json",
@@ -70,15 +70,15 @@
   },
   {
    "path": "schema/cohort.schema.json",
-   "sha256": "969e605ec90b1074a5331b5dc7a2795682fb4cff57e605c759b71b2124a26793"
+   "sha256": "9733cd491308529d094f7d9d75ba959b3d07e03f5f7fab7b4152ba5e164e4418"
   },
   {
    "path": "schema/decision.schema.json",
-   "sha256": "1b6b863c9453619b6acbce0899d4ccf20f7db3343d7ea8a6c8293a60132949fc"
+   "sha256": "c8409158a3c8d7b0e7e285b037006454dbac13bc8795642aa82ad8d5dcefc59d"
   },
   {
    "path": "schema/evidence.schema.json",
-   "sha256": "3fc0c1f671514fa3d39f693eefbd2e0a1e3bc474cc3c12dc91b1cc5a566b7b63"
+   "sha256": "cb9ce88081a82023581b3efee7300f08f428388f0f6f13f3d99828a1c5a0a737"
   },
   {
    "path": "schema/measure.schema.json",
@@ -90,7 +90,7 @@
   },
   {
    "path": "schema/source.schema.json",
-   "sha256": "5f0410c508471b358178ad7d43107c0d610645d8c7fbc3229f32ed2870a7873f"
+   "sha256": "5f261e4e99df318848a6a765faee7c3b2ee13c74835e8e73243a6385441afa56"
   },
   {
    "path": "schema/statistical_run.schema.json",
@@ -136,7 +136,7 @@
   {
    "name": "decision",
    "rows": 11,
-   "digest": "98680ac995c79aac8682d95dd4a15e7a7f7b271f28efd9be280568eab13f9384"
+   "digest": "8a200841e560fcfcabdaff1d7c167ae703b4fe5c2de99fb589db345ede69050f"
   },
   {
    "name": "candidate",
@@ -151,7 +151,7 @@
   {
    "name": "manifest",
    "rows": 27,
-   "digest": "c3ab2f21dee909b1e9c099e248be1f48a2785c4ccc25f477b2e59c433684e40a"
+   "digest": "422eafb7ec3a4febc831c58be5e3d62d9059f4da99c8debd3b292135de5bd8b9"
   }
  ],
  "files": [
@@ -161,11 +161,11 @@
   },
   {
    "name": "decisions.csv",
-   "sha256": "1b7f84ffeb9702b41827e1acc199e2d49909af443026e7dfcad345f368b5d194"
+   "sha256": "57aebc7315e397bf0d0b392c79d7a6ec5913d56b63293678c3cbd36e37dff374"
   },
   {
    "name": "decisions.jsonl",
-   "sha256": "b3c363f91d9c930fef33e5fc98626da52fa2c4f7924c7c25b212674a98dc3c34"
+   "sha256": "5d962711258d0d492ab328ca0e990446a3a5d494319c1eca68a978921359a52d"
   },
   {
    "name": "evidence.csv",

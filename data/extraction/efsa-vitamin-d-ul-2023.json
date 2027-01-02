@@ -1,0 +1,159 @@
+{
+ "source_id": "efsa-vitamin-d-ul-2023",
+ "artifact_id": "efsa-vitamin-d-ul-2023@0da5c9702f7b",
+ "artifact": {
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10407748/fullTextXML",
+  "mirror_url": null,
+  "format": "xml",
+  "stable": true,
+  "version_label": "Europe PMC full text XML, PMC10407748"
+ },
+ "source": {
+  "id": "efsa-vitamin-d-ul-2023",
+  "title": "Scientific opinion on the tolerable upper intake level for vitamin D, including the derivation of a conversion factor for calcidiol monohydrate",
+  "issuer": "European Food Safety Authority (EFSA), Panel on Nutrition, Novel Foods and Food Allergens (NDA)",
+  "type": "guideline",
+  "voice": "official",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10407748/",
+  "doi": "10.2903/j.efsa.2023.8145",
+  "pmid": "37560437",
+  "published": "2023-08-08",
+  "status": "in_force",
+  "superseded_by": null,
+  "issuer_region": "EU",
+  "countries_of_collection": [],
+  "jurisdiction": [],
+  "independence_cluster": "efsa-vitamin-d",
+  "relations": [
+   {
+    "type": "summary_of",
+    "target": "efsa-vitamin-d-drv-2016"
+   }
+  ],
+  "rights": {
+   "licence": "CC-BY-ND-4.0",
+   "redistribution": "facts_and_locator",
+   "quote_allowed": false,
+   "terms_url": "https://creativecommons.org/licenses/by-nd/4.0/",
+   "checked_on": "2027-01-02"
+  },
+  "disclosures": null,
+  "registry_id": null
+ },
+ "cohorts": [
+  {
+   "id": "efsa-vitamin-d-ul-2023:all-age-and-sex-groups",
+   "source_id": "efsa-vitamin-d-ul-2023",
+   "label": "Adults, infants and children, and pregnant women, as the sentence says; the target value is said to hold for all age and sex groups. No people were measured for it",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_applicable",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "not_reported",
+   "specimen": "serum",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "all",
+     "sex": "all",
+     "age": "all",
+     "n": null
+    }
+   ]
+  }
+ ],
+ "rows": [
+  {
+   "id": "vitamin-d.efsa-vitamin-d-ul-2023.dl.below-50",
+   "measure_id": "vitamin-d",
+   "kind": "decision_limit",
+   "kind_source_label": "serum 25(OH)D concentration below which there is evidence for an increased risk of adverse musculoskeletal health outcomes",
+   "cohort_id": "efsa-vitamin-d-ul-2023:all-age-and-sex-groups",
+   "stratum_id": "all",
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "stage": {
+    "name": "Increased risk of adverse musculoskeletal health outcomes",
+    "stage_kind": "risk_of_disease",
+    "order": 1
+   },
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "serum 25(OH)D concentrations, increased risk of adverse musculoskeletal health outcomes",
+    "column": null,
+    "pattern": "The Panel considered that at serum 25\\(OH\\)D concentrations (?P<high_sign>below) (?P<high>[0-9.]+) (?P<unit>nmol/L), there is evidence for an increased risk of adverse musculoskeletal health outcomes for adults, infants and children"
+   }
+  }
+ ],
+ "proofs": [
+  {
+   "what": "target value for all age and sex groups",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "a suitable target value for all age and sex groups",
+    "column": null,
+    "pattern": "to achieve a serum 25\\(OH\\)D concentration of [0-9]+ nmol/L is a suitable target value for all age and sex groups"
+   }
+  },
+  {
+   "what": "the sentence reports the opinion of 2016 on dietary reference values",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "EFSA derived dietary reference values (DRVs) for vitamin D",
+    "column": null,
+    "pattern": "EFSA derived dietary reference values \\(DRVs\\) for vitamin D for the European population \\(EFSA NDA Panel, 2016 \\)"
+   }
+  },
+  {
+   "what": "plasma or serum, called serum",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "plasma or serum 25(OH)D concentrations",
+    "column": null,
+    "pattern": "plasma or serum 25\\(OH\\)D concentrations \\(referred to as serum concentrations hereafter for simplicity\\)"
+   }
+  }
+ ],
+ "searches": [
+  {
+   "measure_id": "vitamin-d",
+   "region": "EU",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "Europe PMC, full text XML of PMC10407748, section on earlier assessments of vitamin D by EFSA",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  }
+ ],
+ "notes": {
+  "what the sentence is": "The opinion of 2023 is on the upper intake level. The value of serum 25(OH)D is in its summary of the EFSA opinion of 2016 on dietary reference values (DOI 10.2903/j.efsa.2016.4547), which we could not fetch (the site of the EFSA Journal at Wiley answers 403 to programs, and Europe PMC does not hold it). So this row is EFSA's own later account of its conclusion of 2016, not the opinion of 2016 itself.",
+  "target value not written": "The next sentence says that a serum 25(OH)D concentration of 50 nmol/L is a suitable target value for all age and sex groups. It is one number without a sign: extract.py writes a bound only with its sign and has no way to write a point. It is a proof, not a row.",
+  "people": "'adults, infants and children' and pregnant women: age all, sex all with the reason SEX_NOT_SPLIT_BY_SOURCE (DECISIONS D-26).",
+  "kind": "decision_limit with a step 'increased risk': EFSA states evidence of risk below the value; it gives no advice to a person.",
+  "in force": "The opinion of 2023 is the latest EFSA opinion on the upper level of vitamin D that a title search of Europe PMC found on 2027-01-02.",
+  "not written": "The upper intake levels themselves are intakes in micrograms a day, not values of a blood test. The opinion was not read for a serum concentration linked with harm.",
+  "secondary document": "The row is EFSA's own later account of its opinion of 2016 (source efsa-vitamin-d-drv-2016), which could not be fetched: relation summary_of (DECISIONS D-31)."
+ }
+}

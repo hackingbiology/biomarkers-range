@@ -1,8 +1,8 @@
 {
- "schema_version": 1,
+ "schema_version": 5,
  "release": "0.0.0-invented",
  "rules_version": "2.0",
- "notice": "Not medical advice. A row says machine_verified when only a program checked it, and human_approved only when a person signed.",
+ "notice": "Not medical advice. Found and checked by a program in the original document. People review the method, not each value. A row says method_approved when a named person signed the version of the method that made it.",
  "loinc_notice": "This material contains content from LOINC (https://loinc.org), copyright Regenstrief Institute, Inc.",
  "panels": [
   {
@@ -26,6 +26,7 @@
    "age_from_included": true,
    "age_to": 65,
    "age_to_included": false,
+   "age_words": null,
    "low": "10.0",
    "low_included": true,
    "high": "20.0",
@@ -34,6 +35,7 @@
    "ucum": "mg/dL",
    "population": "Invented reference people of Standard A",
    "method": null,
+   "specimen": "serum",
    "context": [],
    "stage": null,
    "stated_by": null,
@@ -59,6 +61,12 @@
    "reasons": [
     "ONLY_ELIGIBLE_CLUSTER",
     "REVIEW_MISSING"
+   ],
+   "caveats": [
+    "AGE_COVERAGE_PARTIAL"
+   ],
+   "caveat_words": [
+    "The chosen set does not cover every age; the decision lists the ages it covers."
    ]
   }
  ],

@@ -206,7 +206,7 @@
   "age": {
    "type": "object",
    "additionalProperties": false,
-   "description": "An age band as the source gives it. state says which of the four cases holds; unknown is never read as all.",
+   "description": "An age band as the source gives it. state says which case holds: stated (numbers), all, a word that the document prints without a number (adults, children, older_persons: DECISIONS D-30; never turned into 18 or 65 here), not_reported, unknown. unknown is never read as all.",
    "required": [
     "state",
     "from",
@@ -220,6 +220,9 @@
      "enum": [
       "stated",
       "all",
+      "adults",
+      "children",
+      "older_persons",
       "not_reported",
       "unknown"
      ]

@@ -3,7 +3,7 @@
 Release 0.0.0-invented, rules 0.0-invented. Written by `scripts/export_biohackit.py`; the contract is [README](README.md).
 
 - Rows: 8, of 7 evidence rows.
-- Signed by a person (`human_approved`): 0 of 8.
+- Made with a method that a named person signed (`method_approved`): 0 of 8. People review the method, not each value.
 - Checked by a program only (`machine_verified`): 8 of 8.
 - Scopes without a row (abstentions): 5.
 

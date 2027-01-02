@@ -27,7 +27,7 @@ KINDS = {
     "evidence": ("evidence", ["evidence/**/*.jsonl"]),
     "searches": ("search", ["searches.jsonl"]),
     "scopes": ("scope", ["scopes.jsonl"]),
-    "signoffs": ("signoff", ["signoffs.jsonl"]),
+    "audits": ("audit", ["audits/*.jsonl"]),
 }
 # Shapes that have no file of their own: they are parts of the decision schema.
 # A scope line may also carry "not_applicable": validate.py checks that key.
@@ -174,11 +174,11 @@ def _ordered(value, node, root):
 
 
 def _sort_key(record):
-    """By id and revision; a signoff by its decision, a scope by its fields."""
-    name = record.get("id") or record.get("decision_id")
+    """By id and revision; an audit by its evidence row, field and words; a scope by its fields."""
+    name = record.get("id") or record.get("evidence_id")
     if name is None:
         name = ".".join(str(record.get(k, "")) for k in SCOPE_KEYS)
-    return (str(name), record.get("revision") or 0, str(record.get("content_sha256", "")))
+    return (str(name), record.get("revision") or 0, f"{record.get('field') or ''} {record.get('finding') or ''}")
 
 
 def canonical(records, schema_name=None):

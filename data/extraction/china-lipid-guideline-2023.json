@@ -1,0 +1,670 @@
+{
+ "source_id": "china-lipid-guideline-2023",
+ "artifact": {
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10498001/fullTextXML",
+  "mirror_url": null,
+  "format": "xml",
+  "stable": true,
+  "version_label": "Europe PMC full text XML, PMC10498001"
+ },
+ "source": {
+  "id": "china-lipid-guideline-2023",
+  "title": "2023 Chinese guideline for lipid management",
+  "issuer": "Joint committee of the Chinese guideline for lipid management; published in Frontiers in Pharmacology (Frontiers Media SA)",
+  "type": "guideline",
+  "voice": "official",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10498001/",
+  "doi": "10.3389/fphar.2023.1190934",
+  "pmid": "37711173",
+  "published": "2023-08-29",
+  "status": "unknown",
+  "superseded_by": null,
+  "issuer_region": "CN",
+  "countries_of_collection": [],
+  "jurisdiction": [
+   "CN"
+  ],
+  "independence_cluster": "china-lipid-guideline-2023",
+  "relations": [],
+  "rights": {
+   "licence": "CC-BY-4.0",
+   "redistribution": "open",
+   "quote_allowed": true,
+   "terms_url": "https://creativecommons.org/licenses/by/4.0/",
+   "checked_on": "2027-01-02"
+  },
+  "disclosures": null,
+  "registry_id": null
+ },
+ "cohorts": [
+  {
+   "id": "china-lipid-guideline-2023:low-risk",
+   "source_id": "china-lipid-guideline-2023",
+   "label": "The people table 2 speaks for: the low-risk population for primary prevention of ASCVD in China; lipids measured after a 12-hour fast, before any intervention",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_applicable",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "fasting",
+   "specimen": "not_reported",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "low-risk",
+     "sex": "all",
+     "age": "not_reported",
+     "n": null
+    }
+   ]
+  },
+  {
+   "id": "china-lipid-guideline-2023:risk-levels",
+   "source_id": "china-lipid-guideline-2023",
+   "label": "The people table 6 speaks for, by ASCVD risk level",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_applicable",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "not_reported",
+   "specimen": "not_reported",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "low-risk",
+     "sex": "all",
+     "age": "not_reported",
+     "n": null
+    },
+    {
+     "id": "medium-and-high-risk",
+     "sex": "all",
+     "age": "not_reported",
+     "n": null
+    },
+    {
+     "id": "very-high-risk",
+     "sex": "all",
+     "age": "not_reported",
+     "n": null
+    },
+    {
+     "id": "ultra-high-risk",
+     "sex": "all",
+     "age": "not_reported",
+     "n": null
+    }
+   ]
+  }
+ ],
+ "defaults": {
+  "reasons": [
+   "SEX_NOT_SPLIT_BY_SOURCE"
+  ],
+  "quote": true
+ },
+ "rows": [
+  {
+   "id": "ldl-cholesterol.china-lipid-guideline-2023.dl.ideal",
+   "measure_id": "ldl-cholesterol",
+   "unit": "mmol/L",
+   "kind": "decision_limit",
+   "cohort_id": "china-lipid-guideline-2023:low-risk",
+   "stratum_id": "low-risk",
+   "kind_source_label": "reference standard for major lipid indicators in low-risk groups for primary prevention of ASCVD",
+   "stage": {
+    "name": "Ideal level",
+    "stage_kind": "band_of_a_scale",
+    "order": 1
+   },
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "T2",
+    "row": "Classification=Ideal level",
+    "column": "LDL-C",
+    "pattern": "LDL\\-C: (?P<high_sign><)(?P<high>[0-9.]+)"
+   }
+  },
+  {
+   "id": "ldl-cholesterol.china-lipid-guideline-2023.dl.reasonable",
+   "measure_id": "ldl-cholesterol",
+   "unit": "mmol/L",
+   "kind": "decision_limit",
+   "cohort_id": "china-lipid-guideline-2023:low-risk",
+   "stratum_id": "low-risk",
+   "kind_source_label": "reference standard for major lipid indicators in low-risk groups for primary prevention of ASCVD",
+   "stage": {
+    "name": "Reasonable level",
+    "stage_kind": "band_of_a_scale",
+    "order": 2
+   },
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "T2",
+    "row": "Classification=Reasonable level",
+    "column": "LDL-C",
+    "pattern": "LDL\\-C: (?P<high_sign><)(?P<high>[0-9.]+)"
+   }
+  },
+  {
+   "id": "ldl-cholesterol.china-lipid-guideline-2023.dl.slight-elevation",
+   "measure_id": "ldl-cholesterol",
+   "unit": "mmol/L",
+   "kind": "decision_limit",
+   "cohort_id": "china-lipid-guideline-2023:low-risk",
+   "stratum_id": "low-risk",
+   "kind_source_label": "reference standard for major lipid indicators in low-risk groups for primary prevention of ASCVD",
+   "stage": {
+    "name": "Slight elevation",
+    "stage_kind": "band_of_a_scale",
+    "order": 3
+   },
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "T2",
+    "row": "Classification=Slight elevation",
+    "column": "LDL-C",
+    "pattern": "LDL\\-C: (?P<low_sign>≥)(?P<low>[0-9.]+)&(?P<high_sign><)(?P<high>[0-9.]+)"
+   }
+  },
+  {
+   "id": "ldl-cholesterol.china-lipid-guideline-2023.dl.elevation",
+   "measure_id": "ldl-cholesterol",
+   "unit": "mmol/L",
+   "kind": "decision_limit",
+   "cohort_id": "china-lipid-guideline-2023:low-risk",
+   "stratum_id": "low-risk",
+   "kind_source_label": "reference standard for major lipid indicators in low-risk groups for primary prevention of ASCVD",
+   "stage": {
+    "name": "Elevation",
+    "stage_kind": "band_of_a_scale",
+    "order": 4
+   },
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "T2",
+    "row": "Classification=Elevation",
+    "column": "LDL-C",
+    "pattern": "LDL\\-C: (?P<low_sign>≥)(?P<low>[0-9.]+)"
+   }
+  },
+  {
+   "id": "total-cholesterol.china-lipid-guideline-2023.dl.reasonable",
+   "measure_id": "total-cholesterol",
+   "unit": "mmol/L",
+   "kind": "decision_limit",
+   "cohort_id": "china-lipid-guideline-2023:low-risk",
+   "stratum_id": "low-risk",
+   "kind_source_label": "reference standard for major lipid indicators in low-risk groups for primary prevention of ASCVD",
+   "stage": {
+    "name": "Reasonable level",
+    "stage_kind": "band_of_a_scale",
+    "order": 2
+   },
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "T2",
+    "row": "Classification=Reasonable level",
+    "column": "TC",
+    "pattern": "TC: (?P<high_sign><)(?P<high>[0-9.]+)"
+   }
+  },
+  {
+   "id": "total-cholesterol.china-lipid-guideline-2023.dl.slight-elevation",
+   "measure_id": "total-cholesterol",
+   "unit": "mmol/L",
+   "kind": "decision_limit",
+   "cohort_id": "china-lipid-guideline-2023:low-risk",
+   "stratum_id": "low-risk",
+   "kind_source_label": "reference standard for major lipid indicators in low-risk groups for primary prevention of ASCVD",
+   "stage": {
+    "name": "Slight elevation",
+    "stage_kind": "band_of_a_scale",
+    "order": 3
+   },
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "T2",
+    "row": "Classification=Slight elevation",
+    "column": "TC",
+    "pattern": "TC: (?P<low_sign>≥)(?P<low>[0-9.]+)&(?P<high_sign><)(?P<high>[0-9.]+)"
+   }
+  },
+  {
+   "id": "total-cholesterol.china-lipid-guideline-2023.dl.elevation",
+   "measure_id": "total-cholesterol",
+   "unit": "mmol/L",
+   "kind": "decision_limit",
+   "cohort_id": "china-lipid-guideline-2023:low-risk",
+   "stratum_id": "low-risk",
+   "kind_source_label": "reference standard for major lipid indicators in low-risk groups for primary prevention of ASCVD",
+   "stage": {
+    "name": "Elevation",
+    "stage_kind": "band_of_a_scale",
+    "order": 4
+   },
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "T2",
+    "row": "Classification=Elevation",
+    "column": "TC",
+    "pattern": "TC: (?P<low_sign>≥)(?P<low>[0-9.]+)"
+   }
+  },
+  {
+   "id": "triglycerides.china-lipid-guideline-2023.dl.reasonable",
+   "measure_id": "triglycerides",
+   "unit": "mmol/L",
+   "kind": "decision_limit",
+   "cohort_id": "china-lipid-guideline-2023:low-risk",
+   "stratum_id": "low-risk",
+   "kind_source_label": "reference standard for major lipid indicators in low-risk groups for primary prevention of ASCVD",
+   "stage": {
+    "name": "Reasonable level",
+    "stage_kind": "band_of_a_scale",
+    "order": 2
+   },
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "T2",
+    "row": "Classification=Reasonable level",
+    "column": "TG",
+    "pattern": "TG: (?P<high_sign><)(?P<high>[0-9.]+)"
+   }
+  },
+  {
+   "id": "triglycerides.china-lipid-guideline-2023.dl.slight-elevation",
+   "measure_id": "triglycerides",
+   "unit": "mmol/L",
+   "kind": "decision_limit",
+   "cohort_id": "china-lipid-guideline-2023:low-risk",
+   "stratum_id": "low-risk",
+   "kind_source_label": "reference standard for major lipid indicators in low-risk groups for primary prevention of ASCVD",
+   "stage": {
+    "name": "Slight elevation",
+    "stage_kind": "band_of_a_scale",
+    "order": 3
+   },
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "T2",
+    "row": "Classification=Slight elevation",
+    "column": "TG",
+    "pattern": "TG: (?P<low_sign>≥)(?P<low>[0-9.]+)&(?P<high_sign><)(?P<high>[0-9.]+)"
+   }
+  },
+  {
+   "id": "triglycerides.china-lipid-guideline-2023.dl.elevation",
+   "measure_id": "triglycerides",
+   "unit": "mmol/L",
+   "kind": "decision_limit",
+   "cohort_id": "china-lipid-guideline-2023:low-risk",
+   "stratum_id": "low-risk",
+   "kind_source_label": "reference standard for major lipid indicators in low-risk groups for primary prevention of ASCVD",
+   "stage": {
+    "name": "Elevation",
+    "stage_kind": "band_of_a_scale",
+    "order": 4
+   },
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "T2",
+    "row": "Classification=Elevation",
+    "column": "TG",
+    "pattern": "TG: (?P<low_sign>≥)(?P<low>[0-9.]+)"
+   }
+  },
+  {
+   "id": "hdl-cholesterol.china-lipid-guideline-2023.dl.reduction",
+   "measure_id": "hdl-cholesterol",
+   "unit": "mmol/L",
+   "kind": "decision_limit",
+   "cohort_id": "china-lipid-guideline-2023:low-risk",
+   "stratum_id": "low-risk",
+   "kind_source_label": "reference standard for major lipid indicators in low-risk groups for primary prevention of ASCVD",
+   "stage": {
+    "name": "Reduction",
+    "stage_kind": "band_of_a_scale",
+    "order": 1
+   },
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "T2",
+    "row": "Classification=Reduction",
+    "column": "HDL-C",
+    "pattern": "HDL\\-C: (?P<high_sign><)(?P<high>[0-9.]+)"
+   }
+  },
+  {
+   "id": "lipoprotein-a.china-lipid-guideline-2023.dl.reasonable",
+   "measure_id": "lipoprotein-a",
+   "unit": "mg/L",
+   "kind": "decision_limit",
+   "cohort_id": "china-lipid-guideline-2023:low-risk",
+   "stratum_id": "low-risk",
+   "kind_source_label": "reference standard for major lipid indicators in low-risk groups for primary prevention of ASCVD",
+   "stage": {
+    "name": "Reasonable level",
+    "stage_kind": "band_of_a_scale",
+    "order": 2
+   },
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "T2",
+    "row": "Classification=Reasonable level",
+    "column": "Lp(a)",
+    "pattern": "Lp\\(a\\): (?P<high_sign><)(?P<high>[0-9.]+)"
+   }
+  },
+  {
+   "id": "lipoprotein-a.china-lipid-guideline-2023.dl.elevation",
+   "measure_id": "lipoprotein-a",
+   "unit": "mg/L",
+   "kind": "decision_limit",
+   "cohort_id": "china-lipid-guideline-2023:low-risk",
+   "stratum_id": "low-risk",
+   "kind_source_label": "reference standard for major lipid indicators in low-risk groups for primary prevention of ASCVD",
+   "stage": {
+    "name": "Elevation",
+    "stage_kind": "band_of_a_scale",
+    "order": 4
+   },
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "T2",
+    "row": "Classification=Elevation",
+    "column": "Lp(a)",
+    "pattern": "Lp\\(a\\): (?P<low_sign>≥)(?P<low>[0-9.]+)"
+   }
+  },
+  {
+   "id": "ldl-cholesterol.china-lipid-guideline-2023.tt.low-risk",
+   "measure_id": "ldl-cholesterol",
+   "unit": "mmol/L",
+   "kind": "therapeutic_target",
+   "cohort_id": "china-lipid-guideline-2023:risk-levels",
+   "stratum_id": "low-risk",
+   "kind_source_label": "LDL-C recommended target value",
+   "endpoint": "LDL-C recommended target value by ASCVD risk level",
+   "context": [
+    {
+     "type": "risk_group",
+     "code": "low-risk",
+     "words": "Low risk",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "T6",
+    "row": "Risk level=Low risk",
+    "column": "LDL-C recommended target values (mmol/L)",
+    "pattern": "LDL\\-C\\ recommended\\ target\\ values\\ \\(mmol/L\\): (?P<high_sign><)(?P<high>[0-9.]+) \\(.*"
+   }
+  },
+  {
+   "id": "ldl-cholesterol.china-lipid-guideline-2023.tt.medium-and-high-risk",
+   "measure_id": "ldl-cholesterol",
+   "unit": "mmol/L",
+   "kind": "therapeutic_target",
+   "cohort_id": "china-lipid-guideline-2023:risk-levels",
+   "stratum_id": "medium-and-high-risk",
+   "kind_source_label": "LDL-C recommended target value",
+   "endpoint": "LDL-C recommended target value by ASCVD risk level",
+   "context": [
+    {
+     "type": "risk_group",
+     "code": "medium-and-high-risk",
+     "words": "Medium and high risk",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "T6",
+    "row": "Risk level=Medium and high riska",
+    "column": "LDL-C recommended target values (mmol/L)",
+    "pattern": "LDL\\-C\\ recommended\\ target\\ values\\ \\(mmol/L\\): (?P<high_sign><)(?P<high>[0-9.]+) \\(.*"
+   }
+  },
+  {
+   "id": "ldl-cholesterol.china-lipid-guideline-2023.tt.very-high-risk",
+   "measure_id": "ldl-cholesterol",
+   "unit": "mmol/L",
+   "kind": "therapeutic_target",
+   "cohort_id": "china-lipid-guideline-2023:risk-levels",
+   "stratum_id": "very-high-risk",
+   "kind_source_label": "LDL-C recommended target value",
+   "endpoint": "LDL-C recommended target value by ASCVD risk level",
+   "context": [
+    {
+     "type": "risk_group",
+     "code": "very-high-risk",
+     "words": "Very high risk, with a reduction of more than 50% from baseline",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "T6",
+    "row": "Risk level=Very high risk",
+    "column": "LDL-C recommended target values (mmol/L)",
+    "pattern": "LDL\\-C\\ recommended\\ target\\ values\\ \\(mmol/L\\): (?P<high_sign><)(?P<high>[0-9.]+) and >50% reduction from baseline \\(.*"
+   }
+  },
+  {
+   "id": "ldl-cholesterol.china-lipid-guideline-2023.tt.ultra-high-risk",
+   "measure_id": "ldl-cholesterol",
+   "unit": "mmol/L",
+   "kind": "therapeutic_target",
+   "cohort_id": "china-lipid-guideline-2023:risk-levels",
+   "stratum_id": "ultra-high-risk",
+   "kind_source_label": "LDL-C recommended target value",
+   "endpoint": "LDL-C recommended target value by ASCVD risk level",
+   "context": [
+    {
+     "type": "risk_group",
+     "code": "ultra-high-risk",
+     "words": "Ultra-high risk, with a reduction of more than 50% from baseline",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "T6",
+    "row": "Risk level=Ultra-high risk",
+    "column": "LDL-C recommended target values (mmol/L)",
+    "pattern": "LDL\\-C\\ recommended\\ target\\ values\\ \\(mmol/L\\): (?P<high_sign><)(?P<high>[0-9.]+) and >50% reduction from baseline \\(.*"
+   }
+  }
+ ],
+ "proofs": [
+  {
+   "what": "whom table 2 is for, fasting, units",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Reference standard for ASCVD, primary prevention low-risk population only",
+    "column": null,
+    "pattern": "Reference standard for ASCVD, primary prevention low-risk population only\\. Values listed in the table are lipid levels measured at 12-h fasting before the intervention\\. -: None\\. Lp\\(a\\) units are mg/L, the rest are mmol/L"
+   }
+  },
+  {
+   "what": "title of table 2",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Reference standards for major lipid indicators",
+    "column": null,
+    "pattern": "Reference standards for major lipid indicators in low-risk groups for primary prevention of ASCVD in China"
+   }
+  },
+  {
+   "what": "licence",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Creative Commons Attribution License",
+    "column": null,
+    "pattern": "distributed under the terms of the Creative Commons Attribution License \\(CC BY\\)"
+   }
+  }
+ ],
+ "searches": [
+  {
+   "measure_id": "ldl-cholesterol",
+   "region": "CN",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "Europe PMC, full text XML of PMC10498001, tables 2 and 6",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "triglycerides",
+   "region": "CN",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "Europe PMC, full text XML of PMC10498001, tables 2 and 6",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "hdl-cholesterol",
+   "region": "CN",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "Europe PMC, full text XML of PMC10498001, tables 2 and 6",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "lipoprotein-a",
+   "region": "CN",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "Europe PMC, full text XML of PMC10498001, tables 2 and 6",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "total-cholesterol",
+   "region": "CN",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "Europe PMC, full text XML of PMC10498001, tables 2 and 6",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "ldl-cholesterol",
+   "region": "CN",
+   "kind": "therapeutic_target",
+   "result": "found",
+   "searched": [
+    {
+     "where": "Europe PMC, full text XML of PMC10498001, tables 2 and 6",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "apob",
+   "region": "CN",
+   "kind": "decision_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "Europe PMC, full text XML of PMC10498001, tables 2 and 6",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The guideline names ApoB ≥1.3 g/L only in its list of risk enhancing factors (table 1), not as a limit with steps. No row was written."
+  },
+  {
+   "measure_id": "lipoprotein-a-molar",
+   "region": "CN",
+   "kind": "decision_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "Europe PMC, full text XML of PMC10498001, tables 2 and 6",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The guideline gives lipoprotein(a) in mg/L only."
+  }
+ ],
+ "notes": {
+  "version in force": "This is the English text of the 2023 guideline. Whether a later Chinese guideline replaced it was not checked: status unknown. The Chinese original was not read.",
+  "sex and age": "Table 2 names 'low-risk groups for primary prevention of ASCVD in China' and table 6 names risk levels, without a sex and with one value: sex all with SEX_NOT_SPLIT_BY_SOURCE (D-26). No age is stated in the tables: not_reported.",
+  "specimen": "Not stated in the tables: not_reported.",
+  "steps": "The names of the steps are those of table 2. stage_kind is band_of_a_scale for all: the program does not judge which step is a disease. 'Ideal level' and 'Reasonable level' overlap as printed.",
+  "targets": "The targets for very high and ultra-high risk also ask for a reduction of more than 50% from baseline: it is in the words of the context. Non-HDL cholesterol and the targets of people with diabetes are not written."
+ },
+ "artifact_id": "china-lipid-guideline-2023@34ac8c088c2c"
+}

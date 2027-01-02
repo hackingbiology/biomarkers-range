@@ -1,0 +1,276 @@
+{
+ "source_id": "nla-lpa-2024",
+ "artifact_id": "nla-lpa-2024@b8cb835eb491",
+ "artifact": {
+  "url": "https://www.lipid.org/resource/a-focused-update-to-the-2019-nla-scientific-statement-on-use-of-lipoproteina-in-clinical-practice-2/",
+  "mirror_url": null,
+  "format": "html",
+  "stable": false,
+  "version_label": "Page of the National Lipid Association with the highlights and the abstract, posted March 1, 2024"
+ },
+ "source": {
+  "id": "nla-lpa-2024",
+  "title": "A focused update to the 2019 NLA scientific statement on use of lipoprotein(a) in clinical practice (page of the NLA with highlights and abstract)",
+  "issuer": "National Lipid Association",
+  "type": "guideline",
+  "voice": "official",
+  "url": "https://www.lipid.org/resource/a-focused-update-to-the-2019-nla-scientific-statement-on-use-of-lipoproteina-in-clinical-practice-2/",
+  "doi": null,
+  "pmid": null,
+  "published": "2024",
+  "status": "in_force",
+  "superseded_by": null,
+  "issuer_region": "US",
+  "countries_of_collection": [],
+  "jurisdiction": [],
+  "independence_cluster": "nla-lpa-2024",
+  "relations": [
+   {
+    "type": "summary_of",
+    "target": "nla-lpa-2024"
+   }
+  ],
+  "rights": {
+   "licence": "unknown",
+   "redistribution": "facts_and_locator",
+   "quote_allowed": false,
+   "terms_url": null,
+   "checked_on": "2027-01-02"
+  },
+  "disclosures": null,
+  "registry_id": null
+ },
+ "cohorts": [
+  {
+   "id": "nla-lpa-2024:adults",
+   "source_id": "nla-lpa-2024",
+   "label": "The people the abstract speaks for: every adult ('measure Lp(a) levels at least once in every adult'). No age in numbers, no specimen; the highlights say that the risk categories apply across races and ethnicities",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_applicable",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "not_reported",
+   "specimen": "not_reported",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "adults",
+     "sex": "all",
+     "age": {
+      "printed": {
+       "locator": {
+        "type": "html_text",
+        "page": null,
+        "table": null,
+        "row": "every adult",
+        "column": null,
+        "pattern": "measure Lp\\(a\\) levels at least once in every (?P<value>[a-z]+) for risk stratification"
+       },
+       "as": "text"
+      }
+     },
+     "n": null
+    }
+   ]
+  }
+ ],
+ "defaults": {
+  "kind": "decision_limit",
+  "cohort_id": "nla-lpa-2024:adults",
+  "stratum_id": "adults",
+  "reasons": [
+   "SEX_NOT_SPLIT_BY_SOURCE"
+  ],
+  "kind_source_label": "risk classification by Lp(a) level: low, intermediate, high risk"
+ },
+ "rows": [
+  {
+   "id": "lipoprotein-a-molar.nla-lpa-2024.dl.low-risk",
+   "measure_id": "lipoprotein-a-molar",
+   "stage": {
+    "name": "Low risk",
+    "stage_kind": "band_of_a_scale",
+    "order": 0
+   },
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Lp(a) levels, low risk",
+    "column": null,
+    "pattern": "Individuals with Lp\\(a\\) levels (?P<high_sign><)(?P<high>[0-9]+) (?P<unit>nmol/L) \\([0-9]+ mg/dL\\) are considered low risk"
+   }
+  },
+  {
+   "id": "lipoprotein-a-molar.nla-lpa-2024.dl.intermediate-risk",
+   "measure_id": "lipoprotein-a-molar",
+   "stage": {
+    "name": "Intermediate risk",
+    "stage_kind": "band_of_a_scale",
+    "order": 1
+   },
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Lp(a) levels, intermediate risk",
+    "column": null,
+    "pattern": "individuals with Lp\\(a\\) levels between (?P<low>[0-9]+) and (?P<high>[0-9]+) (?P<unit>nmol/L) \\([0-9]+–[0-9]+ mg/dL\\) are at intermediate risk"
+   }
+  },
+  {
+   "id": "lipoprotein-a-molar.nla-lpa-2024.dl.high-risk",
+   "measure_id": "lipoprotein-a-molar",
+   "stage": {
+    "name": "High risk",
+    "stage_kind": "band_of_a_scale",
+    "order": 2
+   },
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Lp(a) levels, high risk",
+    "column": null,
+    "pattern": "individuals with Lp\\(a\\) levels (?P<low_sign>≥)(?P<low>[0-9]+) (?P<unit>nmol/L) \\([0-9]+ mg/dL\\) are considered high risk"
+   }
+  },
+  {
+   "id": "lipoprotein-a.nla-lpa-2024.dl.low-risk",
+   "measure_id": "lipoprotein-a",
+   "stage": {
+    "name": "Low risk",
+    "stage_kind": "band_of_a_scale",
+    "order": 0
+   },
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Lp(a) levels, low risk",
+    "column": null,
+    "pattern": "Individuals with Lp\\(a\\) levels (?P<high_sign><)[0-9]+ nmol/L \\((?P<high>[0-9]+) (?P<unit>mg/dL)\\) are considered low risk"
+   },
+   "note": "The value in mg/dL stands in brackets after the value in nmol/L, as the source prints it; the sign is the one printed before the value in nmol/L. Nothing is converted by us."
+  },
+  {
+   "id": "lipoprotein-a.nla-lpa-2024.dl.intermediate-risk",
+   "measure_id": "lipoprotein-a",
+   "stage": {
+    "name": "Intermediate risk",
+    "stage_kind": "band_of_a_scale",
+    "order": 1
+   },
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Lp(a) levels, intermediate risk",
+    "column": null,
+    "pattern": "individuals with Lp\\(a\\) levels between [0-9]+ and [0-9]+ nmol/L \\((?P<low>[0-9]+)–(?P<high>[0-9]+) (?P<unit>mg/dL)\\) are at intermediate risk"
+   },
+   "note": "The value in mg/dL stands in brackets after the value in nmol/L, as the source prints it; the sign is the one printed before the value in nmol/L. Nothing is converted by us."
+  },
+  {
+   "id": "lipoprotein-a.nla-lpa-2024.dl.high-risk",
+   "measure_id": "lipoprotein-a",
+   "stage": {
+    "name": "High risk",
+    "stage_kind": "band_of_a_scale",
+    "order": 2
+   },
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Lp(a) levels, high risk",
+    "column": null,
+    "pattern": "individuals with Lp\\(a\\) levels (?P<low_sign>≥)[0-9]+ nmol/L \\((?P<low>[0-9]+) (?P<unit>mg/dL)\\) are considered high risk"
+   },
+   "note": "The value in mg/dL stands in brackets after the value in nmol/L, as the source prints it; the sign is the one printed before the value in nmol/L. Nothing is converted by us."
+  }
+ ],
+ "proofs": [
+  {
+   "what": "every adult",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "every adult",
+    "column": null,
+    "pattern": "measure Lp\\(a\\) levels at least once in every adult for risk stratification"
+   }
+  },
+  {
+   "what": "posted on",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Posted March",
+    "column": null,
+    "pattern": "Posted March [0-9]+, [0-9]+ Highlights"
+   }
+  },
+  {
+   "what": "across races and ethnicities",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "risk categories apply",
+    "column": null,
+    "pattern": "Lp\\(a\\) risk categories apply across races and ethnicities"
+   }
+  }
+ ],
+ "searches": [
+  {
+   "measure_id": "lipoprotein-a-molar",
+   "region": "US",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "site of the National Lipid Association, page of the focused update of 2024 on lipoprotein(a), highlights and abstract",
+     "words": "the page was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The full statement (J Clin Lipidol 2024, lipidjournal.com) answered 403 to the program; the address of a PDF on lipid.org given by a web search answered 404. Only the abstract on the NLA page was read."
+  },
+  {
+   "measure_id": "lipoprotein-a",
+   "region": "US",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "site of the National Lipid Association, page of the focused update of 2024 on lipoprotein(a), highlights and abstract",
+     "words": "the page was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The values in mg/dL are printed by the NLA in brackets beside those in nmol/L; they are not converted by us."
+  }
+ ],
+ "notes": {
+  "what was read": "Only the page of the NLA (highlights and abstract). The full text in the journal was not reachable, so tables, the specimen and the assay are not known: not_reported.",
+  "two measures": "Mass (mg/dL) and molar (nmol/L) are two measures. Both are printed by the source in the same sentence; each row reads its own number. For the rows in mg/dL the sign (< or ≥) is the one printed before the value in nmol/L.",
+  "intermediate": "'between 75 and 125 nmol/L (30–50 mg/dL)': the source does not say which end is inside: BOUND_INCLUSION_UNKNOWN.",
+  "people": "'every adult' and 'all adults': sex all by D-26; no age in numbers: not_reported.",
+  "status": "in_force: it is the update of 2024 of the statement of 2019, and no later NLA statement on Lp(a) was found by the web search of 2 January 2027. The ACC/AHA guideline of 2026, which also covers Lp(a), could not be read.",
+  "web page": "stable is false: the page may give other bytes at each download.",
+  "age": "The document prints this word and gives no age in numbers. The word is stored as printed and is read at its place in the file (DECISIONS D-30); no number is put in its place.",
+  "secondary document": "This is the page of the NLA with the highlights and the abstract, not the statement in the journal, which answered 403 to the program and has no record here: relation summary_of, naming the source itself (DECISIONS D-31)."
+ }
+}

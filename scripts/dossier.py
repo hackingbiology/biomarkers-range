@@ -47,8 +47,6 @@ def evidence_record(row, sources):
         out["age"][key] = None if out["age"][key] is None else bool(out["age"][key])
     if not sources[row["source_id"]]["rights"]["quote_allowed"]:
         out["quote"] = None
-    if out["human_review"]:
-        out["human_review"] = {k: v for k, v in out["human_review"].items() if k != "reviewer"}
     return out
 
 

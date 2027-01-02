@@ -1,0 +1,178 @@
+{
+ "source_id": "acg-liver-chemistries-2017",
+ "artifact_id": "acg-liver-chemistries-2017@cb033dfc3842",
+ "artifact": {
+  "url": "https://acgcdn.gi.org/wp-content/uploads/2018/04/ACG-Abnormal-Liver-Chemistries-Guideline-Summary.pdf",
+  "mirror_url": null,
+  "format": "pdf",
+  "stable": true,
+  "version_label": "Guideline summary on the site of the ACG; Am J Gastroenterol 2017; 112:18–35"
+ },
+ "source": {
+  "id": "acg-liver-chemistries-2017",
+  "title": "ACG Clinical Guideline: Evaluation of Abnormal Liver Chemistries (guideline summary)",
+  "issuer": "American College of Gastroenterology",
+  "type": "guideline",
+  "voice": "official",
+  "url": "https://acgcdn.gi.org/wp-content/uploads/2018/04/ACG-Abnormal-Liver-Chemistries-Guideline-Summary.pdf",
+  "doi": "10.1038/ajg.2016.517",
+  "pmid": null,
+  "published": "2016-12-20",
+  "status": "in_force",
+  "superseded_by": null,
+  "issuer_region": "US",
+  "countries_of_collection": [],
+  "jurisdiction": [],
+  "independence_cluster": "acg-liver-chemistries-2017",
+  "relations": [
+   {
+    "type": "summary_of",
+    "target": "acg-liver-chemistries-2017"
+   }
+  ],
+  "rights": {
+   "licence": "unknown",
+   "redistribution": "facts_and_locator",
+   "quote_allowed": false,
+   "terms_url": null,
+   "checked_on": "2027-01-02"
+  },
+  "disclosures": null,
+  "registry_id": null
+ },
+ "cohorts": [
+  {
+   "id": "acg-liver-chemistries-2017:healthy-normal-alt",
+   "source_id": "acg-liver-chemistries-2017",
+   "label": "The people the statement names: prospectively-studied populations without identifiable risk factors for liver disease, males and females. No age is stated; the guideline measured no people itself",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "populations without identifiable risk factors for liver disease, as the statement says; the studies are not named in the summary",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "not_reported",
+   "specimen": "serum",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "males",
+     "sex": "male",
+     "age": "not_reported",
+     "n": null
+    },
+    {
+     "id": "females",
+     "sex": "female",
+     "age": "not_reported",
+     "n": null
+    }
+   ]
+  }
+ ],
+ "defaults": {
+  "measure_id": "alt",
+  "kind": "decision_limit",
+  "cohort_id": "acg-liver-chemistries-2017:healthy-normal-alt",
+  "kind_source_label": "true healthy normal ALT level; levels above this should be assessed by physicians"
+ },
+ "rows": [
+  {
+   "id": "alt.acg-liver-chemistries-2017.dl.males",
+   "stratum_id": "males",
+   "note": "The two numbers are the range in which the source puts the upper limit of a healthy normal ALT, not a band of normal values.",
+   "locator": {
+    "type": "pdf_text",
+    "page": 5,
+    "table": "What are Truly Normal Liver Chemistry Tests? Summary statements",
+    "row": "true healthy normal ALT level, males",
+    "column": null,
+    "pattern": "Truly Normal Liver Chemistry Tests\\? Summary statements [0-9]\\. A true healthy normal ALT level in prospectively-studied populations without identifiable risk factors for liver disease ranges from (?P<low>[0-9]+)-(?P<high>[0-9]+) (?P<unit>IU/L) for males"
+   },
+   "reasons": [
+    "RANGE_OF_A_LIMIT"
+   ]
+  },
+  {
+   "id": "alt.acg-liver-chemistries-2017.dl.females",
+   "stratum_id": "females",
+   "note": "The two numbers are the range in which the source puts the upper limit of a healthy normal ALT, not a band of normal values.",
+   "locator": {
+    "type": "pdf_text",
+    "page": 5,
+    "table": "What are Truly Normal Liver Chemistry Tests? Summary statements",
+    "row": "true healthy normal ALT level, females",
+    "column": null,
+    "pattern": "Truly Normal Liver Chemistry Tests\\? Summary statements [0-9]\\. A true healthy normal ALT level in prospectively-studied populations without identifiable risk factors for liver disease ranges from [0-9]+-[0-9]+ IU/L for males and (?P<low>[0-9]+)-(?P<high>[0-9]+) (?P<unit>IU/L) for females, and levels above this should be assessed"
+   },
+   "reasons": [
+    "RANGE_OF_A_LIMIT"
+   ]
+  }
+ ],
+ "proofs": [
+  {
+   "what": "serum ALT",
+   "locator": {
+    "type": "pdf_text",
+    "page": 1,
+    "table": null,
+    "row": "serum alanine aminotransferase (ALT)",
+    "column": null,
+    "pattern": "liver chemistries ordered are serum alanine aminotransferase \\(ALT\\)"
+   }
+  },
+  {
+   "what": "journal, year and DOI",
+   "locator": {
+    "type": "pdf_text",
+    "page": 1,
+    "table": null,
+    "row": "Am J Gastroenterol",
+    "column": null,
+    "pattern": "Am J Gastroenterol [0-9]+; [0-9]+:[0-9]+–[0-9]+; doi:10\\.1038/ajg\\.[0-9.]+; published online [0-9]+ December [0-9]+"
+   }
+  },
+  {
+   "what": "ranges of the upper limit differ between laboratories",
+   "locator": {
+    "type": "pdf_text",
+    "page": 5,
+    "table": null,
+    "row": "AST and ALT ULN ranges",
+    "column": null,
+    "pattern": "AST and ALT ULN ranges can vary between different labs"
+   }
+  }
+ ],
+ "searches": [
+  {
+   "measure_id": "alt",
+   "region": "US",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "site of the American College of Gastroenterology, guideline summary of 'Evaluation of Abnormal Liver Chemistries' (2017)",
+     "words": "the 16 pages of the summary were searched for ALT, IU/L and 'healthy'; pages 1 and 4 to 6 were read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The full guideline in the journal (journals.lww.com) was not tried; the summary on the site of the ACG is the file read."
+  }
+ ],
+ "notes": {
+  "what the numbers are": "'A true healthy normal ALT level ... ranges from 29-33 IU/L for males and 19-25 IU/L for females, and levels above this should be assessed by physicians.' The two numbers of each sex are the range in which the upper limit was found in several populations, not the two ends of a band of values. No shape here holds a range of a limit. So the rows are stored as printed, low and high, with the reason RANGE_OF_A_LIMIT: they answer no question and are shown as 'the limit lies between 29 and 33', never as a band of normal values.",
+  "unit": "The summary prints IU/L on page 5 and IU/l on page 1. Kept as printed on page 5.",
+  "people": "Sex is stated (males, females). No age. Serum is named in the abstract (page 1).",
+  "status": "in_force: the guideline is listed on https://gi.org/guidelines/ on 2 January 2027 ('Liver: Abnormal Liver Chemistries - Guideline January 2017'); no newer ACG guideline on the subject is listed there.",
+  "not written": "GGT: recommendation 13 gives no value. Multiples of the upper limit (ALT above 15 times, 10,000 IU/l) are not limits of the measure for a person in health.",
+  "secondary document": "This is the guideline summary on the site of the ACG, not the guideline in the journal (Am J Gastroenterol, DOI read on page 1), which was not tried and has no record here: relation summary_of, naming the source itself (DECISIONS D-31)."
+ }
+}

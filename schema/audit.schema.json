@@ -1,0 +1,65 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://hackingbiology.github.io/biomarkers-range/schema/audit.schema.json",
+ "title": "Audit",
+ "description": "What a second, independent reading of one evidence row found. It can only stop a row, never admit one; a remark is settled by reading the document again (DECISIONS D-29). Files: data/audits/<source>.jsonl.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "evidence_id",
+  "revision",
+  "finding",
+  "field",
+  "status",
+  "reason",
+  "place"
+ ],
+ "properties": {
+  "evidence_id": {
+   "type": "string",
+   "pattern": "^[a-z0-9][a-z0-9._:@-]*$"
+  },
+  "revision": {
+   "type": "integer",
+   "minimum": 1
+  },
+  "finding": {
+   "type": "string",
+   "minLength": 1,
+   "description": "What the second reader says, in words; none when it found nothing."
+  },
+  "field": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "minLength": 1,
+   "description": "The field of the row that the remark is about: kind, sex, age, unit, low, high and so on. Null when nothing was found."
+  },
+  "status": {
+   "enum": [
+    "open",
+    "confirmed_error",
+    "dismissed",
+    "no_finding"
+   ],
+   "description": "open: a remark nobody settled; it stops the row. confirmed_error: the document was read again and the row is wrong; it stops the row until a new revision. dismissed: the document was read again at `place` and the row is right. no_finding: read a second time, nothing to remark."
+  },
+  "reason": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "minLength": 1,
+   "description": "Why the remark was confirmed or dismissed. Mandatory for both."
+  },
+  "place": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "minLength": 1,
+   "description": "Where the document was read again to settle the remark. Mandatory for dismissed."
+  }
+ }
+}

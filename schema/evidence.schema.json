@@ -468,7 +468,6 @@
    "enum": [
     "imported_unverified",
     "machine_verified",
-    "human_reviewed",
     "contested",
     "withdrawn",
     "superseded"
@@ -541,45 +540,8 @@
    }
   },
   "human_review": {
-   "type": [
-    "object",
-    "null"
-   ],
-   "additionalProperties": false,
-   "required": [
-    "reviewer",
-    "role",
-    "day",
-    "verdict",
-    "note"
-   ],
-   "properties": {
-    "reviewer": {
-     "type": "string",
-     "minLength": 1
-    },
-    "role": {
-     "type": "string",
-     "minLength": 1
-    },
-    "day": {
-     "type": "string",
-     "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
-    },
-    "verdict": {
-     "enum": [
-      "confirmed",
-      "contested"
-     ]
-    },
-    "note": {
-     "type": [
-      "string",
-      "null"
-     ],
-     "minLength": 1
-    }
-   }
+   "type": "null",
+   "description": "Always null. No person reviews a single value (DECISIONS D-29); the key stays so that the shape of the stored rows does not change."
   },
   "reasons": {
    "type": "array",
@@ -593,7 +555,7 @@
   "age": {
    "type": "object",
    "additionalProperties": false,
-   "description": "An age band as the source gives it. state says which of the four cases holds; unknown is never read as all.",
+   "description": "An age band as the source gives it. state says which case holds: stated (numbers), all, a word that the document prints without a number (adults, children, older_persons: DECISIONS D-30; never turned into 18 or 65 here), not_reported, unknown. unknown is never read as all.",
    "required": [
     "state",
     "from",
@@ -607,6 +569,9 @@
      "enum": [
       "stated",
       "all",
+      "adults",
+      "children",
+      "older_persons",
       "not_reported",
       "unknown"
      ]

@@ -25,6 +25,20 @@ COMMON = {"total-cholesterol": ("mg/dL", "cholesterol"), "ldl-cholesterol": ("mg
           "creatinine": ("mg/dL", "creatinine"), "uric-acid": ("mg/dL", "uric acid"), "total-testosterone": ("ng/dL", "testosterone"), "vitamin-d": ("ng/mL", "calcifediol"), "calcium": ("mg/dL", "calcium"), "homocysteine": ("µmol/L", "homocysteine"),
           "apob": ("mg/dL", None), "albumin": ("g/dL", None), "hemoglobin": ("g/L", None), "ferritin": ("µg/L", None), "psa-total": ("ng/mL", None), "hs-crp": ("mg/L", None)}
 SCALE = {"": 0, "m": -3, "u": -6, "n": -9, "p": -12}
+# DECISIONS D-34: the same unit written in another way. Each entry says for which measures it holds, the names, and the basis.
+# A change of scale between two masses (mg/L and mg/dL) or two amounts (mmol/L and µmol/L) needs no entry: it is a power of ten.
+SAME_UNIT = [
+    {"for": {"property": "catalytic_activity"}, "names": ["U/L", "IU/L"],
+     "basis": "for an enzyme, U and IU (international unit) name the same amount of catalytic activity; IU/L is the older spelling of U/L"},
+    {"for": {"measure": "tsh"}, "names": ["mIU/L", "mU/L"],
+     "basis": "for TSH both write thousandths of an international unit in a litre (DECISIONS D-34)"},
+    {"for": {"measure": "egfr"}, "names": ["mL/min/1.73m²", "mL/min per 1.73 m2", "mL/min/1.73 m2", "mL/min per 1.73 m²"],
+     "basis": "spellings of millilitres a minute for 1.73 square metres of body surface"},
+    {"for": {"measure": "white-blood-cells"}, "names": ["10^3/µL", "10^9/L"],
+     "basis": "equal by powers of ten: a microlitre is a millionth of a litre"},
+]
+# A second scale in which a source says the same statement again. It is accepted beside the first and never converted here.
+SECOND_SCALE = {"hba1c": {"unit": "mmol/mol", "basis": "HbA1c in mmol/mol (IFCC) beside the same statement in % (NGSP) is the same value said twice (DECISIONS D-34)"}}
 WORDS = [("micromoles", "umol"), ("micromol", "umol"), ("micrograms", "ug"), ("milligrams", "mg"), ("nanograms", "ng"), ("grams", "g"), ("deciliter", "dl"), ("decilitre", "dl"), ("millilitre", "ml"), ("milliliter", "ml"), ("litre", "l"), ("liter", "l"), ("μ", "u"), ("µ", "u"), ("mcg", "ug"), (" per ", "/")]
 
 

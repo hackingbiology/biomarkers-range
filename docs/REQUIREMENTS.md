@@ -304,6 +304,8 @@ Why: owner's pause; AGENTS. Test: none by program; stated in AGENTS.md.
 
 ## 10. Open questions for the owner
 
+> **Questions 1 and 2 are answered** (2 January 2027): people review the method, not the values. See [D-29](DECISIONS.md). Where this page asks for a signature on a decision or a row, read: a signature on the version of the method.
+
 Each has a default, so that work goes on.
 
 1. **May biohack.it show a value that only a program checked, with that label, before a person signs?** Its own documents disagree: MVP 1 design D3 accepts a second AI run as the review; R1 says that a person checks each number. Today it shows only `reviewed` rows, so it shows nothing. *Default: the export carries both states. The loader of biohack.it takes a lowest accepted state, set to `human_approved` until you answer, so nothing changes there by itself. We recommend to accept `machine_verified` during the private test phase, always with the words "checked by a program, not read by a person".*

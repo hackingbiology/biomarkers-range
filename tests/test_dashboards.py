@@ -69,7 +69,7 @@ class Release(unittest.TestCase):
 
     @classmethod
     def invent(cls):
-        """Add what the gates fixture does not need: a person's optimal value, a hidden source, a search, a mark, a run, a signature."""
+        """Add what the gates fixture does not need: a person's optimal value, a hidden source, a search, a mark, a run, three lines of the second reading."""
         def sources(rows):
             base = next(r for r in rows if r["id"] == "standard-a-0000")
             rows.append({**base, "id": "person-p-0000", "title": "Invented Person P on Marker B", "issuer": "Invented Person P", "type": "named_person", "voice": "opinion",
@@ -82,8 +82,13 @@ class Release(unittest.TestCase):
             rows.append({**base, "id": "marker-b.person-p-0000.so.men", "source_id": "person-p-0000", "kind": "stated_optimal", "kind_source_label": "optimal",
                          "low": "13.5", "high": "14.5", "stated_by": {"name": "Invented Person P", "role": "invented role"}, "artifact_id": None, "cohort_id": None,
                          "locator": None, "status": "imported_unverified", "verification": None, "quote": "an invented quotation of Person P"})
+            # the guideline does not say whether the upper end of its first step is inside: its answer is conditional (D-32)
+            next(r for r in rows if r["id"] == "marker-b.guideline-h-0000.dl.step-1").update(reasons=["BOUND_INCLUSION_UNKNOWN", "SEX_NOT_SPLIT_BY_SOURCE"], high_included=None)
             rows.append({**base, "id": "marker-b.secret-s-0000.ri.men-18-65", "source_id": "secret-s-0000", "low": "77.7", "high": "88.8", "artifact_id": None,
                          "locator": None, "status": "imported_unverified", "verification": None})
+
+        def cohorts(rows):
+            next(r for r in rows if r["id"] == "guideline-h-0000:reference-people")["specimen"] = "not_reported"
 
         def scopes(rows):
             for row in rows:
@@ -92,6 +97,7 @@ class Release(unittest.TestCase):
 
         rewrite(cls.data / "sources" / "invented.jsonl", "source", sources)
         rewrite(cls.data / "evidence" / "invented.jsonl", "evidence", evidence)
+        rewrite(cls.data / "cohorts" / "invented.jsonl", "cohort", cohorts)
         rewrite(cls.data / "scopes.jsonl", "scope", scopes)
         brlib.write_jsonl(cls.data / "searches.jsonl", [{"id": "marker-b.ri.us", "measure_id": "marker-b", "region": "US", "kind": "reference_interval", "result": "not_found",
                                                          "searched": [{"where": "site of Invented Authority A", "words": "Marker B", "day": "2000-01-01"}], "source_ids": [], "note": None}], "search")
@@ -101,9 +107,13 @@ class Release(unittest.TestCase):
                "assumptions": [{"code": "LOGNORMAL", "verified": False}], "config": {"scale": "log"}, "status": "not_applicable", "reasons": ["ASSUMPTION_NOT_VERIFIED"],
                "lower": {"statistic": "INVENTED_D", "value": "0.123456", "threshold": "0.25", "verdict": "not_applicable"}, "upper": None}
         brlib.write_jsonl(cls.root / "build" / "runs.jsonl", [run], "statistical_run")
-        signed = next(d for d in decide.decide(cls.data) if d["id"] == "marker-b.ri.eu.male.general")
-        brlib.write_jsonl(cls.data / "signoffs.jsonl", [{"decision_id": signed["id"], "content_sha256": signed["content_sha256"], "reviewer": "Invented Reviewer R",
-                                                         "role": "invented role", "day": "2000-01-03", "verdict": "approved", "note": None}], "signoff")
+        audit = {"evidence_id": MEN_A, "revision": 1, "finding": "none", "field": None, "status": "no_finding", "reason": None, "place": None}
+        brlib.write_jsonl(cls.data / "audits" / "invented.jsonl", [
+            audit,
+            {**audit, "evidence_id": women[0], "finding": "invented remark on the age", "field": "age", "status": "dismissed", "reason": "invented reason", "place": "page 3 (invented)"},
+            {**audit, "evidence_id": "marker-c.standard-a-0000.ri.women-18-65", "finding": "invented remark on the unit", "field": "unit", "status": "open"},
+            {**audit, "evidence_id": "marker-b.compilation-k-0000.ri.age-missing", "finding": "invented remark on a row that no program found", "field": "kind", "status": "open"},
+        ], "audit")
 
     @classmethod
     def build(cls):
@@ -127,11 +137,12 @@ class Coverage(Release):
             decision = by_id[(cell["measure_id"], cell["kind"], cell["region"], cell["sex"])]
             self.assertEqual((cell["state"], cell["pending_state"], cell["reasons"], cell["ages_covered"]),
                              (decision["state"], decision["pending_state"], decision["reasons"], decision["age_coverage"]))
-            self.assertEqual(set(cell), {"measure_id", "region", "kind", "sex", "state", "pending_state", "reasons", "search", "rows", "rows_verified", "clusters_eligible", "ages_covered"})
+            self.assertEqual(set(cell), {"measure_id", "region", "kind", "sex", "state", "pending_state", "reasons", "search", "rows", "rows_verified", "clusters_eligible", "ages_covered", "caveats"})
+            self.assertEqual(cell["caveats"], decision["caveats"])
 
     def test_states_are_counted_and_add_up(self):
         states = self.coverage["scopes"]["by_state"]
-        self.assertEqual(states, {"selected": 1, "multiple_contextual": 0, "machine_candidate": 3, "conflict": 1, "insufficient_evidence": 51, "not_applicable": 8,
+        self.assertEqual(states, {"selected": 0, "multiple_contextual": 0, "conditional": 0, "machine_candidate": 1, "conditional_candidate": 2, "conflict": 1, "insufficient_evidence": 52, "not_applicable": 8,
                                   "not_evaluated": 0, "withdrawn": 0})
         self.assertEqual(sum(states.values()), self.coverage["scopes"]["of"])
 
@@ -148,7 +159,8 @@ class Coverage(Release):
         self.assertEqual((outcomes["O3"]["value"], outcomes["O3"]["of"]), (9, 12))
         self.assertEqual(outcomes["O8"]["value"], outcomes["O8"]["of"])
         self.assertEqual((outcomes["O8"]["value"], outcomes["O8"]["of"]), decide.explained(self.decisions))
-        self.assertEqual((outcomes["O10"]["value"], outcomes["O10"]["of"]), (1, 64))
+        self.assertEqual((outcomes["O10"]["value"], outcomes["O10"]["of"], outcomes["O10"]["signed_by"]), (0, 1, None))
+        self.assertIn(f"rules {self.coverage['rules_version']}", outcomes["O10"]["what"])
         self.assertEqual((outcomes["O11"]["value"], outcomes["O11"]["of"]), (2, 4))
 
     def test_an_outcome_of_another_program_is_unknown_and_never_zero(self):
@@ -156,16 +168,26 @@ class Coverage(Release):
             self.assertIsNone(self.coverage["outcomes"][key]["value"])
             self.assertTrue(self.coverage["outcomes"][key]["computed_by"])
 
-    def test_signed_is_counted_apart(self):
-        signed = self.coverage["signed"]
-        self.assertEqual((signed["decisions"]["value"], signed["decisions"]["of"]), (1, 64))
-        self.assertEqual((signed["evidence"]["value"], signed["evidence"]["of"]), (0, 12))
+    def test_the_method_is_not_signed_and_says_which_version(self):
+        # O10, DECISIONS D-29
+        method = self.coverage["method"]
+        self.assertEqual((method["signed"], method["state"], method["reviewer"], method["day"]), (False, "not_signed", None, None))
+        self.assertEqual(method["method_sha256"], decide.method_sha256(self.root))
+        self.assertEqual(method["files"], ["method/rules-v2.json", "method/partition/registry.json", "method/search/countries.json"])
+        self.assertNotIn("signed", self.coverage)
+
+    def test_the_second_reading_is_counted_on_the_rows_that_a_program_found(self):
+        audits = self.coverage["audits"]
+        self.assertEqual((audits["of"], audits["rows_read"], audits["rows_stopped"]), (9, 3, 1))
+        self.assertEqual(audits["remarks"], {"open": 1, "confirmed_error": 0, "dismissed": 1, "no_finding": 1})
+        cell = next(c for c in self.coverage["cells"] if (c["measure_id"], c["kind"], c["region"], c["sex"]) == ("marker-c", "reference_interval", "EU", "female"))
+        self.assertEqual((cell["state"], cell["reasons"]), ("insufficient_evidence", ["AUDIT_REMARK_OPEN"]))
 
     def test_every_count_names_its_denominator(self):
-        for key in ("scopes", "evidence", "stops", "methods", "migration"):
+        for key in ("scopes", "evidence", "stops", "methods", "migration", "audits"):
             self.assertIsInstance(self.coverage[key]["of"], int, key)
             self.assertTrue(self.coverage[key]["what"], key)
-        for group in (self.coverage["outcomes"], self.coverage["signed"], {k: v for k, v in self.coverage["headline"].items() if "value" in v}):
+        for group in (self.coverage["outcomes"], {k: v for k, v in self.coverage["headline"].items() if "value" in v}):
             for key, item in group.items():
                 self.assertEqual({"value", "of", "what"} - set(item), set(), key)
         for gate, answers in self.coverage["gates"].items():
@@ -178,8 +200,11 @@ class Coverage(Release):
     def test_overview_gives_the_most_advanced_state_and_the_reason_when_there_is_none(self):
         overview = {o["region"]: o for o in self.coverage["overview"]}
         self.assertEqual([o["region"] for o in self.coverage["overview"]], ["WORLD", "EU", "US", "CN"])
-        self.assertEqual((overview["EU"]["state"], overview["EU"]["reason"], overview["EU"]["kinds_with_result"]), ("signed", None, ["reference_interval"]))
-        self.assertEqual((overview["CN"]["state"], overview["CN"]["kinds_with_result"]), ("machine_candidate", ["decision_limit"]))
+        self.assertEqual((overview["EU"]["state"], overview["EU"]["reason"], overview["EU"]["kinds_with_result"]), ("machine_candidate", None, ["reference_interval"]))
+        self.assertEqual((overview["CN"]["state"], overview["CN"]["kinds_with_result"]), ("conditional", ["decision_limit"]))
+        self.assertEqual(overview["CN"]["conditions"], ["BOUND_INCLUSION_UNKNOWN"])
+        self.assertEqual(overview["CN"]["kinds"], {"decision_limit": ["conditional"]})
+        self.assertEqual(overview["EU"]["conditions"], [])
         self.assertEqual((overview["US"]["state"], overview["US"]["reason"]), ("insufficient_evidence", "REGION_NOT_COVERED"))
         self.assertEqual(self.coverage["headline"]["pairs_with_result"]["value"], 2)
         self.assertEqual(self.coverage["headline"]["pairs_by_reason"]["reasons"], {"REGION_NOT_COVERED": 2})
@@ -188,10 +213,10 @@ class Coverage(Release):
 
     def test_each_row_is_stopped_once_at_its_first_gate(self):
         stops = self.coverage["stops"]
-        self.assertEqual(stops["by_fate"], {"eligible": 6, "stopped": 4, "shown_side_by_side": 2, "not_asked": 0})
+        self.assertEqual(stops["by_fate"], {"eligible": 4, "conditional": 1, "stopped": 5, "shown_side_by_side": 2, "not_asked": 0})
         self.assertEqual(sum(stops["by_fate"].values()), stops["of"])
         self.assertEqual(sum(stops["first_gate"].values()), stops["by_fate"]["stopped"])
-        self.assertEqual({g: n for g, n in stops["first_gate"].items() if n}, {"IDENTITY": 1, "PROVENANCE": 1, "TRANSFER": 2})
+        self.assertEqual({g: n for g, n in stops["first_gate"].items() if n}, {"IDENTITY": 1, "PROVENANCE": 2, "TRANSFER": 2})
         self.assertNotIn("SEX_OTHER", stops["by_reason"])
 
     def test_evidence_by_status_kind_and_origin(self):
@@ -210,7 +235,7 @@ class Coverage(Release):
 
     def test_every_reason_used_has_its_sentence_in_the_file(self):
         words = self.coverage["reason_words"]
-        for code in ("REGION_NOT_COVERED", "REVIEW_MISSING", "KIND_HAS_NO_MEANING_FOR_MEASURE", "ASSUMPTION_NOT_VERIFIED", "AGE_COVERAGE_PARTIAL"):
+        for code in ("REGION_NOT_COVERED", "METHOD_NOT_SIGNED", "AUDIT_REMARK_OPEN", "KIND_HAS_NO_MEANING_FOR_MEASURE", "ASSUMPTION_NOT_VERIFIED", "AGE_COVERAGE_PARTIAL"):
             self.assertTrue(words[code], code)
 
     def test_check_fails_on_an_old_file(self):
@@ -243,7 +268,7 @@ class Pages(Release):
                 seen += 1
         self.assertGreater(seen, 200)
         for name in ("index.html", "coverage.html", "evidence.html", "gates.html", "sources.html", "methods.html", "migration.html"):
-            self.assertGreater(len(NUMBER.findall(self.pages[name])), 5, name)
+            self.assertGreater(len(NUMBER.findall(self.pages[name])), 2, name)
 
     def test_a_number_changed_in_coverage_json_changes_on_the_page(self):
         copy = self.root / "release-changed"
@@ -263,7 +288,7 @@ class Pages(Release):
     def test_the_counts_in_the_first_sentences_carry_their_place(self):
         index = self.pages["index.html"]
         lead = index[index.index('<p class="lead">'):index.index("</p>", index.index('<p class="lead">'))]
-        self.assertEqual([path for path, _ in NUMBER.findall(lead)], ["headline.markers_with_result.value", "headline.markers_with_result.of", "signed.decisions.value"])
+        self.assertEqual([path for path, _ in NUMBER.findall(lead)], ["headline.markers_with_result.value", "headline.markers_with_result.of"])
         self.assertNotRegex(re.sub(r"<[^>]+>", "", NUMBER.sub("", lead)), r"\d")
         for tile in re.findall(r'<div class="tile">.*?</div>', index):
             self.assertNotRegex(re.sub(r"<[^>]+>", "", NUMBER.sub("", tile)), r"\d")
@@ -279,26 +304,70 @@ class Pages(Release):
                 used.add(state)
             # no mark stands alone: every mark is followed by a word in the same element
             self.assertEqual(len(re.findall(r'<svg class="mk-[a-z]+"', page)), len(re.findall(r'<svg class="mk-[a-z]+"[^>]*>.*?</svg><span>[A-Z][a-z]', page)), name)
-        self.assertEqual(used, {"signed", "selected", "machine_candidate", "conflict", "insufficient_evidence", "not_applicable", "not_evaluated"})
+        self.assertEqual(used, {"selected", "machine_candidate", "conditional_candidate", "conflict", "insufficient_evidence", "not_applicable", "not_evaluated"})
         states = {c["state"] for c in self.coverage["cells"]}
         self.assertEqual({s for s, _, _ in STATE.findall(self.pages["coverage.html"])} - {"not_evaluated"}, states)
 
     def test_a_state_never_uses_the_word_of_another(self):
         words = [dashboards.STATES[s][0] for s in ("machine_candidate", "conflict", "insufficient_evidence", "not_applicable", "not_evaluated", "withdrawn", "selected")]
         self.assertEqual(len(set(words)), len(words))
-        self.assertEqual(dashboards.STATES["machine_candidate"][0], "Checked by a program, nobody signed it")
-        self.assertIn("Checked by a program, nobody signed it", self.pages["index.html"])
+        self.assertEqual(dashboards.STATES["machine_candidate"][0], "Result by a program, method not signed yet")
+        self.assertIn("Result by a program, method not signed yet", self.pages["index.html"])
         self.assertNotIn("machine_candidate", re.sub(r'data-(state|n)="[^"]+"', "", self.pages["index.html"]))
 
-    def test_every_page_has_the_notice_the_signed_count_and_the_versions(self):
-        # FR-31
+    def test_every_page_has_the_notice_the_sentence_of_the_method_and_the_versions(self):
+        # FR-31, DECISIONS D-29
         manifest = json.loads((self.release / "manifest.json").read_text(encoding="utf-8"))
+        sentence = "Found and checked by a program in the original document. People review the method, not each value."
+        self.assertEqual(json.loads((ROOT / "method" / "rules-v2.json").read_text(encoding="utf-8"))["notice"], sentence)
         for name, page in self.pages.items():
             self.assertIn("<b>Not medical advice.</b>", page, name)
-            self.assertIn('Signed by a person: <span data-n="signed.decisions.value">1</span> of <span data-n="signed.decisions.of">64</span> results, '
-                          '<span data-n="signed.evidence.value">0</span> of <span data-n="signed.evidence.of">12</span> stored values', page, name)
-            self.assertLess(page.index("Not medical advice"), page.index("<section"), name)
+            self.assertIn(f"{sentence} This version of the method (rules {manifest['rules_version']}) is not signed by a person yet.", page, name)
+            self.assertLess(page.index(sentence), page.index("<section"), name)
             self.assertIn(f"Release 0.0.0-invented · rules {manifest['rules_version']} · schema {manifest['schema_version']}", page, name)
+            text = re.sub(r"<[^>]+>", " ", page).lower()
+            for gone in ("nobody signed", "signed by a person:", "reviewed by a person", "read and confirmed by a person", "human"):
+                self.assertNotIn(gone, text, name)
+
+    def test_a_signed_method_is_named_with_who_signed_and_which_version(self):
+        # O10: build the same data again with one signature on the method
+        copy = self.root / "signed"
+        for name in ("data", "method", "measures"):
+            shutil.copytree(self.root / name, copy / name)
+        self.addCleanup(shutil.rmtree, copy)
+        (copy / "build").mkdir()
+        shutil.copy(self.root / "build" / "runs.jsonl", copy / "build" / "runs.jsonl")
+        brlib.write_jsonl(copy / "method" / "signoffs.jsonl", [{"reviewer": "Invented Reviewer R", "role": "invented role", "day": "2000-01-03", "rules_version": "0.0-invented",
+                                                                "method_sha256": decide.method_sha256(copy), "verdict": "approved", "note": None}], "signoff")
+        brlib.write_jsonl(copy / "build" / "decisions.jsonl", decide.decide(copy / "data"), "decision")
+        found = coverage.coverage(copy / "data")
+        (copy / "build" / "coverage.json").write_text(coverage.text(found), encoding="utf-8")
+        build_db.build(copy / "data", copy / "build" / "release", "0.0.0-invented")
+        pages = dashboards.pages(dashboards.read_release(copy / "build" / "release"))
+        self.assertEqual((found["outcomes"]["O10"]["value"], found["outcomes"]["O10"]["signed_by"]), (1, "Invented Reviewer R"))
+        self.assertEqual((found["method"]["state"], found["method"]["day"]), ("signed", "2000-01-03"))
+        self.assertEqual((found["scopes"]["by_state"]["selected"], found["scopes"]["by_state"]["conditional"]), (1, 2))
+        self.assertEqual((found["scopes"]["by_state"]["machine_candidate"], found["scopes"]["by_state"]["conditional_candidate"]), (0, 0))
+        self.assertIn("Result with a condition, method signed", pages["coverage.html"])
+        self.assertEqual(next(o for o in found["overview"] if o["region"] == "EU")["state"], "signed")
+        for name, page in pages.items():
+            self.assertIn("is signed by Invented Reviewer R, invented role, on 2000-01-03.", page, name)
+            self.assertNotIn("not signed by a person yet", page[:page.index("<section")], name)
+        self.assertIn('<span class="v">Signed</span>', pages["index.html"])
+        self.assertIn('<span class="v">Not signed</span>', self.pages["index.html"])
+        row = pages["marker-marker-b.html"]
+        row = row[:row.index("marker-b.ri.eu.male.general")]
+        self.assertIn('data-state="selected"', row[row.rindex("<tr>"):])
+        self.assertIn("Result by a program, method signed", pages["coverage.html"])
+        self.assertNotIn("Result by a program, method signed", self.pages["coverage.html"])
+
+    def test_the_second_reading_is_on_the_first_page_and_on_the_page_of_evidence(self):
+        self.assertIn('<span data-n="audits.rows_read">3</span> <small>of <span data-n="audits.of">9</span></small>', self.pages["index.html"])
+        self.assertIn("read a second time by an independent AI", self.pages["index.html"])
+        page = self.pages["evidence.html"]
+        self.assertIn('<span data-n="audits.rows_stopped">1</span> are stopped by a remark', page)
+        self.assertIn("It can only stop a value, never admit one".replace("It can", "Its remark can"), page)
+        self.assertIn("A second, independent reading made a remark on this value", self.pages["marker-marker-c.html"])
 
     def test_the_panel_rows_hold_every_member_also_without_a_value(self):
         # FR-18: a page that shows a lipid shows the whole panel, also a member with no question
@@ -331,12 +400,74 @@ class Pages(Release):
         for decision in self.decisions:
             if decision["scope"]["measure_id"] == "marker-b":
                 self.assertIn(decision["id"], rules)
-        signed = rules[:rules.index("marker-b.ri.eu.male.general")]
-        signed = signed[signed.rindex("<tr>"):]
-        self.assertIn('data-state="selected"', signed)
-        self.assertIn("12.0 to 22.0", signed)
-        self.assertIn("Invented Standard A", signed)
+        chosen = rules[:rules.index("marker-b.ri.eu.male.general")]
+        chosen = chosen[chosen.rindex("<tr>"):]
+        self.assertIn('data-state="machine_candidate"', chosen)
+        self.assertIn("12.0 to 22.0", chosen)
+        self.assertIn("Invented Standard A", chosen)
         self.assertIn("Sources that pass every gate state different values", rules)
+
+    def test_caveats_stand_beside_the_value_on_the_marker_page_and_on_coverage(self):
+        # DECISIONS D-26, D-27: the fixture's guideline does not state the specimen, and one step names its people without a sex
+        decision = next(d for d in self.decisions if d["id"] == "marker-b.dl.cn.female.general")
+        self.assertEqual(decision["caveats"], ["BOUND_INCLUSION_UNKNOWN", "SEX_NOT_SPLIT_BY_SOURCE", "SPECIMEN_NOT_STATED_BY_GUIDELINE"])
+        page = self.pages["marker-marker-b.html"]
+        row = page[:page.index("marker-b.dl.cn.female.general")]
+        row = row[row.rindex("<tr>"):]
+        self.assertIn("To know beside the value:", row)
+        self.assertIn("The source names its people without a sex", row)
+        self.assertIn("The guideline names the test and not the material measured", row)
+        self.assertIn("20.0 to 30.0", row)
+        signed = page[:page.index("marker-b.ri.eu.male.general")]
+        self.assertNotIn("The guideline names the test", signed[signed.rindex("<tr>"):])
+        coverage_page = self.pages["coverage.html"]
+        self.assertEqual(coverage_page.count("the guideline does not state the material measured"), 1)
+        self.assertEqual(coverage_page.count("not every age is covered"), 1)
+
+    def test_the_range_of_a_limit_is_never_shown_as_a_band(self):
+        row = {"low": "29", "high": "33", "unit": "IU/L", "form": "two_sided", "low_included": None, "high_included": None, "reasons": ["RANGE_OF_A_LIMIT"]}
+        words = re.sub(r"<[^>]+>", "", dashboards.value_words(row))
+        self.assertEqual(words, "the limit lies between 29 and 33 IU/L (the range in which the source puts the limit, not a band of normal values)")
+        self.assertEqual(re.sub(r"<[^>]+>", "", dashboards.value_words({**row, "reasons": []})), "29 to 33 IU/L")
+
+    def test_an_age_printed_as_a_word_is_shown_as_that_word(self):
+        row = {"age_state": "adults", "age_from": None, "age_to": None, "age_unit": None}
+        self.assertEqual(dashboards.age_words(row), "adults (as printed, no age in numbers)")
+        self.assertNotRegex(dashboards.age_words(row), r"\d")
+        self.assertEqual(dashboards.age_words({**row, "age_state": "not_reported"}), "age not reported")
+
+    def test_a_summary_a_copy_and_a_superseded_source_say_so_beside_their_name(self):
+        release = dashboards.read_release(self.release)
+        source = release["sources"]["standard-a-0000"]
+        plain = dashboards.source_words(release, "standard-a-0000")
+        self.assertNotIn('class="tag"', plain)
+        source["relations"] = [{"type": "summary_of", "target": "standard-a-0000"}]
+        self.assertIn('<span class="tag">A summary, not the original document</span>', dashboards.source_words(release, "standard-a-0000"))
+        source["relations"] = [{"type": "copy_of", "target": "standard-a-0000"}]
+        source["status"] = "superseded"
+        words = dashboards.source_words(release, "standard-a-0000")
+        self.assertIn("A copy on another site, not compared with the official file", words)
+        self.assertIn('<span class="tag">Replaced by a later version</span>', words)
+
+    def test_a_result_with_a_condition_has_its_own_word_and_mark_and_says_the_condition_on_the_first_page(self):
+        # DECISIONS D-32: the fourth word
+        self.assertEqual(dashboards.STATES["conditional_candidate"][:2], ("Result with a condition", "conditional"))
+        self.assertNotEqual(dashboards.MARKS["conditional"], dashboards.MARKS["candidate"])
+        index = self.pages["index.html"]
+        cell = index[index.index('<td data-label="China">'):]
+        cell = cell[:cell.index("</td>")]
+        self.assertIn('data-state="conditional_candidate"><svg class="mk-conditional"', cell)
+        self.assertIn("Result with a condition", cell)
+        self.assertIn("decision limit (with a condition); the document does not say: whether the limit itself is inside", cell)
+        europe = index[index.index('<td data-label="Europe">'):]
+        self.assertNotIn("the document does not say", europe[:europe.index("</td>")])
+        self.assertIn("--conditional:", index)
+        marker = self.pages["marker-marker-b.html"]
+        row = marker[:marker.index("marker-b.dl.cn.female.general")]
+        row = row[row.rindex("<tr>"):]
+        self.assertIn('data-state="conditional_candidate"', row)
+        self.assertIn("We do not know whether the limit itself is inside the interval", row)
+        self.assertIn("step: Invented step before disease", row)
 
     def test_a_run_that_does_not_count_still_shows_its_figure_and_says_so(self):
         for name in ("methods.html", "marker-marker-b.html"):

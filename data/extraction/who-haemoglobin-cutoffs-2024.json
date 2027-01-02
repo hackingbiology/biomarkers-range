@@ -1,0 +1,1242 @@
+{
+ "source_id": "who-haemoglobin-cutoffs-2024",
+ "artifact": {
+  "url": "https://iris.who.int/server/api/core/bitstreams/f9f74397-1440-478d-a63c-26f29a01552f/content",
+  "mirror_url": null,
+  "format": "pdf",
+  "stable": true,
+  "version_label": "ISBN 978-92-4-008854-2 (electronic version)"
+ },
+ "source": {
+  "id": "who-haemoglobin-cutoffs-2024",
+  "title": "Guideline on haemoglobin cutoffs to define anaemia in individuals and populations",
+  "issuer": "World Health Organization",
+  "type": "guideline",
+  "voice": "official",
+  "url": "https://www.who.int/publications/i/item/9789240088542",
+  "doi": null,
+  "pmid": null,
+  "published": "2024",
+  "status": "in_force",
+  "superseded_by": null,
+  "issuer_region": "WORLD",
+  "countries_of_collection": [],
+  "jurisdiction": [],
+  "independence_cluster": "who-haemoglobin-cutoffs-2024",
+  "relations": [],
+  "rights": {
+   "licence": "CC-BY-NC-SA-3.0-IGO",
+   "redistribution": "facts_and_locator",
+   "quote_allowed": false,
+   "terms_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/igo",
+   "checked_on": "2027-01-02"
+  },
+  "disclosures": null,
+  "registry_id": null
+ },
+ "cohorts": [
+  {
+   "id": "who-haemoglobin-cutoffs-2024:table-3",
+   "source_id": "who-haemoglobin-cutoffs-2024",
+   "label": "The people table 3 of the guideline speaks for, by age, sex and pregnancy; the guideline recommends venous blood",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_applicable",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "not_reported",
+   "specimen": "venous blood",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "children-6-23-months",
+     "sex": "all",
+     "age": {
+      "state": "stated",
+      "from": "6",
+      "from_included": true,
+      "to": "23",
+      "to_included": true,
+      "unit": "months"
+     },
+     "n": null
+    },
+    {
+     "id": "children-24-59-months",
+     "sex": "all",
+     "age": {
+      "state": "stated",
+      "from": "24",
+      "from_included": true,
+      "to": "59",
+      "to_included": true,
+      "unit": "months"
+     },
+     "n": null
+    },
+    {
+     "id": "children-5-11-years",
+     "sex": "all",
+     "age": {
+      "state": "stated",
+      "from": "5",
+      "from_included": true,
+      "to": "11",
+      "to_included": true,
+      "unit": "years"
+     },
+     "n": null
+    },
+    {
+     "id": "girls-12-14-years",
+     "sex": "female",
+     "age": {
+      "state": "stated",
+      "from": "12",
+      "from_included": true,
+      "to": "14",
+      "to_included": true,
+      "unit": "years"
+     },
+     "n": null
+    },
+    {
+     "id": "boys-12-14-years",
+     "sex": "male",
+     "age": {
+      "state": "stated",
+      "from": "12",
+      "from_included": true,
+      "to": "14",
+      "to_included": true,
+      "unit": "years"
+     },
+     "n": null
+    },
+    {
+     "id": "women-15-65-years",
+     "sex": "female",
+     "age": {
+      "state": "stated",
+      "from": "15",
+      "from_included": true,
+      "to": "65",
+      "to_included": true,
+      "unit": "years"
+     },
+     "n": null
+    },
+    {
+     "id": "men-15-65-years",
+     "sex": "male",
+     "age": {
+      "state": "stated",
+      "from": "15",
+      "from_included": true,
+      "to": "65",
+      "to_included": true,
+      "unit": "years"
+     },
+     "n": null
+    },
+    {
+     "id": "pregnancy-first-trimester",
+     "sex": "female",
+     "age": "not_reported",
+     "n": null
+    },
+    {
+     "id": "pregnancy-second-trimester",
+     "sex": "female",
+     "age": "not_reported",
+     "n": null
+    },
+    {
+     "id": "pregnancy-third-trimester",
+     "sex": "female",
+     "age": "not_reported",
+     "n": null
+    }
+   ]
+  }
+ ],
+ "defaults": {
+  "measure_id": "hemoglobin",
+  "unit": "g/L",
+  "cohort_id": "who-haemoglobin-cutoffs-2024:table-3",
+  "kind_source_label": "haemoglobin cutoff to define anaemia severity"
+ },
+ "rows": [
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.children-6-23-months.no-anaemia",
+   "stratum_id": "children-6-23-months",
+   "stage": {
+    "name": "No anaemia",
+    "stage_kind": "normal",
+    "order": 0
+   },
+   "kind": "decision_limit",
+   "context": [],
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Children, 6–23 months",
+    "column": "Haemoglobin concentration (g/L) / No anaemia",
+    "pattern": "Children, 6–23 months\\s+(?P<low_sign>≥)(?P<low>[0-9]+)\\s"
+   }
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.children-6-23-months.mild-anaemia",
+   "stratum_id": "children-6-23-months",
+   "stage": {
+    "name": "Mild anaemia",
+    "stage_kind": "disease",
+    "order": 1
+   },
+   "kind": "decision_limit",
+   "context": [],
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Children, 6–23 months",
+    "column": "Haemoglobin concentration (g/L) / Mild anaemia",
+    "pattern": "Children, 6–23 months\\s+≥[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s"
+   },
+   "low_included": true,
+   "high_included": true
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.children-6-23-months.moderate-anaemia",
+   "stratum_id": "children-6-23-months",
+   "stage": {
+    "name": "Moderate anaemia",
+    "stage_kind": "disease",
+    "order": 2
+   },
+   "kind": "decision_limit",
+   "context": [],
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Children, 6–23 months",
+    "column": "Haemoglobin concentration (g/L) / Moderate anaemia",
+    "pattern": "Children, 6–23 months\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s"
+   },
+   "low_included": true,
+   "high_included": true
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.children-6-23-months.severe-anaemia",
+   "stratum_id": "children-6-23-months",
+   "stage": {
+    "name": "Severe anaemia",
+    "stage_kind": "disease",
+    "order": 3
+   },
+   "kind": "decision_limit",
+   "context": [],
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Children, 6–23 months",
+    "column": "Haemoglobin concentration (g/L) / Severe anaemia",
+    "pattern": "Children, 6–23 months\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<high_sign><)(?P<high>[0-9]+)"
+   }
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.children-24-59-months.no-anaemia",
+   "stratum_id": "children-24-59-months",
+   "stage": {
+    "name": "No anaemia",
+    "stage_kind": "normal",
+    "order": 0
+   },
+   "kind": "decision_limit",
+   "context": [],
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Children, 24–59 months",
+    "column": "Haemoglobin concentration (g/L) / No anaemia",
+    "pattern": "Children, 24–59 months\\s+(?P<low_sign>≥)(?P<low>[0-9]+)\\s"
+   }
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.children-24-59-months.mild-anaemia",
+   "stratum_id": "children-24-59-months",
+   "stage": {
+    "name": "Mild anaemia",
+    "stage_kind": "disease",
+    "order": 1
+   },
+   "kind": "decision_limit",
+   "context": [],
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Children, 24–59 months",
+    "column": "Haemoglobin concentration (g/L) / Mild anaemia",
+    "pattern": "Children, 24–59 months\\s+≥[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s"
+   },
+   "low_included": true,
+   "high_included": true
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.children-24-59-months.moderate-anaemia",
+   "stratum_id": "children-24-59-months",
+   "stage": {
+    "name": "Moderate anaemia",
+    "stage_kind": "disease",
+    "order": 2
+   },
+   "kind": "decision_limit",
+   "context": [],
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Children, 24–59 months",
+    "column": "Haemoglobin concentration (g/L) / Moderate anaemia",
+    "pattern": "Children, 24–59 months\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s"
+   },
+   "low_included": true,
+   "high_included": true
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.children-24-59-months.severe-anaemia",
+   "stratum_id": "children-24-59-months",
+   "stage": {
+    "name": "Severe anaemia",
+    "stage_kind": "disease",
+    "order": 3
+   },
+   "kind": "decision_limit",
+   "context": [],
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Children, 24–59 months",
+    "column": "Haemoglobin concentration (g/L) / Severe anaemia",
+    "pattern": "Children, 24–59 months\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<high_sign><)(?P<high>[0-9]+)"
+   }
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.children-5-11-years.no-anaemia",
+   "stratum_id": "children-5-11-years",
+   "stage": {
+    "name": "No anaemia",
+    "stage_kind": "normal",
+    "order": 0
+   },
+   "kind": "decision_limit",
+   "context": [],
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Children, 5–11 years",
+    "column": "Haemoglobin concentration (g/L) / No anaemia",
+    "pattern": "Children, 5–11 years\\s+(?P<low_sign>≥)(?P<low>[0-9]+)\\s"
+   }
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.children-5-11-years.mild-anaemia",
+   "stratum_id": "children-5-11-years",
+   "stage": {
+    "name": "Mild anaemia",
+    "stage_kind": "disease",
+    "order": 1
+   },
+   "kind": "decision_limit",
+   "context": [],
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Children, 5–11 years",
+    "column": "Haemoglobin concentration (g/L) / Mild anaemia",
+    "pattern": "Children, 5–11 years\\s+≥[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s"
+   },
+   "low_included": true,
+   "high_included": true
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.children-5-11-years.moderate-anaemia",
+   "stratum_id": "children-5-11-years",
+   "stage": {
+    "name": "Moderate anaemia",
+    "stage_kind": "disease",
+    "order": 2
+   },
+   "kind": "decision_limit",
+   "context": [],
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Children, 5–11 years",
+    "column": "Haemoglobin concentration (g/L) / Moderate anaemia",
+    "pattern": "Children, 5–11 years\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s"
+   },
+   "low_included": true,
+   "high_included": true
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.children-5-11-years.severe-anaemia",
+   "stratum_id": "children-5-11-years",
+   "stage": {
+    "name": "Severe anaemia",
+    "stage_kind": "disease",
+    "order": 3
+   },
+   "kind": "decision_limit",
+   "context": [],
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Children, 5–11 years",
+    "column": "Haemoglobin concentration (g/L) / Severe anaemia",
+    "pattern": "Children, 5–11 years\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<high_sign><)(?P<high>[0-9]+)"
+   }
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.girls-12-14-years.no-anaemia",
+   "stratum_id": "girls-12-14-years",
+   "stage": {
+    "name": "No anaemia",
+    "stage_kind": "normal",
+    "order": 0
+   },
+   "kind": "decision_limit",
+   "context": [
+    {
+     "type": "pregnancy",
+     "code": "pregnancy",
+     "words": "nonpregnant",
+     "negated": true
+    }
+   ],
+   "reasons": [],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Children, 12–14 years, nonpregnant girls",
+    "column": "Haemoglobin concentration (g/L) / No anaemia",
+    "pattern": "Children, 12–14 years,\\n\\s+(?P<low_sign>≥)(?P<low>[0-9]+)\\s[^\\n]*\\n\\s+nonpregnant girls"
+   }
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.girls-12-14-years.mild-anaemia",
+   "stratum_id": "girls-12-14-years",
+   "stage": {
+    "name": "Mild anaemia",
+    "stage_kind": "disease",
+    "order": 1
+   },
+   "kind": "decision_limit",
+   "context": [
+    {
+     "type": "pregnancy",
+     "code": "pregnancy",
+     "words": "nonpregnant",
+     "negated": true
+    }
+   ],
+   "reasons": [],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Children, 12–14 years, nonpregnant girls",
+    "column": "Haemoglobin concentration (g/L) / Mild anaemia",
+    "pattern": "Children, 12–14 years,\\n\\s+≥[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s[^\\n]*\\n\\s+nonpregnant girls"
+   },
+   "low_included": true,
+   "high_included": true
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.girls-12-14-years.moderate-anaemia",
+   "stratum_id": "girls-12-14-years",
+   "stage": {
+    "name": "Moderate anaemia",
+    "stage_kind": "disease",
+    "order": 2
+   },
+   "kind": "decision_limit",
+   "context": [
+    {
+     "type": "pregnancy",
+     "code": "pregnancy",
+     "words": "nonpregnant",
+     "negated": true
+    }
+   ],
+   "reasons": [],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Children, 12–14 years, nonpregnant girls",
+    "column": "Haemoglobin concentration (g/L) / Moderate anaemia",
+    "pattern": "Children, 12–14 years,\\n\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s[^\\n]*\\n\\s+nonpregnant girls"
+   },
+   "low_included": true,
+   "high_included": true
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.girls-12-14-years.severe-anaemia",
+   "stratum_id": "girls-12-14-years",
+   "stage": {
+    "name": "Severe anaemia",
+    "stage_kind": "disease",
+    "order": 3
+   },
+   "kind": "decision_limit",
+   "context": [
+    {
+     "type": "pregnancy",
+     "code": "pregnancy",
+     "words": "nonpregnant",
+     "negated": true
+    }
+   ],
+   "reasons": [],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Children, 12–14 years, nonpregnant girls",
+    "column": "Haemoglobin concentration (g/L) / Severe anaemia",
+    "pattern": "Children, 12–14 years,\\n\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<high_sign><)(?P<high>[0-9]+)[^\\n]*\\n\\s+nonpregnant girls"
+   }
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.boys-12-14-years.no-anaemia",
+   "stratum_id": "boys-12-14-years",
+   "stage": {
+    "name": "No anaemia",
+    "stage_kind": "normal",
+    "order": 0
+   },
+   "kind": "decision_limit",
+   "context": [],
+   "reasons": [],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Children, 12–14 years, boys",
+    "column": "Haemoglobin concentration (g/L) / No anaemia",
+    "pattern": "Children, 12–14 years, boys\\s+(?P<low_sign>≥)(?P<low>[0-9]+)\\s"
+   }
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.boys-12-14-years.mild-anaemia",
+   "stratum_id": "boys-12-14-years",
+   "stage": {
+    "name": "Mild anaemia",
+    "stage_kind": "disease",
+    "order": 1
+   },
+   "kind": "decision_limit",
+   "context": [],
+   "reasons": [],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Children, 12–14 years, boys",
+    "column": "Haemoglobin concentration (g/L) / Mild anaemia",
+    "pattern": "Children, 12–14 years, boys\\s+≥[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s"
+   },
+   "low_included": true,
+   "high_included": true
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.boys-12-14-years.moderate-anaemia",
+   "stratum_id": "boys-12-14-years",
+   "stage": {
+    "name": "Moderate anaemia",
+    "stage_kind": "disease",
+    "order": 2
+   },
+   "kind": "decision_limit",
+   "context": [],
+   "reasons": [],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Children, 12–14 years, boys",
+    "column": "Haemoglobin concentration (g/L) / Moderate anaemia",
+    "pattern": "Children, 12–14 years, boys\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s"
+   },
+   "low_included": true,
+   "high_included": true
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.boys-12-14-years.severe-anaemia",
+   "stratum_id": "boys-12-14-years",
+   "stage": {
+    "name": "Severe anaemia",
+    "stage_kind": "disease",
+    "order": 3
+   },
+   "kind": "decision_limit",
+   "context": [],
+   "reasons": [],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Children, 12–14 years, boys",
+    "column": "Haemoglobin concentration (g/L) / Severe anaemia",
+    "pattern": "Children, 12–14 years, boys\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<high_sign><)(?P<high>[0-9]+)"
+   }
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.women-15-65-years.no-anaemia",
+   "stratum_id": "women-15-65-years",
+   "stage": {
+    "name": "No anaemia",
+    "stage_kind": "normal",
+    "order": 0
+   },
+   "kind": "decision_limit",
+   "context": [
+    {
+     "type": "pregnancy",
+     "code": "pregnancy",
+     "words": "nonpregnant",
+     "negated": true
+    }
+   ],
+   "reasons": [],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Adults, 15–65 years, nonpregnant women",
+    "column": "Haemoglobin concentration (g/L) / No anaemia",
+    "pattern": "Adults, 15–65 years,\\n\\s+(?P<low_sign>≥)(?P<low>[0-9]+)\\s[^\\n]*\\n\\s+nonpregnant women"
+   }
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.women-15-65-years.mild-anaemia",
+   "stratum_id": "women-15-65-years",
+   "stage": {
+    "name": "Mild anaemia",
+    "stage_kind": "disease",
+    "order": 1
+   },
+   "kind": "decision_limit",
+   "context": [
+    {
+     "type": "pregnancy",
+     "code": "pregnancy",
+     "words": "nonpregnant",
+     "negated": true
+    }
+   ],
+   "reasons": [],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Adults, 15–65 years, nonpregnant women",
+    "column": "Haemoglobin concentration (g/L) / Mild anaemia",
+    "pattern": "Adults, 15–65 years,\\n\\s+≥[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s[^\\n]*\\n\\s+nonpregnant women"
+   },
+   "low_included": true,
+   "high_included": true
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.women-15-65-years.moderate-anaemia",
+   "stratum_id": "women-15-65-years",
+   "stage": {
+    "name": "Moderate anaemia",
+    "stage_kind": "disease",
+    "order": 2
+   },
+   "kind": "decision_limit",
+   "context": [
+    {
+     "type": "pregnancy",
+     "code": "pregnancy",
+     "words": "nonpregnant",
+     "negated": true
+    }
+   ],
+   "reasons": [],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Adults, 15–65 years, nonpregnant women",
+    "column": "Haemoglobin concentration (g/L) / Moderate anaemia",
+    "pattern": "Adults, 15–65 years,\\n\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s[^\\n]*\\n\\s+nonpregnant women"
+   },
+   "low_included": true,
+   "high_included": true
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.women-15-65-years.severe-anaemia",
+   "stratum_id": "women-15-65-years",
+   "stage": {
+    "name": "Severe anaemia",
+    "stage_kind": "disease",
+    "order": 3
+   },
+   "kind": "decision_limit",
+   "context": [
+    {
+     "type": "pregnancy",
+     "code": "pregnancy",
+     "words": "nonpregnant",
+     "negated": true
+    }
+   ],
+   "reasons": [],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Adults, 15–65 years, nonpregnant women",
+    "column": "Haemoglobin concentration (g/L) / Severe anaemia",
+    "pattern": "Adults, 15–65 years,\\n\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<high_sign><)(?P<high>[0-9]+)[^\\n]*\\n\\s+nonpregnant women"
+   }
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.men-15-65-years.no-anaemia",
+   "stratum_id": "men-15-65-years",
+   "stage": {
+    "name": "No anaemia",
+    "stage_kind": "normal",
+    "order": 0
+   },
+   "kind": "decision_limit",
+   "context": [],
+   "reasons": [],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Adults, 15–65 years, men",
+    "column": "Haemoglobin concentration (g/L) / No anaemia",
+    "pattern": "Adults, 15–65 years, men\\s+(?P<low_sign>≥)(?P<low>[0-9]+)\\s"
+   }
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.men-15-65-years.mild-anaemia",
+   "stratum_id": "men-15-65-years",
+   "stage": {
+    "name": "Mild anaemia",
+    "stage_kind": "disease",
+    "order": 1
+   },
+   "kind": "decision_limit",
+   "context": [],
+   "reasons": [],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Adults, 15–65 years, men",
+    "column": "Haemoglobin concentration (g/L) / Mild anaemia",
+    "pattern": "Adults, 15–65 years, men\\s+≥[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s"
+   },
+   "low_included": true,
+   "high_included": true
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.men-15-65-years.moderate-anaemia",
+   "stratum_id": "men-15-65-years",
+   "stage": {
+    "name": "Moderate anaemia",
+    "stage_kind": "disease",
+    "order": 2
+   },
+   "kind": "decision_limit",
+   "context": [],
+   "reasons": [],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Adults, 15–65 years, men",
+    "column": "Haemoglobin concentration (g/L) / Moderate anaemia",
+    "pattern": "Adults, 15–65 years, men\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s"
+   },
+   "low_included": true,
+   "high_included": true
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.dl.men-15-65-years.severe-anaemia",
+   "stratum_id": "men-15-65-years",
+   "stage": {
+    "name": "Severe anaemia",
+    "stage_kind": "disease",
+    "order": 3
+   },
+   "kind": "decision_limit",
+   "context": [],
+   "reasons": [],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Adults, 15–65 years, men",
+    "column": "Haemoglobin concentration (g/L) / Severe anaemia",
+    "pattern": "Adults, 15–65 years, men\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<high_sign><)(?P<high>[0-9]+)"
+   }
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.ctx.pregnancy-first-trimester.no-anaemia",
+   "stratum_id": "pregnancy-first-trimester",
+   "stage": {
+    "name": "No anaemia",
+    "stage_kind": "normal",
+    "order": 0
+   },
+   "kind": "context_limit",
+   "context": [
+    {
+     "type": "pregnancy",
+     "code": "first-trimester",
+     "words": "Pregnancy, first trimester",
+     "negated": false
+    }
+   ],
+   "reasons": [],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Pregnancy, First trimester",
+    "column": "Haemoglobin concentration (g/L) / No anaemia",
+    "pattern": "\\n\\s+First trimester\\s+(?P<low_sign>≥)(?P<low>[0-9]+)\\s"
+   }
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.ctx.pregnancy-first-trimester.mild-anaemia",
+   "stratum_id": "pregnancy-first-trimester",
+   "stage": {
+    "name": "Mild anaemia",
+    "stage_kind": "disease",
+    "order": 1
+   },
+   "kind": "context_limit",
+   "context": [
+    {
+     "type": "pregnancy",
+     "code": "first-trimester",
+     "words": "Pregnancy, first trimester",
+     "negated": false
+    }
+   ],
+   "reasons": [],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Pregnancy, First trimester",
+    "column": "Haemoglobin concentration (g/L) / Mild anaemia",
+    "pattern": "\\n\\s+First trimester\\s+≥[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s"
+   },
+   "low_included": true,
+   "high_included": true
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.ctx.pregnancy-first-trimester.moderate-anaemia",
+   "stratum_id": "pregnancy-first-trimester",
+   "stage": {
+    "name": "Moderate anaemia",
+    "stage_kind": "disease",
+    "order": 2
+   },
+   "kind": "context_limit",
+   "context": [
+    {
+     "type": "pregnancy",
+     "code": "first-trimester",
+     "words": "Pregnancy, first trimester",
+     "negated": false
+    }
+   ],
+   "reasons": [],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Pregnancy, First trimester",
+    "column": "Haemoglobin concentration (g/L) / Moderate anaemia",
+    "pattern": "\\n\\s+First trimester\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s"
+   },
+   "low_included": true,
+   "high_included": true
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.ctx.pregnancy-first-trimester.severe-anaemia",
+   "stratum_id": "pregnancy-first-trimester",
+   "stage": {
+    "name": "Severe anaemia",
+    "stage_kind": "disease",
+    "order": 3
+   },
+   "kind": "context_limit",
+   "context": [
+    {
+     "type": "pregnancy",
+     "code": "first-trimester",
+     "words": "Pregnancy, first trimester",
+     "negated": false
+    }
+   ],
+   "reasons": [],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Pregnancy, First trimester",
+    "column": "Haemoglobin concentration (g/L) / Severe anaemia",
+    "pattern": "\\n\\s+First trimester\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<high_sign><)(?P<high>[0-9]+)"
+   }
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.ctx.pregnancy-second-trimester.no-anaemia",
+   "stratum_id": "pregnancy-second-trimester",
+   "stage": {
+    "name": "No anaemia",
+    "stage_kind": "normal",
+    "order": 0
+   },
+   "kind": "context_limit",
+   "context": [
+    {
+     "type": "pregnancy",
+     "code": "second-trimester",
+     "words": "Pregnancy, second trimester",
+     "negated": false
+    }
+   ],
+   "reasons": [],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Pregnancy, Second trimester",
+    "column": "Haemoglobin concentration (g/L) / No anaemia",
+    "pattern": "\\n\\s+Second trimester\\s+(?P<low_sign>≥)(?P<low>[0-9]+)\\s"
+   }
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.ctx.pregnancy-second-trimester.mild-anaemia",
+   "stratum_id": "pregnancy-second-trimester",
+   "stage": {
+    "name": "Mild anaemia",
+    "stage_kind": "disease",
+    "order": 1
+   },
+   "kind": "context_limit",
+   "context": [
+    {
+     "type": "pregnancy",
+     "code": "second-trimester",
+     "words": "Pregnancy, second trimester",
+     "negated": false
+    }
+   ],
+   "reasons": [],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Pregnancy, Second trimester",
+    "column": "Haemoglobin concentration (g/L) / Mild anaemia",
+    "pattern": "\\n\\s+Second trimester\\s+≥[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s"
+   },
+   "low_included": true,
+   "high_included": true
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.ctx.pregnancy-second-trimester.moderate-anaemia",
+   "stratum_id": "pregnancy-second-trimester",
+   "stage": {
+    "name": "Moderate anaemia",
+    "stage_kind": "disease",
+    "order": 2
+   },
+   "kind": "context_limit",
+   "context": [
+    {
+     "type": "pregnancy",
+     "code": "second-trimester",
+     "words": "Pregnancy, second trimester",
+     "negated": false
+    }
+   ],
+   "reasons": [],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Pregnancy, Second trimester",
+    "column": "Haemoglobin concentration (g/L) / Moderate anaemia",
+    "pattern": "\\n\\s+Second trimester\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s"
+   },
+   "low_included": true,
+   "high_included": true
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.ctx.pregnancy-second-trimester.severe-anaemia",
+   "stratum_id": "pregnancy-second-trimester",
+   "stage": {
+    "name": "Severe anaemia",
+    "stage_kind": "disease",
+    "order": 3
+   },
+   "kind": "context_limit",
+   "context": [
+    {
+     "type": "pregnancy",
+     "code": "second-trimester",
+     "words": "Pregnancy, second trimester",
+     "negated": false
+    }
+   ],
+   "reasons": [],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Pregnancy, Second trimester",
+    "column": "Haemoglobin concentration (g/L) / Severe anaemia",
+    "pattern": "\\n\\s+Second trimester\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<high_sign><)(?P<high>[0-9]+)"
+   }
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.ctx.pregnancy-third-trimester.no-anaemia",
+   "stratum_id": "pregnancy-third-trimester",
+   "stage": {
+    "name": "No anaemia",
+    "stage_kind": "normal",
+    "order": 0
+   },
+   "kind": "context_limit",
+   "context": [
+    {
+     "type": "pregnancy",
+     "code": "third-trimester",
+     "words": "Pregnancy, third trimester",
+     "negated": false
+    }
+   ],
+   "reasons": [],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Pregnancy, Third trimester",
+    "column": "Haemoglobin concentration (g/L) / No anaemia",
+    "pattern": "\\n\\s+Third trimester\\s+(?P<low_sign>≥)(?P<low>[0-9]+)\\s"
+   }
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.ctx.pregnancy-third-trimester.mild-anaemia",
+   "stratum_id": "pregnancy-third-trimester",
+   "stage": {
+    "name": "Mild anaemia",
+    "stage_kind": "disease",
+    "order": 1
+   },
+   "kind": "context_limit",
+   "context": [
+    {
+     "type": "pregnancy",
+     "code": "third-trimester",
+     "words": "Pregnancy, third trimester",
+     "negated": false
+    }
+   ],
+   "reasons": [],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Pregnancy, Third trimester",
+    "column": "Haemoglobin concentration (g/L) / Mild anaemia",
+    "pattern": "\\n\\s+Third trimester\\s+≥[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s"
+   },
+   "low_included": true,
+   "high_included": true
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.ctx.pregnancy-third-trimester.moderate-anaemia",
+   "stratum_id": "pregnancy-third-trimester",
+   "stage": {
+    "name": "Moderate anaemia",
+    "stage_kind": "disease",
+    "order": 2
+   },
+   "kind": "context_limit",
+   "context": [
+    {
+     "type": "pregnancy",
+     "code": "third-trimester",
+     "words": "Pregnancy, third trimester",
+     "negated": false
+    }
+   ],
+   "reasons": [],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Pregnancy, Third trimester",
+    "column": "Haemoglobin concentration (g/L) / Moderate anaemia",
+    "pattern": "\\n\\s+Third trimester\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s"
+   },
+   "low_included": true,
+   "high_included": true
+  },
+  {
+   "id": "hemoglobin.who-haemoglobin-cutoffs-2024.ctx.pregnancy-third-trimester.severe-anaemia",
+   "stratum_id": "pregnancy-third-trimester",
+   "stage": {
+    "name": "Severe anaemia",
+    "stage_kind": "disease",
+    "order": 3
+   },
+   "kind": "context_limit",
+   "context": [
+    {
+     "type": "pregnancy",
+     "code": "third-trimester",
+     "words": "Pregnancy, third trimester",
+     "negated": false
+    }
+   ],
+   "reasons": [],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 31,
+    "table": "Table 3. Haemoglobin cutoffs to define anaemia severity in individuals",
+    "row": "Pregnancy, Third trimester",
+    "column": "Haemoglobin concentration (g/L) / Severe anaemia",
+    "pattern": "\\n\\s+Third trimester\\s+≥[0-9]+\\s+[0-9]+–[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<high_sign><)(?P<high>[0-9]+)"
+   }
+  }
+ ],
+ "proofs": [
+  {
+   "what": "venous blood is recommended",
+   "locator": {
+    "type": "pdf_text",
+    "page": 41,
+    "table": null,
+    "row": "Use of venous blood",
+    "column": null,
+    "pattern": "Use of venous blood, automated haematology analysers and high-quality control measures are recommended for the assessment of haemoglobin concentration in individuals and populations"
+   }
+  },
+  {
+   "what": "the cutoffs are 5th percentiles of apparently healthy people",
+   "locator": {
+    "type": "pdf_text",
+    "page": 31,
+    "table": null,
+    "row": "5th percentiles of haemoglobin distributions",
+    "column": null,
+    "pattern": "calculated the 5th percentiles of haemoglobin distributions derived from apparently healthy, ethnically diverse populations"
+   }
+  },
+  {
+   "what": "year and licence",
+   "locator": {
+    "type": "pdf_text",
+    "page": 3,
+    "table": null,
+    "row": "World Health Organization 2024 licence",
+    "column": null,
+    "pattern": "© World Health Organization 2024 .{0,200}?CC BY-NC-SA 3\\.0 IGO"
+   }
+  }
+ ],
+ "searches": [
+  {
+   "measure_id": "hemoglobin",
+   "region": "WORLD",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "site of the World Health Organization, page of the publication 9789240088542, file in its repository (iris.who.int), table 3",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  }
+ ],
+ "notes": {
+  "steps": "No anaemia, mild, moderate and severe anaemia are the words of table 3. No anaemia has stage_kind normal, the three others disease.",
+  "sex": "Rows for 'Children' of 6 months to 11 years name the people without a sex and print one value: sex all with SEX_NOT_SPLIT_BY_SOURCE (D-26). From 12 years the table itself names girls, boys, women and men.",
+  "pregnancy": "Rows for pregnancy are context_limit with the trimester. 'Nonpregnant' is kept as a context with negated true. The table gives no age for pregnancy: not_reported.",
+  "ages": "As printed: 6–23 months, 24–59 months, 5–11 years, 12–14 years, 15–65 years, both ends inside.",
+  "not written": "Table 2 (the cutoff of anaemia alone: the same numbers as the column 'No anaemia'); the adjustments for elevation (table 4) and smoking (table 5), which the guideline asks to apply before the cutoffs; table 6 on populations.",
+  "specimen": "The guideline recommends venous blood (normative statement 3) and says that capillary blood differs."
+ },
+ "artifact_id": "who-haemoglobin-cutoffs-2024@315a402cb68e"
+}

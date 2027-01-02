@@ -1,8 +1,8 @@
 {
- "schema_version": 1,
+ "schema_version": 5,
  "release": "0.0.0-invented",
  "rules_version": "0.0-invented",
- "notice": "Not medical advice. A row says machine_verified when only a program checked it, and human_approved only when a person signed.",
+ "notice": "Not medical advice. Found and checked by a program in the original document. People review the method, not each value. A row says method_approved when a named person signed the version of the method that made it.",
  "loinc_notice": "This material contains content from LOINC (https://loinc.org), copyright Regenstrief Institute, Inc.",
  "panels": [
   {
@@ -27,6 +27,7 @@
    "age_from_included": true,
    "age_to": 65,
    "age_to_included": false,
+   "age_words": null,
    "low": "12.0",
    "low_included": true,
    "high": "24.0",
@@ -35,6 +36,7 @@
    "ucum": "mg/dL",
    "population": "Invented reference people of Standard A",
    "method": null,
+   "specimen": "serum",
    "context": [],
    "stage": null,
    "stated_by": null,
@@ -60,6 +62,12 @@
    "reasons": [
     "ONLY_ELIGIBLE_CLUSTER",
     "REVIEW_MISSING"
+   ],
+   "caveats": [
+    "AGE_GAP_ABOVE_65"
+   ],
+   "caveat_words": [
+    "AGE_GAP_ABOVE_65"
    ]
   },
   {
@@ -74,6 +82,7 @@
    "age_from_included": true,
    "age_to": 65,
    "age_to_included": false,
+   "age_words": null,
    "low": "10.0",
    "low_included": true,
    "high": "20.0",
@@ -82,6 +91,7 @@
    "ucum": "mg/dL",
    "population": "Invented reference people of Standard A",
    "method": null,
+   "specimen": "serum",
    "context": [],
    "stage": null,
    "stated_by": null,
@@ -106,7 +116,9 @@
    "signed_by": null,
    "reasons": [
     "SETS_DIFFER"
-   ]
+   ],
+   "caveats": [],
+   "caveat_words": []
   },
   {
    "id": "marker-b.standard-c-0000.ri.men-18-65@1",
@@ -120,6 +132,7 @@
    "age_from_included": true,
    "age_to": 65,
    "age_to_included": false,
+   "age_words": null,
    "low": "13.0",
    "low_included": true,
    "high": "23.0",
@@ -128,6 +141,7 @@
    "ucum": "mg/dL",
    "population": "Invented reference people of Standard C",
    "method": null,
+   "specimen": "serum",
    "context": [],
    "stage": null,
    "stated_by": null,
@@ -153,6 +167,12 @@
    "reasons": [
     "ONLY_ELIGIBLE_CLUSTER",
     "REVIEW_MISSING"
+   ],
+   "caveats": [
+    "AGE_GAP_ABOVE_65"
+   ],
+   "caveat_words": [
+    "AGE_GAP_ABOVE_65"
    ]
   },
   {
@@ -167,6 +187,7 @@
    "age_from_included": true,
    "age_to": 65,
    "age_to_included": false,
+   "age_words": null,
    "low": "11.0",
    "low_included": true,
    "high": "19.0",
@@ -175,6 +196,7 @@
    "ucum": "mg/dL",
    "population": "Invented reference people of Standard C",
    "method": null,
+   "specimen": "serum",
    "context": [],
    "stage": null,
    "stated_by": null,
@@ -200,6 +222,12 @@
    "reasons": [
     "ONLY_ELIGIBLE_CLUSTER",
     "REVIEW_MISSING"
+   ],
+   "caveats": [
+    "AGE_GAP_ABOVE_65"
+   ],
+   "caveat_words": [
+    "AGE_GAP_ABOVE_65"
    ]
   },
   {
@@ -214,6 +242,7 @@
    "age_from_included": true,
    "age_to": 65,
    "age_to_included": false,
+   "age_words": null,
    "low": "9.0",
    "low_included": true,
    "high": "22.0",
@@ -222,6 +251,7 @@
    "ucum": "mg/dL",
    "population": "Invented reference women of Standard H",
    "method": null,
+   "specimen": "serum",
    "context": [],
    "stage": null,
    "stated_by": null,
@@ -246,7 +276,9 @@
    "signed_by": null,
    "reasons": [
     "SETS_DIFFER"
-   ]
+   ],
+   "caveats": [],
+   "caveat_words": []
   },
   {
    "id": "marker-b.survey-d-0000.pp.women-18-65@1",
@@ -260,6 +292,7 @@
    "age_from_included": true,
    "age_to": 65,
    "age_to_included": false,
+   "age_words": null,
    "low": "8.0",
    "low_included": true,
    "high": "26.0",
@@ -268,6 +301,7 @@
    "ucum": "mg/dL",
    "population": "Invented sample of Survey D",
    "method": null,
+   "specimen": "serum",
    "context": [],
    "stage": null,
    "stated_by": null,
@@ -290,7 +324,9 @@
    "decision_state": null,
    "review_state": "machine_verified",
    "signed_by": null,
-   "reasons": []
+   "reasons": [],
+   "caveats": [],
+   "caveat_words": []
   },
   {
    "id": "marker-c.guideline-g-0000.dl.step-1@1",
@@ -304,6 +340,7 @@
    "age_from_included": null,
    "age_to": null,
    "age_to_included": null,
+   "age_words": null,
    "low": null,
    "low_included": null,
    "high": "5.0",
@@ -312,6 +349,7 @@
    "ucum": "mmol/L",
    "population": "not_reported",
    "method": null,
+   "specimen": null,
    "context": [],
    "stage": {
     "name": "Invented step 1",
@@ -341,7 +379,9 @@
    "reasons": [
     "ONLY_ELIGIBLE_CLUSTER",
     "REVIEW_MISSING"
-   ]
+   ],
+   "caveats": [],
+   "caveat_words": []
   },
   {
    "id": "marker-c.guideline-g-0000.dl.step-1@1",
@@ -355,6 +395,7 @@
    "age_from_included": null,
    "age_to": null,
    "age_to_included": null,
+   "age_words": null,
    "low": null,
    "low_included": null,
    "high": "5.0",
@@ -363,6 +404,7 @@
    "ucum": "mmol/L",
    "population": "not_reported",
    "method": null,
+   "specimen": null,
    "context": [],
    "stage": {
     "name": "Invented step 1",
@@ -392,7 +434,9 @@
    "reasons": [
     "ONLY_ELIGIBLE_CLUSTER",
     "REVIEW_MISSING"
-   ]
+   ],
+   "caveats": [],
+   "caveat_words": []
   }
  ],
  "abstentions": [

@@ -1,0 +1,170 @@
+{
+ "source_id": "ada-glycemic-targets",
+ "artifact_id": "ada-glycemic-targets@72af68136757",
+ "artifact": {
+  "url": "https://diabetes.org/living-with-diabetes/treatment-care/checking-your-blood-sugar",
+  "mirror_url": null,
+  "format": "html",
+  "stable": false,
+  "version_label": null
+ },
+ "source": {
+  "id": "ada-glycemic-targets",
+  "title": "Check Your Blood Glucose: diabetes testing and monitoring (page with the glycemic targets of the ADA)",
+  "issuer": "American Diabetes Association",
+  "type": "guideline",
+  "voice": "official",
+  "url": "https://diabetes.org/living-with-diabetes/treatment-care/checking-your-blood-sugar",
+  "doi": null,
+  "pmid": null,
+  "published": null,
+  "status": "unknown",
+  "superseded_by": null,
+  "issuer_region": "US",
+  "countries_of_collection": [],
+  "jurisdiction": [],
+  "independence_cluster": "ada-standards-of-care",
+  "relations": [],
+  "rights": {
+   "licence": "unknown",
+   "redistribution": "facts_and_locator",
+   "quote_allowed": false,
+   "terms_url": null,
+   "checked_on": "2027-01-02"
+  },
+  "disclosures": null,
+  "registry_id": null
+ },
+ "cohorts": [
+  {
+   "id": "ada-glycemic-targets:adults-with-diabetes",
+   "source_id": "ada-glycemic-targets",
+   "label": "The people the targets are for: most nonpregnant adults with diabetes. No age in numbers, no specimen for A1C",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_applicable",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "not_reported",
+   "specimen": "not_reported",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "nonpregnant-adults-with-diabetes",
+     "sex": "all",
+     "age": {
+      "printed": {
+       "locator": {
+        "type": "html_text",
+        "page": null,
+        "table": null,
+        "row": "most nonpregnant adults with diabetes",
+        "column": null,
+        "pattern": "suggests the following targets for most nonpregnant (?P<value>[a-z]+) with diabetes"
+       },
+       "as": "text"
+      }
+     },
+     "n": null
+    }
+   ]
+  }
+ ],
+ "defaults": {},
+ "rows": [
+  {
+   "id": "hba1c.ada-glycemic-targets.tt.nonpregnant-adults-with-diabetes",
+   "measure_id": "hba1c",
+   "kind": "therapeutic_target",
+   "kind_source_label": "targets for most nonpregnant adults with diabetes",
+   "cohort_id": "ada-glycemic-targets:adults-with-diabetes",
+   "stratum_id": "nonpregnant-adults-with-diabetes",
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "sign_map": {
+    "Less than": "<"
+   },
+   "context": [
+    {
+     "type": "condition",
+     "code": "diabetes",
+     "words": "most nonpregnant adults with diabetes",
+     "negated": false
+    },
+    {
+     "type": "pregnancy",
+     "code": "pregnant",
+     "words": "nonpregnant adults",
+     "negated": true
+    }
+   ],
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "A1C",
+    "column": "targets for most nonpregnant adults with diabetes",
+    "pattern": "suggests the following targets for most nonpregnant adults with diabetes\\. .{0,200}?A1C: (?P<high_sign>Less than) (?P<high>[0-9.]+)(?P<unit>%) A1C may also be reported as eAG"
+   }
+  }
+ ],
+ "proofs": [
+  {
+   "what": "the people",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "most nonpregnant adults with diabetes",
+    "column": null,
+    "pattern": "The American Diabetes Association suggests the following targets for most nonpregnant adults with diabetes"
+   }
+  }
+ ],
+ "searches": [
+  {
+   "measure_id": "hba1c",
+   "region": "US",
+   "kind": "therapeutic_target",
+   "result": "found",
+   "searched": [
+    {
+     "where": "site of the American Diabetes Association, page 'checking your blood sugar', targets",
+     "words": "the page was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The Standards of Care in Diabetes 2027 (Diabetes Care 50, Supplement 1), which are the document in force, answered 403 to the program (diabetesjournals.org). The page of the ADA on A1C (https://diabetes.org/about-diabetes/a1c) says 'an A1C target of 7% or less', this page says 'Less than 7%': the two pages of the ADA differ on whether 7 itself is inside."
+  },
+  {
+   "measure_id": "fasting-glucose",
+   "region": "US",
+   "kind": "therapeutic_target",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "diabetesjournals.org, Standards of Care in Diabetes 2027, section on glycemic goals; site of the ADA, page 'checking your blood sugar'",
+     "words": "the journal answered 403; the page was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The page of the ADA gives a target 'Before a meal (preprandial plasma glucose)', which is not named fasting glucose: not written."
+  }
+ ],
+ "notes": {
+  "in force": "The page https://professional.diabetes.org/standards-of-care links to Diabetes Care volume 50, Supplement 1 (the Standards of Care 2027). That file could not be read: the journal refuses programs. This page is a page of the ADA for the public, with no date: status unknown.",
+  "two pages differ": "'A1C: Less than 7%' here; 'an A1C target of 7% or less' on https://diabetes.org/about-diabetes/a1c. Stored as printed here.",
+  "people": "'most nonpregnant adults with diabetes': sex all by D-26, age not_reported, context diabetes and not pregnant.",
+  "not written": "eAG, preprandial and postprandial plasma glucose.",
+  "web page": "stable is false.",
+  "age": "The document prints this word and gives no age in numbers. The word is stored as printed and is read at its place in the file (DECISIONS D-30); no number is put in its place."
+ }
+}

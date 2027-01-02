@@ -440,8 +440,9 @@ class ComparePairs(unittest.TestCase):
             with self.subTest(name):
                 self.assertEqual(runs_of([A, other]), [])
 
-    def test_human_reviewed_rows_are_compared(self):
-        self.assertEqual(len(runs_of([A, row("standard-c-0000", "11.0", "23.0", status="human_reviewed")])), 6)
+    def test_only_rows_found_again_by_a_program_are_compared(self):
+        self.assertEqual(len(runs_of([A, row("standard-c-0000", "11.0", "23.0", status="machine_verified")])), 6)
+        self.assertEqual(runs_of([A, row("standard-c-0000", "11.0", "23.0", status="contested")]), [])
 
     def test_ages(self):
         band = age("18", "65")

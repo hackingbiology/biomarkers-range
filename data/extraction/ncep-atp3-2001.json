@@ -1,0 +1,784 @@
+{
+ "source_id": "ncep-atp3-2001",
+ "artifact_id": "ncep-atp3-2001@6b359d2ac0c2",
+ "artifact": {
+  "url": "https://www.nhlbi.nih.gov/files/docs/guidelines/atp3xsum.pdf",
+  "mirror_url": null,
+  "format": "pdf",
+  "stable": true,
+  "version_label": "Executive Summary, NIH Publication No. 01-3670, May 2001"
+ },
+ "source": {
+  "id": "ncep-atp3-2001",
+  "title": "Third Report of the National Cholesterol Education Program (NCEP) Expert Panel on Detection, Evaluation, and Treatment of High Blood Cholesterol in Adults (Adult Treatment Panel III). Executive Summary",
+  "issuer": "National Cholesterol Education Program; National Heart, Lung, and Blood Institute; National Institutes of Health",
+  "type": "guideline",
+  "voice": "official",
+  "url": "https://www.nhlbi.nih.gov/files/docs/guidelines/atp3xsum.pdf",
+  "doi": null,
+  "pmid": null,
+  "published": "2001-05",
+  "status": "superseded",
+  "superseded_by": null,
+  "issuer_region": "US",
+  "countries_of_collection": [],
+  "jurisdiction": [],
+  "independence_cluster": "ncep-atp3-2001",
+  "relations": [],
+  "rights": {
+   "licence": "unknown: publication of the National Institutes of Health; no statement on rights was read in the file",
+   "redistribution": "facts_and_locator",
+   "quote_allowed": false,
+   "terms_url": null,
+   "checked_on": "2027-01-02"
+  },
+  "disclosures": null,
+  "registry_id": null
+ },
+ "cohorts": [
+  {
+   "id": "ncep-atp3-2001:adults",
+   "source_id": "ncep-atp3-2001",
+   "label": "The people the report speaks for: all adults aged 20 years or older, with a fasting lipoprotein profile. No reference people were measured for it. Tables 2, 4 and 8 name no specimen",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_applicable",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "fasting",
+   "specimen": "not_reported",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "adults-20-plus",
+     "sex": "all",
+     "age": {
+      "state": "stated",
+      "from": {
+       "locator": {
+        "type": "pdf_text",
+        "page": 13,
+        "table": null,
+        "row": "all adults aged 20 years or older",
+        "column": null,
+        "pattern": "In all adults aged (?P<value>[0-9]+) years or older, a fasting lipoprotein profile"
+       },
+       "as": "text"
+      },
+      "from_included": true,
+      "to": null,
+      "to_included": null,
+      "unit": "years"
+     },
+     "n": null
+    },
+    {
+     "id": "men-20-plus",
+     "sex": "male",
+     "age": {
+      "state": "stated",
+      "from": {
+       "locator": {
+        "type": "pdf_text",
+        "page": 13,
+        "table": null,
+        "row": "all adults aged 20 years or older",
+        "column": null,
+        "pattern": "In all adults aged (?P<value>[0-9]+) years or older, a fasting lipoprotein profile"
+       },
+       "as": "text"
+      },
+      "from_included": true,
+      "to": null,
+      "to_included": null,
+      "unit": "years"
+     },
+     "n": null
+    },
+    {
+     "id": "women-20-plus",
+     "sex": "female",
+     "age": {
+      "state": "stated",
+      "from": {
+       "locator": {
+        "type": "pdf_text",
+        "page": 13,
+        "table": null,
+        "row": "all adults aged 20 years or older",
+        "column": null,
+        "pattern": "In all adults aged (?P<value>[0-9]+) years or older, a fasting lipoprotein profile"
+       },
+       "as": "text"
+      },
+      "from_included": true,
+      "to": null,
+      "to_included": null,
+      "unit": "years"
+     },
+     "n": null
+    }
+   ]
+  },
+  {
+   "id": "ncep-atp3-2001:triglycerides",
+   "source_id": "ncep-atp3-2001",
+   "label": "The people the report speaks for: all adults aged 20 years or older, with a fasting lipoprotein profile. No reference people were measured for it. The classification is of serum triglycerides",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_applicable",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "fasting",
+   "specimen": "serum",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "adults-20-plus",
+     "sex": "all",
+     "age": {
+      "state": "stated",
+      "from": {
+       "locator": {
+        "type": "pdf_text",
+        "page": 13,
+        "table": null,
+        "row": "all adults aged 20 years or older",
+        "column": null,
+        "pattern": "In all adults aged (?P<value>[0-9]+) years or older, a fasting lipoprotein profile"
+       },
+       "as": "text"
+      },
+      "from_included": true,
+      "to": null,
+      "to_included": null,
+      "unit": "years"
+     },
+     "n": null
+    }
+   ]
+  }
+ ],
+ "defaults": {},
+ "rows": [
+  {
+   "id": "ldl-cholesterol.ncep-atp3-2001.dl.optimal",
+   "measure_id": "ldl-cholesterol",
+   "kind": "decision_limit",
+   "kind_source_label": "ATP III classification of LDL cholesterol",
+   "cohort_id": "ncep-atp3-2001:adults",
+   "stratum_id": "adults-20-plus",
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "stage": {
+    "name": "Optimal",
+    "stage_kind": "band_of_a_scale",
+    "order": 0
+   },
+   "locator": {
+    "type": "pdf_text",
+    "page": 13,
+    "table": "Table 2. ATP III Classification of LDL, Total, and HDL Cholesterol (mg/dL)",
+    "row": "LDL Cholesterol: Optimal",
+    "column": null,
+    "pattern": "and HDL Cholesterol \\((?P<unit>[^)]+)\\) LDL Cholesterol (?P<high_sign><)(?P<high>[0-9]+) Optimal"
+   }
+  },
+  {
+   "id": "ldl-cholesterol.ncep-atp3-2001.dl.near-optimal",
+   "measure_id": "ldl-cholesterol",
+   "kind": "decision_limit",
+   "kind_source_label": "ATP III classification of LDL cholesterol",
+   "cohort_id": "ncep-atp3-2001:adults",
+   "stratum_id": "adults-20-plus",
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "stage": {
+    "name": "Near optimal/above optimal",
+    "stage_kind": "band_of_a_scale",
+    "order": 1
+   },
+   "locator": {
+    "type": "pdf_text",
+    "page": 13,
+    "table": "Table 2. ATP III Classification of LDL, Total, and HDL Cholesterol (mg/dL)",
+    "row": "LDL Cholesterol: Near optimal/above optimal",
+    "column": null,
+    "pattern": "and HDL Cholesterol \\((?P<unit>[^)]+)\\) LDL Cholesterol <[0-9]+ Optimal (?P<low>[0-9]+)-(?P<high>[0-9]+) Near optimal/above optimal"
+   },
+   "low_included": true,
+   "high_included": true
+  },
+  {
+   "id": "ldl-cholesterol.ncep-atp3-2001.dl.borderline-high",
+   "measure_id": "ldl-cholesterol",
+   "kind": "decision_limit",
+   "kind_source_label": "ATP III classification of LDL cholesterol",
+   "cohort_id": "ncep-atp3-2001:adults",
+   "stratum_id": "adults-20-plus",
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "stage": {
+    "name": "Borderline high",
+    "stage_kind": "band_of_a_scale",
+    "order": 2
+   },
+   "locator": {
+    "type": "pdf_text",
+    "page": 13,
+    "table": "Table 2. ATP III Classification of LDL, Total, and HDL Cholesterol (mg/dL)",
+    "row": "LDL Cholesterol: Borderline high",
+    "column": null,
+    "pattern": "and HDL Cholesterol \\((?P<unit>[^)]+)\\) LDL Cholesterol <[0-9]+ Optimal [0-9]+-[0-9]+ Near optimal/above optimal (?P<low>[0-9]+)-(?P<high>[0-9]+) Borderline high"
+   },
+   "low_included": true,
+   "high_included": true
+  },
+  {
+   "id": "ldl-cholesterol.ncep-atp3-2001.dl.high",
+   "measure_id": "ldl-cholesterol",
+   "kind": "decision_limit",
+   "kind_source_label": "ATP III classification of LDL cholesterol",
+   "cohort_id": "ncep-atp3-2001:adults",
+   "stratum_id": "adults-20-plus",
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "stage": {
+    "name": "High",
+    "stage_kind": "band_of_a_scale",
+    "order": 3
+   },
+   "locator": {
+    "type": "pdf_text",
+    "page": 13,
+    "table": "Table 2. ATP III Classification of LDL, Total, and HDL Cholesterol (mg/dL)",
+    "row": "LDL Cholesterol: High",
+    "column": null,
+    "pattern": "and HDL Cholesterol \\((?P<unit>[^)]+)\\) LDL Cholesterol <[0-9]+ Optimal [0-9]+-[0-9]+ Near optimal/above optimal [0-9]+-[0-9]+ Borderline high (?P<low>[0-9]+)-(?P<high>[0-9]+) High"
+   },
+   "low_included": true,
+   "high_included": true
+  },
+  {
+   "id": "ldl-cholesterol.ncep-atp3-2001.dl.very-high",
+   "measure_id": "ldl-cholesterol",
+   "kind": "decision_limit",
+   "kind_source_label": "ATP III classification of LDL cholesterol",
+   "cohort_id": "ncep-atp3-2001:adults",
+   "stratum_id": "adults-20-plus",
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "stage": {
+    "name": "Very high",
+    "stage_kind": "band_of_a_scale",
+    "order": 4
+   },
+   "locator": {
+    "type": "pdf_text",
+    "page": 13,
+    "table": "Table 2. ATP III Classification of LDL, Total, and HDL Cholesterol (mg/dL)",
+    "row": "LDL Cholesterol: Very high",
+    "column": null,
+    "pattern": "and HDL Cholesterol \\((?P<unit>[^)]+)\\) LDL Cholesterol <[0-9]+ Optimal [0-9]+-[0-9]+ Near optimal/above optimal [0-9]+-[0-9]+ Borderline high [0-9]+-[0-9]+ High (?P<low_sign>≥)(?P<low>[0-9]+) Very high"
+   }
+  },
+  {
+   "id": "hdl-cholesterol.ncep-atp3-2001.dl.low",
+   "measure_id": "hdl-cholesterol",
+   "kind": "decision_limit",
+   "kind_source_label": "ATP III classification of HDL cholesterol",
+   "cohort_id": "ncep-atp3-2001:adults",
+   "stratum_id": "adults-20-plus",
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "stage": {
+    "name": "Low",
+    "stage_kind": "band_of_a_scale",
+    "order": 0
+   },
+   "locator": {
+    "type": "pdf_text",
+    "page": 13,
+    "table": "Table 2. ATP III Classification of LDL, Total, and HDL Cholesterol (mg/dL)",
+    "row": "HDL Cholesterol: Low",
+    "column": null,
+    "pattern": "and HDL Cholesterol \\((?P<unit>[^)]+)\\) LDL Cholesterol <[0-9]+ Optimal [0-9]+-[0-9]+ Near optimal/above optimal [0-9]+-[0-9]+ Borderline high [0-9]+-[0-9]+ High ≥[0-9]+ Very high Total Cholesterol <[0-9]+ Desirable [0-9]+-[0-9]+ Borderline high ≥[0-9]+ High HDL Cholesterol (?P<high_sign><)(?P<high>[0-9]+) Low"
+   }
+  },
+  {
+   "id": "hdl-cholesterol.ncep-atp3-2001.dl.high",
+   "measure_id": "hdl-cholesterol",
+   "kind": "decision_limit",
+   "kind_source_label": "ATP III classification of HDL cholesterol",
+   "cohort_id": "ncep-atp3-2001:adults",
+   "stratum_id": "adults-20-plus",
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "stage": {
+    "name": "High",
+    "stage_kind": "band_of_a_scale",
+    "order": 1
+   },
+   "locator": {
+    "type": "pdf_text",
+    "page": 13,
+    "table": "Table 2. ATP III Classification of LDL, Total, and HDL Cholesterol (mg/dL)",
+    "row": "HDL Cholesterol: High",
+    "column": null,
+    "pattern": "and HDL Cholesterol \\((?P<unit>[^)]+)\\) LDL Cholesterol <[0-9]+ Optimal [0-9]+-[0-9]+ Near optimal/above optimal [0-9]+-[0-9]+ Borderline high [0-9]+-[0-9]+ High ≥[0-9]+ Very high Total Cholesterol <[0-9]+ Desirable [0-9]+-[0-9]+ Borderline high ≥[0-9]+ High HDL Cholesterol <[0-9]+ Low (?P<low_sign>≥)(?P<low>[0-9]+) High"
+   }
+  },
+  {
+   "id": "triglycerides.ncep-atp3-2001.dl.normal",
+   "measure_id": "triglycerides",
+   "kind": "decision_limit",
+   "kind_source_label": "ATP III classification of serum triglycerides",
+   "cohort_id": "ncep-atp3-2001:triglycerides",
+   "stratum_id": "adults-20-plus",
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "stage": {
+    "name": "Normal triglycerides",
+    "stage_kind": "band_of_a_scale",
+    "order": 0
+   },
+   "locator": {
+    "type": "pdf_text",
+    "page": 28,
+    "table": null,
+    "row": "Normal triglycerides",
+    "column": "classification of serum triglycerides",
+    "pattern": "Normal triglycerides: (?P<high_sign><)(?P<high>[0-9]+) (?P<unit>mg/dL)"
+   }
+  },
+  {
+   "id": "triglycerides.ncep-atp3-2001.dl.borderline-high",
+   "measure_id": "triglycerides",
+   "kind": "decision_limit",
+   "kind_source_label": "ATP III classification of serum triglycerides",
+   "cohort_id": "ncep-atp3-2001:triglycerides",
+   "stratum_id": "adults-20-plus",
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "stage": {
+    "name": "Borderline-high triglycerides",
+    "stage_kind": "band_of_a_scale",
+    "order": 1
+   },
+   "locator": {
+    "type": "pdf_text",
+    "page": 28,
+    "table": null,
+    "row": "Borderline-high triglycerides",
+    "column": "classification of serum triglycerides",
+    "pattern": "Borderline-high triglycerides: (?P<low>[0-9]+)-(?P<high>[0-9]+) (?P<unit>mg/dL)"
+   },
+   "low_included": true,
+   "high_included": true
+  },
+  {
+   "id": "triglycerides.ncep-atp3-2001.dl.high",
+   "measure_id": "triglycerides",
+   "kind": "decision_limit",
+   "kind_source_label": "ATP III classification of serum triglycerides",
+   "cohort_id": "ncep-atp3-2001:triglycerides",
+   "stratum_id": "adults-20-plus",
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "stage": {
+    "name": "High triglycerides",
+    "stage_kind": "band_of_a_scale",
+    "order": 2
+   },
+   "locator": {
+    "type": "pdf_text",
+    "page": 28,
+    "table": null,
+    "row": "High triglycerides",
+    "column": "classification of serum triglycerides",
+    "pattern": "High triglycerides: (?P<low>[0-9]+)-(?P<high>[0-9]+) (?P<unit>mg/dL)"
+   },
+   "low_included": true,
+   "high_included": true
+  },
+  {
+   "id": "triglycerides.ncep-atp3-2001.dl.very-high",
+   "measure_id": "triglycerides",
+   "kind": "decision_limit",
+   "kind_source_label": "ATP III classification of serum triglycerides",
+   "cohort_id": "ncep-atp3-2001:triglycerides",
+   "stratum_id": "adults-20-plus",
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "stage": {
+    "name": "Very high triglycerides",
+    "stage_kind": "band_of_a_scale",
+    "order": 3
+   },
+   "locator": {
+    "type": "pdf_text",
+    "page": 28,
+    "table": null,
+    "row": "Very high triglycerides",
+    "column": "classification of serum triglycerides",
+    "pattern": "Very high triglycerides: (?P<low_sign>≥)(?P<low>[0-9]+) (?P<unit>mg/dL)"
+   }
+  },
+  {
+   "id": "ldl-cholesterol.ncep-atp3-2001.tt.chd-and-risk-equivalents",
+   "measure_id": "ldl-cholesterol",
+   "kind": "therapeutic_target",
+   "kind_source_label": "LDL Goal",
+   "cohort_id": "ncep-atp3-2001:adults",
+   "stratum_id": "adults-20-plus",
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "context": [
+    {
+     "type": "risk_group",
+     "code": "chd-and-risk-equivalents",
+     "words": "CHD and CHD risk equivalents",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "pdf_text",
+    "page": 14,
+    "table": "Table 4. Three Categories of Risk that Modify LDL Cholesterol Goals",
+    "row": "CHD and CHD risk equivalents",
+    "column": "LDL Goal (mg/dL)",
+    "pattern": "LDL Goal \\((?P<unit>[^)]+)\\) CHD and CHD risk equivalents (?P<high_sign><)(?P<high>[0-9]+)"
+   }
+  },
+  {
+   "id": "ldl-cholesterol.ncep-atp3-2001.tt.multiple-risk-factors",
+   "measure_id": "ldl-cholesterol",
+   "kind": "therapeutic_target",
+   "kind_source_label": "LDL Goal",
+   "cohort_id": "ncep-atp3-2001:adults",
+   "stratum_id": "adults-20-plus",
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "context": [
+    {
+     "type": "risk_group",
+     "code": "multiple-risk-factors",
+     "words": "Multiple (2+) risk factors",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "pdf_text",
+    "page": 14,
+    "table": "Table 4. Three Categories of Risk that Modify LDL Cholesterol Goals",
+    "row": "Multiple (2+) risk factors",
+    "column": "LDL Goal (mg/dL)",
+    "pattern": "LDL Goal \\((?P<unit>[^)]+)\\) CHD and CHD risk equivalents <[0-9]+ Multiple \\(2\\+\\) risk factors\\* (?P<high_sign><)(?P<high>[0-9]+)"
+   }
+  },
+  {
+   "id": "ldl-cholesterol.ncep-atp3-2001.tt.zero-to-one-risk-factor",
+   "measure_id": "ldl-cholesterol",
+   "kind": "therapeutic_target",
+   "kind_source_label": "LDL Goal",
+   "cohort_id": "ncep-atp3-2001:adults",
+   "stratum_id": "adults-20-plus",
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "context": [
+    {
+     "type": "risk_group",
+     "code": "zero-to-one-risk-factor",
+     "words": "Zero to one risk factor",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "pdf_text",
+    "page": 14,
+    "table": "Table 4. Three Categories of Risk that Modify LDL Cholesterol Goals",
+    "row": "Zero to one risk factor",
+    "column": "LDL Goal (mg/dL)",
+    "pattern": "LDL Goal \\((?P<unit>[^)]+)\\) CHD and CHD risk equivalents <[0-9]+ Multiple \\(2\\+\\) risk factors\\* <[0-9]+ Zero to one risk factor (?P<high_sign><)(?P<high>[0-9]+)"
+   }
+  },
+  {
+   "id": "triglycerides.ncep-atp3-2001.dl.metabolic-syndrome",
+   "measure_id": "triglycerides",
+   "kind": "decision_limit",
+   "kind_source_label": "Defining Level of a risk factor of the metabolic syndrome",
+   "cohort_id": "ncep-atp3-2001:adults",
+   "stratum_id": "adults-20-plus",
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "context": [
+    {
+     "type": "condition",
+     "code": "identification-of-the-metabolic-syndrome",
+     "words": "Clinical Identification of the Metabolic Syndrome: risk factor, defining level",
+     "negated": false
+    }
+   ],
+   "stage": {
+    "name": "Risk determinant of the metabolic syndrome",
+    "stage_kind": "risk_of_disease",
+    "order": 1
+   },
+   "locator": {
+    "type": "pdf_text",
+    "page": 26,
+    "table": "Table 8. Clinical Identification of the Metabolic Syndrome",
+    "row": "Triglycerides",
+    "column": "Defining Level",
+    "pattern": "Risk Factor Defining Level .{0,150}?Triglycerides (?P<low_sign>≥)(?P<low>[0-9]+) (?P<unit>mg/dL) HDL cholesterol Men"
+   }
+  },
+  {
+   "id": "hdl-cholesterol.ncep-atp3-2001.dl.metabolic-syndrome.men",
+   "measure_id": "hdl-cholesterol",
+   "kind": "decision_limit",
+   "kind_source_label": "Defining Level of a risk factor of the metabolic syndrome",
+   "cohort_id": "ncep-atp3-2001:adults",
+   "stratum_id": "men-20-plus",
+   "context": [
+    {
+     "type": "condition",
+     "code": "identification-of-the-metabolic-syndrome",
+     "words": "Clinical Identification of the Metabolic Syndrome: risk factor, defining level",
+     "negated": false
+    }
+   ],
+   "stage": {
+    "name": "Risk determinant of the metabolic syndrome",
+    "stage_kind": "risk_of_disease",
+    "order": 1
+   },
+   "locator": {
+    "type": "pdf_text",
+    "page": 26,
+    "table": "Table 8. Clinical Identification of the Metabolic Syndrome",
+    "row": "HDL cholesterol: Men",
+    "column": "Defining Level",
+    "pattern": "Risk Factor Defining Level .{0,150}?Triglycerides ≥[0-9]+ mg/dL HDL cholesterol Men (?P<high_sign><)(?P<high>[0-9]+) (?P<unit>mg/dL) Women"
+   }
+  },
+  {
+   "id": "hdl-cholesterol.ncep-atp3-2001.dl.metabolic-syndrome.women",
+   "measure_id": "hdl-cholesterol",
+   "kind": "decision_limit",
+   "kind_source_label": "Defining Level of a risk factor of the metabolic syndrome",
+   "cohort_id": "ncep-atp3-2001:adults",
+   "stratum_id": "women-20-plus",
+   "context": [
+    {
+     "type": "condition",
+     "code": "identification-of-the-metabolic-syndrome",
+     "words": "Clinical Identification of the Metabolic Syndrome: risk factor, defining level",
+     "negated": false
+    }
+   ],
+   "stage": {
+    "name": "Risk determinant of the metabolic syndrome",
+    "stage_kind": "risk_of_disease",
+    "order": 1
+   },
+   "locator": {
+    "type": "pdf_text",
+    "page": 26,
+    "table": "Table 8. Clinical Identification of the Metabolic Syndrome",
+    "row": "HDL cholesterol: Women",
+    "column": "Defining Level",
+    "pattern": "Risk Factor Defining Level .{0,150}?Triglycerides ≥[0-9]+ mg/dL HDL cholesterol Men <[0-9]+ mg/dL Women (?P<high_sign><)(?P<high>[0-9]+) (?P<unit>mg/dL) Blood pressure"
+   }
+  },
+  {
+   "id": "fasting-glucose.ncep-atp3-2001.dl.metabolic-syndrome",
+   "measure_id": "fasting-glucose",
+   "kind": "decision_limit",
+   "kind_source_label": "Defining Level of a risk factor of the metabolic syndrome",
+   "cohort_id": "ncep-atp3-2001:adults",
+   "stratum_id": "adults-20-plus",
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "context": [
+    {
+     "type": "condition",
+     "code": "identification-of-the-metabolic-syndrome",
+     "words": "Clinical Identification of the Metabolic Syndrome: risk factor, defining level",
+     "negated": false
+    }
+   ],
+   "stage": {
+    "name": "Risk determinant of the metabolic syndrome",
+    "stage_kind": "risk_of_disease",
+    "order": 1
+   },
+   "locator": {
+    "type": "pdf_text",
+    "page": 26,
+    "table": "Table 8. Clinical Identification of the Metabolic Syndrome",
+    "row": "Fasting glucose",
+    "column": "Defining Level",
+    "pattern": "Risk Factor Defining Level .{0,150}?Triglycerides ≥[0-9]+ mg/dL HDL cholesterol Men <[0-9]+ mg/dL Women <[0-9]+ mg/dL Blood pressure ≥[0-9]+/≥[0-9]+ mmHg Fasting glucose (?P<low_sign>≥)(?P<low>[0-9]+) (?P<unit>mg/dL)"
+   }
+  }
+ ],
+ "proofs": [
+  {
+   "what": "adults aged 20 or older, fasting profile",
+   "locator": {
+    "type": "pdf_text",
+    "page": 13,
+    "table": null,
+    "row": "all adults aged 20 years or older",
+    "column": null,
+    "pattern": "In all adults aged [0-9]+ years or older, a fasting lipoprotein profile"
+   }
+  },
+  {
+   "what": "serum triglycerides",
+   "locator": {
+    "type": "pdf_text",
+    "page": 28,
+    "table": null,
+    "row": "classification of serum triglycerides",
+    "column": null,
+    "pattern": "ATP III adopts the following classification of serum triglycerides"
+   }
+  },
+  {
+   "what": "publication number and month",
+   "locator": {
+    "type": "pdf_text",
+    "page": 3,
+    "table": null,
+    "row": "NIH Publication No.",
+    "column": null,
+    "pattern": "NIH Publication No\\. [0-9-]+ May [0-9]+"
+   }
+  },
+  {
+   "what": "Table 2 is in mg/dL",
+   "locator": {
+    "type": "pdf_text",
+    "page": 13,
+    "table": null,
+    "row": "Table 2. ATP III Classification",
+    "column": null,
+    "pattern": "Table 2\\. ATP III Classification of LDL, Total, and HDL Cholesterol \\(mg/dL\\)"
+   }
+  }
+ ],
+ "searches": [
+  {
+   "measure_id": "ldl-cholesterol",
+   "region": "US",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "site of the NHLBI, file of the executive summary of ATP III (2001), table 2",
+     "words": "the pages 12 to 14, 26 and 28 of the file were read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "ldl-cholesterol",
+   "region": "US",
+   "kind": "therapeutic_target",
+   "result": "found",
+   "searched": [
+    {
+     "where": "site of the NHLBI, file of the executive summary of ATP III (2001), table 4",
+     "words": "the pages 12 to 14, 26 and 28 of the file were read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "ATP III is of 2001 and not in force: its goals are kept as history. The goals of the ACC/AHA guideline of 2026 could not be read (jacc.org, ahajournals.org and professional.heart.org answered 403)."
+  },
+  {
+   "measure_id": "hdl-cholesterol",
+   "region": "US",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "site of the NHLBI, file of the executive summary of ATP III (2001), tables 2 and 8",
+     "words": "the pages 12 to 14, 26 and 28 of the file were read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "triglycerides",
+   "region": "US",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "site of the NHLBI, file of the executive summary of ATP III (2001), page 18 of the print and table 8",
+     "words": "the pages 12 to 14, 26 and 28 of the file were read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "fasting-glucose",
+   "region": "US",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "site of the NHLBI, file of the executive summary of ATP III (2001), table 8",
+     "words": "the pages 12 to 14, 26 and 28 of the file were read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  }
+ ],
+ "notes": {
+  "status": "ATP III is of May 2001. It is recorded as superseded: a web search of 2 January 2027 reports that the NHLBI page of ATP III names the ACC/AHA guideline of 2013 as the newer one, and the ACC reports that the guideline of 2026 replaces the one of 2018. Neither page was read by the program (acc.org pages were found by search only); superseded_by is empty because those guidelines have no record here.",
+  "people": "Page 13 of the file: 'In all adults aged 20 years or older, a fasting lipoprotein profile ... should be obtained'. The age 20 is read in the file. No sex is named for tables 2 and 4 and for the triglyceride classes: sex all by D-26 with SEX_NOT_SPLIT_BY_SOURCE. Table 8 gives HDL for men and for women.",
+  "specimen": "Tables 2, 4 and 8 name no specimen: not_reported. The triglyceride classes are introduced as 'classification of serum triglycerides' (page 28 of the file): serum.",
+  "unit": "Table 2 gives mg/dL in its title and table 4 in its column header; the patterns read it there. The other rows print mg/dL beside each number.",
+  "bounds of a band": "100-129 and the like are bands of whole numbers between '<100' and '≥190': both ends are inside, stated in the rows.",
+  "stage": "band_of_a_scale for every class: the program does not judge which class is a disease. The rows of table 8 are levels that define a risk factor of the metabolic syndrome: risk_of_disease, with the context.",
+  "not written": "Total cholesterol of table 2 (not among the 20 markers). The full report (NIH Publication No. 02-5215) and the update of 2004 were not read. Waist and blood pressure of table 8. Table 5 (LDL levels at which to start treatment) and the goal for non-HDL cholesterol.",
+  "order of the text": "pdf_text is used because table 2 has no column header: the pattern walks the lines of the table from its title to the class."
+ }
+}

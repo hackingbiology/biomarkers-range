@@ -104,6 +104,24 @@ class Case(unittest.TestCase):
         self.assertIn(words, str(caught.exception))
 
 
+class AgeAsPrinted(unittest.TestCase):
+    """DECISIONS D-30: an age printed as a word is stored as that word, read in the file."""
+
+    def test_a_printed_word_becomes_its_state_and_never_a_number(self):
+        for printed, state in (("Adult", "adults"), ("adults", "adults"), ("children", "children"), ("older  persons", "older_persons")):
+            self.assertEqual(extract.expand_age({"printed": printed}, {}),
+                             {"state": state, "from": None, "from_included": None, "to": None, "to_included": None, "unit": None})
+
+    def test_another_word_is_refused(self):
+        with self.assertRaises(extract.Refused):
+            extract.expand_age({"printed": "patients"}, {})
+
+    def test_the_word_cannot_be_typed_as_a_short_name(self):
+        with self.assertRaises(extract.Refused):
+            extract.expand_age("adults", {})
+        self.assertEqual(extract.expand_age("not_reported", {})["state"], "not_reported")
+
+
 class PdfCell(Case):
     WOMEN = r"women 18-64\s+(?P<low>[0-9.]+) - (?P<high>[0-9.]+)"
 
@@ -152,6 +170,12 @@ class XmlCell(Case):
     def test_reads_a_row_under_a_cell_that_spans(self):
         groups, _ = extract.locate(self.paths.cache / self.XML, "xml", self.cell("Analyte=Marker B (mg/dL); Sex=M"))
         self.assertEqual(groups, {"low": "12.0", "high": "15.0"})
+
+    def test_a_pattern_for_one_cell_may_begin_with_the_column_header(self):
+        loc = locator("xml_cell", "Analyte=Marker B (mg/dL); Sex=M", r"Limits / UL: (?P<high>[0-9.]+)", "Limits / UL", "t1")
+        self.assertEqual(extract.locate(self.paths.cache / self.XML, "xml", loc)[0], {"high": "15.0"})
+        loc["pattern"] = r"Limits / LL: (?P<high>[0-9.]+)"
+        self.refused(self.paths.cache / self.XML, "xml", loc, "does not match the pattern")
 
     def test_a_key_that_finds_two_rows_is_refused(self):
         self.refused(self.paths.cache / self.XML, "xml", self.cell("Analyte=Marker D (mg/dL); Sex=F"), "finds 2 rows")
@@ -409,6 +433,54 @@ class Files(Case):
         ours = {r["id"] for kind in ("sources", "artifacts", "evidence") for r in brlib.load(kind, self.paths.data)}
         self.assertTrue(ours)
         self.assertEqual(ours & real, set())
+
+
+class Searches(Case):
+    """Several people add sources at once: the file of searches must stay whole."""
+
+    FOUND = {"measure_id": "marker-b", "region": "EU", "kind": "reference_interval", "result": "found",
+             "searched": [{"where": "invented site", "words": "Marker B", "day": "2000-01-01"}]}
+
+    def only_searches(self, name, result="not_found", measure="marker-c"):
+        search = {**self.FOUND, "measure_id": measure, "result": result, "note": "Invented: nothing was found."}
+        self.paths.extraction(name).write_text(json.dumps({"source_id": name, "searches": [search]}), encoding="utf-8")
+
+    def test_a_file_of_searches_only_needs_no_source(self):
+        self.only_searches("searches-invented")
+        self.assertEqual(extract.fetch(self.paths, "searches-invented", DAY, use_cache=True, say=self.say), 0)
+        self.assertEqual(extract.read(self.paths, "searches-invented", DAY, say=self.say), 0)
+        self.assertEqual(extract.write_searches(self.paths, self.say), 0)
+        stored = brlib.read_jsonl(self.paths.data / "searches.jsonl")
+        self.assertEqual([(r["id"], r["result"], r["source_ids"]) for r in stored], [("marker-c.ri.eu", "not_found", [])])
+        self.assertEqual(extract.check_all(self.paths, None, True, say=self.say), 0, self.said)
+
+    def test_a_half_written_file_of_another_person_leaves_the_searches_as_they_are(self):
+        self.only_searches("searches-invented")
+        extract.write_searches(self.paths, self.say)
+        before = (self.paths.data / "searches.jsonl").read_bytes()
+        self.paths.extraction("study-of-another-person").write_text('{"source_id": "study-of-another-person", "searches": [', encoding="utf-8")
+        self.assertEqual(extract.write_searches(self.paths, self.say), 1)
+        self.assertEqual((self.paths.data / "searches.jsonl").read_bytes(), before)
+        self.assertTrue(any("left as it is" in line for line in self.said), self.said)
+        self.assertEqual([p.name for p in self.paths.data.glob(".searches.*")], [])
+
+    def test_the_searches_do_not_depend_on_who_ran_last(self):
+        self.only_searches("searches-a", "not_found")
+        self.only_searches("searches-b", "not_reachable")
+        extract.write_searches(self.paths, self.say)
+        first = (self.paths.data / "searches.jsonl").read_bytes()
+        (self.paths.data / "searches.jsonl").unlink()
+        extract.write_searches(self.paths, self.say)
+        self.assertEqual((self.paths.data / "searches.jsonl").read_bytes(), first)
+        self.assertEqual(brlib.read_jsonl(self.paths.data / "searches.jsonl")[0]["result"], "not_reachable")
+
+    def test_a_found_of_another_source_is_not_my_problem_and_is_a_problem_of_the_check(self):
+        self.only_searches("searches-invented", "found", "marker-b")
+        ex = json.loads(self.paths.extraction("searches-invented").read_text(encoding="utf-8"))
+        ex["searches"][0]["source_ids"] = ["study-of-another-person"]
+        self.paths.extraction("searches-invented").write_text(json.dumps(ex), encoding="utf-8")
+        self.assertEqual(extract.found_without_rows(self.paths, ["standard-c-0000"]), [])
+        self.assertEqual(extract.found_without_rows(self.paths), ["marker-b.ri.eu"])
 
 
 if __name__ == "__main__":

@@ -9,7 +9,7 @@
 
 Text on standard output, read from the release only: the state, the chosen set with
 source and place, every other candidate with its reasons and gates, the runs, the
-caveats and who signed. No AI is called and nothing is computed from two rows.
+caveats and whether the method is signed. No AI is called and nothing is computed from two rows.
 """
 
 import argparse
@@ -47,6 +47,8 @@ def bounds(row):
 
 
 def age(row):
+    if row["age_state"] in ("adults", "children", "older_persons"):
+        return f"age as printed: {row['age_state'].replace('_', ' ')} (no age in numbers)"
     if row["age_state"] != "stated":
         return f"age {row['age_state']}"
     start = f"from {row['age_from']} ({included(row['age_from_included'])})" if row["age_from"] is not None else "no lower age"
@@ -99,12 +101,13 @@ def codes(values):
 
 
 def decision_lines(decision, tables, years):
-    out = [f"State: {decision['state']}" + (f" (becomes {decision['pending_state']} when a person signs)"
+    out = [f"State: {decision['state']}" + (f" (becomes {decision['pending_state']} when a person signs the method)"
                                            if decision["pending_state"] else ""),
            f"Reasons: {codes(decision['reasons'])}", f"Caveats: {codes(decision['caveats'])}"]
     signoff = decision["signoff"]
-    out.append(f"Review: signed by {signoff['reviewer']} ({signoff['role']}) on {signoff['day']}, verdict {signoff['verdict']}"
-               if signoff else "Review: no person has signed. This is the result of a program.")
+    out.append("Review: found and checked by a program in the original document. People review the method, not each value. "
+               + (f"The method (rules {signoff['rules_version']}) was read by {signoff['reviewer']} ({signoff['role']}) on {signoff['day']}, verdict {signoff['verdict']}."
+                  if signoff else "This version of the method is not signed by a person yet."))
     ages = "; ".join(f"{a['from']} to {a['to'] if a['to'] is not None else 'no upper age'} years"
                      for a in decision["age_coverage"])
     out += [f"Ages covered by the chosen set: {ages or 'none listed'}", ""]

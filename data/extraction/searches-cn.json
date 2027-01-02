@@ -1,0 +1,240 @@
+{
+ "source_id": "searches-cn",
+ "searches": [
+  {
+   "measure_id": "alt",
+   "region": "CN",
+   "kind": "reference_interval",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "web search; Europe PMC",
+     "words": "WS/T 404.1 临床常用生化检验项目参考区间 第1部分 血清丙氨酸氨基转移酶 γ-谷氨酰基转移酶 nhc.gov.cn pdf; WS/T 404.2 第2部分 血清总蛋白 白蛋白 pdf; PMC4782874",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "Two sources are known and could not be read. (1) WS/T 404.1—2012 (ALT, AST, ALP, GGT) and WS/T 404.2—2012 (total protein, albumin): the file of the National Health Commission was not found by the search; only lists of hospitals that cite them were found, and those are not the standard. Whether a later edition replaced them was not found either. (2) The multicentre study of 2016 (PMC4782874, CC BY-ND): its tables are images in the XML of Europe PMC, and Europe PMC answered 403 to the program for the PDF.",
+   "source_ids": []
+  },
+  {
+   "measure_id": "ggt",
+   "region": "CN",
+   "kind": "reference_interval",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "web search; Europe PMC",
+     "words": "WS/T 404.1 临床常用生化检验项目参考区间 第1部分 血清丙氨酸氨基转移酶 γ-谷氨酰基转移酶 nhc.gov.cn pdf; WS/T 404.2 第2部分 血清总蛋白 白蛋白 pdf; PMC4782874",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "Two sources are known and could not be read. (1) WS/T 404.1—2012 (ALT, AST, ALP, GGT) and WS/T 404.2—2012 (total protein, albumin): the file of the National Health Commission was not found by the search; only lists of hospitals that cite them were found, and those are not the standard. Whether a later edition replaced them was not found either. (2) The multicentre study of 2016 (PMC4782874, CC BY-ND): its tables are images in the XML of Europe PMC, and Europe PMC answered 403 to the program for the PDF.",
+   "source_ids": []
+  },
+  {
+   "measure_id": "albumin",
+   "region": "CN",
+   "kind": "reference_interval",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "web search; Europe PMC",
+     "words": "WS/T 404.1 临床常用生化检验项目参考区间 第1部分 血清丙氨酸氨基转移酶 γ-谷氨酰基转移酶 nhc.gov.cn pdf; WS/T 404.2 第2部分 血清总蛋白 白蛋白 pdf; PMC4782874",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "Two sources are known and could not be read. (1) WS/T 404.1—2012 (ALT, AST, ALP, GGT) and WS/T 404.2—2012 (total protein, albumin): the file of the National Health Commission was not found by the search; only lists of hospitals that cite them were found, and those are not the standard. Whether a later edition replaced them was not found either. (2) The multicentre study of 2016 (PMC4782874, CC BY-ND): its tables are images in the XML of Europe PMC, and Europe PMC answered 403 to the program for the PDF.",
+   "source_ids": []
+  },
+  {
+   "measure_id": "hemoglobin",
+   "region": "CN",
+   "kind": "reference_interval",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "site of the National Health Commission of China, file of WS/T 405—2012",
+     "words": "read the file",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "WS/T 405—2012 (blood cell analysis) is a scanned file without text: a program cannot read it, and no second rendering with text was found. Two rows of it on hematocrit are in the old catalog, read by one reader.",
+   "source_ids": [
+    "ws-t-405-2012"
+   ]
+  },
+  {
+   "measure_id": "white-blood-cells",
+   "region": "CN",
+   "kind": "reference_interval",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "site of the National Health Commission of China, file of WS/T 405—2012",
+     "words": "read the file",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "WS/T 405—2012 (blood cell analysis) is a scanned file without text: a program cannot read it, and no second rendering with text was found. ",
+   "source_ids": [
+    "ws-t-405-2012"
+   ]
+  },
+  {
+   "measure_id": "rdw",
+   "region": "CN",
+   "kind": "reference_interval",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "site of the National Health Commission of China, file of WS/T 405—2012",
+     "words": "read the file",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "WS/T 405—2012 (blood cell analysis) is a scanned file without text: a program cannot read it, and no second rendering with text was found. It is not known to us whether the standard holds RDW.",
+   "source_ids": [
+    "ws-t-405-2012"
+   ]
+  },
+  {
+   "measure_id": "hba1c",
+   "region": "CN",
+   "kind": "decision_limit",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "中国2型糖尿病防治指南 2020年版 OR 2024年版 English open access PMC diagnostic criteria",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The Chinese guideline for diabetes (2024 edition, Chinese Journal of Diabetes Mellitus 2025;17(1):16-139) and its 2020 edition were found only as citations; no open full text was found. Articles about the guideline are not the guideline.",
+   "source_ids": []
+  },
+  {
+   "measure_id": "fasting-glucose",
+   "region": "CN",
+   "kind": "decision_limit",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "中国2型糖尿病防治指南 2020年版 OR 2024年版 English open access PMC diagnostic criteria",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The Chinese guideline for diabetes (2024 edition, Chinese Journal of Diabetes Mellitus 2025;17(1):16-139) and its 2020 edition were found only as citations; no open full text was found. Articles about the guideline are not the guideline.",
+   "source_ids": []
+  },
+  {
+   "measure_id": "egfr",
+   "region": "CN",
+   "kind": "decision_limit",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "中国慢性肾脏病早期评价与管理指南 eGFR 分期 UACR 全文 开放获取 English PMC",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The guideline for the early evaluation and management of chronic kidney disease in China (Chinese Journal of Internal Medicine, 2023) was found only as a record without open full text.",
+   "source_ids": []
+  },
+  {
+   "measure_id": "uacr",
+   "region": "CN",
+   "kind": "decision_limit",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "中国慢性肾脏病早期评价与管理指南 eGFR 分期 UACR 全文 开放获取 English PMC",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The guideline for the early evaluation and management of chronic kidney disease in China (Chinese Journal of Internal Medicine, 2023) was found only as a record without open full text.",
+   "source_ids": []
+  },
+  {
+   "measure_id": "vitamin-d",
+   "region": "CN",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "中国 维生素D 缺乏 25(OH)D 切点 共识 OR 指南 中华医学会 全文 开放获取",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "No standard of the National Health Commission and no open official consensus with limits for 25-hydroxyvitamin D was found. The search gave news texts and an expert consensus of 2025 on osteoporosis whose summary gives no single limit; they were not read as sources.",
+   "source_ids": []
+  },
+  {
+   "measure_id": "vitamin-d",
+   "region": "CN",
+   "kind": "decision_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "中国 维生素D 缺乏 25(OH)D 切点 共识 OR 指南 中华医学会 全文 开放获取",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "No standard of the National Health Commission and no open official consensus with limits for 25-hydroxyvitamin D was found. The search gave news texts and an expert consensus of 2025 on osteoporosis whose summary gives no single limit; they were not read as sources.",
+   "source_ids": []
+  },
+  {
+   "measure_id": "ferritin",
+   "region": "CN",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "卫生行业标准 WS/T 参考区间 血清铁蛋白 OR 空腹胰岛素 OR 超敏C反应蛋白 中国成人",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "No health industry standard (WS/T) with a reference interval for this test was found.",
+   "source_ids": []
+  },
+  {
+   "measure_id": "fasting-insulin",
+   "region": "CN",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "卫生行业标准 WS/T 参考区间 血清铁蛋白 OR 空腹胰岛素 OR 超敏C反应蛋白 中国成人",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "No health industry standard (WS/T) with a reference interval for this test was found.",
+   "source_ids": []
+  },
+  {
+   "measure_id": "hs-crp",
+   "region": "CN",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "web search; file of WS/T 404.9—2026",
+     "words": "卫生行业标准 WS/T 参考区间 超敏C反应蛋白 中国成人",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "No health industry standard (WS/T) with a reference interval for this test was found. WS/T 404.9—2026 gives C-reactive protein, not the high-sensitivity test; its row is under the measure crp.",
+   "source_ids": []
+  }
+ ],
+ "notes": {
+  "what this file is": "Searches for China that ended without a file the program could read. No artifact, no rows.",
+  "not searched": "Therapeutic targets and critical limits other than LDL cholesterol; reference intervals of HbA1c by age; white blood cells and RDW outside WS/T 405."
+ }
+}

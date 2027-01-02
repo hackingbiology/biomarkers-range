@@ -150,6 +150,41 @@ What would change it: a marker for which the limit differs between serum, plasma
 ### D-28 A signature binds the numbers
 The hash that a person signs covers the content of every candidate row, bounds included, not only its id. An edited number makes the signature void.
 
+### D-29 People review the method, not the values
+Owner, 2 January 2027: "There will be no human review; the human will review only the methodology." So:
+- No value, row or decision waits for a person, and none will be called "reviewed by a person".
+- What a person signs is one exact version of the method: the rules, with their hash. One signature, not one for each result.
+- `selected` and `multiple_contextual` mean: made by a program, with a method that a named person signed. Until the method is signed the same results are `machine_candidate`.
+- A change of the rules makes the signature void; a change of the data does not, because the signed method is what judges the data.
+- Since nobody reads the single values, a second reading by an independent AI looks for mistakes of kind, people, unit and sign. It can only stop a value, never admit one: a remark is settled by reading the document again.
+- Every page, and biohack.it, says: "Found and checked by a program in the original document. People review the method, not each value."
+
+This replaces the signature on each decision (FR-24, D-28) and answers open questions 1 and 2 of the requirements: biohack.it may show these values, with that sentence. It differs from the Knowledge Base, which asks for a human review of each selection; the owner's choice wins, and "clinically validated" is never said.
+
+### D-30 "Adults" is an age, as a word
+When a document prints "adults", "children" or "older persons" without a number, the age is stored as that word, never as 18 or 65. The gate SCOPE accepts "adults" for the general question, with the caveat `AGE_ADULTS_AS_PRINTED`, and the export gives the word. Where a number is needed, the software that reads the export decides from which age it treats somebody as an adult, and says so. A document that names no people at all stays "not reported".
+Why: the Knowledge Base forbids to read a missing age as adult; here the age is not missing, it is printed in words.
+
+### D-31 A summary is not the guideline
+A short summary by the authors of a guideline, or the account that a body gives of its own earlier opinion, is stored and shown as a secondary document. It answers a question only when the original cannot be reached by our program, and then with the caveat `SECONDARY_DOCUMENT`. The same holds for a copy of an official standard on another site (caveat `COPY_NOT_COMPARED`).
+
+### D-32 Unknown makes an answer conditional; wrong stops it
+The Knowledge Base gives two different results for a question that cannot be settled ("conditional candidate") and for one that fails. Our first engine treated them alike, so a limit as well known as the 5.7% of the ADA gave "no result", because the page does not write for whom it holds.
+Now: when the source is a guideline, a national standard or a harmonised study of several centres, the number was found in the original, and the kind, unit and region are right, then gates that answer **unknown** (people, ages, material, which end is included, method not traced) give `conditional_candidate`. The answer carries each condition in words: "the document does not say for which people". Nothing is filled in. A gate that answers **fail** stops the value as before. A full answer always comes before a conditional one; conditional answers that disagree are a conflict.
+One study, one laboratory, a survey or an opinion never becomes an answer in this way.
+
+### D-33 Answers by situation
+- "Not pregnant" is part of the general question: a value printed for people who are not pregnant answers it, with the words shown.
+- When one source prints different values by fasting, material or analyser, the answer is the whole set "by situation" (`multiple_contextual`), never one of them alone.
+- A goal exists for somebody: for `therapeutic_target` the risk group, disease or medicine that the source prints is part of the answer and not a reason to refuse it. The set is given by group.
+
+### D-34 Names of the same unit
+The same unit written in another way is accepted, each pair listed in `scripts/units.py` with its basis: U/L and IU/L for enzymes; mU/L and mIU/L for TSH; the spellings of mL/min/1.73 m²; 10^9/L and 10^3/µL (equal by powers of ten); mg/L and mg/dL for the same mass. HbA1c in mmol/mol beside the same statement in % is the same value said twice and does not break the set. Mass and moles of Lp(a), and the doubtful nmol/L of ApoB, stay apart.
+
+### D-35 A longer scale is not a disagreement
+Two documents that share every cut point of the shorter scale, with the same side for the exact value, agree; the longer scale is given and both are named (fasting glucose: WHO 2006 adds a step to WHO 2019). Two that put the exact value on different sides disagree, also when it is one point only (albumin-to-creatinine ratio in the United States: is 30 mg/g normal?): that stays a conflict, shown with both.
+"Venous blood" for hemoglobin is whole blood: no part of it is separated before the measure.
+
 ## Part 2. Errors and contradictions found in the Knowledge Base
 
 Each with the evidence. The KB is not edited: it stays as received.

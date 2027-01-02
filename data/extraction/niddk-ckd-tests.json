@@ -1,0 +1,178 @@
+{
+ "source_id": "niddk-ckd-tests",
+ "artifact_id": "niddk-ckd-tests@bd066908c210",
+ "artifact": {
+  "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/tests-diagnosis",
+  "mirror_url": null,
+  "format": "html",
+  "stable": false,
+  "version_label": "Last Reviewed October 2016"
+ },
+ "source": {
+  "id": "niddk-ckd-tests",
+  "title": "Chronic Kidney Disease Tests & Diagnosis",
+  "issuer": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK), National Institutes of Health",
+  "type": "guideline",
+  "voice": "official",
+  "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/tests-diagnosis",
+  "doi": null,
+  "pmid": null,
+  "published": "2016-10",
+  "status": "unknown",
+  "superseded_by": null,
+  "issuer_region": "US",
+  "countries_of_collection": [],
+  "jurisdiction": [],
+  "independence_cluster": "niddk-ckd-tests",
+  "relations": [],
+  "rights": {
+   "licence": "unknown: page of the National Institutes of Health; no statement on rights was read",
+   "redistribution": "facts_and_locator",
+   "quote_allowed": false,
+   "terms_url": null,
+   "checked_on": "2027-01-02"
+  },
+  "disclosures": null,
+  "registry_id": null
+ },
+ "cohorts": [
+  {
+   "id": "niddk-ckd-tests:page",
+   "source_id": "niddk-ckd-tests",
+   "label": "The page speaks to its reader ('your urine sample') and names no people, no sex and no age",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_applicable",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "not_reported",
+   "specimen": "urine",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "not-reported",
+     "sex": "not_reported",
+     "age": "not_reported",
+     "n": null
+    }
+   ]
+  }
+ ],
+ "defaults": {
+  "measure_id": "uacr",
+  "kind": "decision_limit",
+  "cohort_id": "niddk-ckd-tests:page",
+  "stratum_id": "not-reported",
+  "kind_source_label": "urine albumin result (urine albumin-to-creatinine ratio): normal; may be a sign of kidney disease"
+ },
+ "rows": [
+  {
+   "id": "uacr.niddk-ckd-tests.dl.normal",
+   "stage": {
+    "name": "Normal",
+    "stage_kind": "normal",
+    "order": 0
+   },
+   "sign_map": {
+    "or less": "≤"
+   },
+   "note": "'30 mg/g or less is normal': the words 'or less' are mapped to ≤.",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "urine albumin result, normal",
+    "column": "Urine albumin-to-creatinine ratio (UACR)",
+    "pattern": "Urine albumin-to-creatinine ratio \\(UACR\\)\\. .{0,400}?A urine albumin result of (?P<high>[0-9]+) (?P<unit>mg/g) (?P<high_sign>or less) is normal"
+   }
+  },
+  {
+   "id": "uacr.niddk-ckd-tests.dl.sign-of-kidney-disease",
+   "stage": {
+    "name": "May be a sign of kidney disease",
+    "stage_kind": "band_of_a_scale",
+    "order": 1
+   },
+   "sign_map": {
+    "more than": ">"
+   },
+   "note": "'more than 30 mg/g may be a sign of kidney disease': the words 'more than' are mapped to >.",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "urine albumin result, sign of kidney disease",
+    "column": "Urine albumin-to-creatinine ratio (UACR)",
+    "pattern": "Urine albumin-to-creatinine ratio \\(UACR\\)\\. .{0,450}?is normal (?P<low_sign>more than) (?P<low>[0-9]+) (?P<unit>mg/g) may be a sign of kidney disease"
+   }
+  }
+ ],
+ "proofs": [
+  {
+   "what": "urine sample",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "your urine sample",
+    "column": null,
+    "pattern": "compares the amount of albumin with the amount of creatinine in your urine sample"
+   }
+  },
+  {
+   "what": "last reviewed",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Last Reviewed",
+    "column": null,
+    "pattern": "Last Reviewed October [0-9]+"
+   }
+  }
+ ],
+ "searches": [
+  {
+   "measure_id": "uacr",
+   "region": "US",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "site of the NIDDK, page 'Chronic Kidney Disease Tests & Diagnosis'",
+     "words": "the page was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "egfr",
+   "region": "US",
+   "kind": "decision_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "site of the NIDDK, pages 'Chronic Kidney Disease Tests & Diagnosis' and 'Explaining Your Kidney Test Results: A Tool for Clinical Use'",
+     "words": "the pages were read; 'mL/min' was looked for",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "Both NIDDK pages give limits of the GFR (60, 15) without a unit: no row can be written without typing the unit. The page of the National Kidney Foundation on eGFR gives its stages without a unit as well."
+  }
+ ],
+ "notes": {
+  "GFR": "The page says 'a GFR of 60 or more is in the normal range', 'less than 60 may mean you have kidney disease', '15 or less is called kidney failure', with no unit anywhere on the page. Not written: the unit would be typed.",
+  "other page": "'Explaining Your Kidney Test Results' (Last Reviewed August 2014) says 'A urine albumin result below 30 is normal' and 'above 30 may mean kidney disease', without a unit: not written. Note that this page says 'below 30' and the page read here says '30 mg/g or less'.",
+  "people": "No people, sex or age are named. Urine is named.",
+  "status": "unknown: the page is on the site on 2 January 2027 and says 'Last Reviewed October 2016'.",
+  "web page": "stable is false."
+ }
+}

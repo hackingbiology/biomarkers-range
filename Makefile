@@ -12,7 +12,9 @@ validate:    ## schema and checks X1 to X12, offline
 	python3 scripts/validate.py
 test:        ## every test, on invented data
 	python3 -m unittest discover -s tests
-build: validate   ## the release in build/release: runs of methods, decisions, coverage, database
+build:       ## the release in build/release: validate, runs of methods, decisions, coverage, database
+	rm -f build/runs.jsonl build/decisions.jsonl build/coverage.json
+	python3 scripts/validate.py
 	python3 scripts/compare.py
 	python3 scripts/decide.py
 	python3 scripts/coverage.py

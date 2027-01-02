@@ -151,8 +151,11 @@
        "quotes",
        "same_cohort",
        "derived_from",
-       "imported_through"
-      ]
+       "imported_through",
+       "summary_of",
+       "copy_of"
+      ],
+      "description": "summary_of: a short summary by the authors, or the account a body gives of its own earlier opinion. copy_of: a copy of an official document on another site, not compared with the official file. The target is the original; it is the source itself when the original has no record here (DECISIONS D-31)."
      },
      "target": {
       "type": "string",

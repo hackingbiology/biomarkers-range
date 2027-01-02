@@ -22,7 +22,7 @@ EVIDENCE = "evidence/invented/marker-b.jsonl"
 WOMEN = "marker-b.standard-a-0000.ri.women-18-65"
 MEN = "marker-b.standard-a-0000.ri.men-18-65"
 SCHEMAS = {"measures": "measure", "sources": "source", "artifacts": "artifact", "cohorts": "cohort",
-           "evidence": "evidence", "searches": "search", "scopes": "scope", "signoffs": "signoff"}
+           "evidence": "evidence", "searches": "search", "scopes": "scope", "audits": "audit"}
 
 
 class Case(unittest.TestCase):
@@ -72,7 +72,7 @@ class Sound(Case):
         self.assertEqual(self.problems(), [])
 
     def test_a_partly_filled_data_folder_has_no_problem(self):
-        for name in ("evidence", "artifacts", "cohorts", "scopes.jsonl", "signoffs.jsonl", "searches.jsonl"):
+        for name in ("evidence", "artifacts", "cohorts", "scopes.jsonl", "searches.jsonl"):
             target = self.data / name
             shutil.rmtree(target) if target.is_dir() else target.unlink()
         shutil.rmtree(self.root / "build")
@@ -176,22 +176,26 @@ class OtherChecks(Case):
                     self.change(file, ident, edit)
                 self.assert_only("X1", named, words)
 
-    def signoff(self, decision_id):
-        return {"decision_id": decision_id, "content_sha256": "e" * 64, "reviewer": "Invented Reviewer R",
-                "role": "invented role", "day": "2000-01-03", "verdict": "approved", "note": None}
+    def audit(self, evidence_id, **changes):
+        return {"evidence_id": evidence_id, "revision": 1, "finding": "invented remark", "field": "sex", "status": "open", "reason": None, "place": None, **changes}
 
-    def test_x1_a_signoff_names_a_decision(self):
-        self.add("signoffs.jsonl", self.signoff("marker-b.ri.eu.male.general"))
+    def test_x1_a_remark_of_the_second_reading_names_a_row_and_says_how_it_was_settled(self):
+        self.add("audits/invented.jsonl", self.audit(MEN))
+        self.add("audits/invented.jsonl", self.audit(MEN, field="age", status="dismissed", reason="invented reason", place="page 3 (invented)"))
         self.assertEqual(self.problems(), [])
-        self.add("signoffs.jsonl", self.signoff("marker-z.ri.eu.male.general"))
-        self.assert_only("X1", "marker-z.ri.eu.male.general", "names no decision")
+        self.add("audits/invented.jsonl", self.audit("marker-z.invented-row"))
+        self.assert_only("X1", "marker-z.invented-row@1", "name no evidence row")
 
-    def test_x1_without_a_build_a_signoff_names_a_scope(self):
-        shutil.rmtree(self.root / "build")
-        self.add("signoffs.jsonl", self.signoff("marker-b.ri.eu.male.general"))
+    def test_x1_a_summary_or_a_copy_names_a_source(self):
+        # DECISIONS D-31
+        self.change("sources/invented.jsonl", "standard-a-0000", lambda r: r.update(relations=[{"type": "copy_of", "target": "standard-a-0000"}]))
         self.assertEqual(self.problems(), [])
-        self.add("signoffs.jsonl", self.signoff("marker-b.ri.eu.male.invented-context"))
-        self.assert_only("X1", "marker-b.ri.eu.male.invented-context", "names no decision")
+        self.change("sources/invented.jsonl", "standard-a-0000", lambda r: r.update(relations=[{"type": "summary_of", "target": "invented-original-0000"}]))
+        self.assert_only("X1", "standard-a-0000", "'invented-original-0000' is not a source")
+
+    def test_x1_a_dismissed_remark_needs_its_place(self):
+        self.add("audits/invented.jsonl", self.audit(MEN, status="dismissed", reason="invented reason"))
+        self.assert_only("X1", f"{MEN}@1", "without the place")
 
     def test_x2_a_file_that_is_not_canonical(self):
         path = self.data / "searches.jsonl"
@@ -218,18 +222,12 @@ class OtherChecks(Case):
         self.change(EVIDENCE, MEN, lambda r: r.update(verification=None))
         self.assert_only("X4", f"{MEN}@1", "without verification")
 
-    def reviewed(self, row, reviewer="Invented Reviewer R", verdict="confirmed"):
-        row.update(status="human_reviewed", human_review={"reviewer": reviewer, "role": "invented role",
-                                                          "day": "2000-01-03", "verdict": verdict, "note": None})
-
-    def test_x5_a_reviewer_must_be_listed(self):
-        self.change(EVIDENCE, MEN, self.reviewed)
-        self.assert_only("X5", f"{MEN}@1", "not in method/reviewers.json")
-        listed = [{"name": "Invented Reviewer R", "role": "invented role"}]
-        (self.root / "method" / "reviewers.json").write_text(json.dumps(listed), encoding="utf-8")
-        self.assertEqual(self.problems(), [])
-        self.change(EVIDENCE, MEN, lambda r: self.reviewed(r, verdict="contested"))
-        self.assert_only("X5", f"{MEN}@1", "confirms")
+    def test_no_row_is_reviewed_by_a_person(self):
+        # DECISIONS D-29: the status and the field are gone from the schema
+        self.change(EVIDENCE, MEN, lambda r: r.update(status="human_reviewed"))
+        self.assert_only("schema", f"{MEN}@1", "'human_reviewed' is not one of the allowed values")
+        self.change(EVIDENCE, MEN, lambda r: r.update(status="machine_verified", human_review={"reviewer": "Invented Reviewer R"}))
+        self.assert_only("schema", f"{MEN}@1", "human_review: is not null")
 
     def test_x5_contested_needs_a_reason(self):
         self.change(EVIDENCE, MEN, lambda r: r.update(status="contested"))

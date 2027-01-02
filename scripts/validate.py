@@ -21,7 +21,7 @@ from pathlib import Path
 
 import brlib
 
-VERIFIED = ("machine_verified", "human_reviewed")
+VERIFIED = ("machine_verified",)
 BOUNDS = {  # form -> (low is set, high is set); None means either
     "two_sided": (True, True),
     "upper_only": (False, True),
@@ -72,6 +72,8 @@ def read_all(data, report):
 
 def name(record):
     """The words that name a record in a message."""
+    if "evidence_id" in record:
+        return f"{record.get('evidence_id')}@{record.get('revision')}"
     if "revision" in record:
         return f"{record.get('id')}@{record['revision']}"
     return brlib._sort_key(record)[0]
@@ -101,7 +103,7 @@ def x1_ids(found, report):
     for kind, pairs in found.items():
         seen = {}
         for path, record in pairs:
-            key = name(record)
+            key = name(record) if kind != "audits" else f"{name(record)} {record.get('field')} {record.get('finding')}"
             if key in seen:
                 report.add(path, key, "X1", f"the id is used twice in {kind}")
             seen[key] = path
@@ -144,20 +146,17 @@ def x1_references(found, ctx, report):
                 report.add(path, name(search), "X1", f"source_ids {source_id!r} is not a source")
     for path, scope in found["scopes"]:
         need(path, scope, "measure_id", ctx["measures"], "measure")
-    for path, signoff in found["signoffs"]:
-        if not names_a_decision(signoff.get("decision_id"), found["scopes"], ctx["decisions"]):
-            report.add(path, name(signoff), "X1", "decision_id names no decision and no scope")
-
-
-def names_a_decision(decision_id, scopes, decisions):
-    """True when the id is a built decision, or fits a scope (measure … region, sex, context)."""
-    if decisions is not None:
-        return decision_id in {d.get("id") for d in decisions}
-    for _, scope in scopes:
-        tail = ".".join(str(scope.get(k, "")) for k in ("region", "sex", "context")).lower()
-        if str(decision_id).startswith(f"{scope.get('measure_id')}.") and str(decision_id).endswith(f".{tail}"):
-            return True
-    return False
+    for path, source in found["sources"]:
+        for relation in source.get("relations", []):
+            if relation.get("type") in ("summary_of", "copy_of") and relation.get("target") not in ctx["sources"]:
+                report.add(path, name(source), "X1", f"relation {relation['type']}: {relation.get('target')!r} is not a source")
+    for path, audit in found["audits"]:
+        if (audit.get("evidence_id"), audit.get("revision")) not in ctx["revisions"]:
+            report.add(path, name(audit), "X1", "evidence_id and revision name no evidence row")
+        if audit.get("status") in ("confirmed_error", "dismissed") and not audit.get("reason"):
+            report.add(path, name(audit), "X1", f"status {audit['status']} without a reason")
+        if audit.get("status") == "dismissed" and not audit.get("place"):
+            report.add(path, name(audit), "X1", "status dismissed without the place where the document was read again")
 
 
 def x2_canonical(found, data, report):
@@ -220,12 +219,6 @@ def x4_proof(path, row, ctx, report):
 
 
 def x5_review(path, row, ctx, report):
-    if row.get("status") == "human_reviewed":
-        review = row.get("human_review") or {}
-        if review.get("verdict") != "confirmed":
-            report.add(path, name(row), "X5", "status human_reviewed without a human_review that confirms")
-        elif review.get("reviewer") not in ctx["reviewers"]:
-            report.add(path, name(row), "X5", f"reviewer {review.get('reviewer')!r} is not in method/reviewers.json")
     if row.get("status") == "contested" and not row.get("reasons"):
         report.add(path, name(row), "X5", "status contested without a reason")
 
@@ -345,13 +338,11 @@ def x12_codes_and_test_ids(found, ctx, root, report):
 def context(found, root):
     by_id = {kind: {r.get("id"): r for _, r in pairs} for kind, pairs in found.items()}
     rows = [r for _, r in found["evidence"]]
-    reviewers = read_json(root / "method" / "reviewers.json", [])
     decisions = root / "build" / "decisions.jsonl"
     return {
         **by_id,
         "current": brlib.index(brlib.current(rows)),
         "revisions": {(r["id"], r["revision"]) for r in rows},
-        "reviewers": {r["name"] if isinstance(r, dict) else r for r in reviewers},
         "decisions": brlib.read_jsonl(decisions) if decisions.exists() else None,
     }
 

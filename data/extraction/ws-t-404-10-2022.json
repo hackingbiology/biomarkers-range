@@ -1,0 +1,687 @@
+{
+ "source_id": "ws-t-404-10-2022",
+ "artifact": {
+  "url": "https://caivd-org.cn/webfile/file/20230702/20230702131021952195.pdf",
+  "mirror_url": null,
+  "format": "pdf",
+  "stable": true,
+  "version_label": "WS/T 404.10—2022"
+ },
+ "source": {
+  "id": "ws-t-404-10-2022",
+  "title": "WS/T 404.10—2022 临床常用生化检验项目参考区间 第10部分：血清三碘甲状腺原氨酸、甲状腺素、游离三碘甲状腺原氨酸、游离甲状腺素、促甲状腺激素",
+  "issuer": "National Health Commission of the People's Republic of China (中华人民共和国国家卫生健康委员会)",
+  "type": "national_standard",
+  "voice": "official",
+  "url": "https://caivd-org.cn/webfile/file/20230702/20230702131021952195.pdf",
+  "doi": null,
+  "pmid": null,
+  "published": "2022-12-29",
+  "status": "in_force",
+  "superseded_by": null,
+  "issuer_region": "CN",
+  "countries_of_collection": [
+   "CN"
+  ],
+  "jurisdiction": [
+   "CN"
+  ],
+  "independence_cluster": "ws-t-404-10-2022",
+  "relations": [
+   {
+    "type": "copy_of",
+    "target": "ws-t-404-10-2022"
+   }
+  ],
+  "rights": {
+   "licence": "official standard, public file",
+   "redistribution": "facts_and_locator",
+   "quote_allowed": true,
+   "terms_url": null,
+   "checked_on": "2027-01-02"
+  },
+  "disclosures": null,
+  "registry_id": "china-nhc"
+ },
+ "cohorts": [
+  {
+   "id": "ws-t-404-10-2022:tsh.roche",
+   "source_id": "ws-t-404-10-2022",
+   "label": "Chinese adults of 18 years and older, measured on the Roche system (罗氏 E170/Cobas e601 电化学发光免疫分析仪); the standard gives no number of people",
+   "countries": [
+    "CN"
+   ],
+   "recruitment_years": null,
+   "sampling": "direct",
+   "health_definition": "Apparently healthy people of rural and urban communities of six regions of China, 18 years and older, taken by multistage cluster sampling and screened by questionnaire, physical examination, laboratory tests and thyroid ultrasound",
+   "exclusions": "Thyroid disease of the person or the family, thyroid surgery, goitre, a positive thyroglobulin or thyroid peroxidase antibody, an abnormal thyroid ultrasound; acute or chronic disease; surgery within 6 months; blood donation, transfusion or heavy blood loss within 4 months; medicines within 2 weeks; pregnant, lactating or within 1 year after birth; liver enzymes, albumin, creatinine, fasting glucose, white blood cells or haemoglobin outside stated limits; markers of hepatitis B, hepatitis C or HIV. Values beyond 3 standard deviations removed after a Box-Cox transformation",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "fasting",
+   "specimen": "serum",
+   "assay": {
+    "method": "电化学发光",
+    "platform": "罗氏 E170/Cobas e601 电化学发光免疫分析仪",
+    "traceable_to": "WHO 2nd IRP 80/558"
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "all-18-plus",
+     "sex": "all",
+     "age": {
+      "state": "stated",
+      "from": "18",
+      "from_included": true,
+      "to": null,
+      "to_included": null,
+      "unit": "years"
+     },
+     "n": null
+    }
+   ]
+  },
+  {
+   "id": "ws-t-404-10-2022:tsh.beckman",
+   "source_id": "ws-t-404-10-2022",
+   "label": "Chinese adults of 18 years and older, measured on the Beckman system (贝克曼-库尔特 DXI 800 化学发光免疫分析仪); the standard gives no number of people",
+   "countries": [
+    "CN"
+   ],
+   "recruitment_years": null,
+   "sampling": "direct",
+   "health_definition": "Apparently healthy people of rural and urban communities of six regions of China, 18 years and older, taken by multistage cluster sampling and screened by questionnaire, physical examination, laboratory tests and thyroid ultrasound",
+   "exclusions": "Thyroid disease of the person or the family, thyroid surgery, goitre, a positive thyroglobulin or thyroid peroxidase antibody, an abnormal thyroid ultrasound; acute or chronic disease; surgery within 6 months; blood donation, transfusion or heavy blood loss within 4 months; medicines within 2 weeks; pregnant, lactating or within 1 year after birth; liver enzymes, albumin, creatinine, fasting glucose, white blood cells or haemoglobin outside stated limits; markers of hepatitis B, hepatitis C or HIV. Values beyond 3 standard deviations removed after a Box-Cox transformation",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "fasting",
+   "specimen": "serum",
+   "assay": {
+    "method": "化学发光",
+    "platform": "贝克曼-库尔特 DXI 800 化学发光免疫分析仪",
+    "traceable_to": "WHO 3rd IRP 81/565"
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "all-18-plus",
+     "sex": "all",
+     "age": {
+      "state": "stated",
+      "from": "18",
+      "from_included": true,
+      "to": null,
+      "to_included": null,
+      "unit": "years"
+     },
+     "n": null
+    }
+   ]
+  },
+  {
+   "id": "ws-t-404-10-2022:tsh.abbott",
+   "source_id": "ws-t-404-10-2022",
+   "label": "Chinese adults of 18 years and older, measured on the Abbott system (雅培 ARCHITECT i2000SR 化学发光免疫分析仪); the standard gives no number of people",
+   "countries": [
+    "CN"
+   ],
+   "recruitment_years": null,
+   "sampling": "direct",
+   "health_definition": "Apparently healthy people of rural and urban communities of six regions of China, 18 years and older, taken by multistage cluster sampling and screened by questionnaire, physical examination, laboratory tests and thyroid ultrasound",
+   "exclusions": "Thyroid disease of the person or the family, thyroid surgery, goitre, a positive thyroglobulin or thyroid peroxidase antibody, an abnormal thyroid ultrasound; acute or chronic disease; surgery within 6 months; blood donation, transfusion or heavy blood loss within 4 months; medicines within 2 weeks; pregnant, lactating or within 1 year after birth; liver enzymes, albumin, creatinine, fasting glucose, white blood cells or haemoglobin outside stated limits; markers of hepatitis B, hepatitis C or HIV. Values beyond 3 standard deviations removed after a Box-Cox transformation",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "fasting",
+   "specimen": "serum",
+   "assay": {
+    "method": "微粒子免疫化学发光",
+    "platform": "雅培 ARCHITECT i2000SR 化学发光免疫分析仪",
+    "traceable_to": "WHO 2nd IRP 80/558"
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "all-18-plus",
+     "sex": "all",
+     "age": {
+      "state": "stated",
+      "from": "18",
+      "from_included": true,
+      "to": null,
+      "to_included": null,
+      "unit": "years"
+     },
+     "n": null
+    }
+   ]
+  },
+  {
+   "id": "ws-t-404-10-2022:tsh.siemens",
+   "source_id": "ws-t-404-10-2022",
+   "label": "Chinese adults of 18 years and older, measured on the Siemens system (西门子 ADVIA Centaur XP 化学发光免疫分析仪); the standard gives no number of people",
+   "countries": [
+    "CN"
+   ],
+   "recruitment_years": null,
+   "sampling": "direct",
+   "health_definition": "Apparently healthy people of rural and urban communities of six regions of China, 18 years and older, taken by multistage cluster sampling and screened by questionnaire, physical examination, laboratory tests and thyroid ultrasound",
+   "exclusions": "Thyroid disease of the person or the family, thyroid surgery, goitre, a positive thyroglobulin or thyroid peroxidase antibody, an abnormal thyroid ultrasound; acute or chronic disease; surgery within 6 months; blood donation, transfusion or heavy blood loss within 4 months; medicines within 2 weeks; pregnant, lactating or within 1 year after birth; liver enzymes, albumin, creatinine, fasting glucose, white blood cells or haemoglobin outside stated limits; markers of hepatitis B, hepatitis C or HIV. Values beyond 3 standard deviations removed after a Box-Cox transformation",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "fasting",
+   "specimen": "serum",
+   "assay": {
+    "method": "直接化学发光",
+    "platform": "西门子 ADVIA Centaur XP 化学发光免疫分析仪",
+    "traceable_to": "WHO 3rd IRP 81/565"
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "all-18-plus",
+     "sex": "all",
+     "age": {
+      "state": "stated",
+      "from": "18",
+      "from_included": true,
+      "to": null,
+      "to_included": null,
+      "unit": "years"
+     },
+     "n": null
+    }
+   ]
+  },
+  {
+   "id": "ws-t-404-10-2022:tsh.mindray",
+   "source_id": "ws-t-404-10-2022",
+   "label": "Chinese adults of 18 years and older, measured on the Mindray system (迈瑞 CL-6000i 全自动化学发光免疫分析仪); the standard gives no number of people",
+   "countries": [
+    "CN"
+   ],
+   "recruitment_years": null,
+   "sampling": "direct",
+   "health_definition": "Apparently healthy people of rural and urban communities of six regions of China, 18 years and older, taken by multistage cluster sampling and screened by questionnaire, physical examination, laboratory tests and thyroid ultrasound",
+   "exclusions": "Thyroid disease of the person or the family, thyroid surgery, goitre, a positive thyroglobulin or thyroid peroxidase antibody, an abnormal thyroid ultrasound; acute or chronic disease; surgery within 6 months; blood donation, transfusion or heavy blood loss within 4 months; medicines within 2 weeks; pregnant, lactating or within 1 year after birth; liver enzymes, albumin, creatinine, fasting glucose, white blood cells or haemoglobin outside stated limits; markers of hepatitis B, hepatitis C or HIV. Values beyond 3 standard deviations removed after a Box-Cox transformation",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "fasting",
+   "specimen": "serum",
+   "assay": {
+    "method": "间接化学发光",
+    "platform": "迈瑞 CL-6000i 全自动化学发光免疫分析仪",
+    "traceable_to": "WHO 3rd IRP 81/565"
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "all-18-plus",
+     "sex": "all",
+     "age": {
+      "state": "stated",
+      "from": "18",
+      "from_included": true,
+      "to": null,
+      "to_included": null,
+      "unit": "years"
+     },
+     "n": null
+    }
+   ]
+  },
+  {
+   "id": "ws-t-404-10-2022:tsh.autobio",
+   "source_id": "ws-t-404-10-2022",
+   "label": "Chinese adults of 18 years and older, measured on the Autobio system (安图 AutoLumo A2000 Plus 全自动化学发光测定仪); the standard gives no number of people",
+   "countries": [
+    "CN"
+   ],
+   "recruitment_years": null,
+   "sampling": "direct",
+   "health_definition": "Apparently healthy people of rural and urban communities of six regions of China, 18 years and older, taken by multistage cluster sampling and screened by questionnaire, physical examination, laboratory tests and thyroid ultrasound",
+   "exclusions": "Thyroid disease of the person or the family, thyroid surgery, goitre, a positive thyroglobulin or thyroid peroxidase antibody, an abnormal thyroid ultrasound; acute or chronic disease; surgery within 6 months; blood donation, transfusion or heavy blood loss within 4 months; medicines within 2 weeks; pregnant, lactating or within 1 year after birth; liver enzymes, albumin, creatinine, fasting glucose, white blood cells or haemoglobin outside stated limits; markers of hepatitis B, hepatitis C or HIV. Values beyond 3 standard deviations removed after a Box-Cox transformation",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "fasting",
+   "specimen": "serum",
+   "assay": {
+    "method": "酶免疫化学发光",
+    "platform": "安图 AutoLumo A2000 Plus 全自动化学发光测定仪",
+    "traceable_to": "WHO 3rd IRP 81/565"
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "all-18-plus",
+     "sex": "all",
+     "age": {
+      "state": "stated",
+      "from": "18",
+      "from_included": true,
+      "to": null,
+      "to_included": null,
+      "unit": "years"
+     },
+     "n": null
+    }
+   ]
+  },
+  {
+   "id": "ws-t-404-10-2022:tsh.maccura",
+   "source_id": "ws-t-404-10-2022",
+   "label": "Chinese adults of 18 years and older, measured on the Maccura system (迈克 i 3000 全自动化学发光免疫分析仪); the standard gives no number of people",
+   "countries": [
+    "CN"
+   ],
+   "recruitment_years": null,
+   "sampling": "direct",
+   "health_definition": "Apparently healthy people of rural and urban communities of six regions of China, 18 years and older, taken by multistage cluster sampling and screened by questionnaire, physical examination, laboratory tests and thyroid ultrasound",
+   "exclusions": "Thyroid disease of the person or the family, thyroid surgery, goitre, a positive thyroglobulin or thyroid peroxidase antibody, an abnormal thyroid ultrasound; acute or chronic disease; surgery within 6 months; blood donation, transfusion or heavy blood loss within 4 months; medicines within 2 weeks; pregnant, lactating or within 1 year after birth; liver enzymes, albumin, creatinine, fasting glucose, white blood cells or haemoglobin outside stated limits; markers of hepatitis B, hepatitis C or HIV. Values beyond 3 standard deviations removed after a Box-Cox transformation",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "fasting",
+   "specimen": "serum",
+   "assay": {
+    "method": "直接化学发光",
+    "platform": "迈克 i 3000 全自动化学发光免疫分析仪",
+    "traceable_to": "中国食品药品检定研究院国家标准品 150530"
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "all-18-plus",
+     "sex": "all",
+     "age": {
+      "state": "stated",
+      "from": "18",
+      "from_included": true,
+      "to": null,
+      "to_included": null,
+      "unit": "years"
+     },
+     "n": null
+    }
+   ]
+  },
+  {
+   "id": "ws-t-404-10-2022:tsh.snibe",
+   "source_id": "ws-t-404-10-2022",
+   "label": "Chinese adults of 18 years and older, measured on the Snibe system (新产业 MAGLUMI X8 全自动化学发光免疫分析仪); the standard gives no number of people",
+   "countries": [
+    "CN"
+   ],
+   "recruitment_years": null,
+   "sampling": "direct",
+   "health_definition": "Apparently healthy people of rural and urban communities of six regions of China, 18 years and older, taken by multistage cluster sampling and screened by questionnaire, physical examination, laboratory tests and thyroid ultrasound",
+   "exclusions": "Thyroid disease of the person or the family, thyroid surgery, goitre, a positive thyroglobulin or thyroid peroxidase antibody, an abnormal thyroid ultrasound; acute or chronic disease; surgery within 6 months; blood donation, transfusion or heavy blood loss within 4 months; medicines within 2 weeks; pregnant, lactating or within 1 year after birth; liver enzymes, albumin, creatinine, fasting glucose, white blood cells or haemoglobin outside stated limits; markers of hepatitis B, hepatitis C or HIV. Values beyond 3 standard deviations removed after a Box-Cox transformation",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "fasting",
+   "specimen": "serum",
+   "assay": {
+    "method": "直接化学发光",
+    "platform": "新产业 MAGLUMI X8 全自动化学发光免疫分析仪",
+    "traceable_to": "WHO 3rd IRP 81/565"
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "all-18-plus",
+     "sex": "all",
+     "age": {
+      "state": "stated",
+      "from": "18",
+      "from_included": true,
+      "to": null,
+      "to_included": null,
+      "unit": "years"
+     },
+     "n": null
+    }
+   ]
+  }
+ ],
+ "defaults": {
+  "measure_id": "tsh",
+  "stratum_id": "all-18-plus",
+  "kind": "reference_interval",
+  "kind_source_label": "参考区间 (reference interval)",
+  "low_included": true,
+  "high_included": true,
+  "quantile_low": {
+   "locator": {
+    "type": "pdf_text",
+    "page": 8,
+    "table": null,
+    "row": "参考值的下限 上限 分位数",
+    "column": null,
+    "pattern": "计算参考值的下限（(?P<value>[0-9.]+)％分位数）和上限（[0-9.]+％ 分位数）"
+   },
+   "as": "fraction_of_100"
+  },
+  "quantile_high": {
+   "locator": {
+    "type": "pdf_text",
+    "page": 8,
+    "table": null,
+    "row": "参考值的下限 上限 分位数",
+    "column": null,
+    "pattern": "计算参考值的下限（[0-9.]+％分位数）和上限（(?P<value>[0-9.]+)％ 分位数）"
+   },
+   "as": "fraction_of_100"
+  },
+  "quote": true
+ },
+ "rows": [
+  {
+   "id": "tsh.ws-t-404-10-2022.ri.roche",
+   "cohort_id": "ws-t-404-10-2022:tsh.roche",
+   "context": [
+    {
+     "type": "method",
+     "code": "roche",
+     "words": "罗氏分析系统 (罗氏 E170/Cobas e601 电化学发光免疫分析仪)",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "pdf_text",
+    "page": 5,
+    "table": "表1 中国成人（≥18岁）血清三碘甲状腺原氨酸、甲状腺素、游离三碘甲状腺原氨酸、游离甲状腺素、促甲状腺激素参考区间（续）",
+    "row": "促甲状腺激素(TSH)",
+    "column": "罗氏 分析系统",
+    "pattern": "罗氏 贝克曼 雅培 西门子 迈瑞 安图 迈克 新产业 (?:分析系统 ){8}(?:[0-9.]+～ ){8}游离甲状腺素\\(fT4\\) pmol/L (?:[0-9.]+ ){8}(?:[0-9.]+～ ){0}(?P<low>[0-9.]+)～ (?:[0-9.]+～ ){7}促甲状腺激素\\(TSH\\) (?P<unit>mIU/L) (?:[0-9.]+ ){0}(?P<high>[0-9.]+) (?:[0-9.]+ ){7}注1"
+   }
+  },
+  {
+   "id": "tsh.ws-t-404-10-2022.ri.beckman",
+   "cohort_id": "ws-t-404-10-2022:tsh.beckman",
+   "context": [
+    {
+     "type": "method",
+     "code": "beckman",
+     "words": "贝克曼分析系统 (贝克曼-库尔特 DXI 800 化学发光免疫分析仪)",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "pdf_text",
+    "page": 5,
+    "table": "表1 中国成人（≥18岁）血清三碘甲状腺原氨酸、甲状腺素、游离三碘甲状腺原氨酸、游离甲状腺素、促甲状腺激素参考区间（续）",
+    "row": "促甲状腺激素(TSH)",
+    "column": "贝克曼 分析系统",
+    "pattern": "罗氏 贝克曼 雅培 西门子 迈瑞 安图 迈克 新产业 (?:分析系统 ){8}(?:[0-9.]+～ ){8}游离甲状腺素\\(fT4\\) pmol/L (?:[0-9.]+ ){8}(?:[0-9.]+～ ){1}(?P<low>[0-9.]+)～ (?:[0-9.]+～ ){6}促甲状腺激素\\(TSH\\) (?P<unit>mIU/L) (?:[0-9.]+ ){1}(?P<high>[0-9.]+) (?:[0-9.]+ ){6}注1"
+   }
+  },
+  {
+   "id": "tsh.ws-t-404-10-2022.ri.abbott",
+   "cohort_id": "ws-t-404-10-2022:tsh.abbott",
+   "context": [
+    {
+     "type": "method",
+     "code": "abbott",
+     "words": "雅培分析系统 (雅培 ARCHITECT i2000SR 化学发光免疫分析仪)",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "pdf_text",
+    "page": 5,
+    "table": "表1 中国成人（≥18岁）血清三碘甲状腺原氨酸、甲状腺素、游离三碘甲状腺原氨酸、游离甲状腺素、促甲状腺激素参考区间（续）",
+    "row": "促甲状腺激素(TSH)",
+    "column": "雅培 分析系统",
+    "pattern": "罗氏 贝克曼 雅培 西门子 迈瑞 安图 迈克 新产业 (?:分析系统 ){8}(?:[0-9.]+～ ){8}游离甲状腺素\\(fT4\\) pmol/L (?:[0-9.]+ ){8}(?:[0-9.]+～ ){2}(?P<low>[0-9.]+)～ (?:[0-9.]+～ ){5}促甲状腺激素\\(TSH\\) (?P<unit>mIU/L) (?:[0-9.]+ ){2}(?P<high>[0-9.]+) (?:[0-9.]+ ){5}注1"
+   }
+  },
+  {
+   "id": "tsh.ws-t-404-10-2022.ri.siemens",
+   "cohort_id": "ws-t-404-10-2022:tsh.siemens",
+   "context": [
+    {
+     "type": "method",
+     "code": "siemens",
+     "words": "西门子分析系统 (西门子 ADVIA Centaur XP 化学发光免疫分析仪)",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "pdf_text",
+    "page": 5,
+    "table": "表1 中国成人（≥18岁）血清三碘甲状腺原氨酸、甲状腺素、游离三碘甲状腺原氨酸、游离甲状腺素、促甲状腺激素参考区间（续）",
+    "row": "促甲状腺激素(TSH)",
+    "column": "西门子 分析系统",
+    "pattern": "罗氏 贝克曼 雅培 西门子 迈瑞 安图 迈克 新产业 (?:分析系统 ){8}(?:[0-9.]+～ ){8}游离甲状腺素\\(fT4\\) pmol/L (?:[0-9.]+ ){8}(?:[0-9.]+～ ){3}(?P<low>[0-9.]+)～ (?:[0-9.]+～ ){4}促甲状腺激素\\(TSH\\) (?P<unit>mIU/L) (?:[0-9.]+ ){3}(?P<high>[0-9.]+) (?:[0-9.]+ ){4}注1"
+   }
+  },
+  {
+   "id": "tsh.ws-t-404-10-2022.ri.mindray",
+   "cohort_id": "ws-t-404-10-2022:tsh.mindray",
+   "context": [
+    {
+     "type": "method",
+     "code": "mindray",
+     "words": "迈瑞分析系统 (迈瑞 CL-6000i 全自动化学发光免疫分析仪)",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "pdf_text",
+    "page": 5,
+    "table": "表1 中国成人（≥18岁）血清三碘甲状腺原氨酸、甲状腺素、游离三碘甲状腺原氨酸、游离甲状腺素、促甲状腺激素参考区间（续）",
+    "row": "促甲状腺激素(TSH)",
+    "column": "迈瑞 分析系统",
+    "pattern": "罗氏 贝克曼 雅培 西门子 迈瑞 安图 迈克 新产业 (?:分析系统 ){8}(?:[0-9.]+～ ){8}游离甲状腺素\\(fT4\\) pmol/L (?:[0-9.]+ ){8}(?:[0-9.]+～ ){4}(?P<low>[0-9.]+)～ (?:[0-9.]+～ ){3}促甲状腺激素\\(TSH\\) (?P<unit>mIU/L) (?:[0-9.]+ ){4}(?P<high>[0-9.]+) (?:[0-9.]+ ){3}注1"
+   }
+  },
+  {
+   "id": "tsh.ws-t-404-10-2022.ri.autobio",
+   "cohort_id": "ws-t-404-10-2022:tsh.autobio",
+   "context": [
+    {
+     "type": "method",
+     "code": "autobio",
+     "words": "安图分析系统 (安图 AutoLumo A2000 Plus 全自动化学发光测定仪)",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "pdf_text",
+    "page": 5,
+    "table": "表1 中国成人（≥18岁）血清三碘甲状腺原氨酸、甲状腺素、游离三碘甲状腺原氨酸、游离甲状腺素、促甲状腺激素参考区间（续）",
+    "row": "促甲状腺激素(TSH)",
+    "column": "安图 分析系统",
+    "pattern": "罗氏 贝克曼 雅培 西门子 迈瑞 安图 迈克 新产业 (?:分析系统 ){8}(?:[0-9.]+～ ){8}游离甲状腺素\\(fT4\\) pmol/L (?:[0-9.]+ ){8}(?:[0-9.]+～ ){5}(?P<low>[0-9.]+)～ (?:[0-9.]+～ ){2}促甲状腺激素\\(TSH\\) (?P<unit>mIU/L) (?:[0-9.]+ ){5}(?P<high>[0-9.]+) (?:[0-9.]+ ){2}注1"
+   }
+  },
+  {
+   "id": "tsh.ws-t-404-10-2022.ri.maccura",
+   "cohort_id": "ws-t-404-10-2022:tsh.maccura",
+   "context": [
+    {
+     "type": "method",
+     "code": "maccura",
+     "words": "迈克分析系统 (迈克 i 3000 全自动化学发光免疫分析仪)",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "pdf_text",
+    "page": 5,
+    "table": "表1 中国成人（≥18岁）血清三碘甲状腺原氨酸、甲状腺素、游离三碘甲状腺原氨酸、游离甲状腺素、促甲状腺激素参考区间（续）",
+    "row": "促甲状腺激素(TSH)",
+    "column": "迈克 分析系统",
+    "pattern": "罗氏 贝克曼 雅培 西门子 迈瑞 安图 迈克 新产业 (?:分析系统 ){8}(?:[0-9.]+～ ){8}游离甲状腺素\\(fT4\\) pmol/L (?:[0-9.]+ ){8}(?:[0-9.]+～ ){6}(?P<low>[0-9.]+)～ (?:[0-9.]+～ ){1}促甲状腺激素\\(TSH\\) (?P<unit>mIU/L) (?:[0-9.]+ ){6}(?P<high>[0-9.]+) (?:[0-9.]+ ){1}注1"
+   }
+  },
+  {
+   "id": "tsh.ws-t-404-10-2022.ri.snibe",
+   "cohort_id": "ws-t-404-10-2022:tsh.snibe",
+   "context": [
+    {
+     "type": "method",
+     "code": "snibe",
+     "words": "新产业分析系统 (新产业 MAGLUMI X8 全自动化学发光免疫分析仪)",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "pdf_text",
+    "page": 5,
+    "table": "表1 中国成人（≥18岁）血清三碘甲状腺原氨酸、甲状腺素、游离三碘甲状腺原氨酸、游离甲状腺素、促甲状腺激素参考区间（续）",
+    "row": "促甲状腺激素(TSH)",
+    "column": "新产业 分析系统",
+    "pattern": "罗氏 贝克曼 雅培 西门子 迈瑞 安图 迈克 新产业 (?:分析系统 ){8}(?:[0-9.]+～ ){8}游离甲状腺素\\(fT4\\) pmol/L (?:[0-9.]+ ){8}(?:[0-9.]+～ ){7}(?P<low>[0-9.]+)～ (?:[0-9.]+～ ){0}促甲状腺激素\\(TSH\\) (?P<unit>mIU/L) (?:[0-9.]+ ){7}(?P<high>[0-9.]+) (?:[0-9.]+ ){0}注1"
+   }
+  }
+ ],
+ "proofs": [
+  {
+   "what": "adults of 18 years and older",
+   "locator": {
+    "type": "pdf_text",
+    "page": 4,
+    "table": null,
+    "row": "中国成人（≥18 岁）",
+    "column": null,
+    "pattern": "中国成人（≥18 岁）血清三碘甲状腺原氨酸、甲状腺素、游离三碘甲状腺原氨酸、游离甲状腺素、 促甲状腺激素参考区间见表 1"
+   }
+  },
+  {
+   "what": "women and men among the reference people",
+   "locator": {
+    "type": "pdf_text",
+    "page": 7,
+    "table": null,
+    "row": "血清丙氨酸氨基转移酶 男性 女性",
+    "column": null,
+    "pattern": "血清丙氨酸氨基转移酶：男性＞50 U/L，女性＞40 U/L"
+   }
+  },
+  {
+   "what": "sampling",
+   "locator": {
+    "type": "pdf_text",
+    "page": 7,
+    "table": null,
+    "row": "六大区进行人群抽样",
+    "column": null,
+    "pattern": "采用多 ?级整群抽样方法在六大区进行人群抽样，经过严格的健康筛查选择参考个体"
+   }
+  },
+  {
+   "what": "fasting 8 to 14 hours",
+   "locator": {
+    "type": "pdf_text",
+    "page": 8,
+    "table": null,
+    "row": "禁食时间",
+    "column": null,
+    "pattern": "禁食时间 8 h～14 h"
+   }
+  },
+  {
+   "what": "fresh serum; plasma needs an evaluation",
+   "locator": {
+    "type": "pdf_text",
+    "page": 5,
+    "table": null,
+    "row": "本参考区间基于新鲜血清标本检测结果建立",
+    "column": null,
+    "pattern": "本参考区间基于新鲜血清标本检测结果建立，若临床实验室使用的标本类型为血浆，应进行评估"
+   }
+  },
+  {
+   "what": "not for people under 18 and pregnant women",
+   "locator": {
+    "type": "pdf_text",
+    "page": 5,
+    "table": null,
+    "row": "本参考区间不适用于儿童",
+    "column": null,
+    "pattern": "本参考区间不适用于儿童、青少年（年龄＜18岁）以及妊娠女性"
+   }
+  },
+  {
+   "what": "the intervals differ between systems; use the one of your own system",
+   "locator": {
+    "type": "pdf_text",
+    "page": 5,
+    "table": null,
+    "row": "检测结果存在分析系统间/方法学间差异",
+    "column": null,
+    "pattern": "TSH检测结果存在分析系统间/方法学间差异，本标准提供的是基于部分体外诊断产品特 ?定型号分析系统的参考区间"
+   }
+  },
+  {
+   "what": "the systems and their models",
+   "locator": {
+    "type": "pdf_text",
+    "page": 8,
+    "table": null,
+    "row": "分析系统：采用罗氏",
+    "column": null,
+    "pattern": "分析系统：采用罗氏 E170/Cobas e601 电化学发光免疫分析仪、雅培 ARCHITECT i2000SR 化 ?学发光免疫分析仪、贝克曼-库尔特 DXI 800 化学发光免疫分析仪、西门子 ADVIA Centaur XP 化学发光 ?免疫分析仪、迈瑞 CL-6000i 全自动化学发光免疫分析仪、安图 AutoLumo A2000 Plus 全自动化学发光 ?测定仪、迈克 i 3000 全自动化学发光免疫分析仪、新产业 MAGLUMI X8 全自动化学发光免疫分析仪"
+   }
+  },
+  {
+   "what": "traceability of TSH, in the order of the columns",
+   "locator": {
+    "type": "pdf_text",
+    "page": 9,
+    "table": null,
+    "row": "促甲状腺激素 (TSH) 计量学溯源",
+    "column": null,
+    "pattern": "促甲状腺激素 WHO 2nd WHO 3rd WHO 2nd WHO 3rd WHO 3rd WHO 3rd 中国食品药 WHO 3rdIRP \\(TSH\\) IRP 80/558 IRP 81/565 IRP 80/558 IRP 81/565 IRP 81/565 IRP 81/565 品检定研究 81/565 院国家标准 品 150530"
+   }
+  },
+  {
+   "what": "outliers",
+   "locator": {
+    "type": "pdf_text",
+    "page": 8,
+    "table": null,
+    "row": "Box-Cox 转换",
+    "column": null,
+    "pattern": "数据经 Box-Cox 转换后，剔除均值±3 倍标准差以外的数据"
+   }
+  },
+  {
+   "what": "published and in force",
+   "locator": {
+    "type": "pdf_text",
+    "page": 1,
+    "table": null,
+    "row": "发布 实施",
+    "column": null,
+    "pattern": "2022 - 12 - 29 发布 2023 - 06 - 01 实施"
+   }
+  }
+ ],
+ "searches": [
+  {
+   "measure_id": "tsh",
+   "region": "CN",
+   "kind": "reference_interval",
+   "result": "found",
+   "searched": [
+    {
+     "where": "copy of WS/T 404.10—2022 on the site of the China Association of In-vitro Diagnostics (caivd-org.cn); the address on the site of the National Health Commission was not found",
+     "words": "WS/T 404.10 2022 促甲状腺激素 参考区间",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  }
+ ],
+ "notes": {
+  "where the file is": "A copy on caivd-org.cn, found by a web search on 2 January 2027. The file on nhc.gov.cn was not found, so the copy was not compared with it.",
+  "version in force": "In force from 1 June 2023 by its cover. A search found no later edition of part 10; this was not checked on the site of the Commission.",
+  "layout": "The text layer gives the eight lower limits on one line, the label of the row, then the eight upper limits. The column is the position among exactly eight values under the eight names of the header, which the pattern holds in order. The place of the characters on the line does not follow the columns here, so pdf_cell cannot be used.",
+  "one row for each system": "The standard says that results differ between systems and gives one interval for each of eight. Each row carries its system as a context of type method, and its own cohort with the method and the traceability of table B.1.",
+  "sex": "Table 1 names 'Chinese adults (≥18 years)' and prints one interval; annex A names women and men among the reference people (proof 'women and men among the reference people'). So the reference people are stated to include both sexes: sex is all, as the standard states it (DECISIONS D-26, last sentence).",
+  "n": "The standard gives no number of reference people.",
+  "not written": "T3, T4, fT3 and fT4 of the same table: not in the first set.",
+  "copy": "The file is a copy on caivd-org.cn and was not compared with the file of the National Health Commission, which was not found: relation copy_of, naming the source itself (DECISIONS D-31)."
+ },
+ "artifact_id": "ws-t-404-10-2022@889416bde910"
+}

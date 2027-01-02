@@ -16,16 +16,22 @@ import sys
 from pathlib import Path
 
 import brlib
+import decide
 
 GATES = ("KIND", "IDENTITY", "PROVENANCE", "CURRENT", "SCOPE", "TRANSFER", "PARTITION")
 MUST_PASS = ("KIND", "IDENTITY", "PROVENANCE", "SCOPE", "TRANSFER", "PARTITION")
 ANSWERS = ("pass", "fail", "unknown", "not_applicable")
-STATES = ("selected", "multiple_contextual", "machine_candidate", "conflict", "insufficient_evidence", "not_applicable", "not_evaluated", "withdrawn")
-SIGNED = ("selected", "multiple_contextual")
-VERIFIED = ("machine_verified", "human_reviewed")
+STATES = ("selected", "multiple_contextual", "conditional", "machine_candidate", "conditional_candidate", "conflict", "insufficient_evidence", "not_applicable", "not_evaluated", "withdrawn")
+SIGNED = ("selected", "multiple_contextual", "conditional")
+FULL = ("selected", "multiple_contextual", "machine_candidate")
+CONDITIONAL = ("conditional", "conditional_candidate")
+# the summary of several scopes, from the most advanced
+SUMMARY = ("signed", "machine_candidate", "conditional", "conflict", "insufficient_evidence", "not_evaluated", "withdrawn", "not_applicable")
+RESULT = ("signed", "machine_candidate", "conditional")
+VERIFIED = ("machine_verified",)
 NO_ROWS = ("NO_EVIDENCE_OF_KIND", "NO_EVIDENCE_FOR_MEASURE")
 # reasons of the gate CURRENT that label a row without stopping it
-LABEL_ONLY = ("CURRENTNESS_UNKNOWN", "SOURCE_SUPERSEDED")
+LABEL_ONLY = ("CURRENTNESS_UNKNOWN",)
 ELSEWHERE = {
     "O1": ("two builds give the same tables and files", "make check"),
     "O4": ("rows of the export with artifact hash, locator and day of the check", "scripts/export_biohackit.py"),
@@ -71,7 +77,7 @@ def markers(measures):
 
 def cell(decision, searches, clusters):
     scope = decision["scope"]
-    in_play = [c for c in decision["candidates"] if c["gates"]["KIND"] == "pass" and "SEX_OTHER" not in c["reasons"]]
+    in_play = [c for c in decision["candidates"] if c["gates"]["KIND"] == "pass" and not set(c["reasons"]) & {"SEX_OTHER", "AGE_GROUP_OTHER"}]
     chosen = [c for c in decision["candidates"] if c["disposition"] in ("selected", "alternative")]
     search = searches.get((scope["measure_id"], scope["region"], scope["kind"]))
     return {
@@ -82,14 +88,19 @@ def cell(decision, searches, clusters):
         "rows_verified": sum(1 for c in in_play if c["gates"]["PROVENANCE"] == "pass"),
         "clusters_eligible": len({clusters[c["evidence_id"]] for c in chosen}),
         "ages_covered": decision["age_coverage"],
+        "caveats": decision["caveats"],
     }
 
 
 def summary_state(states):
     """One word for several scopes: the most advanced state that any of them reached."""
-    if any(state in SIGNED for state in states):
+    if any(state in ("selected", "multiple_contextual") for state in states):
         return "signed"
-    for state in ("machine_candidate", "conflict", "insufficient_evidence", "not_evaluated", "withdrawn", "not_applicable"):
+    if "machine_candidate" in states:
+        return "machine_candidate"
+    if any(state in CONDITIONAL for state in states):
+        return "conditional"
+    for state in SUMMARY[3:]:
         if state in states:
             return state
     return "not_evaluated"
@@ -97,7 +108,8 @@ def summary_state(states):
 
 def main_reason(cells, state):
     """The reason that explains most of the scopes in the summary state; a stopped row tells more than an empty kind."""
-    firsts = [c["reasons"][0] for c in cells if c["state"] == state and c["reasons"]]
+    finer = ("SOURCES_DIFFER_BY_STEP_OR_SIGN", "SOURCES_NOT_COMPARABLE")
+    firsts = [next((code for code in c["reasons"] if code in finer), c["reasons"][0]) for c in cells if c["state"] == state and c["reasons"]]
     counts = tally([code for code in firsts if code not in NO_ROWS] or firsts)
     return min(counts, key=lambda code: (-counts[code], code)) if counts else None
 
@@ -110,11 +122,14 @@ def overview(marker_list, cells, regions):
             mine = [c for c in cells if c["measure_id"] in marker["measure_ids"] and c["region"] == region]
             states = [c["state"] for c in mine]
             state = summary_state(states)
-            with_result = sorted({c["kind"] for c in mine if c["state"] in SIGNED + ("machine_candidate",)})
+            with_result = sorted({c["kind"] for c in mine if c["state"] in FULL + CONDITIONAL})
+            conditions = [code for c in mine if c["state"] in CONDITIONAL for code in c["caveats"] if code in decide.CONDITIONS]
             found.append({
                 "marker_id": marker["id"], "region": region, "state": state,
-                "reason": None if state in ("signed", "machine_candidate") else main_reason(mine, state),
-                "kinds_with_result": with_result, "scopes": len(mine), "by_state": tally(states),
+                "reason": None if state in RESULT else main_reason(mine, state),
+                "kinds_with_result": with_result,
+                "kinds": {kind: sorted({summary_state([c["state"]]) for c in mine if c["kind"] == kind and c["state"] in FULL + CONDITIONAL + ("conflict",)}) for kind in with_result},
+                "conditions": sorted(set(conditions), key=conditions.index) if state == "conditional" else [], "scopes": len(mine), "by_state": tally(states),
                 "clusters_eligible": max((c["clusters_eligible"] for c in mine), default=0),
             })
     return found
@@ -122,14 +137,14 @@ def overview(marker_list, cells, regions):
 
 def headline(overview_rows, marker_list):
     """The first look: markers and marker-region pairs with a result, and why the others have none."""
-    result = ("signed", "machine_candidate")
+    result = RESULT
     with_result = {o["marker_id"] for o in overview_rows if o["state"] in result}
     reasons = tally(o["reason"] for o in overview_rows if o["reason"])
     return {
         "markers_with_result": count(len(with_result), len(marker_list), "markers of the first set with a result in at least one region"),
         "pairs_with_result": count(sum(1 for o in overview_rows if o["state"] in result), len(overview_rows), "pairs of marker and region with a result for at least one kind of value"),
         "pairs_by_state": {"of": len(overview_rows), "what": "pairs of marker and region, by the most advanced state of their questions",
-                           **tally((o["state"] for o in overview_rows), ("signed", "machine_candidate", "conflict", "insufficient_evidence", "not_applicable", "not_evaluated", "withdrawn"))},
+                           **tally((o["state"] for o in overview_rows), ("signed", "machine_candidate", "conditional", "conflict", "insufficient_evidence", "not_applicable", "not_evaluated", "withdrawn"))},
         "pairs_by_reason": {"of": sum(reasons.values()), "what": "pairs of marker and region without a result, by their main reason",
                             "reasons": dict(sorted(reasons.items(), key=lambda item: (-item[1], item[0])))},
     }
@@ -142,10 +157,11 @@ def row_fates(rows, decisions, decided_kinds):
         for candidate in decision["candidates"]:
             if candidate["gates"]["KIND"] == "fail":
                 continue
-            stopped = [g for g in MUST_PASS if candidate["gates"][g] in ("fail", "unknown")]
+            stopped = [g for g in MUST_PASS if candidate["gates"][g] in ("fail", "unknown")] + (["CURRENT"] if candidate["gates"]["CURRENT"] == "fail" else [])
             held = best.get(candidate["evidence_id"])
-            if held is None or (len(stopped), len(candidate["reasons"])) < (len(held["stopped"]), len(held["reasons"])):
-                best[candidate["evidence_id"]] = {"stopped": stopped, "reasons": candidate["reasons"], "disposition": candidate["disposition"]}
+            rank = (candidate["disposition"] == "excluded", len(stopped), len(candidate["reasons"]))
+            if held is None or rank < held["rank"]:
+                best[candidate["evidence_id"]] = {"stopped": stopped, "reasons": candidate["reasons"], "disposition": candidate["disposition"], "rank": rank}
     fates = []
     for row in rows:
         held = best.get(row["id"])
@@ -153,8 +169,9 @@ def row_fates(rows, decisions, decided_kinds):
             fates.append({"fate": "shown_side_by_side", "stopped": [], "reasons": []})
         elif held is None:
             fates.append({"fate": "not_asked", "stopped": [], "reasons": []})
-        elif not held["stopped"] and held["disposition"] != "excluded":
-            fates.append({"fate": "eligible", "stopped": [], "reasons": []})
+        elif held["disposition"] != "excluded":
+            # in an answer: with every gate passed, or with a condition (DECISIONS D-32)
+            fates.append({"fate": "conditional" if held["stopped"] else "eligible", "stopped": [], "reasons": []})
         elif not held["stopped"]:
             fates.append({"fate": "stopped", "stopped": ["CURRENT"], "reasons": held["reasons"]})
         else:
@@ -169,7 +186,7 @@ def stops(rows, decisions, decided_kinds):
     return {
         "of": len(fates),
         "what": "current evidence rows of the first set; each row is counted once, in the question of its own kind that it fits best",
-        "by_fate": tally((f["fate"] for f in fates), ("eligible", "stopped", "shown_side_by_side", "not_asked")),
+        "by_fate": tally((f["fate"] for f in fates), ("eligible", "conditional", "stopped", "shown_side_by_side", "not_asked")),
         "first_gate": tally((f["stopped"][0] for f in stopped), GATES),
         "any_gate": tally((gate for f in stopped for gate in f["stopped"]), GATES),
         "by_reason": dict(sorted(reasons.items(), key=lambda item: (-item[1], item[0]))),
@@ -196,13 +213,37 @@ def source_rows(sources, artifacts, rows):
              "rows": sum(1 for r in rows if r["source_id"] == s["id"])} for s in sources]
 
 
-def outcomes(cells, decisions, rows, overview_rows, markers_n):
+def method_state(root, rules):
+    """O10: is this version of the method signed, by whom, which version (DECISIONS D-29)."""
+    review = decide.method_review(root)
+    signoff = review["signoff"] if review["state"] == "signed" else None
+    return {
+        "signed": review["state"] == "signed", "state": review["state"],
+        "reviewer": signoff["reviewer"] if signoff else None, "role": signoff["role"] if signoff else None, "day": signoff["day"] if signoff else None,
+        "rules_version": rules.get("version"), "method_sha256": review["method_sha256"], "files": [f"method/{name}" for name in decide.METHOD_FILES],
+        "what": "one signature of a named person on one exact version of the method; people review the method, not each value",
+    }
+
+
+def audit_counts(rows, audits):
+    """The second reading by an independent AI: how many verified rows it read, and what it left open."""
+    verified = {(r["id"], r["revision"]) for r in rows if r["status"] in VERIFIED}
+    mine = [a for a in audits if (a["evidence_id"], a["revision"]) in verified]
+    stopped = {(a["evidence_id"], a["revision"]) for a in mine if decide.gates.audit_finding(a)}
+    return {
+        "of": len(verified), "what": "evidence rows found again by a program; a row is read a second time when data/audits/ holds a line for its present revision",
+        "rows_read": len({(a["evidence_id"], a["revision"]) for a in mine}), "rows_stopped": len(stopped),
+        "remarks": tally((a["status"] for a in mine), ("open", "confirmed_error", "dismissed", "no_finding")),
+    }
+
+
+def outcomes(cells, decisions, rows, overview_rows, markers_n, method):
     candidates = [c for d in decisions for c in d["candidates"]]
     found = {
         "O2": count(sum(1 for c in cells if c["state"] != "not_evaluated"), len(cells), "scopes of the first set with a stated result"),
         "O3": count(sum(1 for r in rows if r["status"] in VERIFIED), len(rows), "evidence rows that a program found again in the original"),
         "O8": count(sum(1 for c in candidates if c["reasons"] or c["disposition"] == "selected"), len(candidates), "candidates of decisions with a reason code, or selected"),
-        "O10": count(sum(1 for d in decisions if d["state"] in SIGNED), len(decisions), "decisions signed by a person"),
+        "O10": {**count(1 if method["signed"] else 0, 1, f"the method (rules {method['rules_version']}) is signed by a named person"), "signed_by": method["reviewer"]},
         "O11": count(sum(1 for o in overview_rows if o["clusters_eligible"] > 0), len(overview_rows),
                      f"pairs of marker and region ({markers_n} markers, 4 regions) with at least one independent source that passes every gate"),
     }
@@ -228,15 +269,17 @@ def coverage(data=None):
     searches = {(s["measure_id"], s["region"], s["kind"]): s for s in brlib.load("searches", data)}
     cells = [cell(d, searches, by_row) for d in decisions if d["scope"]["measure_id"] in first_ids]
     marker_list = markers(measures)
+    method = method_state(root, rules)
+    audits = brlib.load("audits", data)
     regions = list(rules.get("scope_regions", ()))
     overview_rows = overview(marker_list, cells, regions)
     candidates = [c for d in decisions for c in d["candidates"]]
-    used = {code for c in cells for code in c["reasons"]} | {code for c in candidates for code in c["reasons"]} | {code for d in decisions for code in d["caveats"]}
-    used |= {code for r in rows for code in r["reasons"]} | {code for run in runs for code in run["reasons"]}
+    used = {code for c in cells for code in c["reasons"] + c["caveats"]} | {code for c in candidates for code in c["reasons"]} | {code for d in decisions for code in d["caveats"]}
+    used |= {code for r in rows for code in r["reasons"]} | {"METHOD_NOT_SIGNED"} | {code for run in runs for code in run["reasons"]}
     used |= {line["not_applicable"] for line in brlib.load("scopes", data) if "not_applicable" in line}
     old = [r for r in rows if r["legacy_id"] is not None]
     return {
-        "outcomes": outcomes(cells, decisions, rows, overview_rows, len(marker_list)),
+        "outcomes": outcomes(cells, decisions, rows, overview_rows, len(marker_list), method),
         "headline": headline(overview_rows, marker_list),
         "markers": marker_list,
         "overview": overview_rows,
@@ -252,8 +295,8 @@ def coverage(data=None):
         "migration": {"of": len(old), "what": "current evidence rows that come from the first catalog or from an import (they carry the id of their old row)",
                       "by_fate": tally(r["status"] for r in old),
                       "by_through": {key: tally(r["status"] for r in old if r["through"] == key) for key in sorted({r["through"] for r in old})}},
-        "signed": {"decisions": count(sum(1 for d in decisions if d["state"] in SIGNED), len(decisions), "decisions signed by a person"),
-                   "evidence": count(sum(1 for r in rows if r["status"] == "human_reviewed"), len(rows), "evidence rows read and confirmed by a named person")},
+        "method": method,
+        "audits": audit_counts(rows, audits),
         "panels": read_json(root / "measures" / "panels.json", {}),
         "reason_words": {code: words.get(code) for code in sorted(used)},
         "rules_version": rules.get("version"),

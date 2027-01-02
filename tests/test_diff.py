@@ -84,7 +84,7 @@ class Diff(Case):
     def test_a_decision_that_says_the_same_gives_no_line_when_only_its_hashes_change(self):
         self.change_a_rule()
         self.edit("build/decisions.jsonl", "decision",
-                  lambda rows: [r.update(rules_version="0.1-invented", rules_sha256="2" * 64, content_sha256="3" * 64) for r in rows])
+                  lambda rows: [r.update(rules_version="0.1-invented", rules_sha256="2" * 64) for r in rows])
         self.assertEqual([c["subject_type"] for c in self.changes()], ["rules"])
 
     def test_a_decision_that_a_new_rule_changes_is_a_policy_change(self):
@@ -101,10 +101,10 @@ class Diff(Case):
         self.assertEqual(decision["before"]["state"], "machine_candidate")
         self.assertEqual(found["rules", "method/rules-v2.json"]["severity"], "state")
 
-    def test_a_signoff_is_a_review(self):
+    def test_a_signed_method_is_a_review(self):
         ident = "marker-b.ri.eu.male.general"
-        signoff = {"decision_id": ident, "content_sha256": "e" * 64, "reviewer": "Invented Reviewer R",
-                   "role": "invented role", "day": "2000-01-03", "verdict": "approved", "note": None}
+        signoff = {"reviewer": "Invented Reviewer R", "role": "invented role", "day": "2000-01-03", "rules_version": "0.0-invented",
+                   "method_sha256": "e" * 64, "verdict": "approved", "note": None}
         self.edit("build/decisions.jsonl", "decision",
                   lambda rows: next(r for r in rows if r["id"] == ident).update(state="selected", pending_state=None, signoff=signoff))
         found = self.changes()

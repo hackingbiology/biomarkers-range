@@ -28,10 +28,8 @@ def main() -> int:
     used = sum(i["use"] == "in use" for i in inventory)
     reviews = tests()
     sold = [s for s in load("market/services.json")["services"].values() if s["state"] == "read" and s["is_service"]]
-    signed = sum(1 for line in (ROOT / "data/signoffs.jsonl").read_text(encoding="utf-8").splitlines() if line.strip())
-    signed_words = "No person has signed a value yet." if not signed else f"{signed} answers are signed by a person."
     parts = [
-        ("Where we are", "dash/", "Written by a program", f"The first 20 markers in the world, Europe, the United States and China: which have a result, which do not, and the main reason. Then the detail: every stored value, which rule stops it, every source. {signed_words}", "Open the dashboards"),
+        ("Where we are", "dash/", "Written by a program", "The first 20 markers in the world, Europe, the United States and China: which have a result, which do not, and the main reason. Then the detail: every stored value, which rule stops it, every source. Found and checked by a program in the original document. People review the method, not each value.", "Open the dashboards"),
         ("How it works", "how/", "Present state", "The method, from the search to the final value: kinds of value, mild steps before a disease, what each organisation says, differences within Europe, what is not solid yet.", "Read the explanation"),
         ("Roadmap", f"{REPO}/blob/main/docs/ROADMAP.md", "Present state", "The measures in three priorities, from those that count most for health and length of life; what is there for each one, what is missing, and the order of the work.", "Open the roadmap"),
         ("European Union", "eu/", "First version", f"Who has reference values, where they come from, how much they differ. 27 countries: {lists} with a national list, {none} where we found nothing. {len(comparison)} comparisons.", "Open the page"),

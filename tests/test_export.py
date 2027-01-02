@@ -86,8 +86,9 @@ class StoredFile(unittest.TestCase):
         self.assertEqual(len(without), len(set(without)))
         self.assertEqual(len(decisions), 11)
 
-    def test_no_person_signed_so_no_row_says_human_approved(self):
-        self.assertEqual(brlib.read_jsonl(CORE / "data" / "signoffs.jsonl"), [])
+    def test_the_method_is_not_signed_so_no_row_says_method_approved(self):
+        self.assertFalse((CORE / "method" / "signoffs.jsonl").exists())
+        self.assertIn("People review the method, not each value.", self.document["notice"])
         self.assertEqual({(r["review_state"], r["signed_by"]) for r in self.document["rows"]}, {("machine_verified", None)})
 
     def test_what_is_exported_and_what_is_not(self):
@@ -185,6 +186,14 @@ class Contract(unittest.TestCase):
         twin.update(age_from=30, sex=None)                       # overlaps, and is less specific: no tie
         self.assertEqual(exporter.contract_problems(self.document), [])
 
+    def test_steps_of_one_scale_fit_one_person_and_do_not_compete(self):
+        other = copy.deepcopy(self.row)
+        other.update(id="marker-b.standard-a-0000.ri.invented-step@1", stage={"name": "Invented step", "stage_kind": "band_of_a_scale", "order": 2})
+        self.document["rows"].append(other)
+        self.assertEqual(exporter.contract_problems(self.document), [])
+        other["stage"] = self.row["stage"]
+        self.assert_problem("two rows in use fit one person equally well")
+
     def test_the_two_sides_of_a_conflict_are_not_in_use_and_may_overlap(self):
         conflict = [r for r in self.document["rows"] if r["decision_state"] == "conflict"]
         self.assertEqual(len(conflict), 2)
@@ -192,9 +201,9 @@ class Contract(unittest.TestCase):
         conflict[0]["decision_state"] = conflict[1]["decision_state"] = "machine_candidate"
         self.assert_problem("two rows in use fit one person")
 
-    def test_human_approved_names_who_signed(self):
-        self.row["review_state"] = "human_approved"
-        self.assert_problem(f"{MEN_EU}: human_approved and signed_by do not agree")
+    def test_method_approved_names_who_signed_the_method(self):
+        self.row["review_state"] = "method_approved"
+        self.assert_problem(f"{MEN_EU}: method_approved and signed_by do not agree")
 
     def test_a_scope_is_a_row_or_an_abstention(self):
         self.document["abstentions"][0]["decision_id"] = self.row["decision_id"]
@@ -208,8 +217,8 @@ class Contract(unittest.TestCase):
 class FromARelease(Case):
     def sign(self, state):
         ident = "marker-b.ri.eu.male.general"
-        signoff = {"decision_id": ident, "content_sha256": "e" * 64, "reviewer": "Invented Reviewer R",
-                   "role": "invented role", "day": "2000-01-03", "verdict": "approved", "note": None}
+        signoff = {"reviewer": "Invented Reviewer R", "role": "invented role", "day": "2000-01-03", "rules_version": "0.0-invented",
+                   "method_sha256": "e" * 64, "verdict": "approved", "note": None}
         self.edit("build/decisions.jsonl", "decision", ident,
                   lambda d: d.update(state=state, pending_state="selected" if state == "machine_candidate" else None, signoff=signoff))
         document, _ = self.export()
@@ -217,20 +226,99 @@ class FromARelease(Case):
         others = {r["review_state"] for r in document["rows"] if r["id"] != MEN_EU}
         return (row["review_state"], row["signed_by"], row["decision_state"]), others
 
-    def test_a_signed_decision_is_human_approved_and_names_the_person(self):
+    def test_a_decision_made_with_a_signed_method_is_method_approved_and_names_the_person(self):
+        # DECISIONS D-29
         self.assertEqual(self.sign("selected"),
-                         (("human_approved", "Invented Reviewer R", "selected"), {"machine_verified"}))
+                         (("method_approved", "Invented Reviewer R", "selected"), {"machine_verified"}))
 
     def test_a_signoff_that_no_longer_holds_is_not_an_approval(self):
         self.assertEqual(self.sign("machine_candidate")[0], ("machine_verified", None, "machine_candidate"))
 
-    def test_a_side_by_side_row_is_human_approved_by_its_own_review(self):
+    def test_a_negated_situation_is_given_as_negated(self):
         ident = "marker-b.survey-d-0000.pp.women-18-65"
-        review = {"reviewer": "Invented Reviewer R", "role": "invented role", "day": "2000-01-03", "verdict": "confirmed", "note": None}
-        self.evidence(ident, lambda r: r.update(status="human_reviewed", human_review=review))
+        self.evidence(ident, lambda r: r.update(context=[{"type": "pregnancy", "code": "pregnant", "words": "pregnant", "negated": True}]))
         row = next(r for r in self.export()[0]["rows"] if r["id"] == f"{ident}@1")
-        self.assertEqual((row["review_state"], row["signed_by"], row["decision_id"], row["region"]),
-                         ("human_approved", "Invented Reviewer R", None, "US"))
+        self.assertEqual(row["context"], [{"type": "pregnancy", "code": "pregnant", "words": "pregnant", "negated": True}])
+
+    def conditional(self, **evidence):
+        """Make the decision of the men in Europe a conditional answer on a row that leaves something unsaid."""
+        ident = "marker-b.ri.eu.male.general"
+        self.evidence("marker-b.standard-a-0000.ri.men-18-65", lambda r: r.update(**evidence))
+        self.edit("build/decisions.jsonl", "decision", ident,
+                  lambda d: d.update(state="conditional_candidate", pending_state="conditional", caveats=["SEX_NOT_REPORTED", "AGE_NOT_REPORTED"]))
+        reason_words = {"SEX_NOT_REPORTED": "Invented sentence on the sex.", "AGE_NOT_REPORTED": "Invented sentence on the age."}
+        coverage = json.loads((self.root / "build" / "coverage.json").read_text(encoding="utf-8"))
+        (self.root / "build" / "coverage.json").write_text(json.dumps({**coverage, "reason_words": reason_words}), encoding="utf-8")
+
+    def test_a_conditional_answer_is_exported_with_its_condition_in_words(self):
+        # DECISIONS D-32: the row is written, nothing is filled in, and the caveats say what the document does not say
+        no_age = {"state": "not_reported", "from": None, "from_included": None, "to": None, "to_included": None, "unit": None}
+        self.conditional(sex="not_reported", age=no_age)
+        document, notes = self.export()
+        row = next(r for r in document["rows"] if r["id"] == MEN_EU)
+        self.assertEqual((row["decision_state"], row["review_state"]), ("conditional_candidate", "machine_verified"))
+        self.assertEqual(row["caveats"], ["SEX_NOT_REPORTED", "AGE_NOT_REPORTED"])
+        self.assertEqual(row["caveat_words"], ["Invented sentence on the sex.", "Invented sentence on the age."])
+        self.assertEqual((row["sex"], row["age_from"], row["age_to"], row["age_words"]), ("M", None, None, None))
+        self.assertNotIn(MEN_EU, [ident for ident, _, _ in notes["left_out"]])
+        self.assertNotIn("marker-b.ri.eu.male.general", [a["decision_id"] for a in document["abstentions"]])
+
+    def test_the_same_unknowns_without_a_conditional_answer_leave_the_row_out(self):
+        no_age = {"state": "not_reported", "from": None, "from_included": None, "to": None, "to_included": None, "unit": None}
+        self.evidence("marker-b.standard-a-0000.ri.men-18-65", lambda r: r.update(age=no_age))
+        build_db.build(self.root / "data", self.root / "release", "0.0.0-invented")
+        document, notes = exporter.export(self.root / "release", PANELS)
+        self.assertNotIn(MEN_EU, {r["id"] for r in document["rows"]})
+        self.assertIn((MEN_EU, "reference_interval", "AGE_NOT_REPORTED"), notes["left_out"])
+
+    def test_a_conditional_row_without_its_condition_breaks_the_contract(self):
+        self.conditional()
+        document, _ = self.export()
+        row = next(r for r in document["rows"] if r["id"] == MEN_EU)
+        row["caveats"], row["caveat_words"] = [], []
+        self.assertIn(f"{MEN_EU}: a conditional row without its condition", exporter.contract_problems(document))
+        row["caveats"] = ["SEX_NOT_REPORTED"]
+        self.assertIn(f"{MEN_EU}: caveats and caveat_words do not agree", exporter.contract_problems(document))
+
+    def test_an_age_printed_as_a_word_is_given_as_that_word(self):
+        # DECISIONS D-30: never 18; the four age fields are null
+        word = {"state": "adults", "from": None, "from_included": None, "to": None, "to_included": None, "unit": None}
+        self.evidence("marker-b.standard-a-0000.ri.men-18-65", lambda r: r.update(age=word))
+        document, _ = self.export()
+        row = next(r for r in document["rows"] if r["id"] == MEN_EU)
+        self.assertEqual((row["age_words"], row["age_from"], row["age_from_included"], row["age_to"], row["age_to_included"]), ("adults", None, None, None, None))
+        self.assertEqual({r["age_words"] for r in document["rows"] if r["id"] != MEN_EU}, {None})
+        self.assertEqual(brlib.errors(document, "biohackit_export"), [])
+        row["age_words"] = "grown-ups"
+        self.assertIn("rows[", " ".join(brlib.errors(document, "biohackit_export")))
+
+    def test_the_caveats_of_a_decision_pass_into_its_rows(self):
+        # DECISIONS D-26, D-27: what must be said beside a value goes with it
+        ident = "marker-b.ri.eu.male.general"
+        caveats = ["SEX_NOT_SPLIT_BY_SOURCE", "SPECIMEN_NOT_STATED_BY_GUIDELINE"]
+        self.edit("build/decisions.jsonl", "decision", ident, lambda d: d.update(caveats=caveats))
+        document, _ = self.export()
+        self.assertEqual(brlib.errors(document, "biohackit_export"), [])
+        self.assertEqual(document["schema_version"], 5)
+        for row in document["rows"]:
+            self.assertEqual(row["caveats"], caveats if row["decision_id"] == ident else row["caveats"])
+            if row["decision_id"] is None:
+                self.assertEqual(row["caveats"], [])
+        self.assertEqual([r["caveats"] for r in document["rows"] if r["decision_id"] == ident], [caveats])
+        del document["rows"][0]["caveats"]
+        self.assertIn("rows[0]: caveats is missing", brlib.errors(document, "biohackit_export"))
+
+    def test_a_side_by_side_row_has_no_decision_so_no_signature_speaks_for_it(self):
+        self.sign("selected")
+        rows = [r for r in self.export()[0]["rows"] if r["decision_id"] is None]
+        self.assertGreater(len(rows), 0)
+        self.assertEqual({(r["review_state"], r["signed_by"]) for r in rows}, {("machine_verified", None)})
+
+    def test_method_approved_needs_a_decision_made_with_a_signed_method(self):
+        document, _ = self.export()
+        row = next(r for r in document["rows"] if r["id"] == MEN_EU)
+        row.update(review_state="method_approved", signed_by="Invented Reviewer R")
+        self.assertIn(f"{MEN_EU}: method_approved without a decision made with a signed method", exporter.contract_problems(document))
 
     def test_a_commercial_voice_is_never_exported(self):
         self.evidence("marker-b.list-f-0000.so.all", self.verify)
@@ -256,8 +344,6 @@ class FromARelease(Case):
                                                            "to": None, "to_included": None, "unit": None})),
             ("AGE_BOUND_INCLUSION_UNKNOWN", lambda r: r["age"].update(to_included=None)),
             ("SEX_NOT_REPORTED", lambda r: r.update(sex="not_reported")),
-            ("NEGATED_CONTEXT_HAS_NO_FIELD", lambda r: r.update(context=[
-                {"type": "fasting", "code": "fasting", "words": "fasting", "negated": True}])),
         ]
         for reason, change in cases:
             with self.subTest(reason):

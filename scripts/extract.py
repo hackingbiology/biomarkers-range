@@ -23,6 +23,7 @@ import datetime
 import hashlib
 import html
 import json
+import os
 import re
 import subprocess
 import sys
@@ -290,13 +291,15 @@ def _columns(spec):
 
 def _from_cells(cells, locator):
     """cells: {group or '': text}. Returns the groups read."""
+    headers = _columns(locator.get("column"))
     pattern = locator.get("pattern")
     groups = {}
     for name, text in cells.items():
         if name == "":
             if not pattern:
                 raise Refused("one column for several values needs a pattern with named groups")
-            found = check_pattern(pattern).fullmatch(text)
+            # the pattern may begin with the column header, "LDL-C: ", so that it says by itself which cell it reads
+            found = check_pattern(pattern).fullmatch(text) or check_pattern(pattern).fullmatch(f"{headers.get(name, '')}: {text}")
             if not found:
                 raise Refused(f"the cell {text!r} does not match the pattern")
             groups.update({k: v for k, v in found.groupdict().items() if v is not None})
@@ -573,6 +576,8 @@ def source_record(paths, ex):
     elsewhere = [s for s in paths.others("sources", sid) if s["id"] == sid]
     if elsewhere:
         return elsewhere[0], False
+    if "source" not in ex and not ex.get("artifact"):
+        return None, False  # a file of searches only
     if "source" not in ex:
         raise Refused(f"{sid}: no source record in data/sources/ and none in the extraction file")
     if ex["source"].get("id") != sid:
@@ -725,7 +730,17 @@ def fetch(paths, sid, day, use_cache=False, accept=False, say=print):
 # ---------------------------------------------------------------- read
 
 
+# DECISIONS D-30: an age printed as a word is stored as that word, and only when the word is read in the file
+AGE_WORDS = {"adult": "adults", "adults": "adults", "child": "children", "children": "children", "older persons": "older_persons",
+             "older people": "older_persons", "older adults": "older_persons", "elderly": "older_persons", "成人": "adults"}
+
+
 def expand_age(age, ages):
+    if isinstance(age, dict) and set(age) == {"printed"}:
+        word = AGE_WORDS.get(one_space(str(age["printed"])).lower())
+        if word is None:
+            raise Refused(f"the age printed at the locator is {age['printed']!r}: not adults, children or older persons")
+        return {"state": word, "from": None, "from_included": None, "to": None, "to_included": None, "unit": None}
     if isinstance(age, str):
         if age in ("not_reported", "unknown", "all"):
             return {"state": age, "from": None, "from_included": None, "to": None, "to_included": None, "unit": None}
@@ -885,8 +900,8 @@ def build(paths, sid, day):
             seen.add(row.get("id"))
             if known and "measure_id" in row and row["measure_id"] not in known:
                 raise Refused(f"measure {row['measure_id']!r} does not exist")
-            resolved = resolve({k: row[k] for k in ("quantile_low", "quantile_high") if k in row}, path, artifact["format"])
-            full = {**row, **resolved, "age": expand_age(row.get("age"), ages) if row.get("age") is not None else None}
+            resolved = resolve({k: row[k] for k in ("quantile_low", "quantile_high", "age") if k in row}, path, artifact["format"])
+            full = {**row, **resolved, "age": expand_age(resolved.get("age"), ages) if row.get("age") is not None else None}
             rows.append(evidence_row(full, ex, artifact, path, source, strata, adopted, day))
         except (Refused, KeyError) as why:
             refused.append(f"row {row.get('id')}: {why if isinstance(why, Refused) else f'{why} is missing'}")
@@ -918,8 +933,26 @@ def merge_stored(stored, rows, mode):
     return out, changed
 
 
+def write_searches(paths, say=print):
+    """Write data/searches.jsonl whole, in one step, so that two people who run read at once cannot mix lines.
+
+    The file depends only on the extraction files. When one of them cannot be read (somebody is writing it),
+    the stored file is left as it is.
+    """
+    try:
+        lines = "".join(brlib.canonical(searches(paths), "search"))
+    except (Refused, KeyError) as why:
+        say(f"WAIT    data/searches.jsonl is left as it is: an extraction file cannot be read ({why})")
+        return 1
+    target = paths.data / "searches.jsonl"
+    part = target.with_name(f".searches.{os.getpid()}.part")
+    part.write_text(lines, encoding="utf-8", newline="\n")
+    os.replace(part, target)
+    return 0
+
+
 def searches(paths):
-    """data/searches.jsonl, put together from the list searches of every extraction file."""
+    """data/searches.jsonl, put together from the list searches of every extraction file, in the order of the file names."""
     merged = {}
     rank = {"found": 3, "not_reachable": 2, "not_found": 1, "not_searched": 0}
     for path in paths.extraction():
@@ -941,11 +974,14 @@ def searches(paths):
     return [valid(m, "search") for m in merged.values()]
 
 
-def found_without_rows(paths):
-    """A search that says found must have a proved row of that measure, kind and source."""
+def found_without_rows(paths, only=None):
+    """A search that says found must have a proved row of that measure, kind and source.
+
+    only: the sources just read; searches of other sources (another person may be at work on them) are left alone.
+    """
     have = {(r["measure_id"], r["kind"], r["source_id"]) for r in brlib.current(brlib.load("evidence", paths.data))
             if r["status"] == "machine_verified"}
-    return [s["id"] for s in searches(paths) if s["result"] == "found"
+    return [s["id"] for s in searches(paths) if s["result"] == "found" and (only is None or set(only) & set(s["source_ids"]))
             and not any((s["measure_id"], s["kind"], src) in have for src in s["source_ids"])]
 
 
@@ -1093,15 +1129,15 @@ def main(argv):
             return 1 if bad else 0
         if words[:1] == ["read"]:
             mode = "revise" if "--revise" in flags else "rewrite" if "--rewrite" in flags else None
-            bad = 0
-            for sid in sources_of(paths, words[1] if len(words) > 1 else None):
+            bad, done = 0, sources_of(paths, words[1] if len(words) > 1 else None)
+            for sid in done:
                 try:
                     bad += read(paths, sid, day, mode)
                 except Refused as why:
                     print(f"REFUSED {why}")
                     bad += 1
-            brlib.write_jsonl(paths.data / "searches.jsonl", searches(paths), "search")
-            for sid in found_without_rows(paths):
+            bad += write_searches(paths)
+            for sid in found_without_rows(paths, done if len(words) > 1 else None):
                 print(f"WRONG   search {sid} says found and no proved row of that measure, kind and source exists")
                 bad += 1
             print(f"{bad} problems")

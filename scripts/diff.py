@@ -27,7 +27,7 @@ SCOPE = {"measure_id", "kind", "sex", "context", "stage", "stated_by", "endpoint
          "age_state", "age_from", "age_from_included", "age_to", "age_to_included", "age_unit"}
 PROOF = {"artifact_id", "locator", "verification"}
 # what does not change the meaning of a record
-SILENT = {"evidence": {"revision", "supersedes"}, "decision": {"rules_version", "rules_sha256", "content_sha256"}}
+SILENT = {"evidence": {"revision", "supersedes"}, "decision": {"rules_version", "rules_sha256"}}
 GONE = ("superseded", "retracted")
 
 
@@ -54,7 +54,7 @@ def kind_of_change(table, fields, before, after, rules_changed, touched):
             return "correction", "bound"
         if fields & SCOPE:
             return "correction", "scope"
-        if fields & {"status", "human_review"}:
+        if "status" in fields:
             return "review", "label"
         return ("source_updated" if fields & PROOF else "editorial"), "none"
     if table == "source":

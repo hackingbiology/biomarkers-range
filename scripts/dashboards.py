@@ -20,6 +20,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 TEMPLATE = ROOT / "scripts" / "dash.template.html"
 REPO = "https://github.com/hackingbiology/biomarkers-range"
+# DECISIONS D-29: the sentence of every page
+SENTENCE = "Found and checked by a program in the original document. People review the method, not each value."
 
 PAGES = (("index.html", "Where we are"), ("coverage.html", "Coverage"), ("evidence.html", "Evidence"), ("gates.html", "Gates"),
          ("sources.html", "Sources"), ("methods.html", "Methods"), ("migration.html", "Old rows"))
@@ -32,11 +34,19 @@ KINDS = {
 DECIDED = ("reference_interval", "decision_limit", "therapeutic_target", "critical_limit")
 # state -> (words, class of the mark, what it means)
 STATES = {
-    "signed": ("Signed by a person", "signed", "A named person read exactly this content and signed it."),
-    "selected": ("Signed by a person", "signed", "The values of one source, and a named person signed exactly this content."),
-    "multiple_contextual": ("Signed by a person, several sets", "signed", "Several sets, each for its stated context, signed by a named person."),
-    "machine_candidate": ("Checked by a program, nobody signed it", "candidate",
-                          "A program found the numbers at their place in the original file, and every rule that a program can check passes. No person has read it. It is not a medical judgement."),
+    "signed": ("Result by a program, method signed", "signed", "Found and checked by a program, with a method that a named person signed. No person reads each value."),
+    "selected": ("Result by a program, method signed", "signed",
+                 "The values of one source, found and checked by a program, with a method that a named person signed. No person reads each value."),
+    "multiple_contextual": ("Results by context, method signed", "signed",
+                            "Several sets, each for its stated context, found and checked by a program, with a method that a named person signed."),
+    "machine_candidate": ("Result by a program, method not signed yet", "candidate",
+                          "A program found the numbers at their place in the original document, and every rule passes. People review the method, not each value; "
+                          "this version of the method is not signed by a person yet. It is not a medical judgement."),
+    "conditional_candidate": ("Result with a condition", "conditional",
+                              "A program found the numbers in the original document and no rule fails, but the document leaves something unsaid: for which people, which ages, "
+                              "in which material, or whether the limit itself is inside. The condition is written beside the value and nothing is filled in. The method is not signed yet."),
+    "conditional": ("Result with a condition, method signed", "conditional",
+                    "The same: the document leaves something unsaid, which is written beside the value. Made with a method that a named person signed. It never becomes a result without a condition."),
     "conflict": ("Sources disagree", "conflict", "Independent sources that pass every rule state different values. All are shown and none is chosen."),
     "insufficient_evidence": ("No result yet", "none", "No source passes every rule for this question. The reasons say what stopped each value."),
     "not_applicable": ("Does not apply", "plain", "This kind of value has no meaning for this measure."),
@@ -47,12 +57,13 @@ MARKS = {
     "signed": '<circle cx="8" cy="8" r="7" fill="currentColor"/><path d="M4.5 8.3l2.4 2.4 4.6-5" fill="none" stroke="var(--paper)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>',
     "candidate": '<circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/>',
     "conflict": '<path d="M8 1l7 7-7 7-7-7z" fill="currentColor"/><path d="M5.2 6.6h5.6M5.2 9.4h5.6" stroke="var(--paper)" stroke-width="1.5" stroke-linecap="round"/>',
+    "conditional": '<path d="M8 1.6l6.6 12.2H1.4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8 6.2v3.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="11.7" r=".9" fill="currentColor"/>',
     "none": '<circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/>',
     "plain": '<path d="M3.5 8h9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>',
 }
 SEARCH = {"found": "a source was found", "not_found": "searched, nothing found", "not_reachable": "a source is known and could not be read", "not_searched": "not searched yet"}
 STATUS = {
-    "imported_unverified": "Not checked yet", "machine_verified": "Found again by a program", "human_reviewed": "Read and confirmed by a person",
+    "imported_unverified": "Not checked yet", "machine_verified": "Found again by a program",
     "contested": "Found wrong, kept and not used", "withdrawn": "Withdrawn by its source", "superseded": "Replaced by a later revision",
 }
 THROUGH = {"own": "Read by us in the original", "longevity-ranges": "Taken from the project longevity-ranges", "nhanes-lab-percentiles": "Taken from the project nhanes-lab-percentiles",
@@ -77,8 +88,17 @@ GATE_WORDS = {
     "PARTITION": "Is the split by age and sex the one that the source publishes, taken whole?",
 }
 ANSWERS = {"pass": "Yes", "fail": "No", "unknown": "Not known", "not_applicable": "Not asked"}
-FATES = {"eligible": "Pass every rule for a question", "stopped": "Stopped by a rule", "shown_side_by_side": "Of a kind that is shown side by side, never decided",
+FATES = {"eligible": "Pass every rule for a question", "conditional": "In an answer with a condition: the document leaves something unsaid", "stopped": "Stopped by a rule", "shown_side_by_side": "Of a kind that is shown side by side, never decided",
          "not_asked": "Of a kind that is decided, with no question asked"}
+# the conditions of a conditional answer, as what the document leaves unsaid
+UNSAID = {"SPECIMEN_UNKNOWN": "in which material", "SEX_NOT_REPORTED": "for which sex", "AGE_NOT_REPORTED": "for which ages",
+          "AGE_BOUND_INCLUSION_UNKNOWN": "whether the first or last age is inside", "BOUND_INCLUSION_UNKNOWN": "whether the limit itself is inside",
+          "TRACEABILITY_NOT_REPORTED": "to which reference method the measurements are traceable", "PARTITION_NOT_DESCRIBED": "how it splits people by age and sex"}
+AGE_AS_PRINTED = {"adults": "adults (as printed, no age in numbers)", "children": "children (as printed, no age in numbers)",
+                  "older_persons": "older persons (as printed, no age in numbers)"}
+SECONDARY = {"summary_of": "A summary, not the original document", "copy_of": "A copy on another site, not compared with the official file"}
+AUDIT_STATUS = {"open": "Open: the document was not read again yet; the value is stopped", "confirmed_error": "Mistake confirmed: the value is stopped until it is corrected",
+                "dismissed": "Settled: the document was read again and the value is right", "no_finding": "Read a second time, nothing to remark"}
 RUN_STATUS = {"completed": "Completed", "not_applicable": "Does not count", "indeterminate": "No clear answer", "error": "Error"}
 # a few words for the first look; the full sentence is method/reason-codes.json, copied into the release
 SHORT = {
@@ -90,11 +110,19 @@ SHORT = {
     "KIND_TO_BE_READ": "kind of value not read yet", "SOURCE_NOT_ACCOUNTABLE": "only commercial lists", "CONTEXT_OTHER": "holds only with a condition",
     "BOUND_DERIVED_FROM_QUOTATION": "limit worked out from a quotation", "SCANNED_PAGE_ONE_READER": "scanned page, one reader", "CURRENTNESS_UNKNOWN": "not known whether in force",
     "UNIT_NOT_COMPARABLE": "unit cannot be compared", "STRATA_OVERLAP": "age bands overlap", "AGE_BOUND_INCLUSION_UNKNOWN": "first or last age inside or not: unknown",
+    "SEX_NOT_SPLIT_BY_SOURCE": "the source names its people without a sex", "SPECIMEN_NOT_STATED_BY_GUIDELINE": "the guideline does not state the material measured",
+    "AGE_COVERAGE_PARTIAL": "not every age is covered", "AGE_ADULTS_AS_PRINTED": "the document says adults, with no age in numbers",
+    "SECONDARY_DOCUMENT": "read in a summary, the original could not be reached", "COPY_NOT_COMPARED": "read in a copy, not compared with the official file",
+    "RANGE_OF_A_LIMIT": "a range of the limit, not a band of values", "ORIGINAL_TO_BE_READ": "a summary or a copy; the original must be read",
+    "AGE_GROUP_OTHER": "for children or older persons, as printed",
+    "NOT_PREGNANT_AS_PRINTED": "for people who are not pregnant", "SITUATION_AS_PRINTED": "printed for one situation or group, shown with the value",
+    "VALUES_BY_SITUATION": "different values by situation", "SOURCES_DIFFER_BY_STEP_OR_SIGN": "sources differ by a step or a sign: to be looked at",
+    "SOURCES_NOT_COMPARABLE": "sources cannot be set side by side",
     "SEX_OTHER": "for the other sex", "SPECIMEN_DIFFERS": "measured in another material", "SOURCE_SUPERSEDED": "a later version exists",
 }
 JSON_COLUMNS = {
     "measure": ("loinc", "never_convert_to", "aliases"), "source": ("countries_of_collection", "jurisdiction", "relations", "rights"),
-    "evidence": ("locator", "low_ci", "high_ci", "context", "stage", "stated_by", "derivation", "verification", "ai_review", "human_review", "reasons"),
+    "evidence": ("locator", "low_ci", "high_ci", "context", "stage", "stated_by", "derivation", "verification", "ai_review", "reasons"),
     "cohort": ("countries", "assay"), "artifact": ("extractor",), "search": ("searched", "source_ids"),
 }
 FILTER_SCRIPT = ("<script>document.querySelectorAll('[data-filter]').forEach(function(box){var input=box.querySelector('input'),"
@@ -205,6 +233,14 @@ def reasons_summary(coverage, codes):
     return f"{esc(reason_words(coverage, codes[0]))}{also}"
 
 
+def caveat_words(coverage, codes, short=False):
+    """What must be said beside a value, in words; empty when there is nothing to say."""
+    if not codes:
+        return ""
+    words = "; ".join(esc(reason_words(coverage, code, short=short).rstrip(".")) for code in codes)
+    return f'<span class="why caveat"><b>To know beside the value:</b> {words}</span>'
+
+
 def table(head, rows, caption=None, ident=None, cls="box"):
     """A table in its own scrolling box. `rows` are lists of cells; a cell that starts with <th or <td is kept."""
     def cells(row):
@@ -266,8 +302,12 @@ def bars(coverage, items, total):
 
 
 def state_parts(with_signed_pair):
-    first = [("signed", "signed", STATES["signed"][0])] if with_signed_pair else [(s, "signed", STATES[s][0]) for s in ("selected", "multiple_contextual")]
-    return first + [(s, STATES[s][1], STATES[s][0]) for s in ("machine_candidate", "conflict", "insufficient_evidence", "not_applicable", "not_evaluated", "withdrawn")]
+    if with_signed_pair:
+        first = [("signed", "signed", STATES["signed"][0]), ("machine_candidate", "candidate", STATES["machine_candidate"][0]),
+                 ("conditional", "conditional", STATES["conditional_candidate"][0])]
+    else:
+        first = [(s, STATES[s][1], STATES[s][0]) for s in ("selected", "multiple_contextual", "conditional", "machine_candidate", "conditional_candidate")]
+    return first + [(s, STATES[s][1], STATES[s][0]) for s in ("conflict", "insufficient_evidence", "not_applicable", "not_evaluated", "withdrawn")]
 
 
 # ---- words for a value
@@ -275,6 +315,10 @@ def state_parts(with_signed_pair):
 
 def value_words(row):
     low, high, unit = row["low"], row["high"], esc(row["unit"])
+    if "RANGE_OF_A_LIMIT" in row["reasons"]:
+        # never shown as a band: the source puts one limit somewhere between the two numbers
+        return (f'the limit lies between <span class="val">{esc(low)}</span> and <span class="val">{esc(high)}</span> {unit} '
+                '<span class="soft">(the range in which the source puts the limit, not a band of normal values)</span>')
     if row["form"] == "two_sided":
         return f'<span class="val">{esc(low)} to {esc(high)}</span> {unit}'
     if row["form"] == "point":
@@ -288,6 +332,8 @@ def value_words(row):
 def age_words(row):
     if row["age_state"] == "all":
         return "all ages"
+    if row["age_state"] in AGE_AS_PRINTED:
+        return AGE_AS_PRINTED[row["age_state"]]
     if row["age_state"] != "stated":
         return "age not reported" if row["age_state"] == "not_reported" else "age unknown"
     start, end, unit = row["age_from"], row["age_to"], row["age_unit"]
@@ -302,6 +348,10 @@ def who_words(row):
     return f"{sex}, {esc(age_words(row))}{context}"
 
 
+def stage_words(row):
+    return f'; step: {esc(row["stage"]["name"])}' if row["stage"] else ""
+
+
 def place_words(row):
     locator = row["locator"]
     if not locator:
@@ -314,17 +364,45 @@ def place_words(row):
 def source_words(release, source_id):
     source = release["sources"][source_id]
     places = ", ".join(source["jurisdiction"] or source["countries_of_collection"]) or {"OTHER": "another country"}.get(source["issuer_region"], REGIONS.get(source["issuer_region"], ""))
-    return f'<a href="{esc(source["url"])}">{esc(source["title"])}</a><span class="why">{esc("issuer not reported" if source["issuer"] == "not_reported" else source["issuer"])} · {esc(SOURCE_TYPES[source["type"]])} · {esc(places)}</span>'
+    kind = "".join(f' <span class="tag">{esc(SECONDARY[r["type"]])}</span>' for r in source["relations"] if r["type"] in SECONDARY)
+    kind += f' <span class="tag">{esc(IN_FORCE[source["status"]])}</span>' if source["status"] in ("superseded", "retracted") else ""
+    return f'<a href="{esc(source["url"])}">{esc(source["title"])}</a>{kind}<span class="why">{esc("issuer not reported" if source["issuer"] == "not_reported" else source["issuer"])} · {esc(SOURCE_TYPES[source["type"]])} · {esc(places)}</span>'
 
 
 # ---- the pages
 
 
+def method_words(cov):
+    """O10 in words: is this version of the method signed, by whom, which version."""
+    method = cov["method"]
+    version = esc(str(method["rules_version"]))
+    if method["signed"]:
+        return f'The method (rules {version}) is signed by {esc(method["reviewer"])}, {esc(method["role"])}, on {esc(method["day"])}.'
+    if method["state"] == "outdated":
+        return f"A person signed an earlier version of the method; this version (rules {version}) is not signed yet."
+    if method["state"] == "rejected":
+        return f"A named person read this version of the method (rules {version}) and rejected it."
+    return f"This version of the method (rules {version}) is not signed by a person yet."
+
+
+def overview_cell(cov, line):
+    """One cell of the first look: the state, then the kinds of value with a result, then the condition or the reason in a few words."""
+    name = "conditional_candidate" if line["state"] == "conditional" and not cov["method"]["signed"] else line["state"]
+    if line["reason"]:
+        return state(name, esc(reason_words(cov, line["reason"], short=True)))
+    kinds = []
+    for kind, found in line["kinds"].items():
+        words = KINDS[kind].lower()
+        kinds.append(words + {"conditional": " (with a condition)", "conflict": " (sources disagree)"}.get(found[0] if len(found) == 1 else "", ""))
+    why = esc(", ".join(kinds))
+    if line["conditions"]:
+        why += "; the document does not say: " + esc(", ".join(UNSAID.get(code, reason_words(cov, code, short=True)) for code in line["conditions"] if code in UNSAID))
+    return state(name, why)
+
+
 def page_index(release):
     cov = release["coverage"]
     head = cov["headline"]
-    signed = lookup(cov, "signed.decisions.value")
-    signed_words = "Nobody has signed any of them yet." if signed == 0 else f"A person has signed {number(cov, 'signed.decisions.value')} of the decisions."
     names = {m["id"]: m for m in cov["markers"]}
     grid = []
     for i, line in enumerate(cov["overview"]):
@@ -332,24 +410,26 @@ def page_index(release):
             members = names[line["marker_id"]]["measure_ids"]
             links = " · ".join(f'<a href="marker-{esc(m)}.html">{esc(release["measures"][m]["name"])}</a>' for m in members)
             grid.append([row_head(links)])
-        why = esc(reason_words(cov, line["reason"], short=True)) if line["reason"] else esc(", ".join(KINDS[k].lower() for k in line["kinds_with_result"]))
-        grid[-1].append(f'<td data-label="{esc(REGIONS[line["region"]])}">{state(line["state"], why)}</td>')
+        grid[-1].append(f'<td data-label="{esc(REGIONS[line["region"]])}">{overview_cell(cov, line)}</td>')
     reasons = head["pairs_by_reason"]["reasons"]
     reason_bars = bars(cov, [reason_bar(cov, code, f"headline.pairs_by_reason.reasons.{code}") for code in reasons],
                        head["pairs_by_reason"]["of"])
-    legend = "".join(f'<div><dt>{state(name)}</dt><dd>{esc(STATES[name][2])}</dd></div>' for name in ("machine_candidate", "selected", "conflict", "insufficient_evidence", "not_applicable"))
+    legend = "".join(f'<div><dt>{state(name)}</dt><dd>{esc(STATES[name][2])}</dd></div>' for name in ("machine_candidate", "conditional_candidate", "selected", "conflict", "insufficient_evidence", "not_applicable"))
     outcomes = []
     for key, item in cov["outcomes"].items():
         by = f'<span class="why">computed by {esc(item["computed_by"])}; not known to this page</span>' if "computed_by" in item else ""
+        if key == "O10":
+            by = f'<span class="why">{method_words(cov)}</span>'
         outcomes.append([row_head(key), f'{esc(item["what"].capitalize())}{by}', num_cell(of(cov, f"outcomes.{key}"))])
     return "Where we are", "The markers of the first set in four regions: which have a result, which do not, and why.", f"""
 <section>
-<p class="lead">{of(cov, "headline.markers_with_result")} markers have a result in at least one region. {signed_words}</p>
-<p>A result means: for at least one kind of value, the rules name the values of one source. <b>{esc(STATES["machine_candidate"][0])}</b> means that a program found the numbers in the original file and that every rule a program can check passes. No person with medical training has read them.</p>
+<p class="lead">{of(cov, "headline.markers_with_result")} markers have a result in at least one region.</p>
+<p>A result means: for at least one kind of value, the rules name the values of one source. {esc(SENTENCE)} {method_words(cov)}</p>
 <div class="tiles">
 <div class="tile"><span class="v">{number(cov, "headline.pairs_with_result.value")} <small>of {number(cov, "headline.pairs_with_result.of")}</small></span><span class="l">pairs of marker and region with a result</span></div>
-<div class="tile"><span class="v">{number(cov, "signed.decisions.value")} <small>of {number(cov, "signed.decisions.of")}</small></span><span class="l">results signed by a person</span></div>
+<div class="tile"><span class="v">{"Signed" if cov["method"]["signed"] else "Not signed"}</span><span class="l">the method: a named person signs one version of it, not each value</span></div>
 <div class="tile"><span class="v">{number(cov, "evidence.verified")} <small>of {number(cov, "evidence.of")}</small></span><span class="l">stored values that a program found again in the original</span></div>
+<div class="tile"><span class="v">{number(cov, "audits.rows_read")} <small>of {number(cov, "audits.of")}</small></span><span class="l">of those values read a second time by an independent AI</span></div>
 <div class="tile"><span class="v">{number(cov, "outcomes.O2.value")} <small>of {number(cov, "outcomes.O2.of")}</small></span><span class="l">questions with a stated answer, also when the answer is "no result yet"</span></div>
 </div>
 </section>
@@ -382,10 +462,10 @@ def page_index(release):
 
 def cell_block(cov, index, label):
     c = cov["cells"][index]
-    why = esc(reason_words(cov, next((r for r in c["reasons"] if r != "REVIEW_MISSING"), c["reasons"][0]), short=True)) if c["reasons"] else None
+    why = esc(reason_words(cov, next((r for r in c["reasons"] if r != "METHOD_NOT_SIGNED"), c["reasons"][0]), short=True)) if c["reasons"] else None
     ages = "; ages " + ", ".join(f'{a["from"]} to {a["to"]}' if a["to"] is not None else f'from {a["from"]}' for a in c["ages_covered"]) if c["ages_covered"] else ""
     return (f'<div>{esc(label)}{state(c["state"], why)}<span class="why">values of this kind: {number(cov, f"cells.{index}.rows")}; '
-            f'found again by a program: {number(cov, f"cells.{index}.rows_verified")}{esc(ages)}; {esc(SEARCH[c["search"]])}</span></div>')
+            f'found again by a program: {number(cov, f"cells.{index}.rows_verified")}{esc(ages)}; {esc(SEARCH[c["search"]])}</span>{caveat_words(cov, c["caveats"], short=True)}</div>')
 
 
 def coverage_measure(release, measure_id, where):
@@ -399,7 +479,7 @@ def coverage_measure(release, measure_id, where):
         cells = [row_head(esc(KINDS[kind]))]
         for region in REGIONS:
             female, male = where[(measure_id, kind, region, "female")], where[(measure_id, kind, region, "male")]
-            same = all(cov["cells"][female][k] == cov["cells"][male][k] for k in ("state", "reasons", "rows", "rows_verified", "ages_covered"))
+            same = all(cov["cells"][female][k] == cov["cells"][male][k] for k in ("state", "reasons", "rows", "rows_verified", "ages_covered", "caveats"))
             cells.append(cell_block(cov, female, "") if same else cell_block(cov, female, "Women: ") + cell_block(cov, male, "Men: "))
         rows.append(cells)
     title = f'<h3 id="{esc(measure_id)}"><a href="marker-{esc(measure_id)}.html">{esc(measure["name"])}</a> <span class="soft small">{esc(measure["unit"])}</span></h3>'
@@ -462,11 +542,11 @@ def page_marker(release, measure_id):
             same = len(group) == 2 and all(group[0][k] == group[1][k] for k in ("state", "reasons", "caveats", "selected_evidence_ids"))
             for d in group[:1] if same else group:
                 whom = "women and men" if same else "women" if d["scope"]["sex"] == "female" else "men"
-                chosen = "".join(f'<div>{value_words(by_id[i])} <span class="soft">{esc(age_words(by_id[i]))}</span></div>' for i in d["selected_evidence_ids"] if i in by_id)
+                chosen = "".join(f'<div>{value_words(by_id[i])} <span class="soft">{who_words(by_id[i])}{stage_words(by_id[i])}</span></div>' for i in d["selected_evidence_ids"] if i in by_id)
                 who = "".join(f'<span class="why">{esc(release["sources"][s]["title"])}</span>' for s in d["selected_source_ids"] if s in release["sources"])
                 ids = "".join(f'<span class="why id">{esc(x["id"])}</span>' for x in (group if same else [d]))
                 decided.append([row_head(f'{esc(KINDS[kind])}<span class="why">{esc(REGIONS[region])}, {whom}</span>'), state(d["state"]),
-                                chosen + who or '<span class="soft">nothing chosen</span>', f'{reasons_summary(cov, d["reasons"] + d["caveats"])}{ids}'])
+                                chosen + who or '<span class="soft">nothing chosen</span>', f'{reasons_summary(cov, d["reasons"])}{caveat_words(cov, d["caveats"])}{ids}'])
     voices = []
     for voice, words in VOICES:
         mine = [r for r in rows if release["sources"][r["source_id"]]["voice"] == voice and not r["stage"] and r["kind"] != "stated_optimal"]
@@ -543,6 +623,12 @@ def page_evidence(release):
 {status_bars}
 </section>
 <section>
+<h2>The second reading</h2>
+<p>Nobody reads each value. So a second, independent AI reads the values that the program found, and looks for mistakes of kind, people, unit and sign. Its remark can only stop a value, never admit one: a remark is settled by reading the document again.</p>
+<p>{number(cov, "audits.rows_read")} of {number(cov, "audits.of")} values found again by a program were read a second time. {number(cov, "audits.rows_stopped")} are stopped by a remark.</p>
+{counts_table(cov, "audits.remarks", AUDIT_STATUS, "Remarks of the second reading, by how they stand", "Remark")}
+</section>
+<section>
 <h2>By kind of value</h2>
 {split("evidence.by_kind", KINDS, "Stored values by kind")}
 </section>
@@ -572,7 +658,7 @@ def page_gates(release):
                for gate in GATE_WORDS]
     return "Gates", "Which rule stops how many values.", f"""
 <section>
-<p class="lead">{number(cov, "stops.by_fate.stopped")} of {number(cov, "stops.of")} stored values of the first set are stopped by a rule. {number(cov, "stops.by_fate.eligible")} pass every rule for a question.</p>
+<p class="lead">{number(cov, "stops.by_fate.stopped")} of {number(cov, "stops.of")} stored values of the first set are stopped by a rule. {number(cov, "stops.by_fate.eligible")} pass every rule for a question, and {number(cov, "stops.by_fate.conditional")} are in an answer with a condition.</p>
 <p>A gate is a question that a program answers from the data: yes, no, not known, or not asked. A value counts for a result only when every gate says yes. Each value is counted once here, in the question of its own kind that it fits best.</p>
 {counts_table(cov, "stops.by_fate", FATES, "Stored values of the first set, by what happens to them", "What happens")}
 </section>
@@ -656,8 +742,7 @@ def render(release, name, title, description, body):
     pages = "".join(f'<li><a href="{file}"{" aria-current=" + chr(34) + "page" + chr(34) if file == name else ""}>{esc(words)}</a></li>' for file, words in PAGES)
     if current != name:
         pages = pages.replace('<a href="coverage.html">', '<a href="coverage.html">', 1)
-    signed = (f'Signed by a person: {of(cov, "signed.decisions")} results, {of(cov, "signed.evidence")} stored values. '
-              f'Everything else was at most checked by a program.')
+    signed = f"{esc(SENTENCE)} {method_words(cov)}"
     version = f'Release {esc(str(manifest["release"]))} · rules {esc(str(manifest["rules_version"]))} · schema {esc(str(manifest["schema_version"]))}'
     page = TEMPLATE.read_text(encoding="utf-8")
     for key, value in (("title", esc(title)), ("description", esc(description)), ("pages", pages), ("signed", signed), ("release", version),

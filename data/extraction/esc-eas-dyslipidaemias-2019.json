@@ -1,0 +1,361 @@
+{
+ "source_id": "esc-eas-dyslipidaemias-2019",
+ "source": {
+  "id": "esc-eas-dyslipidaemias-2019",
+  "title": "2019 ESC/EAS Guidelines for the management of dyslipidaemias: lipid modification to reduce cardiovascular risk",
+  "issuer": "European Society of Cardiology (ESC) and European Atherosclerosis Society (EAS)",
+  "type": "guideline",
+  "voice": "official",
+  "url": "https://doi.org/10.1093/eurheartj/ehz455",
+  "doi": "10.1093/eurheartj/ehz455",
+  "pmid": "31504418",
+  "published": "2020-01-01",
+  "status": "in_force",
+  "superseded_by": null,
+  "issuer_region": "EU",
+  "countries_of_collection": [],
+  "jurisdiction": [],
+  "independence_cluster": "esc-eas-dyslipidaemias",
+  "relations": [],
+  "rights": {
+   "licence": "unknown",
+   "redistribution": "unknown",
+   "quote_allowed": false,
+   "terms_url": null,
+   "checked_on": null
+  },
+  "disclosures": null,
+  "registry_id": null
+ },
+ "searches": [
+  {
+   "measure_id": "ldl-cholesterol",
+   "region": "EU",
+   "kind": "therapeutic_target",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "academic.oup.com (European Heart Journal), PDF of the 2019 ESC/EAS guideline on dyslipidaemias",
+     "words": "answer 403 to a program; not tried again, and not tried for the other guidelines of the ESC in the same journal",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "escardio.org, PDF of the 2019 guideline on dyslipidaemias",
+     "words": "answer 403 to a program; not tried again",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, records of DOI 10.1093/eurheartj/ehz455, ehaf190, ehad192 and ehab368",
+     "words": "the records exist; no full text is held (not open access)",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The ESC/EAS guideline of 2019 and its update of 2025 are named in ticket #16 for goals by risk group. Not read by us: what it holds for this test is not known from the document itself.",
+   "source_ids": [
+    "esc-eas-dyslipidaemias-2019"
+   ]
+  },
+  {
+   "measure_id": "ldl-cholesterol",
+   "region": "EU",
+   "kind": "decision_limit",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "academic.oup.com (European Heart Journal), PDF of the 2019 ESC/EAS guideline on dyslipidaemias",
+     "words": "answer 403 to a program; not tried again, and not tried for the other guidelines of the ESC in the same journal",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "escardio.org, PDF of the 2019 guideline on dyslipidaemias",
+     "words": "answer 403 to a program; not tried again",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, records of DOI 10.1093/eurheartj/ehz455, ehaf190, ehad192 and ehab368",
+     "words": "the records exist; no full text is held (not open access)",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The ESC/EAS guideline of 2019 and its update of 2025 are named in ticket #16 for goals by risk group. Not read by us: what it holds for this test is not known from the document itself.",
+   "source_ids": [
+    "esc-eas-dyslipidaemias-2019"
+   ]
+  },
+  {
+   "measure_id": "apob",
+   "region": "EU",
+   "kind": "therapeutic_target",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "academic.oup.com (European Heart Journal), PDF of the 2019 ESC/EAS guideline on dyslipidaemias",
+     "words": "answer 403 to a program; not tried again, and not tried for the other guidelines of the ESC in the same journal",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "escardio.org, PDF of the 2019 guideline on dyslipidaemias",
+     "words": "answer 403 to a program; not tried again",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, records of DOI 10.1093/eurheartj/ehz455, ehaf190, ehad192 and ehab368",
+     "words": "the records exist; no full text is held (not open access)",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The ESC/EAS guideline of 2019 and its update of 2025 are named in ticket #16 for goals by risk group. Not read by us: what it holds for this test is not known from the document itself.",
+   "source_ids": [
+    "esc-eas-dyslipidaemias-2019"
+   ]
+  },
+  {
+   "measure_id": "apob",
+   "region": "EU",
+   "kind": "decision_limit",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "academic.oup.com (European Heart Journal), PDF of the 2019 ESC/EAS guideline on dyslipidaemias",
+     "words": "answer 403 to a program; not tried again, and not tried for the other guidelines of the ESC in the same journal",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "escardio.org, PDF of the 2019 guideline on dyslipidaemias",
+     "words": "answer 403 to a program; not tried again",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, records of DOI 10.1093/eurheartj/ehz455, ehaf190, ehad192 and ehab368",
+     "words": "the records exist; no full text is held (not open access)",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The ESC/EAS guideline of 2019 and its update of 2025 are named in ticket #16 for goals by risk group. Not read by us: what it holds for this test is not known from the document itself.",
+   "source_ids": [
+    "esc-eas-dyslipidaemias-2019"
+   ]
+  },
+  {
+   "measure_id": "triglycerides",
+   "region": "EU",
+   "kind": "therapeutic_target",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "academic.oup.com (European Heart Journal), PDF of the 2019 ESC/EAS guideline on dyslipidaemias",
+     "words": "answer 403 to a program; not tried again, and not tried for the other guidelines of the ESC in the same journal",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "escardio.org, PDF of the 2019 guideline on dyslipidaemias",
+     "words": "answer 403 to a program; not tried again",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, records of DOI 10.1093/eurheartj/ehz455, ehaf190, ehad192 and ehab368",
+     "words": "the records exist; no full text is held (not open access)",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The ESC/EAS guideline of 2019 and its update of 2025 are named in ticket #16 for goals by risk group. Not read by us: what it holds for this test is not known from the document itself.",
+   "source_ids": [
+    "esc-eas-dyslipidaemias-2019"
+   ]
+  },
+  {
+   "measure_id": "triglycerides",
+   "region": "EU",
+   "kind": "decision_limit",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "academic.oup.com (European Heart Journal), PDF of the 2019 ESC/EAS guideline on dyslipidaemias",
+     "words": "answer 403 to a program; not tried again, and not tried for the other guidelines of the ESC in the same journal",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "escardio.org, PDF of the 2019 guideline on dyslipidaemias",
+     "words": "answer 403 to a program; not tried again",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, records of DOI 10.1093/eurheartj/ehz455, ehaf190, ehad192 and ehab368",
+     "words": "the records exist; no full text is held (not open access)",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The ESC/EAS guideline of 2019 and its update of 2025 are named in ticket #16 for goals by risk group. Not read by us: what it holds for this test is not known from the document itself.",
+   "source_ids": [
+    "esc-eas-dyslipidaemias-2019"
+   ]
+  },
+  {
+   "measure_id": "hdl-cholesterol",
+   "region": "EU",
+   "kind": "therapeutic_target",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "academic.oup.com (European Heart Journal), PDF of the 2019 ESC/EAS guideline on dyslipidaemias",
+     "words": "answer 403 to a program; not tried again, and not tried for the other guidelines of the ESC in the same journal",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "escardio.org, PDF of the 2019 guideline on dyslipidaemias",
+     "words": "answer 403 to a program; not tried again",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, records of DOI 10.1093/eurheartj/ehz455, ehaf190, ehad192 and ehab368",
+     "words": "the records exist; no full text is held (not open access)",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The ESC/EAS guideline of 2019 and its update of 2025 are named in ticket #16 for goals by risk group. Not read by us: what it holds for this test is not known from the document itself.",
+   "source_ids": [
+    "esc-eas-dyslipidaemias-2019"
+   ]
+  },
+  {
+   "measure_id": "hdl-cholesterol",
+   "region": "EU",
+   "kind": "decision_limit",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "academic.oup.com (European Heart Journal), PDF of the 2019 ESC/EAS guideline on dyslipidaemias",
+     "words": "answer 403 to a program; not tried again, and not tried for the other guidelines of the ESC in the same journal",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "escardio.org, PDF of the 2019 guideline on dyslipidaemias",
+     "words": "answer 403 to a program; not tried again",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, records of DOI 10.1093/eurheartj/ehz455, ehaf190, ehad192 and ehab368",
+     "words": "the records exist; no full text is held (not open access)",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The ESC/EAS guideline of 2019 and its update of 2025 are named in ticket #16 for goals by risk group. Not read by us: what it holds for this test is not known from the document itself.",
+   "source_ids": [
+    "esc-eas-dyslipidaemias-2019"
+   ]
+  },
+  {
+   "measure_id": "lipoprotein-a",
+   "region": "EU",
+   "kind": "therapeutic_target",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "academic.oup.com (European Heart Journal), PDF of the 2019 ESC/EAS guideline on dyslipidaemias",
+     "words": "answer 403 to a program; not tried again, and not tried for the other guidelines of the ESC in the same journal",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "escardio.org, PDF of the 2019 guideline on dyslipidaemias",
+     "words": "answer 403 to a program; not tried again",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, records of DOI 10.1093/eurheartj/ehz455, ehaf190, ehad192 and ehab368",
+     "words": "the records exist; no full text is held (not open access)",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The ESC/EAS guideline of 2019 and its update of 2025 are named in ticket #16 for goals by risk group. Not read by us: what it holds for this test is not known from the document itself.",
+   "source_ids": [
+    "esc-eas-dyslipidaemias-2019"
+   ]
+  },
+  {
+   "measure_id": "lipoprotein-a",
+   "region": "EU",
+   "kind": "decision_limit",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "academic.oup.com (European Heart Journal), PDF of the 2019 ESC/EAS guideline on dyslipidaemias",
+     "words": "answer 403 to a program; not tried again, and not tried for the other guidelines of the ESC in the same journal",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "escardio.org, PDF of the 2019 guideline on dyslipidaemias",
+     "words": "answer 403 to a program; not tried again",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, records of DOI 10.1093/eurheartj/ehz455, ehaf190, ehad192 and ehab368",
+     "words": "the records exist; no full text is held (not open access)",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The ESC/EAS guideline of 2019 and its update of 2025 are named in ticket #16 for goals by risk group. Not read by us: what it holds for this test is not known from the document itself.",
+   "source_ids": [
+    "esc-eas-dyslipidaemias-2019"
+   ]
+  },
+  {
+   "measure_id": "lipoprotein-a-molar",
+   "region": "EU",
+   "kind": "therapeutic_target",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "academic.oup.com (European Heart Journal), PDF of the 2019 ESC/EAS guideline on dyslipidaemias",
+     "words": "answer 403 to a program; not tried again, and not tried for the other guidelines of the ESC in the same journal",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "escardio.org, PDF of the 2019 guideline on dyslipidaemias",
+     "words": "answer 403 to a program; not tried again",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, records of DOI 10.1093/eurheartj/ehz455, ehaf190, ehad192 and ehab368",
+     "words": "the records exist; no full text is held (not open access)",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The ESC/EAS guideline of 2019 and its update of 2025 are named in ticket #16 for goals by risk group. Not read by us: what it holds for this test is not known from the document itself.",
+   "source_ids": [
+    "esc-eas-dyslipidaemias-2019"
+   ]
+  },
+  {
+   "measure_id": "lipoprotein-a-molar",
+   "region": "EU",
+   "kind": "decision_limit",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "academic.oup.com (European Heart Journal), PDF of the 2019 ESC/EAS guideline on dyslipidaemias",
+     "words": "answer 403 to a program; not tried again, and not tried for the other guidelines of the ESC in the same journal",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "escardio.org, PDF of the 2019 guideline on dyslipidaemias",
+     "words": "answer 403 to a program; not tried again",
+     "day": "2027-01-02"
+    },
+    {
+     "where": "Europe PMC, records of DOI 10.1093/eurheartj/ehz455, ehaf190, ehad192 and ehab368",
+     "words": "the records exist; no full text is held (not open access)",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The ESC/EAS guideline of 2019 and its update of 2025 are named in ticket #16 for goals by risk group. Not read by us: what it holds for this test is not known from the document itself.",
+   "source_ids": [
+    "esc-eas-dyslipidaemias-2019"
+   ]
+  }
+ ],
+ "notes": {
+  "what this file is": "A source that is known and could not be fetched: no artifact, no rows. Title, DOI, PubMed id and day are those of the record at Europe PMC.",
+  "in force": "The summary of the 2025 Focused Update by the chairs of its task force (source esc-lipids-2025, page 2) says that the new recommendations are additive to those of the 2019 guideline and that the changed ones substitute those of the 2019 document. So the guideline of 2019 is in force as changed by the update of 2025.",
+  "other copy": "Package B holds a row taken through another project from a summary of this guideline on acc.org (source lr-2019-esc-eas-guidelines-for-the-manageme-46efaa): that is not the guideline."
+ }
+}

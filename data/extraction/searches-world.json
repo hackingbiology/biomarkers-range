@@ -1,0 +1,133 @@
+{
+ "source_id": "searches-world",
+ "searches": [
+  {
+   "measure_id": "alt",
+   "region": "WORLD",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "IFCC global multicenter study reference values supplementary tables country-specific reference intervals Ichihara 2017",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The IFCC global multicentre study (DOI 10.1016/j.cca.2016.09.016 and 10.1016/j.cca.2016.09.015) gives its values country by country in supplementary tables; the search found the two main papers and not the supplements. The main text has no interval common to all countries (DECISIONS E-3). No world body with a reference interval for this test was found.",
+   "source_ids": []
+  },
+  {
+   "measure_id": "ggt",
+   "region": "WORLD",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "IFCC global multicenter study reference values supplementary tables country-specific reference intervals Ichihara 2017",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The IFCC global multicentre study (DOI 10.1016/j.cca.2016.09.016 and 10.1016/j.cca.2016.09.015) gives its values country by country in supplementary tables; the search found the two main papers and not the supplements. The main text has no interval common to all countries (DECISIONS E-3). No world body with a reference interval for this test was found.",
+   "source_ids": []
+  },
+  {
+   "measure_id": "albumin",
+   "region": "WORLD",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "IFCC global multicenter study reference values supplementary tables country-specific reference intervals Ichihara 2017",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The IFCC global multicentre study (DOI 10.1016/j.cca.2016.09.016 and 10.1016/j.cca.2016.09.015) gives its values country by country in supplementary tables; the search found the two main papers and not the supplements. The main text has no interval common to all countries (DECISIONS E-3). No world body with a reference interval for this test was found.",
+   "source_ids": []
+  },
+  {
+   "measure_id": "vitamin-d",
+   "region": "WORLD",
+   "kind": "decision_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "World Health Organization vitamin D deficiency serum 25-hydroxyvitamin D cutoff guideline official",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "No WHO document that sets a limit for 25-hydroxyvitamin D was found; the search gave reviews and limits of national bodies.",
+   "source_ids": []
+  },
+  {
+   "measure_id": "lipoprotein-a",
+   "region": "WORLD",
+   "kind": "decision_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "IFCC recommendation lipoprotein(a) measurement reporting nmol/L decision threshold IFCC working group statement",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "No threshold of the IFCC for lipoprotein(a) was found; the search gave texts on calibration and on reporting in nmol/L. The consensus statement of the European Atherosclerosis Society (2022) is stored for the region EU.",
+   "source_ids": []
+  },
+  {
+   "measure_id": "lipoprotein-a-molar",
+   "region": "WORLD",
+   "kind": "decision_limit",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "IFCC recommendation lipoprotein(a) measurement reporting nmol/L decision threshold IFCC working group statement",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "No threshold of the IFCC for lipoprotein(a) was found; the search gave texts on calibration and on reporting in nmol/L. The consensus statement of the European Atherosclerosis Society (2022) is stored for the region EU.",
+   "source_ids": []
+  },
+  {
+   "measure_id": "tsh",
+   "region": "WORLD",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "web search",
+     "words": "international TSH reference interval harmonization IFCC C-STFT",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The search returned nothing on a harmonised interval for TSH at world level.",
+   "source_ids": []
+  },
+  {
+   "measure_id": "egfr",
+   "region": "WORLD",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "web search; site of KDIGO",
+     "words": "KDIGO CKD evaluation and management guideline current version 2024 update 2025 OR 2026",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The search result quotes the site of KDIGO: the guideline of 2024 remains the current one, and a focused update of its chapter 3 is in progress. No edition of 2026 was found.",
+   "source_ids": [
+    "kdigo-ckd-2024"
+   ]
+  }
+ ],
+ "notes": {
+  "what this file is": "Searches at world level that ended without a source, and the check of the version of KDIGO. No artifact, no rows.",
+  "no measure for it": "The position statement of the International Diabetes Federation on glucose 1 hour after a load (2024, DOI 10.1016/j.diabres.2024.111589) was found as a record; the first set has no measure for post-load glucose, and the full text was not found open.",
+  "not reached": "The report of WHO of 2011 on HbA1c in the diagnosis of diabetes: the page of the publication answered 404, and the old addresses of the WHO repository did not answer within the time limit.",
+  "not searched": "Reference intervals at world level for lipids, ApoB, glucose, HbA1c, insulin, hs-CRP, haemoglobin, white blood cells, RDW, ferritin; therapeutic targets and critical limits."
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "source_id": "who-diabetes-diagnosis-2006",
+ "artifact": {
+  "url": "https://iris.who.int/server/api/core/bitstreams/ef6a81ae-5db3-4c5c-9136-c047bd8f8344/content",
+  "mirror_url": null,
+  "format": "pdf",
+  "stable": true,
+  "version_label": "ISBN 978 92 4 159493 6"
+ },
+ "source": {
+  "id": "who-diabetes-diagnosis-2006",
+  "title": "Definition and diagnosis of diabetes mellitus and intermediate hyperglycaemia: report of a WHO/IDF consultation",
+  "issuer": "World Health Organization and International Diabetes Federation",
+  "type": "guideline",
+  "voice": "official",
+  "url": "https://www.who.int/publications/i/item/definition-and-diagnosis-of-diabetes-mellitus-and-intermediate-hyperglycaemia",
+  "doi": null,
+  "pmid": null,
+  "published": "2006",
+  "status": "unknown",
+  "superseded_by": null,
+  "issuer_region": "WORLD",
+  "countries_of_collection": [],
+  "jurisdiction": [],
+  "independence_cluster": "who-diabetes-criteria",
+  "relations": [],
+  "rights": {
+   "licence": "© World Health Organization 2006, all rights reserved",
+   "redistribution": "facts_and_locator",
+   "quote_allowed": false,
+   "terms_url": null,
+   "checked_on": "2027-01-02"
+  },
+  "disclosures": null,
+  "registry_id": null
+ },
+ "cohorts": [
+  {
+   "id": "who-diabetes-diagnosis-2006:criteria",
+   "source_id": "who-diabetes-diagnosis-2006",
+   "label": "The summary table of the criteria names no people, no sex and no age; the values are venous plasma glucose, fasting",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_applicable",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "fasting",
+   "specimen": "venous plasma",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "not-reported",
+     "sex": "not_reported",
+     "age": "not_reported",
+     "n": null
+    }
+   ]
+  }
+ ],
+ "defaults": {
+  "measure_id": "fasting-glucose",
+  "kind": "decision_limit",
+  "kind_source_label": "diagnostic criteria for diabetes and intermediate hyperglycaemia: fasting plasma glucose",
+  "cohort_id": "who-diabetes-diagnosis-2006:criteria",
+  "stratum_id": "not-reported"
+ },
+ "rows": [
+  {
+   "id": "fasting-glucose.who-diabetes-diagnosis-2006.dl.ifg",
+   "stage": {
+    "name": "Impaired Fasting Glucose (IFG)",
+    "stage_kind": "risk_of_disease",
+    "order": 1
+   },
+   "low_included": true,
+   "high_included": true,
+   "locator": {
+    "type": "pdf_text",
+    "page": 9,
+    "table": "2006 WHO recommendations for the diagnostic criteria for diabetes and intermediate hyperglycaemia",
+    "row": "Impaired Fasting Glucose (IFG), Fasting plasma glucose",
+    "column": null,
+    "pattern": "diagnostic criteria for diabetes and intermediate hyperglycaemia\\. .{0,400}?Impaired Fasting Glucose \\(IFG\\) Fasting plasma glucose (?P<low>[0-9.]+) to (?P<high>[0-9.]+)(?P<unit>mmol/l) 2–h plasma glucose\\*"
+   },
+   "note": "The same cell adds: and, if measured, 2-hour plasma glucose below the limit of impaired glucose tolerance."
+  },
+  {
+   "id": "fasting-glucose.who-diabetes-diagnosis-2006.dl.diabetes",
+   "stage": {
+    "name": "Diabetes",
+    "stage_kind": "disease",
+    "order": 2
+   },
+   "locator": {
+    "type": "pdf_text",
+    "page": 9,
+    "table": "2006 WHO recommendations for the diagnostic criteria for diabetes and intermediate hyperglycaemia",
+    "row": "Diabetes, Fasting plasma glucose",
+    "column": null,
+    "pattern": "diagnostic criteria for diabetes and intermediate hyperglycaemia\\. Diabetes Fasting plasma glucose (?P<low_sign>≥)(?P<low>[0-9.]+)(?P<unit>mmol/l) \\([0-9]+mg/dl\\) 2–h plasma glucose\\* or"
+   }
+  }
+ ],
+ "proofs": [
+  {
+   "what": "venous plasma",
+   "locator": {
+    "type": "pdf_text",
+    "page": 42,
+    "table": null,
+    "row": "Values represent venous plasma glucose",
+    "column": null,
+    "pattern": "Values represent venous plasma glucose"
+   }
+  },
+  {
+   "what": "rights",
+   "locator": {
+    "type": "pdf_text",
+    "page": 3,
+    "table": null,
+    "row": "World Health Organization 2006 All rights reserved",
+    "column": null,
+    "pattern": "© World Health Organization 2006 All rights reserved"
+   }
+  }
+ ],
+ "searches": [
+  {
+   "measure_id": "fasting-glucose",
+   "region": "WORLD",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "site of the World Health Organization, page of the publication, file in its repository (iris.who.int), summary table on page 9 of the file",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  }
+ ],
+ "notes": {
+  "specimen": "Venous plasma, fasting. Glucose in whole blood or in capillary blood is another number: the document says so in its annex.",
+  "people": "The table names no people: sex and age are not_reported and the rows stop at the gate SCOPE.",
+  "version in force": "Not checked whether WHO replaced these criteria; the classification of 2019 repeats the limit of diabetes. Status unknown.",
+  "unit": "Printed mmol/l; the values in mg/dl printed beside them are not written.",
+  "not written": "The 2-hour values of the glucose tolerance test and impaired glucose tolerance: no measure of the first set."
+ },
+ "artifact_id": "who-diabetes-diagnosis-2006@ae658daa4370"
+}

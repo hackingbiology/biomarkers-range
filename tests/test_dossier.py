@@ -129,11 +129,10 @@ class Dossier(Case):
         self.assertNotIn("invented words", json.dumps(found))
 
     def test_no_name_of_a_reviewer_and_nothing_that_another_ai_said(self):
-        review = {"reviewer": "Invented Reviewer R", "role": "invented role", "day": "2000-01-03", "verdict": "confirmed", "note": None}
-        signoff = {"decision_id": "marker-b.ri.eu.male.general", "content_sha256": "e" * 64, "reviewer": "Invented Reviewer R",
-                   "role": "invented role", "day": "2000-01-03", "verdict": "approved", "note": None}
+        signoff = {"reviewer": "Invented Reviewer R", "role": "invented role", "day": "2000-01-03", "rules_version": "0.0-invented",
+                   "method_sha256": "e" * 64, "verdict": "approved", "note": None}
         self.edit("data/evidence/invented/marker-b.jsonl", "evidence", "marker-b.standard-a-0000.ri.men-18-65",
-                  lambda r: r.update(human_review=review, ai_review={"consensus": "disagreement", "run_ids": ["invented-run-1"]}))
+                  lambda r: r.update(ai_review={"consensus": "disagreement", "run_ids": ["invented-run-1"]}))
         self.edit("build/decisions.jsonl", "decision", "marker-b.ri.eu.male.general",
                   lambda d: d.update(state="selected", pending_state=None, signoff=signoff))
         found = self.build()
@@ -142,7 +141,7 @@ class Dossier(Case):
         self.assertNotIn("ai_review", text)
         self.assertNotIn("invented-run-1", text)
         row = next(r for r in found["evidence"] if r["id"] == "marker-b.standard-a-0000.ri.men-18-65")
-        self.assertEqual(row["human_review"], {"role": "invented role", "day": "2000-01-03", "verdict": "confirmed", "note": None})
+        self.assertIsNone(row["human_review"])
         decision = next(d for d in found["decisions"] if d["id"] == "marker-b.ri.eu.male.general")
         self.assertEqual((decision["state"], decision["signoff"]["verdict"]), ("selected", "approved"))
 

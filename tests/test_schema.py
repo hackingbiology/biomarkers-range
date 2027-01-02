@@ -94,7 +94,8 @@ class Examples(unittest.TestCase):
         scope = {"measure_id": "marker-b", "kind": "reference_interval", "region": "EU", "sex": "female", "context": "general"}
         self.assertEqual(brlib.errors(scope, "scope"), [])
         self.assertEqual(brlib.errors({**scope, "sex": "all"}, "scope"), ["sex: 'all' is not one of the allowed values"])
-        self.assertIn("reviewer is missing", brlib.errors({"decision_id": "marker-b.ri.eu.female.general"}, "signoff"))
+        self.assertIn("reviewer is missing", brlib.errors({"method_sha256": "e" * 64}, "signoff"))
+        self.assertIn("record: decision_id is not a known field", brlib.errors({"decision_id": "marker-b.ri.eu.female.general"}, "signoff"))
 
 
 class Keywords(unittest.TestCase):

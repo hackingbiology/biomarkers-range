@@ -1,0 +1,211 @@
+{
+ "source_id": "who-diabetes-classification-2019",
+ "artifact": {
+  "url": "https://iris.who.int/server/api/core/bitstreams/2cb3ab68-a52a-402e-ad47-8bc5a4edc834/content",
+  "mirror_url": null,
+  "format": "pdf",
+  "stable": true,
+  "version_label": "ISBN 978-92-4-151570-2"
+ },
+ "source": {
+  "id": "who-diabetes-classification-2019",
+  "title": "Classification of diabetes mellitus 2019",
+  "issuer": "World Health Organization",
+  "type": "guideline",
+  "voice": "official",
+  "url": "https://www.who.int/publications/i/item/classification-of-diabetes-mellitus",
+  "doi": null,
+  "pmid": null,
+  "published": "2019",
+  "status": "unknown",
+  "superseded_by": null,
+  "issuer_region": "WORLD",
+  "countries_of_collection": [],
+  "jurisdiction": [],
+  "independence_cluster": "who-diabetes-criteria",
+  "relations": [],
+  "rights": {
+   "licence": "CC-BY-NC-SA-3.0-IGO",
+   "redistribution": "facts_and_locator",
+   "quote_allowed": false,
+   "terms_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/igo",
+   "checked_on": "2027-01-02"
+  },
+  "disclosures": null,
+  "registry_id": null
+ },
+ "cohorts": [
+  {
+   "id": "who-diabetes-classification-2019:glucose",
+   "source_id": "who-diabetes-classification-2019",
+   "label": "'People with fasting plasma glucose values of …' are considered to have diabetes: the sentence names people, no sex and no age",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_applicable",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "fasting",
+   "specimen": "plasma",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "people",
+     "sex": "all",
+     "age": "not_reported",
+     "n": null
+    }
+   ]
+  },
+  {
+   "id": "who-diabetes-classification-2019:hba1c",
+   "source_id": "who-diabetes-classification-2019",
+   "label": "The same sentence for HbA1c; it names no specimen",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_applicable",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "not_applicable",
+   "specimen": "not_reported",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "people",
+     "sex": "all",
+     "age": "not_reported",
+     "n": null
+    }
+   ]
+  }
+ ],
+ "defaults": {
+  "kind": "decision_limit",
+  "kind_source_label": "diagnostic test for diabetes: people with these values are considered to have diabetes",
+  "stratum_id": "people",
+  "stage": {
+   "name": "Diabetes",
+   "stage_kind": "disease",
+   "order": 2
+  },
+  "reasons": [
+   "SEX_NOT_SPLIT_BY_SOURCE"
+  ]
+ },
+ "rows": [
+  {
+   "id": "fasting-glucose.who-diabetes-classification-2019.dl.diabetes",
+   "measure_id": "fasting-glucose",
+   "cohort_id": "who-diabetes-classification-2019:glucose",
+   "locator": {
+    "type": "pdf_text",
+    "page": 8,
+    "table": null,
+    "row": "People with fasting plasma glucose values",
+    "column": null,
+    "pattern": "People with fasting plasma glucose values of (?P<low_sign>≥) (?P<low>[0-9.]+) (?P<unit>mmol/L) \\([0-9]+ mg/dl\\), 2-h post-load plasma glucose"
+   }
+  },
+  {
+   "id": "hba1c.who-diabetes-classification-2019.dl.diabetes",
+   "measure_id": "hba1c",
+   "cohort_id": "who-diabetes-classification-2019:hba1c",
+   "locator": {
+    "type": "pdf_text",
+    "page": 8,
+    "table": null,
+    "row": "People with HbA1c",
+    "column": null,
+    "pattern": "People with fasting plasma glucose values of .{0,120}?HbA1c (?P<low_sign>≥) (?P<low>[0-9.]+)(?P<unit>%) \\([0-9]+ mmol/mol\\); or a random blood glucose"
+   }
+  },
+  {
+   "id": "hba1c.who-diabetes-classification-2019.dl.diabetes.ifcc",
+   "measure_id": "hba1c",
+   "cohort_id": "who-diabetes-classification-2019:hba1c",
+   "locator": {
+    "type": "pdf_text",
+    "page": 6,
+    "table": null,
+    "row": "Diagnostic criteria for diabetes: Hba1c",
+    "column": null,
+    "pattern": "Diagnostic criteria for diabetes: fasting plasma glucose ≥ [0-9.]+ mmol/L or 2-hour post-load plasma glucose ≥ [0-9.]+ mmol/L or Hba1c (?P<low_sign>≥) (?P<low>[0-9]+) (?P<unit>mmol/mol)"
+   }
+  }
+ ],
+ "proofs": [
+  {
+   "what": "repeat testing to confirm",
+   "locator": {
+    "type": "pdf_text",
+    "page": 8,
+    "table": null,
+    "row": "repeat testing is recommended",
+    "column": null,
+    "pattern": "repeat testing, preferably with the same test, is recommended"
+   }
+  },
+  {
+   "what": "licence",
+   "locator": {
+    "type": "pdf_text",
+    "page": 2,
+    "table": null,
+    "row": "CC BY-NC-SA 3.0 IGO",
+    "column": null,
+    "pattern": "© World Health Organization 2019 .{0,200}?CC BY-NC-SA 3\\.0 IGO"
+   }
+  }
+ ],
+ "searches": [
+  {
+   "measure_id": "hba1c",
+   "region": "WORLD",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "site of the World Health Organization, page of the publication, file in its repository (iris.who.int), section 1 and table 1",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "fasting-glucose",
+   "region": "WORLD",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "site of the World Health Organization, page of the publication, file in its repository (iris.who.int), section 1",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  }
+ ],
+ "notes": {
+  "same cluster": "This document and the consultation of 2006 are both WHO and give the same limit of diabetes for fasting plasma glucose: one independence cluster, who-diabetes-criteria.",
+  "people": "The sentence begins 'People with …': sex all with SEX_NOT_SPLIT_BY_SOURCE (D-26). No age is stated.",
+  "specimen": "Fasting plasma glucose: plasma. For HbA1c no specimen is named.",
+  "not found here": "A step before diabetes for HbA1c: this document gives none. The page of the WHO report of 2011 on HbA1c answered 404 to the program.",
+  "version in force": "Not checked whether a later WHO document replaced it: status unknown."
+ },
+ "artifact_id": "who-diabetes-classification-2019@1aafed8dbb3b"
+}

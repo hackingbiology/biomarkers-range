@@ -1,0 +1,233 @@
+{
+ "source_id": "eas-lpa-consensus-2022",
+ "artifact": {
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9639807/fullTextXML",
+  "mirror_url": null,
+  "format": "xml",
+  "stable": true,
+  "version_label": "Europe PMC full text XML, PMC9639807"
+ },
+ "source": {
+  "id": "eas-lpa-consensus-2022",
+  "title": "Lipoprotein(a) in atherosclerotic cardiovascular disease and aortic stenosis: a European Atherosclerosis Society consensus statement",
+  "issuer": "European Atherosclerosis Society",
+  "type": "guideline",
+  "voice": "official",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9639807/",
+  "doi": "10.1093/eurheartj/ehac361",
+  "pmid": "36036785",
+  "published": "2022-08-18",
+  "status": "unknown",
+  "superseded_by": null,
+  "issuer_region": "EU",
+  "countries_of_collection": [],
+  "jurisdiction": [],
+  "independence_cluster": "eas-lpa-consensus-2022",
+  "relations": [],
+  "rights": {
+   "licence": "CC-BY-NC-4.0",
+   "redistribution": "facts_and_locator",
+   "quote_allowed": false,
+   "terms_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "checked_on": "2027-01-02"
+  },
+  "disclosures": null,
+  "registry_id": null
+ },
+ "cohorts": [
+  {
+   "id": "eas-lpa-consensus-2022:statement",
+   "source_id": "eas-lpa-consensus-2022",
+   "label": "The sentence that gives the cut-offs names no people, no sex, no age and no specimen",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_applicable",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "not_reported",
+   "specimen": "not_reported",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "not-reported",
+     "sex": "not_reported",
+     "age": "not_reported",
+     "n": null
+    }
+   ]
+  }
+ ],
+ "defaults": {
+  "kind": "decision_limit",
+  "kind_source_label": "Lp(a) cut-offs to rule out or rule in risk",
+  "cohort_id": "eas-lpa-consensus-2022:statement",
+  "stratum_id": "not-reported"
+ },
+ "rows": [
+  {
+   "id": "lipoprotein-a.eas-lpa-consensus-2022.dl.rule-out",
+   "measure_id": "lipoprotein-a",
+   "stage": {
+    "name": "rule out",
+    "stage_kind": "band_of_a_scale",
+    "order": 1
+   },
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Lp(a) cut-offs, rule out",
+    "column": null,
+    "pattern": "This consensus panel suggests a pragmatic approach, with Lp\\(a\\) cut-offs to ‘rule out’ \\((?P<high_sign><)(?P<high>[0-9]+) (?P<unit>mg/dL) or <[0-9]+ nmol/L\\)"
+   }
+  },
+  {
+   "id": "lipoprotein-a.eas-lpa-consensus-2022.dl.grey-zone",
+   "measure_id": "lipoprotein-a",
+   "stage": {
+    "name": "grey zone",
+    "stage_kind": "band_of_a_scale",
+    "order": 2
+   },
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Lp(a) cut-offs, grey zone",
+    "column": null,
+    "pattern": "This consensus panel suggests a pragmatic approach, with Lp\\(a\\) cut-offs to ‘rule out’ \\(.{0,80}?The interim grey zone \\(i\\.e\\. (?P<low>[0-9]+)–(?P<high>[0-9]+) (?P<unit>mg/dL); [0-9]+–[0-9]+ nmol/l\\)"
+   },
+   "low_included": true,
+   "high_included": true
+  },
+  {
+   "id": "lipoprotein-a.eas-lpa-consensus-2022.dl.rule-in",
+   "measure_id": "lipoprotein-a",
+   "stage": {
+    "name": "rule in",
+    "stage_kind": "band_of_a_scale",
+    "order": 3
+   },
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Lp(a) cut-offs, rule in",
+    "column": null,
+    "pattern": "This consensus panel suggests a pragmatic approach, with Lp\\(a\\) cut-offs to ‘rule out’ \\(<[0-9]+ mg/dL or <[0-9]+ nmol/L\\) or ‘rule-in’ \\((?P<low_sign>>)(?P<low>[0-9]+) (?P<unit>mg/dL) or >[0-9]+ nmol/L\\)"
+   }
+  },
+  {
+   "id": "lipoprotein-a-molar.eas-lpa-consensus-2022.dl.rule-out",
+   "measure_id": "lipoprotein-a-molar",
+   "stage": {
+    "name": "rule out",
+    "stage_kind": "band_of_a_scale",
+    "order": 1
+   },
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Lp(a) cut-offs, rule out",
+    "column": null,
+    "pattern": "This consensus panel suggests a pragmatic approach, with Lp\\(a\\) cut-offs to ‘rule out’ \\(<[0-9]+ mg/dL or (?P<high_sign><)(?P<high>[0-9]+) (?P<unit>nmol/L)\\)"
+   }
+  },
+  {
+   "id": "lipoprotein-a-molar.eas-lpa-consensus-2022.dl.grey-zone",
+   "measure_id": "lipoprotein-a-molar",
+   "stage": {
+    "name": "grey zone",
+    "stage_kind": "band_of_a_scale",
+    "order": 2
+   },
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Lp(a) cut-offs, grey zone",
+    "column": null,
+    "pattern": "This consensus panel suggests a pragmatic approach, with Lp\\(a\\) cut-offs to ‘rule out’ \\(.{0,80}?The interim grey zone \\(i\\.e\\. [0-9]+–[0-9]+ mg/dL; (?P<low>[0-9]+)–(?P<high>[0-9]+) nmol/l\\)"
+   },
+   "low_included": true,
+   "high_included": true,
+   "unit": "nmol/L",
+   "note": "This sentence prints the unit as nmol/l; the row gives nmol/L as the sentence before it does."
+  },
+  {
+   "id": "lipoprotein-a-molar.eas-lpa-consensus-2022.dl.rule-in",
+   "measure_id": "lipoprotein-a-molar",
+   "stage": {
+    "name": "rule in",
+    "stage_kind": "band_of_a_scale",
+    "order": 3
+   },
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Lp(a) cut-offs, rule in",
+    "column": null,
+    "pattern": "This consensus panel suggests a pragmatic approach, with Lp\\(a\\) cut-offs to ‘rule out’ \\(<[0-9]+ mg/dL or <[0-9]+ nmol/L\\) or ‘rule-in’ \\(>[0-9]+ mg/dL or (?P<low_sign>>)(?P<low>[0-9]+) (?P<unit>nmol/L)\\)"
+   }
+  }
+ ],
+ "proofs": [
+  {
+   "what": "the statement says elsewhere 'rule-in (≥50 mg/dL; 125 nmol/L)'",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "rule-in rule-out cardiovascular risk",
+    "column": null,
+    "pattern": "to either rule-in \\(≥50 mg/dL; 125 nmol/L\\) or rule-out \\(<30 mg/dL; 75 nmol/L\\) cardiovascular risk"
+   }
+  }
+ ],
+ "searches": [
+  {
+   "measure_id": "lipoprotein-a",
+   "region": "EU",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "Europe PMC, full text XML of PMC9639807, section on clinical guidance",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "lipoprotein-a-molar",
+   "region": "EU",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "Europe PMC, full text XML of PMC9639807, section on clinical guidance",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  }
+ ],
+ "notes": {
+  "region": "The issuer is a European society: issuer_region EU. It does not answer a scope WORLD.",
+  "two wordings": "The panel's suggestion says rule-in '>50 mg/dL or >125 nmol/L'; a later sentence says '≥50 mg/dL; 125 nmol/L'. The rows keep the first, which is the suggestion itself; the second is a proof, so that the difference stays visible.",
+  "people": "The sentence names no people: sex and age are not_reported, and the rows stop at the gate SCOPE.",
+  "steps": "stage_kind is band_of_a_scale: the statement speaks of ruling risk out or in, not of a disease."
+ },
+ "artifact_id": "eas-lpa-consensus-2022@c86277430b56"
+}

@@ -1,0 +1,9 @@
+{
+ "evidence_id": "marker-b.standard-a-0000.ri.women-18-65",
+ "revision": 1,
+ "finding": "The table gives this row for women aged 18 to 64, the record says 65 not included: the same band.",
+ "field": "age",
+ "status": "dismissed",
+ "reason": "Read again: 18 to 64 whole years is the band up to 65, not included.",
+ "place": "page 3, Table 1 (invented), row Marker B, women 18 to 64 years"
+}

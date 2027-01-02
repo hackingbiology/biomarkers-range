@@ -1,0 +1,71 @@
+{
+ "source_id": "efsa-vitamin-d-drv-2016",
+ "source": {
+  "id": "efsa-vitamin-d-drv-2016",
+  "title": "Dietary reference values for vitamin D",
+  "issuer": "European Food Safety Authority (EFSA), Panel on Dietetic Products, Nutrition and Allergies (NDA)",
+  "type": "guideline",
+  "voice": "official",
+  "url": "https://doi.org/10.2903/j.efsa.2016.4547",
+  "doi": "10.2903/j.efsa.2016.4547",
+  "pmid": null,
+  "published": "2016-10",
+  "status": "unknown",
+  "superseded_by": null,
+  "issuer_region": "EU",
+  "countries_of_collection": [],
+  "jurisdiction": [],
+  "independence_cluster": "efsa-vitamin-d",
+  "relations": [],
+  "rights": {
+   "licence": "unknown",
+   "redistribution": "unknown",
+   "quote_allowed": false,
+   "terms_url": null,
+   "checked_on": null
+  },
+  "disclosures": null,
+  "registry_id": null
+ },
+ "searches": [
+  {
+   "measure_id": "vitamin-d",
+   "region": "EU",
+   "kind": "decision_limit",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "efsa.onlinelibrary.wiley.com, PDF of DOI 10.2903/j.efsa.2016.4547",
+     "words": "answer 403 to a program; not tried again. Europe PMC has no record of this DOI; the address tried on efsa.europa.eu answered 404",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null,
+   "source_ids": [
+    "efsa-vitamin-d-drv-2016"
+   ]
+  },
+  {
+   "measure_id": "vitamin-d",
+   "region": "EU",
+   "kind": "therapeutic_target",
+   "result": "not_reachable",
+   "searched": [
+    {
+     "where": "efsa.onlinelibrary.wiley.com, PDF of DOI 10.2903/j.efsa.2016.4547",
+     "words": "answer 403 to a program; not tried again. Europe PMC has no record of this DOI; the address tried on efsa.europa.eu answered 404",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The EFSA opinion of 2023 says that a serum 25(OH)D concentration of 50 nmol/L is a suitable target value for all age and sex groups when setting dietary reference values. It is one number without a sign, which extract.py cannot write as a row; it is a proof in efsa-vitamin-d-ul-2023. It is a target for setting intakes of a population, not a goal of treatment.",
+   "source_ids": [
+    "efsa-vitamin-d-drv-2016"
+   ]
+  }
+ ],
+ "notes": {
+  "what this file is": "A source that is known and could not be fetched: no artifact, no rows. Title and month are those of the record at Crossref; the EFSA opinion of 2023 (source efsa-vitamin-d-ul-2023) cites it as EFSA Journal 2016;14(10):4547.",
+  "issuer": "The name of the panel is the usual one of that year and was not read in the document.",
+  "what we could read": "The account that EFSA gives of this opinion in its opinion of 2023: source efsa-vitamin-d-ul-2023."
+ }
+}

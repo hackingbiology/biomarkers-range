@@ -1,0 +1,216 @@
+{
+ "source_id": "ada-easd-hyperglycaemia-2022",
+ "artifact_id": "ada-easd-hyperglycaemia-2022@ffed63dce09c",
+ "artifact": {
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9510507/fullTextXML",
+  "mirror_url": null,
+  "format": "xml",
+  "stable": true,
+  "version_label": "Europe PMC full text XML, PMC9510507 (the copy published in Diabetologia)"
+ },
+ "source": {
+  "id": "ada-easd-hyperglycaemia-2022",
+  "title": "Management of hyperglycaemia in type 2 diabetes, 2022. A consensus report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD)",
+  "issuer": "American Diabetes Association (ADA) and European Association for the Study of Diabetes (EASD)",
+  "type": "guideline",
+  "voice": "official",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9510507/",
+  "doi": "10.1007/s00125-022-05787-2",
+  "pmid": "36151309",
+  "published": "2022-09-24",
+  "status": "unknown",
+  "superseded_by": null,
+  "issuer_region": "WORLD",
+  "countries_of_collection": [],
+  "jurisdiction": [],
+  "independence_cluster": "ada-easd-hyperglycaemia-2022",
+  "relations": [],
+  "rights": {
+   "licence": "© American Diabetes Association and the European Association for the Study of Diabetes 2022; Springer Nature holds exclusive rights. Free to read in the PMC Open Access Subset",
+   "redistribution": "facts_and_locator",
+   "quote_allowed": false,
+   "terms_url": "https://pmc.ncbi.nlm.nih.gov/about/copyright/",
+   "checked_on": "2027-01-02"
+  },
+  "disclosures": null,
+  "registry_id": null
+ },
+ "cohorts": [
+  {
+   "id": "ada-easd-hyperglycaemia-2022:adults-type-2-diabetes",
+   "source_id": "ada-easd-hyperglycaemia-2022",
+   "label": "Most non-pregnant adults with type 2 diabetes and a life expectancy long enough to see microvascular benefits, as the sentence says. No age in years, no specimen",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_applicable",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "not_applicable",
+   "specimen": "not_reported",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "adults",
+     "sex": "all",
+     "age": {
+      "printed": {
+       "locator": {
+        "type": "html_text",
+        "page": null,
+        "table": null,
+        "row": "A reasonable HbA1c target for most non-pregnant adults",
+        "column": null,
+        "pattern": "A reasonable HbA 1c target for most non-pregnant (?P<value>[a-z]+) with sufficient life expectancy"
+       },
+       "as": "text"
+      }
+     },
+     "n": null
+    }
+   ]
+  }
+ ],
+ "rows": [
+  {
+   "id": "hba1c.ada-easd-hyperglycaemia-2022.tt.most-adults.ifcc",
+   "measure_id": "hba1c",
+   "kind": "therapeutic_target",
+   "kind_source_label": "a reasonable HbA1c target for most non-pregnant adults",
+   "cohort_id": "ada-easd-hyperglycaemia-2022:adults-type-2-diabetes",
+   "stratum_id": "adults",
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "context": [
+    {
+     "type": "condition",
+     "code": "type-2-diabetes",
+     "words": "Management of hyperglycaemia in type 2 diabetes",
+     "negated": false
+    },
+    {
+     "type": "pregnancy",
+     "code": "pregnant",
+     "words": "non-pregnant adults",
+     "negated": true
+    },
+    {
+     "type": "state",
+     "code": "sufficient-life-expectancy",
+     "words": "with sufficient life expectancy to see microvascular benefits (generally ∼10 years)",
+     "negated": false
+    }
+   ],
+   "sign_map": {
+    "or less": "≤"
+   },
+   "note": "The source writes the sign in words: 'or less'. It is read as ≤. The source also says 'around'.",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "A reasonable HbA1c target for most non-pregnant adults",
+    "column": null,
+    "pattern": "A reasonable HbA 1c target for most non-pregnant adults with sufficient life expectancy to see microvascular benefits \\(generally ∼10 years\\) is around (?P<high>[0-9.]+) (?P<unit>mmol/mol) \\([0-9.]+%\\) (?P<high_sign>or less) \\[ 2 \\]"
+   }
+  },
+  {
+   "id": "hba1c.ada-easd-hyperglycaemia-2022.tt.most-adults.ngsp",
+   "measure_id": "hba1c",
+   "kind": "therapeutic_target",
+   "kind_source_label": "a reasonable HbA1c target for most non-pregnant adults",
+   "cohort_id": "ada-easd-hyperglycaemia-2022:adults-type-2-diabetes",
+   "stratum_id": "adults",
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "context": [
+    {
+     "type": "condition",
+     "code": "type-2-diabetes",
+     "words": "Management of hyperglycaemia in type 2 diabetes",
+     "negated": false
+    },
+    {
+     "type": "pregnancy",
+     "code": "pregnant",
+     "words": "non-pregnant adults",
+     "negated": true
+    },
+    {
+     "type": "state",
+     "code": "sufficient-life-expectancy",
+     "words": "with sufficient life expectancy to see microvascular benefits (generally ∼10 years)",
+     "negated": false
+    }
+   ],
+   "sign_map": {
+    "or less": "≤"
+   },
+   "note": "The source writes the sign in words: 'or less'. It is read as ≤. The source also says 'around'.",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "A reasonable HbA1c target for most non-pregnant adults",
+    "column": null,
+    "pattern": "A reasonable HbA 1c target for most non-pregnant adults with sufficient life expectancy to see microvascular benefits \\(generally ∼10 years\\) is around [0-9.]+ mmol/mol \\((?P<high>[0-9.]+)(?P<unit>%)\\) (?P<high_sign>or less) \\[ 2 \\]"
+   }
+  }
+ ],
+ "proofs": [
+  {
+   "what": "the report is on type 2 diabetes, by ADA and EASD",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Management of hyperglycaemia in type 2 diabetes, 2022. A consensus report",
+    "column": null,
+    "pattern": "Management of hyperglycaemia in type 2 diabetes, 2022\\. A consensus report by the American Diabetes Association \\(ADA\\) and the European Association for the Study of Diabetes \\(EASD\\)"
+   }
+  },
+  {
+   "what": "rights",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Springer Nature or its licensor holds exclusive rights to this article",
+    "column": null,
+    "pattern": "Springer Nature or its licensor holds exclusive rights to this article"
+   }
+  }
+ ],
+ "searches": [
+  {
+   "measure_id": "hba1c",
+   "region": "EU",
+   "kind": "therapeutic_target",
+   "result": "found",
+   "searched": [
+    {
+     "where": "Europe PMC, full text XML of PMC9510507, section on glycaemic targets",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The report is issued by the American and the European diabetes associations together: its issuer_region is WORLD, and the European association is the reason why it is listed under Europe."
+  }
+ ],
+ "notes": {
+  "region": "Two issuers, one of the United States and one of Europe. The source schema has one issuer_region: WORLD is written ('a body that speaks for no single country or union'). A reviewer may prefer another reading.",
+  "in force": "status unknown: we did not check whether the two associations published a later consensus report.",
+  "people": "'most non-pregnant adults' with enough life expectancy; the report is on type 2 diabetes. One value and no sex: sex all with the reason SEX_NOT_SPLIT_BY_SOURCE (DECISIONS D-26). No age in years: not_reported.",
+  "sign": "'around 53 mmol/mol (7%) or less': 'or less' is not a sign that extract.py knows, so sign_map reads it as ≤. Both units are written, as the source prints both (.ifcc and .ngsp).",
+  "not written": "The sentence on the ambulatory glucose profile repeats the level as '<53 mmol/mol (<7%)' for many: it is about time in range, and is not a second row. Other parts of the report were not read for values.",
+  "age": "The document prints this word and gives no age in numbers. The word is stored as printed and is read at its place in the file (DECISIONS D-30); no number is put in its place."
+ }
+}

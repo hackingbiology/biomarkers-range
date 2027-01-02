@@ -1,0 +1,177 @@
+{
+ "source_id": "nkf-uacr",
+ "artifact_id": "nkf-uacr@53d86c863d34",
+ "artifact": {
+  "url": "https://www.kidney.org/kidney-topics/urine-albumin-creatinine-ratio-uacr",
+  "mirror_url": null,
+  "format": "html",
+  "stable": false,
+  "version_label": "Last updated: May 01, 2023"
+ },
+ "source": {
+  "id": "nkf-uacr",
+  "title": "Urine albumin-creatinine ratio (uACR)",
+  "issuer": "National Kidney Foundation",
+  "type": "guideline",
+  "voice": "official",
+  "url": "https://www.kidney.org/kidney-topics/urine-albumin-creatinine-ratio-uacr",
+  "doi": null,
+  "pmid": null,
+  "published": "2023-05-01",
+  "status": "unknown",
+  "superseded_by": null,
+  "issuer_region": "US",
+  "countries_of_collection": [],
+  "jurisdiction": [],
+  "independence_cluster": "nkf-uacr",
+  "relations": [],
+  "rights": {
+   "licence": "unknown",
+   "redistribution": "facts_and_locator",
+   "quote_allowed": false,
+   "terms_url": null,
+   "checked_on": "2027-01-02"
+  },
+  "disclosures": null,
+  "registry_id": null
+ },
+ "cohorts": [
+  {
+   "id": "nkf-uacr:page",
+   "source_id": "nkf-uacr",
+   "label": "The page speaks to its reader and names no people, no sex and no age; the test is done on a one-time ('spot') urine sample",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_applicable",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "not_reported",
+   "specimen": "urine",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "not-reported",
+     "sex": "not_reported",
+     "age": "not_reported",
+     "n": null
+    }
+   ]
+  }
+ ],
+ "defaults": {
+  "measure_id": "uacr",
+  "kind": "decision_limit",
+  "cohort_id": "nkf-uacr:page",
+  "stratum_id": "not-reported",
+  "kind_source_label": "uACR range: normal, moderately increased, severely increased"
+ },
+ "rows": [
+  {
+   "id": "uacr.nkf-uacr.dl.normal",
+   "stage": {
+    "name": "Normal or at goal",
+    "stage_kind": "normal",
+    "order": 0
+   },
+   "sign_map": {
+    "Lower than": "<"
+   },
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Lower than, normal",
+    "column": null,
+    "pattern": "(?P<high_sign>Lower than) (?P<high>[0-9]+) (?P<unit>mg/g) A uACR in this range is considered .normal. or .at goal."
+   }
+  },
+  {
+   "id": "uacr.nkf-uacr.dl.moderately-increased",
+   "stage": {
+    "name": "Moderately increased",
+    "stage_kind": "band_of_a_scale",
+    "order": 1
+   },
+   "low_included": true,
+   "high_included": true,
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "moderately increased",
+    "column": null,
+    "pattern": "(?P<low>[0-9]+) to (?P<high>[0-9]+) (?P<unit>mg/g) A uACR in this range is considered .moderately increased."
+   }
+  },
+  {
+   "id": "uacr.nkf-uacr.dl.severely-increased",
+   "stage": {
+    "name": "Severely increased",
+    "stage_kind": "band_of_a_scale",
+    "order": 2
+   },
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "severely increased",
+    "column": null,
+    "pattern": "(?P<low>[0-9]+) (?P<unit>mg/g) (?P<low_sign>or higher) A uACR in this range is considered .severely increased."
+   }
+  }
+ ],
+ "proofs": [
+  {
+   "what": "last updated",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Last updated",
+    "column": null,
+    "pattern": "Last updated: May [0-9]+, [0-9]+ Medically reviewed by: NKF Patient Education Team"
+   }
+  },
+  {
+   "what": "urine sample",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "urine sample",
+    "column": null,
+    "pattern": "This test measures the actual amount of albumin and creatinine in your urine sample and reports your results as a number"
+   }
+  }
+ ],
+ "searches": [
+  {
+   "measure_id": "uacr",
+   "region": "US",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "site of the National Kidney Foundation, page 'Urine albumin-creatinine ratio (uACR)'",
+     "words": "the page was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  }
+ ],
+ "notes": {
+  "people": "No people, sex or age are named. Urine is named.",
+  "signs": "'Lower than 30 mg/g' is mapped to < with sign_map. '30 to 299 mg/g' lies between 'lower than 30' and '300 mg/g or higher': both ends inside, stated in the row.",
+  "eGFR page": "The page https://www.kidney.org/kidney-topics/estimated-glomerular-filtration-rate-egfr gives results and stages of eGFR (90 or higher, 60-89, 45-59, 30-44, 15-29, less than 15) and an average eGFR by age, all without a unit ('mL/min' is not on the page): not written.",
+  "status": "unknown: the page is on the site on 2 January 2027 and says 'Last updated: May 01, 2023'; that day is stored as the day of publication.",
+  "web page": "stable is false."
+ }
+}

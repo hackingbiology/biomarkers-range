@@ -36,10 +36,11 @@ class Explain(unittest.TestCase):
         self.assertEqual(code, 0)
         self.assertIn("Release 0.0.0-invented, rules 0.0-invented.", out)
         self.assertIn("Not medical advice.", out)
-        self.assertIn("State: machine_candidate (becomes selected when a person signs)", out)
+        self.assertIn("State: machine_candidate (becomes selected when a person signs the method)", out)
         self.assertIn("Reasons: ONLY_ELIGIBLE_CLUSTER, REVIEW_MISSING", out)
         self.assertIn("Caveats: AGE_GAP_ABOVE_65", out)
-        self.assertIn("Review: no person has signed.", out)
+        self.assertIn("Review: found and checked by a program in the original document. People review the method, not each value. "
+                      "This version of the method is not signed by a person yet.", out)
         chosen = part(out, "Chosen set: 1", "Alternatives")
         self.assertIn("marker-b.standard-a-0000.ri.men-18-65, revision 1: from 12.0 (included), to 24.0 (included), mg/dL", chosen)
         self.assertIn("age from 18 (included) to 65 (not included) years", chosen)

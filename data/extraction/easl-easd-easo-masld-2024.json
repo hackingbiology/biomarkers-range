@@ -1,0 +1,617 @@
+{
+ "source_id": "easl-easd-easo-masld-2024",
+ "artifact_id": "easl-easd-easo-masld-2024@26b8c771b117",
+ "artifact": {
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11299976/fullTextXML",
+  "mirror_url": null,
+  "format": "xml",
+  "stable": true,
+  "version_label": "Europe PMC full text XML, PMC11299976 (the copy published in Obesity Facts)"
+ },
+ "source": {
+  "id": "easl-easd-easo-masld-2024",
+  "title": "EASL-EASD-EASO Clinical Practice Guidelines on the Management of Metabolic Dysfunction-Associated Steatotic Liver Disease (MASLD)",
+  "issuer": "European Association for the Study of the Liver (EASL), European Association for the Study of Diabetes (EASD), European Association for the Study of Obesity (EASO)",
+  "type": "guideline",
+  "voice": "official",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11299976/",
+  "doi": "10.1159/000539371",
+  "pmid": "38852583",
+  "published": "2024-06-07",
+  "status": "in_force",
+  "superseded_by": null,
+  "issuer_region": "EU",
+  "countries_of_collection": [],
+  "jurisdiction": [],
+  "independence_cluster": "easl-easd-easo-masld-2024",
+  "relations": [],
+  "rights": {
+   "licence": "CC-BY-NC-4.0",
+   "redistribution": "facts_and_locator",
+   "quote_allowed": false,
+   "terms_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "checked_on": "2027-01-02"
+  },
+  "disclosures": null,
+  "registry_id": null
+ },
+ "rows": [
+  {
+   "id": "hba1c.easl-easd-easo-masld-2024.dl.prediabetes.ifcc",
+   "measure_id": "hba1c",
+   "kind": "decision_limit",
+   "kind_source_label": "cardiometabolic risk factor in the definition of MASLD, adult criteria",
+   "cohort_id": "easl-easd-easo-masld-2024:hba1c",
+   "stratum_id": "adults",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "T3",
+    "row": "Metabolic risk factor=Dysglycaemia or type 2 diabetes",
+    "column": "Adult criteria",
+    "pattern": "Prediabetes: HbA1c (?P<low>[0-9]+)-(?P<high>[0-9]+) (?P<unit>mmol/mol) \\([0-9.]+-[0-9.]+%\\) or fasting plasma glucose.*"
+   },
+   "stage": {
+    "name": "Prediabetes",
+    "stage_kind": "risk_of_disease",
+    "order": 1
+   },
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "low_included": true,
+   "high_included": true
+  },
+  {
+   "id": "hba1c.easl-easd-easo-masld-2024.dl.prediabetes.ngsp",
+   "measure_id": "hba1c",
+   "kind": "decision_limit",
+   "kind_source_label": "cardiometabolic risk factor in the definition of MASLD, adult criteria",
+   "cohort_id": "easl-easd-easo-masld-2024:hba1c",
+   "stratum_id": "adults",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "T3",
+    "row": "Metabolic risk factor=Dysglycaemia or type 2 diabetes",
+    "column": "Adult criteria",
+    "pattern": "Prediabetes: HbA1c [0-9]+-[0-9]+ mmol/mol \\((?P<low>[0-9.]+)-(?P<high>[0-9.]+)(?P<unit>%)\\) or fasting plasma glucose.*"
+   },
+   "stage": {
+    "name": "Prediabetes",
+    "stage_kind": "risk_of_disease",
+    "order": 1
+   },
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "low_included": true,
+   "high_included": true
+  },
+  {
+   "id": "hba1c.easl-easd-easo-masld-2024.dl.type-2-diabetes.ifcc",
+   "measure_id": "hba1c",
+   "kind": "decision_limit",
+   "kind_source_label": "cardiometabolic risk factor in the definition of MASLD, adult criteria",
+   "cohort_id": "easl-easd-easo-masld-2024:hba1c",
+   "stratum_id": "adults",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "T3",
+    "row": "Metabolic risk factor=Dysglycaemia or type 2 diabetes",
+    "column": "Adult criteria",
+    "pattern": ".*orType 2 diabetes: HbA1c (?P<low_sign>≥)(?P<low>[0-9]+) (?P<unit>mmol/mol) \\(≥[0-9.]+%\\) or fasting plasma glucose.*"
+   },
+   "stage": {
+    "name": "Type 2 diabetes",
+    "stage_kind": "disease",
+    "order": 2
+   },
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ]
+  },
+  {
+   "id": "hba1c.easl-easd-easo-masld-2024.dl.type-2-diabetes.ngsp",
+   "measure_id": "hba1c",
+   "kind": "decision_limit",
+   "kind_source_label": "cardiometabolic risk factor in the definition of MASLD, adult criteria",
+   "cohort_id": "easl-easd-easo-masld-2024:hba1c",
+   "stratum_id": "adults",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "T3",
+    "row": "Metabolic risk factor=Dysglycaemia or type 2 diabetes",
+    "column": "Adult criteria",
+    "pattern": ".*orType 2 diabetes: HbA1c ≥[0-9]+ mmol/mol \\((?P<low_sign>≥)(?P<low>[0-9.]+)(?P<unit>%)\\) or fasting plasma glucose.*"
+   },
+   "stage": {
+    "name": "Type 2 diabetes",
+    "stage_kind": "disease",
+    "order": 2
+   },
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ]
+  },
+  {
+   "id": "fasting-glucose.easl-easd-easo-masld-2024.dl.prediabetes",
+   "measure_id": "fasting-glucose",
+   "kind": "decision_limit",
+   "kind_source_label": "cardiometabolic risk factor in the definition of MASLD, adult criteria",
+   "cohort_id": "easl-easd-easo-masld-2024:fasting-plasma-glucose",
+   "stratum_id": "adults",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "T3",
+    "row": "Metabolic risk factor=Dysglycaemia or type 2 diabetes",
+    "column": "Adult criteria",
+    "pattern": "Prediabetes: HbA1c [^)]*\\) or fasting plasma glucose (?P<low>[0-9.]+)-(?P<high>[0-9.]+) (?P<unit>mmol/L) \\([0-9]+-[0-9]+ mg/dl\\) or 2-h.*"
+   },
+   "stage": {
+    "name": "Prediabetes",
+    "stage_kind": "risk_of_disease",
+    "order": 1
+   },
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ],
+   "low_included": true,
+   "high_included": true
+  },
+  {
+   "id": "fasting-glucose.easl-easd-easo-masld-2024.dl.type-2-diabetes",
+   "measure_id": "fasting-glucose",
+   "kind": "decision_limit",
+   "kind_source_label": "cardiometabolic risk factor in the definition of MASLD, adult criteria",
+   "cohort_id": "easl-easd-easo-masld-2024:fasting-plasma-glucose",
+   "stratum_id": "adults",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "T3",
+    "row": "Metabolic risk factor=Dysglycaemia or type 2 diabetes",
+    "column": "Adult criteria",
+    "pattern": ".*orType 2 diabetes: HbA1c [^)]*\\) or fasting plasma glucose (?P<low_sign>≥)(?P<low>[0-9.]+) (?P<unit>mmol/L) \\(≥[0-9]+ mg/dl\\) or 2-h.*"
+   },
+   "stage": {
+    "name": "Type 2 diabetes",
+    "stage_kind": "disease",
+    "order": 2
+   },
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ]
+  },
+  {
+   "id": "triglycerides.easl-easd-easo-masld-2024.dl.risk-factor",
+   "measure_id": "triglycerides",
+   "kind": "decision_limit",
+   "kind_source_label": "cardiometabolic risk factor in the definition of MASLD, adult criteria",
+   "cohort_id": "easl-easd-easo-masld-2024:plasma-triglycerides",
+   "stratum_id": "adults",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "T3",
+    "row": "Metabolic risk factor=Plasma triglycerides",
+    "column": "Adult criteria",
+    "pattern": "(?P<low_sign>≥)(?P<low>[0-9.]+) (?P<unit>mmol/L) \\(>[0-9]+ mg/dl\\) or lipid-lowering treatment"
+   },
+   "reasons": [
+    "SEX_NOT_SPLIT_BY_SOURCE"
+   ]
+  },
+  {
+   "id": "hdl-cholesterol.easl-easd-easo-masld-2024.dl.risk-factor.men",
+   "measure_id": "hdl-cholesterol",
+   "kind": "decision_limit",
+   "kind_source_label": "cardiometabolic risk factor in the definition of MASLD, adult criteria",
+   "cohort_id": "easl-easd-easo-masld-2024:hdl-cholesterol",
+   "stratum_id": "men",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "T3",
+    "row": "Metabolic risk factor=HDL-cholesterol",
+    "column": "Adult criteria",
+    "pattern": "(?P<high_sign>≤)(?P<high>[0-9.]+) (?P<unit>mmol/L) \\(<[0-9]+ mg/dl\\) in men and .*"
+   }
+  },
+  {
+   "id": "hdl-cholesterol.easl-easd-easo-masld-2024.dl.risk-factor.women",
+   "measure_id": "hdl-cholesterol",
+   "kind": "decision_limit",
+   "kind_source_label": "cardiometabolic risk factor in the definition of MASLD, adult criteria",
+   "cohort_id": "easl-easd-easo-masld-2024:hdl-cholesterol",
+   "stratum_id": "women",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "T3",
+    "row": "Metabolic risk factor=HDL-cholesterol",
+    "column": "Adult criteria",
+    "pattern": ".* in men and (?P<high_sign>≤)(?P<high>[0-9.]+) (?P<unit>mmol/L) \\(<[0-9]+ mg/dl\\) in women or lipid-lowering treatment"
+   }
+  },
+  {
+   "id": "alt.easl-easd-easo-masld-2024.dl.elevated.males",
+   "measure_id": "alt",
+   "kind": "decision_limit",
+   "kind_source_label": "an individual is considered to have elevated liver enzymes",
+   "cohort_id": "easl-easd-easo-masld-2024:alt",
+   "stratum_id": "males",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "elevated liver enzymes, alanine aminotransferase (ALT), males",
+    "column": null,
+    "pattern": "alanine aminotransferase \\(ALT\\) is (?P<low_sign>>)(?P<low>[0-9]+) (?P<unit>U/L) in males and >[0-9]+ U/L in females"
+   }
+  },
+  {
+   "id": "alt.easl-easd-easo-masld-2024.dl.elevated.females",
+   "measure_id": "alt",
+   "kind": "decision_limit",
+   "kind_source_label": "an individual is considered to have elevated liver enzymes",
+   "cohort_id": "easl-easd-easo-masld-2024:alt",
+   "stratum_id": "females",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "elevated liver enzymes, alanine aminotransferase (ALT), females",
+    "column": null,
+    "pattern": "alanine aminotransferase \\(ALT\\) is >[0-9]+ U/L in males and (?P<low_sign>>)(?P<low>[0-9]+) (?P<unit>U/L) in females"
+   }
+  }
+ ],
+ "cohorts": [
+  {
+   "id": "easl-easd-easo-masld-2024:hba1c",
+   "source_id": "easl-easd-easo-masld-2024",
+   "label": "Adults, as the column 'Adult criteria' of table 3 says; no age in years is given. No specimen is named for HbA1c",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_applicable",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "not_reported",
+   "specimen": "not_reported",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "adults",
+     "sex": "all",
+     "age": {
+      "printed": {
+       "locator": {
+        "type": "html_text",
+        "page": null,
+        "table": null,
+        "row": "Cardiometabolic risk factors in the definition of MASLD",
+        "column": null,
+        "pattern": "Cardiometabolic risk factors in the definition of MASLD \\[ 2 \\] Metabolic risk factor (?P<value>[A-Za-z]+) criteria"
+       },
+       "as": "text"
+      }
+     },
+     "n": null
+    }
+   ]
+  },
+  {
+   "id": "easl-easd-easo-masld-2024:fasting-plasma-glucose",
+   "source_id": "easl-easd-easo-masld-2024",
+   "label": "Adults, as the column 'Adult criteria' of table 3 says; no age in years is given. Fasting plasma glucose",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_applicable",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "fasting",
+   "specimen": "plasma",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "adults",
+     "sex": "all",
+     "age": {
+      "printed": {
+       "locator": {
+        "type": "html_text",
+        "page": null,
+        "table": null,
+        "row": "Cardiometabolic risk factors in the definition of MASLD",
+        "column": null,
+        "pattern": "Cardiometabolic risk factors in the definition of MASLD \\[ 2 \\] Metabolic risk factor (?P<value>[A-Za-z]+) criteria"
+       },
+       "as": "text"
+      }
+     },
+     "n": null
+    }
+   ]
+  },
+  {
+   "id": "easl-easd-easo-masld-2024:plasma-triglycerides",
+   "source_id": "easl-easd-easo-masld-2024",
+   "label": "Adults, as the column 'Adult criteria' of table 3 says; no age in years is given. Plasma triglycerides; no fasting state is named",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_applicable",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "not_reported",
+   "specimen": "plasma",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "adults",
+     "sex": "all",
+     "age": {
+      "printed": {
+       "locator": {
+        "type": "html_text",
+        "page": null,
+        "table": null,
+        "row": "Cardiometabolic risk factors in the definition of MASLD",
+        "column": null,
+        "pattern": "Cardiometabolic risk factors in the definition of MASLD \\[ 2 \\] Metabolic risk factor (?P<value>[A-Za-z]+) criteria"
+       },
+       "as": "text"
+      }
+     },
+     "n": null
+    }
+   ]
+  },
+  {
+   "id": "easl-easd-easo-masld-2024:hdl-cholesterol",
+   "source_id": "easl-easd-easo-masld-2024",
+   "label": "Adults, as the column 'Adult criteria' of table 3 says; no age in years is given, men and women apart. No specimen is named for HDL cholesterol",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_applicable",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "not_reported",
+   "specimen": "not_reported",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "men",
+     "sex": "male",
+     "age": {
+      "printed": {
+       "locator": {
+        "type": "html_text",
+        "page": null,
+        "table": null,
+        "row": "Cardiometabolic risk factors in the definition of MASLD",
+        "column": null,
+        "pattern": "Cardiometabolic risk factors in the definition of MASLD \\[ 2 \\] Metabolic risk factor (?P<value>[A-Za-z]+) criteria"
+       },
+       "as": "text"
+      }
+     },
+     "n": null
+    },
+    {
+     "id": "women",
+     "sex": "female",
+     "age": {
+      "printed": {
+       "locator": {
+        "type": "html_text",
+        "page": null,
+        "table": null,
+        "row": "Cardiometabolic risk factors in the definition of MASLD",
+        "column": null,
+        "pattern": "Cardiometabolic risk factors in the definition of MASLD \\[ 2 \\] Metabolic risk factor (?P<value>[A-Za-z]+) criteria"
+       },
+       "as": "text"
+      }
+     },
+     "n": null
+    }
+   ]
+  },
+  {
+   "id": "easl-easd-easo-masld-2024:alt",
+   "source_id": "easl-easd-easo-masld-2024",
+   "label": "'An individual', males and females apart. The sentence names no age and no specimen",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_applicable",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "not_reported",
+   "specimen": "not_reported",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "males",
+     "sex": "male",
+     "age": "not_reported",
+     "n": null
+    },
+    {
+     "id": "females",
+     "sex": "female",
+     "age": "not_reported",
+     "n": null
+    }
+   ]
+  }
+ ],
+ "proofs": [
+  {
+   "what": "title of table 3 and its column 'Adult criteria'",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Cardiometabolic risk factors in the definition of MASLD",
+    "column": null,
+    "pattern": "Cardiometabolic risk factors in the definition of MASLD \\[ 2 \\] Metabolic risk factor Adult criteria"
+   }
+  },
+  {
+   "what": "it updates the guideline of 2016",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "They update the multi-society NAFLD CPG released in 2016",
+    "column": null,
+    "pattern": "They update the multi-society NAFLD CPG released in 2016"
+   }
+  },
+  {
+   "what": "lower ALT thresholds than the ones in place",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "lower thresholds than the ones currently in place have been proposed",
+    "column": null,
+    "pattern": "Notably, lower thresholds than the ones currently in place have been proposed"
+   }
+  },
+  {
+   "what": "rights",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "licensed under the Creative Commons Attribution-NonCommercial 4.0 International License",
+    "column": null,
+    "pattern": "This article is licensed under the Creative Commons Attribution-NonCommercial 4\\.0 International License \\(CC BY-NC\\)"
+   }
+  }
+ ],
+ "searches": [
+  {
+   "measure_id": "hba1c",
+   "region": "EU",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "Europe PMC, full text XML of PMC11299976, table 3",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "fasting-glucose",
+   "region": "EU",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "Europe PMC, full text XML of PMC11299976, table 3",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "triglycerides",
+   "region": "EU",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "Europe PMC, full text XML of PMC11299976, table 3",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "hdl-cholesterol",
+   "region": "EU",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "Europe PMC, full text XML of PMC11299976, table 3",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "alt",
+   "region": "EU",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "Europe PMC, full text XML of PMC11299976, section on case-finding (elevated liver enzymes)",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  }
+ ],
+ "notes": {
+  "which copy": "The guideline was published in Journal of Hepatology (DOI 10.1016/j.jhep.2024.04.031, no open full text at Europe PMC), in Obesity Facts (this file, CC BY-NC) and, as an executive summary, in Diabetologia (PMC11519095). The copy of Obesity Facts is read.",
+  "in force": "Published in 2024; it says that it updates the multi-society guideline of 2016. A search of Europe PMC by title on 2027-01-02 found no later guideline of the three societies on this subject.",
+  "origin of table 3": "Table 3 cites reference 2 of the guideline (the multi-society statement on the new names of fatty liver disease). The criteria are written here as this guideline prints them; reference 2 was not read.",
+  "people": "The column is headed 'Adult criteria' and gives no age in years: age is not_reported, because a record cannot say 'adult' without a number. One value for adults without a sex is sex all with the reason SEX_NOT_SPLIT_BY_SOURCE (DECISIONS D-26). HDL cholesterol is split into men and women. The ALT sentence says 'an individual', males and females.",
+  "specimen": "Table 3 says 'fasting plasma glucose' and 'Plasma triglycerides'. It names no specimen for HbA1c and HDL cholesterol, and the ALT sentence names none.",
+  "units": "The table prints SI units first and mg/dl in brackets, sometimes with another sign (triglycerides '≥1.7 mmol/L (>150 mg/dl)', HDL cholesterol '≤1.0 mmol/L (<39 mg/dl)'). The SI value is written. HbA1c is written twice, in mmol/mol (.ifcc) and in % (.ngsp), as the source prints both.",
+  "bands": "'39-47', '5.7-6.4' and '5.6-6.9' are bands next to '≥48', '≥6.5' and '≥7.0': both ends are inside.",
+  "treatment": "Each criterion also holds with treatment ('or lipid-lowering treatment', 'or Treatment for type 2 diabetes'): that part is not a number and is not written.",
+  "not written": "2-h plasma glucose during OGTT, body mass index, waist and blood pressure (not in the first set). Table 6 (non-invasive tests) was not read for markers of the first set.",
+  "age": "The column of table 3 is headed 'Adult criteria' and gives no age in numbers: the age of those rows is the printed word adults, read at the header (DECISIONS D-30). The ALT sentence says 'an individual', males and females, and names no age: not_reported."
+ }
+}

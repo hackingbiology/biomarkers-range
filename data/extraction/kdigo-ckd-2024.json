@@ -58,7 +58,7 @@
    "strata": [
     {
      "id": "people-with-ckd",
-     "sex": "not_reported",
+     "sex": "all",
      "age": {
       "state": "all",
       "from": null,
@@ -93,7 +93,7 @@
    "strata": [
     {
      "id": "people-with-ckd",
-     "sex": "not_reported",
+     "sex": "all",
      "age": {
       "state": "all",
       "from": null,
@@ -109,7 +109,10 @@
  ],
  "defaults": {
   "kind": "decision_limit",
-  "stratum_id": "people-with-ckd"
+  "stratum_id": "people-with-ckd",
+  "reasons": [
+   "SEX_NOT_SPLIT_BY_SOURCE"
+  ]
  },
  "rows": [
   {
@@ -395,7 +398,7 @@
   }
  ],
  "notes": {
-  "sex and age": "Tables 2 and 3 state no sex and no age. The guideline says that it is for people with CKD, both adults and children (abstract, page 18 of the file), and that 'people with CKD' includes children and adolescents (page 26): so age is all. It states no sex for the categories: sex is not_reported and the rows stop at the gate SCOPE. The guideline has sections of pediatric considerations that were not read.",
+  "sex and age": "Tables 2 and 3 state no sex and no age. The guideline says that it is for people with CKD, both adults and children (abstract, page 18 of the file), and that 'people with CKD' includes children and adolescents (page 26): so age is all. It names these people without a sex and prints one value for each category: by DECISIONS D-26 the rows say sex all with the reason SEX_NOT_SPLIT_BY_SOURCE; the words are the two proofs. The guideline has sections of pediatric considerations that were not read.",
   "specimen": "Table 2 names no specimen for GFR: not_reported. For albuminuria the guideline asks for urine ACR (page 39 of the file).",
   "stage_kind": "band_of_a_scale for every category: the program does not judge which category is a disease. The footnote of table 2 says that G1 and G2 alone do not fulfil the criteria for CKD.",
   "not written": "Table 3 also gives the categories in mg/mmol and as albumin excretion rate in mg/24 h: not written, to keep one unit for one measure.",

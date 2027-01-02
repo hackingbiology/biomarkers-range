@@ -10,7 +10,12 @@ and male, context general. A mark ``not_applicable`` typed by a person on a line
 ``--check`` writes nothing and exits 1 when data/scopes.jsonl or build/decisions.jsonl is old, or a rule is broken.
 
 A decision never changes an evidence row, joins rows of two sources, or computes a bound. No field written by an
-AI is read here. No person has signed anything until data/signoffs.jsonl says so.
+AI is read here, except a remark of the second reading (data/audits/), which can only stop a row.
+
+People review the method, not each value (DECISIONS D-29). A named person signs one exact version of the method in
+method/signoffs.jsonl. With that signature a result of the program is `selected` or `multiple_contextual`; without
+it the same result is `machine_candidate`. A change of the method makes the signature void; a change of the data
+does not.
 """
 
 import argparse
@@ -22,14 +27,21 @@ from pathlib import Path
 import brlib
 import gates
 
-REVIEW_CODES = ("REVIEW_MISSING", "REVIEW_REJECTED", "SIGNOFF_OUTDATED", "REVIEWER_NOT_LISTED")
-SIGNED_STATES = ("selected", "multiple_contextual")
+# The files that are the method: what a person signs. The rules (gates, decision table, lists), the register of
+# published methods (an approved method would change results) and the list of European countries (it decides what
+# answers the region EU). Not signed: method/reason-codes.json, which holds words only, and the code, which is
+# checked by the tests.
+METHOD_FILES = ("rules-v2.json", "partition/registry.json", "search/countries.json")
+SIGNED_STATES = ("selected", "multiple_contextual", "conditional")
 SCOPE_KEYS = ("measure_id", "kind", "region", "sex", "context")
-# the fields of an evidence row that a signature binds, beside the hash of its artifact
-SIGNED_FIELDS = ("id", "revision", "measure_id", "source_id", "kind", "form", "low", "low_included", "high", "high_included", "unit",
-                 "sex", "age", "context", "stage")
 # reasons of the gate CURRENT that label a row without stopping it
-LABEL_ONLY = ("CURRENTNESS_UNKNOWN", "SOURCE_SUPERSEDED")
+LABEL_ONLY = ("CURRENTNESS_UNKNOWN",)
+# DECISIONS D-32: the reasons of an unknown that become the conditions of a conditional answer
+CONDITIONS = ("SPECIMEN_UNKNOWN", "SEX_NOT_REPORTED", "AGE_NOT_REPORTED", "AGE_BOUND_INCLUSION_UNKNOWN", "BOUND_INCLUSION_UNKNOWN",
+              "TRACEABILITY_NOT_REPORTED", "PARTITION_NOT_DESCRIBED")
+CANDIDATE_STATES = ("machine_candidate", "conditional_candidate")
+# reasons that put a row outside the question, so that it is no part of the set of its source
+OUTSIDE = ("SEX_OTHER", "CONTEXT_OTHER", "AGE_GROUP_OTHER")
 
 
 def read_json(path, default):
@@ -63,23 +75,82 @@ def make_scopes(measures, rules, old):
     return scopes
 
 
-def set_signature(rows):
-    """For each unit, the statements of a set as decimals: two sets agree when they say the same in a shared unit."""
-    by_unit = {}
-    for row in rows:
-        stage = row["stage"]
-        low = brlib.D(row["low"]) if row["low"] is not None else None
-        high = brlib.D(row["high"]) if row["high"] is not None else None
-        statement = (row["sex"], gates.band(row), (stage["name"], stage["order"]) if stage else None, row["form"],
-                     low, row["low_included"], high, row["high_included"])
-        by_unit.setdefault(row["unit"], set()).add(statement)
-    return by_unit
+def decimals(text):
+    return len(text.split(".")[1]) if "." in text else 0
 
 
-def sets_agree(a, b):
-    first, second = set_signature(a), set_signature(b)
-    shared = set(first) & set(second)
-    return bool(shared) and all(first[unit] == second[unit] for unit in shared)
+def same_value(a, b, measure, ctx):
+    """Do two printed bounds say the same? Each is (text, unit), or None for a side that is not there.
+
+    Equal as decimals in the same unit; or, through a stored factor, equal when one is turned into the unit of the
+    other and rounded to the figures that the other prints (5.6 mmol/L and 100 mg/dL of glucose). None: no factor.
+    """
+    if a is None or b is None:
+        return a is None and b is None
+    for (value, unit), (other, target) in ((a, b), (b, a)):
+        turned = gates.convert(value, unit, target, measure, ctx)
+        if turned is None:
+            return None
+        if turned == brlib.D(other) or turned.quantize(brlib.D(1).scaleb(-decimals(other))) == brlib.D(other):
+            return True
+    return False
+
+
+def side(row, name):
+    return (row[name], row["unit"]) if row[name] is not None else None
+
+
+def compare_bands(a, b, measure, ctx):
+    """Two rows that are not steps of a scale and fit the same people: agree, sign, differ, or None when units have no factor."""
+    low, high = same_value(side(a, "low"), side(b, "low"), measure, ctx), same_value(side(a, "high"), side(b, "high"), measure, ctx)
+    if low is None or high is None:
+        return None
+    if not (low and high):
+        return "differ"
+    flags = all(a[f] == b[f] or None in (a[f], b[f]) for f in ("low_included", "high_included"))
+    return "agree" if flags else "by_hand"
+
+
+def compare_scales(a_rows, b_rows, measure, ctx):
+    """Steps of a scale are compared as scales: the cut points of one beside those of the other."""
+    def cuts(rows):
+        return [side(row, name) for row in rows for name in ("low", "high") if row[name] is not None]
+
+    def found_in(cut, others):
+        answers = [same_value(cut, other, measure, ctx) for other in others]
+        return None if answers and all(answer is None for answer in answers) else any(answers)
+    first, second = cuts(a_rows), cuts(b_rows)
+    a_in_b, b_in_a = [found_in(c, second) for c in first], [found_in(c, first) for c in second]
+    if None in a_in_b or None in b_in_a:
+        return None
+    if all(a_in_b) and all(b_in_a):
+        flags = {(str(brlib.D(r[n])), r[f"{n}_included"]) for r in a_rows for n in ("low", "high") if r[n] is not None and r["unit"] == b_rows[0]["unit"]}
+        other = {(str(brlib.D(r[n])), r[f"{n}_included"]) for r in b_rows for n in ("low", "high") if r[n] is not None}
+        values = {v for v, _ in flags} & {v for v, _ in other}
+        return "agree" if {f for f in flags if f[0] in values} == {f for f in other if f[0] in values} else "by_hand"
+    # one scale has a step more, or writes a band with another end (6.4 beside "below 6.5"): a person must look
+    return "by_hand" if any(a_in_b) or any(b_in_a) else "differ"
+
+
+def compare_sets(a_rows, b_rows, measure, ctx):
+    """Like with like (DECISIONS D-32): rows for the same situation, a sex and ages that meet, units with a stored factor.
+
+    agree, differ, by_hand (they differ only by a step or by how a sign or an end is written), or not_comparable.
+    """
+    found = []
+    for a in a_rows:
+        for b in b_rows:
+            like = gates.situation(a, ctx)[0] == gates.situation(b, ctx)[0] and gates.sexes_meet(a, b) and gates.bands_overlap(gates.band(a), gates.band(b))
+            if like and a["stage"] is None and b["stage"] is None:
+                found.append(compare_bands(a, b, measure, ctx))
+    staged = [[row for row in rows if row["stage"] is not None] for rows in (a_rows, b_rows)]
+    if staged[0] and staged[1]:
+        for unit in sorted({row["unit"] for row in staged[0]}):
+            found.append(compare_scales([r for r in staged[0] if r["unit"] == unit], staged[1], measure, ctx))
+    found = [answer for answer in found if answer is not None]
+    if not found:
+        return "not_comparable"
+    return "differ" if "differ" in found else "by_hand" if "by_hand" in found else "agree"
 
 
 def stated_context(rows, ctx):
@@ -103,8 +174,12 @@ def contexts_differ(sets, ctx):
 
 
 def age_coverage(rows):
-    """The ages in years that the rows cover, merged. `to` null means no upper limit."""
-    bands = sorted(((b[0] if b[0] is not None else brlib.D(0), b[2]) for b in map(gates.band, rows)),
+    """The ages in years that the rows cover, merged. `to` null means no upper limit.
+
+    A row whose age is a printed word (adults) gives no years: the caveat AGE_ADULTS_AS_PRINTED says it instead.
+    """
+    numbered = [row for row in rows if row["age"]["state"] in ("stated", "all")]
+    bands = sorted(((b[0] if b[0] is not None else brlib.D(0), b[2]) for b in map(gates.band, numbered)),
                    key=lambda b: (b[0], b[1] is None, b[1] or 0))
     merged = []
     for start, end in bands:
@@ -123,30 +198,42 @@ def text(number):
     return f"{whole:f}" if rounded == whole else f"{rounded.normalize():f}"
 
 
-def evidence_digest(row, artifacts):
-    """The hash of what a signature must cover in one evidence row: the numbers, for whom, and the file they were found in."""
-    artifact = artifacts.get(row["artifact_id"])
-    body = {key: row[key] for key in SIGNED_FIELDS}
-    body["artifact_sha256"] = artifact["sha256"] if artifact else None
-    line = json.dumps(body, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
-    return hashlib.sha256(line.encode("utf-8")).hexdigest()
+def method_sha256(root):
+    """The hash of the method: one line for each file of METHOD_FILES with its own hash."""
+    lines = []
+    for name in METHOD_FILES:
+        path = method_file(root, name)
+        lines.append(f"{name} {brlib.sha256_file(path) if path.exists() else 'absent'}\n")
+    return hashlib.sha256("".join(lines).encode("utf-8")).hexdigest()
 
 
-def content_sha256(decision, ctx):
-    """The hash that a signoff must carry.
+def method_review(root):
+    """Gate REVIEW: did a listed person sign exactly this version of the method?
 
-    It covers the record as it is before any signature, without content_sha256 and signoff, and the digest of the
-    evidence row of each candidate. So a bound that is edited without a new revision also ends a signature.
+    Gives {"state", "signoff", "reasons", "method_sha256"}. state is signed, rejected, outdated, not_listed or
+    not_signed. Only `signed` turns a result of the program into selected or multiple_contextual.
     """
-    body = {k: v for k, v in decision.items() if k not in ("content_sha256", "signoff")}
-    if body["state"] in SIGNED_STATES:
-        body["state"], body["pending_state"] = "machine_candidate", body["state"]
-    body["reasons"] = [code for code in body["reasons"] if code not in REVIEW_CODES]
-    if body["state"] == "machine_candidate":
-        body["reasons"].append("REVIEW_MISSING")
-    body["evidence"] = {c["evidence_id"]: evidence_digest(ctx["evidence"][c["evidence_id"]], ctx["artifacts"]) for c in decision["candidates"]}
-    line = json.dumps(body, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
-    return hashlib.sha256(line.encode("utf-8")).hexdigest()
+    root = Path(root)
+    current = method_sha256(root)
+    signoffs = brlib.read_jsonl(root / "method" / "signoffs.jsonl")
+    for signoff in signoffs:
+        faults = brlib.errors(signoff, "signoff")
+        if faults:
+            raise SystemExit(f"decide: method/signoffs.jsonl: {faults[0]}")
+    reviewers = {r["name"] if isinstance(r, dict) else r for r in read_json(method_file(root, "reviewers.json"), [])}
+    same = sorted((s for s in signoffs if s["method_sha256"] == current), key=lambda s: s["day"])
+    found = {"state": "not_signed", "signoff": None, "reasons": ["METHOD_NOT_SIGNED"], "method_sha256": current}
+    rejected = [s for s in same if s["verdict"] == "rejected"]
+    listed = [s for s in same if s["verdict"] == "approved" and s["reviewer"] in reviewers]
+    if rejected:
+        found.update(state="rejected", signoff=rejected[-1], reasons=["METHOD_REJECTED"])
+    elif listed:
+        found.update(state="signed", signoff=listed[-1], reasons=[])
+    elif same:
+        found.update(state="not_listed", reasons=["METHOD_NOT_SIGNED", "REVIEWER_NOT_LISTED"])
+    elif signoffs:
+        found.update(state="outdated", reasons=["METHOD_NOT_SIGNED", "METHOD_SIGNOFF_OUTDATED"])
+    return found
 
 
 def why_nothing(candidates, rows):
@@ -158,7 +245,7 @@ def why_nothing(candidates, rows):
     """
     if not rows:
         return ["NO_EVIDENCE_FOR_MEASURE"]
-    in_play = [c for c in candidates if c["gates"]["KIND"] == "pass" and "SEX_OTHER" not in c["reasons"]]
+    in_play = [c for c in candidates if c["gates"]["KIND"] == "pass" and not set(c["reasons"]) & {"SEX_OTHER", "AGE_GROUP_OTHER"}]
     if not in_play:
         return ["NO_EVIDENCE_OF_KIND"]
 
@@ -180,58 +267,73 @@ def why_nothing(candidates, rows):
 
 
 def eligible_sets(rows, scope, ctx):
-    """(candidates by evidence id, eligible sets by source id). A set is the rows of one source for the scope, whole."""
+    """(candidates by evidence id, full sets by source id, conditional sets by source id).
+
+    A set is the rows of one source for the scope, whole. Full: every row passes every gate. Conditional (DECISIONS
+    D-32): no gate fails, kind and proof pass, and some gate answers unknown. A fail, or a number not found in the
+    original, stops the set.
+    """
     candidates = {}
     members = {}
     for row in rows:
         answers, reasons = gates.evaluate(row, scope, ctx)
         candidates[row["id"]] = {"evidence_id": row["id"], "revision": row["revision"], "disposition": "excluded",
                                  "gates": {**answers, "PARTITION": "not_applicable"}, "reasons": reasons}
-        if answers["KIND"] == "pass" and "SEX_OTHER" not in reasons and "CONTEXT_OTHER" not in reasons:
+        if answers["KIND"] == "pass" and not set(reasons) & set(OUTSIDE):
             members.setdefault(row["source_id"], []).append(row)
-    eligible = {}
+    full, conditional = {}, {}
     for source_id in sorted(members):
         own = [candidates[row["id"]] for row in members[source_id]]
-        passing = [c for c in own if all(c["gates"][g] == "pass" for g in gates.ROW_GATES if g != "CURRENT")]
-        if len(passing) < len(own):
-            # a set is taken whole: the rows that pass wait for the others of their source
-            for candidate in passing:
-                candidate["gates"]["PARTITION"] = "unknown"
-                candidate["reasons"].append("SET_NOT_WHOLE")
+
+        def stopped(candidate):
+            answers = candidate["gates"]
+            return "fail" in answers.values() or answers["PROVENANCE"] != "pass"
+        if any(stopped(c) for c in own):
+            # a set is taken whole: the rows that could answer wait for the others of their source
+            for candidate in own:
+                if not stopped(candidate):
+                    candidate["gates"]["PARTITION"] = "unknown"
+                    candidate["reasons"].append("SET_NOT_WHOLE")
             continue
         answer, reasons = gates.partition(members[source_id], scope, ctx)
         for candidate in own:
             candidate["gates"]["PARTITION"] = answer
             candidate["reasons"] += [code for code in reasons if code not in candidate["reasons"]]
-        if answer == "pass" and not any("SOURCE_RETRACTED" in c["reasons"] for c in own):
-            eligible[source_id] = members[source_id]
-    return candidates, eligible
+        if answer == "fail":
+            continue
+        whole = all(c["gates"][g] == "pass" for c in own for g in gates.MUST_PASS)
+        (full if whole else conditional)[source_id] = members[source_id]
+    return candidates, full, conditional
 
 
 def in_force_first(eligible, candidates):
-    """Sets of a source in force when there is one; else all, with the caveat that says so."""
-    def state(source_id):
-        answers = {candidates[row["id"]]["gates"]["CURRENT"] for row in eligible[source_id]}
-        return "pass" if answers == {"pass"} else "fail" if "fail" in answers else "unknown"
-    states = {source_id: state(source_id) for source_id in eligible}
-    if not eligible or "pass" in states.values():
-        return {s: rows for s, rows in eligible.items() if states[s] == "pass"}, []
-    caveats = [code for answer, code in (("fail", "OLDER_VERSION"), ("unknown", "CURRENTNESS_UNKNOWN")) if answer in states.values()]
-    return eligible, caveats
+    """Sets of a source in force when there is one; else those of which we do not know, with the caveat that says so."""
+    def in_force(source_id):
+        return all(candidates[row["id"]]["gates"]["CURRENT"] == "pass" for row in eligible[source_id])
+    known = {s: rows for s, rows in eligible.items() if in_force(s)}
+    if known or not eligible:
+        return known, []
+    return eligible, ["CURRENTNESS_UNKNOWN"]
 
 
-def conflict(kept, ctx, runs):
+def conflict(kept, ctx, runs, measure):
     """CONFLICT for the eligible sets: (state, pending_state, reason codes, chosen source ids)."""
     source_ids = sorted(kept)
     sets = [kept[s] for s in source_ids]
-    agree = all(sets_agree(sets[0], other) for other in sets[1:])
+    answers = {compare_sets(sets[0], other, measure, ctx) for other in sets[1:]}
     clusters = {ctx["sources"][s]["independence_cluster"] for s in source_ids}
-    if agree:
+    if answers <= {"agree"}:
         code = "ONLY_ELIGIBLE_CLUSTER" if len(clusters) == 1 else "SOURCES_AGREE"
+        situations = {gates.situation(row, ctx) for row in sets[0]}
+        if len(situations) > 1:
+            # DECISIONS D-33: one source, different values by situation: the whole set, never one of them alone
+            return "machine_candidate", "multiple_contextual", [code, "VALUES_BY_SITUATION"], source_ids[:1]
         return "machine_candidate", "selected", [code], source_ids[:1]
     if len(clusters) == len(source_ids) and contexts_differ(sets, ctx):
         return "machine_candidate", "multiple_contextual", ["DIFFERENT_STATED_CONTEXT"], source_ids
     reasons = ["SOURCES_DIFFER_NO_APPROVED_METHOD"]
+    if "differ" not in answers:
+        reasons.append("SOURCES_DIFFER_BY_STEP_OR_SIGN" if "by_hand" in answers else "SOURCES_NOT_COMPARABLE")
     if runs and all("METHOD_INPUTS_MISSING" in run["reasons"] for run in runs):
         reasons.append("METHOD_INPUTS_MISSING")
     return "conflict", None, reasons, []
@@ -244,56 +346,62 @@ def runs_of(kept, runs):
 
 
 def decide_scope(line, rows, ctx, rules, runs):
-    """The decision record for one line of scopes.jsonl, before any signoff."""
+    """The decision record for one line of scopes.jsonl, before the gate REVIEW."""
     scope = {k: line[k] for k in SCOPE_KEYS}
     decision = {"id": decision_id(scope), "scope": scope, "rules_version": rules["version"], "rules_sha256": rules["sha256"],
                 "state": "insufficient_evidence", "pending_state": None, "candidates": [], "selected_evidence_ids": [],
-                "selected_source_ids": [], "age_coverage": [], "run_ids": [], "reasons": [], "caveats": [],
-                "content_sha256": "", "signoff": None}
+                "selected_source_ids": [], "age_coverage": [], "run_ids": [], "reasons": [], "caveats": [], "signoff": None}
     if "not_applicable" in line:
         decision.update(state="not_applicable", reasons=[line["not_applicable"]])
         return decision
-    candidates, eligible = eligible_sets(rows, scope, ctx)
-    kept, caveats = in_force_first(eligible, candidates)
+    candidates, full, conditional = eligible_sets(rows, scope, ctx)
     decision["candidates"] = [candidates[row["id"]] for row in rows]
+    # DECISIONS D-32: a full answer always comes before a conditional one
+    kept, caveats = in_force_first(full, candidates)
+    whole = bool(kept)
+    if not kept:
+        kept, caveats = in_force_first(conditional, candidates)
     if not kept:
         decision["reasons"] = why_nothing(decision["candidates"], rows)
         return decision
     used = runs_of(kept, runs)
-    state, pending, reasons, chosen = conflict(kept, ctx, used)
+    state, pending, reasons, chosen = conflict(kept, ctx, used, ctx["measures"][scope["measure_id"]])
+    if state == "machine_candidate" and not whole:
+        state, pending = "conditional_candidate", "conditional"
+    carried = []
     for source_id, members in kept.items():
         for row in members:
             candidate = candidates[row["id"]]
             candidate["disposition"] = "selected" if source_id in chosen else "alternative"
-            candidate["reasons"] += [code for code in reasons if code not in candidate["reasons"]]
+            own = gates.caveats(row, ctx)
+            candidate["reasons"] += [code for code in reasons + own if code not in candidate["reasons"]]
+            carried += [code for code in own if code not in carried]
     selected = [row for source_id in chosen for row in kept[source_id]]
+    # the conditions of a conditional answer: what the chosen rows leave unknown, in the order of the gates
+    conditions = []
+    for row in selected if not whole else []:
+        conditions += [code for code in candidates[row["id"]]["reasons"] if code in CONDITIONS and code not in conditions]
+    if len({gates.situation(row, ctx) for row in selected}) == 1 and selected and gates.situation(selected[0], ctx)[0]:
+        carried.append("SITUATION_AS_PRINTED")
+    caveats = conditions + sorted(carried) + caveats
     decision.update(state=state, pending_state=pending, run_ids=sorted(run["id"] for run in used),
                     selected_evidence_ids=sorted(row["id"] for row in selected), selected_source_ids=chosen,
                     age_coverage=age_coverage(selected) if selected else [],
-                    reasons=reasons + (["REVIEW_MISSING"] if state == "machine_candidate" else []), caveats=caveats)
-    if selected and decision["age_coverage"] != [{"from": "0", "to": None}]:
+                    reasons=reasons, caveats=caveats)
+    if decision["age_coverage"] and decision["age_coverage"] != [{"from": "0", "to": None}]:
         decision["caveats"] = caveats + ["AGE_COVERAGE_PARTIAL"]
     return decision
 
 
-def apply_signoff(decision, signoffs, reviewers):
-    """REVIEW: a listed person signed exactly this content. Anything else leaves the state as the program found it."""
-    mine = [s for s in signoffs if s["decision_id"] == decision["id"]]
-    same = sorted((s for s in mine if s["content_sha256"] == decision["content_sha256"]), key=lambda s: (s["verdict"] != "rejected", s["day"]))
-    if mine and not same:
-        decision["reasons"].append("SIGNOFF_OUTDATED")
-    if not same or decision["state"] != "machine_candidate":
+def apply_review(decision, review):
+    """REVIEW: a result of the program is selected, multiple_contextual or conditional only when the method is signed."""
+    if decision["state"] not in CANDIDATE_STATES:
         return
-    signoff = same[0] if same[0]["verdict"] == "rejected" else same[-1]
-    if signoff["reviewer"] not in reviewers:
-        decision["reasons"].append("REVIEWER_NOT_LISTED")
-        return
-    decision["signoff"] = signoff
-    decision["reasons"].remove("REVIEW_MISSING")
-    if signoff["verdict"] == "rejected":
-        decision["reasons"].append("REVIEW_REJECTED")
-        return
-    decision["state"], decision["pending_state"] = decision["pending_state"], None
+    decision["reasons"] += review["reasons"]
+    if review["state"] == "rejected":
+        decision["signoff"] = review["signoff"]
+    if review["state"] == "signed":
+        decision["state"], decision["pending_state"], decision["signoff"] = decision["pending_state"], None, review["signoff"]
 
 
 def decide(data=None, ctx=None):
@@ -308,8 +416,7 @@ def decide(data=None, ctx=None):
     approved = [m["id"] for m in methods if isinstance(m, dict) and m.get("approved")]
     if approved:
         raise SystemExit(f"decide: method {approved[0]} is approved, and rules {rules['version']} do not say how a run settles a difference")
-    reviewers = {r["name"] if isinstance(r, dict) else r for r in read_json(method_file(root, "reviewers.json"), [])}
-    signoffs = brlib.load("signoffs", data)
+    review = method_review(root)
     runs = brlib.read_jsonl(root / "build" / "runs.jsonl")
     by_measure = {}
     for row in ctx["evidence"].values():
@@ -318,20 +425,19 @@ def decide(data=None, ctx=None):
     for line in brlib.load("scopes", data):
         rows = sorted(by_measure.get(line["measure_id"], []), key=lambda row: row["id"])
         decision = decide_scope(line, rows, ctx, rules, runs)
-        decision["content_sha256"] = content_sha256(decision, ctx)
-        apply_signoff(decision, signoffs, reviewers)
+        apply_review(decision, review)
         decisions.append(decision)
     return decisions
 
 
 def problems(decisions, data):
-    """Broken rules in the decisions: schema, a candidate without a reason, a signed state without a signature, an unknown code."""
+    """Broken rules in the decisions: schema, a candidate without a reason, a signed state without a signed method, an unknown code."""
     known = read_json(method_file(Path(data).parent, "reason-codes.json"), {})
     found = []
     for decision in decisions:
         found += [f"{decision['id']}: {message}" for message in brlib.errors(decision, "decision")]
         if decision["state"] in SIGNED_STATES and not decision["signoff"]:
-            found.append(f"{decision['id']}: state {decision['state']} without a signoff")
+            found.append(f"{decision['id']}: state {decision['state']} without a signed method")
         if decision["state"] == "not_evaluated":
             found.append(f"{decision['id']}: not evaluated")
         codes = set(decision["reasons"] + decision["caveats"])
@@ -372,8 +478,6 @@ def main():
     scopes = make_scopes(brlib.load("measures", data), rules, brlib.read_jsonl(scopes_path))
     if args.scopes:
         brlib.write_jsonl(scopes_path, scopes, brlib.KINDS["scopes"][0])
-        if not (data / "signoffs.jsonl").exists():
-            brlib.write_jsonl(data / "signoffs.jsonl", [], brlib.KINDS["signoffs"][0])
         marked = sum(1 for scope in scopes if "not_applicable" in scope)
         print(f"decide: {len(scopes)} scopes in {scopes_path}, {marked} marked not_applicable")
         return 0

@@ -17,7 +17,7 @@
  ],
  "properties": {
   "schema_version": {
-   "const": 1
+   "const": 5
   },
   "release": {
    "type": "string",
@@ -28,7 +28,7 @@
    "minLength": 1
   },
   "notice": {
-   "const": "Not medical advice. A row says machine_verified when only a program checked it, and human_approved only when a person signed."
+   "const": "Not medical advice. Found and checked by a program in the original document. People review the method, not each value. A row says method_approved when a named person signed the version of the method that made it."
   },
   "loinc_notice": {
    "type": "string",
@@ -161,6 +161,7 @@
     "age_from_included",
     "age_to",
     "age_to_included",
+    "age_words",
     "low",
     "low_included",
     "high",
@@ -169,6 +170,7 @@
     "ucum",
     "population",
     "method",
+    "specimen",
     "context",
     "stage",
     "stated_by",
@@ -185,7 +187,9 @@
     "decision_state",
     "review_state",
     "signed_by",
-    "reasons"
+    "reasons",
+    "caveats",
+    "caveat_words"
    ],
    "properties": {
     "id": {
@@ -239,7 +243,7 @@
       "M",
       null
      ],
-     "description": "Null: the source says that the value holds for both."
+     "description": "F or M: the sex of the question that the row answers. Null: a row without a decision whose source says that the value holds for both."
     },
     "age_from": {
      "type": [
@@ -266,6 +270,15 @@
       "boolean",
       "null"
      ]
+    },
+    "age_words": {
+     "enum": [
+      "adults",
+      "children",
+      "older_persons",
+      null
+     ],
+     "description": "The age as the document prints it in words, when it gives no number (DECISIONS D-30). Then the age limits are null, and the software that reads this file decides from which age it treats somebody as an adult, and says so. Null when the age is in numbers or the value holds for all ages."
     },
     "low": {
      "type": [
@@ -317,6 +330,15 @@
      "minLength": 1,
      "description": "Assay or platform when the value is tied to one."
     },
+    "specimen": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "minLength": 1,
+     "maxLength": 200,
+     "description": "The material measured, as the source states it (serum, plasma, whole blood, urine). Null when it does not say. Rows of one answer by situation may differ only here."
+    },
     "context": {
      "type": "array",
      "items": {
@@ -325,7 +347,8 @@
       "required": [
        "type",
        "code",
-       "words"
+       "words",
+       "negated"
       ],
       "properties": {
        "type": {
@@ -339,6 +362,10 @@
        "words": {
         "type": "string",
         "minLength": 1
+       },
+       "negated": {
+        "type": "boolean",
+        "description": "True: the value is printed for people without this (not pregnant)."
        }
       }
      }
@@ -422,16 +449,16 @@
       "url",
       "retrieved_at"
      ],
-     "description": "The five fields that terminology.Source of biohack.it takes.",
+     "description": "The five fields that terminology.Source of biohack.it takes. A title and a version are given whole, as the document prints them, up to 500 and 200 characters: they are never cut here.",
      "properties": {
       "name": {
        "type": "string",
        "minLength": 1,
-       "maxLength": 200
+       "maxLength": 500
       },
       "version": {
        "type": "string",
-       "maxLength": 64
+       "maxLength": 200
       },
       "licence": {
        "type": "string",
@@ -478,8 +505,7 @@
     },
     "evidence_status": {
      "enum": [
-      "machine_verified",
-      "human_reviewed"
+      "machine_verified"
      ]
     },
     "decision_id": {
@@ -493,25 +519,29 @@
     "decision_state": {
      "enum": [
       "machine_candidate",
+      "conditional_candidate",
       "selected",
       "multiple_contextual",
+      "conditional",
       "conflict",
       null
-     ]
+     ],
+     "description": "conditional_candidate and conditional: the document leaves something unsaid (for which people, which ages, which material, whether a limit is inside). The value is given with that condition in caveats and caveat_words, and nothing is filled in: a null age, or the sex of the question, then does not mean all ages or both sexes."
     },
     "review_state": {
      "enum": [
       "machine_verified",
-      "human_approved"
+      "method_approved"
      ],
-     "description": "human_approved only when a person signed: the decision, or for a side-by-side row the evidence itself."
+     "description": "machine_verified: found and checked by a program. method_approved: the same, and a named person signed the version of the method that made the decision. No person reviews a single value."
     },
     "signed_by": {
      "type": [
       "string",
       "null"
      ],
-     "minLength": 1
+     "minLength": 1,
+     "description": "The person who signed the method, when review_state is method_approved."
     },
     "reasons": {
      "type": "array",
@@ -519,6 +549,22 @@
       "type": "string",
       "pattern": "^[A-Z][A-Z0-9_]*$"
      }
+    },
+    "caveats": {
+     "description": "What must be said beside the value: codes of the decision (the source names its people without a sex; the guideline does not state the specimen; the ages are covered in part). Empty for a row without a decision.",
+     "type": "array",
+     "items": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9_]*$"
+     }
+    },
+    "caveat_words": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     },
+     "description": "The caveats in words, one sentence for each code of caveats, in the same order. They are shown beside the value."
     }
    }
   }

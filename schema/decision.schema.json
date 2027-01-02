@@ -19,7 +19,6 @@
   "run_ids",
   "reasons",
   "caveats",
-  "content_sha256",
   "signoff"
  ],
  "properties": {
@@ -46,19 +45,22 @@
     "conflict",
     "not_applicable",
     "machine_candidate",
+    "conditional_candidate",
     "selected",
     "multiple_contextual",
+    "conditional",
     "withdrawn"
    ],
-   "description": "machine_candidate: every gate that a program can check passes, no person has signed. selected and multiple_contextual exist only with a signoff."
+   "description": "machine_candidate: every gate that a program can check passes, and no person has signed the method. selected and multiple_contextual: the same result, made by a program, with a method that a named person signed (DECISIONS D-29). No person reviews a single value. conditional_candidate: no gate fails, the number was found in the original, and some gate answers unknown; the answer carries each condition (DECISIONS D-32). conditional: the same, made with a signed method; it never becomes selected."
   },
   "pending_state": {
    "enum": [
     "selected",
     "multiple_contextual",
+    "conditional",
     null
    ],
-   "description": "Set only when state is machine_candidate."
+   "description": "Set only when state is machine_candidate or conditional_candidate."
   },
   "candidates": {
    "type": "array",
@@ -231,11 +233,6 @@
     "pattern": "^[A-Z][A-Z0-9_]*$"
    }
   },
-  "content_sha256": {
-   "type": "string",
-   "pattern": "^[0-9a-f]{64}$",
-   "description": "Hash of this record without content_sha256 and signoff. A signoff must carry the same hash."
-  },
   "signoff": {
    "anyOf": [
     {
@@ -244,7 +241,8 @@
     {
      "$ref": "#/$defs/signoff"
     }
-   ]
+   ],
+   "description": "The signature on the method that this decision was made with, copied from method/signoffs.jsonl; null while the method is not signed."
   }
  },
  "$defs": {
@@ -297,24 +295,16 @@
    "type": "object",
    "additionalProperties": false,
    "required": [
-    "decision_id",
-    "content_sha256",
     "reviewer",
     "role",
     "day",
+    "rules_version",
+    "method_sha256",
     "verdict",
     "note"
    ],
-   "description": "A person signs one exact content of one decision. One line of data/signoffs.jsonl. When the content changes the signature no longer applies.",
+   "description": "A named person signs one exact version of the method, not a value. One line of method/signoffs.jsonl. When the method changes the signature no longer applies.",
    "properties": {
-    "decision_id": {
-     "type": "string",
-     "pattern": "^[a-z0-9][a-z0-9._:@-]*$"
-    },
-    "content_sha256": {
-     "type": "string",
-     "pattern": "^[0-9a-f]{64}$"
-    },
     "reviewer": {
      "type": "string",
      "minLength": 1
@@ -326,6 +316,15 @@
     "day": {
      "type": "string",
      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "rules_version": {
+     "type": "string",
+     "minLength": 1
+    },
+    "method_sha256": {
+     "type": "string",
+     "pattern": "^[0-9a-f]{64}$",
+     "description": "Hash of the files that are the method: see scripts/decide.py, METHOD_FILES."
     },
     "verdict": {
      "enum": [

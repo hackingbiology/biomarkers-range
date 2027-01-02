@@ -1,0 +1,321 @@
+{
+ "source_id": "uspstf-prediabetes-2021",
+ "artifact_id": "uspstf-prediabetes-2021@de3ba22b8ead",
+ "artifact": {
+  "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-for-prediabetes-and-type-2-diabetes",
+  "mirror_url": null,
+  "format": "html",
+  "stable": false,
+  "version_label": "Final Recommendation Statement, August 24, 2021"
+ },
+ "source": {
+  "id": "uspstf-prediabetes-2021",
+  "title": "Prediabetes and Type 2 Diabetes: Screening. Final Recommendation Statement",
+  "issuer": "US Preventive Services Task Force",
+  "type": "guideline",
+  "voice": "official",
+  "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-for-prediabetes-and-type-2-diabetes",
+  "doi": null,
+  "pmid": null,
+  "published": "2021-08-24",
+  "status": "in_force",
+  "superseded_by": null,
+  "issuer_region": "US",
+  "countries_of_collection": [],
+  "jurisdiction": [],
+  "independence_cluster": "uspstf-prediabetes-2021",
+  "relations": [],
+  "rights": {
+   "licence": "unknown",
+   "redistribution": "facts_and_locator",
+   "quote_allowed": false,
+   "terms_url": null,
+   "checked_on": "2027-01-02"
+  },
+  "disclosures": null,
+  "registry_id": null
+ },
+ "cohorts": [
+  {
+   "id": "uspstf-prediabetes-2021:fasting-plasma-glucose",
+   "source_id": "uspstf-prediabetes-2021",
+   "label": "The people the recommendation applies to: nonpregnant adults aged 35 to 70 years seen in primary care settings who have overweight or obesity and no symptoms of diabetes. The limits stand in the section Screening Tests, which names no other people. Fasting plasma glucose",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_applicable",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "fasting",
+   "specimen": "plasma",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "adults-35-70",
+     "sex": "all",
+     "age": {
+      "state": "stated",
+      "from": {
+       "locator": {
+        "type": "html_text",
+        "page": null,
+        "table": null,
+        "row": "nonpregnant adults aged",
+        "column": null,
+        "pattern": "applies to nonpregnant adults aged (?P<value>[0-9]+) to [0-9]+ years"
+       },
+       "as": "text"
+      },
+      "from_included": true,
+      "to": {
+       "locator": {
+        "type": "html_text",
+        "page": null,
+        "table": null,
+        "row": "nonpregnant adults aged",
+        "column": null,
+        "pattern": "applies to nonpregnant adults aged [0-9]+ to (?P<value>[0-9]+) years"
+       },
+       "as": "text"
+      },
+      "to_included": true,
+      "unit": "years"
+     },
+     "n": null
+    }
+   ]
+  },
+  {
+   "id": "uspstf-prediabetes-2021:hba1c",
+   "source_id": "uspstf-prediabetes-2021",
+   "label": "The people the recommendation applies to: nonpregnant adults aged 35 to 70 years seen in primary care settings who have overweight or obesity and no symptoms of diabetes. The limits stand in the section Screening Tests, which names no other people. No specimen is named for HbA1c",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_applicable",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "not_reported",
+   "specimen": "not_reported",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "adults-35-70",
+     "sex": "all",
+     "age": {
+      "state": "stated",
+      "from": {
+       "locator": {
+        "type": "html_text",
+        "page": null,
+        "table": null,
+        "row": "nonpregnant adults aged",
+        "column": null,
+        "pattern": "applies to nonpregnant adults aged (?P<value>[0-9]+) to [0-9]+ years"
+       },
+       "as": "text"
+      },
+      "from_included": true,
+      "to": {
+       "locator": {
+        "type": "html_text",
+        "page": null,
+        "table": null,
+        "row": "nonpregnant adults aged",
+        "column": null,
+        "pattern": "applies to nonpregnant adults aged [0-9]+ to (?P<value>[0-9]+) years"
+       },
+       "as": "text"
+      },
+      "to_included": true,
+      "unit": "years"
+     },
+     "n": null
+    }
+   ]
+  }
+ ],
+ "defaults": {
+  "kind": "decision_limit",
+  "stratum_id": "adults-35-70",
+  "reasons": [
+   "SEX_NOT_SPLIT_BY_SOURCE"
+  ],
+  "context": [
+   {
+    "type": "pregnancy",
+    "code": "pregnant",
+    "words": "nonpregnant adults",
+    "negated": true
+   },
+   {
+    "type": "condition",
+    "code": "overweight-or-obesity",
+    "words": "who have overweight or obesity and no symptoms of diabetes, seen in primary care settings",
+    "negated": false
+   }
+  ]
+ },
+ "rows": [
+  {
+   "id": "fasting-glucose.uspstf-prediabetes-2021.dl.prediabetes",
+   "measure_id": "fasting-glucose",
+   "cohort_id": "uspstf-prediabetes-2021:fasting-plasma-glucose",
+   "kind_source_label": "consistent with prediabetes",
+   "stage": {
+    "name": "Prediabetes",
+    "stage_kind": "band_of_a_scale",
+    "order": 1
+   },
+   "low_included": true,
+   "high_included": true,
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "fasting plasma glucose level, prediabetes",
+    "column": "Screening Tests",
+    "pattern": "Screening Tests .{0,400}?type 2 diabetes\\. A fasting plasma glucose level of (?P<low>[0-9.]+) to (?P<high>[0-9.]+) (?P<unit>mg/dL) \\("
+   }
+  },
+  {
+   "id": "fasting-glucose.uspstf-prediabetes-2021.dl.diabetes",
+   "measure_id": "fasting-glucose",
+   "cohort_id": "uspstf-prediabetes-2021:fasting-plasma-glucose",
+   "kind_source_label": "consistent with the diagnosis of type 2 diabetes",
+   "stage": {
+    "name": "Type 2 diabetes",
+    "stage_kind": "disease",
+    "order": 2
+   },
+   "sign_map": {
+    "or greater": "≥"
+   },
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "fasting plasma glucose level, diabetes",
+    "column": "Screening Tests",
+    "pattern": "Screening Tests .{0,200}?A fasting plasma glucose level of (?P<low>[0-9.]+) (?P<unit>mg/dL) \\([0-9.]+ mmol/L\\) (?P<low_sign>or greater), an HbA 1c level"
+   }
+  },
+  {
+   "id": "hba1c.uspstf-prediabetes-2021.dl.prediabetes",
+   "measure_id": "hba1c",
+   "cohort_id": "uspstf-prediabetes-2021:hba1c",
+   "kind_source_label": "consistent with prediabetes",
+   "stage": {
+    "name": "Prediabetes",
+    "stage_kind": "band_of_a_scale",
+    "order": 1
+   },
+   "low_included": true,
+   "high_included": true,
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "HbA1c level, prediabetes",
+    "column": "Screening Tests",
+    "pattern": "Screening Tests .{0,500}?an HbA 1c level of (?P<low>[0-9.]+)% to (?P<high>[0-9.]+)(?P<unit>%), or a 2-hour postload glucose level of [0-9]+ to [0-9]+ mg/dL"
+   }
+  },
+  {
+   "id": "hba1c.uspstf-prediabetes-2021.dl.diabetes",
+   "measure_id": "hba1c",
+   "cohort_id": "uspstf-prediabetes-2021:hba1c",
+   "kind_source_label": "consistent with the diagnosis of type 2 diabetes",
+   "stage": {
+    "name": "Type 2 diabetes",
+    "stage_kind": "disease",
+    "order": 2
+   },
+   "sign_map": {
+    "or greater": "≥"
+   },
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "HbA1c level, diabetes",
+    "column": "Screening Tests",
+    "pattern": "Screening Tests .{0,300}?an HbA 1c level of (?P<low>[0-9.]+)(?P<unit>%) (?P<low_sign>or greater), or a 2-hour postload glucose level"
+   }
+  }
+ ],
+ "proofs": [
+  {
+   "what": "the people",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "nonpregnant adults aged",
+    "column": null,
+    "pattern": "This recommendation applies to nonpregnant adults aged [0-9]+ to [0-9]+ years seen in primary care settings who have overweight or obesity"
+   }
+  },
+  {
+   "what": "final statement and its day",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Final Recommendation Statement",
+    "column": null,
+    "pattern": "Final Recommendation Statement Prediabetes and Type 2 Diabetes: Screening August [0-9]+, [0-9]+"
+   }
+  }
+ ],
+ "searches": [
+  {
+   "measure_id": "fasting-glucose",
+   "region": "US",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "site of the US Preventive Services Task Force, final recommendation statement on screening for prediabetes and type 2 diabetes (2021), section Screening Tests",
+     "words": "the section was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "hba1c",
+   "region": "US",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "site of the US Preventive Services Task Force, final recommendation statement on screening for prediabetes and type 2 diabetes (2021), section Screening Tests",
+     "words": "the section was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  }
+ ],
+ "notes": {
+  "status": "in_force: the page is the final recommendation statement shown on the site of the Task Force on 2 January 2027; the words 'update in progress', 'inactive' and 'being updated' were looked for in the page and not found.",
+  "people": "The statement says for whom the recommendation is (nonpregnant adults aged 35 to 70 years with overweight or obesity, no symptoms). The limits themselves stand in 'Screening Tests' without people. They are stored with the people of the recommendation and with that context. Doubt: a reader may hold that the limits are general. The ages are read in the file. Sex all by D-26.",
+  "signs": "'126 mg/dL ... or greater' and '6.5% or greater': the words 'or greater' are mapped to ≥ with sign_map. '100 to 125' and '5.7% to 6.4%' are bands between the printed numbers: both ends inside, stated in the rows.",
+  "specimen": "Glucose is named 'fasting plasma glucose': plasma, fasting. No specimen is named for HbA1c.",
+  "not written": "The 2-hour postload glucose and the values in mmol/L, to keep one unit for one measure. The Task Force cites the American Diabetes Association for these limits (reference 14 of the page): the rows are not independent of the ADA.",
+  "web page": "The page may give other bytes at each download: stable is false and --check compares the numbers."
+ }
+}

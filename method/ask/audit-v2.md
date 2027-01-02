@@ -43,11 +43,11 @@ which value is better, and do not give advice to a person.
 **Kinds** (`kind`): `reference_interval`, `population_percentiles`, `decision_limit`, `therapeutic_target`, `context_limit`,
 `critical_limit`, `analytical_range`, `outcome_association`, `stated_optimal`.
 
-**Status of an evidence row** (`status`): `imported_unverified`, `machine_verified`, `human_reviewed`, `contested`,
+**Status of an evidence row** (`status`): `imported_unverified`, `machine_verified`, `contested`,
 `withdrawn`, `superseded`. Only a program or a person changes it.
 
 **State of a decision** (`state`): `not_evaluated`, `insufficient_evidence`, `conflict`, `not_applicable`,
-`machine_candidate`, `selected`, `multiple_contextual`, `withdrawn`. You never propose one.
+`machine_candidate`, `conditional_candidate`, `selected`, `multiple_contextual`, `conditional`, `withdrawn`. You never propose one.
 
 **Gates**: `KIND`, `IDENTITY`, `PROVENANCE`, `CURRENT`, `SCOPE`, `TRANSFER`, `PARTITION`, each answered `pass`, `fail`,
 `unknown` or `not_applicable`.

@@ -8,6 +8,71 @@
   "stable": false,
   "version_label": null
  },
+ "cohorts": [
+  {
+   "id": "ada-diagnosis:page",
+   "source_id": "ada-diagnosis",
+   "label": "The page speaks to its reader ('you', 'your doctor') and names no people, no sex, no age and no specimen for the A1C test",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_applicable",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "not_applicable",
+   "specimen": "not_reported",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "not-reported",
+     "sex": "not_reported",
+     "age": "not_reported",
+     "n": null
+    }
+   ]
+  },
+  {
+   "id": "ada-diagnosis:fpg",
+   "source_id": "ada-diagnosis",
+   "label": "The page speaks to its reader and names no people, no sex and no age. The test is named Fasting Plasma Glucose (FPG); fasting means nothing to eat or drink, except water, for at least 8 hours before the test",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_applicable",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "fasting",
+   "specimen": "plasma",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "not-reported",
+     "sex": "not_reported",
+     "age": "not_reported",
+     "n": null
+    }
+   ]
+  }
+ ],
+ "defaults": {
+  "cohort_id": "ada-diagnosis:page",
+  "stratum_id": "not-reported",
+  "sex": "not_reported",
+  "age": "not_reported",
+  "kind_source_label": "Result of the A1C test: Normal, Prediabetes, Diabetes"
+ },
  "rows": [
   {
    "id": "hba1c.ada-diagnosis.dl.below",
@@ -19,6 +84,11 @@
     "row": "Normal",
     "column": "A1C",
     "pattern": "Result A1C Normal (?P<high_sign>less than) (?P<high>[0-9.]+)(?P<unit>%) Prediabetes"
+   },
+   "stage": {
+    "name": "Normal",
+    "stage_kind": "normal",
+    "order": 0
    }
   },
   {
@@ -31,6 +101,11 @@
     "row": "Prediabetes",
     "column": "A1C",
     "pattern": "Result A1C Normal less than [0-9.]+% Prediabetes (?P<low>[0-9.]+)% to (?P<high>[0-9.]+)(?P<unit>%) Diabetes"
+   },
+   "stage": {
+    "name": "Prediabetes",
+    "stage_kind": "band_of_a_scale",
+    "order": 1
    }
   },
   {
@@ -43,11 +118,147 @@
     "row": "Diabetes",
     "column": "A1C",
     "pattern": "Result A1C Normal less than [0-9.]+% Prediabetes [0-9.]+% to [0-9.]+% Diabetes (?P<low>[0-9.]+)(?P<unit>%) (?P<low_sign>or higher)"
+   },
+   "stage": {
+    "name": "Diabetes",
+    "stage_kind": "disease",
+    "order": 2
    }
+  },
+  {
+   "measure_id": "fasting-glucose",
+   "kind": "decision_limit",
+   "cohort_id": "ada-diagnosis:fpg",
+   "kind_source_label": "Result of the Fasting Plasma Glucose (FPG) test: Normal, Prediabetes, Diabetes",
+   "id": "fasting-glucose.ada-diagnosis.dl.normal",
+   "stage": {
+    "name": "Normal",
+    "stage_kind": "normal",
+    "order": 0
+   },
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Normal",
+    "column": "Fasting Plasma Glucose (FPG)",
+    "pattern": "Result Fasting Plasma Glucose \\(FPG\\) Normal (?P<high_sign>less than) (?P<high>[0-9.]+) (?P<unit>mg/dL) Prediabetes"
+   }
+  },
+  {
+   "measure_id": "fasting-glucose",
+   "kind": "decision_limit",
+   "cohort_id": "ada-diagnosis:fpg",
+   "kind_source_label": "Result of the Fasting Plasma Glucose (FPG) test: Normal, Prediabetes, Diabetes",
+   "id": "fasting-glucose.ada-diagnosis.dl.prediabetes",
+   "stage": {
+    "name": "Prediabetes",
+    "stage_kind": "band_of_a_scale",
+    "order": 1
+   },
+   "low_included": true,
+   "high_included": true,
+   "note": "The page prints 'mg/dl' after the first number and 'mg/dL' after the second; the unit is read after the second.",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Prediabetes",
+    "column": "Fasting Plasma Glucose (FPG)",
+    "pattern": "Result Fasting Plasma Glucose \\(FPG\\) Normal less than [0-9.]+ mg/dL Prediabetes (?P<low>[0-9.]+) mg/dl to (?P<high>[0-9.]+) (?P<unit>mg/dL) Diabetes"
+   }
+  },
+  {
+   "measure_id": "fasting-glucose",
+   "kind": "decision_limit",
+   "cohort_id": "ada-diagnosis:fpg",
+   "kind_source_label": "Result of the Fasting Plasma Glucose (FPG) test: Normal, Prediabetes, Diabetes",
+   "id": "fasting-glucose.ada-diagnosis.dl.diabetes",
+   "stage": {
+    "name": "Diabetes",
+    "stage_kind": "disease",
+    "order": 2
+   },
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Diabetes",
+    "column": "Fasting Plasma Glucose (FPG)",
+    "pattern": "Result Fasting Plasma Glucose \\(FPG\\) Normal less than [0-9.]+ mg/dL Prediabetes [0-9.]+ mg/dl to [0-9.]+ mg/dL Diabetes (?P<low>[0-9.]+) (?P<unit>mg/dL) (?P<low_sign>or higher) What is the Oral"
+   }
+  }
+ ],
+ "proofs": [
+  {
+   "what": "no fasting for the A1C test",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "you don't have to fast",
+    "column": null,
+    "pattern": "you don't have to fast or drink anything"
+   }
+  },
+  {
+   "what": "fasting for the FPG test",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Fasting means",
+    "column": null,
+    "pattern": "Fasting means after not having anything to eat or drink \\(except water\\) for at least [0-9]+ hours before the test"
+   }
+  },
+  {
+   "what": "the test is named fasting plasma glucose",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Fasting Plasma Glucose (FPG) test",
+    "column": null,
+    "pattern": "What is the Fasting Plasma Glucose \\(FPG\\) test\\?"
+   }
+  }
+ ],
+ "searches": [
+  {
+   "measure_id": "hba1c",
+   "region": "US",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "site of the American Diabetes Association, page 'Diabetes diagnosis and tests', copy of 31 December 2026",
+     "words": "the page was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The Standards of Care in Diabetes 2027 (Diabetes Care 50, Supplement 1) are the document in force, as the page https://professional.diabetes.org/standards-of-care links them; diabetesjournals.org answered 403 to the program, and the copy of the 2024 section at Europe PMC (PMC10725812) gave no full text. The rows come from the page of the ADA for the public."
+  },
+  {
+   "measure_id": "fasting-glucose",
+   "region": "US",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "site of the American Diabetes Association, page 'Diabetes diagnosis and tests', copy of 31 December 2026",
+     "words": "the page was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
   }
  ],
  "notes": {
   "web page": "The page gives other bytes at each download: the artifact is the copy taken on 31 December 2026, and --check compares the numbers.",
-  "not read yet": "Fasting glucose on the same page."
+  "not read yet": "The oral glucose tolerance test and the random plasma glucose test on the same page (not among the 20 markers).",
+  "age": "The old catalog gave these rows the age 18 and over. The page states no age: the new revision says not_reported.",
+  "fasting glucose": "Added on 2 January 2027 (#16): three rows from the table 'Result / Fasting Plasma Glucose (FPG)'. '100 mg/dl to 125 mg/dL' lies between 'less than 100' and '126 mg/dL or higher': both ends inside, stated in the row. The page says 'fasting blood glucose' in the text and 'Fasting Plasma Glucose' in the name of the test: specimen plasma, from the name.",
+  "steps": "Added on 2 January 2027 (#16): each row has its step (Normal, Prediabetes, Diabetes), also the three HbA1c rows, which therefore get a new revision. Normal is 'normal', Prediabetes is 'band_of_a_scale', Diabetes is 'disease', as in the migrated steps of the ADA."
  }
 }

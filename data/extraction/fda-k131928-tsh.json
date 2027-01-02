@@ -1,0 +1,234 @@
+{
+ "source_id": "fda-k131928-tsh",
+ "artifact_id": "fda-k131928-tsh@ea28ffbdae58",
+ "artifact": {
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/K131928.pdf",
+  "mirror_url": null,
+  "format": "pdf",
+  "stable": true,
+  "version_label": "510(k) decision summary k131928"
+ },
+ "source": {
+  "id": "fda-k131928-tsh",
+  "title": "510(k) Substantial Equivalence Determination Decision Summary k131928: FREND TSH (NanoEnTek Inc.)",
+  "issuer": "US Food and Drug Administration (decision summary of a device of NanoEnTek Inc.)",
+  "type": "laboratory_handbook",
+  "voice": "laboratory",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/K131928.pdf",
+  "doi": null,
+  "pmid": null,
+  "published": null,
+  "status": "unknown",
+  "superseded_by": null,
+  "issuer_region": "US",
+  "countries_of_collection": [],
+  "jurisdiction": [],
+  "independence_cluster": "fda-k131928-tsh",
+  "relations": [],
+  "rights": {
+   "licence": "unknown: document of the US Food and Drug Administration; no statement on rights was read",
+   "redistribution": "facts_and_locator",
+   "quote_allowed": false,
+   "terms_url": null,
+   "checked_on": "2027-01-02"
+  },
+  "disclosures": null,
+  "registry_id": null
+ },
+ "cohorts": [
+  {
+   "id": "fda-k131928-tsh:reference-range",
+   "source_id": "fda-k131928-tsh",
+   "label": "Serum samples from normal, apparently healthy individuals, females and males, assayed on 3 lots of one assay on a single system. No age, no country and no years are stated in the decision summary",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "direct",
+   "health_definition": "normal, apparently healthy individuals; the criteria are not given",
+   "exclusions": "not_reported",
+   "n_total": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 9,
+     "table": null,
+     "row": "normal, apparently healthy individuals",
+     "column": null,
+     "pattern": "Serum samples from (?P<value>[0-9]+) normal, apparently healthy individuals"
+    },
+    "as": "integer"
+   },
+   "n_unit": "people",
+   "fasting": "not_reported",
+   "specimen": "serum",
+   "assay": {
+    "method": "quantitative fluorescence immunoassay",
+    "platform": "FREND TSH on the FREND system (NanoEnTek Inc.)",
+    "traceable_to": "WHO standard 81/565 (NIBSC)"
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "all",
+     "sex": "all",
+     "age": "not_reported",
+     "n": {
+      "locator": {
+       "type": "pdf_text",
+       "page": 9,
+       "table": null,
+       "row": "normal, apparently healthy individuals",
+       "column": null,
+       "pattern": "Serum samples from (?P<value>[0-9]+) normal, apparently healthy individuals"
+      },
+      "as": "integer"
+     }
+    },
+    {
+     "id": "females",
+     "sex": "female",
+     "age": "not_reported",
+     "n": {
+      "locator": {
+       "type": "pdf_text",
+       "page": 9,
+       "table": null,
+       "row": "females",
+       "column": null,
+       "pattern": "apparently healthy individuals consisting of (?P<value>[0-9]+) females"
+      },
+      "as": "integer"
+     }
+    },
+    {
+     "id": "males",
+     "sex": "male",
+     "age": "not_reported",
+     "n": {
+      "locator": {
+       "type": "pdf_text",
+       "page": 9,
+       "table": null,
+       "row": "males",
+       "column": null,
+       "pattern": "females and (?P<value>[0-9]+) males were assayed"
+      },
+      "as": "integer"
+     }
+    }
+   ]
+  }
+ ],
+ "defaults": {},
+ "rows": [
+  {
+   "id": "tsh.fda-k131928-tsh.ri.all",
+   "measure_id": "tsh",
+   "kind": "reference_interval",
+   "kind_source_label": "reference range, based on the central 95% of the frequency distribution",
+   "cohort_id": "fda-k131928-tsh:reference-range",
+   "stratum_id": "all",
+   "reasons": [
+    "LOCAL_LABORATORY_VALUE"
+   ],
+   "note": "Reference range of one assay of one maker, as written in the decision summary of the FDA: evidence at the level of a laboratory method, not a US reference interval.",
+   "locator": {
+    "type": "pdf_text",
+    "page": 9,
+    "table": "Expected values/Reference range",
+    "row": "reference range for the FREND TSH assay",
+    "column": null,
+    "pattern": "The reference range for the FREND TSH assay is (?P<low>[0-9.]+) – (?P<high>[0-9.]+) (?P<unit>mIU/L) based on the central"
+   }
+  }
+ ],
+ "proofs": [
+  {
+   "what": "people and sexes",
+   "locator": {
+    "type": "pdf_text",
+    "page": 9,
+    "table": null,
+    "row": "apparently healthy individuals",
+    "column": null,
+    "pattern": "Serum samples from [0-9]+ normal, apparently healthy individuals consisting of [0-9]+ females and [0-9]+ males"
+   }
+  },
+  {
+   "what": "method of the range",
+   "locator": {
+    "type": "pdf_text",
+    "page": 9,
+    "table": null,
+    "row": "CLSI C28-A3",
+    "column": null,
+    "pattern": "The reference range was evaluated based on the CLSI C28-A3 guideline"
+   }
+  },
+  {
+   "what": "central part",
+   "locator": {
+    "type": "pdf_text",
+    "page": 9,
+    "table": null,
+    "row": "central 95% of the frequency distribution",
+    "column": null,
+    "pattern": "based on the central [0-9]+% of the frequency distribution"
+   }
+  },
+  {
+   "what": "traceability",
+   "locator": {
+    "type": "pdf_text",
+    "page": 6,
+    "table": null,
+    "row": "traceable to the WHO standard",
+    "column": null,
+    "pattern": "The FREND TSH assay is traceable to the WHO standard [0-9/]+"
+   }
+  },
+  {
+   "what": "type of test",
+   "locator": {
+    "type": "pdf_text",
+    "page": 1,
+    "table": null,
+    "row": "Quantitative, Fluorescence Immunoassay",
+    "column": null,
+    "pattern": "Quantitative, Fluorescence Immunoassay"
+   }
+  },
+  {
+   "what": "measurand",
+   "locator": {
+    "type": "pdf_text",
+    "page": 1,
+    "table": null,
+    "row": "Thyroid Stimulating Hormone (TSH)",
+    "column": null,
+    "pattern": "Measurand: Thyroid Stimulating Hormone \\(TSH\\)"
+   }
+  }
+ ],
+ "searches": [
+  {
+   "measure_id": "tsh",
+   "region": "US",
+   "kind": "reference_interval",
+   "result": "found",
+   "searched": [
+    {
+     "where": "site of the US Food and Drug Administration (accessdata.fda.gov), decision summary k131928 of a TSH assay, section 'Expected values/Reference range'",
+     "words": "web search for decision summaries of TSH assays with a reference interval; the 10 pages of k131928 were read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "Laboratory-level evidence only: the reference range of one cleared assay (row with LOCAL_LABORATORY_VALUE). The US reference population of NHANES III (Hollowell 2002, J Clin Endocrinol Metab) is known and could not be read: academic.oup.com answered 403 to the program. The web search listed seven other decision summaries of TSH assays with their own ranges (K083844, K162698, K160541, K171103, K130469, K170232, K222116): not read."
+  }
+ ],
+ "notes": {
+  "what it is": "A decision summary of the FDA for one assay. The task asks to keep such documents as laboratory-level evidence only: source type laboratory_handbook, voice laboratory, reason LOCAL_LABORATORY_VALUE on the row. The schema has no type for a regulatory summary of a device: doubt for the owner of the schema.",
+  "people": "386 people, 191 females and 195 males: read in the file. No age, no country, no years. The maker is NanoEnTek Inc.; where the samples were taken is not stated: countries is empty, and the range is not known to be of people of the United States.",
+  "quantiles": "The file says 'central 95% of the frequency distribution' and prints no percentile: quantile_low and quantile_high stay empty. Which end is inside is not stated: BOUND_INCLUSION_UNKNOWN.",
+  "assay": "Traceable to the WHO standard 81/565 (page 6 of the file).",
+  "one of several": "Chosen because the web search returned it first. It is not better than the others."
+ }
+}

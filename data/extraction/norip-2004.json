@@ -35,11 +35,1512 @@
     "column": "Suggestions / Serum",
     "pattern": "Creatininium2[^\\n]*\\n\\s+M\\s+§18\\s[^\\n]*\\s(?P<low>[0-9]+)\\s+(?P<high>[0-9]+)\\n"
    }
+  },
+  {
+   "id": "albumin.norip-2004.ri.all-18-39",
+   "measure_id": "albumin",
+   "kind": "reference_interval",
+   "cohort_id": "norip-2004:albumin",
+   "stratum_id": "all-18-39",
+   "low_included": true,
+   "high_included": true,
+   "quantile_low": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as (?P<value>[0-9.]+) and [0-9.]+ percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "quantile_high": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as [0-9.]+ and (?P<value>[0-9.]+) percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "locator": {
+    "type": "pdf_cell",
+    "page": 3,
+    "table": "TABLE I. Common reference intervals for the Nordic countries suggested by NORIP project group",
+    "row": "Albumin, FM, 18 – 39",
+    "column": "Suggestions / Serum",
+    "pattern": "Albumin\\s+(?P<unit>g/L)[^\\n]*\\sFM\\s+18 – 39\\s[^\\n]*\\s(?P<low>[0-9.]+)\\s+(?P<high>[0-9.]+)\\n"
+   }
+  },
+  {
+   "id": "albumin.norip-2004.ri.all-40-69",
+   "measure_id": "albumin",
+   "kind": "reference_interval",
+   "cohort_id": "norip-2004:albumin",
+   "stratum_id": "all-40-69",
+   "low_included": true,
+   "high_included": true,
+   "quantile_low": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as (?P<value>[0-9.]+) and [0-9.]+ percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "quantile_high": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as [0-9.]+ and (?P<value>[0-9.]+) percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "locator": {
+    "type": "pdf_text",
+    "page": 3,
+    "table": null,
+    "row": "Table I, suggestions, serum: Albumin, FM, 40 – 69",
+    "column": null,
+    "pattern": "Albumin (?P<unit>g/L) [^§]*? (?P<low>[0-9.]+) [0-9]+ 40 – 69 [^§]*? (?P<high>[0-9.]+) §70"
+   },
+   "note": "The table prints this limit once for two age or sex groups (a cell that spans two lines); the pattern reads it on the line where it is printed."
+  },
+  {
+   "id": "albumin.norip-2004.ri.all-70-plus",
+   "measure_id": "albumin",
+   "kind": "reference_interval",
+   "cohort_id": "norip-2004:albumin",
+   "stratum_id": "all-70-plus",
+   "low_included": true,
+   "high_included": true,
+   "quantile_low": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as (?P<value>[0-9.]+) and [0-9.]+ percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "quantile_high": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as [0-9.]+ and (?P<value>[0-9.]+) percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "locator": {
+    "type": "pdf_text",
+    "page": 3,
+    "table": null,
+    "row": "Table I, suggestions, serum: Albumin, FM, §70",
+    "column": null,
+    "pattern": "Albumin (?P<unit>g/L) [^§]*? (?P<high>[0-9.]+) §70 [^B]*? (?P<low>[0-9.]+) Bilirubin"
+   },
+   "note": "The table prints this limit once for two age or sex groups (a cell that spans two lines); the pattern reads it on the line where it is printed."
+  },
+  {
+   "id": "fasting-glucose.norip-2004.ri.serum",
+   "measure_id": "fasting-glucose",
+   "kind": "reference_interval",
+   "cohort_id": "norip-2004:glucose-serum",
+   "stratum_id": "all-18-plus",
+   "low_included": true,
+   "high_included": true,
+   "quantile_low": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as (?P<value>[0-9.]+) and [0-9.]+ percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "quantile_high": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as [0-9.]+ and (?P<value>[0-9.]+) percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "locator": {
+    "type": "pdf_cell",
+    "page": 3,
+    "table": "TABLE I. Common reference intervals for the Nordic countries suggested by NORIP project group",
+    "row": "Glucose, FM, §18",
+    "column": "Suggestions / Serum",
+    "pattern": "Glucose\\s+(?P<unit>mmol/L)[^\\n]*\\sFM\\s+§18\\s[^\\n]*\\s(?P<low>[0-9.]+)\\s+(?P<high>[0-9.]+)\\s+[0-9.]+\\s+[0-9.]+\\n"
+   }
+  },
+  {
+   "id": "fasting-glucose.norip-2004.ri.plasma",
+   "measure_id": "fasting-glucose",
+   "kind": "reference_interval",
+   "cohort_id": "norip-2004:glucose-plasma",
+   "stratum_id": "all-18-plus",
+   "low_included": true,
+   "high_included": true,
+   "quantile_low": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as (?P<value>[0-9.]+) and [0-9.]+ percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "quantile_high": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as [0-9.]+ and (?P<value>[0-9.]+) percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "locator": {
+    "type": "pdf_cell",
+    "page": 3,
+    "table": "TABLE I. Common reference intervals for the Nordic countries suggested by NORIP project group",
+    "row": "Glucose, FM, §18",
+    "column": "Suggestions / Plasma",
+    "pattern": "Glucose\\s+(?P<unit>mmol/L)[^\\n]*\\sFM\\s+§18\\s[^\\n]*\\s[0-9.]+\\s+[0-9.]+\\s+(?P<low>[0-9.]+)\\s+(?P<high>[0-9.]+)\\n"
+   }
+  },
+  {
+   "id": "hdl-cholesterol.norip-2004.ri.female",
+   "measure_id": "hdl-cholesterol",
+   "kind": "reference_interval",
+   "cohort_id": "norip-2004:hdl-cholesterol",
+   "stratum_id": "female-18-plus",
+   "low_included": true,
+   "high_included": true,
+   "quantile_low": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as (?P<value>[0-9.]+) and [0-9.]+ percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "quantile_high": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as [0-9.]+ and (?P<value>[0-9.]+) percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "locator": {
+    "type": "pdf_cell",
+    "page": 3,
+    "table": "TABLE I. Common reference intervals for the Nordic countries suggested by NORIP project group",
+    "row": "HDL-cholesterol, F, §18",
+    "column": "Suggestions / Serum",
+    "pattern": "HDL-\\s+(?P<unit>mmol/L)[^\\n]*\\sF\\s+§18\\s[^\\n]*\\s(?P<low>[0-9.]+)\\s+(?P<high>[0-9.]+)\\n"
+   }
+  },
+  {
+   "id": "hdl-cholesterol.norip-2004.ri.male",
+   "measure_id": "hdl-cholesterol",
+   "kind": "reference_interval",
+   "cohort_id": "norip-2004:hdl-cholesterol",
+   "stratum_id": "male-18-plus",
+   "low_included": true,
+   "high_included": true,
+   "quantile_low": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as (?P<value>[0-9.]+) and [0-9.]+ percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "quantile_high": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as [0-9.]+ and (?P<value>[0-9.]+) percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "locator": {
+    "type": "pdf_cell",
+    "page": 3,
+    "table": "TABLE I. Common reference intervals for the Nordic countries suggested by NORIP project group",
+    "row": "HDL-cholesterol, M, §18",
+    "column": "Suggestions / Serum",
+    "pattern": "HDL-\\s+(?P<unit>mmol/L)[^\\n]*\\ncholesterol\\s*\\n\\s+M\\s+§18\\s[^\\n]*\\s(?P<low>[0-9.]+)\\s+(?P<high>[0-9.]+)\\n"
+   }
+  },
+  {
+   "id": "ldl-cholesterol.norip-2004.ri.all-18-29",
+   "measure_id": "ldl-cholesterol",
+   "kind": "reference_interval",
+   "cohort_id": "norip-2004:ldl-cholesterol",
+   "stratum_id": "all-18-29",
+   "low_included": true,
+   "high_included": true,
+   "quantile_low": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as (?P<value>[0-9.]+) and [0-9.]+ percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "quantile_high": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as [0-9.]+ and (?P<value>[0-9.]+) percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "locator": {
+    "type": "pdf_cell",
+    "page": 4,
+    "table": "TABLE I. Common reference intervals for the Nordic countries suggested by NORIP project group",
+    "row": "LDL-cholesterol, FM, 18 – 29",
+    "column": "Suggestions / Serum",
+    "pattern": "LDL-\\s+(?P<unit>mmol/L)[^\\n]*\\sFM\\s+18 – 29\\s[^\\n]*\\s(?P<low>[0-9.]+)\\s+(?P<high>[0-9.]+)\\n"
+   }
+  },
+  {
+   "id": "ldl-cholesterol.norip-2004.ri.all-30-49",
+   "measure_id": "ldl-cholesterol",
+   "kind": "reference_interval",
+   "cohort_id": "norip-2004:ldl-cholesterol",
+   "stratum_id": "all-30-49",
+   "low_included": true,
+   "high_included": true,
+   "quantile_low": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as (?P<value>[0-9.]+) and [0-9.]+ percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "quantile_high": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as [0-9.]+ and (?P<value>[0-9.]+) percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "locator": {
+    "type": "pdf_cell",
+    "page": 4,
+    "table": "TABLE I. Common reference intervals for the Nordic countries suggested by NORIP project group",
+    "row": "LDL-cholesterol, FM, 30 – 49",
+    "column": "Suggestions / Serum",
+    "pattern": "LDL-\\s+(?P<unit>mmol/L)[^\\n]*\\ncholesterol\\s+chol\\.,\\s+30 – 49\\s[^\\n]*\\s(?P<low>[0-9.]+)\\s+(?P<high>[0-9.]+)\\n"
+   }
+  },
+  {
+   "id": "ldl-cholesterol.norip-2004.ri.all-50-plus",
+   "measure_id": "ldl-cholesterol",
+   "kind": "reference_interval",
+   "cohort_id": "norip-2004:ldl-cholesterol",
+   "stratum_id": "all-50-plus",
+   "low_included": true,
+   "high_included": true,
+   "quantile_low": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as (?P<value>[0-9.]+) and [0-9.]+ percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "quantile_high": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as [0-9.]+ and (?P<value>[0-9.]+) percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "locator": {
+    "type": "pdf_cell",
+    "page": 4,
+    "table": "TABLE I. Common reference intervals for the Nordic countries suggested by NORIP project group",
+    "row": "LDL-cholesterol, FM, §50",
+    "column": "Suggestions / Serum",
+    "pattern": "LDL-\\s+(?P<unit>mmol/L)[^\\n]*\\n[^\\n]*\\n\\s+HDL-\\s+§50\\s[^\\n]*\\s(?P<low>[0-9.]+)\\s+(?P<high>[0-9.]+)\\n"
+   }
+  },
+  {
+   "id": "triglycerides.norip-2004.ri.all",
+   "measure_id": "triglycerides",
+   "kind": "reference_interval",
+   "cohort_id": "norip-2004:triglycerides",
+   "stratum_id": "all-18-plus",
+   "low_included": true,
+   "high_included": true,
+   "quantile_low": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as (?P<value>[0-9.]+) and [0-9.]+ percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "quantile_high": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as [0-9.]+ and (?P<value>[0-9.]+) percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "locator": {
+    "type": "pdf_cell",
+    "page": 4,
+    "table": "TABLE I. Common reference intervals for the Nordic countries suggested by NORIP project group",
+    "row": "Triglyceride, FM, §18",
+    "column": "Suggestions / Serum",
+    "pattern": "Triglyceride8\\s+(?P<unit>mmol/L)[^\\n]*\\sFM\\s+§18\\s[^\\n]*\\s(?P<low>[0-9.]+)\\s+(?P<high>[0-9.]+)\\n"
+   }
+  },
+  {
+   "id": "alt.norip-2004.ri.female",
+   "measure_id": "alt",
+   "kind": "reference_interval",
+   "cohort_id": "norip-2004:alt",
+   "stratum_id": "female-18-plus",
+   "low_included": true,
+   "high_included": true,
+   "quantile_low": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as (?P<value>[0-9.]+) and [0-9.]+ percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "quantile_high": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as [0-9.]+ and (?P<value>[0-9.]+) percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "locator": {
+    "type": "pdf_cell",
+    "page": 4,
+    "table": "TABLE I. Common reference intervals for the Nordic countries suggested by NORIP project group",
+    "row": "Alanine transaminase, F, §18",
+    "column": "Suggestions / Serum",
+    "pattern": "Alanine\\s+(?P<unit>U/L)[^\\n]*\\sF\\s+§18\\s[^\\n]*\\s(?P<low>[0-9.]+)\\s+(?P<high>[0-9.]+)\\n"
+   }
+  },
+  {
+   "id": "alt.norip-2004.ri.male",
+   "measure_id": "alt",
+   "kind": "reference_interval",
+   "cohort_id": "norip-2004:alt",
+   "stratum_id": "male-18-plus",
+   "low_included": true,
+   "high_included": true,
+   "quantile_low": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as (?P<value>[0-9.]+) and [0-9.]+ percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "quantile_high": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as [0-9.]+ and (?P<value>[0-9.]+) percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "locator": {
+    "type": "pdf_text",
+    "page": 4,
+    "table": null,
+    "row": "Table I, suggestions, serum: Alanine transaminase, M, §18",
+    "column": null,
+    "pattern": "Alanine (?P<unit>U/L) [^§]*§18 [^§]*? (?P<low>[0-9.]+) [0-9]+ transaminase M §18 [^§]*? (?P<high>[0-9.]+) Aspartate"
+   },
+   "note": "The table prints this limit once for two age or sex groups (a cell that spans two lines); the pattern reads it on the line where it is printed."
+  },
+  {
+   "id": "ggt.norip-2004.ri.female-18-39",
+   "measure_id": "ggt",
+   "kind": "reference_interval",
+   "cohort_id": "norip-2004:ggt",
+   "stratum_id": "female-18-39",
+   "low_included": true,
+   "high_included": true,
+   "quantile_low": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as (?P<value>[0-9.]+) and [0-9.]+ percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "quantile_high": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as [0-9.]+ and (?P<value>[0-9.]+) percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "locator": {
+    "type": "pdf_cell",
+    "page": 4,
+    "table": "TABLE I. Common reference intervals for the Nordic countries suggested by NORIP project group",
+    "row": "c-glutamyl-transferase, F, 18 – 39",
+    "column": "Suggestions / Serum",
+    "pattern": "c-glutamyl-\\s+(?P<unit>U/L)[^\\n]*\\sF\\s+18 – 39\\s[^\\n]*\\s(?P<low>[0-9.]+)\\s+(?P<high>[0-9.]+)\\n"
+   }
+  },
+  {
+   "id": "ggt.norip-2004.ri.female-40-plus",
+   "measure_id": "ggt",
+   "kind": "reference_interval",
+   "cohort_id": "norip-2004:ggt",
+   "stratum_id": "female-40-plus",
+   "low_included": true,
+   "high_included": true,
+   "quantile_low": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as (?P<value>[0-9.]+) and [0-9.]+ percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "quantile_high": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as [0-9.]+ and (?P<value>[0-9.]+) percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "locator": {
+    "type": "pdf_cell",
+    "page": 4,
+    "table": "TABLE I. Common reference intervals for the Nordic countries suggested by NORIP project group",
+    "row": "c-glutamyl-transferase, F, §40",
+    "column": "Suggestions / Serum",
+    "pattern": "c-glutamyl-\\s+(?P<unit>U/L)[^\\n]*\\ntransferase\\s+F\\s+§40\\s[^\\n]*\\s(?P<low>[0-9.]+)\\s+(?P<high>[0-9.]+)\\n"
+   }
+  },
+  {
+   "id": "ggt.norip-2004.ri.male-18-39",
+   "measure_id": "ggt",
+   "kind": "reference_interval",
+   "cohort_id": "norip-2004:ggt",
+   "stratum_id": "male-18-39",
+   "low_included": true,
+   "high_included": true,
+   "quantile_low": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as (?P<value>[0-9.]+) and [0-9.]+ percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "quantile_high": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as [0-9.]+ and (?P<value>[0-9.]+) percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "locator": {
+    "type": "pdf_cell",
+    "page": 4,
+    "table": "TABLE I. Common reference intervals for the Nordic countries suggested by NORIP project group",
+    "row": "c-glutamyl-transferase, M, 18 – 39",
+    "column": "Suggestions / Serum",
+    "pattern": "c-glutamyl-\\s+(?P<unit>U/L)[^\\n]*\\n[^\\n]*\\n\\s+M\\s+18 – 39\\s[^\\n]*\\s(?P<low>[0-9.]+)\\s+(?P<high>[0-9.]+)\\n"
+   }
+  },
+  {
+   "id": "ggt.norip-2004.ri.male-40-plus",
+   "measure_id": "ggt",
+   "kind": "reference_interval",
+   "cohort_id": "norip-2004:ggt",
+   "stratum_id": "male-40-plus",
+   "low_included": true,
+   "high_included": true,
+   "quantile_low": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as (?P<value>[0-9.]+) and [0-9.]+ percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "quantile_high": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 8,
+     "table": null,
+     "row": "low and high reference limits as 2.5 and 97.5 percentiles of the distribution",
+     "column": null,
+     "pattern": "as [0-9.]+ and (?P<value>[0-9.]+) percentiles of the distribution of"
+    },
+    "as": "fraction_of_100"
+   },
+   "locator": {
+    "type": "pdf_cell",
+    "page": 4,
+    "table": "TABLE I. Common reference intervals for the Nordic countries suggested by NORIP project group",
+    "row": "c-glutamyl-transferase, M, §40",
+    "column": "Suggestions / Serum",
+    "pattern": "c-glutamyl-\\s+(?P<unit>U/L)[^\\n]*\\n[^\\n]*\\n[^\\n]*\\n\\s+M\\s+§40\\s[^\\n]*\\s(?P<low>[0-9.]+)\\s+(?P<high>[0-9.]+)\\s*(?:\\n|$)"
+   }
   }
  ],
  "notes": {
-  "unit": "The text layer prints the unit of Creatininium as mmol/L: it loses the µ. The rows keep umol/L of the old catalog, which was read on the image of the page.",
-  "age": "The text layer prints ≥18 as §18. The age of the rows is the one of the migrated rows.",
-  "not read yet": "The other components of table I (albumin, glucose, cholesterols, triglycerides and more) and the people of the study."
- }
+  "unit": "Creatininium: the text layer prints the unit as mmol/L, it loses the µ. The two creatinine rows keep umol/L of the old catalog, which was read on the image of the page. The other rows read their unit on the line of the component (g/L, mmol/L, U/L).",
+  "age": "The text layer prints ≥18 as §18 (and ≥40, ≥50, ≥70 the same way). An age band such as '18 – 39' has both ends inside; '≥18' has no upper age in the table.",
+  "which values": "Table I gives calculated limits with confidence intervals for serum and for plasma, and then 'Suggestions': the rounded intervals that the project group suggests for common use. The rows are the suggestions for serum; for glucose the table also suggests an interval for plasma, which is a second row. The percentiles 2.5 and 97.5 are those of the calculation (page 8 of the file).",
+  "merged cells": "Where two age or sex groups share one limit, the table prints it once (albumin: lower limit of 18-39 and 40-69, upper limit of 40-69 and 70 or more; alanine transaminase: lower limit of women and men). Those three rows are read as text across two lines of the table; the other rows are read as cells with the column 'Suggestions / Serum' checked above them.",
+  "people": "One cohort for each component, because table I gives the number of reference values (N, serum; for plasma glucose the N of plasma) for each component and group; these are the n of the strata. n_total is null: the paper gives no single number of people at a place we read. The people are described from the abstract (page 1) and from the inclusion criteria (page 6).",
+  "fasting": "Footnotes 5 and 8 of table I say fasting of 12 hours or more for glucose and triglyceride. LDL cholesterol is calculated from cholesterol, HDL cholesterol and triglyceride (footnote of table I), so its cohort is written as fasting; the table does not say so in words for LDL cholesterol. For the other components the fasting state is not_reported here: the paper with the description of the people (its reference 6) was not read.",
+  "traceability": "The abstract says that a serum pool with values traceable to reference methods was used as the calibrator of the project for non-enzymes, to correct the reference values. So traceable_to is set for albumin, glucose, HDL cholesterol and triglyceride, and not for the enzymes (ALT, GGT). For LDL cholesterol, which is calculated, it is left null. The sections on enzymes and on methods (pages 7 to 13) were not read in full.",
+  "page layout": "Pages 6 to 13 are printed in two columns, which the text layer gives side by side: the proofs on those pages are short phrases that stay inside one printed line.",
+  "not written": "The calculated limits with their confidence intervals; the plasma suggestions other than glucose; the components that are not in the first set (bilirubin, calcium, carbamide, cholesterol, iron, magnesium, sodium, phosphate, potassium, protein, TIBC, urate, AST, CK, ALP, amylase, LD)."
+ },
+ "cohorts": [
+  {
+   "id": "norip-2004:albumin",
+   "source_id": "norip-2004",
+   "label": "Healthy adults of the Nordic countries, sampled by 102 routine laboratories (NORIP); the people whose albumin values were used",
+   "countries": [
+    "DK",
+    "FI",
+    "IS",
+    "NO",
+    "SE"
+   ],
+   "recruitment_years": null,
+   "sampling": "direct",
+   "health_definition": "Subjectively healthy, aged 18 or more, not pregnant or breastfeeding, not in hospital or seriously ill in the past month; for example healthy laboratory staff and their healthy adult relatives",
+   "exclusions": "No more than 24 g of alcohol in the last 24 hours, no blood donation in the past 5 months, no prescribed medicine in the past 2 weeks except oral contraceptives or oestrogens, no smoking in the hour before. Outliers were removed by rule; a fasting glucose of 7.0 mmol/L or more removed all results of the person",
+   "n_total": null,
+   "n_unit": "people",
+   "fasting": "not_reported",
+   "specimen": "serum",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": "reference methods, through the serum pool CAL that the project used as calibrator for non-enzymes"
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "all-18-39",
+     "sex": "all",
+     "age": {
+      "state": "stated",
+      "from": "18",
+      "from_included": true,
+      "to": "39",
+      "to_included": true,
+      "unit": "years"
+     },
+     "n": {
+      "locator": {
+       "type": "pdf_text",
+       "page": 3,
+       "table": null,
+       "row": "Albumin, FM, 18 – 39, serum, N",
+       "column": null,
+       "pattern": "Albumin g/L [^§]*? FM 18 – 39 [0-9.]+ [0-9.]+ ?– ?[0-9.]+ [0-9.]+ [0-9.]+ ?– ?[0-9.]+ (?P<value>[0-9]+) "
+      },
+      "as": "integer"
+     }
+    },
+    {
+     "id": "all-40-69",
+     "sex": "all",
+     "age": {
+      "state": "stated",
+      "from": "40",
+      "from_included": true,
+      "to": "69",
+      "to_included": true,
+      "unit": "years"
+     },
+     "n": {
+      "locator": {
+       "type": "pdf_text",
+       "page": 3,
+       "table": null,
+       "row": "Albumin, 40 – 69, serum, N",
+       "column": null,
+       "pattern": "Albumin g/L [^§]*? 40 – 69 [0-9.]+ (?P<value>[0-9]+) "
+      },
+      "as": "integer"
+     }
+    },
+    {
+     "id": "all-70-plus",
+     "sex": "all",
+     "age": {
+      "state": "stated",
+      "from": "70",
+      "from_included": true,
+      "to": null,
+      "to_included": null,
+      "unit": "years"
+     },
+     "n": {
+      "locator": {
+       "type": "pdf_text",
+       "page": 3,
+       "table": null,
+       "row": "Albumin, §70, serum, N",
+       "column": null,
+       "pattern": "Albumin g/L [^§]*§70 [0-9.]+ [0-9.]+ ?– ?[0-9.]+ [0-9.]+ ?– ?[0-9.]+ (?P<value>[0-9]+) "
+      },
+      "as": "integer"
+     }
+    }
+   ]
+  },
+  {
+   "id": "norip-2004:glucose-serum",
+   "source_id": "norip-2004",
+   "label": "Healthy adults of the Nordic countries, sampled by 102 routine laboratories (NORIP); the people whose fasting serum glucose values were used",
+   "countries": [
+    "DK",
+    "FI",
+    "IS",
+    "NO",
+    "SE"
+   ],
+   "recruitment_years": null,
+   "sampling": "direct",
+   "health_definition": "Subjectively healthy, aged 18 or more, not pregnant or breastfeeding, not in hospital or seriously ill in the past month; for example healthy laboratory staff and their healthy adult relatives",
+   "exclusions": "No more than 24 g of alcohol in the last 24 hours, no blood donation in the past 5 months, no prescribed medicine in the past 2 weeks except oral contraceptives or oestrogens, no smoking in the hour before. Outliers were removed by rule; a fasting glucose of 7.0 mmol/L or more removed all results of the person",
+   "n_total": null,
+   "n_unit": "people",
+   "fasting": "fasting",
+   "specimen": "serum",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": "reference methods, through the serum pool CAL that the project used as calibrator for non-enzymes"
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "all-18-plus",
+     "sex": "all",
+     "age": {
+      "state": "stated",
+      "from": "18",
+      "from_included": true,
+      "to": null,
+      "to_included": null,
+      "unit": "years"
+     },
+     "n": {
+      "locator": {
+       "type": "pdf_text",
+       "page": 3,
+       "table": null,
+       "row": "Glucose, FM, §18, serum, N",
+       "column": null,
+       "pattern": "Glucose mmol/L [^§]*? FM §18 [0-9.]+ [0-9.]+ ?– ?[0-9.]+ [0-9.]+ [0-9.]+ ?– ?[0-9.]+ (?P<value>[0-9]+) "
+      },
+      "as": "integer"
+     }
+    }
+   ]
+  },
+  {
+   "id": "norip-2004:glucose-plasma",
+   "source_id": "norip-2004",
+   "label": "Healthy adults of the Nordic countries, sampled by 102 routine laboratories (NORIP); the people whose fasting plasma glucose values were used",
+   "countries": [
+    "DK",
+    "FI",
+    "IS",
+    "NO",
+    "SE"
+   ],
+   "recruitment_years": null,
+   "sampling": "direct",
+   "health_definition": "Subjectively healthy, aged 18 or more, not pregnant or breastfeeding, not in hospital or seriously ill in the past month; for example healthy laboratory staff and their healthy adult relatives",
+   "exclusions": "No more than 24 g of alcohol in the last 24 hours, no blood donation in the past 5 months, no prescribed medicine in the past 2 weeks except oral contraceptives or oestrogens, no smoking in the hour before. Outliers were removed by rule; a fasting glucose of 7.0 mmol/L or more removed all results of the person",
+   "n_total": null,
+   "n_unit": "people",
+   "fasting": "fasting",
+   "specimen": "plasma (Li heparin)",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": "reference methods, through the serum pool CAL that the project used as calibrator for non-enzymes"
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "all-18-plus",
+     "sex": "all",
+     "age": {
+      "state": "stated",
+      "from": "18",
+      "from_included": true,
+      "to": null,
+      "to_included": null,
+      "unit": "years"
+     },
+     "n": {
+      "locator": {
+       "type": "pdf_text",
+       "page": 3,
+       "table": null,
+       "row": "Glucose, FM, §18, plasma, N",
+       "column": null,
+       "pattern": "Glucose mmol/L [^§]*? FM §18 [0-9.]+ [0-9.]+ ?– ?[0-9.]+ [0-9.]+ [0-9.]+ ?– ?[0-9.]+ [0-9]+ [0-9.]+ [0-9.]+ ?– ?[0-9.]+ [0-9.]+ [0-9.]+ ?– ?[0-9.]+ (?P<value>[0-9]+) "
+      },
+      "as": "integer"
+     }
+    }
+   ]
+  },
+  {
+   "id": "norip-2004:hdl-cholesterol",
+   "source_id": "norip-2004",
+   "label": "Healthy adults of the Nordic countries, sampled by 102 routine laboratories (NORIP); the people whose HDL cholesterol values were used",
+   "countries": [
+    "DK",
+    "FI",
+    "IS",
+    "NO",
+    "SE"
+   ],
+   "recruitment_years": null,
+   "sampling": "direct",
+   "health_definition": "Subjectively healthy, aged 18 or more, not pregnant or breastfeeding, not in hospital or seriously ill in the past month; for example healthy laboratory staff and their healthy adult relatives",
+   "exclusions": "No more than 24 g of alcohol in the last 24 hours, no blood donation in the past 5 months, no prescribed medicine in the past 2 weeks except oral contraceptives or oestrogens, no smoking in the hour before. Outliers were removed by rule; a fasting glucose of 7.0 mmol/L or more removed all results of the person",
+   "n_total": null,
+   "n_unit": "people",
+   "fasting": "not_reported",
+   "specimen": "serum",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": "reference methods, through the serum pool CAL that the project used as calibrator for non-enzymes"
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "female-18-plus",
+     "sex": "female",
+     "age": {
+      "state": "stated",
+      "from": "18",
+      "from_included": true,
+      "to": null,
+      "to_included": null,
+      "unit": "years"
+     },
+     "n": {
+      "locator": {
+       "type": "pdf_text",
+       "page": 3,
+       "table": null,
+       "row": "HDL-cholesterol, F, §18, serum, N",
+       "column": null,
+       "pattern": "HDL- mmol/L [^§]*? F §18 [0-9.]+ [0-9.]+ ?– ?[0-9.]+ [0-9.]+ [0-9.]+ ?– ?[0-9.]+ (?P<value>[0-9]+) "
+      },
+      "as": "integer"
+     }
+    },
+    {
+     "id": "male-18-plus",
+     "sex": "male",
+     "age": {
+      "state": "stated",
+      "from": "18",
+      "from_included": true,
+      "to": null,
+      "to_included": null,
+      "unit": "years"
+     },
+     "n": {
+      "locator": {
+       "type": "pdf_text",
+       "page": 3,
+       "table": null,
+       "row": "HDL-cholesterol, M, §18, serum, N",
+       "column": null,
+       "pattern": "HDL- mmol/L [^§]*§18 [^§]*cholesterol M §18 [0-9.]+ [0-9.]+ ?– ?[0-9.]+ [0-9.]+ [0-9.]+ ?– ?[0-9.]+ (?P<value>[0-9]+) "
+      },
+      "as": "integer"
+     }
+    }
+   ]
+  },
+  {
+   "id": "norip-2004:ldl-cholesterol",
+   "source_id": "norip-2004",
+   "label": "Healthy adults of the Nordic countries, sampled by 102 routine laboratories (NORIP); the people whose calculated LDL cholesterol values were used",
+   "countries": [
+    "DK",
+    "FI",
+    "IS",
+    "NO",
+    "SE"
+   ],
+   "recruitment_years": null,
+   "sampling": "direct",
+   "health_definition": "Subjectively healthy, aged 18 or more, not pregnant or breastfeeding, not in hospital or seriously ill in the past month; for example healthy laboratory staff and their healthy adult relatives",
+   "exclusions": "No more than 24 g of alcohol in the last 24 hours, no blood donation in the past 5 months, no prescribed medicine in the past 2 weeks except oral contraceptives or oestrogens, no smoking in the hour before. Outliers were removed by rule; a fasting glucose of 7.0 mmol/L or more removed all results of the person",
+   "n_total": null,
+   "n_unit": "people",
+   "fasting": "fasting",
+   "specimen": "serum",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "all-18-29",
+     "sex": "all",
+     "age": {
+      "state": "stated",
+      "from": "18",
+      "from_included": true,
+      "to": "29",
+      "to_included": true,
+      "unit": "years"
+     },
+     "n": {
+      "locator": {
+       "type": "pdf_text",
+       "page": 4,
+       "table": null,
+       "row": "LDL-cholesterol, FM, 18 – 29, serum, N",
+       "column": null,
+       "pattern": "LDL- mmol/L [^§]*? FM 18 – 29 [0-9.]+ [0-9.]+ ?– ?[0-9.]+ [0-9.]+ [0-9.]+ ?– ?[0-9.]+ (?P<value>[0-9]+) "
+      },
+      "as": "integer"
+     }
+    },
+    {
+     "id": "all-30-49",
+     "sex": "all",
+     "age": {
+      "state": "stated",
+      "from": "30",
+      "from_included": true,
+      "to": "49",
+      "to_included": true,
+      "unit": "years"
+     },
+     "n": {
+      "locator": {
+       "type": "pdf_text",
+       "page": 4,
+       "table": null,
+       "row": "LDL-cholesterol, 30 – 49, serum, N",
+       "column": null,
+       "pattern": "LDL- mmol/L [^§]*? cholesterol chol\\., 30 – 49 [0-9.]+ [0-9.]+ ?– ?[0-9.]+ [0-9.]+ [0-9.]+ ?– ?[0-9.]+ (?P<value>[0-9]+) "
+      },
+      "as": "integer"
+     }
+    },
+    {
+     "id": "all-50-plus",
+     "sex": "all",
+     "age": {
+      "state": "stated",
+      "from": "50",
+      "from_included": true,
+      "to": null,
+      "to_included": null,
+      "unit": "years"
+     },
+     "n": {
+      "locator": {
+       "type": "pdf_text",
+       "page": 4,
+       "table": null,
+       "row": "LDL-cholesterol, §50, serum, N",
+       "column": null,
+       "pattern": "LDL- mmol/L [^§]*? HDL- §50 [0-9.]+ [0-9.]+ ?– ?[0-9.]+ [0-9.]+ [0-9.]+ ?– ?[0-9.]+ (?P<value>[0-9]+) "
+      },
+      "as": "integer"
+     }
+    }
+   ]
+  },
+  {
+   "id": "norip-2004:triglycerides",
+   "source_id": "norip-2004",
+   "label": "Healthy adults of the Nordic countries, sampled by 102 routine laboratories (NORIP); the people whose fasting triglyceride values were used",
+   "countries": [
+    "DK",
+    "FI",
+    "IS",
+    "NO",
+    "SE"
+   ],
+   "recruitment_years": null,
+   "sampling": "direct",
+   "health_definition": "Subjectively healthy, aged 18 or more, not pregnant or breastfeeding, not in hospital or seriously ill in the past month; for example healthy laboratory staff and their healthy adult relatives",
+   "exclusions": "No more than 24 g of alcohol in the last 24 hours, no blood donation in the past 5 months, no prescribed medicine in the past 2 weeks except oral contraceptives or oestrogens, no smoking in the hour before. Outliers were removed by rule; a fasting glucose of 7.0 mmol/L or more removed all results of the person",
+   "n_total": null,
+   "n_unit": "people",
+   "fasting": "fasting",
+   "specimen": "serum",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": "reference methods, through the serum pool CAL that the project used as calibrator for non-enzymes"
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "all-18-plus",
+     "sex": "all",
+     "age": {
+      "state": "stated",
+      "from": "18",
+      "from_included": true,
+      "to": null,
+      "to_included": null,
+      "unit": "years"
+     },
+     "n": {
+      "locator": {
+       "type": "pdf_text",
+       "page": 4,
+       "table": null,
+       "row": "Triglyceride, FM, §18, serum, N",
+       "column": null,
+       "pattern": "Triglyceride8 mmol/L [^§]*? FM §18 [0-9.]+ [0-9.]+ ?– ?[0-9.]+ [0-9.]+ [0-9.]+ ?– ?[0-9.]+ (?P<value>[0-9]+) "
+      },
+      "as": "integer"
+     }
+    }
+   ]
+  },
+  {
+   "id": "norip-2004:alt",
+   "source_id": "norip-2004",
+   "label": "Healthy adults of the Nordic countries, sampled by 102 routine laboratories (NORIP); the people whose alanine transaminase values were used",
+   "countries": [
+    "DK",
+    "FI",
+    "IS",
+    "NO",
+    "SE"
+   ],
+   "recruitment_years": null,
+   "sampling": "direct",
+   "health_definition": "Subjectively healthy, aged 18 or more, not pregnant or breastfeeding, not in hospital or seriously ill in the past month; for example healthy laboratory staff and their healthy adult relatives",
+   "exclusions": "No more than 24 g of alcohol in the last 24 hours, no blood donation in the past 5 months, no prescribed medicine in the past 2 weeks except oral contraceptives or oestrogens, no smoking in the hour before. Outliers were removed by rule; a fasting glucose of 7.0 mmol/L or more removed all results of the person",
+   "n_total": null,
+   "n_unit": "people",
+   "fasting": "not_reported",
+   "specimen": "serum",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "female-18-plus",
+     "sex": "female",
+     "age": {
+      "state": "stated",
+      "from": "18",
+      "from_included": true,
+      "to": null,
+      "to_included": null,
+      "unit": "years"
+     },
+     "n": {
+      "locator": {
+       "type": "pdf_text",
+       "page": 4,
+       "table": null,
+       "row": "Alanine transaminase, F, §18, serum, N",
+       "column": null,
+       "pattern": "Alanine U/L [^§]*? F §18 [0-9.]+ [0-9.]+ ?– ?[0-9.]+ [0-9.]+ [0-9.]+ ?– ?[0-9.]+ (?P<value>[0-9]+) "
+      },
+      "as": "integer"
+     }
+    },
+    {
+     "id": "male-18-plus",
+     "sex": "male",
+     "age": {
+      "state": "stated",
+      "from": "18",
+      "from_included": true,
+      "to": null,
+      "to_included": null,
+      "unit": "years"
+     },
+     "n": {
+      "locator": {
+       "type": "pdf_text",
+       "page": 4,
+       "table": null,
+       "row": "Alanine transaminase, M, §18, serum, N",
+       "column": null,
+       "pattern": "Alanine U/L [^§]*§18 [^§]*transaminase M §18 [0-9.]+ [0-9.]+ ?– ?[0-9.]+ [0-9.]+ [0-9.]+ ?– ?[0-9.]+ (?P<value>[0-9]+) "
+      },
+      "as": "integer"
+     }
+    }
+   ]
+  },
+  {
+   "id": "norip-2004:ggt",
+   "source_id": "norip-2004",
+   "label": "Healthy adults of the Nordic countries, sampled by 102 routine laboratories (NORIP); the people whose gamma-glutamyltransferase values were used",
+   "countries": [
+    "DK",
+    "FI",
+    "IS",
+    "NO",
+    "SE"
+   ],
+   "recruitment_years": null,
+   "sampling": "direct",
+   "health_definition": "Subjectively healthy, aged 18 or more, not pregnant or breastfeeding, not in hospital or seriously ill in the past month; for example healthy laboratory staff and their healthy adult relatives",
+   "exclusions": "No more than 24 g of alcohol in the last 24 hours, no blood donation in the past 5 months, no prescribed medicine in the past 2 weeks except oral contraceptives or oestrogens, no smoking in the hour before. Outliers were removed by rule; a fasting glucose of 7.0 mmol/L or more removed all results of the person",
+   "n_total": null,
+   "n_unit": "people",
+   "fasting": "not_reported",
+   "specimen": "serum",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "female-18-39",
+     "sex": "female",
+     "age": {
+      "state": "stated",
+      "from": "18",
+      "from_included": true,
+      "to": "39",
+      "to_included": true,
+      "unit": "years"
+     },
+     "n": {
+      "locator": {
+       "type": "pdf_text",
+       "page": 4,
+       "table": null,
+       "row": "c-glutamyl-transferase, F, 18 – 39, serum, N",
+       "column": null,
+       "pattern": "c-glutamyl- U/L [^§]*? F 18 – 39 [0-9.]+ [0-9.]+ ?– ?[0-9.]+ [0-9.]+ [0-9.]+ ?– ?[0-9.]+ (?P<value>[0-9]+) "
+      },
+      "as": "integer"
+     }
+    },
+    {
+     "id": "female-40-plus",
+     "sex": "female",
+     "age": {
+      "state": "stated",
+      "from": "40",
+      "from_included": true,
+      "to": null,
+      "to_included": null,
+      "unit": "years"
+     },
+     "n": {
+      "locator": {
+       "type": "pdf_text",
+       "page": 4,
+       "table": null,
+       "row": "c-glutamyl-transferase, F, §40, serum, N",
+       "column": null,
+       "pattern": "c-glutamyl- U/L [^§]*? transferase F §40 [0-9.]+ [0-9.]+ ?– ?[0-9.]+ [0-9.]+ [0-9.]+ ?– ?[0-9.]+ (?P<value>[0-9]+) "
+      },
+      "as": "integer"
+     }
+    },
+    {
+     "id": "male-18-39",
+     "sex": "male",
+     "age": {
+      "state": "stated",
+      "from": "18",
+      "from_included": true,
+      "to": "39",
+      "to_included": true,
+      "unit": "years"
+     },
+     "n": {
+      "locator": {
+       "type": "pdf_text",
+       "page": 4,
+       "table": null,
+       "row": "c-glutamyl-transferase, M, 18 – 39, serum, N",
+       "column": null,
+       "pattern": "c-glutamyl- U/L [^§]*§40 [^§]*? M 18 – 39 [0-9.]+ [0-9.]+ ?– ?[0-9.]+ [0-9.]+ [0-9.]+ ?– ?[0-9.]+ (?P<value>[0-9]+) "
+      },
+      "as": "integer"
+     }
+    },
+    {
+     "id": "male-40-plus",
+     "sex": "male",
+     "age": {
+      "state": "stated",
+      "from": "40",
+      "from_included": true,
+      "to": null,
+      "to_included": null,
+      "unit": "years"
+     },
+     "n": {
+      "locator": {
+       "type": "pdf_text",
+       "page": 4,
+       "table": null,
+       "row": "c-glutamyl-transferase, M, §40, serum, N",
+       "column": null,
+       "pattern": "c-glutamyl- U/L [^§]*§40 [^§]*? M §40 [0-9.]+ [0-9.]+ ?– ?[0-9.]+ [0-9.]+ [0-9.]+ ?– ?[0-9.]+ (?P<value>[0-9]+) "
+      },
+      "as": "integer"
+     }
+    }
+   ]
+  }
+ ],
+ "proofs": [
+  {
+   "what": "102 laboratories, healthy reference individuals, both sexes",
+   "locator": {
+    "type": "pdf_text",
+    "page": 1,
+    "table": null,
+    "row": "healthy reference individuals evenly distributed for gender and age",
+    "column": null,
+    "pattern": "Each of 102 Nordic routine clinical biochemistry laboratories collected blood samples from at least 25 healthy reference individuals evenly distributed for gender and age"
+   }
+  },
+  {
+   "what": "calibrator traceable to reference methods, for non-enzymes",
+   "locator": {
+    "type": "pdf_text",
+    "page": 1,
+    "table": null,
+    "row": "values traceable to reference methods",
+    "column": null,
+    "pattern": "values traceable to reference methods \\(used as the project ‘‘calibrator’’ for non-enzymes to correct reference values\\)"
+   }
+  },
+  {
+   "what": "subjectively healthy",
+   "locator": {
+    "type": "pdf_text",
+    "page": 6,
+    "table": null,
+    "row": "be subjectively healthy",
+    "column": null,
+    "pattern": "be subjectively healthy"
+   }
+  },
+  {
+   "what": "aged 18 or more",
+   "locator": {
+    "type": "pdf_text",
+    "page": 6,
+    "table": null,
+    "row": "have reached the age of 18 years",
+    "column": null,
+    "pattern": "have reached the age of 18 years"
+   }
+  },
+  {
+   "what": "five countries",
+   "locator": {
+    "type": "pdf_text",
+    "page": 6,
+    "table": null,
+    "row": "routines were used in the five countries",
+    "column": null,
+    "pattern": "routines were used in the five countries"
+   }
+  },
+  {
+   "what": "glucose fasting",
+   "locator": {
+    "type": "pdf_text",
+    "page": 5,
+    "table": null,
+    "row": "Fasting (§12 h), footnote 5 of glucose",
+    "column": null,
+    "pattern": "5 Fasting \\(§12 h\\)\\. 6 See Table II"
+   }
+  },
+  {
+   "what": "triglyceride fasting",
+   "locator": {
+    "type": "pdf_text",
+    "page": 5,
+    "table": null,
+    "row": "Fasting (§12 h), footnote 8 of triglyceride",
+    "column": null,
+    "pattern": "8 Fasting \\(§12 h\\)\\. 9 Results"
+   }
+  },
+  {
+   "what": "LDL cholesterol is calculated",
+   "locator": {
+    "type": "pdf_text",
+    "page": 5,
+    "table": null,
+    "row": "LDL-cholesterol, calculated",
+    "column": null,
+    "pattern": "LDL-cholesterol~cholesterol2HDL-cholesterol - triglyceride/2, where triglyceride is v4\\.0 mmol/L"
+   }
+  },
+  {
+   "what": "gender: F female, M male",
+   "locator": {
+    "type": "pdf_text",
+    "page": 5,
+    "table": null,
+    "row": "Gender: F-female, M-male",
+    "column": null,
+    "pattern": "‘‘Gender’’: F-female, M-male"
+   }
+  },
+  {
+   "what": "a fasting glucose of 7.0 or more removed the person",
+   "locator": {
+    "type": "pdf_text",
+    "page": 8,
+    "table": null,
+    "row": "fasting glucose",
+    "column": null,
+    "pattern": "fasting glucose §7\\.0 mmol/L"
+   }
+  }
+ ],
+ "searches": [
+  {
+   "measure_id": "albumin",
+   "region": "EU",
+   "kind": "reference_interval",
+   "result": "found",
+   "searched": [
+    {
+     "where": "files of the NORIP project on nyenga.net, main paper (Scand J Clin Lab Invest 2004;64:271), table I",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "alt",
+   "region": "EU",
+   "kind": "reference_interval",
+   "result": "found",
+   "searched": [
+    {
+     "where": "files of the NORIP project on nyenga.net, main paper (Scand J Clin Lab Invest 2004;64:271), table I",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "ggt",
+   "region": "EU",
+   "kind": "reference_interval",
+   "result": "found",
+   "searched": [
+    {
+     "where": "files of the NORIP project on nyenga.net, main paper (Scand J Clin Lab Invest 2004;64:271), table I",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "fasting-glucose",
+   "region": "EU",
+   "kind": "reference_interval",
+   "result": "found",
+   "searched": [
+    {
+     "where": "files of the NORIP project on nyenga.net, main paper (Scand J Clin Lab Invest 2004;64:271), table I",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "hdl-cholesterol",
+   "region": "EU",
+   "kind": "reference_interval",
+   "result": "found",
+   "searched": [
+    {
+     "where": "files of the NORIP project on nyenga.net, main paper (Scand J Clin Lab Invest 2004;64:271), table I",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "ldl-cholesterol",
+   "region": "EU",
+   "kind": "reference_interval",
+   "result": "found",
+   "searched": [
+    {
+     "where": "files of the NORIP project on nyenga.net, main paper (Scand J Clin Lab Invest 2004;64:271), table I",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "triglycerides",
+   "region": "EU",
+   "kind": "reference_interval",
+   "result": "found",
+   "searched": [
+    {
+     "where": "files of the NORIP project on nyenga.net, main paper (Scand J Clin Lab Invest 2004;64:271), table I",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  }
+ ]
 }

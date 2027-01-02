@@ -1,0 +1,746 @@
+{
+ "source_id": "eas-eflm-lipid-profile-2016",
+ "artifact_id": "eas-eflm-lipid-profile-2016@023f4e37ab53",
+ "artifact": {
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4929379/fullTextXML",
+  "mirror_url": null,
+  "format": "xml",
+  "stable": true,
+  "version_label": "Europe PMC full text XML, PMC4929379"
+ },
+ "source": {
+  "id": "eas-eflm-lipid-profile-2016",
+  "title": "Fasting is not routinely required for determination of a lipid profile: clinical and laboratory implications including flagging at desirable concentration cut-points-a joint consensus statement from the European Atherosclerosis Society and European Federation of Clinical Chemistry and Laboratory Medicine",
+  "issuer": "European Atherosclerosis Society (EAS) and European Federation of Clinical Chemistry and Laboratory Medicine (EFLM)",
+  "type": "guideline",
+  "voice": "official",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4929379/",
+  "doi": "10.1093/eurheartj/ehw152",
+  "pmid": "27122601",
+  "published": "2016-04-26",
+  "status": "unknown",
+  "superseded_by": null,
+  "issuer_region": "EU",
+  "countries_of_collection": [],
+  "jurisdiction": [],
+  "independence_cluster": "eas-eflm-lipid-profile-2016",
+  "relations": [],
+  "rights": {
+   "licence": "CC-BY-NC-4.0",
+   "redistribution": "facts_and_locator",
+   "quote_allowed": false,
+   "terms_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+   "checked_on": "2027-01-02"
+  },
+  "disclosures": null,
+  "registry_id": null
+ },
+ "rows": [
+  {
+   "id": "triglycerides.eas-eflm-lipid-profile-2016.dl.flag-non-fasting",
+   "measure_id": "triglycerides",
+   "kind": "decision_limit",
+   "kind_source_label": "abnormal concentration value that should be flagged in laboratory reports, based on desirable concentration cut-points",
+   "cohort_id": "eas-eflm-lipid-profile-2016:flagging-non-fasting",
+   "unit": "mmol/L",
+   "context": [
+    {
+     "type": "fasting",
+     "code": "non-fasting",
+     "words": "Non-fasting",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Table 5, Triglycerides, Non-fasting, mmol/L",
+    "column": null,
+    "pattern": "mmol/L mg/dL a g/L Triglycerides b (?P<low_sign>≥)(?P<low>[0-9.]+) [≥≤][0-9.]+ [≥≤][0-9.]+ [≥≤][0-9.]+ [≥≤][0-9.]+ [≥≤][0-9.]+ Total cholesterol"
+   }
+  },
+  {
+   "id": "triglycerides.eas-eflm-lipid-profile-2016.dl.flag-fasting",
+   "measure_id": "triglycerides",
+   "kind": "decision_limit",
+   "kind_source_label": "abnormal concentration value that should be flagged in laboratory reports, based on desirable concentration cut-points",
+   "cohort_id": "eas-eflm-lipid-profile-2016:flagging-fasting",
+   "unit": "mmol/L",
+   "context": [
+    {
+     "type": "fasting",
+     "code": "fasting",
+     "words": "Fasting",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Table 5, Triglycerides, Fasting, mmol/L",
+    "column": null,
+    "pattern": "mmol/L mg/dL a g/L Triglycerides b [≥≤][0-9.]+ [≥≤][0-9.]+ [≥≤][0-9.]+ (?P<low_sign>≥)(?P<low>[0-9.]+) [≥≤][0-9.]+ [≥≤][0-9.]+ Total cholesterol"
+   }
+  },
+  {
+   "id": "ldl-cholesterol.eas-eflm-lipid-profile-2016.dl.flag-non-fasting",
+   "measure_id": "ldl-cholesterol",
+   "kind": "decision_limit",
+   "kind_source_label": "abnormal concentration value that should be flagged in laboratory reports, based on desirable concentration cut-points",
+   "cohort_id": "eas-eflm-lipid-profile-2016:flagging-non-fasting",
+   "unit": "mmol/L",
+   "context": [
+    {
+     "type": "fasting",
+     "code": "non-fasting",
+     "words": "Non-fasting",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Table 5, LDL cholesterol, Non-fasting, mmol/L",
+    "column": null,
+    "pattern": "LDL cholesterol (?P<low_sign>≥)(?P<low>[0-9.]+) [≥≤][0-9.]+ [≥≤][0-9.]+ [≥≤][0-9.]+ [≥≤][0-9.]+ [≥≤][0-9.]+ Remnant cholesterol"
+   }
+  },
+  {
+   "id": "ldl-cholesterol.eas-eflm-lipid-profile-2016.dl.flag-fasting",
+   "measure_id": "ldl-cholesterol",
+   "kind": "decision_limit",
+   "kind_source_label": "abnormal concentration value that should be flagged in laboratory reports, based on desirable concentration cut-points",
+   "cohort_id": "eas-eflm-lipid-profile-2016:flagging-fasting",
+   "unit": "mmol/L",
+   "context": [
+    {
+     "type": "fasting",
+     "code": "fasting",
+     "words": "Fasting",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Table 5, LDL cholesterol, Fasting, mmol/L",
+    "column": null,
+    "pattern": "LDL cholesterol [≥≤][0-9.]+ [≥≤][0-9.]+ [≥≤][0-9.]+ (?P<low_sign>≥)(?P<low>[0-9.]+) [≥≤][0-9.]+ [≥≤][0-9.]+ Remnant cholesterol"
+   }
+  },
+  {
+   "id": "hdl-cholesterol.eas-eflm-lipid-profile-2016.dl.flag-non-fasting",
+   "measure_id": "hdl-cholesterol",
+   "kind": "decision_limit",
+   "kind_source_label": "abnormal concentration value that should be flagged in laboratory reports, based on desirable concentration cut-points",
+   "cohort_id": "eas-eflm-lipid-profile-2016:flagging-non-fasting",
+   "unit": "mmol/L",
+   "context": [
+    {
+     "type": "fasting",
+     "code": "non-fasting",
+     "words": "Non-fasting",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Table 5, HDL cholesterol, Non-fasting, mmol/L",
+    "column": null,
+    "pattern": "HDL cholesterol g (?P<high_sign>≤)(?P<high>[0-9.]+) [≥≤][0-9.]+ [≥≤][0-9.]+ [≥≤][0-9.]+ [≥≤][0-9.]+ [≥≤][0-9.]+ Apolipoprotein A1"
+   }
+  },
+  {
+   "id": "hdl-cholesterol.eas-eflm-lipid-profile-2016.dl.flag-fasting",
+   "measure_id": "hdl-cholesterol",
+   "kind": "decision_limit",
+   "kind_source_label": "abnormal concentration value that should be flagged in laboratory reports, based on desirable concentration cut-points",
+   "cohort_id": "eas-eflm-lipid-profile-2016:flagging-fasting",
+   "unit": "mmol/L",
+   "context": [
+    {
+     "type": "fasting",
+     "code": "fasting",
+     "words": "Fasting",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Table 5, HDL cholesterol, Fasting, mmol/L",
+    "column": null,
+    "pattern": "HDL cholesterol g [≥≤][0-9.]+ [≥≤][0-9.]+ [≥≤][0-9.]+ (?P<high_sign>≤)(?P<high>[0-9.]+) [≥≤][0-9.]+ [≥≤][0-9.]+ Apolipoprotein A1"
+   }
+  },
+  {
+   "id": "apob.eas-eflm-lipid-profile-2016.dl.flag-non-fasting",
+   "measure_id": "apob",
+   "kind": "decision_limit",
+   "kind_source_label": "abnormal concentration value that should be flagged in laboratory reports, based on desirable concentration cut-points",
+   "cohort_id": "eas-eflm-lipid-profile-2016:flagging-non-fasting",
+   "unit": "g/L",
+   "context": [
+    {
+     "type": "fasting",
+     "code": "non-fasting",
+     "words": "Non-fasting",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Table 5, Apolipoprotein B, Non-fasting, g/L",
+    "column": null,
+    "pattern": "Apolipoprotein B [≥≤][0-9.]+ (?P<low_sign>≥)(?P<low>[0-9.]+) [≥≤][0-9.]+ [≥≤][0-9.]+ HDL cholesterol g"
+   }
+  },
+  {
+   "id": "apob.eas-eflm-lipid-profile-2016.dl.flag-fasting",
+   "measure_id": "apob",
+   "kind": "decision_limit",
+   "kind_source_label": "abnormal concentration value that should be flagged in laboratory reports, based on desirable concentration cut-points",
+   "cohort_id": "eas-eflm-lipid-profile-2016:flagging-fasting",
+   "unit": "g/L",
+   "context": [
+    {
+     "type": "fasting",
+     "code": "fasting",
+     "words": "Fasting",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Table 5, Apolipoprotein B, Fasting, g/L",
+    "column": null,
+    "pattern": "Apolipoprotein B [≥≤][0-9.]+ [≥≤][0-9.]+ [≥≤][0-9.]+ (?P<low_sign>≥)(?P<low>[0-9.]+) HDL cholesterol g"
+   }
+  },
+  {
+   "id": "lipoprotein-a.eas-eflm-lipid-profile-2016.dl.flag-non-fasting",
+   "measure_id": "lipoprotein-a",
+   "kind": "decision_limit",
+   "kind_source_label": "abnormal concentration value that should be flagged in laboratory reports, based on desirable concentration cut-points",
+   "cohort_id": "eas-eflm-lipid-profile-2016:flagging-non-fasting",
+   "unit": "mg/dL",
+   "context": [
+    {
+     "type": "fasting",
+     "code": "non-fasting",
+     "words": "Non-fasting",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Table 5, Lipoprotein(a), Non-fasting, mg/dL",
+    "column": null,
+    "pattern": "Lipoprotein\\(a\\) e (?P<low_sign>≥)(?P<low>[0-9.]+) f [≥≤][0-9.]+ e [≥≤][0-9.]+ f [≥≤][0-9.]+ Apolipoprotein B"
+   }
+  },
+  {
+   "id": "lipoprotein-a.eas-eflm-lipid-profile-2016.dl.flag-fasting",
+   "measure_id": "lipoprotein-a",
+   "kind": "decision_limit",
+   "kind_source_label": "abnormal concentration value that should be flagged in laboratory reports, based on desirable concentration cut-points",
+   "cohort_id": "eas-eflm-lipid-profile-2016:flagging-fasting",
+   "unit": "mg/dL",
+   "context": [
+    {
+     "type": "fasting",
+     "code": "fasting",
+     "words": "Fasting",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Table 5, Lipoprotein(a), Fasting, mg/dL",
+    "column": null,
+    "pattern": "Lipoprotein\\(a\\) e [≥≤][0-9.]+ f [≥≤][0-9.]+ e (?P<low_sign>≥)(?P<low>[0-9.]+) f [≥≤][0-9.]+ Apolipoprotein B"
+   }
+  },
+  {
+   "id": "triglycerides.eas-eflm-lipid-profile-2016.cl.chylomicronaemia",
+   "measure_id": "triglycerides",
+   "kind": "critical_limit",
+   "kind_source_label": "life-threatening or extremely abnormal concentration, with separate reporting and direct referral to a lipid clinic",
+   "cohort_id": "eas-eflm-lipid-profile-2016:referral",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "EHW152TB8",
+    "row": "=Triglycerides; Refer patient to a lipid clinic or to a physician with special interest in lipids for further assessment of the following conditions=Chylomicronaemia syndrome with high risk of acute pancreatitis24",
+    "column": "Life-threatening concentrations",
+    "pattern": "(?P<low_sign>>)(?P<low>[0-9.]+) (?P<unit>mmol/L)>[0-9]+ mg/dLa"
+   }
+  },
+  {
+   "id": "ldl-cholesterol.eas-eflm-lipid-profile-2016.cl.homozygous-fh",
+   "measure_id": "ldl-cholesterol",
+   "kind": "critical_limit",
+   "kind_source_label": "life-threatening or extremely abnormal concentration, with separate reporting and direct referral to a lipid clinic",
+   "cohort_id": "eas-eflm-lipid-profile-2016:referral",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "EHW152TB8",
+    "row": "=LDL cholesterol; Refer patient to a lipid clinic or to a physician with special interest in lipids for further assessment of the following conditions=Homozygous familial hypercholesterolaemia with extremely high cardiovascular risk44",
+    "column": "Life-threatening concentrations",
+    "pattern": "(?P<low_sign>>)(?P<low>[0-9.]+) (?P<unit>mmol/L)>[0-9]+ mg/dLa"
+   }
+  },
+  {
+   "id": "ldl-cholesterol.eas-eflm-lipid-profile-2016.cl.heterozygous-fh",
+   "measure_id": "ldl-cholesterol",
+   "kind": "critical_limit",
+   "kind_source_label": "life-threatening or extremely abnormal concentration, with separate reporting and direct referral to a lipid clinic",
+   "cohort_id": "eas-eflm-lipid-profile-2016:referral",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "EHW152TB8",
+    "row": "=LDL cholesterol; Refer patient to a lipid clinic or to a physician with special interest in lipids for further assessment of the following conditions=Heterozygous familial hypercholesterolaemia with high cardiovascular risk43",
+    "column": "Life-threatening concentrations",
+    "pattern": "(?P<low_sign>>)(?P<low>[0-9.]+) (?P<unit>mmol/L)>[0-9]+ mg/dLa"
+   }
+  },
+  {
+   "id": "lipoprotein-a.eas-eflm-lipid-profile-2016.cl.very-high-risk",
+   "measure_id": "lipoprotein-a",
+   "kind": "critical_limit",
+   "kind_source_label": "life-threatening or extremely abnormal concentration, with separate reporting and direct referral to a lipid clinic",
+   "cohort_id": "eas-eflm-lipid-profile-2016:referral",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "EHW152TB8",
+    "row": "=Lipoprotein(a); Refer patient to a lipid clinic or to a physician with special interest in lipids for further assessment of the following conditions=Very high cardiovascular risk, i.e for myocardial infarction and aortic valve stenosis11,46,47",
+    "column": "Life-threatening concentrations",
+    "pattern": "(?P<low_sign>>)(?P<low>[0-9.]+) (?P<unit>mg/dL)>[0-9]+th percentile"
+   }
+  },
+  {
+   "id": "triglycerides.eas-eflm-lipid-profile-2016.dl.severe-hypertriglyceridaemia",
+   "measure_id": "triglycerides",
+   "kind": "decision_limit",
+   "kind_source_label": "definition of hypertriglyceridaemia by a European Atherosclerosis Society consensus statement (reference 24 of the source)",
+   "cohort_id": "eas-eflm-lipid-profile-2016:hypertriglyceridaemia",
+   "stage": {
+    "name": "Severe hypertriglyceridaemia",
+    "stage_kind": "band_of_a_scale",
+    "order": 2
+   },
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": "Table 7. Definition of hypertriglyceridaemia by European Atherosclerosis Society consensus statement",
+    "row": "Severe hypertriglyceridaemia",
+    "column": null,
+    "pattern": "Definition of hypertriglyceridaemia by European Atherosclerosis Society consensus statement 24 Severe hypertriglyceridaemia (?P<low_sign>>)(?P<low>[0-9.]+) (?P<unit>mmol/L) >[0-9]+ mg/dL"
+   }
+  },
+  {
+   "id": "triglycerides.eas-eflm-lipid-profile-2016.dl.mild-to-moderate-hypertriglyceridaemia",
+   "measure_id": "triglycerides",
+   "kind": "decision_limit",
+   "kind_source_label": "definition of hypertriglyceridaemia by a European Atherosclerosis Society consensus statement (reference 24 of the source)",
+   "cohort_id": "eas-eflm-lipid-profile-2016:hypertriglyceridaemia",
+   "stage": {
+    "name": "Mild-to-moderate hypertriglyceridaemia",
+    "stage_kind": "band_of_a_scale",
+    "order": 1
+   },
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": "Table 7. Definition of hypertriglyceridaemia by European Atherosclerosis Society consensus statement",
+    "row": "Mild-to-moderate hypertriglyceridaemia",
+    "column": null,
+    "pattern": "consensus statement 24 Severe hypertriglyceridaemia >[0-9]+ mmol/L >[0-9]+ mg/dL Mild-to-moderate hypertriglyceridaemia (?P<low>[0-9.]+)–(?P<high>[0-9.]+) (?P<unit>mmol/L) [0-9]+–[0-9]+ mg/dL"
+   }
+  }
+ ],
+ "cohorts": [
+  {
+   "id": "eas-eflm-lipid-profile-2016:flagging-non-fasting",
+   "source_id": "eas-eflm-lipid-profile-2016",
+   "label": "The people whose laboratory report the statement speaks of, sampled without fasting. Table 5 states no sex and no age",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_applicable",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "non_fasting",
+   "specimen": "plasma or serum",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "not-reported",
+     "sex": "not_reported",
+     "age": "not_reported",
+     "n": null
+    }
+   ]
+  },
+  {
+   "id": "eas-eflm-lipid-profile-2016:flagging-fasting",
+   "source_id": "eas-eflm-lipid-profile-2016",
+   "label": "The people whose laboratory report the statement speaks of, sampled fasting. Table 5 states no sex and no age",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_applicable",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "fasting",
+   "specimen": "plasma or serum",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "not-reported",
+     "sex": "not_reported",
+     "age": "not_reported",
+     "n": null
+    }
+   ]
+  },
+  {
+   "id": "eas-eflm-lipid-profile-2016:hypertriglyceridaemia",
+   "source_id": "eas-eflm-lipid-profile-2016",
+   "label": "The people table 7 speaks for. It states no sex, no age and no fasting state",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_applicable",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "not_reported",
+   "specimen": "plasma or serum",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "not-reported",
+     "sex": "not_reported",
+     "age": "not_reported",
+     "n": null
+    }
+   ]
+  },
+  {
+   "id": "eas-eflm-lipid-profile-2016:referral",
+   "source_id": "eas-eflm-lipid-profile-2016",
+   "label": "The people whose laboratory report the statement speaks of. Table 8 states no sex and no fasting state; it has a separate line for children",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_applicable",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "not_reported",
+   "specimen": "plasma or serum",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "not-reported",
+     "sex": "not_reported",
+     "age": "not_reported",
+     "n": null
+    }
+   ]
+  }
+ ],
+ "defaults": {
+  "stratum_id": "not-reported"
+ },
+ "proofs": [
+  {
+   "what": "plasma or serum",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "plasma or serum concentrations",
+    "column": null,
+    "pattern": "A standard lipid profile includes measurements of plasma or serum concentrations of total cholesterol, LDL cholesterol"
+   }
+  },
+  {
+   "what": "header of table 5: Non-fasting then Fasting, each mmol/L, mg/dL, g/L",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Abnormal concentrations, Non-fasting, Fasting",
+    "column": null,
+    "pattern": "Abnormal concentrations Non-fasting Fasting mmol/L mg/dL a g/L mmol/L mg/dL a g/L Triglycerides b"
+   }
+  },
+  {
+   "what": "title of table 5",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Abnormal plasma lipid, lipoprotein, and apolipoprotein concentration values",
+    "column": null,
+    "pattern": "Abnormal plasma lipid, lipoprotein, and apolipoprotein concentration values that should be flagged in laboratory reports based on desirable concentration cut-points Abnormal concentrations"
+   }
+  },
+  {
+   "what": "title of table 8",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Life-threatening and extremely abnormal concentrations",
+    "column": null,
+    "pattern": "Life-threatening and extremely abnormal concentrations with separate reporting and consequent direct referral to a lipid clinic or to a physician with special interest in lipids Life-threatening concentrations"
+   }
+  },
+  {
+   "what": "mg/dL are converted by the source",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Values in mmol/L were converted to mg/dL",
+    "column": null,
+    "pattern": "a Values in mmol/L were converted to mg/dL by multiplication with 38\\.6 for cholesterol and by 88 for triglycerides, followed by rounding to nearest 5 mg/dL; for total cholesterol"
+   }
+  },
+  {
+   "what": "no molar cut-point for lipoprotein(a)",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "no consensus on which cut-point value for lipoprotein(a)",
+    "column": null,
+    "pattern": "e There is no consensus on which cut-point value in mmol/L that should be used for lipoprotein\\(a\\)"
+   }
+  },
+  {
+   "what": "lipoprotein(a): 80th percentile of the assay",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Value for lipoprotein(a) should represent the 80th percentile",
+    "column": null,
+    "pattern": "f Value for lipoprotein\\(a\\) should represent ≥80th percentile of the specific lipoprotein\\(a\\) assay"
+   }
+  },
+  {
+   "what": "HDL: sex-specific cut-points can be used",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Sex-specific cut-points can be used for HDL cholesterol",
+    "column": null,
+    "pattern": "g Sex-specific cut-points can be used for HDL cholesterol"
+   }
+  },
+  {
+   "what": "triglycerides: glycerol correction",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Triglyceride cut-points based on assays with correction for endogenous glycerol",
+    "column": null,
+    "pattern": "b Triglyceride cut-points based on assays with correction for endogenous glycerol"
+   }
+  },
+  {
+   "what": "flags can be higher than goals of people at high risk",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "These values for flagging in laboratory reports",
+    "column": null,
+    "pattern": "These values for flagging in laboratory reports are in some instances higher than corresponding to recommended desirable values in high and very high risk patients"
+   }
+  },
+  {
+   "what": "rights",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Open Access article distributed under the terms of the Creative Commons Attribution Non-Commercial License",
+    "column": null,
+    "pattern": "Creative Commons Attribution Non-Commercial License"
+   }
+  }
+ ],
+ "searches": [
+  {
+   "measure_id": "triglycerides",
+   "region": "EU",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "Europe PMC, full text XML of PMC4929379, table 5",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "ldl-cholesterol",
+   "region": "EU",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "Europe PMC, full text XML of PMC4929379, table 5",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "hdl-cholesterol",
+   "region": "EU",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "Europe PMC, full text XML of PMC4929379, table 5",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "apob",
+   "region": "EU",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "Europe PMC, full text XML of PMC4929379, table 5",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "lipoprotein-a",
+   "region": "EU",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "Europe PMC, full text XML of PMC4929379, table 5",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "triglycerides",
+   "region": "EU",
+   "kind": "critical_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "Europe PMC, full text XML of PMC4929379, table 8",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "ldl-cholesterol",
+   "region": "EU",
+   "kind": "critical_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "Europe PMC, full text XML of PMC4929379, table 8",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "lipoprotein-a",
+   "region": "EU",
+   "kind": "critical_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "Europe PMC, full text XML of PMC4929379, table 8",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  }
+ ],
+ "notes": {
+  "in force": "status unknown. A later consensus of the same two societies exists (Clin Chem Lab Med 2020, DOI 10.1515/cclm-2019-1253, 'Quantifying atherogenic lipoproteins for lipid-lowering strategies'); Europe PMC lists it without open full text and we did not read it, so we cannot say whether it replaces these cut-points.",
+  "people": "Tables 5, 7 and 8 state no sex and no age: both are not_reported and the rows stop at the gate SCOPE. Footnote g of table 5 says that sex-specific cut-points can be used for HDL cholesterol and gives none.",
+  "specimen": "The text says 'plasma or serum concentrations' for the standard lipid profile; the titles of the tables say plasma.",
+  "units": "Table 5 gives mmol/L, mg/dL and g/L. One unit is written for each measure: mmol/L for triglycerides, LDL and HDL cholesterol (the source converted these to mg/dL itself and rounded to 5, footnote a), g/L for apolipoprotein B (the unit the source recommends), mg/dL for lipoprotein(a). For lipoprotein(a) the molar cell holds only footnote e: no consensus on a molar cut-point. So no row of lipoprotein-a-molar.",
+  "fasting": "Each flag is written twice, for the column Non-fasting and for the column Fasting, with the context of that column, also when the two values are the same.",
+  "table 5 as text": "The rows of table 5 are read as running text (html_text), not as cells: a cell of this table holds only a sign and a number, and scripts/validate.py (check X4) refuses a pattern without a word, which such a cell cannot give. Each pattern takes the whole printed line of the test, from its name to the name of the next test, and picks the value by its place: three values for Non-fasting, then three for Fasting, each in the order mmol/L, mg/dL, g/L (the header is a proof). The unit is stated in the row from that header. Apolipoprotein B has no mmol/L cell, so its line has four values (mg/dL, g/L, mg/dL, g/L); lipoprotein(a) has footnote e in place of the mmol/L value. Both were checked against the cells with 'extract.py show --table EHW152TB5'.",
+  "direction": "A flag '≥2' is written as a lower bound that is inside the flagged band; '≤1' (HDL cholesterol) as an upper bound that is inside it.",
+  "kind": "Table 8 is written as critical_limit: its column is headed 'Life-threatening concentrations' and the source asks for separate reporting and direct referral. A reviewer may prefer decision_limit for the LDL and lipoprotein(a) lines, which name a high risk and not an emergency.",
+  "table 7": "The definition of hypertriglyceridaemia is quoted by the source from another EAS consensus statement (its reference 24), which we did not read. Table 7 has no header row in the XML, so it is read as text. '2–10 mmol/L' has no sign: the inclusion of its ends is left unknown.",
+  "not written": "Table 6 (treatment goals) is quoted from the EAS/ESC guideline of that time (its reference 13), since replaced: not written. Table 5: total, remnant and non-HDL cholesterol and apolipoprotein A1 are not in the first set. Table 8: LDL cholesterol in children (no age stated), and the very low values of LDL cholesterol, apolipoprotein B, HDL cholesterol and apolipoprotein A1."
+ }
+}

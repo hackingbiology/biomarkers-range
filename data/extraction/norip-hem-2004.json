@@ -90,6 +90,29 @@
       },
       "as": "integer"
      }
+    },
+    {
+     "id": "all-18-91",
+     "sex": "all",
+     "age": {
+      "state": "stated",
+      "from": "18",
+      "from_included": true,
+      "to": "91",
+      "to_included": true,
+      "unit": "years"
+     },
+     "n": {
+      "locator": {
+       "type": "pdf_text",
+       "page": 3,
+       "table": null,
+       "row": "TABLE I. Description of the reference individuals (n)",
+       "column": null,
+       "pattern": "TABLE I\\. Description of the reference individuals \\(n~(?P<value>[0-9]+)\\)"
+      },
+      "as": "integer"
+     }
     }
    ]
   }
@@ -177,6 +200,23 @@
     "column": null,
     "pattern": "B-Haemoglobin \\(females [0-9.]+ – [0-9.]+ g/L, males (?P<low>[0-9.]+) – (?P<high>[0-9.]+) (?P<unit>g/L)\\)"
    }
+  },
+  {
+   "id": "white-blood-cells.norip-hem-2004.ri.all",
+   "measure_id": "white-blood-cells",
+   "kind": "reference_interval",
+   "stratum_id": "all-18-91",
+   "kind_source_label": "suggested 95% reference interval",
+   "unit": "10^9/L",
+   "locator": {
+    "type": "pdf_text",
+    "page": 10,
+    "table": null,
+    "row": "TABLE V, B-Lkc, NORIP low limit and NORIP high limit",
+    "column": null,
+    "pattern": "B-Lkc \\(109/L\\) (?P<low>[0-9.]+) \\([0-9.]+ – [0-9.]+\\) (?P<high>[0-9.]+) \\([0-9.]+ – [0-9.]+\\)"
+   },
+   "note": "Table V prints one interval for B-Lkc, with no gender subgroup. The text layer prints the unit as 109/L: the exponent is lost. The row states 10^9/L, read on the page."
   }
  ],
  "proofs": [
@@ -234,6 +274,17 @@
     "column": null,
     "pattern": "measurements at the local laboratory"
    }
+  },
+  {
+   "what": "table V is based on 960 females and 866 males",
+   "locator": {
+    "type": "pdf_text",
+    "page": 10,
+    "table": null,
+    "row": "samples from 960 females and 866 males",
+    "column": null,
+    "pattern": "based on measurements of samples from [0-9]+ females and [0-9]+ males"
+   }
   }
  ],
  "searches": [
@@ -250,11 +301,40 @@
     }
    ],
    "note": null
+  },
+  {
+   "measure_id": "white-blood-cells",
+   "region": "EU",
+   "kind": "reference_interval",
+   "result": "found",
+   "searched": [
+    {
+     "where": "files of the NORIP project on nyenga.net, haematology paper, table V",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "rdw",
+   "region": "EU",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "files of the NORIP project on nyenga.net, haematology paper, all pages",
+     "words": "RDW; distribution width",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "The NORIP haematology paper gives no interval for the red cell distribution width."
   }
  ],
  "notes": {
   "ages": "The abstract says 18 to 90 years; table I gives the range of the women as 18 to 91 and of the men as 18 to 90. The strata keep table I.",
   "traceability": "The paper says that the instruments were calibrated as the manufacturers say and that no common control sample or reference substance was offered. So assay.traceable_to is null. The paper was not read in full: the categories of instruments and the corrections for EDTA are not described here.",
-  "not read yet": "White blood cells (B-Lkc) and the other counts are printed with the power of ten run into the number (8.86109/L): they need the table, not the abstract. RDW was not looked for."
+  "not read yet": "White blood cells are read in table V (one interval, no gender subgroup). RDW is not in the paper. The other counts of table V (red cells, MCV, MCH, MCHC, platelets) are not in the first set and were not written.",
+  "all": "The stratum all-18-91 joins the two age ranges of table I (women 18 to 91, men 18 to 90); its n is the n of the title of table I."
  }
 }
