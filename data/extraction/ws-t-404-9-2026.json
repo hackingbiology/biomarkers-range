@@ -1,0 +1,77 @@
+{
+ "source_id": "ws-t-404-9-2026",
+ "artifact_id": "ws-t-404-9-2026@5854af7f5205",
+ "artifact": {
+  "url": "https://download.clinet.cn/clinet/WST%20404.9%E2%80%942026-20260612152247997.pdf",
+  "mirror_url": null,
+  "format": "pdf",
+  "stable": true,
+  "version_label": null
+ },
+ "cohorts": [
+  {
+   "id": "ws-t-404-9-2026:crp",
+   "source_id": "ws-t-404-9-2026",
+   "label": "Chinese adults of 18 to 79 years, as the title of table 1 says; the people behind the interval were not read",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_reported",
+   "exclusions": "not_reported",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "not_reported",
+   "specimen": "serum",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "all-18-79",
+     "sex": "all",
+     "age": {
+      "state": "stated",
+      "from": "18",
+      "from_included": true,
+      "to": "79",
+      "to_included": true,
+      "unit": "years"
+     },
+     "n": null
+    }
+   ]
+  }
+ ],
+ "rows": [
+  {
+   "id": "crp.ws-t-404-9-2026.ri.all",
+   "cohort_id": "ws-t-404-9-2026:crp",
+   "stratum_id": "all-18-79",
+   "legacy_id": "crp-ws-t-404-9-2026-reference-interval",
+   "kind_source_label": "参考区间 (reference interval)",
+   "age": {
+    "state": "stated",
+    "from": "18",
+    "from_included": true,
+    "to": "79",
+    "to_included": true,
+    "unit": "years"
+   },
+   "quote": true,
+   "locator": {
+    "type": "pdf_text",
+    "page": 3,
+    "table": "表1 中国 18 岁～79 岁成人血清 C-反应蛋白、前白蛋白、转铁蛋白、β2-微球蛋白参考区间",
+    "row": "C-反应蛋白（CRP） 男/女",
+    "column": "参考区间",
+    "pattern": "表1 中国 18 岁～79 岁成人血清 C-反应蛋白、前白蛋白、转铁蛋白、β2-微球蛋白参考区间 项目 单位 分组 参考区间 C-反应蛋白（CRP） (?P<unit>mg/L) 男/女 (?P<high_sign>≤)(?P<high>[0-9.]+)"
+   }
+  }
+ ],
+ "notes": {
+  "not read yet": "The people behind the interval, the method and the notes of the standard (the old catalog says: not for cardiovascular risk, not in pregnancy). This is C-reactive protein, not the high-sensitivity test of the first set."
+ }
+}

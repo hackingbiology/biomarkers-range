@@ -1,0 +1,9 @@
+Invented Standard C: values of Marker B
+
+Table 1 (invented)
+
+Group            Reference interval      Survey range
+women 18-64      10.0 - 20.0             12.0 - 15.0
+men 18-64        12.0 - 15.0             10.0 - 20.0
+
+Marker B is named high when it is > 25.0 mg/dL in a person who takes Substance A.

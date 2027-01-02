@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<article><body>
+<p>Invented Study D. A total of 1,234 invented adults aged 18 to 64 years were sampled. The limits were set as the 2.5th and 97.5th percentiles.</p>
+<table-wrap id="t1"><label>Table 1</label><caption><p>Invented reference intervals</p></caption>
+<table><thead>
+<tr><th rowspan="2">Analyte</th><th rowspan="2">Sex</th><th rowspan="2">N</th><th colspan="2">Limits</th></tr>
+<tr><th>LL</th><th>UL</th></tr>
+</thead><tbody>
+<tr><td rowspan="2">Marker B (mg/dL)</td><td>F</td><td>1,034</td><td>10.0</td><td>20.0</td></tr>
+<tr><td>M</td><td>200</td><td>12.0</td><td>15.0</td></tr>
+<tr><td>Marker C (mmol/L)</td><td>F</td><td>90</td><td>–</td><td>6.0</td></tr>
+<tr><td>Marker D (mg/dL)</td><td>F</td><td>50</td><td>1.0</td><td>2.0</td></tr>
+<tr><td>Marker D (mg/dL)</td><td>F</td><td>60</td><td>1.5</td><td>2.5</td></tr>
+<tr><td>Marker E (mg/dL)</td><td>F</td><td>70</td><td>9.0</td><td>3.0</td></tr>
+</tbody></table></table-wrap>
+</body></article>

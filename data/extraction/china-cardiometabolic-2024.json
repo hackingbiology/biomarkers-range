@@ -1,0 +1,1872 @@
+{
+ "source_id": "china-cardiometabolic-2024",
+ "artifact_id": "china-cardiometabolic-2024@17ff9e8ffa84",
+ "artifact": {
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10904295/fullTextXML",
+  "mirror_url": null,
+  "format": "xml",
+  "stable": true,
+  "version_label": "Europe PMC full text XML, PMC10904295.1"
+ },
+ "source": {
+  "id": "china-cardiometabolic-2024",
+  "title": "Reference intervals for cardiometabolic risk factors in China: a national multicenter cross-sectional study on an adult population sample",
+  "issuer": "Cardiovascular Diagnosis and Therapy (AME Publications); first affiliation Beijing Anzhen Hospital, Capital Medical University",
+  "type": "primary_study",
+  "voice": "research",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10904295/",
+  "doi": "10.21037/cdt-23-369",
+  "pmid": "38434556",
+  "published": "2024-02-15",
+  "status": "in_force",
+  "superseded_by": null,
+  "issuer_region": "CN",
+  "countries_of_collection": [
+   "CN"
+  ],
+  "jurisdiction": [],
+  "independence_cluster": "china-cardiometabolic-2024",
+  "relations": [],
+  "rights": {
+   "licence": "CC-BY-NC-ND-4.0",
+   "redistribution": "facts_and_locator",
+   "quote_allowed": false,
+   "terms_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+   "checked_on": "2027-01-02"
+  },
+  "disclosures": null,
+  "registry_id": "china-2024"
+ },
+ "ages": {
+  "18-90": {
+   "state": "stated",
+   "from": "18",
+   "from_included": true,
+   "to": "90",
+   "to_included": true,
+   "unit": "years"
+  },
+  "18-29": {
+   "state": "stated",
+   "from": "18",
+   "from_included": true,
+   "to": "29",
+   "to_included": true,
+   "unit": "years"
+  },
+  "30-44": {
+   "state": "stated",
+   "from": "30",
+   "from_included": true,
+   "to": "44",
+   "to_included": true,
+   "unit": "years"
+  },
+  "45-59": {
+   "state": "stated",
+   "from": "45",
+   "from_included": true,
+   "to": "59",
+   "to_included": true,
+   "unit": "years"
+  },
+  "60-74": {
+   "state": "stated",
+   "from": "60",
+   "from_included": true,
+   "to": "74",
+   "to_included": true,
+   "unit": "years"
+  },
+  "75-90": {
+   "state": "stated",
+   "from": "75",
+   "from_included": true,
+   "to": "90",
+   "to_included": true,
+   "unit": "years"
+  }
+ },
+ "cohorts": [
+  {
+   "id": "china-cardiometabolic-2024:triglycerides",
+   "source_id": "china-cardiometabolic-2024",
+   "label": "Chinese Han adults of seven cities, one laboratory: triglycerides",
+   "countries": [
+    "CN"
+   ],
+   "recruitment_years": {
+    "from": {
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "recruited from June 2020",
+      "column": null,
+      "pattern": "From June (?P<value>[0-9]{4}) to December [0-9]{4}, a cohort of"
+     },
+     "as": "integer"
+    },
+    "to": {
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "recruited to December 2020",
+      "column": null,
+      "pattern": "From June [0-9]{4} to December (?P<value>[0-9]{4}), a cohort of"
+     },
+     "as": "integer"
+    }
+   },
+   "sampling": "direct",
+   "health_definition": "People at a routine health check who had lived in the city for at least 1 year. Entry limits on the person's own results: glucose below 7.0 mmol/L, total cholesterol below 5.2, triglycerides below 1.7, LDL cholesterol below 3.4 and HDL cholesterol at least 1.0 mmol/L. So the upper limits of the lipids cannot be above the entry limits. Results outside the limits in use were removed.",
+   "exclusions": "History of severe disease (coronary heart disease, kidney or liver disease, diabetes, hypertension, inherited metabolic disease); surgery within 6 months; acute symptoms; medicines within 2 weeks; hospital stay within 1 month; pregnant, lactating or within 1 year after birth; sample taken after a night shift or violent motion; body mass index of 28 or more, or below 18.5; alcohol, tobacco or oral contraceptives. Outliers removed with the Tukey test.",
+   "n_total": {
+    "locator": {
+     "type": "xml_cell",
+     "page": null,
+     "table": "t6",
+     "row": "Analyte=TG (mmol/L); Area=–; Sex=M + F; Age (years)=–",
+     "column": "value=N",
+     "pattern": null
+    },
+    "as": "integer"
+   },
+   "n_unit": "people",
+   "fasting": "fasting",
+   "specimen": "serum",
+   "assay": {
+    "method": {
+     "locator": {
+      "type": "xml_cell",
+      "page": null,
+      "table": "t1",
+      "row": "Analysis=TG",
+      "column": "value=Methodology",
+      "pattern": "(?P<value>.+)"
+     }
+    },
+    "platform": {
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Serum samples analyzed on the Mindray system",
+      "column": null,
+      "pattern": "were analyzed on the (?P<value>Mindray [^(]+? system) \\("
+     }
+    },
+    "traceable_to": null
+   },
+   "population_descriptors": [
+    {
+     "taxonomy": "words of the source",
+     "value": {
+      "locator": {
+       "type": "html_text",
+       "page": null,
+       "table": null,
+       "row": "a cohort of Chinese Han adults",
+       "column": null,
+       "pattern": "a cohort of [0-9,]+ (?P<value>Chinese \\w+) adults aged"
+      }
+     }
+    }
+   ],
+   "strata": [
+    {
+     "id": "all-18-90",
+     "sex": "all",
+     "age": "18-90",
+     "n": {
+      "locator": {
+       "type": "xml_cell",
+       "page": null,
+       "table": "t6",
+       "row": "Analyte=TG (mmol/L); Area=–; Sex=M + F; Age (years)=–",
+       "column": "value=N",
+       "pattern": null
+      },
+      "as": "integer"
+     }
+    }
+   ]
+  },
+  {
+   "id": "china-cardiometabolic-2024:total-cholesterol",
+   "source_id": "china-cardiometabolic-2024",
+   "label": "Chinese Han adults of seven cities, one laboratory: total-cholesterol",
+   "countries": [
+    "CN"
+   ],
+   "recruitment_years": {
+    "from": {
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "recruited from June 2020",
+      "column": null,
+      "pattern": "From June (?P<value>[0-9]{4}) to December [0-9]{4}, a cohort of"
+     },
+     "as": "integer"
+    },
+    "to": {
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "recruited to December 2020",
+      "column": null,
+      "pattern": "From June [0-9]{4} to December (?P<value>[0-9]{4}), a cohort of"
+     },
+     "as": "integer"
+    }
+   },
+   "sampling": "direct",
+   "health_definition": "People at a routine health check who had lived in the city for at least 1 year. Entry limits on the person's own results: glucose below 7.0 mmol/L, total cholesterol below 5.2, triglycerides below 1.7, LDL cholesterol below 3.4 and HDL cholesterol at least 1.0 mmol/L. So the upper limits of the lipids cannot be above the entry limits. Results outside the limits in use were removed.",
+   "exclusions": "History of severe disease (coronary heart disease, kidney or liver disease, diabetes, hypertension, inherited metabolic disease); surgery within 6 months; acute symptoms; medicines within 2 weeks; hospital stay within 1 month; pregnant, lactating or within 1 year after birth; sample taken after a night shift or violent motion; body mass index of 28 or more, or below 18.5; alcohol, tobacco or oral contraceptives. Outliers removed with the Tukey test.",
+   "n_total": {
+    "locator": {
+     "type": "xml_cell",
+     "page": null,
+     "table": "t6",
+     "row": "Analyte=TC (mmol/L); Area=–; Sex=M + F; Age (years)=–",
+     "column": "value=N",
+     "pattern": null
+    },
+    "as": "integer"
+   },
+   "n_unit": "people",
+   "fasting": "fasting",
+   "specimen": "serum",
+   "assay": {
+    "method": {
+     "locator": {
+      "type": "xml_cell",
+      "page": null,
+      "table": "t1",
+      "row": "Analysis=TC",
+      "column": "value=Methodology",
+      "pattern": "(?P<value>.+)"
+     }
+    },
+    "platform": {
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Serum samples analyzed on the Mindray system",
+      "column": null,
+      "pattern": "were analyzed on the (?P<value>Mindray [^(]+? system) \\("
+     }
+    },
+    "traceable_to": null
+   },
+   "population_descriptors": [
+    {
+     "taxonomy": "words of the source",
+     "value": {
+      "locator": {
+       "type": "html_text",
+       "page": null,
+       "table": null,
+       "row": "a cohort of Chinese Han adults",
+       "column": null,
+       "pattern": "a cohort of [0-9,]+ (?P<value>Chinese \\w+) adults aged"
+      }
+     }
+    }
+   ],
+   "strata": [
+    {
+     "id": "all-18-90",
+     "sex": "all",
+     "age": "18-90",
+     "n": {
+      "locator": {
+       "type": "xml_cell",
+       "page": null,
+       "table": "t6",
+       "row": "Analyte=TC (mmol/L); Area=–; Sex=M + F; Age (years)=–",
+       "column": "value=N",
+       "pattern": null
+      },
+      "as": "integer"
+     }
+    }
+   ]
+  },
+  {
+   "id": "china-cardiometabolic-2024:ldl-cholesterol",
+   "source_id": "china-cardiometabolic-2024",
+   "label": "Chinese Han adults of seven cities, one laboratory: ldl-cholesterol",
+   "countries": [
+    "CN"
+   ],
+   "recruitment_years": {
+    "from": {
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "recruited from June 2020",
+      "column": null,
+      "pattern": "From June (?P<value>[0-9]{4}) to December [0-9]{4}, a cohort of"
+     },
+     "as": "integer"
+    },
+    "to": {
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "recruited to December 2020",
+      "column": null,
+      "pattern": "From June [0-9]{4} to December (?P<value>[0-9]{4}), a cohort of"
+     },
+     "as": "integer"
+    }
+   },
+   "sampling": "direct",
+   "health_definition": "People at a routine health check who had lived in the city for at least 1 year. Entry limits on the person's own results: glucose below 7.0 mmol/L, total cholesterol below 5.2, triglycerides below 1.7, LDL cholesterol below 3.4 and HDL cholesterol at least 1.0 mmol/L. So the upper limits of the lipids cannot be above the entry limits. Results outside the limits in use were removed.",
+   "exclusions": "History of severe disease (coronary heart disease, kidney or liver disease, diabetes, hypertension, inherited metabolic disease); surgery within 6 months; acute symptoms; medicines within 2 weeks; hospital stay within 1 month; pregnant, lactating or within 1 year after birth; sample taken after a night shift or violent motion; body mass index of 28 or more, or below 18.5; alcohol, tobacco or oral contraceptives. Outliers removed with the Tukey test.",
+   "n_total": {
+    "locator": {
+     "type": "xml_cell",
+     "page": null,
+     "table": "t6",
+     "row": "Analyte=LDLC (mmol/L); Area=–; Sex=M + F; Age (years)=–",
+     "column": "value=N",
+     "pattern": null
+    },
+    "as": "integer"
+   },
+   "n_unit": "people",
+   "fasting": "fasting",
+   "specimen": "serum",
+   "assay": {
+    "method": {
+     "locator": {
+      "type": "xml_cell",
+      "page": null,
+      "table": "t1",
+      "row": "Analysis=LDLC",
+      "column": "value=Methodology",
+      "pattern": "(?P<value>.+)"
+     }
+    },
+    "platform": {
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Serum samples analyzed on the Mindray system",
+      "column": null,
+      "pattern": "were analyzed on the (?P<value>Mindray [^(]+? system) \\("
+     }
+    },
+    "traceable_to": null
+   },
+   "population_descriptors": [
+    {
+     "taxonomy": "words of the source",
+     "value": {
+      "locator": {
+       "type": "html_text",
+       "page": null,
+       "table": null,
+       "row": "a cohort of Chinese Han adults",
+       "column": null,
+       "pattern": "a cohort of [0-9,]+ (?P<value>Chinese \\w+) adults aged"
+      }
+     }
+    }
+   ],
+   "strata": [
+    {
+     "id": "all-18-90",
+     "sex": "all",
+     "age": "18-90",
+     "n": {
+      "locator": {
+       "type": "xml_cell",
+       "page": null,
+       "table": "t6",
+       "row": "Analyte=LDLC (mmol/L); Area=–; Sex=M + F; Age (years)=–",
+       "column": "value=N",
+       "pattern": null
+      },
+      "as": "integer"
+     }
+    }
+   ]
+  },
+  {
+   "id": "china-cardiometabolic-2024:apob",
+   "source_id": "china-cardiometabolic-2024",
+   "label": "Chinese Han adults of seven cities, one laboratory: apob (unit in doubt: g/L in table 4, nmol/L in tables 3, 5 and 6)",
+   "countries": [
+    "CN"
+   ],
+   "recruitment_years": {
+    "from": {
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "recruited from June 2020",
+      "column": null,
+      "pattern": "From June (?P<value>[0-9]{4}) to December [0-9]{4}, a cohort of"
+     },
+     "as": "integer"
+    },
+    "to": {
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "recruited to December 2020",
+      "column": null,
+      "pattern": "From June [0-9]{4} to December (?P<value>[0-9]{4}), a cohort of"
+     },
+     "as": "integer"
+    }
+   },
+   "sampling": "direct",
+   "health_definition": "People at a routine health check who had lived in the city for at least 1 year. Entry limits on the person's own results: glucose below 7.0 mmol/L, total cholesterol below 5.2, triglycerides below 1.7, LDL cholesterol below 3.4 and HDL cholesterol at least 1.0 mmol/L. So the upper limits of the lipids cannot be above the entry limits. Results outside the limits in use were removed.",
+   "exclusions": "History of severe disease (coronary heart disease, kidney or liver disease, diabetes, hypertension, inherited metabolic disease); surgery within 6 months; acute symptoms; medicines within 2 weeks; hospital stay within 1 month; pregnant, lactating or within 1 year after birth; sample taken after a night shift or violent motion; body mass index of 28 or more, or below 18.5; alcohol, tobacco or oral contraceptives. Outliers removed with the Tukey test.",
+   "n_total": {
+    "locator": {
+     "type": "xml_cell",
+     "page": null,
+     "table": "t6",
+     "row": "Analyte=ApoB (nmol/L); Area=–; Sex=M + F; Age (years)=–",
+     "column": "value=N",
+     "pattern": null
+    },
+    "as": "integer"
+   },
+   "n_unit": "people",
+   "fasting": "fasting",
+   "specimen": "serum",
+   "assay": {
+    "method": {
+     "locator": {
+      "type": "xml_cell",
+      "page": null,
+      "table": "t1",
+      "row": "Analysis=ApoB",
+      "column": "value=Methodology",
+      "pattern": "(?P<value>.+)"
+     }
+    },
+    "platform": {
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Serum samples analyzed on the Mindray system",
+      "column": null,
+      "pattern": "were analyzed on the (?P<value>Mindray [^(]+? system) \\("
+     }
+    },
+    "traceable_to": null
+   },
+   "population_descriptors": [
+    {
+     "taxonomy": "words of the source",
+     "value": {
+      "locator": {
+       "type": "html_text",
+       "page": null,
+       "table": null,
+       "row": "a cohort of Chinese Han adults",
+       "column": null,
+       "pattern": "a cohort of [0-9,]+ (?P<value>Chinese \\w+) adults aged"
+      }
+     }
+    }
+   ],
+   "strata": [
+    {
+     "id": "all-18-90",
+     "sex": "all",
+     "age": "18-90",
+     "n": {
+      "locator": {
+       "type": "xml_cell",
+       "page": null,
+       "table": "t6",
+       "row": "Analyte=ApoB (nmol/L); Area=–; Sex=M + F; Age (years)=–",
+       "column": "value=N",
+       "pattern": null
+      },
+      "as": "integer"
+     }
+    }
+   ]
+  },
+  {
+   "id": "china-cardiometabolic-2024:hdl-cholesterol",
+   "source_id": "china-cardiometabolic-2024",
+   "label": "Chinese Han adults of seven cities, one laboratory: hdl-cholesterol",
+   "countries": [
+    "CN"
+   ],
+   "recruitment_years": {
+    "from": {
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "recruited from June 2020",
+      "column": null,
+      "pattern": "From June (?P<value>[0-9]{4}) to December [0-9]{4}, a cohort of"
+     },
+     "as": "integer"
+    },
+    "to": {
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "recruited to December 2020",
+      "column": null,
+      "pattern": "From June [0-9]{4} to December (?P<value>[0-9]{4}), a cohort of"
+     },
+     "as": "integer"
+    }
+   },
+   "sampling": "direct",
+   "health_definition": "People at a routine health check who had lived in the city for at least 1 year. Entry limits on the person's own results: glucose below 7.0 mmol/L, total cholesterol below 5.2, triglycerides below 1.7, LDL cholesterol below 3.4 and HDL cholesterol at least 1.0 mmol/L. So the upper limits of the lipids cannot be above the entry limits. Results outside the limits in use were removed.",
+   "exclusions": "History of severe disease (coronary heart disease, kidney or liver disease, diabetes, hypertension, inherited metabolic disease); surgery within 6 months; acute symptoms; medicines within 2 weeks; hospital stay within 1 month; pregnant, lactating or within 1 year after birth; sample taken after a night shift or violent motion; body mass index of 28 or more, or below 18.5; alcohol, tobacco or oral contraceptives. Outliers removed with the Tukey test.",
+   "n_total": null,
+   "n_unit": "people",
+   "fasting": "fasting",
+   "specimen": "serum",
+   "assay": {
+    "method": {
+     "locator": {
+      "type": "xml_cell",
+      "page": null,
+      "table": "t1",
+      "row": "Analysis=HDLC",
+      "column": "value=Methodology",
+      "pattern": "(?P<value>.+)"
+     }
+    },
+    "platform": {
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Serum samples analyzed on the Mindray system",
+      "column": null,
+      "pattern": "were analyzed on the (?P<value>Mindray [^(]+? system) \\("
+     }
+    },
+    "traceable_to": null
+   },
+   "population_descriptors": [
+    {
+     "taxonomy": "words of the source",
+     "value": {
+      "locator": {
+       "type": "html_text",
+       "page": null,
+       "table": null,
+       "row": "a cohort of Chinese Han adults",
+       "column": null,
+       "pattern": "a cohort of [0-9,]+ (?P<value>Chinese \\w+) adults aged"
+      }
+     }
+    }
+   ],
+   "strata": [
+    {
+     "id": "male-18-90",
+     "sex": "male",
+     "age": "18-90",
+     "n": {
+      "locator": {
+       "type": "xml_cell",
+       "page": null,
+       "table": "t6",
+       "row": "Analyte=HDLC (mmol/L); Area=–; Sex=M; Age (years)=–",
+       "column": "value=N",
+       "pattern": null
+      },
+      "as": "integer"
+     }
+    },
+    {
+     "id": "female-18-90",
+     "sex": "female",
+     "age": "18-90",
+     "n": {
+      "locator": {
+       "type": "xml_cell",
+       "page": null,
+       "table": "t6",
+       "row": "Analyte=HDLC (mmol/L); Area=–; Sex=F; Age (years)=–",
+       "column": "value=N",
+       "pattern": null
+      },
+      "as": "integer"
+     }
+    }
+   ]
+  },
+  {
+   "id": "china-cardiometabolic-2024:fasting-glucose.shenyang",
+   "source_id": "china-cardiometabolic-2024",
+   "label": "Chinese Han adults of seven cities, one laboratory: fasting glucose, northern China, Shenyang",
+   "countries": [
+    "CN"
+   ],
+   "recruitment_years": {
+    "from": {
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "recruited from June 2020",
+      "column": null,
+      "pattern": "From June (?P<value>[0-9]{4}) to December [0-9]{4}, a cohort of"
+     },
+     "as": "integer"
+    },
+    "to": {
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "recruited to December 2020",
+      "column": null,
+      "pattern": "From June [0-9]{4} to December (?P<value>[0-9]{4}), a cohort of"
+     },
+     "as": "integer"
+    }
+   },
+   "sampling": "direct",
+   "health_definition": "People at a routine health check who had lived in the city for at least 1 year. Entry limits on the person's own results: glucose below 7.0 mmol/L, total cholesterol below 5.2, triglycerides below 1.7, LDL cholesterol below 3.4 and HDL cholesterol at least 1.0 mmol/L. So the upper limits of the lipids cannot be above the entry limits. Results outside the limits in use were removed.",
+   "exclusions": "History of severe disease (coronary heart disease, kidney or liver disease, diabetes, hypertension, inherited metabolic disease); surgery within 6 months; acute symptoms; medicines within 2 weeks; hospital stay within 1 month; pregnant, lactating or within 1 year after birth; sample taken after a night shift or violent motion; body mass index of 28 or more, or below 18.5; alcohol, tobacco or oral contraceptives. Outliers removed with the Tukey test.",
+   "n_total": null,
+   "n_unit": "people",
+   "fasting": "fasting",
+   "specimen": "serum",
+   "assay": {
+    "method": {
+     "locator": {
+      "type": "xml_cell",
+      "page": null,
+      "table": "t1",
+      "row": "Analysis=GluG",
+      "column": "value=Methodology",
+      "pattern": "(?P<value>.+)"
+     }
+    },
+    "platform": {
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Serum samples analyzed on the Mindray system",
+      "column": null,
+      "pattern": "were analyzed on the (?P<value>Mindray [^(]+? system) \\("
+     }
+    },
+    "traceable_to": null
+   },
+   "population_descriptors": [
+    {
+     "taxonomy": "words of the source",
+     "value": {
+      "locator": {
+       "type": "html_text",
+       "page": null,
+       "table": null,
+       "row": "a cohort of Chinese Han adults",
+       "column": null,
+       "pattern": "a cohort of [0-9,]+ (?P<value>Chinese \\w+) adults aged"
+      }
+     }
+    }
+   ],
+   "strata": [
+    {
+     "id": "all-18-29",
+     "sex": "all",
+     "age": "18-29",
+     "n": {
+      "locator": {
+       "type": "xml_cell",
+       "page": null,
+       "table": "t6",
+       "row": "Analyte=GluG (mmol/L); Area=-Shenyang; Sex=M + F; Age (years)=18–29",
+       "column": "value=N",
+       "pattern": null
+      },
+      "as": "integer"
+     }
+    },
+    {
+     "id": "all-30-44",
+     "sex": "all",
+     "age": "30-44",
+     "n": {
+      "locator": {
+       "type": "xml_cell",
+       "page": null,
+       "table": "t6",
+       "row": "Analyte=GluG (mmol/L); Area=-Shenyang; Sex=M + F; Age (years)=30–44",
+       "column": "value=N",
+       "pattern": null
+      },
+      "as": "integer"
+     }
+    },
+    {
+     "id": "all-45-59",
+     "sex": "all",
+     "age": "45-59",
+     "n": {
+      "locator": {
+       "type": "xml_cell",
+       "page": null,
+       "table": "t6",
+       "row": "Analyte=GluG (mmol/L); Area=-Shenyang; Sex=M + F; Age (years)=45–59",
+       "column": "value=N",
+       "pattern": null
+      },
+      "as": "integer"
+     }
+    },
+    {
+     "id": "all-60-74",
+     "sex": "all",
+     "age": "60-74",
+     "n": {
+      "locator": {
+       "type": "xml_cell",
+       "page": null,
+       "table": "t6",
+       "row": "Analyte=GluG (mmol/L); Area=-Shenyang; Sex=M + F; Age (years)=60–74",
+       "column": "value=N",
+       "pattern": null
+      },
+      "as": "integer"
+     }
+    },
+    {
+     "id": "all-75-90",
+     "sex": "all",
+     "age": "75-90",
+     "n": {
+      "locator": {
+       "type": "xml_cell",
+       "page": null,
+       "table": "t6",
+       "row": "Analyte=GluG (mmol/L); Area=-Shenyang; Sex=M + F; Age (years)=75–90",
+       "column": "value=N",
+       "pattern": null
+      },
+      "as": "integer"
+     }
+    }
+   ]
+  },
+  {
+   "id": "china-cardiometabolic-2024:fasting-glucose.north-two-other-cities",
+   "source_id": "china-cardiometabolic-2024",
+   "label": "Chinese Han adults of seven cities, one laboratory: fasting glucose, northern China, two other cities (Beijing, Ningxia)",
+   "countries": [
+    "CN"
+   ],
+   "recruitment_years": {
+    "from": {
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "recruited from June 2020",
+      "column": null,
+      "pattern": "From June (?P<value>[0-9]{4}) to December [0-9]{4}, a cohort of"
+     },
+     "as": "integer"
+    },
+    "to": {
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "recruited to December 2020",
+      "column": null,
+      "pattern": "From June [0-9]{4} to December (?P<value>[0-9]{4}), a cohort of"
+     },
+     "as": "integer"
+    }
+   },
+   "sampling": "direct",
+   "health_definition": "People at a routine health check who had lived in the city for at least 1 year. Entry limits on the person's own results: glucose below 7.0 mmol/L, total cholesterol below 5.2, triglycerides below 1.7, LDL cholesterol below 3.4 and HDL cholesterol at least 1.0 mmol/L. So the upper limits of the lipids cannot be above the entry limits. Results outside the limits in use were removed.",
+   "exclusions": "History of severe disease (coronary heart disease, kidney or liver disease, diabetes, hypertension, inherited metabolic disease); surgery within 6 months; acute symptoms; medicines within 2 weeks; hospital stay within 1 month; pregnant, lactating or within 1 year after birth; sample taken after a night shift or violent motion; body mass index of 28 or more, or below 18.5; alcohol, tobacco or oral contraceptives. Outliers removed with the Tukey test.",
+   "n_total": null,
+   "n_unit": "people",
+   "fasting": "fasting",
+   "specimen": "serum",
+   "assay": {
+    "method": {
+     "locator": {
+      "type": "xml_cell",
+      "page": null,
+      "table": "t1",
+      "row": "Analysis=GluG",
+      "column": "value=Methodology",
+      "pattern": "(?P<value>.+)"
+     }
+    },
+    "platform": {
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Serum samples analyzed on the Mindray system",
+      "column": null,
+      "pattern": "were analyzed on the (?P<value>Mindray [^(]+? system) \\("
+     }
+    },
+    "traceable_to": null
+   },
+   "population_descriptors": [
+    {
+     "taxonomy": "words of the source",
+     "value": {
+      "locator": {
+       "type": "html_text",
+       "page": null,
+       "table": null,
+       "row": "a cohort of Chinese Han adults",
+       "column": null,
+       "pattern": "a cohort of [0-9,]+ (?P<value>Chinese \\w+) adults aged"
+      }
+     }
+    }
+   ],
+   "strata": [
+    {
+     "id": "all-18-29",
+     "sex": "all",
+     "age": "18-29",
+     "n": {
+      "locator": {
+       "type": "xml_cell",
+       "page": null,
+       "table": "t6",
+       "row": "Analyte=GluG (mmol/L); Area=-Two other cities; Sex=M + F; Age (years)=18–29",
+       "column": "value=N",
+       "pattern": null
+      },
+      "as": "integer"
+     }
+    },
+    {
+     "id": "all-30-44",
+     "sex": "all",
+     "age": "30-44",
+     "n": {
+      "locator": {
+       "type": "xml_cell",
+       "page": null,
+       "table": "t6",
+       "row": "Analyte=GluG (mmol/L); Area=-Two other cities; Sex=M + F; Age (years)=30–44",
+       "column": "value=N",
+       "pattern": null
+      },
+      "as": "integer"
+     }
+    },
+    {
+     "id": "all-45-59",
+     "sex": "all",
+     "age": "45-59",
+     "n": {
+      "locator": {
+       "type": "xml_cell",
+       "page": null,
+       "table": "t6",
+       "row": "Analyte=GluG (mmol/L); Area=-Two other cities; Sex=M + F; Age (years)=45–59",
+       "column": "value=N",
+       "pattern": null
+      },
+      "as": "integer"
+     }
+    },
+    {
+     "id": "all-60-74",
+     "sex": "all",
+     "age": "60-74",
+     "n": {
+      "locator": {
+       "type": "xml_cell",
+       "page": null,
+       "table": "t6",
+       "row": "Analyte=GluG (mmol/L); Area=-Two other cities; Sex=M + F; Age (years)=60–74",
+       "column": "value=N",
+       "pattern": null
+      },
+      "as": "integer"
+     }
+    },
+    {
+     "id": "all-75-90",
+     "sex": "all",
+     "age": "75-90",
+     "n": {
+      "locator": {
+       "type": "xml_cell",
+       "page": null,
+       "table": "t6",
+       "row": "Analyte=GluG (mmol/L); Area=-Two other cities; Sex=M + F; Age (years)=75–90",
+       "column": "value=N",
+       "pattern": null
+      },
+      "as": "integer"
+     }
+    }
+   ]
+  },
+  {
+   "id": "china-cardiometabolic-2024:fasting-glucose.nanning",
+   "source_id": "china-cardiometabolic-2024",
+   "label": "Chinese Han adults of seven cities, one laboratory: fasting glucose, southern China, Nanning",
+   "countries": [
+    "CN"
+   ],
+   "recruitment_years": {
+    "from": {
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "recruited from June 2020",
+      "column": null,
+      "pattern": "From June (?P<value>[0-9]{4}) to December [0-9]{4}, a cohort of"
+     },
+     "as": "integer"
+    },
+    "to": {
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "recruited to December 2020",
+      "column": null,
+      "pattern": "From June [0-9]{4} to December (?P<value>[0-9]{4}), a cohort of"
+     },
+     "as": "integer"
+    }
+   },
+   "sampling": "direct",
+   "health_definition": "People at a routine health check who had lived in the city for at least 1 year. Entry limits on the person's own results: glucose below 7.0 mmol/L, total cholesterol below 5.2, triglycerides below 1.7, LDL cholesterol below 3.4 and HDL cholesterol at least 1.0 mmol/L. So the upper limits of the lipids cannot be above the entry limits. Results outside the limits in use were removed.",
+   "exclusions": "History of severe disease (coronary heart disease, kidney or liver disease, diabetes, hypertension, inherited metabolic disease); surgery within 6 months; acute symptoms; medicines within 2 weeks; hospital stay within 1 month; pregnant, lactating or within 1 year after birth; sample taken after a night shift or violent motion; body mass index of 28 or more, or below 18.5; alcohol, tobacco or oral contraceptives. Outliers removed with the Tukey test.",
+   "n_total": null,
+   "n_unit": "people",
+   "fasting": "fasting",
+   "specimen": "serum",
+   "assay": {
+    "method": {
+     "locator": {
+      "type": "xml_cell",
+      "page": null,
+      "table": "t1",
+      "row": "Analysis=GluG",
+      "column": "value=Methodology",
+      "pattern": "(?P<value>.+)"
+     }
+    },
+    "platform": {
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Serum samples analyzed on the Mindray system",
+      "column": null,
+      "pattern": "were analyzed on the (?P<value>Mindray [^(]+? system) \\("
+     }
+    },
+    "traceable_to": null
+   },
+   "population_descriptors": [
+    {
+     "taxonomy": "words of the source",
+     "value": {
+      "locator": {
+       "type": "html_text",
+       "page": null,
+       "table": null,
+       "row": "a cohort of Chinese Han adults",
+       "column": null,
+       "pattern": "a cohort of [0-9,]+ (?P<value>Chinese \\w+) adults aged"
+      }
+     }
+    }
+   ],
+   "strata": [
+    {
+     "id": "all-18-29",
+     "sex": "all",
+     "age": "18-29",
+     "n": {
+      "locator": {
+       "type": "xml_cell",
+       "page": null,
+       "table": "t6",
+       "row": "Analyte=GluG (mmol/L); Area=-Nanning; Sex=M + F; Age (years)=18–29",
+       "column": "value=N",
+       "pattern": null
+      },
+      "as": "integer"
+     }
+    },
+    {
+     "id": "all-30-44",
+     "sex": "all",
+     "age": "30-44",
+     "n": {
+      "locator": {
+       "type": "xml_cell",
+       "page": null,
+       "table": "t6",
+       "row": "Analyte=GluG (mmol/L); Area=-Nanning; Sex=M + F; Age (years)=30–44",
+       "column": "value=N",
+       "pattern": null
+      },
+      "as": "integer"
+     }
+    },
+    {
+     "id": "all-45-59",
+     "sex": "all",
+     "age": "45-59",
+     "n": {
+      "locator": {
+       "type": "xml_cell",
+       "page": null,
+       "table": "t6",
+       "row": "Analyte=GluG (mmol/L); Area=-Nanning; Sex=M + F; Age (years)=45–59",
+       "column": "value=N",
+       "pattern": null
+      },
+      "as": "integer"
+     }
+    },
+    {
+     "id": "all-60-74",
+     "sex": "all",
+     "age": "60-74",
+     "n": {
+      "locator": {
+       "type": "xml_cell",
+       "page": null,
+       "table": "t6",
+       "row": "Analyte=GluG (mmol/L); Area=-Nanning; Sex=M + F; Age (years)=60–74",
+       "column": "value=N",
+       "pattern": null
+      },
+      "as": "integer"
+     }
+    }
+   ]
+  },
+  {
+   "id": "china-cardiometabolic-2024:fasting-glucose.south-three-other-cities",
+   "source_id": "china-cardiometabolic-2024",
+   "label": "Chinese Han adults of seven cities, one laboratory: fasting glucose, southern China, three other cities (Changsha, Chengdu, Hangzhou)",
+   "countries": [
+    "CN"
+   ],
+   "recruitment_years": {
+    "from": {
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "recruited from June 2020",
+      "column": null,
+      "pattern": "From June (?P<value>[0-9]{4}) to December [0-9]{4}, a cohort of"
+     },
+     "as": "integer"
+    },
+    "to": {
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "recruited to December 2020",
+      "column": null,
+      "pattern": "From June [0-9]{4} to December (?P<value>[0-9]{4}), a cohort of"
+     },
+     "as": "integer"
+    }
+   },
+   "sampling": "direct",
+   "health_definition": "People at a routine health check who had lived in the city for at least 1 year. Entry limits on the person's own results: glucose below 7.0 mmol/L, total cholesterol below 5.2, triglycerides below 1.7, LDL cholesterol below 3.4 and HDL cholesterol at least 1.0 mmol/L. So the upper limits of the lipids cannot be above the entry limits. Results outside the limits in use were removed.",
+   "exclusions": "History of severe disease (coronary heart disease, kidney or liver disease, diabetes, hypertension, inherited metabolic disease); surgery within 6 months; acute symptoms; medicines within 2 weeks; hospital stay within 1 month; pregnant, lactating or within 1 year after birth; sample taken after a night shift or violent motion; body mass index of 28 or more, or below 18.5; alcohol, tobacco or oral contraceptives. Outliers removed with the Tukey test.",
+   "n_total": null,
+   "n_unit": "people",
+   "fasting": "fasting",
+   "specimen": "serum",
+   "assay": {
+    "method": {
+     "locator": {
+      "type": "xml_cell",
+      "page": null,
+      "table": "t1",
+      "row": "Analysis=GluG",
+      "column": "value=Methodology",
+      "pattern": "(?P<value>.+)"
+     }
+    },
+    "platform": {
+     "locator": {
+      "type": "html_text",
+      "page": null,
+      "table": null,
+      "row": "Serum samples analyzed on the Mindray system",
+      "column": null,
+      "pattern": "were analyzed on the (?P<value>Mindray [^(]+? system) \\("
+     }
+    },
+    "traceable_to": null
+   },
+   "population_descriptors": [
+    {
+     "taxonomy": "words of the source",
+     "value": {
+      "locator": {
+       "type": "html_text",
+       "page": null,
+       "table": null,
+       "row": "a cohort of Chinese Han adults",
+       "column": null,
+       "pattern": "a cohort of [0-9,]+ (?P<value>Chinese \\w+) adults aged"
+      }
+     }
+    }
+   ],
+   "strata": [
+    {
+     "id": "all-18-29",
+     "sex": "all",
+     "age": "18-29",
+     "n": {
+      "locator": {
+       "type": "xml_cell",
+       "page": null,
+       "table": "t6",
+       "row": "Analyte=GluG (mmol/L); Area=-Three other cities; Sex=M + F; Age (years)=18–29",
+       "column": "value=N",
+       "pattern": null
+      },
+      "as": "integer"
+     }
+    },
+    {
+     "id": "all-30-44",
+     "sex": "all",
+     "age": "30-44",
+     "n": {
+      "locator": {
+       "type": "xml_cell",
+       "page": null,
+       "table": "t6",
+       "row": "Analyte=GluG (mmol/L); Area=-Three other cities; Sex=M + F; Age (years)=30–44",
+       "column": "value=N",
+       "pattern": null
+      },
+      "as": "integer"
+     }
+    },
+    {
+     "id": "all-45-59",
+     "sex": "all",
+     "age": "45-59",
+     "n": {
+      "locator": {
+       "type": "xml_cell",
+       "page": null,
+       "table": "t6",
+       "row": "Analyte=GluG (mmol/L); Area=-Three other cities; Sex=M + F; Age (years)=45–59",
+       "column": "value=N",
+       "pattern": null
+      },
+      "as": "integer"
+     }
+    },
+    {
+     "id": "all-60-74",
+     "sex": "all",
+     "age": "60-74",
+     "n": {
+      "locator": {
+       "type": "xml_cell",
+       "page": null,
+       "table": "t6",
+       "row": "Analyte=GluG (mmol/L); Area=-Three other cities; Sex=M + F; Age (years)=60–74",
+       "column": "value=N",
+       "pattern": null
+      },
+      "as": "integer"
+     }
+    },
+    {
+     "id": "all-75-90",
+     "sex": "all",
+     "age": "75-90",
+     "n": {
+      "locator": {
+       "type": "xml_cell",
+       "page": null,
+       "table": "t6",
+       "row": "Analyte=GluG (mmol/L); Area=-Three other cities; Sex=M + F; Age (years)=75–90",
+       "column": "value=N",
+       "pattern": null
+      },
+      "as": "integer"
+     }
+    }
+   ]
+  }
+ ],
+ "defaults": {
+  "kind": "reference_interval",
+  "kind_source_label": "reference interval (RI): lower limit (LL) and upper limit (UL)",
+  "unit_from": {
+   "column": "Analyte",
+   "pattern": "\\((?P<unit>[^)]+)\\)$"
+  },
+  "low_included": true,
+  "high_included": true,
+  "quantile_low": {
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "lower RI limit set as the 2.5th percentile",
+    "column": null,
+    "pattern": "limits of the lower and upper RI were set as the (?P<value>[0-9.]+)th and [0-9.]+th percentiles"
+   },
+   "as": "fraction_of_100"
+  },
+  "quantile_high": {
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "upper RI limit set as the 97.5th percentile",
+    "column": null,
+    "pattern": "limits of the lower and upper RI were set as the [0-9.]+th and (?P<value>[0-9.]+)th percentiles"
+   },
+   "as": "fraction_of_100"
+  }
+ },
+ "rows": [
+  {
+   "id": "triglycerides.china-cardiometabolic-2024.ri.all-18-90",
+   "measure_id": "triglycerides",
+   "cohort_id": "china-cardiometabolic-2024:triglycerides",
+   "stratum_id": "all-18-90",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "t6",
+    "row": "Analyte=TG (mmol/L); Area=–; Sex=M + F; Age (years)=–",
+    "column": "low=LL; high=UL",
+    "pattern": null
+   }
+  },
+  {
+   "id": "total-cholesterol.china-cardiometabolic-2024.ri.all-18-90",
+   "measure_id": "total-cholesterol",
+   "cohort_id": "china-cardiometabolic-2024:total-cholesterol",
+   "stratum_id": "all-18-90",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "t6",
+    "row": "Analyte=TC (mmol/L); Area=–; Sex=M + F; Age (years)=–",
+    "column": "low=LL; high=UL",
+    "pattern": null
+   }
+  },
+  {
+   "id": "ldl-cholesterol.china-cardiometabolic-2024.ri.all-18-90",
+   "measure_id": "ldl-cholesterol",
+   "cohort_id": "china-cardiometabolic-2024:ldl-cholesterol",
+   "stratum_id": "all-18-90",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "t6",
+    "row": "Analyte=LDLC (mmol/L); Area=–; Sex=M + F; Age (years)=–",
+    "column": "low=LL; high=UL",
+    "pattern": null
+   }
+  },
+  {
+   "id": "apob.china-cardiometabolic-2024.ri.all-18-90",
+   "measure_id": "apob",
+   "cohort_id": "china-cardiometabolic-2024:apob",
+   "stratum_id": "all-18-90",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "t6",
+    "row": "Analyte=ApoB (nmol/L); Area=–; Sex=M + F; Age (years)=–",
+    "column": "low=LL; high=UL",
+    "pattern": null
+   }
+  },
+  {
+   "id": "hdl-cholesterol.china-cardiometabolic-2024.ri.male-18-90",
+   "measure_id": "hdl-cholesterol",
+   "cohort_id": "china-cardiometabolic-2024:hdl-cholesterol",
+   "stratum_id": "male-18-90",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "t6",
+    "row": "Analyte=HDLC (mmol/L); Area=–; Sex=M; Age (years)=–",
+    "column": "low=LL; high=UL",
+    "pattern": null
+   }
+  },
+  {
+   "id": "hdl-cholesterol.china-cardiometabolic-2024.ri.female-18-90",
+   "measure_id": "hdl-cholesterol",
+   "cohort_id": "china-cardiometabolic-2024:hdl-cholesterol",
+   "stratum_id": "female-18-90",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "t6",
+    "row": "Analyte=HDLC (mmol/L); Area=–; Sex=F; Age (years)=–",
+    "column": "low=LL; high=UL",
+    "pattern": null
+   }
+  },
+  {
+   "id": "fasting-glucose.china-cardiometabolic-2024.ri.shenyang.all-18-29",
+   "measure_id": "fasting-glucose",
+   "cohort_id": "china-cardiometabolic-2024:fasting-glucose.shenyang",
+   "stratum_id": "all-18-29",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "t6",
+    "row": "Analyte=GluG (mmol/L); Area=-Shenyang; Sex=M + F; Age (years)=18–29",
+    "column": "low=LL; high=UL",
+    "pattern": null
+   }
+  },
+  {
+   "id": "fasting-glucose.china-cardiometabolic-2024.ri.shenyang.all-30-44",
+   "measure_id": "fasting-glucose",
+   "cohort_id": "china-cardiometabolic-2024:fasting-glucose.shenyang",
+   "stratum_id": "all-30-44",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "t6",
+    "row": "Analyte=GluG (mmol/L); Area=-Shenyang; Sex=M + F; Age (years)=30–44",
+    "column": "low=LL; high=UL",
+    "pattern": null
+   }
+  },
+  {
+   "id": "fasting-glucose.china-cardiometabolic-2024.ri.shenyang.all-45-59",
+   "measure_id": "fasting-glucose",
+   "cohort_id": "china-cardiometabolic-2024:fasting-glucose.shenyang",
+   "stratum_id": "all-45-59",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "t6",
+    "row": "Analyte=GluG (mmol/L); Area=-Shenyang; Sex=M + F; Age (years)=45–59",
+    "column": "low=LL; high=UL",
+    "pattern": null
+   }
+  },
+  {
+   "id": "fasting-glucose.china-cardiometabolic-2024.ri.shenyang.all-60-74",
+   "measure_id": "fasting-glucose",
+   "cohort_id": "china-cardiometabolic-2024:fasting-glucose.shenyang",
+   "stratum_id": "all-60-74",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "t6",
+    "row": "Analyte=GluG (mmol/L); Area=-Shenyang; Sex=M + F; Age (years)=60–74",
+    "column": "low=LL; high=UL",
+    "pattern": null
+   }
+  },
+  {
+   "id": "fasting-glucose.china-cardiometabolic-2024.ri.shenyang.all-75-90",
+   "measure_id": "fasting-glucose",
+   "cohort_id": "china-cardiometabolic-2024:fasting-glucose.shenyang",
+   "stratum_id": "all-75-90",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "t6",
+    "row": "Analyte=GluG (mmol/L); Area=-Shenyang; Sex=M + F; Age (years)=75–90",
+    "column": "low=LL; high=UL",
+    "pattern": null
+   }
+  },
+  {
+   "id": "fasting-glucose.china-cardiometabolic-2024.ri.north-two-other-cities.all-18-29",
+   "measure_id": "fasting-glucose",
+   "cohort_id": "china-cardiometabolic-2024:fasting-glucose.north-two-other-cities",
+   "stratum_id": "all-18-29",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "t6",
+    "row": "Analyte=GluG (mmol/L); Area=-Two other cities; Sex=M + F; Age (years)=18–29",
+    "column": "low=LL; high=UL",
+    "pattern": null
+   }
+  },
+  {
+   "id": "fasting-glucose.china-cardiometabolic-2024.ri.north-two-other-cities.all-30-44",
+   "measure_id": "fasting-glucose",
+   "cohort_id": "china-cardiometabolic-2024:fasting-glucose.north-two-other-cities",
+   "stratum_id": "all-30-44",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "t6",
+    "row": "Analyte=GluG (mmol/L); Area=-Two other cities; Sex=M + F; Age (years)=30–44",
+    "column": "low=LL; high=UL",
+    "pattern": null
+   }
+  },
+  {
+   "id": "fasting-glucose.china-cardiometabolic-2024.ri.north-two-other-cities.all-45-59",
+   "measure_id": "fasting-glucose",
+   "cohort_id": "china-cardiometabolic-2024:fasting-glucose.north-two-other-cities",
+   "stratum_id": "all-45-59",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "t6",
+    "row": "Analyte=GluG (mmol/L); Area=-Two other cities; Sex=M + F; Age (years)=45–59",
+    "column": "low=LL; high=UL",
+    "pattern": null
+   }
+  },
+  {
+   "id": "fasting-glucose.china-cardiometabolic-2024.ri.north-two-other-cities.all-60-74",
+   "measure_id": "fasting-glucose",
+   "cohort_id": "china-cardiometabolic-2024:fasting-glucose.north-two-other-cities",
+   "stratum_id": "all-60-74",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "t6",
+    "row": "Analyte=GluG (mmol/L); Area=-Two other cities; Sex=M + F; Age (years)=60–74",
+    "column": "low=LL; high=UL",
+    "pattern": null
+   }
+  },
+  {
+   "id": "fasting-glucose.china-cardiometabolic-2024.ri.north-two-other-cities.all-75-90",
+   "measure_id": "fasting-glucose",
+   "cohort_id": "china-cardiometabolic-2024:fasting-glucose.north-two-other-cities",
+   "stratum_id": "all-75-90",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "t6",
+    "row": "Analyte=GluG (mmol/L); Area=-Two other cities; Sex=M + F; Age (years)=75–90",
+    "column": "low=LL; high=UL",
+    "pattern": null
+   }
+  },
+  {
+   "id": "fasting-glucose.china-cardiometabolic-2024.ri.nanning.all-18-29",
+   "measure_id": "fasting-glucose",
+   "cohort_id": "china-cardiometabolic-2024:fasting-glucose.nanning",
+   "stratum_id": "all-18-29",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "t6",
+    "row": "Analyte=GluG (mmol/L); Area=-Nanning; Sex=M + F; Age (years)=18–29",
+    "column": "low=LL; high=UL",
+    "pattern": null
+   }
+  },
+  {
+   "id": "fasting-glucose.china-cardiometabolic-2024.ri.nanning.all-30-44",
+   "measure_id": "fasting-glucose",
+   "cohort_id": "china-cardiometabolic-2024:fasting-glucose.nanning",
+   "stratum_id": "all-30-44",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "t6",
+    "row": "Analyte=GluG (mmol/L); Area=-Nanning; Sex=M + F; Age (years)=30–44",
+    "column": "low=LL; high=UL",
+    "pattern": null
+   }
+  },
+  {
+   "id": "fasting-glucose.china-cardiometabolic-2024.ri.nanning.all-45-59",
+   "measure_id": "fasting-glucose",
+   "cohort_id": "china-cardiometabolic-2024:fasting-glucose.nanning",
+   "stratum_id": "all-45-59",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "t6",
+    "row": "Analyte=GluG (mmol/L); Area=-Nanning; Sex=M + F; Age (years)=45–59",
+    "column": "low=LL; high=UL",
+    "pattern": null
+   }
+  },
+  {
+   "id": "fasting-glucose.china-cardiometabolic-2024.ri.nanning.all-60-74",
+   "measure_id": "fasting-glucose",
+   "cohort_id": "china-cardiometabolic-2024:fasting-glucose.nanning",
+   "stratum_id": "all-60-74",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "t6",
+    "row": "Analyte=GluG (mmol/L); Area=-Nanning; Sex=M + F; Age (years)=60–74",
+    "column": "low=LL; high=UL",
+    "pattern": null
+   }
+  },
+  {
+   "id": "fasting-glucose.china-cardiometabolic-2024.ri.south-three-other-cities.all-18-29",
+   "measure_id": "fasting-glucose",
+   "cohort_id": "china-cardiometabolic-2024:fasting-glucose.south-three-other-cities",
+   "stratum_id": "all-18-29",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "t6",
+    "row": "Analyte=GluG (mmol/L); Area=-Three other cities; Sex=M + F; Age (years)=18–29",
+    "column": "low=LL; high=UL",
+    "pattern": null
+   }
+  },
+  {
+   "id": "fasting-glucose.china-cardiometabolic-2024.ri.south-three-other-cities.all-30-44",
+   "measure_id": "fasting-glucose",
+   "cohort_id": "china-cardiometabolic-2024:fasting-glucose.south-three-other-cities",
+   "stratum_id": "all-30-44",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "t6",
+    "row": "Analyte=GluG (mmol/L); Area=-Three other cities; Sex=M + F; Age (years)=30–44",
+    "column": "low=LL; high=UL",
+    "pattern": null
+   }
+  },
+  {
+   "id": "fasting-glucose.china-cardiometabolic-2024.ri.south-three-other-cities.all-45-59",
+   "measure_id": "fasting-glucose",
+   "cohort_id": "china-cardiometabolic-2024:fasting-glucose.south-three-other-cities",
+   "stratum_id": "all-45-59",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "t6",
+    "row": "Analyte=GluG (mmol/L); Area=-Three other cities; Sex=M + F; Age (years)=45–59",
+    "column": "low=LL; high=UL",
+    "pattern": null
+   }
+  },
+  {
+   "id": "fasting-glucose.china-cardiometabolic-2024.ri.south-three-other-cities.all-60-74",
+   "measure_id": "fasting-glucose",
+   "cohort_id": "china-cardiometabolic-2024:fasting-glucose.south-three-other-cities",
+   "stratum_id": "all-60-74",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "t6",
+    "row": "Analyte=GluG (mmol/L); Area=-Three other cities; Sex=M + F; Age (years)=60–74",
+    "column": "low=LL; high=UL",
+    "pattern": null
+   }
+  },
+  {
+   "id": "fasting-glucose.china-cardiometabolic-2024.ri.south-three-other-cities.all-75-90",
+   "measure_id": "fasting-glucose",
+   "cohort_id": "china-cardiometabolic-2024:fasting-glucose.south-three-other-cities",
+   "stratum_id": "all-75-90",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "t6",
+    "row": "Analyte=GluG (mmol/L); Area=-Three other cities; Sex=M + F; Age (years)=75–90",
+    "column": "low=LL; high=UL",
+    "pattern": null
+   }
+  }
+ ],
+ "proofs": [
+  {
+   "what": "ages 18 to 90 years",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Chinese Han adults aged 18 to 90 years",
+    "column": null,
+    "pattern": "Chinese Han adults aged 18 to 90 years who met the inclusion criteria"
+   }
+  },
+  {
+   "what": "five age groups",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "five age groups",
+    "column": null,
+    "pattern": "divided into five age groups \\(18–29, 30–44, 45–59, 60–74, and 75–90 years\\)"
+   }
+  },
+  {
+   "what": "entry limits",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Subjects met the following criteria",
+    "column": null,
+    "pattern": "Subjects met the following criteria: GluG <7\\.0 mmol/L, TC <5\\.2 mmol/L, TG <1\\.7 mmol/L, HDLC ≥1\\.0 mmol/L, and LDLC <3\\.4 mmol/L were included"
+   }
+  },
+  {
+   "what": "body mass index limits",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "body mass index (BMI)",
+    "column": null,
+    "pattern": "body mass index \\(BMI\\) ≥28 or <18\\.5 kg/m ?2"
+   }
+  },
+  {
+   "what": "fasting",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "fasted for at least 8 hours",
+    "column": null,
+    "pattern": "after they had fasted for at least 8 hours"
+   }
+  },
+  {
+   "what": "serum, one central laboratory",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "serum samples transported to the central laboratory",
+    "column": null,
+    "pattern": "serum samples were transported at −20 ℃ to the central laboratory of Beijing Anzhen Hospital"
+   }
+  },
+  {
+   "what": "outliers",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "outliers removed using the Tukey test",
+    "column": null,
+    "pattern": "outliers were then removed using the Tukey test"
+   }
+  },
+  {
+   "what": "results outside the limits in use removed",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Data from individuals with abnormal results",
+    "column": null,
+    "pattern": "Data from individuals with abnormal results outside the respective RIs were removed"
+   }
+  },
+  {
+   "what": "ApoB in g/L in table 4",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "t4",
+    "row": "Analyte=ApoB (g/L); Age (years)=18–29",
+    "column": "value=Southern China (Changsha, Chengdu, Hangzhou, and Nanning) / Male + female / n",
+    "pattern": "(?P<value>[0-9,]+)"
+   }
+  },
+  {
+   "what": "ApoB in nmol/L in table 5",
+   "locator": {
+    "type": "xml_cell",
+    "page": null,
+    "table": "t5",
+    "row": "Analyte=ApoB (nmol/L); Age (years)=18–29",
+    "column": "value=Northern China (Beijing, Shenyang, and Ningxia) / Male + female / n",
+    "pattern": "(?P<value>[0-9,]+)"
+   }
+  },
+  {
+   "what": "use by other laboratories needs validation",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "After appropriate validation",
+    "column": null,
+    "pattern": "After appropriate validation, these established RIs can be employed by other clinical laboratories"
+   }
+  }
+ ],
+ "searches": [
+  {
+   "measure_id": "triglycerides",
+   "region": "CN",
+   "kind": "reference_interval",
+   "result": "found",
+   "searched": [
+    {
+     "where": "Europe PMC, full text XML of PMC10904295: Methods, tables 1, 2, 3 and 6",
+     "words": "the whole article was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "total-cholesterol",
+   "region": "CN",
+   "kind": "reference_interval",
+   "result": "found",
+   "searched": [
+    {
+     "where": "Europe PMC, full text XML of PMC10904295: Methods, tables 1, 2, 3 and 6",
+     "words": "the whole article was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "ldl-cholesterol",
+   "region": "CN",
+   "kind": "reference_interval",
+   "result": "found",
+   "searched": [
+    {
+     "where": "Europe PMC, full text XML of PMC10904295: Methods, tables 1, 2, 3 and 6",
+     "words": "the whole article was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "hdl-cholesterol",
+   "region": "CN",
+   "kind": "reference_interval",
+   "result": "found",
+   "searched": [
+    {
+     "where": "Europe PMC, full text XML of PMC10904295: Methods, tables 1, 2, 3 and 6",
+     "words": "the whole article was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "fasting-glucose",
+   "region": "CN",
+   "kind": "reference_interval",
+   "result": "found",
+   "searched": [
+    {
+     "where": "Europe PMC, full text XML of PMC10904295: Methods, tables 1, 2, 3 and 6",
+     "words": "the whole article was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "apob",
+   "region": "CN",
+   "kind": "reference_interval",
+   "result": "found",
+   "searched": [
+    {
+     "where": "Europe PMC, full text XML of PMC10904295: Methods, tables 1, 2, 3 and 6",
+     "words": "the whole article was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "Doubt on the unit, not corrected: PMC10904295 prints ApoB in g/L in table 4 (southern China) and in nmol/L in tables 3, 5 and 6, with numbers of the same size. The row is read in table 6 and keeps nmol/L as printed there."
+  },
+  {
+   "measure_id": "lipoprotein-a",
+   "region": "CN",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "Europe PMC, full text XML of PMC10904295: Methods, tables 1, 2, 3 and 6",
+     "words": "the whole article was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "PMC10904295 prints LpA in mg/L in table 4 (southern China) and in nmol/L in tables 3, 5 and 6; table 6 also has a row LpAII in nmol/L that the article does not define, and it names no calibrator. The program cannot tell which row is lipoprotein(a) in which unit. No row was written."
+  },
+  {
+   "measure_id": "lipoprotein-a-molar",
+   "region": "CN",
+   "kind": "reference_interval",
+   "result": "not_found",
+   "searched": [
+    {
+     "where": "Europe PMC, full text XML of PMC10904295: Methods, tables 1, 2, 3 and 6",
+     "words": "the whole article was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": "PMC10904295 prints LpA in mg/L in table 4 (southern China) and in nmol/L in tables 3, 5 and 6; table 6 also has a row LpAII in nmol/L that the article does not define, and it names no calibrator. The program cannot tell which row is lipoprotein(a) in which unit. No row was written."
+  }
+ ],
+ "notes": {
+  "where the cohort facts are": "Methods, 'Study population' (people, ages, entry limits, exclusions, years), 'Sample collection' (fasting, serum, analyser, one laboratory), 'Statistical analysis' (outliers, percentiles); table 1 (method of each test); table 6 (N of each row).",
+  "unit of ApoB": "Doubt on the unit, not corrected: PMC10904295 prints ApoB in g/L in table 4 (southern China) and in nmol/L in tables 3, 5 and 6, with numbers of the same size. The row is read in table 6 and keeps nmol/L as printed there. The running text gives no unit for ApoB. Checked in the XML of Europe PMC on 2 January 2027; the PDF of the publisher was not compared.",
+  "traceability": "The article names no reference method and no reference material. It says that accuracy came from external quality assessment schemes of the Chinese National Center for Clinical Laboratories. So assay.traceable_to is null.",
+  "type of source": "primary_study: people of seven hospitals, all samples measured in one laboratory on one analyser; the article says other laboratories may use the intervals after appropriate validation.",
+  "not written": "Fasting glucose, Nanning, 75 to 90 years: the upper limit is printed as a dash (N 38). Rows LpA and LpAII: see the search note. sd-LDLC, ApoA1 and homocysteine are not in the first set. Tables 4 and 5 (every test by region, sex and age, with 90% confidence limits) are not read yet; some of their cells are misprinted, for example '1.43 (1.27–1.500'.",
+  "n_total of HDL cholesterol and glucose": "null: table 6 prints N for each row only."
+ }
+}

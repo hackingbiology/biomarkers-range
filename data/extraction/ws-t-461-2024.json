@@ -1,0 +1,183 @@
+{
+ "source_id": "ws-t-461-2024",
+ "artifact_id": "ws-t-461-2024@357a8d14f0d5",
+ "artifact": {
+  "url": "https://www.nhc.gov.cn/cms-search/downFiles/916e3fa9db544fbcad10cc83f626bd40.pdf",
+  "mirror_url": null,
+  "format": "pdf",
+  "stable": true,
+  "version_label": "WS/T 461—2024"
+ },
+ "source": {
+  "id": "ws-t-461-2024",
+  "title": "WS/T 461—2024 糖化血红蛋白检测指南 (Guideline for measurement of hemoglobin A1C)",
+  "issuer": "National Health Commission of the People's Republic of China (中华人民共和国国家卫生健康委员会)",
+  "type": "national_standard",
+  "voice": "official",
+  "url": "https://www.nhc.gov.cn/cms-search/downFiles/916e3fa9db544fbcad10cc83f626bd40.pdf",
+  "doi": null,
+  "pmid": null,
+  "published": "2024-05-09",
+  "status": "in_force",
+  "superseded_by": null,
+  "issuer_region": "CN",
+  "countries_of_collection": [],
+  "jurisdiction": [
+   "CN"
+  ],
+  "independence_cluster": "ws-t-461-2024",
+  "relations": [],
+  "rights": {
+   "licence": "official standard, public file",
+   "redistribution": "facts_and_locator",
+   "quote_allowed": true,
+   "terms_url": null,
+   "checked_on": "2027-01-02"
+  },
+  "disclosures": null,
+  "registry_id": "china-nhc"
+ },
+ "cohorts": [
+  {
+   "id": "ws-t-461-2024:literature",
+   "source_id": "ws-t-461-2024",
+   "label": "No reference people of its own: the standard takes the interval from the literature (DCCT and other studies) and tells each laboratory to judge whether it fits its people",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_reported",
+   "exclusions": "not_reported",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "not_reported",
+   "specimen": "whole blood",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": "IFCC primary reference method: section 7.2.1.1 asks the laboratory for a system traceable to it"
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "not-reported",
+     "sex": "not_reported",
+     "age": "not_reported",
+     "n": null
+    }
+   ]
+  }
+ ],
+ "defaults": {
+  "measure_id": "hba1c",
+  "cohort_id": "ws-t-461-2024:literature",
+  "stratum_id": "not-reported",
+  "kind": "reference_interval",
+  "kind_source_label": "参考区间 (reference interval)",
+  "low_included": true,
+  "high_included": true,
+  "quote": true
+ },
+ "rows": [
+  {
+   "id": "hba1c.ws-t-461-2024.ri.ifcc",
+   "locator": {
+    "type": "pdf_text",
+    "page": 8,
+    "table": "8.2 参考区间",
+    "row": "HbA1c 的参考区间, IFCC 单位",
+    "column": "参考区间",
+    "pattern": "8\\.2 参考区间 根据 DCCT 等研究报道，HbA1c 的参考区间为 (?P<low>[0-9.]+) mmol/mol～(?P<high>[0-9.]+) (?P<unit>mmol/mol)（IFCC 单位）"
+   }
+  },
+  {
+   "id": "hba1c.ws-t-461-2024.ri.ngsp",
+   "unit": "%",
+   "locator": {
+    "type": "pdf_text",
+    "page": 8,
+    "table": "8.2 参考区间",
+    "row": "HbA1c 的参考区间, NGSP 单位",
+    "column": "参考区间",
+    "pattern": "8\\.2 参考区间 根据 DCCT 等研究报道，HbA1c 的参考区间为 [0-9.]+ mmol/mol～[0-9.]+ mmol/mol（IFCC 单位） 或 (?P<low>[0-9.]+)％～ ?(?P<high>[0-9.]+)％（NGSP 单位）"
+   },
+   "note": "The file prints the full-width sign ％; the row gives the unit as %."
+  }
+ ],
+ "proofs": [
+  {
+   "what": "the interval is from the literature",
+   "locator": {
+    "type": "pdf_text",
+    "page": 8,
+    "table": null,
+    "row": "实验室可根据人群适宜性",
+    "column": null,
+    "pattern": "实验室可根据人群适宜性、量值溯源适宜性等对文献报道的参考区间进行适宜性 ?评价"
+   }
+  },
+  {
+   "what": "venous whole blood",
+   "locator": {
+    "type": "pdf_text",
+    "page": 5,
+    "table": null,
+    "row": "采集静脉全血用于 HbA1c 检测",
+    "column": null,
+    "pattern": "采集静脉全血用于 HbA1c 检测"
+   }
+  },
+  {
+   "what": "traceable to the IFCC primary reference method",
+   "locator": {
+    "type": "pdf_text",
+    "page": 6,
+    "table": null,
+    "row": "实验室应选用检测结果可溯源至 IFCC 一级参考方法的分析系统",
+    "column": null,
+    "pattern": "实验室应选用检测结果可溯源至 IFCC 一级参考方法的分析系统"
+   }
+  },
+  {
+   "what": "published and in force",
+   "locator": {
+    "type": "pdf_text",
+    "page": 1,
+    "table": null,
+    "row": "发布 实施",
+    "column": null,
+    "pattern": "2024 - 05 - 09 发布 2024 - 11 - 01 实施"
+   }
+  },
+  {
+   "what": "issuer",
+   "locator": {
+    "type": "pdf_text",
+    "page": 1,
+    "table": null,
+    "row": "中华人民共和国国家卫生健康委员会 发布",
+    "column": null,
+    "pattern": "中华人民共和国国家卫生健康委员会 发 布"
+   }
+  }
+ ],
+ "searches": [
+  {
+   "measure_id": "hba1c",
+   "region": "CN",
+   "kind": "reference_interval",
+   "result": "found",
+   "searched": [
+    {
+     "where": "site of the National Health Commission of China, file of WS/T 461—2024, section 8.2",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  }
+ ],
+ "notes": {
+  "sex and age": "Section 8.2 states neither: both are not_reported.",
+  "cohort": "The interval is not measured on Chinese reference people. The words are: 根据 DCCT 等研究报道."
+ }
+}

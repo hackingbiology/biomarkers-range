@@ -1,0 +1,231 @@
+{
+ "source_id": "ws-t-404-5-2015",
+ "artifact_id": "ws-t-404-5-2015@f14f6343bc8e",
+ "artifact": {
+  "url": "https://www.nhc.gov.cn/ewebeditor/uploadfile/2015/05/20150504152412571.pdf",
+  "mirror_url": null,
+  "format": "pdf",
+  "stable": true,
+  "version_label": null
+ },
+ "cohorts": [
+  {
+   "id": "ws-t-404-5-2015:creatinine",
+   "source_id": "ws-t-404-5-2015",
+   "label": "Chinese adults of 20 to 79 years: the multicentre study behind the standard (its annexes A and B, not read in full)",
+   "countries": [
+    "CN"
+   ],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_reported",
+   "exclusions": "not_reported",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "not_reported",
+   "specimen": "serum",
+   "assay": {
+    "method": "enzymatic and picric acid methods",
+    "platform": null,
+    "traceable_to": "isotope dilution mass spectrometry (ID-MS)"
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "male-20-59",
+     "sex": "male",
+     "age": {
+      "state": "stated",
+      "from": "20",
+      "from_included": true,
+      "to": "59",
+      "to_included": true,
+      "unit": "years"
+     },
+     "n": null
+    },
+    {
+     "id": "male-60-79",
+     "sex": "male",
+     "age": {
+      "state": "stated",
+      "from": "60",
+      "from_included": true,
+      "to": "79",
+      "to_included": true,
+      "unit": "years"
+     },
+     "n": null
+    },
+    {
+     "id": "female-20-59",
+     "sex": "female",
+     "age": {
+      "state": "stated",
+      "from": "20",
+      "from_included": true,
+      "to": "59",
+      "to_included": true,
+      "unit": "years"
+     },
+     "n": null
+    },
+    {
+     "id": "female-60-79",
+     "sex": "female",
+     "age": {
+      "state": "stated",
+      "from": "60",
+      "from_included": true,
+      "to": "79",
+      "to_included": true,
+      "unit": "years"
+     },
+     "n": null
+    }
+   ]
+  }
+ ],
+ "defaults": {
+  "kind_source_label": "参考区间 (reference interval)",
+  "cohort_id": "ws-t-404-5-2015:creatinine",
+  "quote": true
+ },
+ "rows": [
+  {
+   "id": "creatinine.ws-t-404-5-2015.ri.male-20",
+   "legacy_id": "creatinine-ws-t-404-5-2015-reference-interval-male-20",
+   "stratum_id": "male-20-59",
+   "age": {
+    "state": "stated",
+    "from": "20",
+    "from_included": true,
+    "to": "59",
+    "to_included": true,
+    "unit": "years"
+   },
+   "locator": {
+    "type": "pdf_text",
+    "page": 3,
+    "table": "表 1 中国成年人群血清尿素、肌酐参考区间",
+    "row": "血清肌酐(Cr), 男(20~59 岁)",
+    "column": "参考区间",
+    "pattern": "项目 单位 分组 参考区间 .{0,200}?20~59 岁\\) 男\\( (?P<low>[0-9]+)~(?P<high>[0-9]+) 60~79 岁\\) 男\\( [0-9]+~[0-9]+ Cr 血清肌酐\\( a\\) e μmo l/L "
+   }
+  },
+  {
+   "id": "creatinine.ws-t-404-5-2015.ri.male-60",
+   "legacy_id": "creatinine-ws-t-404-5-2015-reference-interval-male-60",
+   "stratum_id": "male-60-79",
+   "age": {
+    "state": "stated",
+    "from": "60",
+    "from_included": true,
+    "to": "79",
+    "to_included": true,
+    "unit": "years"
+   },
+   "locator": {
+    "type": "pdf_text",
+    "page": 3,
+    "table": "表 1 中国成年人群血清尿素、肌酐参考区间",
+    "row": "血清肌酐(Cr), 男(60~79 岁)",
+    "column": "参考区间",
+    "pattern": "项目 单位 分组 参考区间 .{0,200}?20~59 岁\\) 男\\( [0-9]+~[0-9]+ 60~79 岁\\) 男\\( (?P<low>[0-9]+)~(?P<high>[0-9]+) Cr 血清肌酐\\( a\\) e μmo l/L "
+   }
+  },
+  {
+   "id": "creatinine.ws-t-404-5-2015.ri.female-20",
+   "legacy_id": "creatinine-ws-t-404-5-2015-reference-interval-female-20",
+   "stratum_id": "female-20-59",
+   "age": {
+    "state": "stated",
+    "from": "20",
+    "from_included": true,
+    "to": "59",
+    "to_included": true,
+    "unit": "years"
+   },
+   "locator": {
+    "type": "pdf_text",
+    "page": 3,
+    "table": "表 1 中国成年人群血清尿素、肌酐参考区间",
+    "row": "血清肌酐(Cr), 女(20~59 岁)",
+    "column": "参考区间",
+    "pattern": "项目 单位 分组 参考区间 .{0,200}?Cr 血清肌酐\\( a\\) e μmo l/L 20~59 岁\\) 女\\( (?P<low>[0-9]+)~(?P<high>[0-9]+) 60~79 岁\\) 女\\("
+   }
+  },
+  {
+   "id": "creatinine.ws-t-404-5-2015.ri.female-60",
+   "legacy_id": "creatinine-ws-t-404-5-2015-reference-interval-female-60",
+   "stratum_id": "female-60-79",
+   "age": {
+    "state": "stated",
+    "from": "60",
+    "from_included": true,
+    "to": "79",
+    "to_included": true,
+    "unit": "years"
+   },
+   "locator": {
+    "type": "pdf_text",
+    "page": 3,
+    "table": "表 1 中国成年人群血清尿素、肌酐参考区间",
+    "row": "血清肌酐(Cr), 女(60~79 岁)",
+    "column": "参考区间",
+    "pattern": "项目 单位 分组 参考区间 .{0,200}?Cr 血清肌酐\\( a\\) e μmo l/L 20~59 岁\\) 女\\( [0-9]+~[0-9]+ 60~79 岁\\) 女\\( (?P<low>[0-9]+)~(?P<high>[0-9]+) 2 中国成年人群"
+   }
+  }
+ ],
+ "proofs": [
+  {
+   "what": "traceable to ID-MS, enzymatic and picric acid methods",
+   "locator": {
+    "type": "pdf_text",
+    "page": 4,
+    "table": null,
+    "row": "本文件的肌酐参考区间 ID-MS",
+    "column": null,
+    "pattern": "ID-MS\\)的 酶 法 和 苦 味 酸 法 检 测 结 果 建 立, 本文件的肌酐参考区间基于溯源至同位素 稀 释 质 谱 法\\("
+   }
+  },
+  {
+   "what": "not for a laboratory that is not traceable",
+   "locator": {
+    "type": "pdf_text",
+    "page": 4,
+    "table": null,
+    "row": "若能够溯源至 ID-MS 方法则可引用本参考区间",
+    "column": null,
+    "pattern": "若能够溯源至 ID-MS 方法则可引用本 ?参考区间,反之,不适用"
+   }
+  },
+  {
+   "what": "Chinese adults of 20 to 79 years",
+   "locator": {
+    "type": "pdf_text",
+    "page": 3,
+    "table": null,
+    "row": "中国成年人群血清尿素、肌酐参考区间见表",
+    "column": null,
+    "pattern": "20~79 岁\\)血清尿素、肌酐参考区间见表 1。 1 中国成年人群\\("
+   }
+  },
+  {
+   "what": "serum",
+   "locator": {
+    "type": "pdf_text",
+    "page": 4,
+    "table": null,
+    "row": "本文件的参考区间基于血清的检测结果建立",
+    "column": null,
+    "pattern": "本文件的参考区间基于血清的检测结果建立"
+   }
+  }
+ ],
+ "notes": {
+  "layout": "The text layer of table 1 prints the two rows of the men before the label 'Cr 血清肌酐' and the two rows of the women after it, because the label stands in the middle of its four rows; urea is printed the same way before it. The patterns are anchored on that label and on the header of the table.",
+  "unit": "Printed μmol/L (the text layer breaks it as 'μmo l/L'); the rows keep umol/L of the migrated rows.",
+  "cohort": "Annex A (how the intervals were made) and annex B (traceability) were not read in full: people, selection and size are not_reported here."
+ }
+}

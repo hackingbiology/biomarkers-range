@@ -137,6 +137,19 @@ The order of authority, as the owner set it: the owner's standing rules, then th
 **Why.** The owner's pause on consumption; AGENTS. arch 10 says itself that nothing is activated.
 **Would change it.** The owner's yes, each time.
 
+### D-26 "Adults" means women and men
+A source that states its people without naming a sex ("adults", "people with diabetes", "adults and children") and prints one value, not split by sex, is read as `sex: all`, with the reason `SEX_NOT_SPLIT_BY_SOURCE` and the place of those words. A source that says nothing on its people stays `not_reported`. For a reference interval the reference people must be stated to include both sexes.
+Why: reading every guideline literally left each of them without an answer, though the words do include both. Nothing is filled in: the words that name the people are in the record.
+What would change it: a person with medical training who says that the limit holds for one sex.
+
+### D-27 A limit of a guideline names the test, not the tube
+For `decision_limit` and `therapeutic_target`, a guideline that names the test but not the specimen passes the gate IDENTITY with the caveat `SPECIMEN_NOT_STATED_BY_GUIDELINE`, when the measure itself has one specimen. The caveat is shown on every page and in the export. For a reference interval nothing changes: an unknown specimen stops the row.
+Why: a reference interval describes measurements made in one material; a guideline speaks of the test as laboratories report it. This is our choice, looser than the Knowledge Base (policy IDENTITY), and is marked so that a reviewer can refuse it.
+What would change it: a marker for which the limit differs between serum, plasma and whole blood (glucose is one: there the specimen must be stated).
+
+### D-28 A signature binds the numbers
+The hash that a person signs covers the content of every candidate row, bounds included, not only its id. An edited number makes the signature void.
+
 ## Part 2. Errors and contradictions found in the Knowledge Base
 
 Each with the evidence. The KB is not edited: it stays as received.

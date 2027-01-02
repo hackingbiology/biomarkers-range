@@ -1,0 +1,913 @@
+{
+ "source_id": "who-ferritin-guideline-summary",
+ "artifact_id": "who-ferritin-guideline-summary@d760d66c2ccb",
+ "artifact": {
+  "url": "https://www.who.int/docs/default-source/micronutrients/ferritin-guideline/ferritin-guidelines-executivesummary.pdf",
+  "mirror_url": null,
+  "format": "pdf",
+  "stable": true,
+  "version_label": "executive summary"
+ },
+ "source": {
+  "id": "who-ferritin-guideline-summary",
+  "title": "WHO guideline: use of ferritin concentrations to assess iron status in individuals and populations. Executive summary",
+  "issuer": "World Health Organization",
+  "type": "guideline",
+  "voice": "official",
+  "url": "https://www.who.int/docs/default-source/micronutrients/ferritin-guideline/ferritin-guidelines-executivesummary.pdf",
+  "doi": null,
+  "pmid": null,
+  "published": null,
+  "status": "unknown",
+  "superseded_by": null,
+  "issuer_region": "WORLD",
+  "countries_of_collection": [],
+  "jurisdiction": [],
+  "independence_cluster": "who-ferritin-guideline",
+  "relations": [],
+  "rights": {
+   "licence": "unknown",
+   "redistribution": "unknown",
+   "quote_allowed": false,
+   "terms_url": null,
+   "checked_on": "2027-01-02"
+  },
+  "disclosures": null,
+  "registry_id": null
+ },
+ "cohorts": [
+  {
+   "id": "who-ferritin-guideline-summary:table-1",
+   "source_id": "who-ferritin-guideline-summary",
+   "label": "The people table 1 of the guideline speaks for, by age group; no reference people were measured for it",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_applicable",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "not_reported",
+   "specimen": "serum or plasma",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "pregnant",
+     "sex": "female",
+     "age": "not_reported",
+     "n": null
+    },
+    {
+     "id": "infants-0-23-months",
+     "sex": "not_reported",
+     "age": {
+      "state": "stated",
+      "from": "0",
+      "from_included": true,
+      "to": "23",
+      "to_included": true,
+      "unit": "months"
+     },
+     "n": null
+    },
+    {
+     "id": "children-24-59-months",
+     "sex": "not_reported",
+     "age": {
+      "state": "stated",
+      "from": "24",
+      "from_included": true,
+      "to": "59",
+      "to_included": true,
+      "unit": "months"
+     },
+     "n": null
+    },
+    {
+     "id": "children-5-9-years",
+     "sex": "not_reported",
+     "age": {
+      "state": "stated",
+      "from": "5",
+      "from_included": true,
+      "to": "10",
+      "to_included": false,
+      "unit": "years"
+     },
+     "n": null
+    },
+    {
+     "id": "children-5-9-years.female",
+     "sex": "female",
+     "age": {
+      "state": "stated",
+      "from": "5",
+      "from_included": true,
+      "to": "10",
+      "to_included": false,
+      "unit": "years"
+     },
+     "n": null
+    },
+    {
+     "id": "children-5-9-years.male",
+     "sex": "male",
+     "age": {
+      "state": "stated",
+      "from": "5",
+      "from_included": true,
+      "to": "10",
+      "to_included": false,
+      "unit": "years"
+     },
+     "n": null
+    },
+    {
+     "id": "adolescents-10-19-years",
+     "sex": "not_reported",
+     "age": {
+      "state": "stated",
+      "from": "10",
+      "from_included": true,
+      "to": "20",
+      "to_included": false,
+      "unit": "years"
+     },
+     "n": null
+    },
+    {
+     "id": "adolescents-10-19-years.female",
+     "sex": "female",
+     "age": {
+      "state": "stated",
+      "from": "10",
+      "from_included": true,
+      "to": "20",
+      "to_included": false,
+      "unit": "years"
+     },
+     "n": null
+    },
+    {
+     "id": "adolescents-10-19-years.male",
+     "sex": "male",
+     "age": {
+      "state": "stated",
+      "from": "10",
+      "from_included": true,
+      "to": "20",
+      "to_included": false,
+      "unit": "years"
+     },
+     "n": null
+    },
+    {
+     "id": "adults-20-59-years",
+     "sex": "not_reported",
+     "age": {
+      "state": "stated",
+      "from": "20",
+      "from_included": true,
+      "to": "59",
+      "to_included": true,
+      "unit": "years"
+     },
+     "n": null
+    },
+    {
+     "id": "adults-20-59-years.female",
+     "sex": "female",
+     "age": {
+      "state": "stated",
+      "from": "20",
+      "from_included": true,
+      "to": "59",
+      "to_included": true,
+      "unit": "years"
+     },
+     "n": null
+    },
+    {
+     "id": "adults-20-59-years.male",
+     "sex": "male",
+     "age": {
+      "state": "stated",
+      "from": "20",
+      "from_included": true,
+      "to": "59",
+      "to_included": true,
+      "unit": "years"
+     },
+     "n": null
+    },
+    {
+     "id": "older-60-years",
+     "sex": "not_reported",
+     "age": {
+      "state": "stated",
+      "from": "60",
+      "from_included": true,
+      "to": null,
+      "to_included": null,
+      "unit": "years"
+     },
+     "n": null
+    },
+    {
+     "id": "older-60-years.female",
+     "sex": "female",
+     "age": {
+      "state": "stated",
+      "from": "60",
+      "from_included": true,
+      "to": null,
+      "to_included": null,
+      "unit": "years"
+     },
+     "n": null
+    },
+    {
+     "id": "older-60-years.male",
+     "sex": "male",
+     "age": {
+      "state": "stated",
+      "from": "60",
+      "from_included": true,
+      "to": null,
+      "to_included": null,
+      "unit": "years"
+     },
+     "n": null
+    }
+   ]
+  }
+ ],
+ "defaults": {
+  "unit": "µg/L",
+  "cohort_id": "who-ferritin-guideline-summary:table-1"
+ },
+ "rows": [
+  {
+   "measure_id": "ferritin",
+   "id": "ferritin.who-ferritin-guideline-summary.dl.infants-0-23-months.deficiency",
+   "kind": "decision_limit",
+   "kind_source_label": "cut-off value to define iron deficiency",
+   "stratum_id": "infants-0-23-months",
+   "stage": {
+    "name": "Iron deficiency",
+    "stage_kind": "disease",
+    "order": 1
+   },
+   "locator": {
+    "type": "pdf_cell",
+    "page": 3,
+    "table": "Table 1. Recommended cut-off values to define iron deficiency and risk of iron overload",
+    "row": "Infants and young children (0–23 months)",
+    "column": "Serum ferritin (µg/L) / Iron deficiency / Apparently healthy",
+    "pattern": "Infants and young children\\s+(?P<high_sign><)(?P<high>[0-9]+)\\s"
+   }
+  },
+  {
+   "measure_id": "ferritin",
+   "id": "ferritin.who-ferritin-guideline-summary.ctx.infants-0-23-months.deficiency-with-inflammation",
+   "kind": "context_limit",
+   "kind_source_label": "cut-off value to define iron deficiency",
+   "stratum_id": "infants-0-23-months",
+   "stage": {
+    "name": "Iron deficiency",
+    "stage_kind": "disease",
+    "order": 1
+   },
+   "context": [
+    {
+     "type": "condition",
+     "code": "infection-or-inflammation",
+     "words": "Individuals with infection or inflammation",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 3,
+    "table": "Table 1. Recommended cut-off values to define iron deficiency and risk of iron overload",
+    "row": "Infants and young children (0–23 months)",
+    "column": "Serum ferritin (µg/L) / Iron deficiency / infection or",
+    "pattern": "Infants and young children\\s+<[0-9]+\\s+(?P<high_sign><)(?P<high>[0-9]+)\\s"
+   }
+  },
+  {
+   "measure_id": "ferritin",
+   "id": "ferritin.who-ferritin-guideline-summary.dl.children-24-59-months.deficiency",
+   "kind": "decision_limit",
+   "kind_source_label": "cut-off value to define iron deficiency",
+   "stratum_id": "children-24-59-months",
+   "stage": {
+    "name": "Iron deficiency",
+    "stage_kind": "disease",
+    "order": 1
+   },
+   "locator": {
+    "type": "pdf_cell",
+    "page": 3,
+    "table": "Table 1. Recommended cut-off values to define iron deficiency and risk of iron overload",
+    "row": "Children under 5 years (24–59 months)",
+    "column": "Serum ferritin (µg/L) / Iron deficiency / Apparently healthy",
+    "pattern": "Children under 5 years\\s+(?P<high_sign><)(?P<high>[0-9]+)\\s"
+   }
+  },
+  {
+   "measure_id": "ferritin",
+   "id": "ferritin.who-ferritin-guideline-summary.ctx.children-24-59-months.deficiency-with-inflammation",
+   "kind": "context_limit",
+   "kind_source_label": "cut-off value to define iron deficiency",
+   "stratum_id": "children-24-59-months",
+   "stage": {
+    "name": "Iron deficiency",
+    "stage_kind": "disease",
+    "order": 1
+   },
+   "context": [
+    {
+     "type": "condition",
+     "code": "infection-or-inflammation",
+     "words": "Individuals with infection or inflammation",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 3,
+    "table": "Table 1. Recommended cut-off values to define iron deficiency and risk of iron overload",
+    "row": "Children under 5 years (24–59 months)",
+    "column": "Serum ferritin (µg/L) / Iron deficiency / infection or",
+    "pattern": "Children under 5 years\\s+<[0-9]+\\s+(?P<high_sign><)(?P<high>[0-9]+)\\s"
+   }
+  },
+  {
+   "measure_id": "ferritin",
+   "id": "ferritin.who-ferritin-guideline-summary.dl.children-5-9-years.deficiency",
+   "kind": "decision_limit",
+   "kind_source_label": "cut-off value to define iron deficiency",
+   "stratum_id": "children-5-9-years",
+   "stage": {
+    "name": "Iron deficiency",
+    "stage_kind": "disease",
+    "order": 1
+   },
+   "locator": {
+    "type": "pdf_cell",
+    "page": 3,
+    "table": "Table 1. Recommended cut-off values to define iron deficiency and risk of iron overload",
+    "row": "Children (5 to less than 10 years)",
+    "column": "Serum ferritin (µg/L) / Iron deficiency / Apparently healthy",
+    "pattern": "Children \\(5 to less than\\s+(?P<high_sign><)(?P<high>[0-9]+)\\s"
+   }
+  },
+  {
+   "measure_id": "ferritin",
+   "id": "ferritin.who-ferritin-guideline-summary.ctx.children-5-9-years.deficiency-with-inflammation",
+   "kind": "context_limit",
+   "kind_source_label": "cut-off value to define iron deficiency",
+   "stratum_id": "children-5-9-years",
+   "stage": {
+    "name": "Iron deficiency",
+    "stage_kind": "disease",
+    "order": 1
+   },
+   "context": [
+    {
+     "type": "condition",
+     "code": "infection-or-inflammation",
+     "words": "Individuals with infection or inflammation",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 3,
+    "table": "Table 1. Recommended cut-off values to define iron deficiency and risk of iron overload",
+    "row": "Children (5 to less than 10 years)",
+    "column": "Serum ferritin (µg/L) / Iron deficiency / infection or",
+    "pattern": "Children \\(5 to less than\\s+<[0-9]+\\s+(?P<high_sign><)(?P<high>[0-9]+)\\s"
+   }
+  },
+  {
+   "measure_id": "ferritin",
+   "id": "ferritin.who-ferritin-guideline-summary.dl.children-5-9-years.overload-female",
+   "kind": "decision_limit",
+   "kind_source_label": "cut-off value to define risk of iron overload",
+   "stratum_id": "children-5-9-years.female",
+   "stage": {
+    "name": "Risk of iron overload",
+    "stage_kind": "risk_of_disease",
+    "order": 2
+   },
+   "locator": {
+    "type": "pdf_cell",
+    "page": 3,
+    "table": "Table 1. Recommended cut-off values to define iron deficiency and risk of iron overload",
+    "row": "Children (5 to less than 10 years), females",
+    "column": "Serum ferritin (µg/L) / Risk of iron overload / Apparently healthy",
+    "pattern": "Children \\(5 to less than[^\\n]*?(?P<low_sign>>)(?P<low>[0-9]+) females"
+   }
+  },
+  {
+   "measure_id": "ferritin",
+   "id": "ferritin.who-ferritin-guideline-summary.dl.children-5-9-years.overload-male",
+   "kind": "decision_limit",
+   "kind_source_label": "cut-off value to define risk of iron overload",
+   "stratum_id": "children-5-9-years.male",
+   "stage": {
+    "name": "Risk of iron overload",
+    "stage_kind": "risk_of_disease",
+    "order": 2
+   },
+   "locator": {
+    "type": "pdf_cell",
+    "page": 3,
+    "table": "Table 1. Recommended cut-off values to define iron deficiency and risk of iron overload",
+    "row": "Children (5 to less than 10 years), males",
+    "column": "Serum ferritin (µg/L) / Risk of iron overload / Apparently healthy",
+    "pattern": "Children \\(5 to less than[^\\n]*\\n[^\\n<>]*(?P<low_sign>>)(?P<low>[0-9]+) males"
+   }
+  },
+  {
+   "measure_id": "ferritin",
+   "id": "ferritin.who-ferritin-guideline-summary.ctx.children-5-9-years.overload-non-healthy",
+   "kind": "context_limit",
+   "kind_source_label": "cut-off value to define risk of iron overload",
+   "stratum_id": "children-5-9-years",
+   "stage": {
+    "name": "Risk of iron overload",
+    "stage_kind": "risk_of_disease",
+    "order": 2
+   },
+   "context": [
+    {
+     "type": "condition",
+     "code": "non-healthy",
+     "words": "Non-healthy individuals",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 3,
+    "table": "Table 1. Recommended cut-off values to define iron deficiency and risk of iron overload",
+    "row": "Children (5 to less than 10 years)",
+    "column": "Serum ferritin (µg/L) / Risk of iron overload / Non- healthy",
+    "pattern": "Children \\(5 to less than[^\\n]*\\s(?P<low_sign>>)(?P<low>[0-9]+)d?\\n"
+   }
+  },
+  {
+   "measure_id": "ferritin",
+   "id": "ferritin.who-ferritin-guideline-summary.dl.adolescents-10-19-years.deficiency",
+   "kind": "decision_limit",
+   "kind_source_label": "cut-off value to define iron deficiency",
+   "stratum_id": "adolescents-10-19-years",
+   "stage": {
+    "name": "Iron deficiency",
+    "stage_kind": "disease",
+    "order": 1
+   },
+   "locator": {
+    "type": "pdf_cell",
+    "page": 3,
+    "table": "Table 1. Recommended cut-off values to define iron deficiency and risk of iron overload",
+    "row": "Adolescents (10 to less than 20 years)",
+    "column": "Serum ferritin (µg/L) / Iron deficiency / Apparently healthy",
+    "pattern": "Adolescents \\(10 to less\\s+(?P<high_sign><)(?P<high>[0-9]+)\\s"
+   }
+  },
+  {
+   "measure_id": "ferritin",
+   "id": "ferritin.who-ferritin-guideline-summary.ctx.adolescents-10-19-years.deficiency-with-inflammation",
+   "kind": "context_limit",
+   "kind_source_label": "cut-off value to define iron deficiency",
+   "stratum_id": "adolescents-10-19-years",
+   "stage": {
+    "name": "Iron deficiency",
+    "stage_kind": "disease",
+    "order": 1
+   },
+   "context": [
+    {
+     "type": "condition",
+     "code": "infection-or-inflammation",
+     "words": "Individuals with infection or inflammation",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 3,
+    "table": "Table 1. Recommended cut-off values to define iron deficiency and risk of iron overload",
+    "row": "Adolescents (10 to less than 20 years)",
+    "column": "Serum ferritin (µg/L) / Iron deficiency / infection or",
+    "pattern": "Adolescents \\(10 to less\\s+<[0-9]+\\s+(?P<high_sign><)(?P<high>[0-9]+)\\s"
+   }
+  },
+  {
+   "measure_id": "ferritin",
+   "id": "ferritin.who-ferritin-guideline-summary.dl.adolescents-10-19-years.overload-female",
+   "kind": "decision_limit",
+   "kind_source_label": "cut-off value to define risk of iron overload",
+   "stratum_id": "adolescents-10-19-years.female",
+   "stage": {
+    "name": "Risk of iron overload",
+    "stage_kind": "risk_of_disease",
+    "order": 2
+   },
+   "locator": {
+    "type": "pdf_cell",
+    "page": 3,
+    "table": "Table 1. Recommended cut-off values to define iron deficiency and risk of iron overload",
+    "row": "Adolescents (10 to less than 20 years), females",
+    "column": "Serum ferritin (µg/L) / Risk of iron overload / Apparently healthy",
+    "pattern": "Adolescents \\(10 to less[^\\n]*?(?P<low_sign>>)(?P<low>[0-9]+) females"
+   }
+  },
+  {
+   "measure_id": "ferritin",
+   "id": "ferritin.who-ferritin-guideline-summary.dl.adolescents-10-19-years.overload-male",
+   "kind": "decision_limit",
+   "kind_source_label": "cut-off value to define risk of iron overload",
+   "stratum_id": "adolescents-10-19-years.male",
+   "stage": {
+    "name": "Risk of iron overload",
+    "stage_kind": "risk_of_disease",
+    "order": 2
+   },
+   "locator": {
+    "type": "pdf_cell",
+    "page": 3,
+    "table": "Table 1. Recommended cut-off values to define iron deficiency and risk of iron overload",
+    "row": "Adolescents (10 to less than 20 years), males",
+    "column": "Serum ferritin (µg/L) / Risk of iron overload / Apparently healthy",
+    "pattern": "Adolescents \\(10 to less[^\\n]*\\n[^\\n<>]*(?P<low_sign>>)(?P<low>[0-9]+) males"
+   }
+  },
+  {
+   "measure_id": "ferritin",
+   "id": "ferritin.who-ferritin-guideline-summary.ctx.adolescents-10-19-years.overload-non-healthy",
+   "kind": "context_limit",
+   "kind_source_label": "cut-off value to define risk of iron overload",
+   "stratum_id": "adolescents-10-19-years",
+   "stage": {
+    "name": "Risk of iron overload",
+    "stage_kind": "risk_of_disease",
+    "order": 2
+   },
+   "context": [
+    {
+     "type": "condition",
+     "code": "non-healthy",
+     "words": "Non-healthy individuals",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 3,
+    "table": "Table 1. Recommended cut-off values to define iron deficiency and risk of iron overload",
+    "row": "Adolescents (10 to less than 20 years)",
+    "column": "Serum ferritin (µg/L) / Risk of iron overload / Non- healthy",
+    "pattern": "Adolescents \\(10 to less[^\\n]*\\s(?P<low_sign>>)(?P<low>[0-9]+)d?\\n"
+   }
+  },
+  {
+   "measure_id": "ferritin",
+   "id": "ferritin.who-ferritin-guideline-summary.dl.adults-20-59-years.deficiency",
+   "kind": "decision_limit",
+   "kind_source_label": "cut-off value to define iron deficiency",
+   "stratum_id": "adults-20-59-years",
+   "stage": {
+    "name": "Iron deficiency",
+    "stage_kind": "disease",
+    "order": 1
+   },
+   "locator": {
+    "type": "pdf_cell",
+    "page": 3,
+    "table": "Table 1. Recommended cut-off values to define iron deficiency and risk of iron overload",
+    "row": "Adults (20–59 years)",
+    "column": "Serum ferritin (µg/L) / Iron deficiency / Apparently healthy",
+    "pattern": "Adults \\(20–59 years\\)\\s+(?P<high_sign><)(?P<high>[0-9]+)\\s"
+   }
+  },
+  {
+   "measure_id": "ferritin",
+   "id": "ferritin.who-ferritin-guideline-summary.ctx.adults-20-59-years.deficiency-with-inflammation",
+   "kind": "context_limit",
+   "kind_source_label": "cut-off value to define iron deficiency",
+   "stratum_id": "adults-20-59-years",
+   "stage": {
+    "name": "Iron deficiency",
+    "stage_kind": "disease",
+    "order": 1
+   },
+   "context": [
+    {
+     "type": "condition",
+     "code": "infection-or-inflammation",
+     "words": "Individuals with infection or inflammation",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 3,
+    "table": "Table 1. Recommended cut-off values to define iron deficiency and risk of iron overload",
+    "row": "Adults (20–59 years)",
+    "column": "Serum ferritin (µg/L) / Iron deficiency / infection or",
+    "pattern": "Adults \\(20–59 years\\)\\s+<[0-9]+\\s+(?P<high_sign><)(?P<high>[0-9]+)\\s"
+   }
+  },
+  {
+   "measure_id": "ferritin",
+   "id": "ferritin.who-ferritin-guideline-summary.dl.adults-20-59-years.overload-female",
+   "kind": "decision_limit",
+   "kind_source_label": "cut-off value to define risk of iron overload",
+   "stratum_id": "adults-20-59-years.female",
+   "stage": {
+    "name": "Risk of iron overload",
+    "stage_kind": "risk_of_disease",
+    "order": 2
+   },
+   "locator": {
+    "type": "pdf_cell",
+    "page": 3,
+    "table": "Table 1. Recommended cut-off values to define iron deficiency and risk of iron overload",
+    "row": "Adults (20–59 years), females",
+    "column": "Serum ferritin (µg/L) / Risk of iron overload / Apparently healthy",
+    "pattern": "Adults \\(20–59 years\\)[^\\n]*?(?P<low_sign>>)(?P<low>[0-9]+) females"
+   }
+  },
+  {
+   "measure_id": "ferritin",
+   "id": "ferritin.who-ferritin-guideline-summary.dl.adults-20-59-years.overload-male",
+   "kind": "decision_limit",
+   "kind_source_label": "cut-off value to define risk of iron overload",
+   "stratum_id": "adults-20-59-years.male",
+   "stage": {
+    "name": "Risk of iron overload",
+    "stage_kind": "risk_of_disease",
+    "order": 2
+   },
+   "locator": {
+    "type": "pdf_cell",
+    "page": 3,
+    "table": "Table 1. Recommended cut-off values to define iron deficiency and risk of iron overload",
+    "row": "Adults (20–59 years), males",
+    "column": "Serum ferritin (µg/L) / Risk of iron overload / Apparently healthy",
+    "pattern": "Adults \\(20–59 years\\)[^\\n]*\\n[^\\n<>]*(?P<low_sign>>)(?P<low>[0-9]+) males"
+   }
+  },
+  {
+   "measure_id": "ferritin",
+   "id": "ferritin.who-ferritin-guideline-summary.ctx.adults-20-59-years.overload-non-healthy",
+   "kind": "context_limit",
+   "kind_source_label": "cut-off value to define risk of iron overload",
+   "stratum_id": "adults-20-59-years",
+   "stage": {
+    "name": "Risk of iron overload",
+    "stage_kind": "risk_of_disease",
+    "order": 2
+   },
+   "context": [
+    {
+     "type": "condition",
+     "code": "non-healthy",
+     "words": "Non-healthy individuals",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 3,
+    "table": "Table 1. Recommended cut-off values to define iron deficiency and risk of iron overload",
+    "row": "Adults (20–59 years)",
+    "column": "Serum ferritin (µg/L) / Risk of iron overload / Non- healthy",
+    "pattern": "Adults \\(20–59 years\\)[^\\n]*\\s(?P<low_sign>>)(?P<low>[0-9]+)d?\\n"
+   }
+  },
+  {
+   "measure_id": "ferritin",
+   "id": "ferritin.who-ferritin-guideline-summary.dl.older-60-years.deficiency",
+   "kind": "decision_limit",
+   "kind_source_label": "cut-off value to define iron deficiency",
+   "stratum_id": "older-60-years",
+   "stage": {
+    "name": "Iron deficiency",
+    "stage_kind": "disease",
+    "order": 1
+   },
+   "locator": {
+    "type": "pdf_cell",
+    "page": 3,
+    "table": "Table 1. Recommended cut-off values to define iron deficiency and risk of iron overload",
+    "row": "Older persons (60+ years)",
+    "column": "Serum ferritin (µg/L) / Iron deficiency / Apparently healthy",
+    "pattern": "Older persons \\(60\\+ years\\)\\s+(?P<high_sign><)(?P<high>[0-9]+)\\s"
+   }
+  },
+  {
+   "measure_id": "ferritin",
+   "id": "ferritin.who-ferritin-guideline-summary.ctx.older-60-years.deficiency-with-inflammation",
+   "kind": "context_limit",
+   "kind_source_label": "cut-off value to define iron deficiency",
+   "stratum_id": "older-60-years",
+   "stage": {
+    "name": "Iron deficiency",
+    "stage_kind": "disease",
+    "order": 1
+   },
+   "context": [
+    {
+     "type": "condition",
+     "code": "infection-or-inflammation",
+     "words": "Individuals with infection or inflammation",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 3,
+    "table": "Table 1. Recommended cut-off values to define iron deficiency and risk of iron overload",
+    "row": "Older persons (60+ years)",
+    "column": "Serum ferritin (µg/L) / Iron deficiency / infection or",
+    "pattern": "Older persons \\(60\\+ years\\)\\s+<[0-9]+\\s+(?P<high_sign><)(?P<high>[0-9]+)\\s"
+   }
+  },
+  {
+   "measure_id": "ferritin",
+   "id": "ferritin.who-ferritin-guideline-summary.dl.older-60-years.overload-female",
+   "kind": "decision_limit",
+   "kind_source_label": "cut-off value to define risk of iron overload",
+   "stratum_id": "older-60-years.female",
+   "stage": {
+    "name": "Risk of iron overload",
+    "stage_kind": "risk_of_disease",
+    "order": 2
+   },
+   "locator": {
+    "type": "pdf_cell",
+    "page": 3,
+    "table": "Table 1. Recommended cut-off values to define iron deficiency and risk of iron overload",
+    "row": "Older persons (60+ years), females",
+    "column": "Serum ferritin (µg/L) / Risk of iron overload / Apparently healthy",
+    "pattern": "Older persons \\(60\\+ years\\)[^\\n]*?(?P<low_sign>>)(?P<low>[0-9]+) females"
+   }
+  },
+  {
+   "measure_id": "ferritin",
+   "id": "ferritin.who-ferritin-guideline-summary.dl.older-60-years.overload-male",
+   "kind": "decision_limit",
+   "kind_source_label": "cut-off value to define risk of iron overload",
+   "stratum_id": "older-60-years.male",
+   "stage": {
+    "name": "Risk of iron overload",
+    "stage_kind": "risk_of_disease",
+    "order": 2
+   },
+   "locator": {
+    "type": "pdf_cell",
+    "page": 3,
+    "table": "Table 1. Recommended cut-off values to define iron deficiency and risk of iron overload",
+    "row": "Older persons (60+ years), males",
+    "column": "Serum ferritin (µg/L) / Risk of iron overload / Apparently healthy",
+    "pattern": "Older persons \\(60\\+ years\\)[^\\n]*\\n[^\\n<>]*(?P<low_sign>>)(?P<low>[0-9]+) males"
+   }
+  },
+  {
+   "measure_id": "ferritin",
+   "id": "ferritin.who-ferritin-guideline-summary.ctx.older-60-years.overload-non-healthy",
+   "kind": "context_limit",
+   "kind_source_label": "cut-off value to define risk of iron overload",
+   "stratum_id": "older-60-years",
+   "stage": {
+    "name": "Risk of iron overload",
+    "stage_kind": "risk_of_disease",
+    "order": 2
+   },
+   "context": [
+    {
+     "type": "condition",
+     "code": "non-healthy",
+     "words": "Non-healthy individuals",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 3,
+    "table": "Table 1. Recommended cut-off values to define iron deficiency and risk of iron overload",
+    "row": "Older persons (60+ years)",
+    "column": "Serum ferritin (µg/L) / Risk of iron overload / Non- healthy",
+    "pattern": "Older persons \\(60\\+ years\\)[^\\n]*\\s(?P<low_sign>>)(?P<low>[0-9]+)d?\\n"
+   }
+  },
+  {
+   "measure_id": "ferritin",
+   "id": "ferritin.who-ferritin-guideline-summary.ctx.pregnant-first-trimester.deficiency",
+   "kind": "context_limit",
+   "kind_source_label": "cut-off value to define iron deficiency",
+   "stratum_id": "pregnant",
+   "stage": {
+    "name": "Iron deficiency",
+    "stage_kind": "disease",
+    "order": 1
+   },
+   "context": [
+    {
+     "type": "pregnancy",
+     "code": "first-trimester",
+     "words": "Pregnant women (first trimester)",
+     "negated": false
+    }
+   ],
+   "locator": {
+    "type": "pdf_cell",
+    "page": 3,
+    "table": "Table 1. Recommended cut-off values to define iron deficiency and risk of iron overload",
+    "row": "Pregnant women",
+    "column": "Serum ferritin (µg/L) / Iron deficiency / Apparently healthy",
+    "pattern": "Pregnant women\\s+(?P<high_sign><)(?P<high>[0-9]+) \\(first trimester\\)"
+   }
+  }
+ ],
+ "proofs": [
+  {
+   "what": "healthy is defined",
+   "locator": {
+    "type": "pdf_text",
+    "page": 3,
+    "table": null,
+    "row": "an apparently healthy individual is defined",
+    "column": null,
+    "pattern": "an apparently healthy individual is defined as an individual with physical well-being for their age and physiological status, without detectable diseases or infirmities"
+   }
+  },
+  {
+   "what": "specimen: serum, in the header of table 1",
+   "locator": {
+    "type": "pdf_text",
+    "page": 3,
+    "table": null,
+    "row": "Serum ferritin (µg/L)",
+    "column": null,
+    "pattern": "by age group Serum ferritin \\(µg/L\\)a,b Iron deficiency"
+   }
+  },
+  {
+   "what": "specimen: plasma or serum",
+   "locator": {
+    "type": "pdf_text",
+    "page": 3,
+    "table": null,
+    "row": "concentration of plasma/serum ferritin",
+    "column": null,
+    "pattern": "the concentration of plasma/serum ferritin is positively correlated"
+   }
+  },
+  {
+   "what": "cut-offs not changed by sex or age",
+   "locator": {
+    "type": "pdf_text",
+    "page": 3,
+    "table": null,
+    "row": "cut-off values by sex or age groups",
+    "column": null,
+    "pattern": "not sufficient to justify a change in current ferritin cut-off values to define iron deficiency and risk of iron overload by sex or age groups"
+   }
+  }
+ ],
+ "searches": [
+  {
+   "measure_id": "ferritin",
+   "region": "WORLD",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "site of the World Health Organization, executive summary of the ferritin guideline, table 1",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  }
+ ],
+ "notes": {
+  "published and licence": "The executive summary prints no year and no licence: published is null, status unknown, rights unknown. The full guideline was not read.",
+  "sex": "Table 1 states a sex only in the column 'Risk of iron overload, apparently healthy individuals' (females, males). For the other cells it states none, so sex is not_reported and those rows stop at the gate SCOPE: that is what the document gives. Recommendation 1.3 says 'menstruating women' and 'men and non-menstruating women' where the table says females and males: the row keeps the words of the table.",
+  "cohort": "A guideline has no reference people: the cohort holds only what the document states about the people it speaks for (age groups and sex of table 1, specimen). Whether the limits hold across methods is not stated on the pages read: assay is null.",
+  "unit": "The unit is in the header of the table, 'Serum ferritin (µg/L)', which the locator names as the first column header.",
+  "kinds": "Healthy people: decision_limit. With infection or inflammation, non-healthy people, pregnancy: context_limit with the condition."
+ }
+}

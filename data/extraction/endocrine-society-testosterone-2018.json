@@ -1,0 +1,29 @@
+{
+ "source_id": "endocrine-society-testosterone-2018",
+ "artifact_id": "endocrine-society-testosterone-2018@7d50732b851f",
+ "artifact": {
+  "url": "https://www.albme.gov/uploads/forms/Testosterone_Therapy_in_Men_with_Hypogonadism_An_Endocrone_Society_Clinical_Practice_Guideline.pdf",
+  "mirror_url": null,
+  "format": "pdf",
+  "stable": true,
+  "version_label": null
+ },
+ "rows": [
+  {
+   "id": "hematocrit.endocrine-society-testosterone-2018.cl.male-testosterone",
+   "legacy_id": "hematocrit-endocrine-society-testosterone-2018-context-limit-male-testosterone",
+   "sign_map": {
+    ".": ">"
+   },
+   "locator": {
+    "type": "pdf_text",
+    "page": 21,
+    "table": null,
+    "row": "hematocrit, stop therapy",
+    "column": null,
+    "pattern": "Check hematocrit at baseline, .{0,80}?If hematocrit is (?P<high_sign>\\.)(?P<high>[0-9]+)(?P<unit>%), stop therapy"
+   },
+   "note": "The text layer prints the sign > as a full stop. 'If hematocrit is >54%, stop therapy': the number itself is still inside, so the upper bound is included."
+  }
+ ]
+}

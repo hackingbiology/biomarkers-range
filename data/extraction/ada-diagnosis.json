@@ -1,0 +1,53 @@
+{
+ "source_id": "ada-diagnosis",
+ "artifact_id": "ada-diagnosis@871378491805",
+ "artifact": {
+  "url": "https://diabetes.org/about-diabetes/diagnosis",
+  "mirror_url": null,
+  "format": "html",
+  "stable": false,
+  "version_label": null
+ },
+ "rows": [
+  {
+   "id": "hba1c.ada-diagnosis.dl.below",
+   "legacy_id": "hba1c-ada-diagnosis-decision-limit-below",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Normal",
+    "column": "A1C",
+    "pattern": "Result A1C Normal (?P<high_sign>less than) (?P<high>[0-9.]+)(?P<unit>%) Prediabetes"
+   }
+  },
+  {
+   "id": "hba1c.ada-diagnosis.dl.5.7",
+   "legacy_id": "hba1c-ada-diagnosis-decision-limit-5.7",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Prediabetes",
+    "column": "A1C",
+    "pattern": "Result A1C Normal less than [0-9.]+% Prediabetes (?P<low>[0-9.]+)% to (?P<high>[0-9.]+)(?P<unit>%) Diabetes"
+   }
+  },
+  {
+   "id": "hba1c.ada-diagnosis.dl.6.5",
+   "legacy_id": "hba1c-ada-diagnosis-decision-limit-6.5",
+   "locator": {
+    "type": "html_text",
+    "page": null,
+    "table": null,
+    "row": "Diabetes",
+    "column": "A1C",
+    "pattern": "Result A1C Normal less than [0-9.]+% Prediabetes [0-9.]+% to [0-9.]+% Diabetes (?P<low>[0-9.]+)(?P<unit>%) (?P<low_sign>or higher)"
+   }
+  }
+ ],
+ "notes": {
+  "web page": "The page gives other bytes at each download: the artifact is the copy taken on 31 December 2026, and --check compares the numbers.",
+  "not read yet": "Fasting glucose on the same page."
+ }
+}

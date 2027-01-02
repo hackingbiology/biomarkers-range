@@ -1,0 +1,404 @@
+{
+ "source_id": "kdigo-ckd-2024",
+ "artifact_id": "kdigo-ckd-2024@b18db280f7dc",
+ "artifact": {
+  "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf",
+  "mirror_url": null,
+  "format": "pdf",
+  "stable": true,
+  "version_label": "Kidney International (2024) 105 (Suppl 4S), S117–S314"
+ },
+ "source": {
+  "id": "kdigo-ckd-2024",
+  "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+  "issuer": "Kidney Disease: Improving Global Outcomes (KDIGO)",
+  "type": "guideline",
+  "voice": "official",
+  "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf",
+  "doi": "10.1016/j.kint.2023.10.018",
+  "pmid": null,
+  "published": "2024",
+  "status": "in_force",
+  "superseded_by": null,
+  "issuer_region": "WORLD",
+  "countries_of_collection": [],
+  "jurisdiction": [],
+  "independence_cluster": "kdigo-ckd-2024",
+  "relations": [],
+  "rights": {
+   "licence": "CC-BY-NC-ND-4.0",
+   "redistribution": "facts_and_locator",
+   "quote_allowed": false,
+   "terms_url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+   "checked_on": "2027-01-02"
+  },
+  "disclosures": null,
+  "registry_id": "kdigo"
+ },
+ "cohorts": [
+  {
+   "id": "kdigo-ckd-2024:gfr-categories",
+   "source_id": "kdigo-ckd-2024",
+   "label": "The people the guideline speaks for: people with CKD, both adults and children. Table 2 itself states no sex, no age and no specimen",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_applicable",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "not_reported",
+   "specimen": "not_reported",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "people-with-ckd",
+     "sex": "not_reported",
+     "age": {
+      "state": "all",
+      "from": null,
+      "from_included": null,
+      "to": null,
+      "to_included": null,
+      "unit": null
+     },
+     "n": null
+    }
+   ]
+  },
+  {
+   "id": "kdigo-ckd-2024:albuminuria-categories",
+   "source_id": "kdigo-ckd-2024",
+   "label": "The people the guideline speaks for: people with CKD, both adults and children. Table 3 itself states no sex and no age; the guideline tests albuminuria in urine",
+   "countries": [],
+   "recruitment_years": null,
+   "sampling": "not_reported",
+   "health_definition": "not_applicable",
+   "exclusions": "not_applicable",
+   "n_total": null,
+   "n_unit": null,
+   "fasting": "not_reported",
+   "specimen": "urine",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "people-with-ckd",
+     "sex": "not_reported",
+     "age": {
+      "state": "all",
+      "from": null,
+      "from_included": null,
+      "to": null,
+      "to_included": null,
+      "unit": null
+     },
+     "n": null
+    }
+   ]
+  }
+ ],
+ "defaults": {
+  "kind": "decision_limit",
+  "stratum_id": "people-with-ckd"
+ },
+ "rows": [
+  {
+   "id": "egfr.kdigo-ckd-2024.dl.g1",
+   "measure_id": "egfr",
+   "cohort_id": "kdigo-ckd-2024:gfr-categories",
+   "unit": "ml/min per 1.73 m2",
+   "stage": {
+    "name": "G1, normal or high",
+    "stage_kind": "band_of_a_scale",
+    "order": 1
+   },
+   "kind_source_label": "GFR category",
+   "locator": {
+    "type": "pdf_cell",
+    "page": 22,
+    "table": "Table 2 | GFR categories in CKD",
+    "row": "G1",
+    "column": "GFR (ml/min",
+    "pattern": "\\n\\s*G1\\s+(?P<low_sign>\\$)(?P<low>[0-9]+)\\s+Normal or high"
+   },
+   "sign_map": {
+    "$": "≥"
+   },
+   "note": "The text layer of the file prints the sign ≥ as $ (the same happens in 'ACR $30 mg/g' of table 1 on this page)."
+  },
+  {
+   "id": "egfr.kdigo-ckd-2024.dl.g2",
+   "measure_id": "egfr",
+   "cohort_id": "kdigo-ckd-2024:gfr-categories",
+   "unit": "ml/min per 1.73 m2",
+   "stage": {
+    "name": "G2, mildly decreased",
+    "stage_kind": "band_of_a_scale",
+    "order": 2
+   },
+   "kind_source_label": "GFR category",
+   "locator": {
+    "type": "pdf_cell",
+    "page": 22,
+    "table": "Table 2 | GFR categories in CKD",
+    "row": "G2",
+    "column": "GFR (ml/min",
+    "pattern": "\\sG2\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s+Mildly decreased"
+   },
+   "low_included": true,
+   "high_included": true
+  },
+  {
+   "id": "egfr.kdigo-ckd-2024.dl.g3a",
+   "measure_id": "egfr",
+   "cohort_id": "kdigo-ckd-2024:gfr-categories",
+   "unit": "ml/min per 1.73 m2",
+   "stage": {
+    "name": "G3a, mildly to moderately decreased",
+    "stage_kind": "band_of_a_scale",
+    "order": 3
+   },
+   "kind_source_label": "GFR category",
+   "locator": {
+    "type": "pdf_cell",
+    "page": 22,
+    "table": "Table 2 | GFR categories in CKD",
+    "row": "G3a",
+    "column": "GFR (ml/min",
+    "pattern": "\\sG3a\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s+Mildly to moderately decreased"
+   },
+   "low_included": true,
+   "high_included": true
+  },
+  {
+   "id": "egfr.kdigo-ckd-2024.dl.g3b",
+   "measure_id": "egfr",
+   "cohort_id": "kdigo-ckd-2024:gfr-categories",
+   "unit": "ml/min per 1.73 m2",
+   "stage": {
+    "name": "G3b, moderately to severely decreased",
+    "stage_kind": "band_of_a_scale",
+    "order": 4
+   },
+   "kind_source_label": "GFR category",
+   "locator": {
+    "type": "pdf_cell",
+    "page": 22,
+    "table": "Table 2 | GFR categories in CKD",
+    "row": "G3b",
+    "column": "GFR (ml/min",
+    "pattern": "\\sG3b\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s+Moderately to severely decreased"
+   },
+   "low_included": true,
+   "high_included": true
+  },
+  {
+   "id": "egfr.kdigo-ckd-2024.dl.g4",
+   "measure_id": "egfr",
+   "cohort_id": "kdigo-ckd-2024:gfr-categories",
+   "unit": "ml/min per 1.73 m2",
+   "stage": {
+    "name": "G4, severely decreased",
+    "stage_kind": "band_of_a_scale",
+    "order": 5
+   },
+   "kind_source_label": "GFR category",
+   "locator": {
+    "type": "pdf_cell",
+    "page": 22,
+    "table": "Table 2 | GFR categories in CKD",
+    "row": "G4",
+    "column": "GFR (ml/min",
+    "pattern": "\\sG4\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s+Severely decreased"
+   },
+   "low_included": true,
+   "high_included": true
+  },
+  {
+   "id": "egfr.kdigo-ckd-2024.dl.g5",
+   "measure_id": "egfr",
+   "cohort_id": "kdigo-ckd-2024:gfr-categories",
+   "unit": "ml/min per 1.73 m2",
+   "stage": {
+    "name": "G5, kidney failure",
+    "stage_kind": "band_of_a_scale",
+    "order": 6
+   },
+   "kind_source_label": "GFR category",
+   "locator": {
+    "type": "pdf_cell",
+    "page": 22,
+    "table": "Table 2 | GFR categories in CKD",
+    "row": "G5",
+    "column": "GFR (ml/min",
+    "pattern": "\\sG5\\s+(?P<high_sign><)(?P<high>[0-9]+)\\s+Kidney failure"
+   }
+  },
+  {
+   "id": "uacr.kdigo-ckd-2024.dl.a1",
+   "measure_id": "uacr",
+   "cohort_id": "kdigo-ckd-2024:albuminuria-categories",
+   "unit": "mg/g",
+   "stage": {
+    "name": "A1, normal to mildly increased",
+    "stage_kind": "band_of_a_scale",
+    "order": 1
+   },
+   "kind_source_label": "albuminuria category, ACR (approximately equivalent)",
+   "locator": {
+    "type": "pdf_cell",
+    "page": 22,
+    "table": "Table 3 | Albuminuria categories in chronic kidney disease",
+    "row": "A1",
+    "column": "ACR (approximately / (mg/g)",
+    "pattern": "\\sA1\\s+<[0-9]+\\s+<[0-9]+\\s+(?P<high_sign><)(?P<high>[0-9]+)\\s+Normal to mildly"
+   }
+  },
+  {
+   "id": "uacr.kdigo-ckd-2024.dl.a2",
+   "measure_id": "uacr",
+   "cohort_id": "kdigo-ckd-2024:albuminuria-categories",
+   "unit": "mg/g",
+   "stage": {
+    "name": "A2, moderately increased",
+    "stage_kind": "band_of_a_scale",
+    "order": 2
+   },
+   "kind_source_label": "albuminuria category, ACR (approximately equivalent)",
+   "locator": {
+    "type": "pdf_cell",
+    "page": 22,
+    "table": "Table 3 | Albuminuria categories in chronic kidney disease",
+    "row": "A2",
+    "column": "ACR (approximately / (mg/g)",
+    "pattern": "\\sA2\\s+[0-9]+–[0-9]+\\s+[0-9]+–[0-9]+\\s+(?P<low>[0-9]+)–(?P<high>[0-9]+)\\s+Moderately increased"
+   },
+   "low_included": true,
+   "high_included": true
+  },
+  {
+   "id": "uacr.kdigo-ckd-2024.dl.a3",
+   "measure_id": "uacr",
+   "cohort_id": "kdigo-ckd-2024:albuminuria-categories",
+   "unit": "mg/g",
+   "stage": {
+    "name": "A3, severely increased",
+    "stage_kind": "band_of_a_scale",
+    "order": 3
+   },
+   "kind_source_label": "albuminuria category, ACR (approximately equivalent)",
+   "locator": {
+    "type": "pdf_cell",
+    "page": 22,
+    "table": "Table 3 | Albuminuria categories in chronic kidney disease",
+    "row": "A3",
+    "column": "ACR (approximately / (mg/g)",
+    "pattern": "\\sA3\\s+>[0-9]+\\s+>[0-9]+\\s+(?P<low_sign>>)(?P<low>[0-9]+)\\s+Severely increased"
+   }
+  }
+ ],
+ "proofs": [
+  {
+   "what": "adults and children",
+   "locator": {
+    "type": "pdf_text",
+    "page": 18,
+    "table": null,
+    "row": "people with CKD, both adults and children",
+    "column": null,
+    "pattern": "The aim is to assist clinicians caring for people with CKD, both adults and children"
+   }
+  },
+  {
+   "what": "people includes children and adolescents",
+   "locator": {
+    "type": "pdf_text",
+    "page": 26,
+    "table": null,
+    "row": "When the guideline refers to people with CKD",
+    "column": null,
+    "pattern": "When the guideline refers to people with CKD, this includes .{0,200}?children \\(people <10 years old\\) and adolescents"
+   }
+  },
+  {
+   "what": "albuminuria is tested in urine",
+   "locator": {
+    "type": "pdf_text",
+    "page": 39,
+    "table": null,
+    "row": "urine ACR",
+    "column": null,
+    "pattern": "\\(i\\) urine ACR, or \\(ii\\) reagent strip urinalysis"
+   }
+  },
+  {
+   "what": "G1 and G2 alone are not disease",
+   "locator": {
+    "type": "pdf_text",
+    "page": 22,
+    "table": null,
+    "row": "neither G1 nor G2",
+    "column": null,
+    "pattern": "neither G1 nor G2 fulﬁlls the criteria for CKD"
+   }
+  },
+  {
+   "what": "rights",
+   "locator": {
+    "type": "pdf_text",
+    "page": 15,
+    "table": null,
+    "row": "open access article under the CC BY-NC-ND license",
+    "column": null,
+    "pattern": "This is an open access ?article under the CC BY-NC-ND license"
+   }
+  }
+ ],
+ "searches": [
+  {
+   "measure_id": "egfr",
+   "region": "WORLD",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "site of KDIGO, file of the 2024 guideline on chronic kidney disease, table 2",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  },
+  {
+   "measure_id": "uacr",
+   "region": "WORLD",
+   "kind": "decision_limit",
+   "result": "found",
+   "searched": [
+    {
+     "where": "site of KDIGO, file of the 2024 guideline on chronic kidney disease, table 3",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  }
+ ],
+ "notes": {
+  "sex and age": "Tables 2 and 3 state no sex and no age. The guideline says that it is for people with CKD, both adults and children (abstract, page 18 of the file), and that 'people with CKD' includes children and adolescents (page 26): so age is all. It states no sex for the categories: sex is not_reported and the rows stop at the gate SCOPE. The guideline has sections of pediatric considerations that were not read.",
+  "specimen": "Table 2 names no specimen for GFR: not_reported. For albuminuria the guideline asks for urine ACR (page 39 of the file).",
+  "stage_kind": "band_of_a_scale for every category: the program does not judge which category is a disease. The footnote of table 2 says that G1 and G2 alone do not fulfil the criteria for CKD.",
+  "not written": "Table 3 also gives the categories in mg/mmol and as albumin excretion rate in mg/24 h: not written, to keep one unit for one measure.",
+  "bounds of a band": "60–89 and the like are bands of whole numbers: both ends are inside. The text layer prints ≥ as $."
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "source_id": "norip-2004",
+ "artifact_id": "norip-2004@aeba76a5df52",
+ "artifact": {
+  "url": "http://nyenga.net/norip/SJCLI/final/main.pdf",
+  "mirror_url": "https://web.archive.org/web/2020id_/http://nyenga.net/norip/SJCLI/final/main.pdf",
+  "format": "pdf",
+  "stable": true,
+  "version_label": null
+ },
+ "defaults": {
+  "kind_source_label": "reference interval suggested by the NORIP project group"
+ },
+ "rows": [
+  {
+   "id": "creatinine.norip-2004.ri.female",
+   "legacy_id": "creatinine-norip-2004-reference-interval-female",
+   "locator": {
+    "type": "pdf_cell",
+    "page": 3,
+    "table": "TABLE I. Common reference intervals for the Nordic countries suggested by NORIP project group",
+    "row": "Creatininium, F",
+    "column": "Suggestions / Serum",
+    "pattern": "Creatininium2[^\\n]*\\sF\\s+§18\\s[^\\n]*\\s(?P<low>[0-9]+)\\s+(?P<high>[0-9]+)\\n"
+   }
+  },
+  {
+   "id": "creatinine.norip-2004.ri.male",
+   "legacy_id": "creatinine-norip-2004-reference-interval-male",
+   "locator": {
+    "type": "pdf_cell",
+    "page": 3,
+    "table": "TABLE I. Common reference intervals for the Nordic countries suggested by NORIP project group",
+    "row": "Creatininium, M",
+    "column": "Suggestions / Serum",
+    "pattern": "Creatininium2[^\\n]*\\n\\s+M\\s+§18\\s[^\\n]*\\s(?P<low>[0-9]+)\\s+(?P<high>[0-9]+)\\n"
+   }
+  }
+ ],
+ "notes": {
+  "unit": "The text layer prints the unit of Creatininium as mmol/L: it loses the µ. The rows keep umol/L of the old catalog, which was read on the image of the page.",
+  "age": "The text layer prints ≥18 as §18. The age of the rows is the one of the migrated rows.",
+  "not read yet": "The other components of table I (albumin, glucose, cholesterols, triglycerides and more) and the people of the study."
+ }
+}

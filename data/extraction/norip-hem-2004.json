@@ -1,0 +1,260 @@
+{
+ "source_id": "norip-hem-2004",
+ "artifact_id": "norip-hem-2004@55cb10e7afd6",
+ "artifact": {
+  "url": "http://nyenga.net/norip/SJCLI/final/hem.pdf",
+  "mirror_url": "https://web.archive.org/web/2020id_/http://nyenga.net/norip/SJCLI/final/hem.pdf",
+  "format": "pdf",
+  "stable": true,
+  "version_label": null
+ },
+ "cohorts": [
+  {
+   "id": "norip-hem-2004:reference-individuals",
+   "source_id": "norip-hem-2004",
+   "label": "Healthy adults of the five Nordic countries, a subset of the people of NORIP; each sample measured at the local laboratory",
+   "countries": [
+    "DK",
+    "FI",
+    "IS",
+    "NO",
+    "SE"
+   ],
+   "recruitment_years": null,
+   "sampling": "direct",
+   "health_definition": "Healthy people as NORIP chose them; the rules and the questionnaire are in another paper (its reference 5), not read by us",
+   "exclusions": "No result was excluded except outliers. The entry rules are in another paper, not read by us",
+   "n_total": {
+    "locator": {
+     "type": "pdf_text",
+     "page": 1,
+     "table": null,
+     "row": "healthy male and female individuals",
+     "column": null,
+     "pattern": "collected from (?P<value>[0-9]+) healthy male and female individuals between 18 and 90 years of age"
+    },
+    "as": "integer"
+   },
+   "n_unit": "people",
+   "fasting": "mixed",
+   "specimen": "whole blood",
+   "assay": {
+    "method": null,
+    "platform": null,
+    "traceable_to": null
+   },
+   "population_descriptors": [],
+   "strata": [
+    {
+     "id": "female-18-91",
+     "sex": "female",
+     "age": {
+      "state": "stated",
+      "from": "18",
+      "from_included": true,
+      "to": "91",
+      "to_included": true,
+      "unit": "years"
+     },
+     "n": {
+      "locator": {
+       "type": "pdf_text",
+       "page": 3,
+       "table": null,
+       "row": "Population Females Males N",
+       "column": null,
+       "pattern": "Population Females Males N (?P<value>[0-9]+) [0-9]+ Median age"
+      },
+      "as": "integer"
+     }
+    },
+    {
+     "id": "male-18-90",
+     "sex": "male",
+     "age": {
+      "state": "stated",
+      "from": "18",
+      "from_included": true,
+      "to": "90",
+      "to_included": true,
+      "unit": "years"
+     },
+     "n": {
+      "locator": {
+       "type": "pdf_text",
+       "page": 3,
+       "table": null,
+       "row": "Population Females Males N",
+       "column": null,
+       "pattern": "Population Females Males N [0-9]+ (?P<value>[0-9]+) Median age"
+      },
+      "as": "integer"
+     }
+    }
+   ]
+  }
+ ],
+ "defaults": {
+  "kind_source_label": "non-parametric reference interval",
+  "cohort_id": "norip-hem-2004:reference-individuals",
+  "low_included": true,
+  "high_included": true,
+  "quantile_low": {
+   "locator": {
+    "type": "pdf_text",
+    "page": 2,
+    "table": null,
+    "row": "Non-parametric reference intervals",
+    "column": null,
+    "pattern": "Non-parametric reference intervals \\(between (?P<value>[0-9.]+) and [0-9.]+ percentiles\\)"
+   },
+   "as": "fraction_of_100"
+  },
+  "quantile_high": {
+   "locator": {
+    "type": "pdf_text",
+    "page": 2,
+    "table": null,
+    "row": "Non-parametric reference intervals",
+    "column": null,
+    "pattern": "Non-parametric reference intervals \\(between [0-9.]+ and (?P<value>[0-9.]+) percentiles\\)"
+   },
+   "as": "fraction_of_100"
+  }
+ },
+ "rows": [
+  {
+   "id": "hematocrit.norip-hem-2004.ri.female",
+   "legacy_id": "hematocrit-norip-hem-2004-reference-interval-female",
+   "stratum_id": "female-18-91",
+   "locator": {
+    "type": "pdf_text",
+    "page": 2,
+    "table": null,
+    "row": "B-EVF, females",
+    "column": null,
+    "pattern": "B-EVF \\(females (?P<low>[0-9.]+) – (?P<high>[0-9.]+), males [0-9.]+ – [0-9.]+\\)"
+   },
+   "note": "The abstract prints no unit for B-EVF; the unit L/L is the one of the old catalog."
+  },
+  {
+   "id": "hematocrit.norip-hem-2004.ri.male",
+   "legacy_id": "hematocrit-norip-hem-2004-reference-interval-male",
+   "stratum_id": "male-18-90",
+   "locator": {
+    "type": "pdf_text",
+    "page": 2,
+    "table": null,
+    "row": "B-EVF, males",
+    "column": null,
+    "pattern": "B-EVF \\(females [0-9.]+ – [0-9.]+, males (?P<low>[0-9.]+) – (?P<high>[0-9.]+)\\)"
+   }
+  },
+  {
+   "id": "hemoglobin.norip-hem-2004.ri.female",
+   "measure_id": "hemoglobin",
+   "kind": "reference_interval",
+   "stratum_id": "female-18-91",
+   "locator": {
+    "type": "pdf_text",
+    "page": 2,
+    "table": null,
+    "row": "B-Haemoglobin, females",
+    "column": null,
+    "pattern": "B-Haemoglobin \\(females (?P<low>[0-9.]+) – (?P<high>[0-9.]+) g/L, males [0-9.]+ – [0-9.]+ (?P<unit>g/L)\\)"
+   }
+  },
+  {
+   "id": "hemoglobin.norip-hem-2004.ri.male",
+   "measure_id": "hemoglobin",
+   "kind": "reference_interval",
+   "stratum_id": "male-18-90",
+   "locator": {
+    "type": "pdf_text",
+    "page": 2,
+    "table": null,
+    "row": "B-Haemoglobin, males",
+    "column": null,
+    "pattern": "B-Haemoglobin \\(females [0-9.]+ – [0-9.]+ g/L, males (?P<low>[0-9.]+) – (?P<high>[0-9.]+) (?P<unit>g/L)\\)"
+   }
+  }
+ ],
+ "proofs": [
+  {
+   "what": "ages of the people, by sex",
+   "locator": {
+    "type": "pdf_text",
+    "page": 3,
+    "table": null,
+    "row": "Median age (range)",
+    "column": null,
+    "pattern": "Median age \\(range\\) 48 \\(18 – 91\\) 46 \\(18 – 90\\)"
+   }
+  },
+  {
+   "what": "EDTA venous blood",
+   "locator": {
+    "type": "pdf_text",
+    "page": 1,
+    "table": null,
+    "row": "EDTA anticoagulated venous blood specimens",
+    "column": null,
+    "pattern": "measured in EDTA anticoagulated venous blood specimens"
+   }
+  },
+  {
+   "what": "part of the people fasting",
+   "locator": {
+    "type": "pdf_text",
+    "page": 3,
+    "table": null,
+    "row": "Fasting prior to sampling",
+    "column": null,
+    "pattern": "Fasting§10 h prior to sampling 83% 78%"
+   }
+  },
+  {
+   "what": "no common reference material",
+   "locator": {
+    "type": "pdf_text",
+    "page": 3,
+    "table": null,
+    "row": "No common control sample or reference substance",
+    "column": null,
+    "pattern": "No common control sample or reference .{0,120}?substance was offered to the participants"
+   }
+  },
+  {
+   "what": "measured at the local laboratory",
+   "locator": {
+    "type": "pdf_text",
+    "page": 3,
+    "table": null,
+    "row": "measurements at the local laboratory",
+    "column": null,
+    "pattern": "measurements at the local laboratory"
+   }
+  }
+ ],
+ "searches": [
+  {
+   "measure_id": "hemoglobin",
+   "region": "EU",
+   "kind": "reference_interval",
+   "result": "found",
+   "searched": [
+    {
+     "where": "files of the NORIP project on nyenga.net, haematology paper, abstract and table I",
+     "words": "the document was read",
+     "day": "2027-01-02"
+    }
+   ],
+   "note": null
+  }
+ ],
+ "notes": {
+  "ages": "The abstract says 18 to 90 years; table I gives the range of the women as 18 to 91 and of the men as 18 to 90. The strata keep table I.",
+  "traceability": "The paper says that the instruments were calibrated as the manufacturers say and that no common control sample or reference substance was offered. So assay.traceable_to is null. The paper was not read in full: the categories of instruments and the corrections for EDTA are not described here.",
+  "not read yet": "White blood cells (B-Lkc) and the other counts are printed with the power of ten run into the number (8.86109/L): they need the table, not the abstract. RDW was not looked for."
+ }
+}
