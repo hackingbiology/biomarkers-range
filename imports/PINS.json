@@ -20,5 +20,18 @@
   "sha256": "c7bb1e30bcc2d39b476e5532b782d9eaf44e64dc768c2b503ed0cab5a88f2541",
   "licence": "CC BY 4.0",
   "gives": "where the people of the United States fall, by sex and age"
+ },
+ "lifefrom-ri": {
+  "title": "Lab Reference Ranges",
+  "by": "LifeFrom",
+  "home": "https://github.com/caraulani/lab-reference-ranges",
+  "commit": "4fda6882f47343fb9df2f34bf77a6a69262f642e",
+  "date": "2026-11-25",
+  "path": "data/ranges.csv",
+  "sha256": "0dfda7c5904ecdcafae5b68383c91163246b9b0c10ea3d70a96e6f12f1cb13f2",
+  "licence": "CC BY 4.0",
+  "gives": "reference intervals as printed by ten hospital laboratories and two harmonisation bodies, each with its document and page; the rows of Canterbury Health Laboratories are Crown copyright (Health New Zealand | Te Whatu Ora)",
+  "bytes": 388546,
+  "retrieved_on": "2027-01-02"
  }
 }

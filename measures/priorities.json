@@ -5,6 +5,8 @@
   "3": "Everything else: specialised, rarely measured, without an agreed method, or not yet comparable between providers."
  },
  "basis": "Editorial choice by rule, made with the help of an AI on 2027-01-02. It is not a ranking taken from a study, and no person with medical training has reviewed it. Priority says what we work on first, not how important a test is for one person.",
+ "first_set": ["apob", "ldl-cholesterol", "lipoprotein-a", "lipoprotein-a-molar", "triglycerides", "hdl-cholesterol", "hba1c", "fasting-glucose", "fasting-insulin", "hs-crp", "egfr", "uacr", "alt", "ggt", "albumin", "hemoglobin", "rdw", "white-blood-cells", "ferritin", "tsh", "vitamin-d"],
+ "first_set_basis": "The 20 markers of the Knowledge Base v0.3, worked first whatever their priority (docs/DECISIONS.md, D-12). Lp(a) is one marker and two measures, in mass and in moles, so the list has 21 ids. It is not a ranking.",
  "1": {
   "Heart and vessels": ["systolic-blood-pressure", "diastolic-blood-pressure", "apob", "ldl-cholesterol", "lipoprotein-a", "total-cholesterol", "hdl-cholesterol", "triglycerides", "resting-heart-rate"],
   "Sugar": ["hba1c", "fasting-glucose"],
