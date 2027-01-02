@@ -23,7 +23,7 @@ SUBSTANCES = {"cholesterol": 5997, "triolein": 5497163, "glucose": 5793, "creati
 # test: (common unit, substance or None). Triglycerides are a mixture: laboratories count them as triolein.
 COMMON = {"total-cholesterol": ("mg/dL", "cholesterol"), "ldl-cholesterol": ("mg/dL", "cholesterol"), "hdl-cholesterol": ("mg/dL", "cholesterol"), "triglycerides": ("mg/dL", "triolein"), "fasting-glucose": ("mg/dL", "glucose"),
           "creatinine": ("mg/dL", "creatinine"), "uric-acid": ("mg/dL", "uric acid"), "total-testosterone": ("ng/dL", "testosterone"), "vitamin-d": ("ng/mL", "calcifediol"), "calcium": ("mg/dL", "calcium"), "homocysteine": ("µmol/L", "homocysteine"),
-          "apob": ("mg/dL", None), "hemoglobin": ("g/L", None), "ferritin": ("µg/L", None), "psa-total": ("ng/mL", None), "hs-crp": ("mg/L", None)}
+          "apob": ("mg/dL", None), "albumin": ("g/dL", None), "hemoglobin": ("g/L", None), "ferritin": ("µg/L", None), "psa-total": ("ng/mL", None), "hs-crp": ("mg/L", None)}
 SCALE = {"": 0, "m": -3, "u": -6, "n": -9, "p": -12}
 WORDS = [("micromoles", "umol"), ("micromol", "umol"), ("micrograms", "ug"), ("milligrams", "mg"), ("nanograms", "ng"), ("grams", "g"), ("deciliter", "dl"), ("decilitre", "dl"), ("millilitre", "ml"), ("milliliter", "ml"), ("litre", "l"), ("liter", "l"), ("μ", "u"), ("µ", "u"), ("mcg", "ug"), (" per ", "/")]
 
@@ -74,8 +74,8 @@ if __name__ == "__main__":
     known = masses()
     # well-known pairs printed by the guidelines themselves: the program must find them again
     for test, value, unit, expected in (("fasting-glucose", "7.0", "mmol/L", "126"), ("total-cholesterol", "5.2", "mmol/L", "201"), ("triglycerides", "1.7", "mmol/L", "151"), ("uric-acid", "420", "μmol/L", "7.06"),
-                                        ("vitamin-d", "50", "nmol/L", "20"), ("total-testosterone", "12", "nmol/L", "346"), ("apob", "1.0", "g/L", "100"), ("hemoglobin", "13", "g/dL", "130"), ("creatinine", "90", "micromol/litre", "1.02")):
+                                        ("vitamin-d", "50", "nmol/L", "20"), ("total-testosterone", "12", "nmol/L", "346"), ("apob", "1.0", "g/L", "100"), ("hemoglobin", "13", "g/dL", "130"), ("albumin", "40", "g/L", "4"), ("creatinine", "90", "micromol/litre", "1.02")):
         got = common(test, value, unit, known)
         if got != expected:
             sys.exit(f"units: {test} {value} {unit} gives {got}, not {expected}")
-    print("units: 9 known pairs found again")
+    print("units: 10 known pairs found again")

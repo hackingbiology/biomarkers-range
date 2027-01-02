@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gates — Biomarkers Range</title>
+<meta name="description" content="Which rule stops how many values.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap">
+<style>
+/* Same look as the site (scripts/site.template.html). State colours: one for each state, always beside a mark and a word. */
+:root{--bg:#f1f4f3;--paper:#fff;--ink:#25292c;--soft:#566067;--line:#d2dad7;--teal:#0a6f64;--tint:#d9ebe8;--ff:Jost,"Century Gothic",system-ui,sans-serif;
+--signed:#078a78;--candidate:#3a86d8;--conflict:#c98400;--none:#98a5a2;--bar:#0a6f64}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191a;--paper:#1f2526;--ink:#e9eeed;--soft:#a5b0b0;--line:#38413f;--teal:#33c7b8;--tint:#1d3936;--signed:#12a08c;--candidate:#4c86e0;--conflict:#bd8522;--none:#61706d;--bar:#12a08c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#15191a;--paper:#1f2526;--ink:#e9eeed;--soft:#a5b0b0;--line:#38413f;--teal:#33c7b8;--tint:#1d3936;--signed:#12a08c;--candidate:#4c86e0;--conflict:#bd8522;--none:#61706d;--bar:#12a08c;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 var(--ff)}
+main{max-width:1000px;margin:0 auto;padding:28px 16px 64px;display:grid;grid-template-columns:minmax(0,1fr);gap:36px}
+header,section{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+h1{font-size:clamp(28px,5vw,42px);line-height:1.12;font-weight:600;margin:0;text-wrap:balance}
+h2{font-size:24px;line-height:1.2;font-weight:600;margin:0;text-wrap:balance}
+h3{font-size:18px;line-height:1.3;font-weight:600;margin:0}
+p{margin:0;max-width:68ch}.soft{color:var(--soft)}.small{font-size:15px}a{color:var(--teal)}
+:is(a,summary,input,select,button):focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.notice{border:1px solid var(--line);border-left:4px solid var(--teal);background:var(--paper);border-radius:6px;padding:12px 14px;display:grid;gap:4px;font-size:16px}
+.notice b{font-weight:600}
+.pages{display:flex;flex-wrap:wrap;gap:0 18px;margin:0;padding:0;list-style:none;border-bottom:1px solid var(--line)}
+.pages a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:500}
+.pages a[aria-current="page"]{color:var(--ink);box-shadow:inset 0 -3px 0 var(--teal)}
+.lead{font-size:clamp(20px,3.4vw,26px);line-height:1.3;font-weight:500;max-width:34ch;text-wrap:balance}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.tile{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:14px 16px;display:grid;gap:2px;align-content:start}
+.tile .v{font-size:34px;line-height:1.1;font-weight:600;font-variant-numeric:tabular-nums}
+.tile .v small{font-size:17px;font-weight:400;color:var(--soft)}
+.tile .l{font-size:15px;color:var(--soft)}
+/* state: a mark, then the word; the colour is only on the mark */
+.st{display:inline-flex;align-items:flex-start;gap:7px;line-height:1.3}
+.st svg{flex:none;width:16px;height:16px;margin-top:3px}
+.mk-signed{color:var(--signed)}.mk-candidate{color:var(--candidate)}.mk-conflict{color:var(--conflict)}.mk-none{color:var(--none)}.mk-plain{color:var(--soft)}
+.why{display:block;font-size:14px;line-height:1.3;color:var(--soft);margin-top:2px}
+/* a table scrolls inside its own box */
+.box{overflow-x:auto;background:var(--paper);border:1px solid var(--line);border-radius:8px}
+.box:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+table{border-collapse:collapse;width:100%;font-size:15.5px;line-height:1.35}
+caption{text-align:left;padding:10px 12px;color:var(--soft);font-size:15px;caption-side:top}
+th,td{text-align:left;vertical-align:top;padding:9px 12px;border-top:1px solid var(--line)}
+thead th{border-top:0;font-weight:600;white-space:nowrap;background:var(--paper)}
+tbody th{font-weight:500}
+table.wide{min-width:900px}table.wide td,table.wide th{min-width:110px}.st>span{min-width:7.5em}table.wide td:last-child{min-width:360px}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td a,th a{display:inline-block;padding-block:2px}
+.val{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.id{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;color:var(--soft);overflow-wrap:anywhere}
+.grp th{background:var(--tint);font-weight:600}
+/* the first look: on a narrow screen each marker becomes a card, one line for each region */
+@media (max-width:719px){
+ .cards{background:none;border:0;overflow:visible}
+ .cards table,.cards tbody,.cards tr,.cards th,.cards td,.cards caption{display:block}
+ .cards caption{padding:0 0 8px}
+ .cards thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .cards tr{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-bottom:10px}
+ .cards th,.cards td{border:0;padding:4px 0}
+ .cards tbody th{font-size:18px;font-weight:600}
+ .cards td{display:grid;grid-template-columns:74px minmax(0,1fr);gap:8px}
+ .cards td::before{content:attr(data-label);color:var(--soft);font-size:15px}
+}
+/* one whole split into parts: thin bar, figures in the legend beside it */
+.split{display:flex;height:16px;gap:2px;border-radius:4px;overflow:hidden}
+.split i{display:block;min-width:3px}
+.seg-signed{background:var(--signed)}.seg-candidate{background:var(--candidate)}.seg-conflict{background:var(--conflict)}.seg-none{background:var(--none)}
+.seg-plain{background:repeating-linear-gradient(135deg,var(--none) 0 2px,transparent 2px 6px);outline:1px solid var(--none);outline-offset:-1px}
+.legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:6px 18px;margin:0;padding:0;list-style:none;font-size:15.5px}
+.legend li{display:flex;gap:8px;justify-content:space-between;border-bottom:1px solid var(--line);padding:4px 0}
+.legend b{font-variant-numeric:tabular-nums;font-weight:600}
+/* ranked bars: a name, a bar, a figure; one hue */
+.bars{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.bars li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:baseline}
+.bars .t{grid-column:1/-1;height:10px;background:var(--tint);border-radius:4px;overflow:hidden}
+.bars .t i{display:block;height:100%;background:var(--bar);border-radius:4px;min-width:2px}
+.bars .t i[style="width:0%"]{min-width:0}
+.bars b{font-variant-numeric:tabular-nums;font-weight:600}
+.bars .d{grid-column:1/-1;font-size:14.5px;color:var(--soft)}
+dl.read{display:grid;gap:12px;margin:0}
+dl.read div{display:grid;gap:2px}dl.read dt{font-weight:500}dl.read dd{margin:0 0 0 23px;color:var(--soft);font-size:16px;max-width:66ch}
+.filter{display:grid;gap:4px;max-width:420px}.filter label{font-weight:500}
+.filter input{font:400 17px/1.2 var(--ff);min-height:44px;padding:8px 12px;border-radius:6px;border:1px solid var(--line);background:var(--paper);color:var(--ink);width:100%}
+.chips{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0;padding:0;list-style:none}
+.chips a{display:inline-flex;align-items:center;min-height:44px}
+.tag{font-size:14px;background:var(--tint);border-radius:4px;padding:1px 8px;white-space:nowrap}
+footer{border-top:1px solid var(--line);padding-top:16px;font-size:15px;color:var(--soft);display:grid;gap:6px}
+</style>
+<style>.bh{border-bottom:1px solid var(--line);background:var(--bg)}.bh nav{max-width:1080px;margin:0 auto;padding:0 16px;display:flex;flex-wrap:wrap;align-items:center;gap:0 20px;font:400 17px/1.2 var(--ff)}.bh a{color:var(--ink);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;gap:8px}.bh a:hover{color:var(--teal)}.bh a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}.bh .b{font-size:20px;letter-spacing:.04em;margin-right:auto}.bh svg{width:22px;height:22px}</style>
+<div class="bh"><nav aria-label="biohack.it"><a class="b" href="https://biohack.it/"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="42" r="26" fill="none" stroke="currentColor" stroke-width="8"/><rect x="20" y="80" width="60" height="8" rx="1.5" fill="var(--teal)"/></svg>BIOHACK.IT</a><a href="../">Biomarkers Range</a><a href="https://biohack.it/log/">Dev log</a><a href="https://github.com/hackingbiology/biomarkers-range">GitHub</a></nav></div>
+<main>
+<nav aria-label="Dashboards"><ul class="pages"><li><a href="index.html">Where we are</a></li><li><a href="coverage.html">Coverage</a></li><li><a href="evidence.html">Evidence</a></li><li><a href="gates.html" aria-current="page">Gates</a></li><li><a href="sources.html">Sources</a></li><li><a href="methods.html">Methods</a></li><li><a href="migration.html">Old rows</a></li></ul></nav>
+<header>
+<h1>Gates</h1>
+<div class="notice" role="note"><p><b>Not medical advice.</b> Nothing here is clinically validated. For your own tests, the interval printed on your report is the one that counts.</p><p>Signed by a person: <span data-n="signed.decisions.value">0</span> of <span data-n="signed.decisions.of">672</span> results, <span data-n="signed.evidence.value">0</span> of <span data-n="signed.evidence.of">1,503</span> stored values. Everything else was at most checked by a program.</p></div>
+</header>
+<section>
+<p class="lead"><span data-n="stops.by_fate.stopped">215</span> of <span data-n="stops.of">405</span> stored values of the first set are stopped by a rule. <span data-n="stops.by_fate.eligible">0</span> pass every rule for a question.</p>
+<p>A gate is a question that a program answers from the data: yes, no, not known, or not asked. A value counts for a result only when every gate says yes. Each value is counted once here, in the question of its own kind that it fits best.</p>
+<div class="box" tabindex="0" role="region" aria-label="Stored values of the first set, by what happens to them"><table><caption>Stored values of the first set, by what happens to them</caption><thead><tr><th scope="col">What happens</th><th scope="col" class="num">Values</th></tr></thead>
+<tbody>
+<tr><th scope="row">Pass every rule for a question</th><td class="num"><span data-n="stops.by_fate.eligible">0</span></td></tr>
+<tr><th scope="row">Stopped by a rule</th><td class="num"><span data-n="stops.by_fate.stopped">215</span></td></tr>
+<tr><th scope="row">Of a kind that is shown side by side, never decided</th><td class="num"><span data-n="stops.by_fate.shown_side_by_side">190</span></td></tr>
+<tr><th scope="row">Of a kind that is decided, with no question asked</th><td class="num"><span data-n="stops.by_fate.not_asked">0</span></td></tr>
+</tbody></table></div>
+</section>
+<section>
+<h2>The first gate that stops a value</h2>
+<p class="soft">Of the <span data-n="stops.by_fate.stopped">215</span> stopped values. The gates are asked in the order of the rules; a value stopped by one gate may be stopped by a later one too.</p>
+<ul class="bars"><li><span>IDENTITY</span><b><span data-n="stops.first_gate.IDENTITY">105</span></b><span class="t"><i style="width:49%"></i></span><span class="d">Is it the same thing measured: substance, material, unit?</span></li><li><span>PROVENANCE</span><b><span data-n="stops.first_gate.PROVENANCE">45</span></b><span class="t"><i style="width:21%"></i></span><span class="d">Did a program find the numbers at their place in the original file?</span></li><li><span>TRANSFER</span><b><span data-n="stops.first_gate.TRANSFER">33</span></b><span class="t"><i style="width:15%"></i></span><span class="d">Does the source mean its values for this region, and for which laboratory methods?</span></li><li><span>KIND</span><b><span data-n="stops.first_gate.KIND">22</span></b><span class="t"><i style="width:10%"></i></span><span class="d">Is it the kind of value that the question asks for?</span></li><li><span>SCOPE</span><b><span data-n="stops.first_gate.SCOPE">10</span></b><span class="t"><i style="width:5%"></i></span><span class="d">Does the source say for which sex, age and condition, and do they fit?</span></li><li><span>CURRENT</span><b><span data-n="stops.first_gate.CURRENT">0</span></b><span class="t"><i style="width:0%"></i></span><span class="d">Is it the version of the source in force?</span></li><li><span>PARTITION</span><b><span data-n="stops.first_gate.PARTITION">0</span></b><span class="t"><i style="width:0%"></i></span><span class="d">Is the split by age and sex the one that the source publishes, taken whole?</span></li></ul>
+</section>
+<section>
+<h2>The reasons</h2>
+<p class="soft">How many of the <span data-n="stops.by_fate.stopped">215</span> stopped values carry each reason. A value can carry several.</p>
+<ul class="bars"><li><span>Original not read yet</span><b><span data-n="stops.by_reason.ORIGINAL_NOT_READ">145</span></b><span class="t"><i style="width:67%"></i></span><span class="d">The row was taken from another project, and its original has not been fetched and read yet.</span></li><li><span>Only local values</span><b><span data-n="stops.by_reason.LOCAL_LABORATORY_VALUE">133</span></b><span class="t"><i style="width:62%"></i></span><span class="d">The value comes from one laboratory, one study, one compiled list or one person, not from a standard, a harmonised study or a guideline: it stays a local value.</span></li><li><span>No source speaks for this region</span><b><span data-n="stops.by_reason.REGION_NOT_COVERED">130</span></b><span class="t"><i style="width:60%"></i></span><span class="d">The source does not mean its values for the region of the question.</span></li><li><span>Laboratory method not stated</span><b><span data-n="stops.by_reason.TRACEABILITY_NOT_REPORTED">130</span></b><span class="t"><i style="width:60%"></i></span><span class="d">The source does not say to which reference method its measurements are traceable, nor that the interval holds across methods.</span></li><li><span>Limit inside or not: unknown</span><b><span data-n="stops.by_reason.BOUND_INCLUSION_UNKNOWN">123</span></b><span class="t"><i style="width:57%"></i></span><span class="d">We do not know whether the limit itself is inside the interval (more than, or at least).</span></li><li><span>Age not reported</span><b><span data-n="stops.by_reason.AGE_NOT_REPORTED">117</span></b><span class="t"><i style="width:54%"></i></span><span class="d">The source does not say for which ages the value holds. A missing age is never read as adult.</span></li><li><span>Sex not reported</span><b><span data-n="stops.by_reason.SEX_NOT_REPORTED">107</span></b><span class="t"><i style="width:50%"></i></span><span class="d">The source does not say for which sex the value holds.</span></li><li><span>Material measured not known</span><b><span data-n="stops.by_reason.SPECIMEN_UNKNOWN">90</span></b><span class="t"><i style="width:42%"></i></span><span class="d">We do not know in which material the source measured, or the measure does not name one.</span></li><li><span>First or last age inside or not: unknown</span><b><span data-n="stops.by_reason.AGE_BOUND_INCLUSION_UNKNOWN">49</span></b><span class="t"><i style="width:23%"></i></span><span class="d">We do not know whether the first or the last age of the band is inside it.</span></li><li><span>Unit cannot be compared</span><b><span data-n="stops.by_reason.UNIT_NOT_COMPARABLE">45</span></b><span class="t"><i style="width:21%"></i></span><span class="d">The unit of the row cannot be compared with the unit of the measure.</span></li><li><span>Kind of value not read yet</span><b><span data-n="stops.by_reason.KIND_TO_BE_READ">22</span></b><span class="t"><i style="width:10%"></i></span><span class="d">Nobody has yet read in the source which kind of value this is.</span></li><li><span>Place in the file not written yet</span><b><span data-n="stops.by_reason.LOCATOR_TO_BE_WRITTEN">16</span></b><span class="t"><i style="width:7%"></i></span><span class="d">The exact place of the numbers in the file (page, table, row, column) is not written yet.</span></li><li><span>Holds only with a condition</span><b><span data-n="stops.by_reason.CONTEXT_OTHER">5</span></b><span class="t"><i style="width:2%"></i></span><span class="d">The row holds only with a condition (a medicine, a state, a risk group) that the question does not ask for.</span></li><li><span>Limit worked out from a quotation</span><b><span data-n="stops.by_reason.BOUND_DERIVED_FROM_QUOTATION">3</span></b><span class="t"><i style="width:1%"></i></span><span class="d">The bound was worked out from the words of a quotation, not found at a place in the file.</span></li></ul>
+</section>
+<section>
+<h2>Every answer of every gate</h2>
+<p class="soft">Here a value is counted once for each question of its marker: <span data-n="gates.KIND.of">12,960</span> answers for each gate. Most "no" of the first gate only say that a value is of another kind than the question.</p>
+<div class="box" tabindex="0" role="region" aria-label="Answers of each gate"><table class="wide"><caption>Answers of each gate</caption><thead><tr><th scope="col">Gate</th><th scope="col" class="num">Yes</th><th scope="col" class="num">No</th><th scope="col" class="num">Not known</th><th scope="col" class="num">Not asked</th><th scope="col" class="num">All</th></tr></thead>
+<tbody>
+<tr><th scope="row">KIND<span class="why">Is it the kind of value that the question asks for?</span></th><td class="num"><span data-n="gates.KIND.pass">1,544</span></td><td class="num"><span data-n="gates.KIND.fail">10,712</span></td><td class="num"><span data-n="gates.KIND.unknown">704</span></td><td class="num"><span data-n="gates.KIND.not_applicable">0</span></td><td class="num"><span data-n="gates.KIND.of">12,960</span></td></tr>
+<tr><th scope="row">IDENTITY<span class="why">Is it the same thing measured: substance, material, unit?</span></th><td class="num"><span data-n="gates.IDENTITY.pass">3,392</span></td><td class="num"><span data-n="gates.IDENTITY.fail">2,368</span></td><td class="num"><span data-n="gates.IDENTITY.unknown">7,200</span></td><td class="num"><span data-n="gates.IDENTITY.not_applicable">0</span></td><td class="num"><span data-n="gates.IDENTITY.of">12,960</span></td></tr>
+<tr><th scope="row">PROVENANCE<span class="why">Did a program find the numbers at their place in the original file?</span></th><td class="num"><span data-n="gates.PROVENANCE.pass">2,080</span></td><td class="num"><span data-n="gates.PROVENANCE.fail">192</span></td><td class="num"><span data-n="gates.PROVENANCE.unknown">10,688</span></td><td class="num"><span data-n="gates.PROVENANCE.not_applicable">0</span></td><td class="num"><span data-n="gates.PROVENANCE.of">12,960</span></td></tr>
+<tr><th scope="row">CURRENT<span class="why">Is it the version of the source in force?</span></th><td class="num"><span data-n="gates.CURRENT.pass">1,120</span></td><td class="num"><span data-n="gates.CURRENT.fail">0</span></td><td class="num"><span data-n="gates.CURRENT.unknown">11,840</span></td><td class="num"><span data-n="gates.CURRENT.not_applicable">0</span></td><td class="num"><span data-n="gates.CURRENT.of">12,960</span></td></tr>
+<tr><th scope="row">SCOPE<span class="why">Does the source say for which sex, age and condition, and do they fit?</span></th><td class="num"><span data-n="gates.SCOPE.pass">896</span></td><td class="num"><span data-n="gates.SCOPE.fail">4,528</span></td><td class="num"><span data-n="gates.SCOPE.unknown">7,536</span></td><td class="num"><span data-n="gates.SCOPE.not_applicable">0</span></td><td class="num"><span data-n="gates.SCOPE.of">12,960</span></td></tr>
+<tr><th scope="row">TRANSFER<span class="why">Does the source mean its values for this region, and for which laboratory methods?</span></th><td class="num"><span data-n="gates.TRANSFER.pass">64</span></td><td class="num"><span data-n="gates.TRANSFER.fail">1,464</span></td><td class="num"><span data-n="gates.TRANSFER.unknown">16</span></td><td class="num"><span data-n="gates.TRANSFER.not_applicable">11,416</span></td><td class="num"><span data-n="gates.TRANSFER.of">12,960</span></td></tr>
+<tr><th scope="row">PARTITION<span class="why">Is the split by age and sex the one that the source publishes, taken whole?</span></th><td class="num"><span data-n="gates.PARTITION.pass">0</span></td><td class="num"><span data-n="gates.PARTITION.fail">0</span></td><td class="num"><span data-n="gates.PARTITION.unknown">8</span></td><td class="num"><span data-n="gates.PARTITION.not_applicable">12,952</span></td><td class="num"><span data-n="gates.PARTITION.of">12,960</span></td></tr>
+</tbody></table></div>
+</section>
+<footer><p>Release 0.1.0 · rules 2.0-draft · schema 73f19a47484a</p><p>Written by a program from the release, with no AI. Open project of <a href="https://biohack.it">biohack.it</a>, Associazione Hacking Biology. Data CC BY 4.0, code AGPL-3.0. <a href="https://github.com/hackingbiology/biomarkers-range/issues">Found a mistake? Tell us</a>.</p></footer>
+</main>
+
+</html>

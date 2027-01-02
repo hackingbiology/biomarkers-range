@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Albumin — Biomarkers Range</title>
+<meta name="description" content="Albumin: every stored value side by side, and what the rules give for each question.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap">
+<style>
+/* Same look as the site (scripts/site.template.html). State colours: one for each state, always beside a mark and a word. */
+:root{--bg:#f1f4f3;--paper:#fff;--ink:#25292c;--soft:#566067;--line:#d2dad7;--teal:#0a6f64;--tint:#d9ebe8;--ff:Jost,"Century Gothic",system-ui,sans-serif;
+--signed:#078a78;--candidate:#3a86d8;--conflict:#c98400;--none:#98a5a2;--bar:#0a6f64}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191a;--paper:#1f2526;--ink:#e9eeed;--soft:#a5b0b0;--line:#38413f;--teal:#33c7b8;--tint:#1d3936;--signed:#12a08c;--candidate:#4c86e0;--conflict:#bd8522;--none:#61706d;--bar:#12a08c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#15191a;--paper:#1f2526;--ink:#e9eeed;--soft:#a5b0b0;--line:#38413f;--teal:#33c7b8;--tint:#1d3936;--signed:#12a08c;--candidate:#4c86e0;--conflict:#bd8522;--none:#61706d;--bar:#12a08c;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 var(--ff)}
+main{max-width:1000px;margin:0 auto;padding:28px 16px 64px;display:grid;grid-template-columns:minmax(0,1fr);gap:36px}
+header,section{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+h1{font-size:clamp(28px,5vw,42px);line-height:1.12;font-weight:600;margin:0;text-wrap:balance}
+h2{font-size:24px;line-height:1.2;font-weight:600;margin:0;text-wrap:balance}
+h3{font-size:18px;line-height:1.3;font-weight:600;margin:0}
+p{margin:0;max-width:68ch}.soft{color:var(--soft)}.small{font-size:15px}a{color:var(--teal)}
+:is(a,summary,input,select,button):focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.notice{border:1px solid var(--line);border-left:4px solid var(--teal);background:var(--paper);border-radius:6px;padding:12px 14px;display:grid;gap:4px;font-size:16px}
+.notice b{font-weight:600}
+.pages{display:flex;flex-wrap:wrap;gap:0 18px;margin:0;padding:0;list-style:none;border-bottom:1px solid var(--line)}
+.pages a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:500}
+.pages a[aria-current="page"]{color:var(--ink);box-shadow:inset 0 -3px 0 var(--teal)}
+.lead{font-size:clamp(20px,3.4vw,26px);line-height:1.3;font-weight:500;max-width:34ch;text-wrap:balance}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.tile{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:14px 16px;display:grid;gap:2px;align-content:start}
+.tile .v{font-size:34px;line-height:1.1;font-weight:600;font-variant-numeric:tabular-nums}
+.tile .v small{font-size:17px;font-weight:400;color:var(--soft)}
+.tile .l{font-size:15px;color:var(--soft)}
+/* state: a mark, then the word; the colour is only on the mark */
+.st{display:inline-flex;align-items:flex-start;gap:7px;line-height:1.3}
+.st svg{flex:none;width:16px;height:16px;margin-top:3px}
+.mk-signed{color:var(--signed)}.mk-candidate{color:var(--candidate)}.mk-conflict{color:var(--conflict)}.mk-none{color:var(--none)}.mk-plain{color:var(--soft)}
+.why{display:block;font-size:14px;line-height:1.3;color:var(--soft);margin-top:2px}
+/* a table scrolls inside its own box */
+.box{overflow-x:auto;background:var(--paper);border:1px solid var(--line);border-radius:8px}
+.box:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+table{border-collapse:collapse;width:100%;font-size:15.5px;line-height:1.35}
+caption{text-align:left;padding:10px 12px;color:var(--soft);font-size:15px;caption-side:top}
+th,td{text-align:left;vertical-align:top;padding:9px 12px;border-top:1px solid var(--line)}
+thead th{border-top:0;font-weight:600;white-space:nowrap;background:var(--paper)}
+tbody th{font-weight:500}
+table.wide{min-width:900px}table.wide td,table.wide th{min-width:110px}.st>span{min-width:7.5em}table.wide td:last-child{min-width:360px}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td a,th a{display:inline-block;padding-block:2px}
+.val{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.id{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;color:var(--soft);overflow-wrap:anywhere}
+.grp th{background:var(--tint);font-weight:600}
+/* the first look: on a narrow screen each marker becomes a card, one line for each region */
+@media (max-width:719px){
+ .cards{background:none;border:0;overflow:visible}
+ .cards table,.cards tbody,.cards tr,.cards th,.cards td,.cards caption{display:block}
+ .cards caption{padding:0 0 8px}
+ .cards thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .cards tr{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-bottom:10px}
+ .cards th,.cards td{border:0;padding:4px 0}
+ .cards tbody th{font-size:18px;font-weight:600}
+ .cards td{display:grid;grid-template-columns:74px minmax(0,1fr);gap:8px}
+ .cards td::before{content:attr(data-label);color:var(--soft);font-size:15px}
+}
+/* one whole split into parts: thin bar, figures in the legend beside it */
+.split{display:flex;height:16px;gap:2px;border-radius:4px;overflow:hidden}
+.split i{display:block;min-width:3px}
+.seg-signed{background:var(--signed)}.seg-candidate{background:var(--candidate)}.seg-conflict{background:var(--conflict)}.seg-none{background:var(--none)}
+.seg-plain{background:repeating-linear-gradient(135deg,var(--none) 0 2px,transparent 2px 6px);outline:1px solid var(--none);outline-offset:-1px}
+.legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:6px 18px;margin:0;padding:0;list-style:none;font-size:15.5px}
+.legend li{display:flex;gap:8px;justify-content:space-between;border-bottom:1px solid var(--line);padding:4px 0}
+.legend b{font-variant-numeric:tabular-nums;font-weight:600}
+/* ranked bars: a name, a bar, a figure; one hue */
+.bars{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.bars li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:baseline}
+.bars .t{grid-column:1/-1;height:10px;background:var(--tint);border-radius:4px;overflow:hidden}
+.bars .t i{display:block;height:100%;background:var(--bar);border-radius:4px;min-width:2px}
+.bars .t i[style="width:0%"]{min-width:0}
+.bars b{font-variant-numeric:tabular-nums;font-weight:600}
+.bars .d{grid-column:1/-1;font-size:14.5px;color:var(--soft)}
+dl.read{display:grid;gap:12px;margin:0}
+dl.read div{display:grid;gap:2px}dl.read dt{font-weight:500}dl.read dd{margin:0 0 0 23px;color:var(--soft);font-size:16px;max-width:66ch}
+.filter{display:grid;gap:4px;max-width:420px}.filter label{font-weight:500}
+.filter input{font:400 17px/1.2 var(--ff);min-height:44px;padding:8px 12px;border-radius:6px;border:1px solid var(--line);background:var(--paper);color:var(--ink);width:100%}
+.chips{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0;padding:0;list-style:none}
+.chips a{display:inline-flex;align-items:center;min-height:44px}
+.tag{font-size:14px;background:var(--tint);border-radius:4px;padding:1px 8px;white-space:nowrap}
+footer{border-top:1px solid var(--line);padding-top:16px;font-size:15px;color:var(--soft);display:grid;gap:6px}
+</style>
+<style>.bh{border-bottom:1px solid var(--line);background:var(--bg)}.bh nav{max-width:1080px;margin:0 auto;padding:0 16px;display:flex;flex-wrap:wrap;align-items:center;gap:0 20px;font:400 17px/1.2 var(--ff)}.bh a{color:var(--ink);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;gap:8px}.bh a:hover{color:var(--teal)}.bh a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}.bh .b{font-size:20px;letter-spacing:.04em;margin-right:auto}.bh svg{width:22px;height:22px}</style>
+<div class="bh"><nav aria-label="biohack.it"><a class="b" href="https://biohack.it/"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="42" r="26" fill="none" stroke="currentColor" stroke-width="8"/><rect x="20" y="80" width="60" height="8" rx="1.5" fill="var(--teal)"/></svg>BIOHACK.IT</a><a href="../">Biomarkers Range</a><a href="https://biohack.it/log/">Dev log</a><a href="https://github.com/hackingbiology/biomarkers-range">GitHub</a></nav></div>
+<main>
+<nav aria-label="Dashboards"><ul class="pages"><li><a href="index.html">Where we are</a></li><li><a href="coverage.html">Coverage</a></li><li><a href="evidence.html">Evidence</a></li><li><a href="gates.html">Gates</a></li><li><a href="sources.html">Sources</a></li><li><a href="methods.html">Methods</a></li><li><a href="migration.html">Old rows</a></li></ul></nav>
+<header>
+<h1>Albumin</h1>
+<div class="notice" role="note"><p><b>Not medical advice.</b> Nothing here is clinically validated. For your own tests, the interval printed on your report is the one that counts.</p><p>Signed by a person: <span data-n="signed.decisions.value">0</span> of <span data-n="signed.decisions.of">672</span> results, <span data-n="signed.evidence.value">0</span> of <span data-n="signed.evidence.of">1,503</span> stored values. Everything else was at most checked by a program.</p></div>
+</header>
+<section>
+<p>Albumin, shown in g/dL. Every value that is stored, side by side, with who says it and for whom; then what the rules give for each question. Nothing is averaged and nothing is hidden.</p>
+<p class="soft small">Measure <span class="id">albumin</span> · <a href="coverage.html#albumin">its line on the page Coverage</a></p>
+</section>
+<section>
+<h2>What the rules give</h2>
+<p class="soft">One line for each kind of value and region; women and men are on one line when the answer is the same. The reasons are those of the rules; below them is the id of each decision.</p>
+<div class="box" tabindex="0" role="region" aria-label="Albumin: decisions"><table class="wide"><caption>Albumin: decisions</caption><thead><tr><th scope="col">Question</th><th scope="col">State</th><th scope="col">Chosen values</th><th scope="col">Reasons</th></tr></thead>
+<tbody>
+<tr><th scope="row">Reference interval<span class="why">World, women and men</span></th><td><span class="st" data-state="insufficient_evidence"><svg class="mk-none" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>No result yet</span></span></td><td><span class="soft">nothing chosen</span></td><td>The row was taken from another project, and its original has not been fetched and read yet.<span class="why">also: sex not reported, limit inside or not: unknown, no source speaks for this region, laboratory method not stated, only local values, age not reported, first or last age inside or not: unknown, material measured not known</span><span class="why id">albumin.ri.world.female.general</span><span class="why id">albumin.ri.world.male.general</span></td></tr>
+<tr><th scope="row">Reference interval<span class="why">Europe, women and men</span></th><td><span class="st" data-state="insufficient_evidence"><svg class="mk-none" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>No result yet</span></span></td><td><span class="soft">nothing chosen</span></td><td>The row was taken from another project, and its original has not been fetched and read yet.<span class="why">also: sex not reported, limit inside or not: unknown, laboratory method not stated, only local values, no source speaks for this region, age not reported, first or last age inside or not: unknown, material measured not known</span><span class="why id">albumin.ri.eu.female.general</span><span class="why id">albumin.ri.eu.male.general</span></td></tr>
+<tr><th scope="row">Reference interval<span class="why">United States, women and men</span></th><td><span class="st" data-state="insufficient_evidence"><svg class="mk-none" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>No result yet</span></span></td><td><span class="soft">nothing chosen</span></td><td>The row was taken from another project, and its original has not been fetched and read yet.<span class="why">also: sex not reported, limit inside or not: unknown, no source speaks for this region, laboratory method not stated, only local values, age not reported, first or last age inside or not: unknown, material measured not known</span><span class="why id">albumin.ri.us.female.general</span><span class="why id">albumin.ri.us.male.general</span></td></tr>
+<tr><th scope="row">Reference interval<span class="why">China, women and men</span></th><td><span class="st" data-state="insufficient_evidence"><svg class="mk-none" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>No result yet</span></span></td><td><span class="soft">nothing chosen</span></td><td>The row was taken from another project, and its original has not been fetched and read yet.<span class="why">also: sex not reported, limit inside or not: unknown, no source speaks for this region, laboratory method not stated, only local values, age not reported, first or last age inside or not: unknown, material measured not known</span><span class="why id">albumin.ri.cn.female.general</span><span class="why id">albumin.ri.cn.male.general</span></td></tr>
+<tr><th scope="row">Decision limit<span class="why">World, women and men</span></th><td><span class="st" data-state="insufficient_evidence"><svg class="mk-none" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>No result yet</span></span></td><td><span class="soft">nothing chosen</span></td><td>No row of this kind of value is stored for this measure and sex.<span class="why id">albumin.dl.world.female.general</span><span class="why id">albumin.dl.world.male.general</span></td></tr>
+<tr><th scope="row">Decision limit<span class="why">Europe, women and men</span></th><td><span class="st" data-state="insufficient_evidence"><svg class="mk-none" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>No result yet</span></span></td><td><span class="soft">nothing chosen</span></td><td>No row of this kind of value is stored for this measure and sex.<span class="why id">albumin.dl.eu.female.general</span><span class="why id">albumin.dl.eu.male.general</span></td></tr>
+<tr><th scope="row">Decision limit<span class="why">United States, women and men</span></th><td><span class="st" data-state="insufficient_evidence"><svg class="mk-none" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>No result yet</span></span></td><td><span class="soft">nothing chosen</span></td><td>No row of this kind of value is stored for this measure and sex.<span class="why id">albumin.dl.us.female.general</span><span class="why id">albumin.dl.us.male.general</span></td></tr>
+<tr><th scope="row">Decision limit<span class="why">China, women and men</span></th><td><span class="st" data-state="insufficient_evidence"><svg class="mk-none" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>No result yet</span></span></td><td><span class="soft">nothing chosen</span></td><td>No row of this kind of value is stored for this measure and sex.<span class="why id">albumin.dl.cn.female.general</span><span class="why id">albumin.dl.cn.male.general</span></td></tr>
+<tr><th scope="row">Goal of a guideline<span class="why">World, women and men</span></th><td><span class="st" data-state="insufficient_evidence"><svg class="mk-none" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>No result yet</span></span></td><td><span class="soft">nothing chosen</span></td><td>No row of this kind of value is stored for this measure and sex.<span class="why id">albumin.tt.world.female.general</span><span class="why id">albumin.tt.world.male.general</span></td></tr>
+<tr><th scope="row">Goal of a guideline<span class="why">Europe, women and men</span></th><td><span class="st" data-state="insufficient_evidence"><svg class="mk-none" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>No result yet</span></span></td><td><span class="soft">nothing chosen</span></td><td>No row of this kind of value is stored for this measure and sex.<span class="why id">albumin.tt.eu.female.general</span><span class="why id">albumin.tt.eu.male.general</span></td></tr>
+<tr><th scope="row">Goal of a guideline<span class="why">United States, women and men</span></th><td><span class="st" data-state="insufficient_evidence"><svg class="mk-none" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>No result yet</span></span></td><td><span class="soft">nothing chosen</span></td><td>No row of this kind of value is stored for this measure and sex.<span class="why id">albumin.tt.us.female.general</span><span class="why id">albumin.tt.us.male.general</span></td></tr>
+<tr><th scope="row">Goal of a guideline<span class="why">China, women and men</span></th><td><span class="st" data-state="insufficient_evidence"><svg class="mk-none" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>No result yet</span></span></td><td><span class="soft">nothing chosen</span></td><td>No row of this kind of value is stored for this measure and sex.<span class="why id">albumin.tt.cn.female.general</span><span class="why id">albumin.tt.cn.male.general</span></td></tr>
+<tr><th scope="row">Critical limit<span class="why">World, women and men</span></th><td><span class="st" data-state="insufficient_evidence"><svg class="mk-none" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>No result yet</span></span></td><td><span class="soft">nothing chosen</span></td><td>No row of this kind of value is stored for this measure and sex.<span class="why id">albumin.cl.world.female.general</span><span class="why id">albumin.cl.world.male.general</span></td></tr>
+<tr><th scope="row">Critical limit<span class="why">Europe, women and men</span></th><td><span class="st" data-state="insufficient_evidence"><svg class="mk-none" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>No result yet</span></span></td><td><span class="soft">nothing chosen</span></td><td>No row of this kind of value is stored for this measure and sex.<span class="why id">albumin.cl.eu.female.general</span><span class="why id">albumin.cl.eu.male.general</span></td></tr>
+<tr><th scope="row">Critical limit<span class="why">United States, women and men</span></th><td><span class="st" data-state="insufficient_evidence"><svg class="mk-none" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>No result yet</span></span></td><td><span class="soft">nothing chosen</span></td><td>No row of this kind of value is stored for this measure and sex.<span class="why id">albumin.cl.us.female.general</span><span class="why id">albumin.cl.us.male.general</span></td></tr>
+<tr><th scope="row">Critical limit<span class="why">China, women and men</span></th><td><span class="st" data-state="insufficient_evidence"><svg class="mk-none" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>No result yet</span></span></td><td><span class="soft">nothing chosen</span></td><td>No row of this kind of value is stored for this measure and sex.<span class="why id">albumin.cl.cn.female.general</span><span class="why id">albumin.cl.cn.male.general</span></td></tr>
+</tbody></table></div>
+</section>
+<section>
+<h2>Every value, by who says it</h2>
+<p class="soft">The order is official bodies, research, experts, laboratories: an order of voices, not a verdict.</p>
+<h3>Official bodies</h3>
+<div class="box" tabindex="0" role="region" aria-label="Albumin: values stated by official bodies"><table class="wide"><caption>Albumin: values stated by official bodies</caption><thead><tr><th scope="col">Value</th><th scope="col">Kind</th><th scope="col">For whom</th><th scope="col">Who says it</th><th scope="col">State of the row</th></tr></thead>
+<tbody>
+<tr><td><span class="val">36 to 45</span> g/l<span class="why">“36 – 45”</span></td><td>Reference interval<span class="why">the source calls it: reference_interval</span></td><td>sex not reported, 40 to 69 years</td><td><a href="https://tidsskriftet.no/2004/06/aktuelt/oppdaterte-referanseintervaller-klinisk-kjemiske-komponenter">Urdal P, Bolann B, Marstein S, Rustad P, Steensland H, Åsberg A. Oppdaterte referanseintervaller for klinisk-kjemiske komponenter. Tidsskr Nor Lægeforen 2004;124. Table 1</a><span class="why">Nordic Reference Interval Project (NORIP) recommendation as published in Tidsskrift for Den norske legeforening · Guideline · DK, FI, IS, NO, SE</span></td><td>Not checked yet<span class="why">Taken from LifeFrom lab-reference-ranges; place in the file not written yet</span><span class="why">We do not know whether the limit itself is inside the interval (more than, or at least)</span></td></tr>
+<tr><td><span class="val">35 to 50</span> g/L<span class="why">“35 50”</span></td><td>Reference interval<span class="why">the source calls it: reference_interval</span></td><td>sex not reported, age not reported</td><td><a href="https://labmed.org.uk/asset/EEA82309-7E93-417D-9B8991B0C65C52FB">Agreed Adult Clinical Biochemistry Reference Intervals</a><span class="why">Pathology Harmony Group (UK; endorsed by ACB, IBMS and RCPath) · Guideline · GB</span></td><td>Not checked yet<span class="why">Taken from LifeFrom lab-reference-ranges; place in the file not written yet</span><span class="why">We do not know whether the limit itself is inside the interval (more than, or at least)</span></td></tr>
+</tbody></table></div>
+<h3>Laboratories</h3>
+<div class="box" tabindex="0" role="region" aria-label="Albumin: values stated by laboratories"><table class="wide"><caption>Albumin: values stated by laboratories</caption><thead><tr><th scope="col">Value</th><th scope="col">Kind</th><th scope="col">For whom</th><th scope="col">Who says it</th><th scope="col">State of the row</th></tr></thead>
+<tbody>
+<tr><td><span class="val">32 to 48</span> g/L<span class="why">“&gt; 16 yrs 32 48”</span></td><td>Reference interval<span class="why">the source calls it: reference_interval</span></td><td>sex not reported, from 16 years</td><td><a href="https://www.chl.co.nz/specimen_guidelines/core-biochemistry-reference-intervals-general-chemistry">Core Biochemistry Reference Intervals – General Chemistry (doc ref 2409556)</a><span class="why">Canterbury Health Laboratories (Health New Zealand, Te Whatu Ora) · Handbook of one laboratory · NZ</span></td><td>Not checked yet<span class="why">Taken from LifeFrom lab-reference-ranges; place in the file not written yet</span><span class="why">We do not know whether the limit itself is inside the interval (more than, or at least)</span></td></tr>
+<tr><td><span class="val">3.2 to 4.8</span> g/dl<span class="why">“3,2 ‐ 4,8”</span></td><td>Reference interval<span class="why">the source calls it: reference_interval</span></td><td>sex not reported, 19 to 120 years</td><td><a href="https://zentrallabor.uk-essen.de/wp-content/uploads/2023/06/Referenzwerteverzeichnis.pdf">Referenzwerteverzeichnis für Erwachsene und Kinder</a><span class="why">Universitätsklinikum Essen, Zentrallabor · Handbook of one laboratory · DE</span></td><td>Not checked yet<span class="why">Taken from LifeFrom lab-reference-ranges; place in the file not written yet</span><span class="why">We do not know whether the limit itself is inside the interval (more than, or at least)</span></td></tr>
+<tr><td><span class="val">35 to 50</span> g/L<span class="why">“35 - 50”</span></td><td>Reference interval<span class="why">the source calls it: reference_interval</span></td><td>sex not reported, age not reported</td><td><a href="https://www.leedsth.nhs.uk/wp-content/uploads/2026/08/BSHC-REC-317b_Blood-Sciences-Reference-Range-Database_v3.20.pdf">Blood Sciences Reference Range Database (BSHC-REC-317b)</a><span class="why">Leeds Teaching Hospitals NHS Trust (Blood Sciences) · Handbook of one laboratory · GB</span></td><td>Not checked yet<span class="why">Taken from LifeFrom lab-reference-ranges; place in the file not written yet</span><span class="why">We do not know whether the limit itself is inside the interval (more than, or at least)</span></td></tr>
+<tr><td><span class="val">35 to 52</span> g/l<span class="why">“35 - 52”</span></td><td>Reference interval<span class="why">the source calls it: reference_interval</span></td><td>sex not reported, age not reported</td><td><a href="https://www.mhh.de/fileadmin/mhh/zentrallabor-zla/downloads/LVZ_ZLA_Referenzbereiche.pdf">Leistungsverzeichnis ZLA Referenzbereiche (MHHVD-1177994689-43350)</a><span class="why">Medizinische Hochschule Hannover, Zentrallabor (ZLA) · Handbook of one laboratory · DE</span></td><td>Not checked yet<span class="why">Taken from LifeFrom lab-reference-ranges; place in the file not written yet</span><span class="why">We do not know whether the limit itself is inside the interval (more than, or at least)</span></td></tr>
+<tr><td><span class="val">35 to 50</span> g/L<span class="why">“35 – 50”</span></td><td>Reference interval<span class="why">the source calls it: reference_interval</span></td><td>sex not reported, age not reported</td><td><a href="https://www.mtw.nhs.uk/wp-content/uploads/2025/01/Biochemistry-Adult-Reference-Ranges.pdf">Biochemistry Adult Reference ranges (RWF-BS-BIO-LI267)</a><span class="why">Maidstone and Tunbridge Wells NHS Trust (Pathology Biochemistry) · Handbook of one laboratory · GB</span></td><td>Not checked yet<span class="why">Taken from LifeFrom lab-reference-ranges; place in the file not written yet</span><span class="why">We do not know whether the limit itself is inside the interval (more than, or at least)</span></td></tr>
+<tr><td><span class="val">32 to 50</span> g/L<span class="why">“32-50”</span></td><td>Reference interval<span class="why">the source calls it: reference_interval</span></td><td>sex not reported, age not reported</td><td><a href="https://www.ouh.nhs.uk/media/22pfm4ac/biochemistry-reference-ranges.pdf">Reference Ranges for common analytes (BIO-JCH-LD-RefRangesDoc)</a><span class="why">Oxford University Hospitals NHS Foundation Trust (Clinical Biochemistry) · Handbook of one laboratory · GB</span></td><td>Not checked yet<span class="why">Taken from LifeFrom lab-reference-ranges; place in the file not written yet</span><span class="why">We do not know whether the limit itself is inside the interval (more than, or at least)</span></td></tr>
+<tr><td><span class="val">31 to 45</span> g/L<span class="why">“≥ 19 31 - 45”</span></td><td>Reference interval<span class="why">the source calls it: reference_interval</span></td><td>sex not reported, from 19 years</td><td><a href="https://www.synnovis.co.uk/sites/default/files/upload/Quality/BSL-ALL-CHEM-INST3%20Chemistry%20Reference%20Intervals%20v5.pdf">Chemistry Reference Intervals (BSL-ALL-CHEM-INST3)</a><span class="why">Synnovis (Blood Sciences Chemistry, all sites; Guy&#x27;s and St Thomas&#x27; and King&#x27;s College hospitals, London) · Handbook of one laboratory · GB</span></td><td>Not checked yet<span class="why">Taken from LifeFrom lab-reference-ranges; place in the file not written yet</span><span class="why">We do not know whether the limit itself is inside the interval (more than, or at least)</span></td></tr>
+<tr><td><span class="val">35 to 53</span> g/l<span class="why">“35 - 53 g/l”</span></td><td>Reference interval<span class="why">the source calls it: reference_interval</span></td><td>sex not reported, age not reported</td><td><a href="https://www.uniklinik-ulm.de/fileadmin/default/09_Sonstige/Klinische-Chemie/Seiteninhalte/Seiteninhalte_A/Alanin_Aminotransferase_FB-PAE_6_ALT_OE-MB.pdf">Leistungsverzeichnis (one PDF per test; FB-PÄ 6 series)</a><span class="why">Universitätsklinikum Ulm, Zentrale Einrichtung Klinische Chemie · Handbook of one laboratory · DE</span></td><td>Not checked yet<span class="why">Taken from LifeFrom lab-reference-ranges; place in the file not written yet</span><span class="why">We do not know whether the limit itself is inside the interval (more than, or at least)</span></td></tr>
+</tbody></table></div>
+</section>
+<section>
+<h2>Steps between normal and disease</h2>
+<p class="soft">No step of a scale is stored for this measure.</p>
+</section>
+<section>
+<h2>Optimal values, by name</h2>
+<p class="soft">What a named person or body holds to be best. No choice is made among them.</p>
+<div class="box" tabindex="0" role="region" aria-label="Albumin: optimal values by name"><table class="wide"><caption>Albumin: optimal values by name</caption><thead><tr><th scope="col">Who</th><th scope="col">Value</th><th scope="col">Kind</th><th scope="col">For whom</th><th scope="col">Who says it</th><th scope="col">State of the row</th></tr></thead>
+<tbody>
+<tr><th scope="row">OptimalDX, Protein Biomarkers: Albumin (ODX functional optimal range)<span class="why">commercial list</span></th><td><span class="val">4.5 to 5</span> g/dL<span class="why">“The ODX Range: 4.50 – 5.00 g/dL (45.00 – 50.00 g/L)”</span></td><td>Optimal by name<span class="why">the source calls it: functional</span></td><td>sex not reported, age not reported</td><td><a href="https://www.optimaldx.com/research-blog/protein-biomarkers-albumin">OptimalDX, Protein Biomarkers: Albumin (ODX functional optimal range)</a><span class="why">issuer not reported · Commercial list · another country</span></td><td>Not checked yet<span class="why">Taken from the project longevity-ranges; place in the file not written yet</span><span class="why">We do not know whether the limit itself is inside the interval (more than, or at least)</span></td></tr>
+</tbody></table></div>
+</section>
+<section>
+<h2>Runs of published methods</h2>
+<p class="soft">Comparisons of two sources by a published method. They are shown and decide nothing.</p>
+<p class="soft">No run is stored for this measure.</p>
+</section>
+<footer><p>Release 0.1.0 · rules 2.0-draft · schema 73f19a47484a</p><p>Written by a program from the release, with no AI. Open project of <a href="https://biohack.it">biohack.it</a>, Associazione Hacking Biology. Data CC BY 4.0, code AGPL-3.0. <a href="https://github.com/hackingbiology/biomarkers-range/issues">Found a mistake? Tell us</a>.</p></footer>
+</main>
+
+</html>

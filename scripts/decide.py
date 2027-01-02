@@ -25,6 +25,9 @@ import gates
 REVIEW_CODES = ("REVIEW_MISSING", "REVIEW_REJECTED", "SIGNOFF_OUTDATED", "REVIEWER_NOT_LISTED")
 SIGNED_STATES = ("selected", "multiple_contextual")
 SCOPE_KEYS = ("measure_id", "kind", "region", "sex", "context")
+# the fields of an evidence row that a signature binds, beside the hash of its artifact
+SIGNED_FIELDS = ("id", "revision", "measure_id", "source_id", "kind", "form", "low", "low_included", "high", "high_included", "unit",
+                 "sex", "age", "context", "stage")
 # reasons of the gate CURRENT that label a row without stopping it
 LABEL_ONLY = ("CURRENTNESS_UNKNOWN", "SOURCE_SUPERSEDED")
 
@@ -120,14 +123,28 @@ def text(number):
     return f"{whole:f}" if rounded == whole else f"{rounded.normalize():f}"
 
 
-def content_sha256(decision):
-    """The hash that a signoff must carry: the record as it is before any signature, without content_sha256 and signoff."""
+def evidence_digest(row, artifacts):
+    """The hash of what a signature must cover in one evidence row: the numbers, for whom, and the file they were found in."""
+    artifact = artifacts.get(row["artifact_id"])
+    body = {key: row[key] for key in SIGNED_FIELDS}
+    body["artifact_sha256"] = artifact["sha256"] if artifact else None
+    line = json.dumps(body, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+    return hashlib.sha256(line.encode("utf-8")).hexdigest()
+
+
+def content_sha256(decision, ctx):
+    """The hash that a signoff must carry.
+
+    It covers the record as it is before any signature, without content_sha256 and signoff, and the digest of the
+    evidence row of each candidate. So a bound that is edited without a new revision also ends a signature.
+    """
     body = {k: v for k, v in decision.items() if k not in ("content_sha256", "signoff")}
     if body["state"] in SIGNED_STATES:
         body["state"], body["pending_state"] = "machine_candidate", body["state"]
     body["reasons"] = [code for code in body["reasons"] if code not in REVIEW_CODES]
     if body["state"] == "machine_candidate":
         body["reasons"].append("REVIEW_MISSING")
+    body["evidence"] = {c["evidence_id"]: evidence_digest(ctx["evidence"][c["evidence_id"]], ctx["artifacts"]) for c in decision["candidates"]}
     line = json.dumps(body, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
     return hashlib.sha256(line.encode("utf-8")).hexdigest()
 
@@ -301,7 +318,7 @@ def decide(data=None, ctx=None):
     for line in brlib.load("scopes", data):
         rows = sorted(by_measure.get(line["measure_id"], []), key=lambda row: row["id"])
         decision = decide_scope(line, rows, ctx, rules, runs)
-        decision["content_sha256"] = content_sha256(decision)
+        decision["content_sha256"] = content_sha256(decision, ctx)
         apply_signoff(decision, signoffs, reviewers)
         decisions.append(decision)
     return decisions

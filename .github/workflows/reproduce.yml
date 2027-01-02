@@ -1,0 +1,49 @@
+name: reproduce
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "41 5 * * 2"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    name: same input, same output
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils
+      # The only download of this job: LifeFrom lab-reference-ranges (CC BY 4.0) at its fixed commit and hash,
+      # which migrate.py --check reads. No file under copyright is fetched, cached or needed here.
+      - run: python3 scripts/migrate.py --fetch
+      - run: make validate test check
+      - run: git diff --exit-code
+  legacy:
+    name: the first catalog, same input, same output
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: make legacy
+      - run: git diff --exit-code
+  sources:
+    name: every number again from its source
+    # weekly or by hand, with network; it opens no issue and calls no AI
+    if: github.event_name != 'push' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils
+      - run: make fetch
+      - run: python3 scripts/extract.py --check
+      - run: make sources
+      - run: make news

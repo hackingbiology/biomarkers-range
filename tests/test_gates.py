@@ -81,7 +81,7 @@ class World:
         line = line or {**BASE_SCOPE, **scope}
         rows = sorted((r for r in self.ctx["evidence"].values() if r["measure_id"] == line["measure_id"]), key=lambda r: r["id"])
         decision = decide.decide_scope(line, rows, self.ctx, rules(), self.runs)
-        decision["content_sha256"] = decide.content_sha256(decision)
+        decision["content_sha256"] = decide.content_sha256(decision, self.ctx)
         return decision
 
 
@@ -469,7 +469,7 @@ class Files(unittest.TestCase):
         self.assertEqual(after["reasons"], ["ONLY_ELIGIBLE_CLUSTER"])
         self.assertEqual(after["signoff"]["reviewer"], "Invented Reviewer R")
         self.assertEqual(after["content_sha256"], before["content_sha256"])
-        self.assertEqual(decide.content_sha256(after), before["content_sha256"])
+        self.assertEqual(decide.content_sha256(after, gates.context(self.data)), before["content_sha256"])
         self.assertEqual(brlib.errors(after, "decision"), [])
         self.assertEqual(sum(d["state"] == "selected" for d in self.decisions().values()), 1)
 
@@ -507,9 +507,35 @@ class Files(unittest.TestCase):
 
     def test_the_hash_changes_with_the_rules_and_not_with_the_order_of_keys(self):
         decision = self.decisions()["marker-b.ri.eu.male.general"]
-        self.assertEqual(decide.content_sha256(dict(reversed(list(decision.items())))), decision["content_sha256"])
-        self.assertNotEqual(decide.content_sha256({**decision, "rules_sha256": "0" * 64}), decision["content_sha256"])
-        self.assertNotEqual(decide.content_sha256({**decision, "caveats": []}), decision["content_sha256"])
+        ctx = gates.context(self.data)
+        self.assertEqual(decide.content_sha256(dict(reversed(list(decision.items()))), ctx), decision["content_sha256"])
+        self.assertNotEqual(decide.content_sha256({**decision, "rules_sha256": "0" * 64}, ctx), decision["content_sha256"])
+        self.assertNotEqual(decide.content_sha256({**decision, "caveats": []}, ctx), decision["content_sha256"])
+
+    def test_a_bound_edited_without_a_new_revision_ends_the_signature(self):
+        # D-3: the hash binds the values, not only the revision number
+        self.sign(self.decisions()["marker-b.ri.eu.male.general"])
+        self.assertEqual(self.decisions()["marker-b.ri.eu.male.general"]["state"], "selected")
+        self.rewrite("evidence", lambda row: row.update(high="22.5") if row["id"] == MEN_A else None)
+        after = self.decisions()["marker-b.ri.eu.male.general"]
+        self.assertEqual((after["state"], after["signoff"]), ("machine_candidate", None))
+        self.assertEqual(after["reasons"], ["ONLY_ELIGIBLE_CLUSTER", "REVIEW_MISSING", "SIGNOFF_OUTDATED"])
+
+    def test_the_signature_binds_each_value_of_a_candidate_and_the_file_it_was_found_in(self):
+        ctx = gates.context(self.data)
+        row = ctx["evidence"][MEN_A]
+        first = decide.evidence_digest(row, ctx["artifacts"])
+        for field, value in (("low", "12.1"), ("high_included", False), ("unit", "g/L"), ("sex", "all"), ("age", {**row["age"], "to": "70"}),
+                             ("context", [{"type": "state", "code": "invented-state", "words": "invented state", "negated": False}])):
+            self.assertNotEqual(decide.evidence_digest({**row, field: value}, ctx["artifacts"]), first, field)
+        ctx["artifacts"][row["artifact_id"]]["sha256"] = "0" * 64
+        self.assertNotEqual(decide.evidence_digest(row, ctx["artifacts"]), first)
+        self.assertEqual(decide.evidence_digest({**row, "ai_review": None, "quote": "invented words"}, gates.context(self.data)["artifacts"]), first)
+
+    def test_a_bound_of_a_row_that_was_not_chosen_ends_the_signature_too(self):
+        self.sign(self.decisions()["marker-b.ri.eu.male.general"])
+        self.rewrite("evidence", lambda row: row.update(low="9.9") if row["id"] == "marker-b.standard-c-0000.ri.women-18-65" else None)
+        self.assertIn("SIGNOFF_OUTDATED", self.decisions()["marker-b.ri.eu.male.general"]["reasons"])
 
     def test_an_approved_method_stops_the_engine(self):
         # FR-22: rules 2.0 have no approved method, and do not say how a run would settle a difference
